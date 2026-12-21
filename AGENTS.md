@@ -140,7 +140,7 @@ Skill yang tersedia wajib digunakan saat tugas membutuhkannya, bukan sekadar dis
 
 - Produksi menyeluruh: `.agents/skills/video-panjang-produksi/SKILL.md`.
 - Penulisan voice: `.agents/skills/video-panjang-naskah/SKILL.md`.
-- Arahan audio dan multi-voice: `.agents/skills/video-panjang-audio/SKILL.md`.
+- Arahan audio dan multi-voice: `.agents/skills/video-panjang-audio/SKILL.md`; daftar tag resmi: `tag_voice.md`.
 - Arahan visual: `.agents/skills/video-panjang-arahan-video/SKILL.md`.
 - Peracikan ucapan: `.agents/skills/peracikan-ucapan-natural/SKILL.md`.
 - Verifikasi fakta: `.agents/skills/verifikasi-fakta-dan-sumber/SKILL.md`.
