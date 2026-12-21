@@ -81,7 +81,7 @@ Daftar lengkap dan ejaan tag harus selalu dirujuk dari `tag_voice.md` di root re
 - Character
 - Sound effects
 
-Jangan mengasumsikan tag yang tidak tercantum didukung oleh generator. Contohnya, jangan menggunakan `[curious]` jika tag itu tidak tersedia di `tag.md`.
+Jangan mengasumsikan tag yang tidak tercantum didukung oleh generator. Contohnya, jangan menggunakan `[curious]` jika tag itu tidak tersedia di `tag_voice.md`.
 
 ## Menentukan tag secara tepat
 
@@ -111,7 +111,7 @@ Jangan menambahkan vokalisasi atau efek suara yang tidak sesuai adegan. Jangan m
 - Setiap segmen memiliki instruksi pemilihan model suara manual jika aplikasi memerlukannya.
 - Karakter yang sama menggunakan model suara yang konsisten.
 - Kata-kata dialog sama dengan naskah voice; tag tidak mengubah isi ucapan.
-- Semua tag berasal dari `tag.md` dan ditempel tepat sebelum bagian yang dipengaruhi.
+- Semua tag berasal dari `tag_voice.md` dan ditempel tepat sebelum bagian yang dipengaruhi.
 - Tidak ada tag yang dibuat-buat atau digunakan tanpa alasan.
 - Pergantian pembicara, jeda, dan urutan dialog jelas.
 - Audio tidak terpotong, tidak tumpang tindih, dan sinkron dengan aksi/ekspresi visual.
