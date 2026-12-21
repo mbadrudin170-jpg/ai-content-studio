@@ -4,20 +4,17 @@
 
 Mengarahkan Kilo Code menyusun materi produksi video panjang secara bertahap dan konsisten dengan aturan repository.
 
-## Prosedur
+## Prosedur empat tahap wajib
 
 1. Baca `AGENTS.md`, `README.md`, `MEMORI.md` bila tersedia, serta skill dan command yang relevan.
-2. Tentukan topik, tujuan, audiens, cakupan, dan format. Jangan menetapkan batas satu menit sebagai default.
-3. Gunakan skill `verifikasi-fakta-dan-sumber` untuk riset seluruh klaim faktual.
-4. Susun kerangka pembahasan sebelum menulis naskah. Pastikan urutannya logis, tidak berulang, dan cukup konteks.
-5. Tulis naskah voice panjang dengan skill `video-panjang-naskah` dan `peracikan-ucapan-natural`.
-6. Periksa kelengkapan, akurasi, alur, transisi, pengulangan, dan kenyamanan saat didengar.
-7. Simpan hanya teks ucapan final ke `naskah-voice.md`.
-8. Buat arahan visual menggunakan `video-panjang-arahan-video`, dengan kutipan yang sama persis dengan naskah voice.
-9. Simpan sumber di `riset-sumber.md` dan kerangka di `kerangka.md` bila diperlukan.
-10. Periksa ulang sinkronisasi seluruh kutipan dan cakupan visual.
-11. Jangan membuat atau menyimpan media hasil generate ke repository. Semua audio, gambar, animasi, dan video render disimpan lokal di luar repository.
-12. Setelah video panjang master selesai, Shorts dapat dibuat melalui clipping lokal. Jangan membuat ulang seluruh voice atau animasi hanya untuk membuat Shorts.
+2. **Tahap 1 — Naskah:** tentukan brief, riset dan verifikasi klaim, susun kerangka, tulis dan revisi naskah sampai final. Simpan hanya ucapan ke `naskah-voice.md`; tandai `NASKAH_FINAL` di catatan kerja. Jangan membuat arahan visual pada tahap ini.
+3. **Tahap 2 — Arahan video:** setelah naskah final, baca seluruh naskah lalu buat `arahan-video.md` dengan storyboard, kontinuitas, timing, dan kutipan voice yang identik. Tandai `ARAHAN_FINAL` di catatan kerja.
+4. **Tahap 3 — Analisis keselarasan:** audit kedua file secara terpisah. Periksa kecocokan kutipan persis, cakupan semua narasi, kesesuaian makna dan urutan adegan, timing, fakta visual, serta kontinuitas. Keluarkan status `LULUS` atau `GAGAL` dengan temuan spesifik. Perbaiki lalu ulangi sampai lulus.
+5. **Tahap 4 — Generate dan editing:** hanya mulai jika tahap 3 berstatus `LULUS`. Generate voice dan visual, sinkronkan, lalu edit video panjang master.
+6. Simpan sumber di `riset-sumber.md` dan kerangka di `kerangka.md` bila diperlukan. Simpan seluruh media hasil generate dan render secara lokal di luar repository.
+7. Setelah video panjang master selesai, Shorts dapat dibuat melalui clipping lokal. Jangan membuat ulang seluruh voice atau animasi hanya untuk membuat Shorts.
+
+Jika naskah berubah setelah arahan dibuat atau audit dilakukan, batalkan status `LULUS`, perbarui bagian arahan yang terdampak, lalu ulangi tahap 3. Jangan menulis ulang arahan yang tidak terdampak.
 
 ## Aturan
 

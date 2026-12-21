@@ -32,17 +32,47 @@ File pendukung:
 - `riset-sumber.md`: catatan klaim, bukti, sumber, konteks, dan tanggal pemeriksaan; wajib bila video memuat informasi faktual yang memerlukan riset.
 - Dokumen kerangka/outline boleh dibuat terpisah saat diperlukan untuk merancang pembahasan panjang, tetapi jangan mencampurkannya ke file voice final.
 
-## Alur produksi utama
+## Alur produksi wajib empat tahap
+
+Produksi setiap video panjang harus mengikuti empat tahap berurutan. Jangan mengerjakan naskah dan arahan visual secara bolak-balik selama tahap penulisan karena revisi naskah masih mungkin terjadi.
+
+### Tahap 1 — Naskah
 
 1. Tentukan tujuan, audiens, sudut pandang, dan cakupan topik.
-2. Riset dan verifikasi klaim sebelum menyusun kesimpulan.
-3. Buat kerangka pembahasan yang runtut; identifikasi bagian, urutan ide, transisi, dan kesimpulan.
-4. Tulis naskah panjang sebagai ucapan alami, bukan artikel yang dibacakan. Kedalaman dan durasi mengikuti kebutuhan materi.
-5. Periksa alur, pengulangan, keterpahaman, akurasi, dan kelengkapan konteks.
-6. Finalkan `naskah-voice.md` sebagai satu-satunya sumber kata-kata yang diucapkan.
-7. Buat `arahan-video.md` berdasarkan naskah final, dengan kontinuitas visual dari awal sampai akhir.
-8. Rancang/generate voice dan animasi, lalu sinkronkan dan edit menjadi video panjang. Hasil media disimpan lokal.
-9. Setelah video panjang selesai, pilih segmen yang dapat berdiri sendiri untuk Shorts. Clipping menggunakan media master; generate ulang hanya jika ada kebutuhan kreatif/teknis khusus.
+2. Riset dan verifikasi seluruh klaim faktual.
+3. Susun kerangka pembahasan yang runtut.
+4. Tulis, periksa, dan revisi naskah sebagai ucapan alami.
+5. Finalkan `naskah-voice.md` setelah alur, akurasi, kelengkapan, dan gaya tutur disetujui. Tandai statusnya `NASKAH_FINAL` di catatan kerja/metadata produksi di luar file voice.
+6. Jangan mulai membuat `arahan-video.md` sebelum tahap ini selesai.
+
+### Tahap 2 — Arahan video
+
+1. Baca `naskah-voice.md` final secara lengkap.
+2. Susun panduan kontinuitas, pembagian bagian/adegan/shot, timing, visual, gerakan, kamera, transisi, dan prompt.
+3. Salin kutipan voice secara persis dari naskah final.
+4. Finalkan `arahan-video.md` dan tandai `ARAHAN_FINAL` di catatan kerja/metadata produksi di luar file voice.
+
+### Tahap 3 — Analisis keselarasan
+
+Lakukan audit terpisah terhadap kedua file sebelum generate. Periksa setidaknya:
+- setiap kutipan arahan video identik dengan teks pada `naskah-voice.md`;
+- seluruh bagian naskah tercakup secara visual, tanpa narasi terlewat atau narasi tambahan;
+- makna, urutan, dan konteks adegan sesuai dengan ucapan;
+- timing dan durasi memberi ruang yang wajar untuk narasi, jeda, dan aksi;
+- visual tidak bertentangan dengan fakta atau menggambarkan detail yang tidak diketahui sebagai fakta;
+- karakter, lokasi, properti, gaya, dan transisi konsisten.
+
+Berikan hasil `LULUS` atau `GAGAL` beserta daftar temuan yang spesifik. Jika gagal, perbaiki file yang menjadi sumber masalah lalu ulangi audit. Jangan melanjutkan ke generate sebelum seluruh pemeriksaan wajib lulus.
+
+### Tahap 4 — Generate dan editing
+
+Hanya setelah tahap 3 berstatus `LULUS`, generate voice dari naskah final dan visual dari arahan final. Sinkronkan audio-visual, edit menjadi video panjang master, lalu lakukan pemeriksaan akhir. Semua media disimpan lokal di luar repository.
+
+### Revisi setelah finalisasi
+
+Jika naskah berubah setelah tahap 2 atau 3, batalkan status kelulusan analisis. Perbarui hanya bagian arahan video yang terdampak, pertahankan bagian lain yang masih sesuai, lalu ulangi tahap 3. Jika perubahan memengaruhi struktur besar atau keseluruhan makna, evaluasi ulang seluruh arahan video. Jika hanya arahan visual yang berubah, jangan mengubah naskah tanpa alasan. Setiap perubahan setelah audit lulus mewajibkan audit ulang sebelum generate.
+
+Setelah video panjang selesai, pilih segmen yang dapat berdiri sendiri untuk Shorts. Clipping menggunakan media master; generate ulang hanya jika ada kebutuhan kreatif/teknis khusus.
 
 ## Standar naskah video panjang
 

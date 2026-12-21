@@ -36,22 +36,19 @@ Buat struktur yang membantu penonton memahami topik dari awal sampai akhir:
 
 Setiap bagian harus memiliki tujuan dan kontribusi yang jelas. Hindari pengulangan dan subtopik yang tidak mendukung fokus utama.
 
-### 4. Tulis naskah voice panjang
-Gunakan skill `video-panjang-naskah` dan `peracikan-ucapan-natural`. Tulis seperti pembicara yang sedang menjelaskan kepada pendengar. Gunakan transisi lisan yang natural. Jangan mengubah naskah menjadi artikel formal atau daftar poin yang dibacakan.
-
-Durasi ditentukan oleh cakupan dan kebutuhan pemahaman, bukan batas Shorts. Perkirakan durasi berdasarkan jumlah kata, tempo bicara, jeda, dan ruang visual. Jangan memperpanjang naskah dengan pengisi atau memadatkan sampai konteks penting hilang.
+### 4. Tahap 1 — Finalisasi naskah
+Gunakan skill `video-panjang-naskah` dan `peracikan-ucapan-natural`. Riset dan verifikasi klaim, susun kerangka, tulis, revisi, lalu periksa alur, konteks, pengulangan, transisi, istilah, angka, pengucapan TTS, dan kenyamanan saat didengar. Finalkan `naskah-voice.md` sebelum membuat arahan visual. Jangan bolak-balik memperbarui dua file selama naskah masih dalam proses revisi.
 
 File `naskah-voice.md` hanya berisi ucapan final. Simpan judul, kerangka, timestamp, arahan suara, dan catatan produksi di luar file tersebut.
 
-### 5. Periksa naskah
-Periksa alur logika, kelengkapan konteks, pengulangan, transisi, istilah, angka, pengucapan TTS, dan klaim faktual. Pastikan penonton yang hanya mendengar audio dapat mengikuti pembahasan.
+### 5. Tahap 2 — Pembuatan arahan video
+Gunakan skill `video-panjang-arahan-video` dan `prompt-adegan-ai` setelah naskah final tersedia. Tetapkan panduan karakter, lokasi, gaya, palet, properti, dan aturan kontinuitas. Pecah naskah menjadi bagian, adegan, dan klip yang dapat diproduksi. Variasikan shot, ilustrasi, diagram, demonstrasi, dan visual pendukung agar video panjang tidak monoton. Kutipan voice harus disalin persis dari naskah final.
 
-### 6. Rancang visual menyeluruh
-Gunakan skill `video-panjang-arahan-video` dan `prompt-adegan-ai`. Tetapkan panduan karakter, lokasi, gaya, palet, properti, dan aturan kontinuitas. Pecah naskah menjadi bab, adegan, dan klip yang dapat diproduksi. Variasikan shot, ilustrasi, diagram, demonstrasi, dan visual pendukung agar video panjang tidak monoton.
+### 6. Tahap 3 — Analisis keselarasan
+Audit kedua file setelah arahan video selesai. Periksa kecocokan kutipan persis, cakupan semua narasi, kesesuaian makna/urutan adegan, timing, fakta visual, dan kontinuitas. Catat hasil `LULUS` atau `GAGAL` beserta temuan. Perbaiki bagian yang gagal dan ulangi audit. Generate dilarang sebelum status `LULUS`.
 
-Setiap kutipan voice di arahan video harus identik dengan naskah final. Prompt menjelaskan aksi, kondisi awal/akhir, gerakan kamera, pencahayaan, dan hubungan antarklip.
-
-### 7. Rancang audio dan sinkronisasi
+### 7. Tahap 4 — Generate dan editing
+Hanya setelah analisis lulus, generate voice dan visual, sinkronkan, lalu edit menjadi video panjang master. Gunakan skill audio yang relevan. Jangan menganggap generator visual otomatis menghasilkan audio yang tepat.
 Gunakan skill audio yang relevan. Pisahkan voice-over, musik, dan efek suara. Tentukan timing, jeda, tempo, dan titik sinkronisasi. Jangan menganggap generator visual otomatis menghasilkan audio yang tepat.
 
 ### 8. Produksi dan editing

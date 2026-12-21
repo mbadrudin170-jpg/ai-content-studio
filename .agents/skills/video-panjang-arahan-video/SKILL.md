@@ -11,6 +11,7 @@ Mengubah naskah voice final menjadi rencana visual yang dapat diproduksi, konsis
 
 ## Ketergantungan naskah
 
+- Mulai tahap arahan video hanya setelah `naskah-voice.md` selesai direvisi dan ditandai `NASKAH_FINAL`.
 - Baca `naskah-voice.md` secara lengkap sebelum membuat arahan.
 - File voice adalah sumber kebenaran semua kata yang diucapkan.
 - Kutipan narasi harus disalin persis sebagai penanda sinkronisasi.
@@ -99,6 +100,8 @@ Tujuan bagian dan rentang waktu.
 Ulangi sesuai kebutuhan. Gunakan nomor bagian/adegan/shot yang konsisten.
 
 ## Pemeriksaan sinkronisasi
+
+Pemeriksaan mandiri pada tahap pembuatan arahan bukan pengganti tahap 3, yaitu audit keselarasan terpisah terhadap kedua file sebelum generate.
 
 - Seluruh kutipan cocok persis dengan file voice.
 - Semua bagian narasi memiliki cakupan visual yang cukup.

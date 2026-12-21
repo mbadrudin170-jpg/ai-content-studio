@@ -19,6 +19,15 @@ Direktori ini menyimpan materi teks untuk produksi video panjang. Setiap topik m
 
 Jangan mencampurkan metadata, sumber, timestamp, atau arahan visual ke file voice.
 
+## Urutan pengerjaan wajib
+
+1. **Naskah:** riset, susun, revisi, dan finalkan `naskah-voice.md` terlebih dahulu. Jangan membuat arahan visual saat naskah masih berubah.
+2. **Arahan video:** setelah naskah final, susun `arahan-video.md` berdasarkan seluruh naskah.
+3. **Analisis keselarasan:** audit kedua file untuk memastikan kutipan identik, seluruh narasi tercakup, makna dan urutan adegan sesuai, timing masuk akal, fakta visual benar, serta kontinuitas terjaga. Catat status `LULUS` atau `GAGAL` di catatan kerja di luar file voice.
+4. **Generate:** hanya setelah analisis `LULUS`, hasilkan voice dan visual lalu lakukan editing.
+
+Jika naskah berubah setelah arahan dibuat, perbarui hanya bagian arahan yang terdampak dan ulangi analisis sebelum generate. Setiap revisi setelah status `LULUS` otomatis membatalkan status tersebut.
+
 ## Hubungan video panjang dan Shorts
 
 Video panjang adalah master. Shorts dibuat setelah master selesai dengan memilih bagian yang memiliki konteks cukup, lalu clipping dan penyesuaian lokal seperti rasio, framing, subtitle, atau pembuka.

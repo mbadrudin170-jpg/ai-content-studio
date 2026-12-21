@@ -13,7 +13,7 @@ Menghasilkan naskah panjang yang utuh, akurat, runtut, dan terdengar seperti ses
 
 - Untuk klaim faktual, wajib gunakan `verifikasi-fakta-dan-sumber` sebelum finalisasi.
 - Gunakan `peracikan-ucapan-natural` untuk memeriksa keluwesan ucapan.
-- Jika arahan visual sudah ada, sinkronkan perubahan dengan `arahan-video.md`.
+- Ikuti alur empat tahap di `AGENTS.md`: selesaikan dan finalkan naskah sebelum arahan video dibuat. Jika naskah direvisi setelah arahan video tersedia, tandai analisis keselarasan tidak berlaku dan perbarui arahan yang terdampak pada tahap revisi.
 - Ikuti `AGENTS.md` dan struktur topik repository.
 
 ## Perancangan isi
@@ -76,8 +76,8 @@ Gunakan paragraf dan tanda baca sewajarnya. Simpan kerangka, timestamp, dan cata
 5. Periksa transisi dan hubungan antarbagian.
 6. Uji setiap paragraf dari perspektif pendengar audio.
 7. Periksa durasi, pengulangan, istilah, pengucapan, dan jeda.
-8. Finalkan teks ucapan saja.
-9. Sinkronkan kutipan di arahan video bila naskah berubah.
+8. Finalkan teks ucapan saja dan tandai status `NASKAH_FINAL` di catatan kerja di luar file voice.
+9. Jangan membuat atau memperbarui arahan video selama naskah masih direvisi. Setelah arahan video dibuat, setiap revisi naskah membatalkan kelulusan analisis keselarasan; perbarui bagian visual yang terdampak dan lakukan audit ulang sebelum generate.
 
 ## Pemeriksaan akhir
 

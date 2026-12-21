@@ -21,15 +21,16 @@ topik/
 - `arahan-video.md`: arahan visual per adegan/shot, dikaitkan dengan kutipan voice yang identik.
 - `riset-sumber.md`: catatan verifikasi, data, referensi, dan sumber; digunakan bila diperlukan.
 
-## Alur produksi
+## Alur produksi empat tahap
 
-1. Tentukan cakupan, tujuan, dan audiens.
-2. Riset dan verifikasi seluruh klaim faktual.
-3. Susun kerangka pembahasan video panjang.
-4. Tulis dan periksa naskah voice panjang dengan gaya tutur alami.
-5. Buat arahan visual, storyboard, dan prompt yang menjaga kontinuitas sepanjang video.
-6. Generate voice dan animasi, lalu sinkronkan serta edit menjadi video panjang.
-7. Setelah master selesai, pilih bagian yang kuat dan cukup konteks untuk dijadikan Shorts melalui clipping.
+1. **Naskah:** riset, verifikasi fakta, susun kerangka, tulis, revisi, dan finalkan `naskah-voice.md`. Jangan membuat arahan visual pada tahap ini.
+2. **Arahan video:** setelah naskah dinyatakan final, baca naskah lengkap dan susun `arahan-video.md` beserta storyboard, kontinuitas, dan prompt visual.
+3. **Analisis keselarasan:** audit kedua file secara menyeluruh. Periksa kecocokan kutipan secara persis, cakupan narasi, makna adegan, timing, fakta, dan kontinuitas. Perbaiki bagian yang gagal lalu ulangi audit sampai lulus.
+4. **Generate dan editing:** hanya mulai setelah tahap analisis berstatus `LULUS`. Generate voice dan visual, sinkronkan, lalu edit menjadi video panjang master.
+
+Jika naskah berubah setelah arahan video dibuat, perbarui arahan yang terdampak dan ulangi analisis keselarasan sebelum generate. Perubahan naskah tidak mengharuskan penulisan ulang seluruh arahan jika bagian lain tetap valid.
+
+Setelah master selesai, pilih bagian yang kuat dan cukup konteks untuk dijadikan Shorts melalui clipping.
 
 Durasi video mengikuti kebutuhan topik dan kedalaman pembahasan. Tidak ada batas satu menit sebagai default. Shorts tidak mengharuskan generate ulang seluruh voice atau animasi; gunakan media master dan buat ulang hanya bagian yang memang membutuhkan perubahan.
 
