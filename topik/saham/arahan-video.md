@@ -158,29 +158,21 @@ Setiap kutipan di bawah disalin persis dari `naskah-voice.md`. Kutipan hanya pen
 
 ### Kalimat 19
 
-**Kutipan voice:** "Saham itu gak sulit."
+**Kutipan voice:** "Saham itu perlu dipahami dengan baik sebelum memulai."
 
-**Arahan visual:** Karakter kembali menghadap kamera dengan ekspresi santai dan senyum kecil. Suasana hangat; medium close-up.
+**Arahan visual:** Karakter kembali menghadap kamera dengan ekspresi serius namun ramah, menjelaskan bahwa pemahaman merupakan langkah awal. Medium close-up.
 
 **Kamera dan animasi:** Satu aksi utama, gerakan halus, komposisi vertikal 9:16 dengan ruang aman untuk subtitle. Pertahankan karakter dan gaya yang sama.
 
 ### Kalimat 20
 
-**Kutipan voice:** "Mulai kecil, belajar terus, dan investasi dengan bijak."
+**Kutipan voice:** "Belajar terus dan investasi dengan bijak."
 
-**Arahan visual:** Tiga ikon sederhana muncul berurutan: langkah kecil, buku belajar, dan kompas keputusan. Karakter menunjuk tiap ikon; gerakan rapi mengikuti ucapan.
+**Arahan visual:** Tiga ikon sederhana muncul berurutan: buku belajar, kompas keputusan, dan langkah hati-hati. Karakter menunjuk tiap ikon; gerakan rapi mengikuti ucapan.
 
 **Kamera dan animasi:** Satu aksi utama, gerakan halus, komposisi vertikal 9:16 dengan ruang aman untuk subtitle. Pertahankan karakter dan gaya yang sama.
 
 ### Kalimat 21
-
-**Kutipan voice:** "Jika video ini bermanfaat, jangan lupa like dan ikuti untuk tips investasi lainnya."
-
-**Arahan visual:** Karakter memberi gestur ajakan ke area kosong di sisi layar. Ekspresi ramah; sisakan ruang untuk tombol grafis yang ditambahkan saat editing, jangan meminta generator menulis teks.
-
-**Kamera dan animasi:** Satu aksi utama, gerakan halus, komposisi vertikal 9:16 dengan ruang aman untuk subtitle. Pertahankan karakter dan gaya yang sama.
-
-### Kalimat 22
 
 **Kutipan voice:** "Sampai jumpa di video berikutnya!"
 
@@ -194,7 +186,7 @@ Timing final harus mengikuti hasil audio voice yang sudah digenerate. Jangan men
 
 ## Pemeriksaan sinkronisasi
 
-- Semua 22 kalimat voice memiliki arahan visual.
+- Semua 21 kalimat voice memiliki arahan visual.
 - Kutipan harus sama persis dengan teks di `naskah-voice.md`.
 - Jangan menambahkan dialog atau narasi baru di file ini.
 - Periksa kontinuitas wajah, pakaian, properti, lokasi, dan gaya.
