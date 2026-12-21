@@ -1,0 +1,100 @@
+---
+name: video-panjang-produksi
+description: Gunakan saat merancang dan memproduksi video panjang animasi AI dari riset, kerangka, naskah, storyboard, prompt visual, audio, hingga editing; Shorts hanya turunan clipping.
+---
+
+# Produksi Video Panjang Animasi AI
+
+## Konteks wajib
+
+Sumber proyek adalah `mbadrudin170-jpg/video_short`, branch `main`. Sebelum tugas proyek, baca `AGENTS.md`, `README.md`, `MEMORI.md` bila ada, skill terkait, command terkait, dan materi topik yang sedang dikerjakan. Jangan mengandalkan ingatan dari sesi sebelumnya.
+
+Gunakan repository hanya untuk materi teks. Semua audio, gambar, animasi, video render, dan Shorts disimpan lokal di luar repository. Jangan commit tanpa permintaan eksplisit.
+
+## Tujuan
+
+Memandu pembuatan satu video panjang yang utuh, informatif, enak didengar, dan memiliki kesinambungan visual. Video panjang adalah master. Shorts dibuat belakangan melalui clipping dari master.
+
+Jangan mengasumsikan durasi, rasio, platform, atau gaya visual. Tentukan sesuai topik, audiens, kedalaman materi, dan alat yang digunakan. Bahasa Indonesia dan satu pembicara adalah default, kecuali pengguna menentukan lain.
+
+## Alur produksi
+
+### 1. Tetapkan brief
+Tentukan tujuan, audiens, topik, sudut pandang, cakupan, format, dan batasan. Jika ada detail yang tidak menentukan, tetapkan asumsi wajar; ajukan hanya satu pertanyaan jika informasi penting belum tersedia.
+
+### 2. Riset dan verifikasi
+Gunakan skill `verifikasi-fakta-dan-sumber`. Pecah topik menjadi klaim yang dapat diperiksa. Utamakan sumber primer, periksa tanggal dan konteks, verifikasi angka, serta catat ketidakpastian. Jangan menulis kesimpulan sebelum bukti memadai.
+
+### 3. Susun kerangka pembahasan
+Buat struktur yang membantu penonton memahami topik dari awal sampai akhir:
+- pembuka yang menjelaskan persoalan atau pertanyaan utama;
+- konteks dan konsep yang perlu diketahui;
+- bagian pembahasan yang berurutan dan saling terhubung;
+- contoh, data, perbandingan, atau ilustrasi yang relevan;
+- batasan, sudut pandang alternatif, atau hal yang belum pasti;
+- rangkuman dan kesimpulan.
+
+Setiap bagian harus memiliki tujuan dan kontribusi yang jelas. Hindari pengulangan dan subtopik yang tidak mendukung fokus utama.
+
+### 4. Tulis naskah voice panjang
+Gunakan skill `video-panjang-naskah` dan `peracikan-ucapan-natural`. Tulis seperti pembicara yang sedang menjelaskan kepada pendengar. Gunakan transisi lisan yang natural. Jangan mengubah naskah menjadi artikel formal atau daftar poin yang dibacakan.
+
+Durasi ditentukan oleh cakupan dan kebutuhan pemahaman, bukan batas Shorts. Perkirakan durasi berdasarkan jumlah kata, tempo bicara, jeda, dan ruang visual. Jangan memperpanjang naskah dengan pengisi atau memadatkan sampai konteks penting hilang.
+
+File `naskah-voice.md` hanya berisi ucapan final. Simpan judul, kerangka, timestamp, arahan suara, dan catatan produksi di luar file tersebut.
+
+### 5. Periksa naskah
+Periksa alur logika, kelengkapan konteks, pengulangan, transisi, istilah, angka, pengucapan TTS, dan klaim faktual. Pastikan penonton yang hanya mendengar audio dapat mengikuti pembahasan.
+
+### 6. Rancang visual menyeluruh
+Gunakan skill `video-panjang-arahan-video` dan `prompt-adegan-ai`. Tetapkan panduan karakter, lokasi, gaya, palet, properti, dan aturan kontinuitas. Pecah naskah menjadi bab, adegan, dan klip yang dapat diproduksi. Variasikan shot, ilustrasi, diagram, demonstrasi, dan visual pendukung agar video panjang tidak monoton.
+
+Setiap kutipan voice di arahan video harus identik dengan naskah final. Prompt menjelaskan aksi, kondisi awal/akhir, gerakan kamera, pencahayaan, dan hubungan antarklip.
+
+### 7. Rancang audio dan sinkronisasi
+Gunakan skill audio yang relevan. Pisahkan voice-over, musik, dan efek suara. Tentukan timing, jeda, tempo, dan titik sinkronisasi. Jangan menganggap generator visual otomatis menghasilkan audio yang tepat.
+
+### 8. Produksi dan editing
+Generate voice dan aset visual sesuai kemampuan alat. Gabungkan berdasarkan urutan naskah dan storyboard. Periksa sinkronisasi, kontinuitas, kualitas suara, ritme, dan kelengkapan isi. Jangan mengklaim media telah dirender jika tidak ada alat yang benar-benar menghasilkan berkas.
+
+### 9. Clipping Shorts setelah master selesai
+Pilih bagian yang memiliki konteks cukup dan dapat dipahami sendiri. Catat titik masuk/keluar secara lokal, potong dari master, lalu sesuaikan rasio, subtitle, framing, dan pembuka bila diperlukan. Jangan mengulang generate seluruh voice atau animasi. Generate ulang hanya segmen yang memang perlu.
+
+## File proyek
+
+Untuk setiap topik, siapkan:
+- `naskah-voice.md`: teks ucapan final saja.
+- `arahan-video.md`: panduan visual yang tersinkron dengan naskah.
+- `riset-sumber.md`: sumber dan verifikasi klaim bila diperlukan.
+- `kerangka.md`: outline pembahasan bila berguna untuk topik kompleks.
+
+Jangan buat folder Shorts atau simpan media di repository.
+
+## Format paket produksi
+
+Sesuaikan keluaran dengan permintaan. Untuk paket lengkap, susun:
+1. Brief dan tujuan.
+2. Hasil riset serta batasan fakta.
+3. Kerangka pembahasan.
+4. Naskah voice panjang.
+5. Panduan kontinuitas karakter dan visual.
+6. Storyboard/daftar adegan.
+7. Prompt gambar dan video per klip.
+8. Rencana voice, musik, dan efek suara.
+9. Timeline editing dan subtitle.
+10. Checklist final dan rencana clipping Shorts.
+
+Jangan memaksakan semua bagian bila pengguna hanya meminta satu tahap.
+
+## Pemeriksaan mutu
+
+- Pembahasan memiliki alur utuh dan tidak melompat tanpa transisi.
+- Setiap bagian menambah pemahaman, bukan mengulang.
+- Klaim faktual dapat ditelusuri dan disampaikan sesuai konteks.
+- Naskah nyaman didengar dan tidak terasa seperti artikel.
+- Semua bagian naskah memiliki cakupan visual yang memadai.
+- Karakter, lokasi, properti, dan gaya visual konsisten.
+- Ritme visual cukup bervariasi untuk durasi panjang.
+- Voice, musik, efek suara, dan visual tersinkron.
+- Tidak ada media hasil generate yang masuk repository.
+- Shorts mengambil materi master kecuali ada alasan untuk membuat ulang segmen.

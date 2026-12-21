@@ -1,63 +1,55 @@
 # video_short
 
-Repository ini mengelola materi produksi video animasi berbasis AI dalam format teks Markdown. Strategi produksi utamanya adalah membuat satu video panjang sebagai sumber/master, kemudian mengambil bagian yang sesuai untuk dijadikan Shorts.
+Repository ini mengelola materi teks untuk produksi animasi AI dengan **video panjang sebagai konten utama**. Shorts dibuat setelahnya dengan mengambil segmen dari video panjang, bukan sebagai proyek produksi terpisah.
 
 ## Struktur topik
 
-Setiap topik memiliki satu direktori di bawah `topik/`. Gunakan nama direktori huruf kecil dengan tanda hubung.
-
-Contoh:
+Setiap topik memiliki folder sendiri di `topik/`, dengan nama huruf kecil dan tanda hubung.
 
 ```text
 topik/
 ├── saham/
 │   ├── naskah-voice.md
 │   ├── arahan-video.md
-│   └── riset-sumber.md  # opsional
+│   └── riset-sumber.md  # bila diperlukan
 └── teknologi-ai/
     ├── naskah-voice.md
     └── arahan-video.md
 ```
 
-Dua file produksi utama:
+- `naskah-voice.md`: hanya teks ucapan final untuk generator suara.
+- `arahan-video.md`: arahan visual per adegan/shot, dikaitkan dengan kutipan voice yang identik.
+- `riset-sumber.md`: catatan verifikasi, data, referensi, dan sumber; digunakan bila diperlukan.
 
-- **`naskah-voice.md`** hanya berisi kalimat yang benar-benar diucapkan dan dapat langsung diberikan ke generator suara.
-- **`arahan-video.md`** berisi panduan visual per adegan dan per kalimat. Kutipan narasi di dalamnya harus identik dengan file voice.
+## Alur produksi
 
-`naskah-voice.md` menjadi sumber kebenaran kata-kata yang diucapkan. Arahan video tidak boleh menambah atau mengubah narasi. Catatan riset dan sumber dapat disimpan di `riset-sumber.md` bila diperlukan, tetapi jangan mencampurkannya ke file voice.
+1. Tentukan cakupan, tujuan, dan audiens.
+2. Riset dan verifikasi seluruh klaim faktual.
+3. Susun kerangka pembahasan video panjang.
+4. Tulis dan periksa naskah voice panjang dengan gaya tutur alami.
+5. Buat arahan visual, storyboard, dan prompt yang menjaga kontinuitas sepanjang video.
+6. Generate voice dan animasi, lalu sinkronkan serta edit menjadi video panjang.
+7. Setelah master selesai, pilih bagian yang kuat dan cukup konteks untuk dijadikan Shorts melalui clipping.
 
-Lihat [panduan struktur direktori topik](topik/README.md) sebelum membuat direktori topik baru.
+Durasi video mengikuti kebutuhan topik dan kedalaman pembahasan. Tidak ada batas satu menit sebagai default. Shorts tidak mengharuskan generate ulang seluruh voice atau animasi; gunakan media master dan buat ulang hanya bagian yang memang membutuhkan perubahan.
 
-## Alur video panjang dan Shorts
+## Penyimpanan
 
-1. Susun dan verifikasi naskah video panjang.
-2. Siapkan arahan visual yang disinkronkan dengan setiap kalimat naskah.
-3. Generate voice dan animasi, lalu gabungkan menjadi video panjang.
-4. Pilih bagian menarik dari video panjang untuk dijadikan Shorts.
-5. Lakukan clipping dan penyesuaian seperti rasio vertikal, subtitle, atau pembuka bila diperlukan.
-
-Shorts pada alur normal menggunakan audio dan animasi dari video panjang. Tidak perlu generate ulang seluruh voice atau animasi. Generate ulang hanya bagian yang memang memerlukan perubahan.
-
-## Aturan penyimpanan
-
-Repository ini hanya menyimpan materi berbasis teks dan dokumentasi produksi.
-
-**Simpan secara lokal, di luar repository:**
+GitHub hanya menyimpan materi teks dan dokumentasi produksi. Simpan secara lokal di luar repository:
 - audio hasil generate;
-- gambar dan animasi hasil generate;
+- gambar, keyframe, dan animasi;
 - video panjang hasil render;
 - video Shorts hasil clipping;
-- file media dan hasil editing lainnya.
+- seluruh media dan hasil editing lainnya.
 
-Jangan membuat folder `shorts/` atau mengunggah hasil clipping ke GitHub. Jangan menyimpan file media besar di repository. Dengan demikian, GitHub hanya menjadi tempat pengelolaan naskah, arahan visual, dan sumber informasi.
+Jangan membuat folder `shorts/` atau mengunggah media besar ke repository.
 
-## Standar penulisan
+## Standar konten
 
-- Bahasa Indonesia, satu pembicara, dan audiens umum sebagai default.
-- Gaya tutur alami, seolah-olah pembicara berbicara langsung kepada pendengar.
-- Durasi di bawah satu menit sebagai default, kecuali ditentukan lain.
-- Semua klaim faktual harus diperiksa dan memiliki sumber yang dapat ditelusuri.
+- Bahasa Indonesia dan satu pembicara sebagai default.
+- Naskah terdengar seperti seseorang berbicara langsung kepada pendengar, bukan membacakan artikel.
+- Pembahasan harus runtut, cukup konteks, dan tidak mengulang demi durasi.
+- Klaim faktual wajib diverifikasi dan dapat ditelusuri ke sumber.
+- Gaya visual dan kontinuitas harus direncanakan untuk keseluruhan video.
 
-## Panduan agen
-
-Baca `AGENTS.md` sebelum bekerja. Skill Kilo Code berada di `.agents/skills/`; gunakan skill penulisan voice, arahan video, dan verifikasi fakta sesuai kebutuhan.
+Baca `AGENTS.md` dan `topik/README.md` sebelum membuat materi. Skill Kilo Code berada di `.agents/skills/`, sedangkan command berada di `.kilo2/commands/`.

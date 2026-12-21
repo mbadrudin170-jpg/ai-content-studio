@@ -1,47 +1,38 @@
-# Perintah: Mencari Informasi di Website
-
-File ini berisi instruksi untuk AI dalam mencari informasi di situs web menggunakan alat browser.
+# Perintah: Riset Informasi untuk Video Panjang
 
 ## Tujuan
 
-Mengumpulkan informasi dari situs web publik untuk mendukung pembuatan naskah video, riset topik, atau verifikasi fakta.
+Melakukan riset mendalam untuk menyusun kerangka dan naskah video panjang yang akurat, berimbang, dan dapat ditelusuri sumbernya. Riset bukan sekadar mencari bahan untuk hook; riset harus mencakup seluruh bagian pembahasan.
 
-## Langkah Pencarian
+## Prosedur
 
-1. **Buka halaman web**  
-   Gunakan `browser_open` untuk membuka URL yang relevan dengan topik yang dicari.
-
-2. **Lihat isi halaman**  
-   Gunakan `browser_snapshot` untuk melihat struktur dan konten halaman yang dibuka.
-
-3. **Klik elemen yang relevan**  
-   Gunakan `browser_click` untuk menavigasi ke halaman lain, membuka artikel, atau menampilkan informasi lebih lanjut.
-
-4. **Ketik pada form pencarian**  
-   Gunakan `browser_type` untuk memasukkan kata kunci ke dalam kotak pencarian situs web.
-
-5. **Ambil konten halaman**  
-   Gunakan `webfetch` untuk mengambil isi halaman dalam format teks, markdown, atau HTML.
-
-## Contoh Alur Kerja
-
-```
-browser_open(url: "https://contoh.com/topik")
-browser_snapshot()
-browser_click(target: "tombol baca selengkapnya")
-webfetch(url: "https://contoh.com/topik/detail", format: "markdown")
-```
+1. Pecah topik menjadi pertanyaan utama dan subpertanyaan yang diperlukan.
+2. Identifikasi klaim, angka, definisi, kronologi, tokoh, dan konteks yang perlu diverifikasi.
+3. Cari sumber primer terlebih dahulu: dokumen resmi, data asli, jurnal, penelitian, arsip, dokumentasi teknis, dan pernyataan asli.
+4. Gunakan sumber sekunder tepercaya untuk konteks, pemeriksaan silang, atau menemukan sumber primer.
+5. Buka sumber asli dan periksa bagian yang benar-benar mendukung klaim. Jangan mengandalkan cuplikan pencarian atau ringkasan AI.
+6. Periksa tanggal publikasi dan tanggal data, cakupan, definisi, metode, satuan, keterbatasan, serta kemungkinan konflik kepentingan.
+7. Untuk klaim penting atau kontroversial, lakukan verifikasi silang dari sumber independen bila tersedia.
+8. Catat sumber, tautan yang telah dibuka, bukti spesifik, konteks, dan tanggal pemeriksaan.
+9. Kelompokkan hasil menjadi fakta terverifikasi, perlu konteks, belum terverifikasi, bertentangan, atau salah.
+10. Susun temuan mengikuti urutan pembahasan yang mungkin digunakan dalam video panjang.
 
 ## Aturan
 
-- Hanya buka situs web publik dengan HTTPS. Jangan buka halaman lokal atau privasi.
-- Jangan melakukan autentikasi, login, atau upload file melalui browser.
-- Jangan melakukan tindakan destruktif (hapus, ubah data, dll.) di situs web.
-- Semua hasil pencarian harus disampaikan dalam Bahasa Indonesia.
-- Sertakan sumber URL dalam setiap hasil pencarian yang diberikan kepada pengguna.
+- Jangan mengarang fakta, angka, kutipan, nama sumber, atau URL.
+- Jangan memilih sumber hanya karena mendukung sudut pandang awal.
+- Jangan menyembunyikan pertentangan bukti atau ketidakpastian.
+- Jangan menyampaikan informasi lama sebagai kondisi terbaru.
+- Bedakan fakta, opini, interpretasi, hipotesis, dan prediksi.
+- Jangan membuat hook, judul, atau kesimpulan yang lebih kuat daripada bukti.
+- Jika sumber utama tidak dapat diakses, nyatakan keterbatasannya.
+- Gunakan Bahasa Indonesia untuk laporan dan sertakan URL sumber yang benar-benar diperiksa.
 
-## Output yang Diharapkan
+## Hasil yang diharapkan
 
-- Ringkasan informasi yang ditemukan dalam Bahasa Indonesia.
-- Sumber URL yang diacu.
-- Catatan jika informasi tidak ditemukan atau halaman tidak dapat diakses.
+- Ringkasan temuan untuk seluruh cakupan topik.
+- Poin penting dan konteks setiap bagian.
+- Daftar klaim beserta status verifikasinya.
+- Sumber primer dan sekunder dengan tautan.
+- Perbedaan atau ketidakpastian yang belum terselesaikan.
+- Rekomendasi urutan materi untuk kerangka video panjang.

@@ -2,95 +2,104 @@
 
 Instruksi global untuk seluruh pekerjaan di repository `video_short`.
 
-## Tujuan repository
+## Tujuan proyek
 
-Repository ini menyimpan materi produksi video berbasis teks Markdown. Setiap topik memiliki satu video panjang sebagai karya utama, dengan dua file produksi utama yang terpisah: naskah khusus voice dan arahan khusus video. Video pendek/Shorts dibuat dengan mengambil klip dari video panjang dan seluruh hasil media disimpan secara lokal, bukan di repository.
+Repository ini mengelola materi teks untuk produksi animasi AI dengan **video panjang sebagai konten utama/master**. Shorts hanya turunan dari video panjang melalui clipping, bukan sasaran produksi utama.
 
 ## Aturan global
 
-1. Sebelum bekerja, baca instruksi root dan setiap `AGENTS.md` yang berlaku pada direktori target.
-2. Gunakan Bahasa Indonesia untuk komunikasi dan materi produksi. Pertahankan nama resmi model, fitur, API, dan parameter teknis bila diperlukan.
-3. Default: satu pembicara, audiens umum, video di bawah satu menit, kecuali pengguna menentukan lain.
-4. Tulis naskah sebagai ucapan alami yang berbicara langsung kepada pendengar, bukan artikel atau laporan yang dibacakan.
-5. Jangan mengarang fakta, angka, kutipan, sumber, atau detail kejadian. Untuk klaim faktual, wajib ikuti `.agents/skills/verifikasi-fakta-dan-sumber/SKILL.md`.
+1. Sebelum bekerja, baca instruksi root, README, MEMORI.md bila tersedia, serta AGENTS.md yang berlaku pada direktori target.
+2. Gunakan Bahasa Indonesia untuk komunikasi dan materi produksi.
+3. Default: satu pembicara, audiens umum, gaya tutur alami. Durasi ditentukan oleh kebutuhan topik dan kedalaman pembahasan; jangan menerapkan batas satu menit atau format vertikal sebagai default.
+4. Susun video panjang dengan alur pembahasan utuh, runtut, mudah diikuti, dan memiliki pembuka, pengembangan, serta penutup yang proporsional.
+5. Jangan mengarang fakta, angka, kutipan, sumber, atau detail kejadian. Semua klaim faktual wajib mengikuti `.agents/skills/verifikasi-fakta-dan-sumber/SKILL.md`.
 6. Sebelum membuat atau mengubah file, baca skill yang relevan.
 7. Jangan melakukan commit tanpa persetujuan eksplisit pengguna. Pesan commit harus singkat dalam Bahasa Indonesia.
 8. Jangan mengubah `.kilo2/kilo2.json` tanpa instruksi eksplisit.
-9. Repository hanya untuk materi berbasis teks. Jangan menyimpan atau merender video, animasi, gambar hasil produksi, audio, hasil clipping Shorts, atau media biner lainnya di repository.
-10. Simpan seluruh hasil generate dan hasil editing secara lokal di luar direktori repository. Ini mencakup audio voice-over, aset gambar/animasi, video panjang hasil render, dan video Shorts hasil clipping.
-11. Jangan membuat folder atau file `shorts/` di repository untuk menampung hasil klip. Shorts diambil dari video panjang master dan dikelola sebagai file media lokal.
-12. Jangan menambahkan media besar ke Git atau GitHub. Jika suatu materi media diperlukan di repository, hentikan dan minta arahan pengguna terlebih dahulu; jangan mengunggahnya secara otomatis.
+9. Repository hanya untuk materi teks dan dokumentasi produksi. Jangan menyimpan atau merender video, animasi, gambar hasil produksi, audio, atau media biner lainnya di repository.
+10. Simpan semua hasil generate dan editing secara lokal di luar repository, termasuk voice-over, aset gambar/animasi, video panjang hasil render, dan Shorts hasil clipping.
+11. Jangan membuat folder `shorts/` di repository. Shorts diambil dari video panjang master dan dikelola sebagai media lokal.
+12. Jangan mengunggah media besar ke Git atau GitHub. Jika media diperlukan di repository, hentikan dan minta arahan pengguna.
 
-## Standar dua file produksi
+## Standar materi setiap video panjang
 
-Setiap topik video panjang harus memiliki dua file utama di direktori topiknya:
+Setiap topik memiliki dua file produksi utama:
 
-- `naskah-voice.md`: hanya berisi teks yang benar-benar diucapkan. Tidak boleh berisi judul, metadata, timestamp, label pembicara, arahan emosi, ekspresi, visual, kamera, musik, efek suara, prompt, atau catatan produksi. Paragraf dan tanda baca boleh dipakai untuk membantu jeda, tetapi seluruh isi harus dapat langsung diberikan ke generator voice tanpa dibersihkan.
-- `arahan-video.md`: berisi panduan visual per adegan dan per kalimat. Setiap kutipan narasi harus sama persis dengan teks di `naskah-voice.md`. Kutipan hanya menjadi penanda sinkronisasi, bukan teks tambahan untuk voice. Jangan menulis ulang, meringkas, atau mengubah narasi di file ini.
+- `naskah-voice.md`: hanya berisi kata-kata yang benar-benar diucapkan. Tidak boleh berisi judul, metadata, timestamp, label pembicara, arahan emosi, visual, kamera, musik, efek suara, prompt, atau catatan produksi.
+- `arahan-video.md`: berisi arahan visual, storyboard, shot, gerakan, kamera, kontinuitas, dan prompt. Kutipan narasi harus sama persis dengan naskah voice dan hanya menjadi penanda sinkronisasi.
 
-Video panjang menjadi sumber utama. Shorts bukan produksi terpisah yang mengharuskan generate ulang voice dan animasi; proses normalnya adalah memilih bagian video panjang, melakukan clipping, lalu menyesuaikan format atau subtitle bila diperlukan. Generate ulang hanya bagian tertentu jika ada kebutuhan kreatif atau teknis yang memang tidak dapat dipenuhi oleh hasil master.
+File pendukung:
+- `riset-sumber.md`: catatan klaim, bukti, sumber, konteks, dan tanggal pemeriksaan; wajib bila video memuat informasi faktual yang memerlukan riset.
+- Dokumen kerangka/outline boleh dibuat terpisah saat diperlukan untuk merancang pembahasan panjang, tetapi jangan mencampurkannya ke file voice final.
 
-### Isi arahan video
+## Alur produksi utama
 
-Untuk setiap kalimat atau unit ucapan yang perlu divisualkan, jelaskan secara spesifik:
-- nomor adegan, urutan, dan perkiraan durasi/timing;
-- kutipan kalimat yang persis sama dengan file voice;
-- subjek/karakter dan aksi yang terlihat;
-- ekspresi wajah, bahasa tubuh, dan perubahan emosi;
-- suasana adegan, latar, waktu, cuaca, properti, dan pencahayaan;
-- komposisi, ukuran shot, sudut, serta gerakan kamera;
-- gerakan animasi dari kondisi awal ke kondisi akhir;
-- transisi dan hubungan dengan adegan berikutnya;
-- prompt siap pakai untuk generator gambar/video bila diperlukan;
-- batasan/negative prompt bila generator mendukungnya.
+1. Tentukan tujuan, audiens, sudut pandang, dan cakupan topik.
+2. Riset dan verifikasi klaim sebelum menyusun kesimpulan.
+3. Buat kerangka pembahasan yang runtut; identifikasi bagian, urutan ide, transisi, dan kesimpulan.
+4. Tulis naskah panjang sebagai ucapan alami, bukan artikel yang dibacakan. Kedalaman dan durasi mengikuti kebutuhan materi.
+5. Periksa alur, pengulangan, keterpahaman, akurasi, dan kelengkapan konteks.
+6. Finalkan `naskah-voice.md` sebagai satu-satunya sumber kata-kata yang diucapkan.
+7. Buat `arahan-video.md` berdasarkan naskah final, dengan kontinuitas visual dari awal sampai akhir.
+8. Rancang/generate voice dan animasi, lalu sinkronkan dan edit menjadi video panjang. Hasil media disimpan lokal.
+9. Setelah video panjang selesai, pilih segmen yang dapat berdiri sendiri untuk Shorts. Clipping menggunakan media master; generate ulang hanya jika ada kebutuhan kreatif/teknis khusus.
 
-Satu adegan sebaiknya memiliki satu aksi visual utama. Arahan visual harus membantu menjelaskan atau memperkuat ucapan, bukan menggambarkan hal yang tidak berkaitan. Tetapkan panduan konsistensi karakter, gaya, dan lokasi agar tidak berubah tanpa alasan cerita.
+## Standar naskah video panjang
 
-## Aturan sinkronisasi dan revisi
+- Buka dengan konteks atau pertanyaan yang relevan, bukan sensasi yang menyesatkan.
+- Bangun pembahasan secara bertahap: setiap bagian harus menambah pemahaman dan terhubung dengan bagian sebelumnya.
+- Jelaskan istilah, asumsi, sebab-akibat, contoh, dan batasan yang diperlukan agar penonton tidak kehilangan konteks.
+- Hindari pengulangan dan pengisi durasi. Jangan memadatkan sampai konteks penting hilang.
+- Gunakan transisi lisan yang natural antarbab dan antaride.
+- Akhiri dengan rangkuman atau kesimpulan yang sebanding dengan bukti; CTA hanya bila sesuai.
+- Durasi tidak ditentukan secara otomatis. Tentukan berdasarkan cakupan, kompleksitas, tempo bicara, dan kebutuhan visual.
 
-1. `naskah-voice.md` adalah sumber kebenaran untuk semua kata yang diucapkan.
-2. `arahan-video.md` wajib merujuk ke kalimat yang ada di file voice dan mempertahankan teksnya secara persis.
-3. Jangan menambahkan dialog, narasi, teks voice, atau kalimat baru hanya di file arahan video.
-4. Jika naskah voice berubah, cari semua kutipan terkait di arahan video dan sinkronkan tanpa mengubah maksud visual yang masih sesuai.
-5. Jika arahan visual berubah, jangan mengubah file voice.
-6. Jika satu kalimat dipecah menjadi beberapa shot, ulangi kutipan yang sama sebagai acuan atau rujuk rentang kalimat yang jelas; jangan membuat versi narasi alternatif.
-7. Sebelum menyerahkan hasil, bandingkan seluruh kutipan di arahan video dengan file voice dan pastikan tidak ada kalimat yang hilang, berubah, atau muncul hanya di salah satu sisi.
-8. Jangan memasukkan catatan sumber atau proses verifikasi ke file voice. Simpan sebagai dokumen pendukung terpisah jika diperlukan.
+## Standar arahan video
+
+Untuk setiap bagian/adegan yang relevan, jelaskan:
+- nomor, urutan, fungsi adegan, dan estimasi durasi;
+- kutipan narasi persis dari naskah voice;
+- subjek, aksi, ekspresi, bahasa tubuh, dan perubahan emosi;
+- lokasi, latar, properti, suasana, waktu, dan pencahayaan;
+- komposisi, ukuran shot, sudut, gerakan kamera;
+- kondisi awal, urutan gerak, dan kondisi akhir animasi;
+- transisi dan kesinambungan dengan adegan sebelumnya/berikutnya;
+- prompt generator dan batasan/negative prompt bila didukung.
+
+Rencanakan ritme visual untuk durasi panjang: variasikan shot, ilustrasi, diagram, demonstrasi, dan jeda visual tanpa mengorbankan konsistensi. Satu aksi utama per klip tetap dianjurkan, tetapi rangkaian shot harus membentuk alur yang koheren.
+
+## Sinkronisasi dan revisi
+
+1. `naskah-voice.md` adalah sumber kebenaran semua kata yang diucapkan.
+2. Kutipan di `arahan-video.md` harus identik dengan naskah voice.
+3. Jangan menambahkan dialog atau narasi hanya di arahan video.
+4. Jika naskah berubah, sinkronkan kutipan, timing, dan visual terdampak.
+5. Jika visual berubah, jangan mengubah voice tanpa alasan.
+6. Periksa cakupan seluruh naskah: tidak ada bagian yang terlewat atau visual yang bertentangan.
+7. Catatan riset dan sumber tidak boleh masuk ke file voice.
 
 ## Struktur dan penamaan topik
 
-- Simpan setiap topik video dalam satu direktori di bawah `topik/`.
-- Gunakan nama direktori huruf kecil dan tanda hubung, misalnya `teknologi-ai/` atau `pasar-modal/`. Hindari spasi, huruf kapital, dan nama berdasarkan tanggal produksi.
-- Untuk setiap video panjang utama, letakkan `naskah-voice.md` dan `arahan-video.md` langsung di direktori topiknya.
-- Simpan `riset-sumber.md` sebagai dokumen pendukung opsional bila topik memerlukan riset atau verifikasi fakta. Dokumen teks pendukung lain hanya dibuat bila benar-benar diperlukan.
-- Jangan membuat salinan naskah atau arahan untuk setiap Shorts. Jangan membuat folder `shorts/` di repository; hasil klip dan catatan editing Shorts disimpan secara lokal.
-- Jika satu topik nantinya memiliki beberapa video panjang yang berbeda, diskusikan struktur episode terlebih dahulu sebelum menambahkan tingkat direktori baru.
-- Baca `topik/README.md` untuk panduan struktur dan penamaan yang lebih lengkap.
+- Satu direktori per topik di bawah `topik/`, gunakan huruf kecil dan tanda hubung.
+- Letakkan `naskah-voice.md` dan `arahan-video.md` langsung di folder topik.
+- Simpan `riset-sumber.md` dan dokumen kerangka bila diperlukan.
+- Jangan membuat folder `shorts/` di repository.
+- Jika satu topik memiliki beberapa video panjang, diskusikan struktur episode sebelum menambah tingkat direktori.
+- Ikuti `topik/README.md`.
 
-Contoh:
+## Skill dan command
 
-```text
-topik/
-├── saham/
-│   ├── naskah-voice.md
-│   ├── arahan-video.md
-│   └── riset-sumber.md  # opsional
-└── teknologi-ai/
-    ├── naskah-voice.md
-    └── arahan-video.md
-```
-
-Jangan membuat file gabungan yang mencampur teks voice dengan instruksi visual sebagai pengganti dua file utama.
-
-## Penggunaan skill
-
-- Penulisan/revisi voice: `.agents/skills/video-short-naskah/SKILL.md` dan `.agents/skills/peracikan-ucapan-natural/SKILL.md`.
-- Arahan adegan, storyboard, prompt, ekspresi, animasi, dan kamera: `.agents/skills/video-short-arahan-video/SKILL.md`.
-- Klaim faktual: `.agents/skills/verifikasi-fakta-dan-sumber/SKILL.md`.
-- Produksi menyeluruh: gunakan skill produksi video yang relevan dan tetap hasilkan dua file utama secara terpisah.
+- Produksi menyeluruh: `.agents/skills/video-panjang-produksi/SKILL.md`.
+- Penulisan voice: `.agents/skills/video-panjang-naskah/SKILL.md`.
+- Arahan visual: `.agents/skills/video-panjang-arahan-video/SKILL.md`.
+- Peracikan ucapan: `.agents/skills/peracikan-ucapan-natural/SKILL.md`.
+- Verifikasi fakta: `.agents/skills/verifikasi-fakta-dan-sumber/SKILL.md`.
+- Pencarian sumber: `.kilo2/commands/mencari_info_web.md`.
+- Alur produksi: `.kilo2/commands/produksi_video_panjang.md`.
+- Penambahan pengetahuan skill: `.kilo2/commands/tambah_pengetahuan.md`.
 
 ## Izin dan batasan
 
-- Periksa status dan diff sebelum commit; commit hanya file yang relevan.
-- Jangan amend commit lama, force push, mengubah workflow CI, atau memicu build/deploy kecuali diminta secara eksplisit.
+- Periksa status dan diff sebelum commit; commit hanya file relevan.
+- Jangan amend commit lama, force push, mengubah workflow CI, atau memicu build/deploy kecuali diminta.
 - Jangan mengubah file rahasia seperti `.env`.
