@@ -62,7 +62,7 @@ Setiap kutipan di bawah disalin persis dari `naskah-voice.md`. Kutipan hanya pen
 
 ### Kalimat 7
 
-**Kutipan voice:** "Contoh: kalau sebuah perusahaan mempunyai kekayaan sebesar 100 ribu, dan lembar sahamnya ada 10 yang beredar, maka tiap lembar saham mempunyai nilai sebesar 10 ribu."
+**Kutipan voice:** "Contoh: kalau sebuah perusahaan mempunyai kekayaan sebesar 100 ribu (belum termasuk utang perusahaan), dan lembar sahamnya ada 10 yang beredar, maka tiap lembar saham mempunyai nilai sebesar 10 ribu."
 
 **Arahan visual:** Grafik sederhana menunjukkan kotak besar bertulis 100 ribu dibagi menjadi 10 bagian sama besar, masing-masing bertulis 10 ribu. Ekspresi karakter menjelaskan; diagram abstrak, bukan data perusahaan nyata.
 

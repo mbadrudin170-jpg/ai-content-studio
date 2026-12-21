@@ -134,7 +134,7 @@ Tanggal pemeriksaan: 21 Desember 2026
 
 **Bukti:** Tidak tersedia (contoh ilustratif, bukan data perusahaan nyata)
 
-**Konteks dan keterbatasan:** Angka 100 ribu, 10 lembar, dan 10 ribu per lembar adalah contoh hipotetis untuk membantu pemahaman konsep pembagian nilai saham. Ini bukan data perusahaan nyata dan tidak perlu diverifikasi ke sumber primer. Jangan tampilkan angka ini sebagai data pasar nyata dalam visual.
+**Konteks dan keterbatasan:** Angka 100 ribu, 10 lembar, dan 10 ribu per lembar adalah contoh hipotetis untuk membantu pemahaman konsep pembagian nilai saham. Kekayaan 100 ribu belum termasuk utang perusahaan, sehingga nilai per lembar adalah ilustrasi kasar sebelum dikurangi kewajiban. Ini bukan data perusahaan nyata dan tidak perlu diverifikasi ke sumber primer. Jangan tampilkan angka ini sebagai data pasar nyata dalam visual.
 
 **Tindakan:** Pastikan arahan visual menandai diagram sebagai ilustrasi abstrak, bukan data perusahaan nyata.
 
