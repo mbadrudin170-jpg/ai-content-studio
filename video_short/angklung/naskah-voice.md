@@ -1,0 +1,1 @@
+Tahukah kalau ada alat musik Indonesia yang hanya perlu digoyangkan untuk berbunyi? Itu adalah angklung, alat musik tradisional dari Jawa Barat yang terbuat dari bambu. Setiap angklung menghasilkan satu nada. Tahun 2010, UNESCO menetapkan angklung sebagai Warisan Budaya Takbenda Manusia. Alat musik sederhana ini adalah bagian dari warisan budaya Indonesia.
