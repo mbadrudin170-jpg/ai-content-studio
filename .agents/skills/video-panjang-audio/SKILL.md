@@ -61,7 +61,7 @@ Teks ucapan pada setiap segmen harus cocok dengan bagian terkait di `naskah-voic
 
 ## Aturan penempatan tag
 
-Daftar tag resmi proyek berada di `tag.md`. Gunakan hanya tag yang tercantum di sana. Jangan membuat tag baru, menerjemahkan tag, atau mengubah ejaan/kurung tag.
+Daftar tag resmi proyek berada di `tag_voice.md` pada root repository. **Sebelum menyusun, memeriksa, atau mengubah `arahan-audio.md`, wajib baca seluruh isi `tag_voice.md` terlebih dahulu pada sesi kerja saat ini.** Jangan mengandalkan ingatan, ringkasan, atau daftar tag dari percakapan sebelumnya. Gunakan hanya tag yang tercantum di file tersebut. Jangan membuat tag baru, menerjemahkan tag, atau mengubah ejaan/kurung tag.
 
 - Tempel tag tepat sebelum kata atau bagian ucapan yang dipengaruhinya, misalnya: `[angry] Jangan lakukan itu!`
 - Jangan menaruh tag sebagai metadata terpisah di atas dialog.
@@ -74,7 +74,7 @@ Daftar tag resmi proyek berada di `tag.md`. Gunakan hanya tag yang tercantum di 
 
 ## Kelompok tag yang tersedia
 
-Daftar lengkap dan ejaan tag harus selalu dirujuk dari `tag.md`. Kelompoknya:
+Daftar lengkap dan ejaan tag harus selalu dirujuk dari `tag_voice.md` di root repository. Baca file tersebut secara lengkap sebelum menyusun arahan audio. Kelompoknya:
 - Emotion
 - Vocalizations
 - Delivery
@@ -95,14 +95,15 @@ Jangan menambahkan vokalisasi atau efek suara yang tidak sesuai adegan. Jangan m
 
 ## Prosedur penyusunan
 
-1. Baca naskah voice final secara lengkap.
-2. Identifikasi seluruh pembicara dan pecah dialog berdasarkan pergantian pembicara serta kebutuhan pemrosesan TTS.
-3. Buat satu segmen per kalimat sebagai default jika aplikasi meminta pemilihan model suara per kalimat. Gabungkan kalimat hanya jika aplikasi dan alur kerja mendukungnya tanpa menghilangkan kontrol suara.
-4. Cantumkan pembicara dan instruksi pemilihan suara manual pada setiap segmen.
-5. Tentukan apakah bagian tersebut membutuhkan tag. Jika ya, tempelkan tag langsung sebelum bagian ucapan.
-6. Salin kata-kata dari naskah tanpa mengubah, menambah, atau menghilangkan isi.
-7. Periksa kembali urutan, kelengkapan, ejaan tag, dan konsistensi pembicara.
-8. Setelah audio digenerate, susun sesuai urutan segmen, atur jeda, lalu sinkronkan dengan visual.
+1. Baca seluruh `tag_voice.md` di root repository dan pastikan daftar tag yang tersedia.
+2. Baca naskah voice final secara lengkap.
+3. Identifikasi seluruh pembicara dan pecah dialog berdasarkan pergantian pembicara serta kebutuhan pemrosesan TTS.
+4. Buat satu segmen per kalimat sebagai default jika aplikasi meminta pemilihan model suara per kalimat. Gabungkan kalimat hanya jika aplikasi dan alur kerja mendukungnya tanpa menghilangkan kontrol suara.
+5. Cantumkan pembicara dan instruksi pemilihan suara manual pada setiap segmen.
+6. Tentukan apakah bagian tersebut membutuhkan tag. Jika ya, tempelkan tag langsung sebelum bagian ucapan.
+7. Salin kata-kata dari naskah tanpa mengubah, menambah, atau menghilangkan isi.
+8. Periksa kembali urutan, kelengkapan, ejaan tag, dan konsistensi pembicara.
+9. Setelah audio digenerate, susun sesuai urutan segmen, atur jeda, lalu sinkronkan dengan visual.
 
 ## Pemeriksaan mutu
 
