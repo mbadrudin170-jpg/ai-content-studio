@@ -40,7 +40,7 @@ Setiap bagian harus memiliki tujuan dan kontribusi yang jelas. Hindari pengulang
 Gunakan masukan pengguna sebagai bahan untuk memahami gagasan, bukan teks yang harus disalin. Kembangkan dan susun gagasan menjadi narasi utuh; pertahankan maksudnya, perbaiki urutan dan penjelasan, serta tambahkan konteks atau contoh hanya jika relevan dan terverifikasi. Hormati permintaan eksplisit untuk mempertahankan kata-kata tertentu. Gunakan
 Gunakan skill `video-panjang-naskah` dan `peracikan-ucapan-natural`. Riset dan verifikasi klaim, susun kerangka, tulis, revisi, lalu periksa alur, konteks, pengulangan, transisi, istilah, angka, pengucapan TTS, dan kenyamanan saat didengar. Finalkan `naskah-voice.md` sebelum membuat arahan visual. Jangan bolak-balik memperbarui dua file selama naskah masih dalam proses revisi.
 
-File `naskah-voice.md` hanya berisi ucapan final. Simpan judul, kerangka, timestamp, arahan suara, dan catatan produksi di luar file tersebut.
+File `naskah-voice.md` hanya berisi ucapan final. Simpan judul, kerangka, timestamp, arahan suara, dan catatan produksi di luar file tersebut. Jika ada dialog multi-karakter atau kontrol audio khusus, buat `arahan-audio.md` menggunakan skill `video-panjang-audio`. Jangan masukkan label pembicara, instruksi pemilihan suara, atau tag audio ke `naskah-voice.md`.
 
 ### 5. Tahap 2 — Pembuatan arahan video
 Gunakan skill `video-panjang-arahan-video` dan `prompt-adegan-ai` setelah naskah final tersedia. Tetapkan panduan karakter, lokasi, gaya, palet, properti, dan aturan kontinuitas. Pecah naskah menjadi bagian, adegan, dan klip yang dapat diproduksi. Variasikan shot, ilustrasi, diagram, demonstrasi, dan visual pendukung agar video panjang tidak monoton. Kutipan voice harus disalin persis dari naskah final.
@@ -78,7 +78,7 @@ Sesuaikan keluaran dengan permintaan. Untuk paket lengkap, susun:
 5. Panduan kontinuitas karakter dan visual.
 6. Storyboard/daftar adegan.
 7. Prompt gambar dan video per klip.
-8. Rencana voice, musik, dan efek suara.
+8. Rencana voice, musik, dan efek suara; sertakan `arahan-audio.md` bila diperlukan.
 9. Timeline editing dan subtitle.
 10. Checklist final dan rencana clipping Shorts.
 
