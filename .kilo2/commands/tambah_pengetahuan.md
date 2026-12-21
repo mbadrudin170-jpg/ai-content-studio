@@ -8,25 +8,33 @@ Memperluas kemampuan suatu skill dengan menambahkan informasi, prosedur, atau at
 
 ## Langkah Penambahan Pengetahuan
 
-1. **Identifikasi skill target**  
+1. **Cari skill yang relevan**  
+   Telusuri direktori skill untuk mencari skill yang terkait dengan pengetahuan baru yang akan ditambahkan. Jika ditemukan lebih dari satu skill yang relevan, pilih yang paling sesuai topiknya.
+
+2. **Identifikasi skill target**  
    Tentukan nama skill yang akan ditambahkan pengetahuan, pastikan skill tersebut sudah tersedia dan terdaftar.
 
-2. **Baca dokumen skill yang ada**  
+3. **Jika tidak ada skill yang relevan**  
+   Jika pencarian tidak menemukan skill yang cocok, tanyakan kepada pengguna apakah perlu membuat skill baru. Tunggu konfirmasi dari pengguna sebelum melanjutkan.
+
+4. **Baca dokumen skill yang ada**  
    Buka dan baca file instruksi skill yang relevan untuk memahami struktur, konvensi, dan aturan yang sudah berlaku.
 
-3. **Kumpulkan pengetahuan baru**  
+5. **Kumpulkan pengetahuan baru**  
    Kumpulkan informasi yang ingin ditambahkan, pastikan informasi akurat, relevan, dan ditulis dalam Bahasa Indonesia yang baik dan benar.
 
-4. **Tambahkan pengetahuan ke file skill**  
+6. **Tambahkan pengetahuan ke file skill**  
    Tambahkan informasi baru ke bagian yang sesuai dalam file skill (misalnya bagian instruksi, prosedur, aturan, atau contoh alur kerja), tanpa menghapus atau merusak isi yang sudah ada.
 
-5. **Verifikasi konsistensi**  
+7. **Verifikasi konsistensi**  
    Pastikan pengetahuan baru tidak bentrok dengan aturan yang sudah ada dan mengikuti gaya penulisan serta format yang sama dengan isi skill lainnya.
 
 ## Contoh Alur Kerja
 
 ```
-baca file instruksi skill target
+cari skill yang relevan dengan topik pengetahuan baru
+jika skill relevan ditemukan, baca instruksi skill tersebut
+jika tidak ada skill relevan, tanyakan ke pengguna apakah perlu membuat skill baru
 kumpulkan informasi baru yang relevan
 tambahkan informasi baru ke bagian yang sesuai dalam file skill
 verifikasi tidak ada bentrok dengan aturan yang ada
