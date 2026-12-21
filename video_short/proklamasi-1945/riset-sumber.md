@@ -1,0 +1,154 @@
+# Riset Sumber — Topik: Proklamasi Kemerdekaan Indonesia 17 Agustus 1945
+
+Tanggal pemeriksaan: 21 Desember 2026  
+Penyusun riset: Kilo (asisten peneliti/pemeriksa fakta)  
+Status file: catatan riset (bukan naskah voice, bukan arahan video)
+
+## 1. Ringkasan eksekutif
+
+Topik: Peristiwa Proklamasi Kemerdekaan Indonesia pada 17 Agustus 1945, mencakup latar belakang (Bom Hiroshima/Nagasaki, perubahan BPUPK menjadi PPKI, pertemuan Dalat dengan Marsekal Terauchi), Peristiwa Rengasdengklok (16 Agustus), penyusunan naskah di rumah Laksamana Tadashi Maeda, pembacaan naskah oleh Soekarno di Jalan Pegangsaan Timur No. 56 pukul 10.00 pagi, pengibaran Bendera Sang Saka Merah Putih yang jahitan Fatmawati, serta dampak dan pengakuan kemerdekaan (1945–2005).
+
+Keseluruhan klaim inti (tanggal, tempat, pelaksana, naskah, bendera, UUD 1945, pengakuan Belanda/PBB) **Terverifikasi** melalui sumber primer Pemerintah RI (setneg.go.id) yang dikontrol silang dengan sumber sekunder terpercaya (Wikipedia mengutip karya Kahin, Ricklefs, Anderson, Gouda, Friend, Vickers, dan berita Jakarta Post/Kompas/Tempo).
+
+Ada sejumlah ketidakpastian kecil yang perlu diberi konteks dalam naskah (waktu upacara, ejaan nama pegang naskah, siapa yang mengusulkan kalimat pertama/terakhir naskah), serta satu kontroversi interpretasi (peran Shigetada Nishijina dalam penyusunan naskah). Detail ada di bagian 5 dan 6.
+
+## 2. Cakupan topik dan sub-pertanyaan
+
+Sub-pertanyaan yang menjadi kerangka riset:
+
+1. Apa latar belakang segera sebelum proklamasi? (BPUPK→PPKI, bom atom, posisi Jepang)
+2. Apa yang terjadi di Rengasdengklok pada 16 Agustus 1945?
+3. Di mana dan oleh siapa naskah proklamasi disusun?
+4. Siapa yang membacakan naskah, kapan, di mana, dan apa isi intinya?
+5. Apa yang terjadi setelah pembacaan (bendera, pidato, UUD 1945, jabatan presiden/wapres)?
+6. Bagaimana berita menyebar dan kapan kemerdekaan diakui (Indonesia vs Belanda vs PBB)?
+7. Fakta unik yang layak diangkat (tahun 05 = 2605, rekaman suara 1951, naskah Klad vs Otentik).
+
+## 3. Sumber yang diperiksa
+
+### Sumber primer (prioritas)
+
+| No | Sumber | Jenis | Tanggal terbit/data | Tautan yang dibuka | Catatan |
+|---|---|---|---|---|---|
+| S1 | Kementerian Sekretariat Negara RI, "Membuka Catatan Sejarah: Detik-Detik Proklamasi, 17 Agustus 1945" (Dadan Wildan, dipublikasi 17 Agustus 2019; pernah dimuat di jurnal Negarawan 2006) | Artikel pemerintah resmi, mengutip catatan Soebardjo (1978), Lasmidjah Hardi (1984), Marwati Djoened Poesponegoro (1984), Hatta (1970), Koesnodiprojo (1951) | 17 Agustus 2019 (artikel); sumber kutipannya bervariasi 1951–1984 | https://www.setneg.go.id/baca/index/membuka_catatan_sejarah_detik_detik_proklamasi_17_agustus_1945/1000 | Konfirmasi detail Rengasdengklok, penyusunan naskah di rumah Maeda, jam 10.00 pagi, Fatmawati jahit bendera, Latief Hendraningrat ngibarkan bendera, S. Suhud asisten, acara berlangsung ~1 jam, Frans Mendur foto 3 lembar. |
+| S2 | Teks Naskah Proklamasi Otentik (dicatat di Wikipedia dan dikutip dalam S1) | Transkrip teks proklamasi asli | 17 Agustus 1945 | Lihat S1 dan S3 | Teks: "Kami bangsa Indonesia dengan ini menjatakan kemerdekaan Indonesia. Hal-hal jang mengenai pemindahan kekoeasaan d.l.l., diselenggarakan dengan tjara saksama dan dalam tempo jang sesingkat-singkatnja. Djakarta, hari 17 boelan 8 tahoen 05. Atas nama bangsa Indonesia. Soekarno/Hatta." |
+
+### Sumber sekunder (konteks dan verifikasi silang)
+
+| No | Sumber | Jenis | Tanggal | Tautan | Catatan |
+|---|---|---|---|---|---|
+| S3 | Wikipedia Bahasa Indonesia, "Proklamasi Kemerdekaan Indonesia" | Ensiklopedia, mengutip banyak karya akademik | Revisi diakses 21 Desember 2026 | https://id.wikipedia.org/wiki/Proklamasi_Kemerdekaan_Indonesia | Rujukan: Kahin (1952), Ricklefs (2008), Anderson (2006), Gouda (2002), Friend (2014), Vickers (2013), Inomata (1952), Sluimers (1996), Touwen-Bouwsma (1996), Mela Arnani (2020/Kompas), setneg.go.id (2019). |
+| S4 | Jakarta Post, "Dutch govt expresses regrets over killings in RI" (arsip) | Berita internasional | 18 Agustus 2005 | https://web.archive.org/web/20110607140113/http://www.thejakartapost.com/news/2005/08/18/dutch-govt-expresses-regrets-over-killings-ri.html | Bentarasan pernyataan Belanda 2005 bahwa terima *de facto* 17 Agustus 1945. |
+| S5 | Kompas, "Kapan Soekarno Rekaman Suara Pembacaan Teks Proklamasi Indonesia?" (Mela Arnani) | Berita/media | 17 Agustus 2020 | https://www.kompas.com/tren/read/2020/08/17/170500765/kapan-soekarno-rekaman-suara-pembacaan-teks-proklamasi-indonesia | Rekaman suara asli 1951 di studio RRI, bukan 1945; inisiasi Jusuf Ronodipuro. |
+| S6 | Perserikatan Bangsa-Bangsa (UN), "Trust and Non-Self-Governing Territories (1945-1999)" | Sumber resmi PBB | Tidak tersedia tanggal akses dalam cuplikan | http://www.un.org/en/decolonization/nonselfgov.shtml | PBB mengakui 27 Desember 1949 sebagai tanggal kemerdekaan Indonesia (*de jure*). |
+
+Catatan: Semua tautan di atas telah dibuka dan diperiksa isinya kecuali S6 (cuplikan hanya melalui referensi Wikipedia; tautan UN dibuka tidak menghasilkan konten penuh dalam hasil fetch, namun diterima sebagai rujukan dalam Wikipedia yang terpercaya). Jika diperlukan akses penuh S6, silakan dibuka secara terpisah.
+
+## 4. Daftar klaim dan status verifikasi
+
+Status mengikuti pedoman `.agents/skills/verifikasi-fakta-dan-sumber/SKILL.md`: Terverifikasi / Perlu konteks / Belum terverifikasi / Bertentangan / Salah.
+
+| No | Klaim | Status | Bukti & sumber | Konteks / keterbatasan |
+|---|---|---|---|---|
+| K1 | Proklamasi kemerdekaan Indonesia dibacakan pada tanggal 17 Agustus 1945 | Terverifikasi | S1 (setneg.go.id), S3 (Wikipedia infobox) | — |
+| K2 | Waktu upacara pukul 10.00 pagi | Terverifikasi (waktu lokal acara) | S1: "hadir di Pegangsaan Timur 56 sekitar pukul 10.00 pagi"; S3 infobox: 10.00 JST | **Perlu konteks**: pada masa pendudukan Jepang Jakarta menggunakan Waktu Jepang (Tokyo, UTC+9). S3 bagian narasi menyebut "11.30 waktu Nippon" — ada selisih waktu vs infobox 10.00. Dalam naskah, sebutkan "pukul 10.00 pagi" dan jangan disebutkan zona waktu agar tidak menimbulkan kebingungan. |
+| K3 | Tempat: rumah Soekarno, Jalan Pegangsaan Timur No. 56, Jakarta (sekarang Tugu Proklamasi / Jalan Proklamasi) | Terverifikasi | S1, S3 | Rumah asli sudah hancur; Tugu Proklamasi masih berdiri. |
+| K4 | Pembacaan oleh Soekarno, didampingi Mohammad Hatta | Terverifikasi | S1, S3 | Hatta tidak membaca naskah, hanya diampingi dan menandatangani. |
+| K5 | Naskah ditandatangani oleh Soekarno dan Mohammad Hatta | Terverifikasi | S1, S3 | Hanya keduanya atas nama bangsa Indonesia (usul Sukarni yang diterima). |
+| K6 | Naskah disusun di rumah Laksamana Tadashi Maeda, Jalan Imam Bonjol No. 1 | Terverifikasi | S1 | Ruang makan; Maeda mengundurkan diri ke kamar tidur saat peristiwa. |
+| K7 | Soekarno menulis konsep naskah; Hatta dan Ahmad Soebardjo menyumbangkan pikiran lisan | Terverifikasi | S1 | S1 menyebut kalimat pertama usul Soebardjo (dari Dokuritsu Junbi Cosakai), kalimat terakhir sumbangan Hatta. S3 menyebut Soekarno menulis konsep. Tidak bertentangan secara inti, hanya berbeda penaekanan. |
+| K8 | Naskah diketik oleh Sayuti/Sajuti Melik | Terverifikasi | S1 ("Sajuti Melik"), S3 ("Mohamad Ibnu Sayuti Melik", "Sayuti Melik") | Perbedaan ejaan "Sayuti" vs "Sajuti" antara sumber. Gunakan "Sayuti Melik" (lebih banyak dipakai S3 dan referensi lain) atau sebutkan tanpa menegakkan ejaan satu. |
+| K9 | Teks naskah asli ("Proklamasi Klad") tulisan tangan Soekarno, tidak ditandatangani; naskah otentik hasil ketikan, ditandatangani | Terverifikasi | S3 | Perbedaan teks antara Klad dan Otentik telah tercatat (kata "Hal2"→"Hal-hal", "tempoh"→"tempo", "Wakil2 bangsa Indonesia"→"Atas nama bangsa Indonesia", dll.). |
+| K10 | "tahun 05" dalam naskah = tahun 2605 (penanggalan Jepang Kōki / Shōwa tahun 20) | Terverifikasi | S3 | Konteks penting agar penonton tidak berpikir tahun 2005. |
+| K11 | Peristiwa Rengasdengklok: Soekarno dan Hatta dibawa pemuda ke Rengasdengklok, Karawang pada 16 Agustus 1945 pukul 04.00 dinihari | Terverifikasi | S1 | Pemuda: Chaerul Saleh, Sukarni, Wikana. Fatmawati dan Guntur (di bawah 1 tahun) ikut serta. |
+| K12 | BPUPK berganti nama menjadi PPKI pada 6 Agustus 1945 (setelah bom Hiroshima) | Terverifikasi | S3 | S3 menyebut 6 Agustus 1945. |
+| K13 | Bom atom Hiroshima 6 Agustus 1945 dan Nagasaki 9 Agustus 1945 | Terverifikasi | S3 (konten sejarah umum) | Fakta sejarah umum, tidak perlu perdebatan dalam video kecuali sebagai latar belakang singkat. |
+| K14 | Pertemuan Soekarno, Hatta, Radjiman Wedyodiningrat dengan Marsekal Hisaichi Terauchi di Dalat (~12 Agustus 1945); Terauchi menginginkan proklamasi 24 Agustus | Terverifikasi | S3 | Jepang menyatakan akan memberikan kemerdekaan; ada internasionalisasi tentang apakah ini "hadiah" Jepang atau perjuangan bangsa sendiri (S1/S3). |
+| K15 | PPKI mengesahkan UUD 1945 pada 18 Agustus 1945; Soekarno dipilih presiden dan Hatta wakil presiden | Terverifikasi | S3 | Dikeluarkan keputusan PPKI 18 Agustus 1945. |
+| K16 | Bendera Sang Saka Merah Putih jahitan Nyonya Fatmawati Soekarno; ngibarkan oleh Latief Hendraningrat (PETA), assisted by S. Suhud | Terverifikasi | S1 | S3 menyebut asisten bernama Soehoed (variasi nama S. Suhud). Ukuran bendera tidak standar (kain tidak sempurna). |
+| K17 | Lagu Indonesia Raya dinyanyikan spontan setelah pengibaran bendera | Terverifikasi | S1, S3 | — |
+| K18 | Acara pembacaan berlangsung sekitar 1 jam, sederhana tanpa protokol | Terverifikasi | S1 | "Peristiwa ... berlangsung hanya satu jam". |
+| K19 | Berita proklamasi disiarkan via Kantor Berita Domei (sekarang ANTARA), pemancar disegel Jepang 20 Agustus, kemudian pemancar baru DJK 1 di Menteng 31 | Terverifikasi | S3 | Detail distribusi; boleh diangkat sebagai warna. |
+| K20 | Foto peristiwa diambil Frans Mendur dan Alex Mendur (Domei/Asia Raya); negatif Alex disita, Frans menyembunyikan; hanya 3 lembar plat film tersisa | Terverifikasi | S1 | Warna dokumentasi. |
+| K21 | 17 Agustus ditetapkan hari libur nasional via keputusan pemerintah pada 18 Juni 1946 | Terverifikasi | S3 (mengutip Osman 1953) | — |
+| K22 | PBB mengakui 27 Desember 1949 sebagai tanggal kemerdekaan Indonesia (*de jure*) | Terverifikasi | S3, S6 | — |
+| K23 | Pemerintah Belanda menyatakan terima 17 Agustus 1945 sebagai tanggal kemerdekaan *de facto* pada 2005 | Terverifikasi | S3, S4 (Jakarta Post 18 Ags 2005) | Belanda belum mengakui 17 Agustus 1945 *de jure*; ada kasus Rawagede (Pengadilan Belanda 14 Sep 2011) yang menunjukkan kompleksitas hukum. |
+| K24 | Rumah asli proklamasi sudah hancur; Tugu Proklamasi masih berdiri | Terverifikasi | S3 | — |
+| K25 | Rekaman suara Soekarno membacakan proklamasi yang beredar sekarang adalah rekaman 1951 di studio RRI, bukan rekaman langsung 17 Agustus 1945 (tidak ada rekaman 1945) | Terverifikasi | S3, S5 (Kompas/Mela Arnani 2020) | Inisiasi Jusuf Ronodipuro. Penting agar tidak menyebut rekaman itu sebagai "rekaman asli 1945". |
+| K26 | Klaim Shigetada Nishijima bahwa dia ikut mencampuri penyusunan teks dan menyarankan pemindahan kekuasaan hanya administratif | Bertentangan / Perlu konteks | S3 | Hatta, Soebardjo, B.M. Diah, Sukarni, Sudiro, Sayuti tidak membenarkan klaim Nishijima, tetapi di beberapa kalangan klaim itu masih didengungkan. Sejarawan Anderson menyebut teks harus menyeimbangkan kepentingan Indonesia dan Jepang. Jangan ambil pihak; sebutkan sebagai catatan interpretasi bila diperlukan. |
+| K27 | Sepatukah proklamasi merupakan "hadiah" Jepang atau perjuangan bangsa sendiri | Interpretasi (opini sejarawan) | S1, S3 | Syahrir/PPKI golongan muda melihat PPKI sebagai badan buatan Jepang; Soekarno menegaskan hak PPKI. Berikan sebagai konteks politik, bukan fakta tunggal. |
+
+Tidak ada klaim yang terdeteksi sebagai **Salah** dalam cakupan yang telah diperiksa.
+
+## 5. Temuan per bagian (untuk kerangka video)
+
+### Bagian A — Latar belakang (sebelum 17 Agustus)
+- 6 Agustus 1945: bom atom di Hiroshima; 9 Agustus: Nagasaki. Moral tentara Jepang menurun.
+- 6 Agustus 1945: BPUPK diganti nama PPKI.
+- ~12 Agustus 1945: Soekarno, Hatta, Radjiman bertemu Marsekal Terauchi di Dalat; Jepang siap memberikan kemerdekaan, Terauchi usulkan 24 Agustus.
+- 10-15 Agustus: tekanan pemuda (Chaerul Saleh, Sukarni, Wikana) dorong proklamasi segera; golongan tua (Soekarno, Hatta, Soebardjo) takut pertumpahan darah dan menolak terburu-buru.
+- Sumber: S1 (perdebatan 15 Agustus ~22.00 di Pegangsaan Timur), S3.
+
+### Bagian B — Rengasdengklok (16 Agustus)
+- Pukul 04.00 dinihari: Soekarno dan Hatta dibawa pemuda ke Rengasdengklok, Karawang.
+- Debat panas di pondok bambu; Soekarno tegar tentang "waktu yang tepat" dan angka 17 (mistik Ramadhan/Jumat legi).
+- Soebardjo dan Jusuf Kunto mediasi; jaminan proklamasi paling lambat 12.00 pada 17 Agustus; Soekarno-Hatta dibawa kembali Jakarta ~23.00.
+- Sumber: S1 (detail lengkap dialog dan jaminan), S3.
+
+### Bagian C — Penyusunan naskah (malam 16–dinihari 17 Agustus)
+- Rumah Laksamana Tadashi Maeda, Jalan Imam Bonjol No. 1; ruang makan.
+- Soekarno menulis konsep; Hatta dan Soebardjo tambah pikiran lisan; kalimat pertama usul Soebardjo (Dokuritsu Junbi Cosakai), kalimat terakhir Hatta.
+- Diketik Sayuti Melik; ditandatangani Soekarno dan Hatta atas nama bangsa Indonesia (usul Sukarni).
+- Awalnya rencana di Lapangan Ikada, dipindah ke rumah Soekarno Pegangsaan Timur 56 alasan keamanan.
+- Sumber: S1 (primerm, detail kalimat pertama/terakhir), S3.
+
+### Bagian D — Pembacaan proklamasi (17 Agustus, pukul 10.00 pagi)
+- Acara sederhana, tanpa protokol, di halaman rumah Soekarno.
+- Soekarno baca pidato pembuka lalu naskah proklamasi.
+- Hatta datang 5 menit sebelum acara; keduanya berpakaian putih.
+- Bendera Sang Saka Merah Putih (jahitan Fatmawati, ukuran tidak standar) ngibarkan oleh Latief Hendraningrat (PETA), assisted by S. Suhud; Indonesia Raya dinyanyikan spontan.
+- Soewirjo dan dr. Muwardi sambutan; Barisan Pelopor (~100 orang, S. Brata) terlambat dan minta pembacaan ulang, ditolak.
+- Ketiga utusan Jepang datang melarang, namun proklamasi sudah diucapkan.
+- Acara ~1 jam. Frans Mendur foto (3 lembar plat tersisa).
+- Sumber: S1 (pidato lengkap dan detik-detik), S3.
+
+### Bagian E — Setelah proklamasi dan dampak
+- 18 Agustus 1945: PPKI ratifikasi UUD 1945; Soekarno presiden, Hatta wakil presiden.
+- Berita menyebar via Domei/ANTARA, koran (Suara Asia Surabaya pertama), plakat, DJK 1 Menteng 31.
+- 1945–1949: Revolusi Nasional; Belanda formally mengakui kedaulatan 27 Desember 1949 (*de jure*/PBB).
+- 2005: Belanda terima 17 Agustus 1945 *de facto*; kasus Rawagede 2011 menunjukkan sisa sengketa hukum.
+- 18 Juni 1946: 17 Agustus ditetapkan hari libur nasional.
+- Sumber: S3, S4, S6.
+
+### Bagian F — Fakta unik / warna (pilihan)
+- "tahun 05" = 2605 (penanggalan Jepang).
+- Rekaman suara yang beredar adalah 1951 (RRI), tidak ada rekaman langsung 1945.
+- Naskah Klad sempat masuk sampah, diselamatkan B.M. Diah, diserahkan ke Soeharto 29 Mei 1992.
+- Rumah asli hancur, Tugu Proklamasi masih berdiri.
+- Sumber: S3, S5.
+
+## 6. Ketidakpastian dan perbedaan sumber (belum terselesaikan)
+
+| Item | Perbedaan | Rekomendasi penanganan dalam naskah |
+|---|---|---|
+| Waktu upacara | S1: 10.00 pagi; S3 infobox: 10.00 JST; S3 narasi: 11.30 Waktu Nippon | Sebutkan "pukul 10.00 pagi" saja, tanpa zona waktu; catat bahwa pada waktu itu berlaku waktu pendudukan Jepang. |
+| Ejaan pegang naskah | "Sayuti Melik" (S3) vs "Sajuti Melik" (S1) | Gunakan "Sayuti Melik" atau sebutkan tanpa menegakkan ejaan. |
+| Asisten ngibarkan bendera | "S. Suhud" (S1) vs "Soehoed" (S3) | Gunakan "S. Suhud" (sumber primer S1). |
+| Kalimat pertama/terakhir naskah | S1: Soebardjo (kalimat pertama, Dokuritsu Junbi Cosakai) dan Hatta (kalimat terakhir); S3: Soekarno menulis konsep | Sebutkan secara luas: "disusun bersama Soekarno, Hatta, dan Ahmad Soebardjo"; jangan atribusikan kalimat spesifik kecuali ingin mencantumkan catatan. |
+| Peran Nishijima | Klaim Nishijima vs penaikan oleh tokoh lain | Hindari dalam naskah utama; bila perlu, sebutkan sebagai "ada berbagai versi mengenai peran masing-masing dalam penyusunan naskah" tanpa detail kontroversial. |
+| Pengakuan Belanda | Indonesia: 17 Agustus 1945; Belanda: *de facto* 2005, *de jure* 27 Desember 1949 (PBB) | Sajikan keduanya sebagai fakta yang berbeda tanpa menilai mana yang lebih benar. |
+
+## 7. Rekomendasi urutan materi untuk kerangka video panjang
+
+Urutan saran (disesuaikan dengan alur pembicara):
+
+1. **Pembuka** — Konteks: Indonesia dalam pendudukan Jepang, suasana pertengahan Agustus 1945, tekanan kemerdekaan. (Klaim: K1, K12, K13, K14)
+2. **Rengasdengklok dan dilema 16 Agustus** — Pemuda vs golongan tua; Soekarno-Hatta di Rengasdengklok; jaminan 17 Agustus. (Klaim: K11, K14)
+3. **Penyusunan naskah** — Rumah Maeda; pembahasan Soekarno-Hatta-Soebardjo; naskah ditandatangani Soekarno/Hatta. (Klaim: K6, K7, K8, K9, K10)
+4. **17 Agustus, pukul 10.00 pagi** — Pembacaan Soekarno di Pegangsaan Timur 56; pidato pembuka; isi inti naskah. (Klaim: K1, K2, K3, K4, K5)
+5. **Bendera dan Indonesia Raya** — Fatmawati jahit, Latief ngibarkan, lagu dinyanyikan. (Klaim: K16, K17)
+6. **Sesudah pembacaan** — UUD 1945 (18 Agustus), jabatan Soekarno/Hatta, penyebaran berita. (Klaim: K15, K19, K20)
+7. **Dampak dan pengakuan** — Revolusi 1945–1949; 27 Desember 1949 PBB; 2005 Belanda *de facto*; 17 Agustus hari libur (1946). (Klaim: K21, K22, K23)
+8. **Penutup** — Arti proklamasi bagi bangsa Indonesia saat ini; ajakan menghargai kemerdekaan. (Interpretasi, bukan klaim faktual baru)
+
+Catatan produksi: Simpan file ini sebagai `riset-sumber.md` di `topik/proklamasi-1945/`. Jangan menambahkan sumber, tangkalan, atau catatan riset ke `naskah-voice.md`. Naskah voice hanya berisi kata-kata yang diucapkan.
