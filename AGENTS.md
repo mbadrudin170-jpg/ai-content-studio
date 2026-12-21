@@ -87,6 +87,18 @@ Rencanakan ritme visual untuk durasi panjang: variasikan shot, ilustrasi, diagra
 - Jika satu topik memiliki beberapa video panjang, diskusikan struktur episode sebelum menambah tingkat direktori.
 - Ikuti `topik/README.md`.
 
+## Kewajiban memuat skill
+
+Skill yang tersedia wajib digunakan saat tugas membutuhkannya, bukan sekadar disimpan sebagai dokumentasi.
+
+1. Sebelum memulai tugas, periksa daftar skill di `.agents/skills/` dan tentukan skill yang relevan berdasarkan tujuan serta bagian pekerjaan yang akan dilakukan.
+2. Jika ada skill yang relevan, buka dan baca seluruh isi file `SKILL.md` tersebut sebelum melakukan analisis, memberi instruksi teknis, atau mengubah file.
+3. Jika tugas mencakup beberapa bidang, muat semua skill yang relevan. Jangan hanya memilih satu skill apabila tahapan pekerjaan membutuhkan panduan lain.
+4. Terapkan ketentuan skill selama mengerjakan tugas. Membaca skill tanpa mengikuti prosedurnya tidak dianggap memenuhi aturan.
+5. Jangan melewati skill karena merasa sudah memahami prosedurnya, pernah mengerjakan tugas serupa, atau mengingat isinya dari percakapan sebelumnya. Periksa dan baca versi yang ada di repository saat ini.
+6. Jika skill yang dibutuhkan tidak tersedia, tidak dapat dibaca, atau isinya tidak lengkap, jelaskan keterbatasan tersebut. Jangan mengaku telah memuat atau menerapkan skill yang belum dibaca.
+7. Jika tidak ada skill yang relevan, lanjutkan berdasarkan `AGENTS.md`, dokumentasi, dan aturan repository yang berlaku.
+
 ## Skill dan command
 
 - Produksi menyeluruh: `.agents/skills/video-panjang-produksi/SKILL.md`.
