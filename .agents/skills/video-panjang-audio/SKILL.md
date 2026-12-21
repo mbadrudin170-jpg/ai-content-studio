@@ -1,30 +1,20 @@
 ---
 name: video-panjang-audio
-description: Gunakan saat menyiapkan dialog multi-karakter, pemilihan suara manual per kalimat, tag ekspresi TTS, voice-over, dan arahan audio video panjang.
+description: Gunakan saat menyiapkan tag ekspresi TTS, voice-over, dan arahan audio video panjang.
 ---
 
 # Skill Audio Video Panjang
 
 ## Tujuan
 
-Menyiapkan materi audio yang mudah diproses di generator TTS, terutama ketika satu video memiliki beberapa karakter dan aplikasi mengharuskan pengguna memilih model suara secara manual untuk setiap kalimat atau segmen.
+Menyiapkan materi audio yang mudah diproses di generator TTS dengan menempelkan tag ekspresi pada teks ucapan.
 
 ## Sumber dan batas file
 
 - `naskah-voice.md` adalah sumber kebenaran kata-kata yang diucapkan. File ini hanya berisi teks ucapan final tanpa label karakter, model suara, tag audio, timestamp, atau arahan produksi.
-- `arahan-audio.md` adalah panduan kerja untuk proses generate audio. File ini memuat urutan segmen, pembicara, instruksi pemilihan model suara, dan tag yang ditempel langsung pada ucapan.
+- `arahan-audio.md` adalah panduan kerja untuk proses generate audio. File ini memuat teks ucapan dan tag audio yang ditempel langsung pada ucapan.
 - `arahan-video.md` tetap menjadi sumber arahan visual.
 - Simpan audio hasil generate dan seluruh media di luar repository.
-
-## Identitas pembicara dan pemilihan suara
-
-1. Tetapkan daftar karakter/pembicara dan ciri suara yang diinginkan sebelum menyusun arahan audio.
-2. Setiap kalimat atau segmen dialog harus mencantumkan nama pembicara.
-3. Jika aplikasi mengharuskan pemilihan model suara secara manual untuk setiap kalimat, tulis instruksi **PILIH MODEL SUARA MANUAL** pada setiap segmen. Jangan mengklaim aplikasi dapat mengingat atau memetakan suara otomatis.
-4. Pilih model suara yang sama untuk karakter yang sama pada seluruh kemunculannya, sejauh aplikasi menyediakan pilihan tersebut.
-5. Narator juga diperlakukan sebagai pembicara tersendiri.
-6. Jangan menggabungkan dialog dari dua pembicara dalam satu segmen TTS.
-7. Pertahankan urutan dialog sesuai naskah. Tandai jeda hanya jika diperlukan untuk ritme percakapan atau sinkronisasi.
 
 ## Format arahan-audio.md
 
@@ -33,31 +23,12 @@ Gunakan format yang konsisten dan mudah disalin:
 ```md
 # Arahan Audio
 
-## Daftar pembicara
-- **Narator:** suara dewasa, tenang, informatif.
-- **Pak Budi:** suara laki-laki paruh baya, santai, logat Jawa ringan.
-- **Andi:** suara laki-laki muda, energik, bahasa Indonesia sehari-hari.
+[softly] Halo. Ada hari yang selalu diingat oleh bangsa Indonesia.
 
-## Segmen 001
-**Pembicara:** Narator
-**Model suara:** PILIH MANUAL
-
-Pernahkah kamu berpikir bagaimana sebuah perusahaan mendapatkan modal?
-
-## Segmen 002
-**Pembicara:** Pak Budi
-**Model suara:** PILIH MANUAL
-
-[weak] Oke, sekarang saya mulai paham.
-
-## Segmen 003
-**Pembicara:** Andi
-**Model suara:** PILIH MANUAL
-
-[excited] Betul, Pak! Ada hal menarik yang perlu Bapak ketahui.
+[slowly] Tapi sebelum tanggal itu tiba, situasi sangat tegang.
 ```
 
-Teks ucapan pada setiap segmen harus cocok dengan bagian terkait di `naskah-voice.md`. Label pembicara dan instruksi model suara adalah metadata arahan, bukan bagian dari teks yang dibacakan. Tag audio merupakan satu-satunya tambahan yang ditempel inline pada teks segmen di `arahan-audio.md`; jangan menyalinnya ke `naskah-voice.md`.
+Teks ucapan pada setiap bagian harus cocok dengan bagian terkait di `naskah-voice.md`. Tag audio merupakan satu-satunya tambahan yang ditempel inline pada teks di `arahan-audio.md`; jangan menyalinnya ke `naskah-voice.md`.
 
 ## Aturan penempatan tag
 
@@ -97,22 +68,15 @@ Jangan menambahkan vokalisasi atau efek suara yang tidak sesuai adegan. Jangan m
 
 1. Baca seluruh `tag_voice.md` di root repository dan pastikan daftar tag yang tersedia.
 2. Baca naskah voice final secara lengkap.
-3. Identifikasi seluruh pembicara dan pecah dialog berdasarkan pergantian pembicara serta kebutuhan pemrosesan TTS.
-4. Buat satu segmen per kalimat sebagai default jika aplikasi meminta pemilihan model suara per kalimat. Gabungkan kalimat hanya jika aplikasi dan alur kerja mendukungnya tanpa menghilangkan kontrol suara.
-5. Cantumkan pembicara dan instruksi pemilihan suara manual pada setiap segmen.
-6. Tentukan apakah bagian tersebut membutuhkan tag. Jika ya, tempelkan tag langsung sebelum bagian ucapan.
-7. Salin kata-kata dari naskah tanpa mengubah, menambah, atau menghilangkan isi.
-8. Periksa kembali urutan, kelengkapan, ejaan tag, dan konsistensi pembicara.
-9. Setelah audio digenerate, susun sesuai urutan segmen, atur jeda, lalu sinkronkan dengan visual.
+3. Tentukan apakah bagian tersebut membutuhkan tag. Jika ya, tempelkan tag langsung sebelum bagian ucapan.
+4. Salin kata-kata dari naskah tanpa mengubah, menambah, atau menghilangkan isi.
+5. Periksa kembali urutan, kelengkapan, dan ejaan tag.
+6. Setelah audio digenerate, susun sesuai urutan, atur jeda, lalu sinkronkan dengan visual.
 
 ## Pemeriksaan mutu
 
-- Semua dialog memiliki pembicara yang jelas.
-- Setiap segmen memiliki instruksi pemilihan model suara manual jika aplikasi memerlukannya.
-- Karakter yang sama menggunakan model suara yang konsisten.
 - Kata-kata dialog sama dengan naskah voice; tag tidak mengubah isi ucapan.
 - Semua tag berasal dari `tag_voice.md` dan ditempel tepat sebelum bagian yang dipengaruhi.
 - Tidak ada tag yang dibuat-buat atau digunakan tanpa alasan.
-- Pergantian pembicara, jeda, dan urutan dialog jelas.
 - Audio tidak terpotong, tidak tumpang tindih, dan sinkron dengan aksi/ekspresi visual.
 - Musik dan efek suara tidak menutupi dialog.
