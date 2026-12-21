@@ -15,6 +15,8 @@ Gunakan repository hanya untuk materi teks. Semua audio, gambar, animasi, video 
 
 Memandu pembuatan satu video panjang yang utuh, informatif, enak didengar, dan memiliki kesinambungan visual. Video panjang adalah master. Shorts dibuat belakangan melalui clipping dari master.
 
+Jika short dihasilkan dari master, gunakan skill `video-pendek-*` (produksi, naskah, arahan video) untuk menyiapkan materi teks pendek yang dirujuk ke master. Jangan mengulang generate seluruh voice atau animasi master untuk membuat short.
+
 Jangan mengasumsikan durasi, rasio, platform, atau gaya visual. Tentukan sesuai topik, audiens, kedalaman materi, dan alat yang digunakan. Bahasa Indonesia dan satu pembicara adalah default, kecuali pengguna menentukan lain.
 
 ## Alur produksi

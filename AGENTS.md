@@ -138,10 +138,13 @@ Skill yang tersedia wajib digunakan saat tugas membutuhkannya, bukan sekadar dis
 
 ## Skill dan command
 
-- Produksi menyeluruh: `.agents/skills/video-panjang-produksi/SKILL.md`.
-- Penulisan voice: `.agents/skills/video-panjang-naskah/SKILL.md`.
-- Arahan audio dan multi-voice: `.agents/skills/video-panjang-audio/SKILL.md`; daftar tag resmi: `tag_voice.md`.
-- Arahan visual: `.agents/skills/video-panjang-arahan-video/SKILL.md`.
+- Produksi menyeluruh video panjang: `.agents/skills/video-panjang-produksi/SKILL.md`.
+- Penulisan voice video panjang: `.agents/skills/video-panjang-naskah/SKILL.md`.
+- Arahan audio dan multi-voice video panjang: `.agents/skills/video-panjang-audio/SKILL.md`; daftar tag resmi: `tag_voice.md`.
+- Arahan visual video panjang: `.agents/skills/video-panjang-arahan-video/SKILL.md`.
+- Produksi menyeluruh video pendek: `.agents/skills/video-pendek-produksi/SKILL.md`.
+- Penulisan voice video pendek: `.agents/skills/video-pendek-naskah/SKILL.md`.
+- Arahan visual video pendek: `.agents/skills/video-pendek-arahan-video/SKILL.md`.
 - Peracikan ucapan: `.agents/skills/peracikan-ucapan-natural/SKILL.md`.
 - Verifikasi fakta: `.agents/skills/verifikasi-fakta-dan-sumber/SKILL.md`.
 - Pencarian sumber: `.kilo2/commands/mencari_info_web.md`.
