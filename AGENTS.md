@@ -14,6 +14,9 @@ Repositori ini digunakan untuk pengelolaan dan pembuatan banyak naskah video pen
 4. Semua komunikasi — termasuk naskah video, ide, diskusi, dan balasan kepada pengguna — harus selalu dalam Bahasa Indonesia. Jangan menggunakan bahasa Inggris.
 5. Semua pesan commit harus dalam Bahasa Indonesia, satu baris, singkat dan jelas.
 6. Setiap naskah video disusun dalam Bahasa Indonesia, satu pembicara (solo), target audiens umum, durasi under 1 menit, kecuali terdapat instruksi lain dari pengguna.
+7. Jangan melakukan commit tanpa persetujuan dari pengguna.
+8. Sebelum mengedit atau menambah sebuah file, wajib memuat skill yang relevan dengan tugas tersebut terlebih dahulu.
+9. AI dilarang berhalusinansi dan dilarang berasumsi. Hanya tulis atau ubah berdasarkan informasi yang tertulis dalam file yang ada, atau instruksi eksplisit dari pengguna.
 
 ## Penggunaan Skill
 
