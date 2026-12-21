@@ -18,6 +18,23 @@ Menghasilkan naskah panjang yang utuh, akurat, runtut, dan terdengar seperti ses
 
 ## Perancangan isi
 
+## Mengolah masukan pengguna
+
+Perlakukan ide, catatan, contoh, potongan kalimat, dan penjelasan kasar dari pengguna sebagai bahan untuk memahami apa yang ingin disampaikan, bukan sebagai teks final yang wajib disalin. Peran penulis adalah mengembangkan bahan tersebut menjadi naskah yang utuh dan matang.
+
+- Tangkap pesan, maksud, sudut pandang, dan tujuan utama pengguna terlebih dahulu.
+- Susun ulang urutan gagasan bila diperlukan agar penjelasan lebih logis dan mudah diikuti.
+- Kembangkan gagasan dengan definisi, konteks, alasan, contoh, analogi, sebab-akibat, dan penghubung antargagasan yang benar-benar membantu pemahaman.
+- Jangan berhenti pada parafrasa dangkal atau sekadar memperpanjang kalimat mentah pengguna.
+- Jangan menyalin kekurangan bahan awal seperti pengulangan, lompatan logika, istilah yang tidak dijelaskan, atau klaim yang terlalu sederhana.
+- Pertahankan maksud pengguna, tetapi gunakan susunan dan pilihan kata yang paling jelas serta alami untuk pendengar.
+- Pengembangan tidak boleh menjadi pengisi durasi, menggeser fokus, atau memasukkan kesimpulan yang tidak dimaksudkan.
+- Setiap fakta, angka, contoh faktual, dan konteks tambahan wajib diperiksa melalui `verifikasi-fakta-dan-sumber`. Jangan mengisi bagian yang belum diketahui dengan asumsi atau fakta rekaan.
+- Jika maksud masukan ambigu dan pilihan tafsir dapat mengubah pesan, ajukan satu pertanyaan klarifikasi yang paling penting. Jika tidak, gunakan tafsir yang paling wajar tanpa mengada-ada.
+- Jika pengguna secara eksplisit meminta kalimat, kutipan, istilah, atau susunan tertentu dipertahankan, ikuti permintaan tersebut pada bagian yang dimaksud.
+
+Hasil akhir harus terasa sebagai naskah yang ditulis oleh penulis untuk pendengar, bukan catatan pengguna yang dipindahkan ke format voice-over.
+
 Sebelum menulis, pahami tujuan video, audiens, pertanyaan utama, cakupan, dan kesimpulan yang ingin dicapai. Susun kerangka agar ide berkembang secara bertahap.
 
 Struktur umum yang dapat disesuaikan:

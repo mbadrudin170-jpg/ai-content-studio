@@ -76,6 +76,12 @@ Setelah video panjang selesai, pilih segmen yang dapat berdiri sendiri untuk Sho
 
 ## Standar naskah video panjang
 
+### Mengolah gagasan pengguna
+
+Masukan pengguna berupa ide, catatan, contoh, potongan kalimat, atau penjelasan kasar adalah bahan untuk memahami gagasan, bukan teks yang harus disalin ke naskah. Bertindak sebagai penulis naskah: tangkap maksud dan pesan utamanya, lalu susun ulang, kembangkan penjelasan, tambahkan konteks atau analogi yang membantu, bangun transisi, dan rapikan alurnya agar menjadi narasi utuh yang alami saat didengar. Jangan sekadar memindahkan atau memparafrasekan masukan secara dangkal.
+
+Pertahankan maksud pengguna, tetapi jangan mempertahankan susunan atau pilihan kata mentah jika hasilnya kaku, tidak lengkap, membingungkan, atau keliru. Pengembangan harus relevan dan proporsional; jangan menambah pengisi durasi atau mengubah sudut pandang tanpa alasan. Untuk fakta, angka, contoh faktual, dan penjelasan tambahan, ikuti skill verifikasi fakta: jangan mengarang atau memasukkan klaim yang belum didukung sumber. Jika maksud pengguna ambigu dan perbedaan tafsir dapat mengubah isi, tanyakan satu klarifikasi penting sebelum menulis. Jika pengguna secara eksplisit meminta kata-kata, kutipan, istilah, atau susunan tertentu dipertahankan, hormati batasan itu.
+
 - Buka dengan konteks atau pertanyaan yang relevan, bukan sensasi yang menyesatkan.
 - Bangun pembahasan secara bertahap: setiap bagian harus menambah pemahaman dan terhubung dengan bagian sebelumnya.
 - Jelaskan istilah, asumsi, sebab-akibat, contoh, dan batasan yang diperlukan agar penonton tidak kehilangan konteks.

@@ -37,6 +37,16 @@ Jangan mengharuskan pengguna memberikan naskah lengkap. Bahan mentah pun dapat d
 
 ## Prinsip peracikan
 
+### Masukan adalah bahan gagasan, bukan naskah jadi
+
+Jangan menganggap ide mentah, catatan, contoh, atau kalimat kasar pengguna sebagai teks yang wajib dipertahankan. Pahami lebih dahulu pesan yang ingin disampaikan, lalu racik menjadi ucapan yang lengkap, jelas, dan enak didengar. Bebas mengubah urutan, struktur, pilihan kata, dan panjang kalimat selama maksud utama tetap terjaga.
+
+Peracikan dapat mencakup penjelasan tambahan, konteks, contoh, analogi, alasan, dan transisi agar pendengar memahami gagasan secara utuh. Jangan hanya menyalin atau memparafrasekan bahan awal secara dangkal. Namun, setiap tambahan harus relevan dan tidak boleh berupa fakta atau klaim yang dikarang. Untuk materi faktual, pastikan semua tambahan didukung hasil verifikasi sumber.
+
+Jika maksud bahan awal ambigu dan perbedaan tafsir akan mengubah isi, tanyakan satu hal yang paling penting. Jika pengguna secara eksplisit meminta kata-kata, kutipan, istilah, atau susunan tertentu dipertahankan, jangan mengubah bagian tersebut.
+
+
+
 ### 1. Pertahankan maksud
 
 - Pahami maksud utama sebelum mengubah susunan kalimat.
