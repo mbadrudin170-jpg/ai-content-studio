@@ -5,7 +5,7 @@
 - **Karakter:** satu pembawa cerita animasi 3D ramah-edukatif. Tetapkan wajah, rambut, pakaian, aksesori, dan proporsi pada desain karakter produksi; pertahankan semuanya di semua adegan.
 - **Gaya:** animasi 3D sinematik sederhana, ekspresif, bersih, mudah dibaca pada layar ponsel.
 - **Palet:** warna netral hangat; hijau dan merah hanya menjadi aksen grafik ilustratif.
-- **Lingkungan:** studio edukasi minimalis sebagai lokasi utama; toko sepatu dan meja kerja hanya muncul sebagai ilustrasi.
+- **Lingkungan:** studio edukasi minimalis sebagai lokasi utama; toko sepatu, warung bakso, dan meja kerja hanya muncul sebagai ilustrasi.
 - **Aturan:** grafik, gedung, toko, produk, dan keping kepemilikan adalah visual konseptual, bukan data atau perusahaan nyata. Jangan tampilkan logo, ticker, angka pasar, atau merek yang tidak disebut dan diverifikasi.
 
 ## Arahan per kalimat
@@ -46,13 +46,101 @@ Setiap kutipan di bawah disalin persis dari `naskah-voice.md`. Kutipan hanya pen
 
 ### Kalimat 5
 
+**Kutipan voice:** "Saham itu bukan cuma selembar kertas."
+
+**Arahan visual:** Karakter menunjukkan selembar kertas yang bersambung dengan simbol kepemilikan. Ekspresi menjelaskan; medium shot.
+
+**Kamera dan animasi:** Satu aksi utama, gerakan halus, komposisi vertikal 9:16 dengan ruang aman untuk subtitle. Pertahankan karakter dan gaya yang sama.
+
+### Kalimat 6
+
+**Kutipan voice:** "Itu adalah bukti bahwa kamu memiliki sebagian di sebuah perusahaan."
+
+**Arahan visual:** Model perusahaan mini terlihat terbagi menjadi beberapa bagian, satu bagian ditandai sebagai milik karakter. Ekspresi informatif; kamera bergeser fokus ke bagian yang ditandai.
+
+**Kamera dan animasi:** Satu aksi utama, gerakan halus, komposisi vertikal 9:16 dengan ruang aman untuk subtitle. Pertahankan karakter dan gaya yang sama.
+
+### Kalimat 7
+
+**Kutipan voice:** "Contoh: kalau sebuah perusahaan mempunyai kekayaan sebesar 100 ribu, dan lembar sahamnya ada 10 yang beredar, maka tiap lembar saham mempunyai nilai sebesar 10 ribu."
+
+**Arahan visual:** Grafik sederhana menunjukkan kotak besar bertulis 100 ribu dibagi menjadi 10 bagian sama besar, masing-masing bertulis 10 ribu. Ekspresi karakter menjelaskan; diagram abstrak, bukan data perusahaan nyata.
+
+**Kamera dan animasi:** Satu aksi utama, gerakan halus, komposisi vertikal 9:16 dengan ruang aman untuk subtitle. Pertahankan karakter dan gaya yang sama.
+
+### Kalimat 8
+
+**Kutipan voice:** "Contohnya, ada Pak Budi yang menjual bakso."
+
+**Arahan visual:** Karakter memperlihatkan ilustrasi gerai bakso sederhana tanpa merek spesifik. Ekspresi santai seperti memberi contoh; latar warung kuliner sederhana; medium shot.
+
+**Kamera dan animasi:** Satu aksi utama, gerakan halus, komposisi vertikal 9:16 dengan ruang aman untuk subtitle. Pertahankan karakter dan gaya yang sama.
+
+### Kalimat 9
+
+**Kutipan voice:** "Usahanya sudah laris, dan dia ingin ekspansi—membuka cabang baru dan beli alat masak lebih banyak."
+
+**Arahan visual:** Ilustrasi gerai bakso berkembang menjadi dua cabang, dengan alat masak tambahan muncul di samping. Ekspresi karakter optimis; suasana pertumbuhan usaha; kamera bergeser dari satu cabang ke cabang baru.
+
+**Kamera dan animasi:** Satu aksi utama, gerakan halus, komposisi vertikal 9:16 dengan ruang aman untuk subtitle. Pertahankan karakter dan gaya yang sama.
+
+### Kalimat 10
+
+**Kutipan voice:** "Untuk itu, dia butuh modal tambahan."
+
+**Arahan visual:** Karakter menunjukkan sejumlah keping ilustratif sebagai simbol modal. Ekspresi menjelaskan; close-up pada simbol modal; kamera stabil.
+
+**Kamera dan animasi:** Satu aksi utama, gerakan halus, komposisi vertikal 9:16 dengan ruang aman untuk subtitle. Pertahankan karakter dan gaya yang sama.
+
+### Kalimat 11
+
+**Kutipan voice:** "Lalu dia menawarkan kerja sama berupa bagi hasil kepada orang lain."
+
+**Arahan visual:** Karakter menawankan tangan sebagai tanda kerjasama, dengan ilustrasi dua pihak berserapan tangan. Ekspresi ramah dan mengajak; suasana kerjasama; medium shot.
+
+**Kamera dan animasi:** Satu aksi utama, gerakan halus, komposisi vertikal 9:16 dengan ruang aman untuk subtitle. Pertahankan karakter dan gaya yang sama.
+
+### Kalimat 12
+
+**Kutipan voice:** "Kalian yang menanamkan modal, berarti kalian jadi pemilik bersama di usaha bakso Pak Budi."
+
+**Arahan visual:** Satu keping kepemilikan berpindah ke tangan karakter sementara model usaha bakso tetap utuh. Ekspresi karakter menjelaskan; visual hanya ilustrasi konsep kepemilikan bersama.
+
+**Kamera dan animasi:** Satu aksi utama, gerakan halus, komposisi vertikal 9:16 dengan ruang aman untuk subtitle. Pertahankan karakter dan gaya yang sama.
+
+### Kalimat 13
+
+**Kutipan voice:** "Kalau usaha naik, untungnya dibagi sesuai porsi masing-masing."
+
+**Arahan visual:** Grafik abstrak naik, lalu karakter membagi keping untung ke beberapa tangan secara proporsional. Ekspresi optimis tetapi netral; jangan tampilkan angka untung tertentu.
+
+**Kamera dan animasi:** Satu aksi utama, gerakan halus, komposisi vertikal 9:16 dengan ruang aman untuk subtitle. Pertahankan karakter dan gaya yang sama.
+
+### Kalimat 14
+
+**Kutipan voice:** "Tapi kalau usaha rugi, kerugiannya juga dibagi menurut porsi itu."
+
+**Arahan visual:** Grafik abstrak turun, lalu karakter membagi beban kerugian ke beberapa tangan. Ekspresi serius dan berhati-hati; tanpa efek panik.
+
+**Kamera dan animasi:** Satu aksi utama, gerakan halus, komposisi vertikal 9:16 dengan ruang aman untuk subtitle. Pertahankan karakter dan gaya yang sama.
+
+### Kalimat 15
+
+**Kutipan voice:** "Itulah inti dari saham: kamu punya kepemilikan parsial, dapat untung kalau sukses, tapi ikut menanggung risiko kalau gagal."
+
+**Arahan visual:** Karakter kembali menghadap kamera dengan telapak tangan terbuka, menjelaskan inti konsep saham. Ekspresi tegas dan informatif; medium close-up.
+
+**Kamera dan animasi:** Satu aksi utama, gerakan halus, komposisi vertikal 9:16 dengan ruang aman untuk subtitle. Pertahankan karakter dan gaya yang sama.
+
+### Kalimat 16
+
 **Kutipan voice:** "Misal kalian beli saham perusahaan sepatu terkenal."
 
 **Arahan visual:** Karakter memperlihatkan sepatu olahraga generik tanpa logo. Ekspresi santai seperti memberi contoh; latar toko sepatu sederhana; medium shot.
 
 **Kamera dan animasi:** Satu aksi utama, gerakan halus, komposisi vertikal 9:16 dengan ruang aman untuk subtitle. Pertahankan karakter dan gaya yang sama.
 
-### Kalimat 6
+### Kalimat 17
 
 **Kutipan voice:** "Kalau perusahaan itu berkembang, banyak orang beli sepatunya, dan untungnya naik, harga saham kalian juga bisa naik."
 
@@ -60,7 +148,7 @@ Setiap kutipan di bawah disalin persis dari `naskah-voice.md`. Kutipan hanya pen
 
 **Kamera dan animasi:** Satu aksi utama, gerakan halus, komposisi vertikal 9:16 dengan ruang aman untuk subtitle. Pertahankan karakter dan gaya yang sama.
 
-### Kalimat 7
+### Kalimat 18
 
 **Kutipan voice:** "Kalian bisa menjual saham itu dengan harga lebih mahal dari belinya."
 
@@ -68,7 +156,7 @@ Setiap kutipan di bawah disalin persis dari `naskah-voice.md`. Kutipan hanya pen
 
 **Kamera dan animasi:** Satu aksi utama, gerakan halus, komposisi vertikal 9:16 dengan ruang aman untuk subtitle. Pertahankan karakter dan gaya yang sama.
 
-### Kalimat 8
+### Kalimat 19
 
 **Kutipan voice:** "Tapi kalau sebaliknya — perusahaan rugi, harga saham turun — saham kalian juga bisa nilainya menurun."
 
@@ -76,7 +164,7 @@ Setiap kutipan di bawah disalin persis dari `naskah-voice.md`. Kutipan hanya pen
 
 **Kamera dan animasi:** Satu aksi utama, gerakan halus, komposisi vertikal 9:16 dengan ruang aman untuk subtitle. Pertahankan karakter dan gaya yang sama.
 
-### Kalimat 9
+### Kalimat 20
 
 **Kutipan voice:** "Jadi ada kesempatan untung, tapi ada juga risiko rugi."
 
@@ -84,7 +172,7 @@ Setiap kutipan di bawah disalin persis dari `naskah-voice.md`. Kutipan hanya pen
 
 **Kamera dan animasi:** Satu aksi utama, gerakan halus, komposisi vertikal 9:16 dengan ruang aman untuk subtitle. Pertahankan karakter dan gaya yang sama.
 
-### Kalimat 10
+### Kalimat 21
 
 **Kutipan voice:** "Mau mulai beli saham?"
 
@@ -92,7 +180,7 @@ Setiap kutipan di bawah disalin persis dari `naskah-voice.md`. Kutipan hanya pen
 
 **Kamera dan animasi:** Satu aksi utama, gerakan halus, komposisi vertikal 9:16 dengan ruang aman untuk subtitle. Pertahankan karakter dan gaya yang sama.
 
-### Kalimat 11
+### Kalimat 22
 
 **Kutipan voice:** "Gampang."
 
@@ -100,7 +188,7 @@ Setiap kutipan di bawah disalin persis dari `naskah-voice.md`. Kutipan hanya pen
 
 **Kamera dan animasi:** Satu aksi utama, gerakan halus, komposisi vertikal 9:16 dengan ruang aman untuk subtitle. Pertahankan karakter dan gaya yang sama.
 
-### Kalimat 12
+### Kalimat 23
 
 **Kutipan voice:** "Pertama, buka rekening investasi di perusahaan sekuritas atau aplikasi investasi yang terpercaya dan resmi."
 
@@ -108,7 +196,7 @@ Setiap kutipan di bawah disalin persis dari `naskah-voice.md`. Kutipan hanya pen
 
 **Kamera dan animasi:** Satu aksi utama, gerakan halus, komposisi vertikal 9:16 dengan ruang aman untuk subtitle. Pertahankan karakter dan gaya yang sama.
 
-### Kalimat 13
+### Kalimat 24
 
 **Kutipan voice:** "Kedua, pilih perusahaan yang kalian kenal dan percaya kualitas produknya."
 
@@ -116,7 +204,7 @@ Setiap kutipan di bawah disalin persis dari `naskah-voice.md`. Kutipan hanya pen
 
 **Kamera dan animasi:** Satu aksi utama, gerakan halus, komposisi vertikal 9:16 dengan ruang aman untuk subtitle. Pertahankan karakter dan gaya yang sama.
 
-### Kalimat 14
+### Kalimat 25
 
 **Kutipan voice:** "Ketiga, mulai dengan uang sedikit dulu agar bisa belajar sambil berinvestasi tanpa risiko terlalu besar."
 
@@ -124,7 +212,7 @@ Setiap kutipan di bawah disalin persis dari `naskah-voice.md`. Kutipan hanya pen
 
 **Kamera dan animasi:** Satu aksi utama, gerakan halus, komposisi vertikal 9:16 dengan ruang aman untuk subtitle. Pertahankan karakter dan gaya yang sama.
 
-### Kalimat 15
+### Kalimat 26
 
 **Kutipan voice:** "Jangan taruh semua uang di satu saham saja."
 
@@ -132,7 +220,7 @@ Setiap kutipan di bawah disalin persis dari `naskah-voice.md`. Kutipan hanya pen
 
 **Kamera dan animasi:** Satu aksi utama, gerakan halus, komposisi vertikal 9:16 dengan ruang aman untuk subtitle. Pertahankan karakter dan gaya yang sama.
 
-### Kalimat 16
+### Kalimat 27
 
 **Kutipan voice:** "Bagi-bagi dana ke beberapa perusahaan yang berbeda agar risiko lebih ringan."
 
@@ -140,7 +228,7 @@ Setiap kutipan di bawah disalin persis dari `naskah-voice.md`. Kutipan hanya pen
 
 **Kamera dan animasi:** Satu aksi utama, gerakan halus, komposisi vertikal 9:16 dengan ruang aman untuk subtitle. Pertahankan karakter dan gaya yang sama.
 
-### Kalimat 17
+### Kalimat 28
 
 **Kutipan voice:** "Dan yang penting, jangan jual buru-buru kalau saham tiba-tiba turun."
 
@@ -148,7 +236,7 @@ Setiap kutipan di bawah disalin persis dari `naskah-voice.md`. Kutipan hanya pen
 
 **Kamera dan animasi:** Satu aksi utama, gerakan halus, komposisi vertikal 9:16 dengan ruang aman untuk subtitle. Pertahankan karakter dan gaya yang sama.
 
-### Kalimat 18
+### Kalimat 29
 
 **Kutipan voice:** "Berinvestasi saham butuh kesabaran dan pemahaman untuk waktu yang lama."
 
@@ -156,7 +244,7 @@ Setiap kutipan di bawah disalin persis dari `naskah-voice.md`. Kutipan hanya pen
 
 **Kamera dan animasi:** Satu aksi utama, gerakan halus, komposisi vertikal 9:16 dengan ruang aman untuk subtitle. Pertahankan karakter dan gaya yang sama.
 
-### Kalimat 19
+### Kalimat 30
 
 **Kutipan voice:** "Saham itu perlu dipahami dengan baik sebelum memulai."
 
@@ -164,7 +252,7 @@ Setiap kutipan di bawah disalin persis dari `naskah-voice.md`. Kutipan hanya pen
 
 **Kamera dan animasi:** Satu aksi utama, gerakan halus, komposisi vertikal 9:16 dengan ruang aman untuk subtitle. Pertahankan karakter dan gaya yang sama.
 
-### Kalimat 20
+### Kalimat 31
 
 **Kutipan voice:** "Belajar terus dan investasi dengan bijak."
 
@@ -172,7 +260,7 @@ Setiap kutipan di bawah disalin persis dari `naskah-voice.md`. Kutipan hanya pen
 
 **Kamera dan animasi:** Satu aksi utama, gerakan halus, komposisi vertikal 9:16 dengan ruang aman untuk subtitle. Pertahankan karakter dan gaya yang sama.
 
-### Kalimat 21
+### Kalimat 32
 
 **Kutipan voice:** "Sampai jumpa di video berikutnya!"
 
@@ -186,7 +274,7 @@ Timing final harus mengikuti hasil audio voice yang sudah digenerate. Jangan men
 
 ## Pemeriksaan sinkronisasi
 
-- Semua 21 kalimat voice memiliki arahan visual.
+- Semua 32 kalimat voice memiliki arahan visual.
 - Kutipan harus sama persis dengan teks di `naskah-voice.md`.
 - Jangan menambahkan dialog atau narasi baru di file ini.
 - Periksa kontinuitas wajah, pakaian, properti, lokasi, dan gaya.

@@ -126,6 +126,20 @@ Tanggal pemeriksaan: 21 Desember 2026
 
 ---
 
+## Klaim 10: Contoh ilustratif — perusahaan dengan kekayaan 100 ribu, 10 lembar saham, tiap lembar bernilai 10 ribu
+
+**Status:** Contoh ilustratif (bukan klaim fakta)
+
+**Sumber:** Tidak ada (angka hipotetis untuk contoh pemahaman)
+
+**Bukti:** Tidak tersedia (contoh ilustratif, bukan data perusahaan nyata)
+
+**Konteks dan keterbatasan:** Angka 100 ribu, 10 lembar, dan 10 ribu per lembar adalah contoh hipotetis untuk membantu pemahaman konsep pembagian nilai saham. Ini bukan data perusahaan nyata dan tidak perlu diverifikasi ke sumber primer. Jangan tampilkan angka ini sebagai data pasar nyata dalam visual.
+
+**Tindakan:** Pastikan arahan visual menandai diagram sebagai ilustrasi abstrak, bukan data perusahaan nyata.
+
+---
+
 ## Klaim 10: Belajar terus dan investasi dengan bijak
 
 **Status:** Belum terverifikasi (saran umum, bukan klaim faktual)
@@ -137,8 +151,6 @@ Tanggal pemeriksaan: 21 Desember 2026
 **Konteks dan keterbatasan:** Saran umum yang tidak dapat diverifikasi terhadap sumber primer.
 
 ---
-
-## Sumber primer yang berhasil diverifikasi
 
 | No | Sumber | Penerbit | Tanggal diakses | Isi yang diverifikasi |
 |----|--------|----------|-----------------|----------------------|
