@@ -26,7 +26,8 @@ Repository ini mengelola materi teks untuk produksi animasi AI dengan **video pa
 Setiap topik memiliki dua file produksi utama:
 
 - `naskah-voice.md`: hanya berisi kata-kata yang benar-benar diucapkan. Tidak boleh berisi judul, metadata, timestamp, label pembicara, arahan emosi, visual, kamera, musik, efek suara, prompt, atau catatan produksi.
-- `arahan-video.md`: berisi arahan visual, storyboard, shot, gerakan, kamera, kontinuitas, dan prompt. Kutipan narasi harus sama persis dengan naskah voice dan hanya menjadi penanda sinkronisasi.\n- `arahan-audio.md`: panduan generate audio per segmen, berisi pembicara, pemilihan model suara manual per kalimat bila diwajibkan aplikasi, serta tag audio inline yang diperlukan. Teks ucapan harus cocok dengan naskah voice; tag tidak dimasukkan ke file voice.
+- `arahan-video.md`: berisi arahan visual, storyboard, shot, gerakan, kamera, kontinuitas, dan prompt. Kutipan narasi harus sama persis dengan naskah voice dan hanya menjadi penanda sinkronisasi.
+- `arahan-audio.md`: panduan generate audio per segmen, berisi pembicara, pemilihan model suara manual per kalimat bila diwajibkan aplikasi, serta tag audio inline yang diperlukan. Teks ucapan harus cocok dengan naskah voice; tag tidak dimasukkan ke file voice.
 
 File pendukung:
 - `riset-sumber.md`: catatan klaim, bukti, sumber, konteks, dan tanggal pemeriksaan; wajib bila video memuat informasi faktual yang memerlukan riset.
@@ -138,7 +139,8 @@ Skill yang tersedia wajib digunakan saat tugas membutuhkannya, bukan sekadar dis
 ## Skill dan command
 
 - Produksi menyeluruh: `.agents/skills/video-panjang-produksi/SKILL.md`.
-- Penulisan voice: `.agents/skills/video-panjang-naskah/SKILL.md`.\n- Arahan audio dan multi-voice: `.agents/skills/video-panjang-audio/SKILL.md`.
+- Penulisan voice: `.agents/skills/video-panjang-naskah/SKILL.md`.
+- Arahan audio dan multi-voice: `.agents/skills/video-panjang-audio/SKILL.md`.
 - Arahan visual: `.agents/skills/video-panjang-arahan-video/SKILL.md`.
 - Peracikan ucapan: `.agents/skills/peracikan-ucapan-natural/SKILL.md`.
 - Verifikasi fakta: `.agents/skills/verifikasi-fakta-dan-sumber/SKILL.md`.

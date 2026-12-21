@@ -18,7 +18,8 @@ topik/
 ```
 
 - `naskah-voice.md`: hanya teks ucapan final untuk generator suara.
-- `arahan-video.md`: arahan visual per adegan/shot, dikaitkan dengan kutipan voice yang identik.\n- `arahan-audio.md`: arahan generate audio per segmen, termasuk pembicara, pemilihan model suara manual per kalimat bila diwajibkan aplikasi, dan tag ekspresi yang ditempel langsung sebelum ucapan.
+- `arahan-video.md`: arahan visual per adegan/shot, dikaitkan dengan kutipan voice yang identik.
+- `arahan-audio.md`: arahan generate audio per segmen, termasuk pembicara, pemilihan model suara manual per kalimat bila diwajibkan aplikasi, dan tag ekspresi yang ditempel langsung sebelum ucapan.
 - `riset-sumber.md`: catatan verifikasi, data, referensi, dan sumber; digunakan bila diperlukan.
 
 ## Alur produksi empat tahap
@@ -47,7 +48,8 @@ Jangan membuat folder `shorts/` atau mengunggah media besar ke repository.
 
 ## Standar konten
 
-- Bahasa Indonesia dan satu pembicara sebagai default. Jika ada beberapa karakter, setiap dialog harus memiliki identitas pembicara yang jelas.\n- Tag audio hanya digunakan bila diperlukan dan harus mengikuti daftar resmi `tag.md`; tag ditempel inline sebelum bagian ucapan yang dipengaruhi.
+- Bahasa Indonesia dan satu pembicara sebagai default. Jika ada beberapa karakter, setiap dialog harus memiliki identitas pembicara yang jelas.
+- Tag audio hanya digunakan bila diperlukan dan harus mengikuti daftar resmi `tag.md`; tag ditempel inline sebelum bagian ucapan yang dipengaruhi.
 - Naskah terdengar seperti seseorang berbicara langsung kepada pendengar, bukan membacakan artikel.
 - Pembahasan harus runtut, cukup konteks, dan tidak mengulang demi durasi.
 - Klaim faktual wajib diverifikasi dan dapat ditelusuri ke sumber.
