@@ -15,6 +15,11 @@ Repositori ini digunakan untuk pengelolaan dan pembuatan banyak naskah video pen
 5. Semua pesan commit harus dalam Bahasa Indonesia, satu baris, singkat dan jelas.
 6. Setiap naskah video disusun dalam Bahasa Indonesia, satu pembicara (solo), target audiens umum, durasi under 1 menit, kecuali terdapat instruksi lain dari pengguna.
 
+## Penggunaan Skill
+
+- Untuk tugas ide, konsep, naskah, storyboard, prompt adegan AI, perencanaan voice-over/audio, subtitle, atau timeline editing, baca dan ikuti `.agents/skills/video-short-naskah.md` sebelum bekerja.
+- Gunakan skill tersebut sebagai panduan perencanaan produksi berbasis teks. Batas repositori tetap berlaku: jangan membuat atau merender video, animasi, gambar, audio, atau media lain.
+
 ## Konvensi Naskah (Global)
 
 - Judul naskah ditulis di bagian atas file sebagai heading (`# Judul`).
