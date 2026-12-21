@@ -17,10 +17,14 @@ Repositori ini digunakan untuk pengelolaan dan pembuatan banyak naskah video pen
 7. Jangan melakukan commit tanpa persetujuan dari pengguna.
 8. Sebelum mengedit atau menambah sebuah file, wajib memuat skill yang relevan dengan tugas tersebut terlebih dahulu.
 9. AI dilarang berhalusinansi dan dilarang berasumsi. Hanya tulis atau ubah berdasarkan informasi yang tertulis dalam file yang ada, atau instruksi eksplisit dari pengguna.
+10. Setiap naskah wajib mengikuti gaya tutur alami: tulis seolah-olah pembicara sedang berbicara langsung kepada pendengarnya, bukan membacakan artikel, laporan, atau tulisan formal.
+11. Saat menulis atau merevisi naskah, wajib terapkan `.agents/skills/peracikan-ucapan-natural/SKILL.md` bersama `.agents/skills/video-short-naskah/SKILL.md`. Jangan hanya mengandalkan tata bahasa; uji hasilnya dari sudut pandang pendengar yang hanya mendengar suara.
 
 ## Penggunaan Skill
 
-- Untuk tugas ide, konsep, naskah, storyboard, prompt adegan AI, perencanaan voice-over/audio, subtitle, atau timeline editing, baca dan ikuti `.agents/skills/video-short-naskah.md` sebelum bekerja.
+- Untuk tugas ide, konsep, naskah, storyboard, prompt adegan AI, perencanaan voice-over/audio, subtitle, atau timeline editing, baca dan ikuti `.agents/skills/video-short-naskah/SKILL.md` sebelum bekerja.
+- Untuk setiap tugas yang menghasilkan atau merevisi narasi, dialog, voice-over, atau kalimat yang akan diucapkan, baca dan ikuti `.agents/skills/peracikan-ucapan-natural/SKILL.md` bersama skill naskah.
+- Untuk klaim faktual, angka, data, sejarah, sains, keuangan, atau informasi pengetahuan umum, gunakan juga `.agents/skills/verifikasi-fakta-dan-sumber/SKILL.md`.
 - Gunakan skill tersebut sebagai panduan perencanaan produksi berbasis teks. Batas repositori tetap berlaku: jangan membuat atau merender video, animasi, gambar, audio, atau media lain.
 
 ## Konvensi Naskah (Global)
@@ -28,7 +32,7 @@ Repositori ini digunakan untuk pengelolaan dan pembuatan banyak naskah video pen
 - Judul naskah ditulis di bagian atas file sebagai heading (`# Judul`).
 - Struktur naskah: Pembuka → Isi → Penutup.
 - Tandai waktu (timestamp) untuk setiap adegan jika diperlukan.
-- Gunakan Bahasa Indonesia yang baik dan benar.
+- Gunakan Bahasa Indonesia yang baik dan benar, tetapi jangan mengorbankan kealamian bahasa lisan demi gaya formal.
 - Setiap topik video disimpan dalam direktori sendiri atau file Markdown terpisah dengan nama yang jelas.
 
 ## Izin
