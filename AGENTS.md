@@ -1,47 +1,79 @@
 # AGENTS.md
 
-Ini adalah instruksi global untuk agen yang bekerja di repositori `video_short`. Aturan ini berlaku untuk seluruh direktori dan semua naskah video pendek (short-form video) yang dibuat di repo ini.
+Instruksi global untuk seluruh pekerjaan di repository `video_short`.
 
-## Tujuan Repositori
+## Tujuan repository
 
-Repositori ini digunakan untuk pengelolaan dan pembuatan banyak naskah video pendek (short-form video) dalam berbagai topik. Naskah disimpan dalam format Markdown.
+Repository ini menyimpan materi produksi video berbasis teks Markdown. Setiap topik video memiliki dua file produksi utama yang terpisah: naskah khusus voice dan arahan khusus video. Catatan riset/sumber dapat menjadi dokumen pendukung tersendiri bila diperlukan untuk verifikasi fakta.
 
-## Aturan Global (Berlaku Seluruh Repo)
+## Aturan global
 
-1. Sebelum melakukan tugas apa pun terkait repositori, baca `AGENTS.md` pada root dan setiap `AGENTS.md` yang berlaku di direktori induk atau direktori target.
-2. Jika file `AGENTS.md` tidak ditemukan atau gagal dibaca, laporkan dan hentikan pekerjaan yang bergantung padanya.
-3. Jangan mengandalkan ingatan atau menganggap file sudah dibaca.
-4. Semua komunikasi — termasuk naskah video, ide, diskusi, dan balasan kepada pengguna — harus selalu dalam Bahasa Indonesia. Jangan menggunakan bahasa Inggris.
-5. Semua pesan commit harus dalam Bahasa Indonesia, satu baris, singkat dan jelas.
-6. Setiap naskah video disusun dalam Bahasa Indonesia, satu pembicara (solo), target audiens umum, durasi under 1 menit, kecuali terdapat instruksi lain dari pengguna.
-7. Jangan melakukan commit tanpa persetujuan dari pengguna.
-8. Sebelum mengedit atau menambah sebuah file, wajib memuat skill yang relevan dengan tugas tersebut terlebih dahulu.
-9. AI dilarang berhalusinansi dan dilarang berasumsi. Hanya tulis atau ubah berdasarkan informasi yang tertulis dalam file yang ada, atau instruksi eksplisit dari pengguna.
-10. Setiap naskah wajib mengikuti gaya tutur alami: tulis seolah-olah pembicara sedang berbicara langsung kepada pendengarnya, bukan membacakan artikel, laporan, atau tulisan formal.
-11. Saat menulis atau merevisi naskah, wajib terapkan `.agents/skills/peracikan-ucapan-natural/SKILL.md` bersama `.agents/skills/video-short-naskah/SKILL.md`. Jangan hanya mengandalkan tata bahasa; uji hasilnya dari sudut pandang pendengar yang hanya mendengar suara.
+1. Sebelum bekerja, baca instruksi root dan setiap `AGENTS.md` yang berlaku pada direktori target.
+2. Gunakan Bahasa Indonesia untuk komunikasi dan materi produksi. Pertahankan nama resmi model, fitur, API, dan parameter teknis bila diperlukan.
+3. Default: satu pembicara, audiens umum, video di bawah satu menit, kecuali pengguna menentukan lain.
+4. Tulis naskah sebagai ucapan alami yang berbicara langsung kepada pendengar, bukan artikel atau laporan yang dibacakan.
+5. Jangan mengarang fakta, angka, kutipan, sumber, atau detail kejadian. Untuk klaim faktual, wajib ikuti `.agents/skills/verifikasi-fakta-dan-sumber/SKILL.md`.
+6. Sebelum membuat atau mengubah file, baca skill yang relevan.
+7. Jangan melakukan commit tanpa persetujuan eksplisit pengguna. Pesan commit harus singkat dalam Bahasa Indonesia.
+8. Jangan mengubah `.kilo2/kilo2.json` tanpa instruksi eksplisit.
+9. Jangan membuat atau merender video, animasi, gambar, audio, atau media biner di repository. Simpan hanya materi berbasis teks.
 
-## Penggunaan Skill
+## Standar dua file produksi
 
-- Untuk tugas ide, konsep, naskah, storyboard, prompt adegan AI, perencanaan voice-over/audio, subtitle, atau timeline editing, baca dan ikuti `.agents/skills/video-short-naskah/SKILL.md` sebelum bekerja.
-- Untuk setiap tugas yang menghasilkan atau merevisi narasi, dialog, voice-over, atau kalimat yang akan diucapkan, baca dan ikuti `.agents/skills/peracikan-ucapan-natural/SKILL.md` bersama skill naskah.
-- Untuk klaim faktual, angka, data, sejarah, sains, keuangan, atau informasi pengetahuan umum, gunakan juga `.agents/skills/verifikasi-fakta-dan-sumber/SKILL.md`.
-- Gunakan skill tersebut sebagai panduan perencanaan produksi berbasis teks. Batas repositori tetap berlaku: jangan membuat atau merender video, animasi, gambar, audio, atau media lain.
+Setiap video/topik yang diproduksi harus memiliki dua file utama di direktori topiknya:
 
-## Konvensi Naskah (Global)
+- `naskah-voice.md`: hanya berisi teks yang benar-benar diucapkan. Tidak boleh berisi judul, metadata, timestamp, label pembicara, arahan emosi, ekspresi, visual, kamera, musik, efek suara, prompt, atau catatan produksi. Paragraf dan tanda baca boleh dipakai untuk membantu jeda, tetapi seluruh isi harus dapat langsung diberikan ke generator voice tanpa dibersihkan.
+- `arahan-video.md`: berisi panduan visual per adegan dan per kalimat. Setiap kutipan narasi harus sama persis dengan teks di `naskah-voice.md`. Kutipan hanya menjadi penanda sinkronisasi, bukan teks tambahan untuk voice. Jangan menulis ulang, meringkas, atau mengubah narasi di file ini.
 
-- Judul naskah ditulis di bagian atas file sebagai heading (`# Judul`).
-- Struktur naskah: Pembuka → Isi → Penutup.
-- Tandai waktu (timestamp) untuk setiap adegan jika diperlukan.
-- Gunakan Bahasa Indonesia yang baik dan benar, tetapi jangan mengorbankan kealamian bahasa lisan demi gaya formal.
-- Setiap topik video disimpan dalam direktori sendiri atau file Markdown terpisah dengan nama yang jelas.
+### Isi arahan video
 
-## Izin
+Untuk setiap kalimat atau unit ucapan yang perlu divisualkan, jelaskan secara spesifik:
+- nomor adegan, urutan, dan perkiraan durasi/timing;
+- kutipan kalimat yang persis sama dengan file voice;
+- subjek/karakter dan aksi yang terlihat;
+- ekspresi wajah, bahasa tubuh, dan perubahan emosi;
+- suasana adegan, latar, waktu, cuaca, properti, dan pencahayaan;
+- komposisi, ukuran shot, sudut, serta gerakan kamera;
+- gerakan animasi dari kondisi awal ke kondisi akhir;
+- transisi dan hubungan dengan adegan berikutnya;
+- prompt siap pakai untuk generator gambar/video bila diperlukan;
+- batasan/negative prompt bila generator mendukungnya.
 
-- Perintah shell umum (tsc, eslint, rg, grep, git, dll.) diizinkan untuk agen `ask`.
-- Jangan mengubah file `.env`.
-- Jangan mengubah konfigurasi di `.kilo2/kilo2.json` tanpa instruksi eksplisit dari pengguna.
-- Jangan menjadikan `.kilo2` sebagai symlink; biarkan tetap berupa direktori biasa.
+Satu adegan sebaiknya memiliki satu aksi visual utama. Arahan visual harus membantu menjelaskan atau memperkuat ucapan, bukan menggambarkan hal yang tidak berkaitan. Tetapkan panduan konsistensi karakter, gaya, dan lokasi agar tidak berubah tanpa alasan cerita.
 
-## Cakupan Kerja Repositori
+## Aturan sinkronisasi dan revisi
 
-Repositori ini hanya digunakan untuk membuat naskah, ide, dan ekspresi lewat teks (Markdown). Kami tidak menghasilkan video, animasi, atau media lain di sini.
+1. `naskah-voice.md` adalah sumber kebenaran untuk semua kata yang diucapkan.
+2. `arahan-video.md` wajib merujuk ke kalimat yang ada di file voice dan mempertahankan teksnya secara persis.
+3. Jangan menambahkan dialog, narasi, teks voice, atau kalimat baru hanya di file arahan video.
+4. Jika naskah voice berubah, cari semua kutipan terkait di arahan video dan sinkronkan tanpa mengubah maksud visual yang masih sesuai.
+5. Jika arahan visual berubah, jangan mengubah file voice.
+6. Jika satu kalimat dipecah menjadi beberapa shot, ulangi kutipan yang sama sebagai acuan atau rujuk rentang kalimat yang jelas; jangan membuat versi narasi alternatif.
+7. Sebelum menyerahkan hasil, bandingkan seluruh kutipan di arahan video dengan file voice dan pastikan tidak ada kalimat yang hilang, berubah, atau muncul hanya di salah satu sisi.
+8. Jangan memasukkan catatan sumber atau proses verifikasi ke file voice. Simpan sebagai dokumen pendukung terpisah jika diperlukan.
+
+## Penggunaan skill
+
+- Penulisan/revisi voice: `.agents/skills/video-short-naskah/SKILL.md` dan `.agents/skills/peracikan-ucapan-natural/SKILL.md`.
+- Arahan adegan, storyboard, prompt, ekspresi, animasi, dan kamera: `.agents/skills/video-short-arahan-video/SKILL.md`.
+- Klaim faktual: `.agents/skills/verifikasi-fakta-dan-sumber/SKILL.md`.
+- Produksi menyeluruh: gunakan skill produksi video yang relevan dan tetap hasilkan dua file utama secara terpisah.
+
+## Struktur topik
+
+Contoh:
+
+```text
+topik/nama-topik/
+├── naskah-voice.md
+├── arahan-video.md
+└── catatan-sumber.md  # bila diperlukan untuk riset/verifikasi
+```
+
+Jangan membuat file gabungan yang mencampur teks voice dengan instruksi visual sebagai pengganti dua file utama.
+
+## Izin dan batasan
+
+- Periksa status dan diff sebelum commit; commit hanya file yang relevan.
+- Jangan amend commit lama, force push, mengubah workflow CI, atau memicu build/deploy kecuali diminta secara eksplisit.
+- Jangan mengubah file rahasia seperti `.env`.

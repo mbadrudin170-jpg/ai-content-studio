@@ -1,22 +1,35 @@
 # video_short
 
-Repositori ini digunakan untuk pengelolaan dan pembuatan banyak naskah video pendek (short-form video) dalam berbagai topik. Semua naskah disimpan dalam format Markdown.
+Repository ini mengelola materi produksi video animasi berbasis AI dalam format teks Markdown. File produksi setiap topik dipisahkan berdasarkan tujuan agar teks voice dapat langsung digunakan pada generator suara dan arahan visual dapat diproses secara terpisah oleh generator video.
 
-## Struktur Repositori
+## Struktur topik
 
-Setiap topik video disimpan dalam direktori sendiri atau file Markdown terpisah dengan nama yang jelas. Contoh:
+Setiap topik video memiliki dua file utama:
 
-- `saham/naskah.md` — naskah video topik saham
-- `saham/README.md` — deskripsi topik saham
+```text
+topik/nama-topik/
+├── naskah-voice.md
+└── arahan-video.md
+```
 
-## Konvensi Naskah
+- **`naskah-voice.md`** hanya berisi kalimat yang benar-benar diucapkan. Tidak ada judul, timestamp, label, arahan ekspresi, atau instruksi produksi.
+- **`arahan-video.md`** berisi panduan adegan per kalimat: kutipan narasi yang identik dengan file voice, ekspresi, aksi, suasana, latar, pencahayaan, kamera, gerakan animasi, transisi, dan prompt generator bila diperlukan.
 
-- Judul naskah ditulis di bagian atas file sebagai heading (`# Judul`).
-- Struktur naskah: Pembuka → Isi → Penutup.
-- Tandai waktu (timestamp) untuk setiap adegan jika diperlukan.
-- Gunakan Bahasa Indonesia yang baik dan benar.
-- Setiap naskah disusun dalam Bahasa Indonesia, satu pembicara (solo), target audiens umum, durasi under 1 menit, kecuali terdapat instruksi lain dari pengguna.
+Kutipan narasi pada kedua file harus sama persis. File voice menjadi sumber kebenaran kata-kata yang diucapkan; file arahan video tidak boleh menambah atau mengubah narasi.
 
-## Aturan Global
+Catatan riset dan sumber dapat disimpan sebagai dokumen pendukung terpisah jika topik memuat klaim faktual. Jangan mencampurkan catatan tersebut ke file voice.
 
-Lihat `AGENTS.md` di root repositori untuk aturan lengkap yang berlaku untuk seluruh direktori dan semua naskah.
+## Standar penulisan
+
+- Bahasa Indonesia, satu pembicara, dan audiens umum sebagai default.
+- Gaya tutur alami, seolah-olah pembicara berbicara langsung kepada pendengar.
+- Durasi di bawah satu menit sebagai default, kecuali ditentukan lain.
+- Semua klaim faktual harus diperiksa dan memiliki sumber yang dapat ditelusuri.
+
+## Panduan agen
+
+Baca `AGENTS.md` sebelum bekerja. Skill Kilo Code berada di `.agents/skills/`; gunakan skill penulisan voice, arahan video, dan verifikasi fakta sesuai kebutuhan.
+
+## Batas repository
+
+Repository ini hanya menyimpan materi berbasis teks. Jangan membuat atau merender video, animasi, gambar, audio, atau media biner di sini.
