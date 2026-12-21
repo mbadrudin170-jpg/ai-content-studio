@@ -29,3 +29,7 @@ Repositori ini digunakan untuk pengelolaan dan pembuatan banyak naskah video pen
 - Jangan mengubah file `.env`.
 - Jangan mengubah konfigurasi di `.kilo2/kilo2.json` tanpa instruksi eksplisit dari pengguna.
 - Jangan menjadikan `.kilo2` sebagai symlink; biarkan tetap berupa direktori biasa.
+
+## Cakupan Kerja Repositori
+
+Repositori ini hanya digunakan untuk membuat naskah, ide, dan ekspresi lewat teks (Markdown). Kami tidak menghasilkan video, animasi, atau media lain di sini.
