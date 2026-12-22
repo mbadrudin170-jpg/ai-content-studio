@@ -58,6 +58,8 @@ description: Wajib dibaca saat [kondisi spesifik]; menjelaskan kapan skill ini h
 
 ## Kapan wajib digunakan
 
+## Gotchas
+
 ...
 
 [Bagian lain sesuai kebutuhan]
@@ -104,6 +106,8 @@ Langkah pendaftaran:
 - Jangan melewati pembacaan `SKILL.md` yang sudah ada sebelum mengeditnya.
 - Jangan mengaku telah memuat skill yang file-nya tidak ditemukan atau gagal dibaca.
 - Setiap skill **wajib** menyertakan di `description` (front matter) kapan skill tersebut wajib dibaca oleh AI. Tanpa penjelasan kapan wajib dibaca, skill tidak dianggap lengkap.
+- Setiap skill **wajib** menyertakan bagian `## Kapan wajib digunakan` (When to Use) yang menjelaskan kapan skill harus dibaca/diterapkan. Tanpa bagian ini, skill tidak dianggap lengkap.
+- Setiap skill **wajib** menyertakan bagian `## Gotchas` yang berisi perangkap/kesalahan umum yang perlu dihindari. Tanpa bagian ini, skill tidak dianggap lengkap.
 - Selalu ikuti `AGENTS.md` dan semua file di `.agents/rules/`.
 
 ## Alur kerja wajib

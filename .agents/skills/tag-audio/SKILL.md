@@ -30,4 +30,10 @@ Bertindak sebagai pemelihara konsistensi tag audio. Setiap penggunaan tag harus 
 2. Tag ditulis inline sebelum kata yang dipengaruhi.
 3. Jangan memasukkan tag ke `naskah-voice.md`; tag hanya di arahan audio.
 4. Konsisten dengan naskah voice final.
+
+## Gotchas
+
+- Jangan mencampur tag ElevenLabs dan Gemini dalam satu file/voice tanpa pemisahan model.
+- Jangan memasukkan tag ke naskah-voice.md.
+- Tag yang tidak didukung model dapat dibaca sebagai teks.
 path: /home/thefarmercompanyba/video_short/.agents/skills/tag-audio/SKILL.md
