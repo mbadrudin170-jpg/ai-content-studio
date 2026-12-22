@@ -48,6 +48,7 @@ Perlakukan ide, catatan, atau potongan kalimat sebagai bahan untuk memahami maks
 - Hindari gaya artikel, makalah, laporan, atau presentasi formal.
 - Variasikan panjang kalimat, tetapi hindari kalimat terlalu panjang untuk satu tarikan ucapan.
 - Hindari nada ucapan monoton; susun teks dengan variasi ritme, tekanan kata, dan alur pemikiran agar pendengar tidak bosan dan tetap tertarik hingga akhir.
+- Perbanyak penggunaan tanda baca yang mengatur ritme suara: koma, titik, tanda tanya, seru, titik koma, dan titik dua. Gunakan tanda baca ini sebagai arahan jeda dan cengkok suara agar ritme ucapan tidak datar dan ada variasi intonasi.
 - Jelaskan istilah teknis sebelum menggunakannya jika diperlukan.
 - Jangan memakai bahasa gaul, dramatisasi, atau CTA secara otomatis.
 
