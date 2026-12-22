@@ -42,6 +42,43 @@ Format: daftar berurutan (Judul, Penerbit, Tanggal diakses, Tautan, Digunakan un
    - Madu dipanen sebelum matang memiliki kadar air lebih tinggi, berisiko fermentasi dan basi.
    - Tips penyimpanan: wadah kedap udara tertutup rapat, tempat sejuk kering, suhu ruangan sekitar -10 hingga 20º Celsius, gunakan peralatan bersih dan steril, tutup rapat setiap kali habis pakai, bisa disimpan di kulkas (akan memadat, bisa dipanaskan dengan api kecil).
 
+4. **Judul:** Manfaat Madu untuk Kesehatan dan Jenis-Jenisnya
+   **Penerbit:** Kementerian Kesehatan Republik Indonesia — Direktorat Jenderal Kesehatan Lanjutan (artikel oleh Siti Nurdjanah.S.Kep.,Ners RSUP dr. Sardjito Yogyakarta, diterbitkan 24 Juli 2024)
+   **Tanggal diakses:** 22 Desember 2026
+   **Tautan:** https://keslan.kemkes.go.id/view_artikel/3509/manfaat-madu-untuk-kesehatan-dan-jenis-jenisnya
+   **Digunakan untuk:**
+   - Madu disebut sebagai bahan alami tanpa campuran, pemanis yang lebih baik dari gula putih.
+   - Kandungan gula tinggi dalam madu menghasilkan efek osmotik yang menghambat pertumbuhan bakteri.
+   - Madu mengeluarkan hidrogen peroksida melalui reaksi enzimatik, memberikan aktivitas antibakteri tanpa merusak jaringan.
+   - Madu mengandung komponen fitokimia yang berkontribusi pada aktivitas antibakteri.
+   - Berbagai jenis madu memiliki sifat antimikroba yang efektif.
+   - Madu mentah efektif untuk menyembuhkan luka, termasuk luka bakar, abrasi, dan infeksi jamur.
+   - Pantangan konsumsi: hindari makanan tinggi gula, jangan bersama obat pengencer darah, hindari madu yang dipanaskan (hasilkan senyawa berbahaya), jangan langsung tidur setelah minum madu.
+
+5. **Judul:** 11 Rekomendasi Madu yang Bagus dan Cara Memilihnya
+   **Penerbit:** Hello Sehat (ulasan produk kesehatan, ditinjau medis oleh dr. Fenti Erlianti, terakhir diperbarui 13/11/2026)
+   **Tanggal diakses:** 22 Desember 2026
+   **Tautan:** https://hellosehat.com/nutrisi/fakta-gizi/rekomendasi-madu-yang-bagus/
+   **Digunakan untuk:**
+   - Cara memilih madu bagus: periksa komposisi (100% madu), nomor registrasi BPOM, sumber nektar, kondisi kemasan, informasi penyajian.
+   - Standar Nasional Indonesia SNI 8664:2018 tentang madu mencakup parameter kadar air dan sukrosa.
+   - Tes rumahan (membakar, mencampur air, semut) tidak dapat dijadikan bukti tunggal kemurnian madu.
+   - Jangan memberikan madu pada bayi di bawah 1 tahun (risiko botulisme).
+   - Jika diabetes atau kondisi medis tertentu, konsultasi konsumsi madu dengan dokter.
+   - Jangan konsumsi jika alergi produk lebah.
+   - Konsumsi dalam jumlah yang sesuai; madu tetap mengandung gula, bukan pemanis rendah gula.
+
+6. **Judul:** 5 Jenis Madu Terbaik untuk Imunitas Tubuh
+   **Penerbit:** CNN Indonesia (artikel gaya hidup/kesehatan, Sabtu 07 Nov 2020 21:05 WIB)
+   **Tanggal diakses:** 22 Desember 2026
+   **Tautan:** https://www.cnnindonesia.com/gaya-hidup/20201104092922-255-565682/5-jenis-madu-terbaik-untuk-imunitas-tubuh
+   **Digunakan untuk:**
+   - Madu kaya antioksidan dari asam organik dan senyawa fenolik seperti flavonoid.
+   - Konsumsi antioksidan tinggi dikaitkan dengan sistem imunitas tubuh yang lebih baik.
+   - Jenis madu dan karakteristiknya: clover honey (flavonoid tinggi, asam fenolik), manuka (antibakteri tinggi, antioksidan, antiperadangan), buckwheat (antioksidan sangat tinggi), bunga liar (antioksidan tinggi, menekan batuk, mencegah alergi), akasia (tinggi fruktosa, rendah glukosa, kaya flavonoid, melawan bakteri).
+   - Konsumsi madu sekitar 1-2 sendok setiap hari dapat membantu meningkatkan imunitas tubuh.
+   - Sumber klaim: beberapa informasi diutip dari Diet Hive dan Health Line.
+
 ## Keluasan klaim dan status
 
 | Klaim | Status | Keterbatasan / konteks |
@@ -64,6 +101,18 @@ Format: daftar berurutan (Judul, Penerbit, Tanggal diakses, Tautan, Digunakan un
 | Madu kemasan bisa dicampuri sirup gula jagung atau pemanis murah → bisa basi | Terverifikasi | Artikel Hellosehat menyebut risiko pencemaran madu kemasan. |
 | Spora C. botulinum ditemukan dalam beberapa sampel madu, berbahaya untuk bayi | Terverifikasi | Hellosehat mengutip Healthline; konsisten dengan peringatan bayi di bawah satu tahun. |
 | Penyimpanan madu: wadah kedap udara tertutup rapat, suhu ruangan -10 hingga 20°C, gunakan peralatan bersih dan steril | Terverifikasi | Tips penyimpanan dari artikel Hellosehat. |
+| Madu adalah bahan alami tanpa campuran, pemanis yang lebih baik dari gula putih | Terverifikasi | Sumber Kemenkes Ditjen Kesehatan Lanjutan. |
+| Kandungan gula tinggi dalam madu menghasilkan efek osmotik yang menghambat bakteri | Terverifikasi | Sumber Kemenkes; konsisten dengan penjelasan ilmiah tentang daya tahan madu. |
+| Madu mengandung hidrogen peroksida melalui reaksi enzimatik, memberikan aktivitas antibakteri | Terverifikasi | Sumber Kemenkes; konsisten dengan penjelasan tentang enzim glukosa oksidase. |
+| Madu mentah efektif untuk penyembuhan luka (luka bakar, abrasi, infeksi jamur) | Terverifikasi | Sumber Kemenkes; manfaat kesehatan madu, bukan terkait daya tahan simpan. |
+| Jangan memanaskan madu karena bisa menghasilkan senyawa berbahaya | Terverifikasi | Pantangan konsumsi dari sumber Kemenkes. |
+| Tes rumahan tidak dapat dijadikan bukti tunggal kemurnian madu | Terverifikasi | Hello Sehat; peringatan konsumen mengenai verifikasi kemurnian. |
+| Standar Nasional Indonesia SNI 8664:2018 mencakup parameter kadar air dan sukrosa madu | Terverifikasi | Standar mutu madu di Indonesia dari Hello Sehat. |
+| Madu tetap mengandung gula, bukan pemanis rendah gula | Terverifikasi | Hello Sehat; konteks konsumsi madu bagi konsumen. |
+| Madu kaya antioksidan dari asam organik dan senyawa fenolik seperti flavonoid | Terverifikasi | Sumber CNN Indonesia (sumber sekunder); konsisten dengan penjelasan manfaat madu. |
+| Konsumsi antioksidan tinggi dikaitkan dengan sistem imunitas tubuh yang lebih baik | Terverifikasi | Sumber CNN Indonesia (sumber sekunder); klaim kaitan, bukan kausalitas mutlak. |
+| Jenis madu dan karakteristiknya (clover, manuka, buckwheat, bunga liar, akasia) | Terverifikasi | Sumber CNN Indonesia (sumber sekunder); deskriptif, bukan klaim ilmu mutlak. |
+| Konsumsi madu sekitar 1-2 sendok setiap hari dapat membantu meningkatkan imunitas tubuh | Perlu konteks | Sumber CNN Indonesia; "membantu meningkatkan" adalah klaim kaitan, bukan jaminan; konsumsi madu tetap mengandung gula dan perlu disesuaikan dengan kondisi kesehatan individu. |
 
 ## Tanggal pemeriksaan
 Semua sumber dibuka dan diperiksa pada 22 Desember 2026.
