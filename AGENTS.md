@@ -136,22 +136,6 @@ Skill yang tersedia wajib digunakan saat tugas membutuhkannya, bukan sekadar dis
 6. Jika skill yang dibutuhkan tidak tersedia, tidak dapat dibaca, atau isinya tidak lengkap, jelaskan keterbatasan tersebut. Jangan mengaku telah memuat atau menerapkan skill yang belum dibaca.
 7. Jika tidak ada skill yang relevan, lanjutkan berdasarkan `AGENTS.md`, dokumentasi, dan aturan repository yang berlaku.
 
-## Skill dan command
-
-- Produksi menyeluruh video panjang: `.agents/skills/video-panjang-produksi/SKILL.md`.
-- Penulisan voice video panjang: `.agents/skills/video-panjang-naskah/SKILL.md`.
-- Arahan audio dan multi-voice video panjang: `.agents/skills/video-panjang-audio/SKILL.md`; daftar tag resmi: `tag_voice.md`.
-- Arahan visual video panjang: `.agents/skills/video-panjang-arahan-video/SKILL.md`.
-- Produksi menyeluruh video pendek: `.agents/skills/video-pendek-produksi/SKILL.md`.
-- Penulisan voice video pendek: `.agents/skills/video-pendek-naskah/SKILL.md`.
-- Arahan visual video pendek: `.agents/skills/video-pendek-arahan-video/SKILL.md`.
-- Peracikan ucapan: `.agents/skills/peracikan-ucapan-natural/SKILL.md`.
-- Verifikasi fakta: `.agents/skills/verifikasi-fakta-dan-sumber/SKILL.md`.
-- Pencarian sumber: `.kilo2/commands/mencari_info_web.md`.
-- Alur produksi: `.kilo2/commands/produksi_video_panjang.md`.
-- Penambahan pengetahuan skill: `.kilo2/commands/tambah_pengetahuan.md`.
-- Konsistensi arahan video: `.agents/skills/arahan-video-konsisten/SKILL.md` untuk memeriksa dan menjaga agar isi arahan-video konsisten dengan naskah final, riset, dan topik; baca sebelum menyusun atau merevisi arahan visual.
-
 ## Izin dan batasan
 
 - Periksa status dan diff sebelum commit; commit hanya file relevan.
