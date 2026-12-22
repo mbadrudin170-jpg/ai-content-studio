@@ -375,7 +375,8 @@ Berisi adegan 12, 13, 14, 15.
 
 
 #### Adegan 14 — Industri modern
-**Fungsi:** Menjelaskan industri batik abad ke-19–awal ke-20, peran keturunan Tionghoa dan Indo-Eropa, cap, pewarna sintetis, produksi lebih besar.
+**Fungsi:** Menjelaskan industri batik a
+bad ke-19–awal ke-20, peran keturunan Tionghoa dan Indo-Eropa, cap, pewarna sintetis, produksi lebih besar.
 **Durasi perkiraan:** 0:40
 **Kutipan voice (paragraf 32, 33, 34):**
 > Memasuki abad ke-19 hingga awal abad ke-20, perkembangan industri batik semakin pesat.
