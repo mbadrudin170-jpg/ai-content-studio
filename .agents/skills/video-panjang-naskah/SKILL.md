@@ -82,6 +82,8 @@ File `naskah-voice.md` hanya berisi kata-kata yang diucapkan:
 - tanpa arahan emosi, tempo, jeda dalam tanda kurung, atau visual;
 - tanpa sumber, komentar penulis, musik, efek suara, dan catatan editing.
 
+Sebelum menandai `NASKAH_FINAL`, periksa bahwa file ini tidak memuat tag ekspresi, tempo, atau jeda dalam tanda kurung. Bila kontrol audio diperlukan, susunnya di `arahan-audio.md`, bukan di naskah.
+
 Gunakan paragraf dan tanda baca sewajarnya. Simpan kerangka, timestamp, dan catatan produksi pada dokumen terpisah.
 
 ## Alur kerja
