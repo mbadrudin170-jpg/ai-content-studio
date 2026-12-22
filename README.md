@@ -1,6 +1,6 @@
 # video_short
 
-Repository ini mengelola materi teks untuk produksi animasi AI dengan **video panjang sebagai konten utama**. Shorts dibuat setelahnya dengan mengambil segmen dari video panjang, bukan sebagai proyek produksi terpisah.
+Repository ini mengelola materi teks untuk produksi animasi AI dengan **video panjang sebagai konten utama**, sekaligus mendukung Shorts sebagai format konten tersendiri. Shorts dapat dibuat melalui clipping video panjang atau diproduksi secara mandiri dari topik baru.
 
 ## Struktur topik
 
@@ -31,9 +31,16 @@ topik/
 
 Jika naskah berubah setelah arahan video dibuat, perbarui arahan yang terdampak dan ulangi analisis keselarasan sebelum generate. Perubahan naskah tidak mengharuskan penulisan ulang seluruh arahan jika bagian lain tetap valid.
 
-Setelah master selesai, pilih bagian yang kuat dan cukup konteks untuk dijadikan Shorts melalui clipping.
+## Jalur produksi Shorts
 
-Durasi video mengikuti kebutuhan topik dan kedalaman pembahasan. Tidak ada batas satu menit sebagai default. Shorts tidak mengharuskan generate ulang seluruh voice atau animasi; gunakan media master dan buat ulang hanya bagian yang memang membutuhkan perubahan.
+Shorts memiliki dua pilihan sumber:
+
+1. **Dari video panjang:** pilih segmen yang kuat dan cukup konteks dari video panjang master, lalu lakukan clipping. Pertahankan makna dan konteks asli; jangan mengarang timestamp.
+2. **Dari topik baru:** cari dan riset topik secara mandiri, tentukan satu pesan utama, lalu susun naskah dan arahan visual khusus video pendek. Jalur ini tidak harus menunggu video panjang.
+
+Video panjang tetap menjadi konten utama proyek, tetapi Shorts mandiri diperbolehkan sebagai jalur tambahan. Untuk keduanya, verifikasi klaim faktual dan simpan seluruh media hasil produksi secara lokal di luar repository.
+
+Durasi video mengikuti kebutuhan topik dan kedalaman pembahasan. Tidak ada batas satu menit sebagai default untuk video panjang. Shorts umumnya berdurasi di bawah 60 detik, tetapi durasi ditentukan oleh satu pesan utama dan kebutuhan visual, bukan target waktu yang dipaksakan.
 
 ## Penyimpanan
 
@@ -44,7 +51,7 @@ GitHub hanya menyimpan materi teks dan dokumentasi produksi. Simpan secara lokal
 - video Shorts hasil clipping;
 - seluruh media dan hasil editing lainnya.
 
-Jangan membuat folder `shorts/` atau mengunggah media besar ke repository.
+Jangan membuat folder `shorts/`. Materi teks Shorts mandiri disimpan di dalam folder topik masing-masing pada `topik/`. Jangan mengunggah media besar ke repository.
 
 ## Standar konten
 
