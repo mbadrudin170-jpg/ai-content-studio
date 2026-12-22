@@ -1,227 +1,188 @@
 ---
 name: render-animasi-cairo
-description: Wajib digunakan saat menyusun, menyesuaikan, atau merender kode animasi video berbasis Python Cairo (PyCairo) sebagai template standar untuk semua topik di repositori ini.
+description: Wajib digunakan saat merancang referensi visual, prompt animasi, potongan kode Python Cairo, atau implementasi rendering animasi untuk topik video di repositori ini.
 ---
 
-# Render Animasi Cairo (Template Standar Semua Topik)
+# Referensi Visual dan Rendering Animasi Cairo
 
 ## Tujuan
 
-Menyediakan standar kode rendering animasi video edukasi menggunakan Python dengan PyCairo dan NumPy, sehingga setiap topik di repositori dapat menggunakan template yang sama tanpa menimpa aturan produksi di `AGENTS.md`. Kode ini digunakan untuk menghasilkan frame visual yang disinkronkan dengan naskah voice, bukan untuk menyimpan media hasil render di repository.
+Menjaga karakter, objek, latar, dan gaya animasi tetap sesuai rancangan melalui dokumen Markdown yang berisi instruksi visual serta potongan kode Python Cairo sebagai referensi implementasi.
 
-Skill ini berlaku untuk seluruh topik video, tidak terbatas pada satu subjek tertentu.
+**Alur default bukan membuat skrip Python lengkap untuk setiap topik.** Buat dokumen referensi Markdown agar Claude Code memiliki prompt yang terarah sekaligus contoh kode konkret untuk menghasilkan visual sesuai keinginan. Skrip Python lengkap hanya dibuat ketika pengguna secara khusus meminta implementasi atau rendering.
 
-## Peran AI
+Skill ini berlaku untuk seluruh topik video di repository.
 
-Bertindak sebagai engineer rendering dan pemelihara template, bukan hanya menyalin kode topik lama.
+## Prinsip utama
 
-- Sesuaikan kode untuk topik baru tanpa merusak struktur template.
-- Pastikan setiap adegan visual tidak menambahkan narasi atau dialog yang tidak ada di `naskah-voice.md`.
-- Kutipan voice di arahan video harus identik persis dengan `naskah-voice.md`.
-- Jangan menyimpan video, audio, gambar hasil render, atau media biner ke dalam repository.
-- Jangan melakukan commit tanpa persetujuan eksplisit pengguna.
+1. Prompt menjelaskan hasil visual yang harus dibuat; potongan kode menunjukkan pola teknis yang diharapkan.
+2. Jangan hanya mengandalkan deskripsi teks untuk karakter atau objek yang bentuknya harus konsisten. Sertakan potongan kode yang memperjelas bentuk, proporsi, detail, atau cara menggambarnya.
+3. Gunakan pola fungsi dan helper yang kompatibel dengan renderer PyCairo proyek.
+4. Pisahkan referensi yang dapat digunakan ulang dari arahan yang khusus untuk satu topik.
+5. Jangan membuat kode lengkap atau file media sebagai keluaran default.
+6. Jangan mengubah naskah voice melalui dokumen atau kode visual. `naskah-voice.md` tetap menjadi sumber kebenaran ucapan.
+7. Semua hasil render dan media disimpan lokal di luar repository.
 
 ## Kapan wajib digunakan
 
 Gunakan skill ini ketika:
 
-- Membuat atau mengubah skrip rendering animasi untuk topik video baru.
-- Menyesuaikan palet warna, adegan, durasi, atau transisi visual.
-- Menggabungkan `naskah-voice.md` dengan arahan visual melalui kode rendering.
-- Menghasilkan pratinjau adegan (`sheet.png`) atau rentang frame untuk video MP4.
-- Memastikan sinkronisasi waktu adegan dengan durasi audio hasil generate.
+- Merancang karakter, objek, properti, latar, atau gaya visual dengan Python Cairo.
+- Membuat dokumen prompt animasi yang akan diberikan kepada Claude Code.
+- Menulis atau memperbarui potongan kode referensi untuk menggambar karakter dan objek.
+- Mengubah referensi visual menjadi skrip Python lengkap atas permintaan pengguna.
+- Memeriksa kompatibilitas kode animasi dengan pola renderer proyek.
 
-## Dependensi dan environment
+## Pilihan keluaran
 
-Pastikan tersedia sebelum menjalankan:
+Tentukan keluaran berdasarkan permintaan pengguna:
 
-- Python 3
-- PyCairo (`cairo`)
-- NumPy (`numpy`)
-- `ffmpeg` tersedia di PATH untuk enkode MP4
+### 1. Referensi Markdown (default)
 
-Repository hanya untuk materi teks dan dokumentasi produksi. Semua output render, keyframe, audio, dan media biner disimpan secara lokal di luar repository.
+Jika pengguna meminta rancangan karakter, objek, visual, atau prompt untuk Claude Code, buat atau perbarui dokumen Markdown. Jangan membuat skrip Python lengkap.
 
-## Struktur template kode
+Dokumen dapat ditempatkan pada direktori `visual/` di dalam folder topik. Gunakan nama yang menjelaskan isi, misalnya:
 
-Berikut adalah standar struktur file rendering yang harus diikuti:
+- `visual/karakter.md` — rancangan karakter dan potongan kode gambar karakter.
+- `visual/objek.md` — rancangan properti dan potongan kode objek.
+- `visual/latar.md` — rancangan lingkungan, latar, dan elemen pendukung.
+- `visual/prompt-animasi.md` — instruksi utama untuk Claude Code dalam menyusun animasi dari referensi visual.
 
-### 1. Konstanta kanvas
+Buat hanya dokumen yang dibutuhkan. Jangan membuat semua file tersebut secara otomatis jika satu dokumen sudah cukup.
 
-```python
-import cairo, math, random, sys, subprocess, numpy as np
+### 2. Implementasi Python lengkap (hanya jika diminta)
 
-W, H, FPS = 1920, 1080, 24
-```
+Jika pengguna secara eksplisit meminta skrip atau rendering:
 
-Ubah hanya jika brief topik menentukan resolusi atau frame rate yang berbeda. Jangan mengubah tanpa alasan.
+1. Baca seluruh dokumen referensi visual dan arahan video yang relevan.
+2. Periksa helper, konstanta, struktur, serta kontrak renderer yang sudah tersedia.
+3. Susun kode lengkap dengan mengikuti pola proyek.
+4. Jangan menduplikasi helper atau membuat sistem gambar baru jika renderer sudah menyediakan fungsi yang sesuai.
+5. Lakukan pemeriksaan atau rendering hanya jika environment dan dependensi tersedia serta pengguna meminta tahap tersebut.
 
-### 2. Helper warna dan utilitas
+## Struktur isi dokumen referensi
 
-```python
-def hx(h):
-    return tuple(int(h[i:i+2], 16) / 255 for i in (0, 2, 4))
+Pilih bagian yang relevan. Dokumen referensi karakter, misalnya, dapat memuat:
 
-PI = math.pi
+1. **Tujuan dan penggunaan** — fungsi karakter serta adegan/topik tempat karakter digunakan.
+2. **Deskripsi visual** — bentuk kepala, wajah, rambut, tubuh, pakaian, warna, proporsi, dan ciri pembeda.
+3. **Aturan konsistensi** — detail yang tidak boleh berubah antaradegan dan variasi yang diperbolehkan.
+4. **Potongan kode Python** — fungsi gambar karakter dan helper khusus yang diperlukan.
+5. **Ekspresi dan pose** — contoh kode atau parameter untuk ekspresi, arah pandang, dan pose.
+6. **Gerakan dasar** — pola fungsi atau parameter animasi yang dapat dipakai ulang.
+7. **Contoh pemakaian** — contoh pemanggilan fungsi di dalam fungsi adegan.
+8. **Prompt untuk Claude Code** — instruksi konkret tentang cara menggunakan referensi dan apa yang harus dihasilkan.
 
-def col(c, k, a=1):
-    c.set_source_rgba(*k, a)
+Jangan menambahkan bagian yang tidak relevan hanya untuk memenuhi daftar.
 
-def ease(x):
-    x = max(0, min(1, x))
-    return x * x * (3 - 2 * x)
+## Standar potongan kode referensi
 
-def frac(t, a, b):
-    return ease((t - a) / (b - a))
-```
+Potongan kode harus cukup konkret untuk mengurangi penafsiran bebas oleh Claude Code.
 
-`hx` mengonversi string heksadesimal ke tuple RGBA Cairo. `ease` memberikan interpolasi halus. `frac` menghasilkan nilai 0–1 dalam rentang waktu `[a, b]`.
+- Tampilkan fungsi utuh untuk satu bagian visual yang sedang dijelaskan, bukan pseudocode.
+- Gunakan nama fungsi, parameter, dan pola pemanggilan yang konsisten dengan renderer proyek.
+- Jelaskan dependensi yang diperlukan, seperti helper gambar, konstanta warna, ukuran, atau koordinat.
+- Nyatakan sistem koordinat, titik acuan, skala, dan proporsi jika memengaruhi hasil.
+- Jika fungsi membutuhkan helper yang sudah ada, sebutkan nama dan kontrak helper tersebut; jangan menyalin implementasinya tanpa kebutuhan.
+- Jika contoh hanya ilustrasi dan belum diuji, nyatakan sebagai contoh referensi yang perlu disesuaikan, bukan kode terverifikasi.
+- Hindari placeholder seperti `...` pada potongan kode yang dimaksudkan sebagai implementasi acuan.
+- Jangan membuat fungsi yang saling bertentangan atau memiliki parameter berbeda untuk menggambar subjek yang sama.
 
-### 3. Fungsi gambar dasar
-
-Sediakan sekurang-kurangnya:
-
-- `rect(c, x, y, w, h, k, r=0, a=1)` — persegi panjang, opsi sudut bundar.
-- `circ(c, x, y, r, k, a=1)` — lingkaran terisi.
-- `line(c, pts, k, w, a=1)` — garis poligon dengan lebar dan cap.
-- `text(c, s, x, y, size, k=IN, a=1, font="Crimson Text", bold=True)` — teks berpusat horizontal di `x`.
-
-Semua fungsi harus memanggil `col(c, k, a)` untuk menetapkan sumber warna sebelum menggambar.
-
-### 4. Background tekstur
+Contoh bentuk referensi fungsi karakter:
 
 ```python
-def paper(base, seed):
-    # Hasilkan tekstur kertas/linen dengan variasi halus
-    ...
-    return cairo.ImageSurface.create_for_data(...), array
+def gambar_orang_botak(c, x, y, skala, warna_kulit, warna_baju):
+    # Kepala
+    circ(c, x, y, 30 * skala, warna_kulit)
 
-BG = {k: paper(v, i) for i, (k, v) in enumerate(palette.items())}
-
-def bg(c, k):
-    c.set_source_surface(BG[k][0], 0, 0)
-    c.paint()
-```
-
-Setiap topik dapat menentukan palet warna sendiri sebagai dictionary nama→heksadesimal.
-
-### 5. Helper topik
-
-Tambahkan fungsi spesifik topik (misalnya `cloth`, `person`, `hand`, `canting`, `brush`, `stamp`, `chip`, `title`, `table`) sesuai kebutuhan visual. Fungsi-fungsi ini tidak boleh menambahkan kata yang diucapkan; hanya visual.
-
-### 6. Fungsi adegan
-
-Setiap adegan didefinisikan sebagai fungsi dengan tanda tangan:
-
-```python
-def s_nama_adegan(c, t, d):
-    ...
-```
-
-- `c`: Cairo context.
-- `t`: waktu lokal adegan dalam detik (dimulai dari 0 di awal adegan).
-- `d`: durasi total adegan dalam detik.
-
-Gunakan `frac(t, a, b)` untuk animasi masuk/keluar elemen dalam adegan. Jangan gunakan waktu global secara langsung di dalam fungsi adegan.
-
-### 7. Daftar adegan dan durasi total
-
-```python
-SC = [
-    (0, s_pembuka),
-    (15.0, s_adegan_kedua),
-    (30.0, s_adegan_ketiga),
-    # ...
-]
-TOTAL = 120.0
-```
-
-Setiap entri adalah tuple `(waktu_mulai, fungsi_adegan)`. `TOTAL` adalah durasi seluruh video dalam detik. Waktu mulai harus kumulatif dan tidak saling tumpang tindih.
-
-### 8. Renderer frame utama
-
-```python
-def scene(c, i, T):
-    a = SC[i][0]
-    b = SC[i + 1][0] if i + 1 < len(SC) else TOTAL
-    c.save()
-    SC[i][1](c, max(0, T - a), b - a)
-    c.restore()
-
-def frame(c, T):
-    i = max(k for k in range(len(SC)) if SC[k][0] <= T)
-    # Transisi crossfade antara adegan (opsional, sesuai kebutuhan topik)
-    scene(c, i, T)
-```
-
-Jika diperlukan transisi antar adegan, tambahkan klip dan crossfade di `frame` sebelum memanggil adegan berikutnya. Pastikan transisi tidak menambahkan narasi teks baru.
-
-### 9. Inisialisasi surface dan CLI
-
-```python
-surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H)
-c = cairo.Context(surf)
-
-if sys.argv[1] == "sheet":
-    # Hasilkan sheet.png berisi pratinjau semua adegan
-    ...
-else:
-    f0, f1 = int(sys.argv[1]), int(sys.argv[2])
-    output = sys.argv[3]
-    p = subprocess.Popen(
-        f"ffmpeg -v error -y -f rawvideo -pix_fmt bgra -s {W}x{H} -r {FPS} -i - "
-        f"-c:v libx264 -preset veryfast -crf 21 -pix_fmt yuv420p {output}".split(),
-        stdin=subprocess.PIPE
+    # Tubuh
+    rect(
+        c,
+        x - 20 * skala,
+        y + 30 * skala,
+        40 * skala,
+        65 * skala,
+        warna_baju,
     )
-    for f in range(f0, f1):
-        frame(c, f / FPS)
-        surf.flush()
-        p.stdin.write(surf.get_data())
-    p.stdin.close()
-    p.wait()
+
+    # Mata
+    circ(c, x - 10 * skala, y - 5 * skala, 3 * skala, HITAM)
+    circ(c, x + 10 * skala, y - 5 * skala, 3 * skala, HITAM)
 ```
 
-Mode CLI:
+Contoh tersebut hanya menunjukkan tingkat kekonkretan yang diharapkan. Sebelum digunakan, pastikan helper `circ`, `rect`, dan konstanta warna sesuai dengan implementasi renderer yang sebenarnya. Lengkapi detail visual berdasarkan rancangan karakter; jangan menganggap contoh sederhana tersebut sebagai karakter final.
 
-- `python file.py sheet` → menghasilkan `sheet.png` (grid pratinjau adegan).
-- `python file.py f0 f1 output.mp4` → merender frame `[f0, f1)` ke ffmpeg.
+## Standar prompt untuk Claude Code
 
-## Standar sinkronisasi visual–naskah
+Prompt di dokumen Markdown harus mengarahkan Claude Code untuk:
+
+1. Membaca dokumen referensi visual, `arahan-video.md`, dan naskah final yang relevan sebelum menulis kode.
+2. Menggunakan potongan kode sebagai acuan implementasi, bukan sekadar inspirasi yang boleh diabaikan.
+3. Mempertahankan ciri karakter, proporsi, warna, pakaian, dan detail pembeda pada seluruh adegan.
+4. Mengembangkan ekspresi, pose, dan gerakan dengan tetap mempertahankan desain dasar karakter.
+5. Menggunakan helper dan pola renderer yang sudah tersedia.
+6. Tidak mengganti bentuk atau detail penting tanpa alasan yang dijelaskan.
+7. Memastikan visual mengikuti isi narasi dan tidak menambahkan dialog atau klaim faktual baru.
+8. Memeriksa hasil implementasi terhadap semua ketentuan referensi sebelum menyatakan selesai.
+
+Jika potongan kode tidak kompatibel dengan renderer aktual, Claude Code harus menjelaskan ketidakcocokan dan menyesuaikannya dengan helper yang benar-benar tersedia, tanpa menghilangkan ciri visual yang diwajibkan.
+
+## Referensi teknis renderer
+
+Renderer menggunakan Python 3, PyCairo (`cairo`), NumPy, dan FFmpeg untuk enkode MP4. Pastikan struktur aktual proyek diperiksa sebelum menggunakan atau menambahkan helper.
+
+Pola umum yang dapat dijadikan acuan:
+
+- Ukuran kanvas dan FPS ditentukan oleh kebutuhan produksi.
+- Fungsi gambar dasar seperti `rect`, `circ`, `line`, dan `text` digunakan ulang jika tersedia.
+- Fungsi adegan menerima Cairo context, waktu lokal adegan, dan durasi.
+- Waktu animasi adegan dihitung secara lokal; pemetaan waktu global ditangani renderer.
+- Palet warna dan helper topik dipisahkan dari fungsi adegan.
+- Sinkronisasi akhir disesuaikan dengan audio hasil generate.
+
+Jangan menganggap nama, parameter, atau implementasi helper di atas pasti tersedia. Baca kode renderer aktual sebelum membuat skrip lengkap.
+
+## Sinkronisasi visual dan naskah
 
 1. `naskah-voice.md` adalah sumber kebenaran semua kata yang diucapkan.
-2. Kutipan narasi di arahan visual dan kode rendering harus identik persis dengan `naskah-voice.md`.
-3. Jangan menambahkan dialog atau narasi hanya di dalam kode visual.
-4. Durasi adegan di `SC` adalah perkiraan; timing final harus disetel dari audio hasil generate.
-5. Setiap paragraf naskah harus tercakup secara visual, tanpa narasi terlewat atau tambahan.
+2. Kutipan narasi di `arahan-video.md` harus identik dengan naskah final.
+3. Kode visual tidak boleh menambahkan dialog, narasi, atau teks seolah-olah diucapkan.
+4. Setiap bagian naskah harus memiliki cakupan visual yang sesuai.
+5. Jika naskah berubah, periksa kembali adegan dan referensi yang terdampak.
+6. Karakter, properti, lokasi, dan gaya visual harus konsisten sepanjang video.
 
-## Adaptasi untuk topik baru
+## Penyimpanan dan batas repository
 
-1. Salin template ke file baru di direktori topik yang sesuai.
-2. Ganti palet warna sesuai konsep topik.
-3. Tulis fungsi adegan baru berdasarkan bagian-bagian `arahan-video.md`.
-4. Isi `SC` dengan waktu mulai dan durasi yang berturut-turut.
-5. Sesuaikan `TOTAL` berdasarkan jumlah durasi adegan.
-6. Jalankan `python file.py sheet` untuk memeriksa pratinjau adegan.
-7. Jika `naskah-voice.md` berubah, sinkronkan kutipan, durasi, dan adegan yang terdampak, lalu ulangi audit sinkronisasi.
-
-## Aturan repositori (AGENTS.md)
-
-- Gunakan Bahasa Indonesia untuk komunikasi dan materi produksi.
+- Repository hanya menyimpan dokumen teks, prompt, dan potongan kode referensi.
+- Jangan menyimpan skrip hasil produksi lengkap sebagai pola wajib di setiap folder topik.
 - Jangan menyimpan atau merender video, animasi, gambar hasil produksi, audio, atau media biner di repository.
-- Jangan membuat folder `shorts/` di repository.
 - Simpan semua hasil generate dan editing secara lokal di luar repository.
+- Jangan membuat folder `shorts/` di repository.
 - Jangan mengubah `.kilo2/kilo2.json` tanpa instruksi eksplisit.
-- Jangan melakukan commit tanpa persetujuan eksplisit pengguna. Pesan commit singkat dalam Bahasa Indonesia.
-- Sebelum membuat atau mengubah file, baca `AGENTS.md` dan semua file di `.agents/rules/`.
+- Jangan melakukan commit tanpa persetujuan eksplisit pengguna.
 
-## Alur kerja wajib
+## Alur kerja
 
-1. Baca `naskah-voice.md` final sebelum menulis kode adegan.
-2. Susun `arahan-video.md` dan tandai `ARAHAN_FINAL` di catatan kerja di luar file voice.
-3. Lakukan audit sinkronisasi (Tahap 3) antara naskah dan arahan visual sebelum generate.
-4. Baru setelah audit berstatus `LULUS`, jalankan rendering untuk generate frame.
-5. Jika naskah berubah setelah audit, batalkan status kelulusan dan perbarui hanya bagian yang terdampak.
+### Saat membuat referensi visual
 
-## Jika kode gagal dibaca atau tidak lengkap
+1. Baca `AGENTS.md`, aturan repository, skill terkait, serta materi topik yang relevan.
+2. Baca `arahan-video.md` dan dokumen visual yang sudah ada agar tidak membuat desain yang bertentangan.
+3. Tentukan subjek dan detail visual yang harus konsisten.
+4. Periksa helper renderer yang benar-benar tersedia sebelum menulis potongan kode.
+5. Buat atau perbarui dokumen Markdown yang berisi deskripsi, aturan konsistensi, potongan kode konkret, dan prompt Claude Code.
+6. Periksa keterkaitan nama fungsi, parameter, konstanta, helper, dan contoh pemakaian.
+7. Pastikan dokumen tidak memuat klaim bahwa kode sudah diuji jika belum dijalankan.
 
-Jelaskan keterbatasan tersebut. Jangan mengaku telah memuat atau menerapkan skill yang belum dibaca atau tidak tersedia.
+### Saat membuat skrip atau merender
+
+1. Pastikan pengguna memang meminta implementasi atau rendering.
+2. Baca semua referensi Markdown dan arahan visual yang relevan.
+3. Periksa dependensi, helper, serta renderer aktual.
+4. Implementasikan fungsi karakter/objek dan adegan sesuai referensi.
+5. Periksa sinkronisasi narasi dan kontinuitas visual.
+6. Jalankan pemeriksaan atau render hanya jika alat dan dependensi tersedia.
+7. Simpan seluruh hasil media di luar repository.
+
+## Jika informasi atau implementasi tidak tersedia
+
+Jelaskan file, helper, dependensi, atau detail yang tidak dapat diperiksa. Jangan mengarang struktur renderer, mengklaim kode kompatibel tanpa bukti, atau menyatakan render berhasil tanpa hasil nyata.
