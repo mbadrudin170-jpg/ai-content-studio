@@ -15,3 +15,4 @@ Berikut adalah daftar semua skill yang ada di repository, dengan nama dan deskri
 | 9 | video-pendek-naskah | Wajib digunakan saat menyusun, menulis, atau merevisi naskah voice untuk video pendek (Shorts/Reels/TikTok). |
 | 10 | video-pendek-produksi | Gunakan saat merancang dan memproduksi video pendek (Shorts/Reels/TikTok) dari master video panjang atau sebagai konsep pendek mandiri yang merujuk topik master. |
 | 11 | render-animasi-cairo | Wajib digunakan saat menyusun, menyesuaikan, atau merender kode animasi video berbasis Python Cairo (PyCairo) sebagai template standar untuk semua topik di repositori ini. |
+| 12 | membuat-dan-edit-skill | Wajib digunakan saat membuat skill baru atau mengedit skill yang ada di repositori, termasuk pendaftaran ke .agents/rules/SKILL_INDEX.md agar daftar skill selalu aktual. |

@@ -150,6 +150,15 @@ Pastikan setiap tautan mengarah ke sumber yang benar dan dapat ditelusuri. Janga
 
 Narasi video tidak harus membacakan daftar referensi. Namun, sumber harus tetap tersimpan agar informasi dapat diperiksa dan diperbarui. Jika pengguna meminta sumber ditampilkan dalam video atau deskripsi, susun dengan ringkas dan mudah ditelusuri.
 
+### Format catatan sumber
+
+Catatan sumber dapat disajikan dalam dua format, keduanya boleh dipilih berdasarkan keterbacaan:
+
+- **Tabel:** cocok untuk banyak klaim yang perlu dibandingkan baris per baris (status, bukti, keterbatasan).
+- **Daftar berurutan:** cocok untuk sedikit sumber atau saat keterbacaan adalah prioritas utama. Setiap sumber ditulis sebagai entri berurutan dengan field: Judul, Penerbit, Tanggal diakses, Tautan, dan Digunakan untuk.
+
+Kedua format harus memuat informasi minimal yang sama: judul sumber, penerbit/penulis, tanggal, tautan yang benar-benar telah dibuka, dan ketergunaan untuk klaim mana. Jangan menggandakan isi yang sama ke keduanya dalam satu file.
+
 ## Hubungan dengan kreativitas dan penulisan naskah
 
 - Hook boleh menarik, tetapi tidak boleh membesar-besarkan atau memelintir fakta.
