@@ -197,6 +197,9 @@ Pembicara: satu pembicara, audiens umum, Bahasa Indonesia
 | 1 | Indonesian Batik (Nomination file No. 00170) | UNESCO Intangible Cultural Heritage | 2009 (inskripsi) | https://ich.unesco.org/en/RL/indonesia-batik-00170 | Inskripsi UNESCO, deskripsi teknik dan makna batik |
 | 2 | Batik | Wikipedia Bahasa Indonesia (mengutip berbagai sumber) | Diakses 21 Des 2026 | https://id.wikipedia.org/wiki/Batik | Definisi KBBI, etimologi, teknik pembuatan, sejarah, corak |
 | 3 | Sejarah batik di Indonesia | Wikipedia Bahasa Indonesia | Diakses 21 Des 2026 | https://id.wikipedia.org/wiki/Sejarah_batik_di_Indonesia | Perkembangan di keraton, jenis batik per daerah (catatan: artikel butuh referensi tambahan) |
+| 4 | SEKILAS Tentang Pengertian dan Sejarah Batik | S-1 Seni Rupa Murni, Fakultas Bahasa dan Seni, Universitas Negeri Surabaya | 02 Oktober 2024 | https://s1srm.fbs.unesa.ac.id/post/sekilas-tentang-pengertian-dan-sejarah-batik | Definisi umum, teknik canting/cap, gambaran sejarah Majapahit/keraton, dan sebaran abad ke-19; sumber edukasi sekunder |
+| 5 | Memahami Tentang Sejarah Batik Indonesia dan Ragam-ragamnya | Gramedia Literasi | Diakses 22 Des 2026 | https://www.gramedia.com/literasi/sejarah-batik/ | Konteks umum, definisi, teknik canting/lilin, dan ragam motif; artikel edukasi, bukan sumber primer |
+| 6 | Canting adalah Alat Membatik, Pahami Jenis, Kegunaan, dan Prosesnya | Mabruri Pudyas Salim, Liputan6.com | 11 Juli 2023 | https://www.liputan6.com/hot/read/5341323/canting-adalah-alat-membatik-pahami-jenis-kegunaan-dan-prosesnya | Deskripsi canting, jenis canting, dan proses batik tulis; sumber jurnalistik/edukasi, bukan primer |
 
 ## Catatan
 
@@ -204,3 +207,6 @@ Pembicara: satu pembicara, audiens umum, Bahasa Indonesia
 - Temuan kain batik Jawa tertua pada 2022 (penanggalan karbon abad ke-13/14) adalah temuan arkeologis terkini yang perlu disampaikan dengan cermat.
 - Semua angka tanggal (2009, 1817, 1641, abad ke-13/14, dll.) telah dicek terhadap sumber yang terbuka.
 - Tidak ada URL yang dibuat berdasarkan tebakan; semua tautan telah dibuka dan diperiksa.
+- Artikel "SEKILAS Tentang Pengertian dan Sejarah Batik" (S-1 Seni Rupa Murni UNESA, 2 Oktober 2024) adalah sumber edukasi sekunder. Berguna untuk konteks umum, definisi, teknik canting/cap, dan gambaran sejarah Majapahit/keraton. Etimologi yang disebutkan ("amba" + "titik") berbeda dari riset yang merujuk "bathik"/"bathikan", dan istilah UNESCO di artikel juga berbeda; jangan dicampur tanpa penjelasan.
+- Artikel Gramedia Literasi "Memahami Tentang Sejarah Batik Indonesia dan Ragam-ragamnya" adalah artikel edukasi umum. Berguna untuk konteks definisi, teknik canting/lilin, dan ragam motif, tetapi tidak dipakai sebagai sumber utama untuk tanggal atau etimologi karena artikel memuat beberapa versi etimologi (mbat+tik, ambatik, amba+titik) dan beberapa klaim sejarah yang tidak selalu lengkap/terverifikasi.
+- Artikel Liputan6.com "Canting adalah Alat Membatik, Pahami Jenis, Kegunaan, dan Prosesnya" (Mabruri Pudyas Salim, 11 Juli 2023) berguna untuk istilah canting, jenis canting berdasarkan jumlah cucuk/kegunaan, dan tahapan proses batik tulis. Artikel ini jurnalistik/edukasi, bukan sumber primer; rincian teknis dan nama tahap tetap perlu dicek ke sumber teknis atau UNESCO bila dipakai sebagai klaim rinci.
