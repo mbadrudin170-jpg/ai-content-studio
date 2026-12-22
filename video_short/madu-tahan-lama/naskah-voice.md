@@ -1,9 +1,17 @@
-Dikatakan madu dalam makam Mesir kuno masih bisa dimakan setelah ribuan tahun. Benar, atau mitos?
+Konon, madu dari makam Mesir kuno masih bisa dimakan setelah ribuan tahun. Benarkah?
 
-Madu tahan lama secara alami. Kandungan gula tinggi, air sangat sedikit, dan pH asam membuat banyak mikroba tidak dapat tumbuh di dalamnya. Ada juga enzim dari lebah yang menghasilkan peroksida hidrogen, yang menekan pertumbuhan bakteri. Jika disimpan baik, madu memiliki masa simpan yang sangat lama. Bila disimpan tertutup dan jauh dari air, madu bisa dimakan selama bertahun-tahun, bahkan tanpa batas waktu tertentu.
+Madu memang dikenal sangat tahan lama. Kandungan gulanya tinggi, sementara air yang tersedia bagi mikroba sangat sedikit. Sifat asam dan senyawa antibakteri alami juga membantu menghambat pertumbuhan mikroba.
 
-Tapi klaim tentang makam Mesir? Tidak terbukti. Tidak ada madu layak makan yang ditemukan di makam Mesir. Kasus yang dikatakan demikian ternyata zat lain atau hanya jejak kimia.
+Salah satunya adalah hidrogen peroksida, yang dapat dihasilkan melalui kerja enzim glukosa oksidase.
 
-Jadi simpan madu tertutup dan jauhkan dari air. Dan ingat, jangan beri madu pada bayi di bawah satu tahun karena risiko botulisme.
+Namun, madu bukan berarti kebal terhadap kerusakan. Jika menyerap terlalu banyak air atau tercemar, madu bisa mengalami fermentasi. Karena itu, simpan dalam wadah tertutup dan gunakan sendok yang bersih serta kering.
 
-Madu tahan lama, tapi jangan percaya setiap cerita kuno tanpa bukti.
+Lalu, bagaimana dengan madu makam Mesir?
+
+Di makam Tutankhamun ditemukan wadah bertuliskan madu berkualitas baik. Namun, isinya hampir kosong dan hanya menyisakan jejak bahan kering. Pengujian kimia saat itu tidak berhasil memastikan bahwa jejak tersebut masih merupakan madu. Bahkan, cairan lain yang sempat dikira madu ternyata adalah minyak jarak.
+
+Jadi, belum ada bukti bahwa madu dari makam Mesir masih layak dimakan setelah ribuan tahun.
+
+Dan ingat, jangan berikan madu kepada bayi di bawah satu tahun karena risiko botulisme.
+
+Madu memang bisa bertahan sangat lama, tetapi cerita kuno tetap perlu dibuktikan.

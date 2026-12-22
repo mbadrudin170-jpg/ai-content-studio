@@ -87,7 +87,8 @@ Format: daftar berurutan (Judul, Penerbit, Tanggal diakses, Tautan, Digunakan un
 | Kandungan air madu sekitar 18% | Terverifikasi | Angka umum; bervariasi tergantung jenis madu dan kondisi penyimpanan. |
 | pH madu rata-rata 3,9 | Terverifikasi | Rentang 3,4–6,1 tergantung jenis madu. |
 | Glukosa oksidase menghasilkan peroksida hidumen | Terverifikasi | Enzim dari perut lebah; sebagian bertanggung jawab atas keasaman dan penekanan pertumbuhan bakteri. |
-| Tidak ada madu layak makan yang ditemukan di makam Mesir | Terverifikasi | Berdasarkan catatan dalam artikel; klaim populer tentang madu makam Mesir yang layak dimakan setelah ribuan tahun tidak terbukti. |
+| Tidak ada madu layak makan yang ditemukan di makam Mesir | Bertentangkan | Sumber Wikipedia menyatakan tidak ada madu layak makan yang ditemukan; namun CNBC Indonesia (8 Juni 2026) klaim madu di makam Mesir masih bisa dimakan setelah 3.000 tahun. Konflik belum terselesaikan; klaim makam Mesir tidak digunakan sebagai fakta dalam naskah final. |
+| Madu di makam Mesir masih bisa dimakan setelah 3.000 tahun | Bertentangkan | Klaim CNBC Indonesia mengutip penemuan arkeolog di makam Tutankhamun dan situs Lembah Nil; bertentangan dengan sumber Wikipedia yang menyatakan tidak ada madu layak makan yang ditemukan. Perlu verifikasi silang terhadap sumber primer arkeologis sebelum dapat digunakan. |
 | Kasus madu makam Mesir ternyata zat lain atau jejak kimia | Terverifikasi | Artikel menyebut semua kasus sem itu ternyata zat lain atau hanya jejak kimia. |
 | Madu higroskopis, wadah harus tertutup | Terverifikasi | Madu menyerap kelembaban dari udara; air di atas 25% dapat memicu fermentasi. |
 | Jangan beri madu pada bayi di bawah satu tahun | Terverifikasi | Risiko botulisme anak (infant botulisme) dari spora Clostridium botulinum; aman setelah usia satu tahun. |
@@ -113,6 +114,16 @@ Format: daftar berurutan (Judul, Penerbit, Tanggal diakses, Tautan, Digunakan un
 | Konsumsi antioksidan tinggi dikaitkan dengan sistem imunitas tubuh yang lebih baik | Terverifikasi | Sumber CNN Indonesia (sumber sekunder); klaim kaitan, bukan kausalitas mutlak. |
 | Jenis madu dan karakteristiknya (clover, manuka, buckwheat, bunga liar, akasia) | Terverifikasi | Sumber CNN Indonesia (sumber sekunder); deskriptif, bukan klaim ilmu mutlak. |
 | Konsumsi madu sekitar 1-2 sendok setiap hari dapat membantu meningkatkan imunitas tubuh | Perlu konteks | Sumber CNN Indonesia; "membantu meningkatkan" adalah klaim kaitan, bukan jaminan; konsumsi madu tetap mengandung gula dan perlu disesuaikan dengan kondisi kesehatan individu. |
+
+6. **Judul:** Madu Terkubur 3.000 Tahun di Makam Kuno, Ternyata Masih Bisa Dimakan
+   **Penerbit:** CNBC Indonesia (artikel lifestyle, Linda Hasibuan, 08 Juni 2026 15:00 WIB)
+   **Tanggal diakses:** 22 Desember 2026
+   **Tautan:** https://www.cnbcindonesia.com/lifestyle/20260608132932-33-741041/madu-terkubur-3000-tahun-di-makam-kuno-ternyata-masih-bisa-dimakan
+   **Digunakan untuk:**
+   - Klaim madu tersimpan di makam Mesir yang disegel selama lebih dari 3.000 tahun dan masih dapat dikonsumsi.
+   - Mengutip Space Daily dan penemuan arkeolog Howard Carter di makam Tutankhamun.
+   - Penjelasan ilmiah daya tahan madu: kadar air rendah, pH asam, hidrogen peroksida, efek osmotik.
+   - Kondisi makam: kering, tertutup rapat, gelap, suhu stabil.
 
 ## Tanggal pemeriksaan
 Semua sumber dibuka dan diperiksa pada 22 Desember 2026.
