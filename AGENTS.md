@@ -4,7 +4,7 @@ Instruksi global untuk seluruh pekerjaan di repository `video_short`.
 
 ## Tujuan proyek
 
-Repository ini mengelola materi teks untuk produksi animasi AI dengan **video panjang sebagai konten utama/master**. Shorts hanya turunan dari video panjang melalui clipping, bukan sasaran produksi utama.
+Repository ini mengelola materi teks untuk produksi animasi AI dengan **video panjang sebagai konten utama/master**, sekaligus mendukung Shorts sebagai format konten tersendiri. Shorts dapat dibuat melalui clipping dari video panjang atau dikembangkan secara mandiri dari topik baru. Video panjang tetap menjadi format utama proyek, tetapi bukan satu-satunya sumber konten.
 
 ## Aturan global
 
@@ -18,7 +18,7 @@ Repository ini mengelola materi teks untuk produksi animasi AI dengan **video pa
 8. Jangan mengubah `.kilo2/kilo2.json` tanpa instruksi eksplisit.
 9. Repository hanya untuk materi teks dan dokumentasi produksi. Jangan menyimpan atau merender video, animasi, gambar hasil produksi, audio, atau media biner lainnya di repository.
 10. Simpan semua hasil generate dan editing secara lokal di luar repository, termasuk voice-over, aset gambar/animasi, video panjang hasil render, dan Shorts hasil clipping.
-11. Jangan membuat folder `shorts/` di repository. Shorts diambil dari video panjang master dan dikelola sebagai media lokal.
+11. Jangan membuat folder `shorts/` di repository. Materi teks Shorts mandiri disimpan di dalam folder topiknya pada `topik/`, sedangkan hasil media Shorts—baik clipping maupun produksi mandiri—dikelola secara lokal di luar repository.
 12. Jangan mengunggah media besar ke Git atau GitHub. Jika media diperlukan di repository, hentikan dan minta arahan pengguna.
 13. Semua skills adalah perintah yang diinginkan saya, jadi setiap AI mengerjakan sesuatu wajib sesuai dengan skill karena itu yang di harapkan saya.
 
@@ -76,7 +76,7 @@ Hanya setelah tahap 3 berstatus `LULUS`, generate voice dari naskah final dan vi
 
 Jika naskah berubah setelah tahap 2 atau 3, batalkan status kelulusan analisis. Perbarui hanya bagian arahan video yang terdampak, pertahankan bagian lain yang masih sesuai, lalu ulangi tahap 3. Jika perubahan memengaruhi struktur besar atau keseluruhan makna, evaluasi ulang seluruh arahan video. Jika hanya arahan visual yang berubah, jangan mengubah naskah tanpa alasan. Setiap perubahan setelah audit lulus mewajibkan audit ulang sebelum generate.
 
-Setelah video panjang selesai, pilih segmen yang dapat berdiri sendiri untuk Shorts. Clipping menggunakan media master; generate ulang hanya jika ada kebutuhan kreatif/teknis khusus.
+Shorts memiliki dua jalur sumber: (1) clipping dari video panjang master, dengan menjaga konteks dan makna asli; atau (2) produksi mandiri dari topik baru, tanpa harus menunggu video panjang. Untuk jalur mandiri, gunakan alur video pendek dan tetap lakukan riset serta verifikasi fakta. Video panjang tetap menjadi prioritas utama proyek, tetapi Shorts mandiri diperbolehkan.
 
 ## Standar naskah video panjang
 
@@ -124,7 +124,7 @@ Rencanakan ritme visual untuk durasi panjang: variasikan shot, ilustrasi, diagra
 - Satu direktori per topik di bawah `topik/`, gunakan huruf kecil dan tanda hubung.
 - Letakkan `naskah-voice.md` dan `arahan-video.md` langsung di folder topik.
 - Simpan `riset-sumber.md` dan dokumen kerangka bila diperlukan.
-- Jangan membuat folder `shorts/` di repository.
+- Jangan membuat folder `shorts/` di repository. Materi teks Shorts mandiri tetap berada di folder topik masing-masing.
 - Jika satu topik memiliki beberapa video panjang, diskusikan struktur episode sebelum menambah tingkat direktori.
 - Ikuti `topik/README.md`.
 
