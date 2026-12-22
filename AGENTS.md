@@ -139,6 +139,7 @@ Skill yang tersedia wajib digunakan saat tugas membutuhkannya, bukan sekadar dis
 5. Jangan melewati skill karena merasa sudah memahami prosedurnya, pernah mengerjakan tugas serupa, atau mengingat isinya dari percakapan sebelumnya. Periksa dan baca versi yang ada di repository saat ini.
 6. Jika skill yang dibutuhkan tidak tersedia, tidak dapat dibaca, atau isinya tidak lengkap, jelaskan keterbatasan tersebut. Jangan mengaku telah memuat atau menerapkan skill yang belum dibaca.
 7. Jika tidak ada skill yang relevan, lanjutkan berdasarkan `AGENTS.md`, dokumentasi, dan aturan repository yang berlaku.
+8. Jika membuat skill baru, daftarkan skill tersebut ke `.agents/rules/SKILL_INDEX.md` dengan nama dan deskripsi yang sesuai, sehingga daftar skill selalu aktual.
 
 ## Izin dan batasan
 

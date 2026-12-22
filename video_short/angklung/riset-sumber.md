@@ -15,10 +15,17 @@ Status file: catatan riset (bukan naskah voice, bukan arahan video)
 
 ## Sumber yang diperiksa
 
-| # | Judul sumber | Penerbit/penulis | Tanggal | Tautan yang dibuka | Digunakan untuk |
-|---|-------------|------------------|---------|-------------------|-----------------|
-| 1 | UNESCO Intangible Cultural Heritage — halaman umum | UNESCO | Diakses 21 Des 2026 | https://ich.unesco.org/en/ | Konfirmasi bahwa UNESCO mengelola daftar warisan budaya takbenda; halaman spesifik angklung tidak dapat diakses langsung. |
-| 2 | Angklung | Wikipedia bahasa Indonesia | Diakses 21 Des 2026 | https://id.wikipedia.org/wiki/Angklung | Konfirmasi asal-usul (masyarakat Sunda, terbuat dari bambu), teknik permainan, dan pendaftaran UNESCO sebagai Warisan Budaya Takbenda pada November 2010 (sesi ke-5). |
+1. **UNESCO Intangible Cultural Heritage — halaman umum**
+   - Penerbit: UNESCO
+   - Tanggal diakses: 21 Desember 2026
+   - Tautan: https://ich.unesco.org/en/
+   - Digunakan untuk: konfirmasi bahwa UNESCO mengelola daftar warisan budaya takbenda; halaman spesifik angklung tidak dapat diakses langsung.
+
+2. **Angklung — Wikipedia bahasa Indonesia**
+   - Penerbit: Wikipedia bahasa Indonesia
+   - Tanggal diakses: 21 Desember 2026
+   - Tautan: https://id.wikipedia.org/wiki/Angklung
+   - Digunakan untuk: konfirmasi asal-usul (masyarakat Sunda, terbuat dari bambu), teknik permainan, dan pendaftaran UNESCO sebagai Warisan Budaya Takbenda pada November 2010 (sesi ke-5).
 
 ## Catatan
 
