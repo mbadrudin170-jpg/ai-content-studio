@@ -47,6 +47,7 @@ Perlakukan ide, catatan, atau potongan kalimat sebagai bahan untuk memahami maks
 - Gunakan bahasa Indonesia yang jelas, alami, dan mudah dipahami melalui suara.
 - Hindari gaya artikel, makalah, laporan, atau presentasi formal.
 - Variasikan panjang kalimat, tetapi hindari kalimat terlalu panjang untuk satu tarikan ucapan.
+- Hindari nada ucapan monoton; susun teks dengan variasi ritme, tekanan kata, dan alur pemikiran agar pendengar tidak bosan dan tetap tertarik hingga akhir.
 - Jelaskan istilah teknis sebelum menggunakannya jika diperlukan.
 - Jangan memakai bahasa gaul, dramatisasi, atau CTA secara otomatis.
 

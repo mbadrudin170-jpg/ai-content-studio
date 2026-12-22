@@ -54,6 +54,7 @@ Jangan memaksakan struktur ini secara kaku. Sesuaikan dengan bentuk topik dan tu
 - Hindari gaya artikel, makalah, laporan, ensiklopedia, dan presentasi formal.
 - Gunakan pertanyaan, analogi, contoh, dan transisi percakapan bila membantu pemahaman.
 - Variasikan panjang kalimat dan paragraf.
+- Hindari nada ucapan monoton; susun teks dengan variasi ritme, tekanan kata, dan alur pemikiran agar pendengar tidak bosan dan tetap tertarik hingga akhir.
 - Jelaskan istilah teknis sebelum menggunakannya berulang kali.
 - Jangan memakai bahasa gaul, dramatisasi, atau CTA secara otomatis.
 - Jangan mengulang gagasan hanya untuk menambah durasi.
