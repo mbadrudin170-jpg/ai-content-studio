@@ -20,7 +20,7 @@ Repository ini mengelola materi teks untuk produksi animasi AI dengan **video pa
 10. Simpan semua hasil generate dan editing secara lokal di luar repository, termasuk voice-over, aset gambar/animasi, video panjang hasil render, dan Shorts hasil clipping.
 11. Jangan membuat folder `shorts/` di repository. Shorts diambil dari video panjang master dan dikelola sebagai media lokal.
 12. Jangan mengunggah media besar ke Git atau GitHub. Jika media diperlukan di repository, hentikan dan minta arahan pengguna.
-
+13. Semua skills adalah perintah yang diinginkan saya, jadi setiap AI mengerjakan sesuatu wajib sesuai dengan skill karena itu yang di harapkan saya.
 ## Standar materi setiap video panjang
 
 Setiap topik memiliki dua file produksi utama:
