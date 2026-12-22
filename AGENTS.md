@@ -8,7 +8,7 @@ Repository ini mengelola materi teks untuk produksi animasi AI dengan **video pa
 
 ## Aturan global
 
-1. Sebelum bekerja, baca instruksi root, README, MEMORI.md bila tersedia, AGENTS.md yang berlaku pada direktori target, serta semua file yang ada di folder `.agents/rules/`.
+1. Sebelum bekerja, baca instruksi root, README, MEMORI.md bila tersedia, AGENTS.md yang berlaku pada direktori target, serta semua file di folder `.agents/rules/`.
 2. Gunakan Bahasa Indonesia untuk komunikasi dan materi produksi.
 3. Default: satu pembicara, audiens umum, gaya tutur alami. Durasi ditentukan oleh kebutuhan topik dan kedalaman pembahasan; jangan menerapkan batas satu menit atau format vertikal sebagai default.
 4. Susun video panjang dengan alur pembahasan utuh, runtut, mudah diikuti, dan memiliki pembuka, pengembangan, serta penutup yang proporsional.
@@ -21,15 +21,17 @@ Repository ini mengelola materi teks untuk produksi animasi AI dengan **video pa
 11. Jangan membuat folder `shorts/` di repository. Shorts diambil dari video panjang master dan dikelola sebagai media lokal.
 12. Jangan mengunggah media besar ke Git atau GitHub. Jika media diperlukan di repository, hentikan dan minta arahan pengguna.
 13. Semua skills adalah perintah yang diinginkan saya, jadi setiap AI mengerjakan sesuatu wajib sesuai dengan skill karena itu yang di harapkan saya.
+
 ## Standar materi setiap video panjang
 
 Setiap topik memiliki dua file produksi utama:
 
-- `naskah-voice.md`: hanya berisi kata-kata yang benar-benar diucapkan. Tidak boleh berisi judul, metadata, timestamp, label pembicara, arahan emosi, visual, kamera, musik, efek suara, prompt, atau catatan produksi.
-- `arahan-video.md`: berisi arahan visual, storyboard, shot, gerakan, kamera, kontinuitas, dan prompt. Kutipan narasi harus sama persis dengan naskah voice dan hanya menjadi penanda sinkronisasi.
-- `arahan-audio.md`: panduan generate audio per segmen, berisi pembicara, pemilihan model suara manual per kalimat bila diwajibkan aplikasi, serta tag audio inline yang diperlukan. Teks ucapan harus cocok dengan naskah voice; tag tidak dimasukkan ke file voice.
+- `naskah-voice.md`: hanya berisi kata-kata yang benar-benar diucapkan. Tanpa judul, metadata, timestamp, label pembicara, arahan emosi, visual, kamera, musik, efek suara, prompt, atau catatan produksi.
+- `arahan-video.md`: berisi arahan visual, storyboard, shot, gerakan, kamera, kontinuitas, dan prompt. Kutipan narasi sama persis dengan naskah voice dan hanya menjadi penanda sinkronisasi.
+- `arahan-audio.md`: panduan generate audio per segmen, berisi pembicara, pemilihan model suara manual per kalimat bila diwajibkan aplikasi, serta tag audio inline yang diperlukan. Teks ucapan cocok dengan naskah voice; tag tidak dimasukkan ke file voice.
 
 File pendukung:
+
 - `riset-sumber.md`: catatan klaim, bukti, sumber, konteks, dan tanggal pemeriksaan; wajib bila video memuat informasi faktual yang memerlukan riset.
 - Dokumen kerangka/outline boleh dibuat terpisah saat diperlukan untuk merancang pembahasan panjang, tetapi jangan mencampurkannya ke file voice final.
 
@@ -56,6 +58,7 @@ Produksi setiap video panjang harus mengikuti empat tahap berurutan. Jangan meng
 ### Tahap 3 — Analisis keselarasan
 
 Lakukan audit terpisah terhadap kedua file sebelum generate. Periksa setidaknya:
+
 - setiap kutipan arahan video identik dengan teks pada `naskah-voice.md`;
 - seluruh bagian naskah tercakup secara visual, tanpa narasi terlewat atau narasi tambahan;
 - makna, urutan, dan konteks adegan sesuai dengan ucapan;
@@ -94,6 +97,7 @@ Pertahankan maksud pengguna, tetapi jangan mempertahankan susunan atau pilihan k
 ## Standar arahan video
 
 Untuk setiap bagian/adegan yang relevan, jelaskan:
+
 - nomor, urutan, fungsi adegan, dan estimasi durasi;
 - kutipan narasi persis dari naskah voice;
 - subjek, aksi, ekspresi, bahasa tubuh, dan perubahan emosi;
