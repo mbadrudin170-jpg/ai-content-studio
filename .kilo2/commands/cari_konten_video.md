@@ -36,7 +36,15 @@ Untuk setiap kandidat, tampilkan:
 
 ## Jalur B — Video pendek (Shorts)
 
-Di repository ini, Shorts merupakan turunan dari video panjang master melalui clipping, bukan produksi mandiri. Ikuti aturan tersebut; jangan menawarkan pembuatan Shorts mandiri atau mengubah kebijakan repository.
+Setelah pengguna memilih Shorts, tanyakan sumber kontennya sebelum melakukan pencarian:
+
+**Shorts ingin dibuat dari mana?**
+1. Dari topik/video panjang — mencari bagian yang cocok untuk dijadikan klip dari materi master.
+2. Dari topik baru — mencari ide konten Shorts mandiri yang tidak harus berasal dari video panjang.
+
+Jangan memilih sumber sendiri atau memulai pencarian sebelum pengguna menjawab. Jika tool `question` tidak tersedia, ajukan pertanyaan langsung dan berhenti sampai pengguna menjawab.
+
+### B1 — Shorts dari video panjang
 
 1. Periksa materi video panjang yang sudah tersedia di repository. Baca naskah voice dan arahan video yang relevan secara lengkap.
 2. Identifikasi bagian yang berpotensi menjadi klip mandiri: memiliki konteks cukup, satu gagasan utama, pembuka yang menarik, dan penutup yang terasa utuh.
@@ -45,7 +53,18 @@ Di repository ini, Shorts merupakan turunan dari video panjang master melalui cl
 5. Gunakan skill `.agents/skills/verifikasi-fakta-dan-sumber/SKILL.md` untuk memeriksa klaim faktual yang menjadi inti klip.
 6. Sajikan kandidat klip dengan judul sementara, topik master, kutipan awal/akhir yang persis dari naskah, pesan utama, alasan menarik, konteks yang wajib dipertahankan, serta perkiraan durasi bila dapat dihitung secara wajar dari teks.
 7. Jangan mengarang timestamp. Timestamp hanya boleh diberikan jika tersedia dari sumber media atau catatan editing yang benar-benar diperiksa.
-8. Jika belum ada materi video panjang master yang dapat digunakan, jelaskan bahwa belum ada sumber untuk clipping. Jangan mengarang segmen atau membuat konsep Shorts mandiri; sarankan memilih/mengembangkan topik video panjang terlebih dahulu.
+8. Jika belum ada materi video panjang master yang dapat digunakan, jelaskan bahwa belum ada sumber untuk clipping. Jangan mengarang segmen; pengguna dapat memilih jalur topik baru.
+
+### B2 — Shorts dari topik baru (mandiri)
+
+1. Cari ide Shorts dari berbagai kategori, baik trending maupun evergreen. Gunakan pencarian terbaru untuk klaim tren dan jangan mengarang popularitas atau statistik audiens.
+2. Prioritaskan ide yang memiliki satu pesan utama, mudah dipahami, memiliki hook yang kuat tanpa sensasi menyesatkan, serta dapat dijelaskan secara utuh dalam format pendek.
+3. Lakukan pemeriksaan kelayakan awal dan gunakan skill `.agents/skills/verifikasi-fakta-dan-sumber/SKILL.md` untuk memeriksa klaim faktual. Buka sumber asli dan catat bukti yang mendukung.
+4. Nilai kandidat berdasarkan daya tarik, kejelasan pesan, kekuatan bukti, keunikan sudut, potensi visual/animasi, dan risiko salah tafsir.
+5. Sajikan kandidat dengan judul sementara, kategori, hook atau pertanyaan utama, satu pesan inti, gambaran alur singkat, potensi visual, estimasi durasi yang wajar, serta sumber awal yang telah diperiksa.
+6. Jangan menulis naskah final atau membuat file produksi sebelum pengguna memilih kandidat.
+
+Untuk Shorts mandiri yang dipilih, gunakan skill `video-pendek-naskah`, `video-pendek-arahan-video`, dan `video-pendek-produksi` sesuai tahap pekerjaan. Tetap simpan materi teks di folder topik pada `topik/`; jangan membuat folder `shorts/` dan jangan menyimpan media hasil produksi di repository.
 
 ## Standar pencarian dan penilaian
 
