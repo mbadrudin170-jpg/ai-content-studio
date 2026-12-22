@@ -35,7 +35,7 @@ Tujuan bagian: menarik perhatian dalam 3-5 detik pertama dengan pertanyaan tenta
 
 ### Bagian 2 — Kenapa madu tahan lama
 
-Tujuan bagian: menjelaskan alasan ilmis madu tahan lama secara alami. Rentang waktu: 7–18 detik.
+Tujuan bagian: menjelaskan alasan ilmis madu tahan lama secara alami dan berapa lama madu bisa dimakan. Rentang waktu: 7–25 detik.
 
 #### Adegan 2.1 — Kandungan gula dan air
 **Kutipan voice:** "Madu tahan lama secara alami. Kandungan gula tinggi, air sangat sedikit, dan pH asam membuat banyak mikroba tidak dapat tumbuh di dalamnya."
@@ -68,23 +68,23 @@ Tujuan bagian: menjelaskan alasan ilmis madu tahan lama secara alami. Rentang wa
 - Batasan kontinuis: bakteri digambarkan sederhana, tidak menakutkan, enzim sebagai simbol abstrak.
 
 #### Adegan 2.3 — Masa simpan panjang
-**Kutipan voice:** "Jika disimpan baik, madu memiliki masa simpan yang sangat lama."
+**Kutipan voice:** "Jika disimpan baik, madu memiliki masa simpan yang sangat lama. Bila disimpan tertutup dan jauh dari air, madu bisa dimakan selama bertahun-tahun, bahkan tanpa batas waktu tertentu."
 
-- Subjek dan fokus visual: wadah madu tertutup dengan tutup rapat, jam sandbox atau panah waktu di latar.
+- Subjek dan fokus visual: wadah madu tertutup dengan tutup rapat, simbol waktu (panah atau jam) yang melingkar tanpa titik akhir, latar putih.
 - Ekspresi/bahasa tubuh: tidak berlaku.
-- Aksi, kondisi awal, urutan gerak, dan kondisi akhir: tutup wadah ditutup erat, panah waktu bergerak menunjukkan masa yang lama.
-- Latar, waktu, properti, dan suasana: latar putih, properti wadah madu dan tutup, suasana praktis.
+- Aksi, kondisi awal, urutan gerak, dan kondisi akhir: tutup wadah ditutup erat, simbol waktu bergerak berkelanjutan tanpa berhenti pada angka tahun tertentu.
+- Latar, waktu, properti, dan suasana: latar putih, properti wadah madu, tutup, dan simbol waktu abstrak, suasana praktis.
 - Pencahayaan/warna: pencahayaan rata, dominan putih dan kuning emas.
 - Kamera/komposisi: close-up wadah madu, kamera diam.
-- Gerakan animasi: tutup wadah menutup, panah waktu melingkar.
+- Gerakan animasi: tutup wadah menutup, simbol waktu melingkar tanpa menunjukkan angka tahun spesifik.
 - Transisi: potong langsung ke makam Mesir.
-- Prompt gambar/keyframe: "wadah madu kaca dengan tutup rapat, panah waktu sederhana di latar, latar putih, ilustrasi 2D bersih, warna kuning emas dan putih."
-- Prompt video: "tutup wadah ditutup erat, panah waktu bergerak, kamera diam."
-- Batasan kontinuis: jangan memberikan angka tahun spesifik tanpa sumber, gunakan simbol waktu abstrak.
+- Prompt gambar/keyframe: "wadah madu kaca dengan tutup rapat, simbol waktu melingkar tanpa angka tahun, latar putih, ilustrasi 2D bersih, warna kuning emas dan putih."
+- Prompt video: "tutup wadah ditutup erat, simbol waktu bergerak berkelanjutan, kamera diam."
+- Batasan kontinuis: jangan memberikan angka tahun spesifik tanpa sumber, gunakan simbol waktu abstrak yang menunjukkan masa simpan tidak terbatas.
 
 ### Bagian 3 — Pembongkaran mitos Makam Mesir
 
-Tujuan bagian: membenarkan klaim tentang madu makam Mesir yang tidak terbukti. Rentang waktu: 18–30 detik.
+Tujuan bagian: membenarkan klaim tentang madu makam Mesir yang tidak terbukti. Rentang waktu: 25–37 detik.
 
 #### Adegan 3.1 — Klaim makam Mesir
 **Kutipan voice:** "Tapi klaim tentang makam Mesir? Tidak terbukti. Tidak ada madu layak makan yang ditemukan di makam Mesir."
@@ -118,7 +118,7 @@ Tujuan bagian: membenarkan klaim tentang madu makam Mesir yang tidak terbukti. R
 
 ### Bagian 4 — Penyimpanan dan peringatan
 
-Tujuan bagian: saran penyimpanan yang benar dan peringatan bayi. Rentang waktu: 30–43 detik.
+Tujuan bagian: saran penyimpanan yang benar dan peringatan bayi. Rentang waktu: 37–50 detik.
 
 #### Adegan 4.1 — Wadah tertutup
 **Kutipan voice:** "Jadi simpan madu tertutup dan jauhkan dari air."
@@ -152,7 +152,7 @@ Tujuan bagian: saran penyimpanan yang benar dan peringatan bayi. Rentang waktu: 
 
 ### Bagian 5 — Kesimpulan
 
-Tujuan bagian: menutup dengan pesan utama singkat. Rentang waktu: 43–50 detik.
+Tujuan bagian: menutup dengan pesan utama singkat. Rentang waktu: 50–58 detik.
 
 #### Adegan 5.1 — Penutup
 **Kutipan voice:** "Madu tahan lama, tapi jangan percaya setiap cerita kuno tanpa bukti."
@@ -177,6 +177,6 @@ Tujuan bagian: menutup dengan pesan utama singkat. Rentang waktu: 43–50 detik.
 - Timing memberi ruang bagi ucapan dan jeda.
 - Visual tidak mengandung klaim atau detail yang tidak didukung (madu makam Mesir ditandai sebagai tidak terbukti, tidak digambarkan sebagai fakta).
 - Karakter, lokasi, properti, dan gaya konsisten seluruh bagian.
-- Ritme dan variasi visual sesuai durasi pendek (perkiraan 43–50 detik).
+- Ritme dan variasi visual sesuai durasi pendek (perkiraan 50–58 detik).
 - Transisi antarbabak tidak membingungkan.
 - Prompt sesuai kemampuan generator dan tidak mengarang parameter.
