@@ -7,7 +7,7 @@ Batik Indonesia bahkan telah diakui oleh UNESCO sebagai Warisan Budaya Takbenda 
 
 Lalu, bagaimana perjalanan batik hingga menjadi salah satu identitas budaya Indonesia?
 
-Kata batik berasal dari bahasa Jawa. Istilah ini berkaitan dengan tradisi membuat pola pada kain menggunakan teknik perintang warna. Menurut Kamus Besar Bahasa Indonesia, batik adalah kain bergambar yang pembuatannya secara khusus dilakukan dengan menuliskan atau menerakan malam pada kain, kemudian diolah melalui proses tertentu.
+Kata batik berasal dari bahasa Jawa. Istilah ini berkaitan dengan tradisi membuat pola pada kain menggunakan teknik perintang warna. Menurut Kamus Besar Bahasa Indonesia, batik adalah kain bergambar yang pembuatannya secara khusus dilakukan dengan menuliskan atau menerapkan malam pada kain, kemudian diolah melalui proses tertentu.
 
 Malam yang dimaksud bukanlah malam hari, melainkan bahan sejenis lilin yang digunakan dalam proses membatik.
 
