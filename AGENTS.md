@@ -8,7 +8,7 @@ Repository ini mengelola materi teks untuk produksi animasi AI dengan **video pa
 
 ## Aturan global
 
-1. Sebelum bekerja, baca instruksi root, README, MEMORI.md bila tersedia, serta AGENTS.md yang berlaku pada direktori target.
+1. Sebelum bekerja, baca instruksi root, README, MEMORI.md bila tersedia, AGENTS.md yang berlaku pada direktori target, serta semua file yang ada di folder `.agents/rules/`.
 2. Gunakan Bahasa Indonesia untuk komunikasi dan materi produksi.
 3. Default: satu pembicara, audiens umum, gaya tutur alami. Durasi ditentukan oleh kebutuhan topik dan kedalaman pembahasan; jangan menerapkan batas satu menit atau format vertikal sebagai default.
 4. Susun video panjang dengan alur pembahasan utuh, runtut, mudah diikuti, dan memiliki pembuka, pengembangan, serta penutup yang proporsional.
