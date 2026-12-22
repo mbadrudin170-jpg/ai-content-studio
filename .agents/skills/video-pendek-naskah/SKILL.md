@@ -50,6 +50,14 @@ Perlakukan ide, catatan, atau potongan kalimat sebagai bahan untuk memahami maks
 - Jelaskan istilah teknis sebelum menggunakannya jika diperlukan.
 - Jangan memakai bahasa gaul, dramatisasi, atau CTA secara otomatis.
 
+## Ketertarikan pendengar tiap kalimat
+
+- Setiap kalimat wajib membuat penasaran untuk mendengarkan kalimat berikutnya dan hingga akhir pendek.
+- Hindari kalimat yang hanya menyampaikan informasi datar tanpa pemicu ketertarikan lanjutan (pertanyaan tersirat, kontras, janji penjelasan, revelasi, atau glip singkat dari yang akan datang).
+- Setiap kalimat harus berfungsi sebagai jembatan ke kalimat berikutnya; tidak ada kalimat yang membuat pendengar merasa sudah cukup atau ingin berhenti mendengarkan.
+- Gunakan kontras, pertanyaan retoris, analogi, contoh menarik, dan transisi yang membuka ketertarikan baru, tanpa menambahkan pengisi durasi.
+- Pemicu ketertarikan harus didasarkan pada fakta yang diverifikasi, tidak pada klaim rekaan atau sensasi menyesatkan.
+
 ## Durasi dan ritme
 
 Tidak ada batas durasi baku, tetapi pendek umumnya di bawah 60 detik. Tentukan panjang dari satu pesan utama dan kebutuhan visual, bukan dari target waktu paksa. Atur ritme dengan variasi kalimat, contoh, dan jeda.
@@ -77,4 +85,4 @@ Gunakan paragraf dan tanda baca sewajarnya. Simpan kerangka, timestamp, dan cata
 
 ## Pemeriksaan akhir
 
-Naskah harus mudah diikuti tanpa melihat layar, memiliki satu pesan utama yang jelas, tidak mengulang, tidak terasa seperti artikel, dan tidak menyampaikan klaim melampaui bukti.
+Naskah harus mudah diikuti tanpa melihat layar, memiliki satu pesan utama yang jelas, tidak mengulang, tidak terasa seperti artikel, dan tidak menyampaikan klaim melampaui bukti. Setiap kalimat wajib membuat penasaran untuk mendengarkan hingga akhir; tidak ada kalimat datar tanpa pemicu ketertarikan lanjutan.

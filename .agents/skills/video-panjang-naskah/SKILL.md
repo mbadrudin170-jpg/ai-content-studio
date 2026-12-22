@@ -59,6 +59,14 @@ Jangan memaksakan struktur ini secara kaku. Sesuaikan dengan bentuk topik dan tu
 - Jangan mengulang gagasan hanya untuk menambah durasi.
 - Jangan memotong konteks penting hanya agar naskah lebih singkat.
 
+## Ketertarikan pendengar tiap kalimat
+
+- Setiap kalimat wajib membuat penasaran untuk mendengarkan kalimat berikutnya dan hingga akhir naskah.
+- Hindari kalimat yang hanya menyampaikan informasi datar tanpa pemicu ketertarikan lanjutan (pertanyaan tersirat, kontras, janji penjelasan, revelasi, atau glip singkat dari yang akan datang).
+- Setiap kalimat harus berfungsi sebagai jembatan ke kalimat berikutnya; tidak ada kalimat yang membuat pendengar merasa sudah cukup atau ingin berhenti mendengarkan.
+- Gunakan kontras, pertanyaan retoris, analogi, contoh menarik, dan transisi yang membuka ketertarikan baru, tanpa menambahkan pengisi durasi.
+- Pemicu ketertarikan harus didasarkan pada fakta yang diverifikasi, tidak pada klaim rekaan atau sensasi menyesatkan.
+
 ## Durasi dan ritme
 
 Tidak ada batas durasi baku. Tentukan panjang naskah dari cakupan, kompleksitas, target audiens, tempo bicara, dan kebutuhan visual. Perkirakan durasi dari jumlah kata dan kecepatan bicara yang wajar, termasuk jeda.
@@ -100,4 +108,4 @@ Gunakan paragraf dan tanda baca sewajarnya. Simpan kerangka, timestamp, dan cata
 
 ## Pemeriksaan akhir
 
-Naskah harus mudah diikuti tanpa melihat layar, memiliki pembahasan yang cukup dalam, tidak mengulang, tidak terasa seperti artikel, dan tidak menyampaikan klaim melampaui bukti.
+Naskah harus mudah diikuti tanpa melihat layar, memiliki pembahasan yang cukup dalam, tidak mengulang, tidak terasa seperti artikel, dan tidak menyampaikan klaim melampaui bukti. Setiap kalimat wajib membuat penasaran untuk mendengarkan hingga akhir; tidak ada kalimat datar tanpa pemicu ketertarikan lanjutan.
