@@ -1,26 +1,42 @@
-# Perintah: Tambah Pengetahuan ke Skill
+# Perintah: Analisis Pengetahuan untuk Skill
 
 ## Tujuan
 
-Menambahkan pengetahuan atau prosedur ke skill yang tepat di repository `video_short`, tanpa duplikasi dan tanpa merusak aturan yang sudah berlaku.
+Menganalisis topik yang terakhir dibahas dan menentukan apakah pengetahuan atau prosedur dari pembahasan tersebut perlu dimasukkan ke skill di repository `mbadrudin170-jpg/video_short`.
 
-## Langkah
+## Prosedur
 
-1. Cari skill yang relevan berdasarkan fungsi dan topiknya.
-2. Jika beberapa skill relevan, pilih yang menjadi pemilik utama informasi; hindari menyalin aturan yang sama ke banyak skill.
-3. Baca skill target secara lengkap dan periksa referensi silang yang terdampak.
-4. Jika tidak ada skill yang sesuai, jelaskan kebutuhan skill baru dan minta persetujuan pengguna sebelum membuatnya.
-5. Periksa akurasi pengetahuan baru dan sertakan sumber bila berasal dari luar.
-6. Tambahkan pada bagian yang tepat dengan Bahasa Indonesia yang ringkas dan jelas.
-7. Periksa konflik dengan `AGENTS.md`, README, skill lain, dan command terkait.
-8. Perbarui referensi nama/path bila skill dipindah atau diganti nama.
-9. Baca ulang file yang diubah dan periksa diff.
+1. Pahami topik dan kesimpulan dari pembahasan terakhir. Identifikasi pengetahuan, prosedur, teknik, atau keputusan baru yang berpotensi berguna untuk produksi video berikutnya.
+2. Analisis apakah informasi tersebut memang layak disimpan sebagai pengetahuan skill. Jangan menambahkan informasi yang hanya bersifat sementara, tidak relevan, atau sudah tercakup.
+3. Telusuri skill yang tersedia di repository `video_short`. Baca skill yang berpotensi relevan secara lengkap, termasuk referensi silang yang terkait.
+4. Tentukan tindakan yang paling tepat:
+   - **Memperbarui skill:** jika sudah ada skill yang memiliki tanggung jawab sesuai dengan topik tersebut.
+   - **Menambahkan pengetahuan:** jika skill sudah tepat, tetapi belum mencakup informasi atau prosedur baru.
+   - **Membuat skill baru:** jika tidak ada skill yang memiliki tanggung jawab sesuai dan pengetahuan tersebut layak dikelola secara terpisah.
+   - **Tidak perlu perubahan:** jika informasi tidak layak disimpan atau sudah tercakup.
+5. Periksa kemungkinan duplikasi dan konflik dengan `AGENTS.md`, README, skill lain, serta command terkait.
+6. Jika informasi berasal dari luar repository, verifikasi kebenarannya dan siapkan sumber rujukan.
+7. Jangan mengubah file apa pun sebelum pengguna menyetujui rencana.
+
+## Format Hasil
+
+Berikan ringkasan singkat yang memuat:
+
+- **Topik:** inti pembahasan terakhir.
+- **Analisis:** pengetahuan apa yang layak dimasukkan dan alasannya.
+- **Rencana perubahan:** nama skill dan bagian yang akan diperbarui atau ditambahkan beserta gambaran isinya.
+- **Alasan:** mengapa skill tersebut menjadi pemilik informasi dan bagaimana duplikasi dihindari.
+
+Jika tidak ditemukan skill yang relevan, jelaskan kebutuhan dan tujuan skill baru, lalu tanyakan apakah pengguna menyetujui pembuatan skill tersebut.
+
+Jika tidak diperlukan perubahan, jelaskan alasannya secara singkat.
 
 ## Aturan
 
-- Semua pekerjaan proyek ini dilakukan di repository `mbadrudin170-jpg/video_short`, bukan repo `docs`.
-- Fokus produksi utama adalah video panjang; Shorts hanya turunan clipping.
-- Jangan menambahkan informasi yang tidak terverifikasi.
-- Jangan menghapus atau mengubah isi yang tidak terkait dengan permintaan.
-- Jangan commit tanpa instruksi eksplisit.
-- Jangan mengubah file rahasia atau workflow CI tanpa izin.
+- Semua pekerjaan hanya dilakukan di repository `mbadrudin170-jpg/video_short`, bukan repository `docs`.
+- Fokus utama produksi adalah video panjang; Shorts merupakan turunan melalui clipping.
+- Jangan mengarang pengetahuan atau memasukkan informasi yang belum diverifikasi.
+- Jangan memperbarui banyak skill jika satu skill sudah cukup menjadi pemilik informasi.
+- Jangan membuat skill baru jika tanggung jawabnya masih dapat ditangani oleh skill yang tersedia.
+- Jangan mengubah file, membuat skill, atau melakukan commit sebelum ada persetujuan eksplisit.
+- Pada tahap analisis, cukup berikan rencana perubahan. Jangan langsung menerapkan perubahan.
