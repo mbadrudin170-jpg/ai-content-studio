@@ -1,0 +1,115 @@
+---
+name: arahan-video-konsisten
+description: Gunakan saat menyusun, memeriksa, atau merevisi isi file arahan-video agar storyboard, nuansa visual, prompt, dan timing konsisten dengan naskah final, riset, dan topik yang sedang dikerjakan; termasuk proyek sejarah-batik-indonesia.
+---
+
+# Skill Konsistensi Arahan Video
+
+## Tujuan
+
+Memastikan file `arahan-video` adalah peta visual yang benar-benar mengikuti naskah final dan riset, bukan daftar ide visual yang bebas. Skill ini berlaku untuk topik apa pun; bagian contoh memakai proyek `sejarah-batik-indonesia` agar pola konsistensinya jelas.
+
+## Kapan dipakai
+
+- Saat membuat `arahan-video.md` pertama kali.
+- Saat merevisi naskah final.
+- Saat merevisi arahan visual, prompt, atau timing tanpa mengubah naskah.
+- Saat memeriksa kesiapan sebelum generate atau sebelum audit tahap 3.
+- Saat memindahkan pola penyusunan arahan ke topik lain.
+
+## Sumber dan prioritas
+
+1. File naskah final (misalnya `naskah-voice.md`) — sumber kebenaran kata-kata yang diucapkan atau ditampilkan.
+2. `riset-sumber.md` dan sumber yang sudah diperiksa — untuk fakta, tanggal, angka, konteks, dan batasan.
+3. `arahan-video.md` — arahan visual yang dikerjakan.
+4. `arahan-audio.md` dan `tag_voice.md` — hanya bila perlu memeriksa sinkronisasi suara.
+5. `AGENTS.md`, `README.md`, dan skill/command terkait.
+
+Prioritas: naskah untuk ucapan; riset untuk fakta; arahan video untuk visual. Jika arahan menambahkan narasi, tokoh, lokasi, angka, atau detail yang tidak ada di naskah/riset, itu temuan ketidakkonsistenan.
+
+## Aturan inti
+
+1. Kutipan voice harus disalin persis, termasuk ejaan dan tanda baca, sebagai penanda sinkronisasi. Jangan memparafrase, meringkas, atau menambahkan kata.
+2. Seluruh bagian naskah harus tercakup. Tidak ada narasi terlewat dan tidak ada narasi tambahan yang hanya ada di arahan.
+3. Setiap adegan harus punya fungsi dan hubungan dengan adegan sebelumnya/sesudahnya. Urutan dan makna tidak boleh berubah.
+4. Visual tidak boleh bertentangan dengan fakta atau menampilkan detail spesifik yang tidak diketahui sebagai fakta. Rekonstruksi/ilustrasi harus diberi batasan dan label yang sesuai.
+5. Karakter, lokasi, properti, palet, gaya, dan transisi harus konsisten sepanjang video.
+6. Timing dan durasi adalah perkiraan; final mengikuti audio/media. Beri ruang untuk ucapan, jeda, dan aksi.
+7. Prompt gambar/video harus dapat dijalankan generator dan tidak mengarang parameter, angka, atau fakta.
+8. Satu klip sebaiknya memiliki satu aksi utama; rangkaian klip harus membentuk alur, bukan kumpulan adegan terpisah.
+
+## Struktur file yang dianjurkan
+
+- Header: judul, status kerja, sumber narasi, target durasi, asumsi format, dan catatan bahwa generate hanya boleh setelah audit lulus.
+- Konsep dan gaya visual: ide besar, gaya animasi, palet, elemen tetap, kamera, dan aturan fakta/rekonstruksi.
+- Prompt utama untuk generator/Claude AI: instruksi menjaga naskah sebagai sumber kebenaran dan meminta prompt per adegan, bukan satu prompt untuk video utuh.
+- Struktur bagian: nama bagian, adegan yang tercakup, dan tujuan bagian.
+- Adegan: fungsi, durasi perkiraan, kutipan voice persis, subjek/aksi, ekspresi, latar/suasana, pencahayaan/warna, kamera/komposisi, gerakan animasi, transisi, prompt gambar/keyframe, prompt video, dan batasan/kontinuitas.
+- Nuansa visual per paragraf/kalimat: pemetaan ucapan ke suasana/aksi visual, bila digunakan untuk sinkronisasi halus.
+- Tabel sinkronisasi: paragraf/kalimat, adegan, nuansa visual, dan durasi.
+- Pemeriksaan mandiri: cakupan, kutipan, fakta visual, kontinuitas, dan status audit.
+- Catatan produksi: lokasi media, cara generate per adegan, dan aturan revisi.
+
+## Format per adegan
+
+Sediakan setidaknya:
+
+- Nomor adegan, bagian, fungsi, dan durasi perkiraan.
+- Kutipan voice persis dari naskah final, dengan nomor paragraf/kalimat bila perlu.
+- Subjek dan fokus visual; aksi, kondisi awal, urutan gerak, dan kondisi akhir.
+- Ekspresi dan bahasa tubuh; tanpa wajah tokoh spesifik bila tidak diketahui.
+- Latar, waktu, properti, suasana, pencahayaan, dan warna.
+- Ukuran shot, sudut, fokus, dan gerakan kamera.
+- Transisi dan kesinambungan dengan adegen sebelumnya/sesudahnya.
+- Prompt gambar/keyframe dan prompt video.
+- Batasan, kontinuitas, dan negative prompt bila generator mendukung.
+- Nuansa visual per paragraf/kalimat, bila dipakai.
+
+Satu klip satu aksi utama; jangan memaksakan satu shot untuk setiap kalimat secara otomatis. Kelompokkan kalimat bila satu visual dapat menjelaskan beberapa kalimat; pecah bila terjadi perubahan lokasi, aksi, informasi, atau emosi.
+
+## Prosedur pemeriksaan
+
+1. Bandingkan setiap kutipan dengan naskah final secara persis. Normalisasi spasi hanya untuk pencarian; simpan kutipan asli.
+2. Pastikan seluruh bagian naskah tercakup. Buat daftar cakupan dan cari yang hilang, terlewat, atau berulang.
+3. Pastikan tidak ada narasi baru di arahan.
+4. Periksa makna, urutan, dan konteks adegan terhadap ucapan.
+5. Periksa fakta visual terhadap riset; beri label ilustrasi/reconstructi dan batasan untuk hal yang tidak diketahui.
+6. Periksa timing dan ritme visual; pastikan ada ruang untuk narasi, jeda, dan aksi.
+7. Periksa kontinuitas: karakter, lokasi, properti, palet, gaya, dan transisi.
+8. Keluarkan `LULUS` atau `GAGAL` dengan temuan spesifik. Jika gagal, perbaiki file yang menjadi sumber masalah, lalu audit ulang. Generate hanya setelah `LULUS` bila alur produksi mengharuskan.
+
+## Aturan revisi
+
+- Jika naskah final berubah: batalkan status audit lulus; perbarui kutipan, timing, dan nuansa/visual terdampak; pertahankan bagian lain yang masih valid; ulangi audit.
+- Jika hanya arahan/visual berubah: jangan ubah naskah tanpa alasan; perbarui arahan dan audit bila ada keselarasan yang terdampak.
+- Jika perubahan besar, struktural, atau mengubah makna, evaluasi ulang seluruh arahan, bukan hanya satu adegan.
+- Perbarui tabel sinkronisasi, catatan status, dan daftar cakupan.
+
+## Contoh: proyek sejarah-batik-indonesia
+
+File utama: `video_short/sejarah-batik-indonesia/arahan-video.md`. Naskah: `naskah-voice.md`. Riset: `riset-sumber.md`. Audio: `arahan-audio.md`.
+
+Posisi contoh saat ini (periksa ulang karena bisa berubah): arahan video masih berstatus draft; naskah belum ditandai `NASKAH_FINAL`; audit tahap 3 belum dilakukan; generate belum boleh. File memuat 6 bagian, 19 adegan, 53 paragraf naskah, 19 pasang prompt gambar/video, 53 entri nuansa per paragraf, dan 53 baris tabel sinkronisasi.
+
+Pola yang harus dipertahankan:
+
+- Konsep “Perjalanan Kain”: satu kain mori indigo mulai kosong, lalu perlahan mendapat corak sepanjang cerita; kain menjadi penanda visual dari masa lalu, keraton, pesisir, industri, UNESCO, hingga kehidupan sekarang. Di penutup, pola kain menjadi latar pesan.
+- Gaya 2.5D painterly/motion-graphic dengan tekstur kertas/linen dan pencahayaan alami hangat; bukan rekaman dokumenter fotorealistis.
+- Palet indigo/nil, cokelat susu, creme, terakota, sage, dan emas lembut.
+- Tangan anonim tanpa wajah identik untuk canting, cap, pewarnaan, dan memindahkan kain.
+- Adegan sejarah adalah ilustrasi/reconstructi, bukan rekaman asli. Jangan membuat wajah/tokoh sejarah spesifik, dokumen resmi, cap, atau sertifikat palsu.
+- Peta bersifat konsep; jangan menampilkan batas/tahun/port spesifik yang tidak didukung.
+- Temuan 2022: sajikan sebagai temuan arkeologis/ilustrasi, bukan “tertua mutlak”. Kain biru-putih dari Sulawesi, penanggalan karbon akhir abad ke-13/14, residu malam, dugaan tenun di India dengan motif di Jawa, dan salah satu bukti material tertua teknik batik rumit di Asia Tenggara perlu disampaikan dengan batasan iklim tropis dan persaingan dengan tekstil ikat.
+- African wax print: jangan divisualisasikan sebagai transformasi langsung kain batik Indonesia menjadi kain Afrika. Gunakan inspirasi/adaptasi/pertukaran dan label ilustrasi; sejarah produksi/distribusi wax print kompleks.
+- UNESCO 2 Oktober 2009 dan Keppres No. 33 Tahun 2009 hanya memakai nama/angka yang terverifikasi; jangan membuat dokumen atau kop resmi palsu.
+- Transisi utama: pattern wipe, ink bleed, dan lipatan kain; durasi 0,5–1 detik. Kamera medium/macro untuk detail, wide untuk establishing; gerak lambat dan stabil.
+
+Pemeriksaan cepat untuk proyek contoh: semua 53 paragraf naskah muncul verbatim; 19 adegan; 19 pasang prompt gambar/video; 53 entri nuansa; 53 baris sinkronisasi; tidak ada narasi baru; status masih draft dan audit belum lulus.
+
+## Catatan
+
+- Skill ini bukan pengganti audit tahap 3. Pemeriksaan mandiri saat menyusun arahan masih wajib diikuti audit terpisah sebelum generate.
+- Jangan menyimpan seluruh naskah di dalam arahan video; kutipan cukup sebagai penanda sinkronisasi.
+- Jangan menambah klaim fakta, tokoh, dokumen, atau angka yang tidak ada di naskah/riset.
+- Simpan semua keyframe, audio, animasi, dan render di luar repository.
+- Jika topik lain dipakai, terapkan aturan inti dan format yang sama; ganti contoh batik dengan file dan sumber topik tersebut.

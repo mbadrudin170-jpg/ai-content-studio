@@ -150,6 +150,7 @@ Skill yang tersedia wajib digunakan saat tugas membutuhkannya, bukan sekadar dis
 - Pencarian sumber: `.kilo2/commands/mencari_info_web.md`.
 - Alur produksi: `.kilo2/commands/produksi_video_panjang.md`.
 - Penambahan pengetahuan skill: `.kilo2/commands/tambah_pengetahuan.md`.
+- Konsistensi arahan video: `.agents/skills/arahan-video-konsisten/SKILL.md` untuk memeriksa dan menjaga agar isi arahan-video konsisten dengan naskah final, riset, dan topik; baca sebelum menyusun atau merevisi arahan visual.
 
 ## Izin dan batasan
 
