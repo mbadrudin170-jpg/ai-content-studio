@@ -40,7 +40,7 @@ Prioritas: naskah untuk ucapan; riset untuk fakta; `arahan-video.md` untuk story
 6. Timing dan durasi adalah perkiraan; final mengikuti audio/media. Beri ruang untuk ucapan, jeda, dan aksi.
 7. Prompt gambar/video harus dapat dijalankan generator dan tidak mengarang parameter, angka, atau fakta.
 8. Satu klip sebaiknya memiliki satu aksi utama; rangkaian klip harus membentuk alur, bukan kumpulan adegan terpisah.
-
+9. Prinsip di `arahan-animasi.md` adalah panduan fleksibel, bukan kunci mutlak; saat generate, penyesuaian gerakan, timing, dan detail diperbolehkan selama tetap selaras dengan `arahan-video.md` dan tidak merusak konsistensi visual.
 ## Struktur file yang dianjurkan
 
 - Header: judul, status kerja, sumber narasi, target durasi, asumsi format, dan catatan bahwa generate hanya boleh setelah audit lulus.

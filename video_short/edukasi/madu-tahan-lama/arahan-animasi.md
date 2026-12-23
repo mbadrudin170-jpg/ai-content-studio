@@ -2,21 +2,27 @@
 
 Dokumen ini hanya melengkapi `arahan-video.md`. Semua deskripsi adegan, storyboard, kamera, transisi, komposisi, dan prompt generator tetap mengacu pada `arahan-video.md`. Jangan menyalin atau mengulang detail adegan di sini.
 
+## Sifat dokumen ini
+
+- Poin-poin di bawah adalah **panduan fleksibel**, bukan aturan kaku atau kunci mutlak.
+- Saat generate video, Claude boleh menyesuaikan gerakan, timing, jumlah, dan detail sesuai kebutuhan adegan, asalkan tetap selaras dengan `arahan-video.md` dan tidak merusak konsistensi visual utama.
+- Jika suatu gerakan terasa kaku atau tidak natural, prioritaskan hasil akhir yang halus dan natural daripada mengikuti teks ini secara literal.
+
 ## Prinsip gerakan
 
-- Gerakan harus halus, sederhana, dan memiliki bobot; hindari gerakan patah, berlebihan, atau objek berubah bentuk tiba-tiba.
-- Satu klip cukup memiliki satu gerakan utama. Gerakan pendukung dibuat minimal.
+- Gerakan sebaiknya halus, sederhana, dan memiliki bobot; hindari gerakan patah, berlebihan, atau objek berubah bentuk tiba-tiba bila memungkinkan.
+- Satu klip sebaiknya memiliki satu gerakan utama; gerakan pendukung dibuat minimal.
 - Awali dan akhiri gerakan dengan easing agar tidak terasa mendadak.
-- Sisakan jeda ketika objek sudah mencapai posisi akhir.
-- Pertahankan bentuk, ukuran, jumlah, bahan, dan warna objek madu, wadah, dan tabung makam pada seluruh frame.
-- Jangan menambahkan aksi atau detail yang tidak ditetapkan dalam `arahan-video.md`.
+- Sisakan jeda ketika objek sudah mencapai posisi akhir, bila sesuai adegan.
+- Pertahankan bentuk, ukuran, jumlah, bahan, dan warna objek madu, wadah, dan tabung makam pada seluruh frame, kecuali adegan memang memerlukan perubahan.
+- Jangan menambahkan aksi atau detail yang tidak ditetapkan dalam `arahan-video.md`, kecuali penyesuaian kecil yang meningkatkan kualitas visual.
 - Mikroorganisme dan bakteri digambarkan sederhana, tidak menakutkan, tidak berbentuk monster.
 
 ## Gerakan objek utama
 
 **Aliran madu**
 - Madu mengalir dari estri ke wadah dengan gerakan lentur dan viskos (kental), tidak memburu ke bawah.
-- Aliran madu tetap berwarna kuning emas konsisten.
+- Aliran madu sebaiknya berwarna kuning emas konsisten.
 - Estri dan wadah tidak berubah bentuk atau posisi secara mendadak.
 
 **Lebah**
@@ -61,6 +67,6 @@ Dokumen ini hanya melengkapi `arahan-video.md`. Semua deskripsi adegan, storyboa
 
 - `arahan-video.md` adalah sumber utama untuk isi dan urutan adegan serta seluruh arahan visual.
 - `arahan-animasi.md` hanya menjelaskan prinsip dan perilaku gerak yang perlu diperhatikan.
-- Jika ada perbedaan, ikuti `arahan-video.md`; jangan membuat adegan, prompt, atau gerakan kamera baru dari dokumen ini.
+- Jika ada perbedahan, ikuti `arahan-video.md`; jangan membuat adegan, prompt, atau gerakan kamera baru dari dokumen ini.
 - Keyframe dan hasil animasi belum dibuat hanya dengan adanya dokumen arahan ini.
 - Semua hasil animasi disimpan lokal di luar repository.
