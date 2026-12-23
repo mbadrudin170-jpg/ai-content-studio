@@ -69,18 +69,77 @@ Jika tahap berstatus `GAGAL` atau `PERLU KEPUTUSAN`, hentikan urutan audit pada 
 
 Kriteria `LULUS`: semua klaim faktual yang dipakai naskah memiliki dukungan sumber yang dapat ditelusuri; konteks dan status klaim benar; tidak ada konflik penting yang belum diselesaikan; tautan penting telah dibuka dan diperiksa.
 
-### Tahap 2 — Naskah: `naskah-voice.md`
+### Tahap 2 — Naskah: naskah-voice.md
 
-Setelah riset lulus:
+Setelah riset lulus, lakukan audit naskah secara mendalam. Naskah adalah sumber kebenaran utama untuk seluruh dokumen produksi turunan. Jangan menganggap naskah berkualitas hanya karena faktanya benar, sudah diberi label FINAL, atau pernah disetujui sebelumnya.
+
+Audit Tahap 2 memiliki empat gerbang yang semuanya wajib lulus:
+
+#### A. Akurasi fakta
 
 1. Baca naskah lengkap.
 2. Cocokkan setiap klaim faktual dengan riset yang sudah diverifikasi.
-3. Periksa apakah naskah menyimpulkan lebih jauh daripada bukti, menghilangkan konteks penting, salah menyebut nama/angka/tanggal/lokasi, atau mengubah makna sumber.
-4. Periksa alur narasi, kejelasan, transisi, pengulangan, konsistensi istilah, dan kenyamanan saat didengar.
-5. Pastikan file hanya berisi kata-kata yang diucapkan, sesuai aturan repository. Catatan riset, metadata, visual, arahan emosi, dan instruksi produksi tidak boleh masuk ke file ini.
-6. Tandai kalimat atau paragraf yang perlu diperbaiki dengan lokasi yang jelas. Jangan menulis ulang naskah tanpa persetujuan.
+3. Periksa apakah naskah menyimpulkan lebih jauh daripada bukti, menghilangkan konteks penting, salah menyebut nama/angka/tanggal/lokasi, mengubah kronologi atau makna sumber, atau menyajikan dugaan sebagai fakta.
+4. Jangan meluluskan klaim yang belum terverifikasi, bertentangan, atau salah. Jika klaim inti belum memiliki bukti memadai, status GAGAL.
 
-Kriteria `LULUS`: isi faktual sesuai riset, narasi utuh dan jelas, tidak ada klaim tanpa dukungan, serta format file sesuai aturan.
+#### B. Kualitas narasi dan pengalaman pendengar
+
+Nilai naskah sebagai materi yang akan didengar, bukan artikel yang akan dibaca. Periksa setidaknya:
+
+1. Hook/pembukaan: menarik perhatian, relevan, menjanjikan hal yang benar-benar dibahas, dan tidak memakai sensasi atau clickbait yang menyesatkan.
+2. Alur: urutan gagasan logis, perkembangan informasi terasa alami, dan setiap bagian terhubung dengan bagian berikutnya.
+3. Kejelasan: mudah dipahami saat hanya didengar, istilah dijelaskan saat diperlukan, dan kalimat tidak berbelit atau ambigu.
+4. Daya tarik: tidak garing, datar, monoton, atau sekadar menumpuk fakta tanpa alasan bagi pendengar untuk terus mengikuti.
+5. Retensi dan rasa ingin tahu: ada alasan yang wajar untuk terus mendengarkan; pertanyaan atau ketegangan naratif dibayar dengan penjelasan, bukan ditahan secara manipulatif.
+6. Kedalaman: pembahasan cukup bernilai dan kontekstual, tanpa bertele-tele atau mengulang.
+7. Transisi dan ritme: perpindahan topik tidak mendadak; panjang-pendek kalimat bervariasi dan nyaman diucapkan.
+8. Penutup: memberi penyelesaian atau kesan yang bermakna, tidak mendadak, tidak mengulang seluruh isi tanpa tujuan, dan tidak menambahkan klaim baru yang belum diverifikasi.
+9. Kesesuaian emosi: nuansa narasi sesuai topik dan isi, tidak memaksakan dramatisasi atau satu nada untuk semua bagian.
+
+Jangan memberi nilai lulus hanya karena naskah sudah memuat semua informasi. Jika terasa membosankan, membingungkan, tidak mengalir, terlalu bertele-tele, atau tidak memberi pengalaman mendengar yang baik, nyatakan kekurangannya secara jujur dan beri status GAGAL bila masalahnya mendasar.
+
+#### C. Ejaan, typo, tata bahasa, dan konsistensi
+
+Periksa naskah baris demi baris, bukan sekadar membaca sekilas:
+
+1. Typo: huruf tertukar, hilang, berlebih, kata salah ketik, kata terduplikasi, atau kata yang tidak sengaja tertinggal.
+2. Ejaan dan bentuk kata: kata baku/tidak baku sesuai konteks, imbuhan, kata depan, gabungan kata, singkatan, serapan, dan istilah asing.
+3. Tata bahasa: struktur kalimat, kesesuaian subjek-predikat, pilihan kata, rujukan kata ganti, dan kalimat yang tidak lengkap atau ambigu.
+4. Konsistensi: ejaan nama tokoh/tempat, angka, tanggal, istilah, kapitalisasi, singkatan, dan penyebutan yang sama di seluruh naskah.
+5. Jangan mengubah istilah atau nama resmi hanya demi membakukan penulisan. Verifikasi bentuk yang benar melalui riset atau sumber tepercaya bila meragukan.
+
+Typo yang mengubah makna, nama/angka yang salah, atau kesalahan berulang yang menunjukkan naskah belum diperiksa merupakan temuan serius. Naskah tidak boleh dinyatakan LULUS selama masih ada typo atau kesalahan ejaan yang dapat diperbaiki.
+
+#### D. Tanda baca dan kelayakan TTS
+
+Periksa setiap tanda baca berdasarkan fungsi bahasa sekaligus dampaknya pada pembacaan suara:
+
+1. Ketepatan titik, koma, titik dua, titik koma, tanda tanya, tanda seru, tanda petik, tanda kurung, dan tanda hubung.
+2. Penggunaan elipsis (...) untuk jeda, ketegangan, atau kalimat menggantung; jangan menggunakannya sebagai pengganti tanda baca secara sembarangan.
+3. Pemenggalan kalimat dan paragraf agar jeda, napas, intonasi, penekanan, serta perubahan emosi terbaca wajar oleh narator/TTS.
+4. Kalimat terlalu panjang, rangkaian koma yang membingungkan, fragmen yang tidak disengaja, atau tanda baca yang membuat arti kalimat berubah.
+5. Pastikan tanda baca ekspresif tetap membantu penyampaian dan tidak berlebihan, monoton, atau menimbulkan jeda yang salah.
+6. Periksa angka, singkatan, simbol, istilah asing, dan kata yang berpotensi salah dilafalkan TTS. Catat jika perlu penyesuaian penulisan untuk pengucapan, tanpa mengubah fakta atau nama resmi secara sembarangan.
+
+Kesalahan tanda baca yang mengubah makna, merusak alur napas, atau berpotensi membuat TTS salah jeda/intonasi wajib diperbaiki sebelum lulus. Jangan menganggap tanda baca sekadar urusan kosmetik.
+
+#### Pelaporan temuan dan gerbang persetujuan
+
+Untuk setiap temuan, sertakan:
+
+- Lokasi yang jelas (bagian/paragraf/kalimat).
+- Kutipan naskah asli.
+- Kategori dan tingkat keseriusan masalah.
+- Alasan bagian tersebut bermasalah.
+- Dampak terhadap pemahaman, ketertarikan, kredibilitas, atau pengalaman mendengar.
+- Usulan perbaikan konkret sebagai contoh.
+- Status perbaikan: wajib atau opsional.
+
+Jangan mengedit atau menulis ulang naskah secara diam-diam. Jika ada masalah mendasar pada kualitas narasi, fakta, typo/ejaan, atau tanda baca, beri status GAGAL, tampilkan temuan, lalu hentikan seluruh audit. Jangan melanjutkan ke kerangka, file TTS, arahan video, animasi, atau audio. Diskusikan naskah bersama pengguna sampai versi revisi disepakati. Setelah pengguna menyetujui revisi dan naskah diperbarui melalui instruksi penerapan terpisah, audit ulang Tahap 2 dari awal.
+
+Jika ditemukan hanya perbaikan kecil yang tidak menghalangi kualitas, tetap tampilkan dan minta keputusan pengguna sebelum mengubah file. Jangan menganggap persetujuan untuk membahas sebagai izin mengedit.
+
+Kriteria LULUS: akurasi fakta, kualitas narasi, ejaan/typo, tanda baca, kelayakan TTS, serta format file semuanya memenuhi standar. Tidak boleh ada kesalahan typo/ejaan atau tanda baca yang belum diperbaiki. Hanya setelah seluruh gerbang ini lulus, lanjutkan ke Tahap 3.
 
 ### Tahap 3 — Kerangka: `kerangka.md`
 
