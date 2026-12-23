@@ -6,10 +6,10 @@
 #
 # Arsip yang dihasilkan:
 #   1. claude-skills-<timestamp>.zip  -> struktur direktori utuh (.agents/skills/<id>/SKILL.md)
-#   2. chatgpt-skills-<timestamp>.zip -> struktur datar (SKILL.md per skill tanpa folder induk)
-#      plus plugin.json di root arsip.
+#   2. chatgpt-skills-<timestamp>.zip  -> paket Agent Plugins: plugin.json di root
+#      plus skills/<id>/SKILL.md untuk setiap skill.
 #
-# Semua arsip disimpan di direktori workspace (root repository), atau
+# Semua arsip disimpan di folder `skill-zip` dalam root repository, atau
 # di direktori tujuan yang diberikan jika diperlukan.
 #
 # Penggunaan:
@@ -19,7 +19,7 @@ set -euo pipefail
 
 REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 SKILLS_DIR="${REPO_ROOT}/.agents/skills"
-DEST_DIR="${1:-${REPO_ROOT}}"
+DEST_DIR="${1:-${REPO_ROOT}/skill-zip}"
 TIMESTAMP="$(date +%Y%m%d-%H%M%S)"
 
 # Validasi direktori skills tersedia.
@@ -63,10 +63,12 @@ echo "Arsip Claude tersimpan di:"
 echo "  ${CLAUDE_ZIP}"
 
 # ---------------------------------------------------------------------------
-# 2. Arsip untuk ChatGPT: struktur datar (setiap SKILL.md di root, tanpa folder induk)
+# 2. Arsip ChatGPT: paket Agent Plugins (plugin.json + skills/<id>/SKILL.md)
 # ---------------------------------------------------------------------------
 CHATGPT_STAGING="${STAGING}/chatgpt"
 mkdir -p "${CHATGPT_STAGING}"
+CHATGPT_SKILLS_DIR="${CHATGPT_STAGING}/skills"
+mkdir -p "${CHATGPT_SKILLS_DIR}"
 
 PLUGIN_FILE="${REPO_ROOT}/plugin.json"
 if [[ ! -f "${PLUGIN_FILE}" ]]; then
@@ -76,9 +78,12 @@ fi
 cp "${PLUGIN_FILE}" "${CHATGPT_STAGING}/plugin.json"
 
 for id in "${SKILL_IDS[@]}"; do
-  if [[ -f "${SKILLS_DIR}/${id}/SKILL.md" ]]; then
-    cp "${SKILLS_DIR}/${id}/SKILL.md" "${CHATGPT_STAGING}/${id}.md"
+  if [[ ! -f "${SKILLS_DIR}/${id}/SKILL.md" ]]; then
+    echo "Error: SKILL.md tidak ditemukan untuk skill '${id}': ${SKILLS_DIR}/${id}/SKILL.md" >&2
+    exit 1
   fi
+  mkdir -p "${CHATGPT_SKILLS_DIR}/${id}"
+  cp "${SKILLS_DIR}/${id}/SKILL.md" "${CHATGPT_SKILLS_DIR}/${id}/SKILL.md"
 done
 
 CHATGPT_ZIP="${DEST_DIR}/chatgpt-skills-${TIMESTAMP}.zip"

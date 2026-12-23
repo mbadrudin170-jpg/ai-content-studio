@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "ai-video-shorts-assistant",
-  "version": "0.1.5",
+  "version": "0.1.4",
   "description": "Asisten produksi video panjang animasi berbasis AI dari riset dan naskah hingga storyboard, visual, audio, sinkronisasi, dan editing. Shorts dibuat sebagai turunan melalui clipping video panjang.",
   "author": {
     "name": "Muhamad Badrudin",
