@@ -1,231 +1,187 @@
 # Riset Sumber — Sejarah Batik Indonesia
 
-Topik: Sejarah dan budaya batik Indonesia (video panjang)
-Tanggal pemeriksaan: 21 Desember 2026
+Topik: sejarah dan budaya batik Indonesia (video panjang)
+Tanggal pemeriksaan: 23 Desember 2026
 Pembicara: satu pembicara, audiens umum, Bahasa Indonesia
 
-## Klaim 1: Batik ditetapkan UNESCO sebagai Warisan Budaya Takbenda Manusia
+## 1. Inskripsi UNESCO
 
-**Klaim:** Batik Indonesia tercatat dalam Daftar Perwakilan Warisan Budaya Takbenda Manusia UNESCO sejak 2009.
+**Klaim:** Indonesian Batik masuk Representative List of the Intangible Cultural Heritage of Humanity pada 2009.
 
-**Status:** Terverifikasi
+**Status:** Terverifikasi.
 
-**Bukti:** Halaman resmi UNESCO ICH, Nomination file No. 00170, "Inscribed in 2009 (4.COM) on the Representative List of the Intangible Cultural Heritage of Humanity", Decision 4.COM 13.44.
-
-**Sumber:**
-- https://ich.unesco.org/en/RL/indonesian-batik-00170 (dibuka 21 Desember 2026)
-- Wikipedia Bahasa Indonesia, "Batik" (dikutip UNESCO): inskripsi 2 Oktober 2009, sesi ke-4
-
-**Konteks:** 2 Oktober ditetapkan sebagai Hari Batik Nasional. Dua entri terkait: batik sebagai warisan (2009) dan pendidikan pelatihan batik sebagai praktik pengamanan yang baik (BSP, juga 2009).
-
----
-
-## Klaim 2: Definisi batik menurut KBBI
-
-**Klaim:** Batik adalah kain bergambar yang pembuatannya secara khusus dengan menuliskan atau menerapkan malam pada kain, kemudian diolah melalui proses tertentu.
-
-**Status:** Terverifikasi
-
-**Bukti:** Definisi Kamus Besar Bahasa Indonesia (KBBI) terkait kata "batik".
+**Bukti:** UNESCO mencatat inskripsi pada 2009, berkas nominasi 00170, keputusan 4.COM 13.44.
 
 **Sumber:**
-- Wikipedia Bahasa Indonesia, "Batik" (mengutip KBBI)
+- UNESCO ICH, *Indonesian Batik*: https://ich.unesco.org/en/RL/indonesian-batik-00170
+- UNESCO, *Decision 4.COM 13.44*: https://ich.unesco.org/en/decisions/4.COM/13.44
 
-**Konteks:** Definisi ini mengacu pada teknik malam sebagai rintang (resist) dalam pewarnaan kain.
+**Konteks:** Inskripsi UNESCO berbeda dari penetapan Hari Batik Nasional. Tanggal 2 Oktober ditetapkan melalui Keppres No. 33 Tahun 2009.
 
----
+## 2. Definisi batik menurut KBBI
 
-## Klaim 3: Etimologi kata "batik"
+**Status:** Terverifikasi.
 
-**Klaim:** Kata "batik" diserap dari bahasa Jawa "bathik" (ꦧꦛꦶꦏ꧀), yang terkait dengan "bathikan" bermakna "menggambar" atau "menulis".
+**Bukti:** Entri KBBI VI Daring menyebut batik sebagai kain bergambar yang pembuatannya secara khusus dengan menuliskan atau menerakan malam pada kain, kemudian diolah melalui proses tertentu.
 
-**Status:** Terverifikasi
+**Sumber:** https://kbbi.kemendikdasmen.go.id/entri/batik
 
-**Bukti:** Kamus Besar Bahasa Indonesia dan Baoesastra Djawa; pendapat Robert Blust mengenai rekonstruksi Proto-Austronesia.
+**Konteks:** Gunakan kata “menerakan” saat mengutip definisi KBBI. Malam adalah bahan perintang warna.
 
-**Sumber:**
-- Wikipedia Bahasa Indonesia, "Batik" — bagian Etimologi
+## 3. Etimologi kata “batik”
 
-**Konteks:** Di Jawa, istilah baru terekam dalam sumber tertulis pasca Hindu-Buddha, abad ke-16 M ke atas. Di luar Jawa, pertama kali terekam dalam dokumen pengiriman barang tahun 1641 (Batavia–Bengkulu). Istilah menjadi dikenal di luar Nusantara setelah buku *The History of Java* oleh Thomas Stamford Raffles terbit pada 1817.
+**Status:** Belum terverifikasi secara memadai; tidak digunakan dalam naskah.
 
----
+**Bukti dan batasan:** Kamus Bahasa Jawa-Indonesia digital mencatat “bathik, bathikan” sebagai corak atau motif batik dengan lilin. Entri tersebut belum membuktikan seluruh riwayat etimologi atau makna “menggambar/menulis”. Penjelasan populer seperti “amba + titik” tidak boleh dipilih tanpa dukungan linguistik memadai.
 
-## Klaim 4: Teknik pewarnaan rintang (malam) mirip batik ada di berbagai dunia kuno
+**Keputusan:** Hapus klaim etimologi dari narasi sampai ditemukan sumber etimologi yang dapat dipertanggungjawabkan.
 
-**Klaim:** Teknik pewarnaan rintang menyerupai batik dikenal di Mesir Kuno (abad ke-4 SM), Tiongkok (Dinasti Tang), Jepang (Periode Nara), Nigeria (suku Yoruba), Senegal (Soninke dan Wolof).
+## 4. Teknik pewarnaan rintang di peradaban lain
 
-**Status:** Terverifikasi (sebagai paralel teknis, bukan asal-usul batik Indonesia)
+**Status:** Belum terverifikasi secara memadai; tidak digunakan dalam naskah.
 
-**Bukti:** Catatan arkeologis dan etnografis terkait teknik resistan pewarnaan di berbagai kebudayaan.
+**Bukti dan batasan:** Teknik *adire* Yoruba di Nigeria merupakan tradisi pewarnaan rintang tersendiri dengan metode ikat, jahit, dan pasta. Kesamaan prinsip perintang warna tidak membuktikan tradisi tersebut adalah batik Indonesia atau memiliki jalur asal-usul yang sama.
 
-**Sumber:**
-- Wikipedia Bahasa Indonesia, "Batik" — bagian Sejarah, subbab Zaman kuno hingga awal periode modern
+**Sumber pembanding:**
+- The Centenary Project, *Adire: the Art of Tie and Dye*: https://artsandculture.google.com/story/_QVxsVP8AxQtIw
+- Adire African Textiles, *Adire Cloth of the Yorubas*: https://www.adireafricantextiles.com/textiles-resources-sub-saharan-africa/some-major-west-african-textile-traditions/adire-cloth-of-the-yorubas/
 
-**Konteks:** Ini menunjukkan teknik serupa ada di berbagai tempat, tetapi tidak membuktikan batik Indonesia berasal dari sana. Asal-usul batik di Jawa masih menjadi topik penelitian.
+**Keputusan:** Jangan gunakan daftar lintas peradaban sampai setiap wilayah dan periode didukung sumber sejarah atau arkeologi yang diperiksa langsung.
 
----
+## 5. Temuan kain biru-putih dari Sulawesi
 
-## Klaim 5: Teori perkembangan batik di Jawa (abstraksi dari pendapat pakar)
+**Status:** Terverifikasi dengan konteks.
 
-**Klaim:** Beberapa pendapat pakar: teknik mungkin diperkenalkan dari India atau Sri Lanka abad ke-6 atau ke-7 (Rouffaer & Juynboll); beberapa sarmenaaitkan kemunculan batik di Jawa dengan periode Hindu-Buddha (abad ke-8 hingga ke-16); sejumlah sarjana berpendapat batik berkembang akhir periode Hindu-Buddha, sejak abad ke-16 setelah runtuhnya Majapahit. Kain batik Jawa tertua yang masih bertahan fisik diidentifikasi pada 2022, berwarna biru-putih, abad ke-13 atau ke-14 berdasarkan penanggalan karbon, periode awal Majapahit.
+**Bukti:** Artikel Sandra Sardjono dan Christopher Buckley, terbit 10 Agustus 2022, membahas kain biru-putih yang ditemukan di Sulawesi dan diperkirakan berasal dari abad ke-13 atau ke-14. Residu malam menunjukkan teknik perintang warna serupa batik. Penulis berpendapat kain kemungkinan ditenun di India, sedangkan desainnya dibuat di Jawa. Mereka menyebutnya sebagai bukti material paling awal yang sejauh itu diketahui untuk produksi batik rumit di Asia Tenggara.
 
-**Status:** Perlu konteks (intinya didukung, tetapi perlu batasan dan periode yang jelas)
+**Sumber:** https://fltjournal.libraryhost.com/index.php/flt/article/view/7
 
-**Bukti:**
-- Pendapat Rouffaer dan Juynboll (abad ke-6 atau ke-7 dari India/Sri Lanka)
-- Temuan kain batik Jawa tertua 2022 (Sardjono & Buckley 2022), penanggalan karbon abad ke-13/14
-- Kata "batik" tidak ditemukan dalam sumber pra-Islam di Jawa
+**Konteks:** Dugaan kain ditenun di India dan desain dibuat di Jawa harus diatribusikan kepada penulis, bukan dinyatakan sebagai kepastian. Temuan ini tidak membuktikan satu teori tunggal tentang asal-usul batik.
 
-**Sumber:**
-- Wikipedia Bahasa Indonesia, "Batik" — bagian Sejarah (mengutip Nava 1991, Rouffaer & Juynboll 1899, Volkenkunde, Pullen 2021, Sardjono & Buckley 2022)
+## 6. Batik di rumah dan lingkungan keraton Jawa
 
-**Konteks:** Karena kain batik jarang bertahan dalam iklim tropis, usia teknik sulit dipastikan. Temuan 2022 menunjukkan teknik rumit sudah dikenal sejak periode awal Majapahit, tetapi harus bersaing dengan tekstil ikat yang lebih dahulu berkembang. Klaim ini perlu disampaikan sebagai teori atau temuan arkeologis, bukan sebagai fakta absolut tunggal.
+**Status:** Terverifikasi dengan konteks.
 
----
-
-## Klaim 6: Batik berkembang di lingkungan keraton Islam di Jawa
-
-**Klaim:** Kerajinan batik berkembang di lingkungan keraton-keraton Islam di Jawa pada abad-abad berikutnya; awalnya terbatas dalam keraton untuk pakaian raja dan keluarga kerajaan, kemudian meluas ke rakyat jelata.
-
-**Status:** Terverifikasi (sebagai perkembangan sosial-budaya)
-
-**Bukti:** Catatan sejarah budaya batik di Jawa.
+**Bukti:** Asian Art Museum menyebut batik tradisional dibuat perempuan Jawa di rumah dan juga di keraton-keraton Jawa Tengah. RISD Museum menyebut beberapa batik dan warna tertentu terkait penggunaan keraton serta menunjukkan peringkat pemilik tekstil.
 
 **Sumber:**
-- Wikipedia Bahasa Indonesia, "Batik" dan "Sejarah batik di Indonesia"
+- Asian Art Museum, *Batik: Spectacular Textiles of Java*: https://exhibitions.asianart.org/exhibitions/batik-spectacular-textiles-of-java/
+- RISD Museum, *Batiks from Indonesia*: https://risdmuseum.org/exhibitions-events/exhibitions/batiks-indonesia
 
-**Konteks:** Batik kemudian berkembang di luar lingkungan keraton dan menjadi mata pencaharian masyarakat. Beberapa motif tradisional memiliki aturan pemakaian khusus di lingkungan keraton Surakarta dan Yogyakarta. Sumber UNESCO mendukung pewarisan pengetahuan batik antargenerasi dalam keluarga, tetapi tidak membuktikan bahwa pewarisan terutama berlangsung dari ibu kepada anak perempuan. Karena itu, naskah tidak boleh membatasi jalur pewarisan pada hubungan tersebut.
+**Konteks:** Jangan menyatakan seluruh kegiatan membatik dahulu hanya berlangsung di keraton. Pembatasan berlaku pada motif atau jenis tertentu. UNESCO mendukung pewarisan keluarga antargenerasi, tetapi tidak membuktikan jalur khusus ibu kepada anak perempuan.
 
----
+## 7. Teknik pembuatan batik
 
-## Klaim 7: Teknik pembuatan batik (tulis, cap, lukis)
+**Status:** Perlu konteks.
 
-**Klaim:** Tiga teknik utama: batik tulis (menggunakan canting), batik cap (menggunakan stempel tembaga/cap), batik lukis (kombinasi canting dan kuas). Proses: mencuci kain, direndam dan dipukul dengan palu kayu, corak digambar pensil lalu dituliskan dengan malam panas (paraffin atau lilin lebah bercampur resin tumbuhan), dicelupkan ke pewarna, malam disisihkan dengan merebus atau mengerik.
-
-**Status:** Terverifikasi
-
-**Bukti:** Deskripsi teknis pembuatan batik.
+**Bukti:** UNESCO menjelaskan penggunaan titik dan garis malam panas sebagai perintang warna. Powerhouse dan RISD menjelaskan canting serta cap tembaga. Sumber akademik Universitas Multimedia Nusantara menjelaskan batik lukis sebagai teknik melukis dengan malam secara spontan.
 
 **Sumber:**
-- Wikipedia Bahasa Indonesia, "Batik" — bagian Teknik pembuatan
-- UNESCO ICH, Indonesian Batik (00170): "dyed by proud craftspeople who draw designs on fabric using dots and lines of hot wax, which resists vegetable and other dyes... removing the wax with boiling water"
-
-**Konteks:** Batik tulis memungkinkan pengerjaan garis dan detail secara manual, sedangkan cap mempercepat penerapan elemen motif berulang. Jangan menyatakan bahwa hasil cap selalu lebih kasar atau kurang detail tanpa sumber yang secara khusus membandingkan mutu detailnya. Malam berfungsi sebagai perintang agar pewarna tidak meresap ke bagian kain yang dilapisi.
-
----
-
-## Klaim 8: Pengaruh budaya dalam corak batik
-
-**Klaim:** Ragam corak dan warna batik dipengaruhi oleh berbagai budaya lokal dan asing, antara lain kaligrafi Arab, bunquet Eropa, phoenix Tionghoa, bunga sakura Jepang, dan merak India atau Persia.
-
-**Status:** Terverifikasi
-
-**Bukti:** Deskripsi UNESCO mengenai keberagaman pola batik.
-
-**Sumber:**
-- UNESCO ICH, Indonesian Batik (00170)
-- Wikipedia Bahasa Indonesia, "Batik" — bagian Budaya batik, subbab Corak batik
-
-**Konteks:** Corak pesisir menyerap pengaruh luar (pedagang asing dan penjajah). Corak tradisional tetap dipelihara dan dipakai dalam upacara adat karena masing-masing corak biasanya memiliki arti atau lambang.
-
----
-
-## Klaim 9: Batik cap dikenal setelah Perang Dunia I / sekitar 1920
-
-**Klaim:** Cap tembaga mulai digunakan dalam industri batik Jawa sekitar 1840, jauh sebelum Perang Dunia I.
-
-**Status:** Terverifikasi
-
-**Bukti:** Powerhouse Collection mencatat bahwa cap tembaga diperkenalkan ke industri batik Jawa pada 1840 untuk meningkatkan volume produksi. RISD Museum juga menyebut cap merevolusi proses batik Jawa pada pertengahan abad ke-19.
-
-**Sumber:**
+- UNESCO ICH: https://ich.unesco.org/en/RL/indonesian-batik-00170
 - Powerhouse Collection, *Two batik stamps, 1940–1950*: https://collection.powerhouse.com.au/object/11464
-- RISD Museum, *Batiks from Indonesia*: https://risdmuseum.org/exhibitions-events/exhibitions/batiks-indonesia?page=1
+- RISD Museum, *Batiks from Indonesia*: https://risdmuseum.org/exhibitions-events/exhibitions/batiks-indonesia
+- Universitas Multimedia Nusantara, *Laporan Tugas Akhir — Batik Bogor*: https://kc.umn.ac.id/id/eprint/2126/3/BAB%20II.pdf
 
-**Konteks:** Tanggal sekitar 1920 yang pernah disebut dalam sumber sekunder tidak sesuai dengan catatan museum tersebut. Cap mempercepat penerapan malam dengan mencetak elemen motif berulang, tetapi tidak menghapus penggunaan canting.
+**Konteks:** Cap mempercepat penerapan pola berulang; canting tetap digunakan untuk detail. Jangan menyatakan hasil cap selalu lebih kasar atau kurang detail karena sumber yang diperiksa tidak membuktikan generalisasi tersebut.
 
----
+## 8. Pengaruh budaya dalam motif batik
 
-## Klaim 10: Batik dikenalkan ke dunia oleh Presiden Soeharto dalam Konferensi PBB
+**Status:** Terverifikasi dengan konteks.
 
-**Klaim:** Batik pertama kali diperkenalkan kepada dunia oleh Presiden Soeharto yang memakai batik pada Konferensi PBB.
+**Bukti:** UNESCO menyebut keragaman motif batik mencerminkan pengaruh kaligrafi Arab, rangkaian bunga Eropa, phoenix Tionghoa, bunga sakura Jepang, serta merak dari tradisi India atau Persia.
 
-**Status:** Belum terverifikasi / perlu pengecekan ulang
+**Sumber:** https://ich.unesco.org/en/RL/indonesian-batik-00170
 
-**Bukti:** Tidak cukup bukti primer yang ditemukan dalam sumber yang telah diperiksa.
+**Konteks:** Daftar tersebut menggambarkan keragaman pengaruh dalam tradisi batik, bukan berarti seluruh motif hadir bersamaan pada satu kain atau seluruhnya khusus batik pesisir.
 
-**Sumber:**
-- Wikipedia Bahasa Indonesia, "Batik" — bagian Budaya batik (pernyataan ini kurang tersumber)
+## 9. Cap tembaga sekitar 1840
 
-**Konteks:** Hindari menggunakan klaim ini dalam naskah final kecuali terdapat sumber yang lebih kuat. Klaim ini terdengar seperti narrasi populer yang belum divalidasi sumber primer.
+**Status:** Terverifikasi.
 
----
-
-## Klaim 11: Batik menyebar ke Afrika Sub-Sahara dan Afrika Barat
-
-**Klaim:** Teknik batik Indonesia menginspirasi produsen Eropa mengembangkan kain cetak bermotif lilin secara mekanis. Kain tersebut kemudian memperoleh pasar penting di Afrika Barat sejak akhir abad ke-19 dan diadaptasi mengikuti selera konsumen setempat.
-
-**Status:** Terverifikasi dengan konteks sejarah produksi dan perdagangan
-
-**Bukti:** V&A menjelaskan bahwa produsen Belanda mengembangkan kain cetak mekanis untuk meniru batik Indonesia. Pasar yang semula dituju di Indonesia tidak menerima produk tiruan tersebut dengan baik; pasar yang kuat justru berkembang di Afrika Barat pada 1890-an. Rijksmuseum mencatat bahwa sekitar 1895 Ebenezer Brown Fleming memperkenalkan kain Dutch wax produksi Eropa dan kemudian menyesuaikan desainnya dengan selera pelanggan Afrika.
+**Bukti:** Powerhouse Collection menyatakan cap tembaga diperkenalkan ke industri batik Jawa pada 1840 untuk meningkatkan volume produksi. RISD Museum menyebut cap merevolusi proses batik Jawa pada pertengahan abad ke-19, tetapi canting tetap digunakan untuk detail halus.
 
 **Sumber:**
-- V&A, *Africa fashion: cloth of a continent*: https://www.vam.ac.uk/articles/cloth-of-a-continent-africa-fashion
-- Rijksmuseum, *Brown Fleming and the Haarlem collection*: https://www.rijksmuseum.nl/en/collection/publication/Brown-Fleming-and-the-Haarlem-collection-the-European-production-of-Dutch-wax-prints-for-West-Africa--f1cbd5b6713a1be7a1fbc33149503784
-- The National Archives UK, *Cloth, copyright and cultural exchange*: https://www.nationalarchives.gov.uk/wp-content/uploads/sites/13/2018/08/cloth-copyright-and-cultural-exchange.pdf
+- https://collection.powerhouse.com.au/object/11464
+- https://risdmuseum.org/exhibitions-events/exhibitions/batiks-indonesia
 
-**Konteks:** African wax print bukan sekadar batik Indonesia yang dipindahkan ke Afrika. Riwayatnya melibatkan teknik dan inspirasi dari Indonesia, produksi industri Eropa dalam konteks kolonial, perdagangan, serta pilihan dan adaptasi konsumen dan pelaku usaha Afrika Barat. Karena itu, jangan menghapus agensi masyarakat Afrika dalam pembentukan identitas kain tersebut.
+**Konteks:** Tahun 1840 merujuk pengenalan cap dalam industri batik Jawa, bukan awal seluruh teknik batik.
 
----
+## 10. Batik gaya Indische dan pewarna sintetis
 
-## Klaim 12: Batik dimigrasikan ke Semenanjung Malaya pada 1920-an
+**Status:** Terverifikasi dengan konteks.
 
-**Klaim:** Pada 1920-an, para pembatik Jawa bermigrasi ke pesisir timur Semenanjung Malaya memperkenalkan produksi batik menggunakan teknik cap.
+**Bukti:** RISD Museum menjelaskan batik gaya Indische diproduksi sejak pertengahan abad ke-19 hingga 1940-an oleh perajin perempuan. Mereka mengembangkan gaya visual dengan memadukan rujukan Indonesia, Tionghoa, Arab, Belanda, dan latar campuran. Beberapa kain menggunakan pewarna sintetis untuk menghasilkan palet warna yang berani.
 
-**Status:** Terverifikasi
+**Sumber:** RISD Museum, *Indische Style: Batiks for the International Market*: https://risdmuseum.org/exhibitions-events/exhibitions/indische-style
 
-**Bukti:** Catatan sejarah migrasi pembatik dan teknik cap.
+**Konteks:** Klaim ini khusus membahas batik gaya Indische dan tidak boleh digeneralisasi untuk seluruh batik pesisir atau seluruh pembatik pada abad ke-19.
+
+## 10. Klaim Presiden Soeharto dan Konferensi PBB
+
+**Status:** Belum terverifikasi; tidak digunakan dalam naskah.
+
+**Bukti:** Sumber primer yang cukup untuk membuktikan klaim “pertama kali” dan peristiwa yang dimaksud belum ditemukan.
+
+**Keputusan:** Jangan masukkan klaim sebagai fakta tanpa arsip, dokumentasi konferensi, atau sumber primer.
+
+## 11. Pengaruh batik Indonesia pada African wax print
+
+**Status:** Terverifikasi dengan konteks.
+
+**Bukti:** V&A menjelaskan ankara/Dutch wax berasal dari eksperimen produsen Eropa untuk meniru batik Indonesia secara mekanis. Upaya awal menjualnya ke Indonesia tidak berhasil kuat; kain tersebut kemudian berkembang di pasar Afrika. Rijksmuseum mencatat sekitar 1895 Ebenezer Brown Fleming memperkenalkan Dutch wax produksi Eropa dan menyesuaikan desain dengan selera pelanggan Afrika.
 
 **Sumber:**
-- Wikipedia Bahasa Indonesia, "Batik" — bagian Sejarah, subbab Periode modern
+- V&A: https://www.vam.ac.uk/articles/cloth-of-a-continent-africa-fashion
+- Rijksmuseum: https://www.rijksmuseum.nl/en/collection/publication/Brown-Fleming-and-the-Haarlem-collection-the-European-production-of-Dutch-wax-prints-for-West-Africa--f1cbd5b6713a1be7a1fbc33149503784
 
-**Konteks:** Ini menunjukkan sebarkan teknik batik cap ke luar Indonesia pada periode kolonial.
+**Konteks:** V&A menjelaskan bahwa meski disebut *wax print*, lilin jarang digunakan dalam proses produksinya. Sejarahnya melibatkan imitasi industri Eropa, perdagangan kolonial, serta agensi masyarakat Afrika Barat dalam penerimaan dan pembentukan identitas kain.
 
----
+## 12. Pengaruh batik Jawa pada Semenanjung Malaya
 
-## Sumber yang diperiksa
+**Status:** Terverifikasi dengan konteks.
 
-| # | Judul sumber | Penerbit/penulis | Tanggal | Tautan yang dibuka | Digunakan untuk |
-|---|-------------|------------------|---------|-------------------|-----------------|
-| 1 | Indonesian Batik (Nomination file No. 00170) | UNESCO Intangible Cultural Heritage | 2009 (inskripsi) | https://ich.unesco.org/en/RL/indonesian-batik-00170 | Inskripsi UNESCO, deskripsi teknik dan makna batik |
-| 2 | Batik | Wikipedia Bahasa Indonesia (mengutip berbagai sumber) | Diakses 21 Des 2026 | https://id.wikipedia.org/wiki/Batik | Definisi KBBI, etimologi, teknik pembuatan, sejarah, corak |
-| 3 | Sejarah batik di Indonesia | Wikipedia Bahasa Indonesia | Diakses 21 Des 2026 | https://id.wikipedia.org/wiki/Sejarah_batik_di_Indonesia | Perkembangan di keraton, jenis batik per daerah (catatan: artikel butuh referensi tambahan) |
-| 4 | SEKILAS Tentang Pengertian dan Sejarah Batik | S-1 Seni Rupa Murni, Fakultas Bahasa dan Seni, Universitas Negeri Surabaya | 02 Oktober 2024 | https://s1srm.fbs.unesa.ac.id/post/sekilas-tentang-pengertian-dan-sejarah-batik | Definisi umum, teknik canting/cap, gambaran sejarah Majapahit/keraton, dan sebaran abad ke-19; sumber edukasi sekunder |
-| 5 | Memahami Tentang Sejarah Batik Indonesia dan Ragam-ragamnya | Gramedia Literasi | Diakses 22 Des 2026 | https://www.gramedia.com/literasi/sejarah-batik/ | Konteks umum, definisi, teknik canting/lilin, dan ragam motif; artikel edukasi, bukan sumber primer |
-| 6 | Canting adalah Alat Membatik, Pahami Jenis, Kegunaan, dan Prosesnya | Mabruri Pudyas Salim, Liputan6.com | 11 Juli 2023 | https://www.liputan6.com/hot/read/5341323/canting-adalah-alat-membatik-pahami-jenis-kegunaan-dan-prosesnya | Deskripsi canting, jenis canting, dan proses batik tulis; sumber jurnalistik/edukasi, bukan primer |
+**Bukti:** Museum of Cultural History, University of Oslo, menyebut masyarakat Melayu di pesisir timur bereksperimen dengan cetak tekstil tanpa malam pada awal 1900-an; teknik cetak saring digunakan pada 1920-an; produksi batik dengan malam dan cap dimulai sekitar 1930. Museum juga menyebut batik dari Jawa telah dikenal dan teknik serta polanya diadopsi masyarakat Melayu.
 
-| 7 | Two batik stamps, 1940–1950 | Powerhouse Collection | Koleksi museum | https://collection.powerhouse.com.au/object/11464 | Penggunaan cap tembaga di industri batik Jawa sejak 1840 dan dampaknya pada produksi |
-| 8 | Batiks from Indonesia | RISD Museum | Pameran/koleksi museum | https://risdmuseum.org/exhibitions-events/exhibitions/batiks-indonesia?page=1 | Perubahan teknik cap pada pertengahan abad ke-19 dan konteks batik Jawa |
-| 9 | Indische Style: Batiks For The International Market | RISD Museum | Pameran 2015 | https://risdmuseum.org/exhibitions-events/exhibitions/indische-style | Produksi batik gaya Indische sejak pertengahan abad ke-19 hingga 1940-an, perajin perempuan, percampuran pengaruh budaya, dan pewarna sintetis |
-| 10 | Africa fashion: cloth of a continent | Victoria and Albert Museum | Diakses 23 Des 2026 | https://www.vam.ac.uk/articles/cloth-of-a-continent-africa-fashion | Asal mekanis Dutch wax dari imitasi batik Indonesia, pasar Afrika Barat, dan adaptasi desain |
-| 11 | Brown Fleming and the Haarlem collection | Rijksmuseum | Publikasi 2024 | https://www.rijksmuseum.nl/en/collection/publication/Brown-Fleming-and-the-Haarlem-collection-the-European-production-of-Dutch-wax-prints-for-West-Africa--f1cbd5b6713a1be7a1fbc33149503784 | Perdagangan Dutch wax di Afrika Barat sekitar 1895 dan adaptasi desain untuk pelanggan Afrika |
-| 12 | Cloth, copyright and cultural exchange: Textile Designs for Export to Africa | The National Archives UK | Diakses 23 Des 2026 | https://www.nationalarchives.gov.uk/wp-content/uploads/sites/13/2018/08/cloth-copyright-and-cultural-exchange.pdf | Produksi wax print Eropa, konteks kolonial, dan pembentukan pasar Afrika Barat |
+**Sumber:** https://www.historiskmuseum.no/english/exhibitions/exhibitions-archive/malaysia-batik-traditions-on-the-move/a-hundre-years-of-batik-in-malaysia/
 
-## Catatan
+**Konteks:** Sumber mendukung pengaruh teknik dan pola Jawa, tetapi tidak membuktikan secara langsung rincian migrasi pembatik Jawa pada 1920-an. Naskah tidak menyatakan migrasi sebagai fakta.
 
-- Beberapa klaim dari artikel "Sejarah batik di Indonesia" ditandai oleh Wikipedia sebagai membutuhkan referensi tepercaya (tanggal pemeriksaan Wikipedia: 10 Juli 2026). Klaim tersebut diberi status "Perlu konteks" atau "Belum terverifikasi" dan tidak boleh disampaikan sebagai fakta absolut dalam naskah final.
-- Temuan kain batik Jawa tertua pada 2022 (penanggalan karbon abad ke-13/14) adalah temuan arkeologis terkini yang perlu disampaikan dengan cermat.
-- Semua angka tanggal (2009, 1817, 1641, abad ke-13/14, dll.) telah dicek terhadap sumber yang terbuka.
-- Tidak ada URL yang dibuat berdasarkan tebakan; semua tautan telah dibuka dan diperiksa.
-- Artikel "SEKILAS Tentang Pengertian dan Sejarah Batik" (S-1 Seni Rupa Murni UNESA, 2 Oktober 2024) adalah sumber edukasi sekunder. Berguna untuk konteks umum, definisi, teknik canting/cap, dan gambaran sejarah Majapahit/keraton. Etimologi yang disebutkan ("amba" + "titik") berbeda dari riset yang merujuk "bathik"/"bathikan", dan istilah UNESCO di artikel juga berbeda; jangan dicampur tanpa penjelasan.
-- Artikel Gramedia Literasi "Memahami Tentang Sejarah Batik Indonesia dan Ragam-ragamnya" adalah artikel edukasi umum. Berguna untuk konteks definisi, teknik canting/lilin, dan ragam motif, tetapi tidak dipakai sebagai sumber utama untuk tanggal atau etimologi karena artikel memuat beberapa versi etimologi (mbat+tik, ambatik, amba+titik) dan beberapa klaim sejarah yang tidak selalu lengkap/terverifikasi.
-- Artikel Liputan6.com "Canting adalah Alat Membatik, Pahami Jenis, Kegunaan, dan Prosesnya" (Mabruri Pudyas Salim, 11 Juli 2023) berguna untuk istilah canting, jenis canting berdasarkan jumlah cucuk/kegunaan, dan tahapan proses batik tulis. Artikel ini jurnalistik/edukasi, bukan sumber primer; rincian teknis dan nama tahap tetap perlu dicek ke sumber teknis atau UNESCO bila dipakai sebagai klaim rinci.
+## 13. Hari Batik Nasional
+
+**Status:** Terverifikasi.
+
+**Bukti:** Keppres Nomor 33 Tahun 2009, bagian Diktum KESATU, menetapkan tanggal 2 Oktober sebagai Hari Batik Nasional.
+
+**Sumber:** https://peraturan.bpk.go.id/Download/44882/Keppres%2033%20Tahun%202009.pdf
+
+## Catatan audit
+
+- Wikipedia tidak digunakan sebagai bukti utama klaim sejarah.
+- Klaim etimologi dan teknik pewarnaan rintang lintas peradaban dikeluarkan dari narasi karena bukti belum memadai.
+- Penelitian 2022 memiliki dua penulis; jangan menyebut “seorang peneliti menemukan”.
+- Batik Jawa tidak hanya dibuat di keraton; sumber museum menyebut produksi di rumah perempuan dan lingkungan keraton.
+- Daftar motif UNESCO menggambarkan keragaman pengaruh, bukan motif yang selalu hadir bersama pada satu kain atau khusus batik pesisir.
+- Cap tembaga masuk ke industri batik Jawa sekitar 1840.
+- African wax print diproduksi secara mekanis di Eropa; lilin jarang digunakan dalam produksinya.
+- Pengaruh batik Jawa pada Malaysia didukung sumber museum, tetapi rincian migrasi pembatik Jawa pada 1920-an belum dibuktikan sumber yang diperiksa.
+- Klaim Soeharto memperkenalkan batik di Konferensi PBB tidak digunakan.
+- Tanggal pemeriksaan pembaruan ini: 23 Desember 2026.
 
 
-## Koreksi tambahan: pewarna sintetis dan inovasi industri
+## Metadata sumber yang diperiksa
 
-Batik cap dan pewarna sintetis tidak boleh diperlakukan sebagai satu inovasi yang diperkenalkan oleh kelompok etnis tertentu. Powerhouse Collection menyebut cap tembaga masuk ke industri batik Jawa pada 1840. RISD Museum mencatat batik gaya Indische diproduksi sejak pertengahan abad ke-19 hingga 1940-an; gaya ini dikembangkan oleh perajin perempuan yang memadukan rujukan budaya Indonesia, Tionghoa, Arab, Belanda, dan latar campuran. Museum tersebut juga mengaitkan palet warna berani pada sejumlah batik Indische dengan penggunaan pewarna sintetis. Bukti ini mendukung pembahasan tentang interaksi budaya dan perkembangan teknologi, tetapi tidak cukup untuk menyatakan bahwa kelompok Tionghoa dan Indo-Eropa secara kolektif memperkenalkan cap sekaligus pewarna sintetis.
-
-Sumber:
-- RISD Museum, *Indische Style: Batiks For The International Market*: https://risdmuseum.org/exhibitions-events/exhibitions/indische-style
-- Powerhouse Collection, *Two batik stamps, 1940–1950*: https://collection.powerhouse.com.au/object/11464
+| Sumber | Penerbit/penulis | Tanggal sumber atau akses | Digunakan untuk |
+|---|---|---|---|
+| Indonesian Batik | UNESCO Intangible Cultural Heritage | Inskripsi 2009; diperiksa 23 Des 2026 | Inskripsi, teknik, pewarisan, ragam motif |
+| Decision 4.COM 13.44 | UNESCO ICH | 2009 | Keputusan inskripsi |
+| Entri “batik” | KBBI VI Daring | Diakses 23 Des 2026 | Definisi resmi |
+| A 700-years old blue-and-white batik from Indonesia | Sandra Sardjono dan Christopher Buckley | 10 Agu 2022 | Temuan kain Sulawesi |
+| Batik: Spectacular Textiles of Java | Asian Art Museum | Diakses 23 Des 2026 | Produksi batik di rumah dan keraton |
+| Batiks from Indonesia | RISD Museum | Diakses 23 Des 2026 | Cap, canting, konteks batik keraton |
+| Indische Style: Batiks for the International Market | RISD Museum | Pameran 20 Mar–5 Jul 2015 | Batik Indische dan pewarna sintetis |
+| Two batik stamps | Powerhouse Collection | Objek koleksi 1940–1950; diperiksa 23 Des 2026 | Cap tembaga sekitar 1840 |
+| Africa fashion: cloth of a continent | Victoria and Albert Museum | Diakses 23 Des 2026 | African wax print |
+| Brown Fleming and the Haarlem collection | Rijksmuseum / Helen Elands | Publikasi 2024 | Dutch wax dan pasar Afrika Barat |
+| A Hundred Years of Batik in Malaysia | Museum of Cultural History, University of Oslo | Terbit 27 Mar 2020; diperbarui 26 Apr 2022 | Pengaruh Jawa di Malaysia |
+| Keppres No. 33 Tahun 2009 | Database Peraturan BPK | 17 Nov 2009 | Hari Batik Nasional |
+| Laporan Tugas Akhir — Batik Bogor | Universitas Multimedia Nusantara | 2014 | Teknik batik lukis |

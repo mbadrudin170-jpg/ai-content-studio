@@ -106,11 +106,11 @@ Berisi adegan 1, 2.
 Berisi adegan 3, 4, 5, 6, 7.
 
 #### Adegan 3 — Kata batik dan malam
-**Fungsi:** Menjelaskan etimologi/definisi singkat dan memperkenalkan malam sebagai lilin perintang.
+**Fungsi:** Menjelaskan definisi KBBI dan memperkenalkan malam sebagai bahan perintang warna.
 **Durasi perkiraan:** 0:35
 **Kutipan voice (paragraf 5, 6, 7):**
-> Kata batik berasal dari bahasa Jawa. Menurut KBBI, batik adalah kain bergambar yang dibuat dengan menuliskan atau menerapkan malam pada kain, kemudian diolah melalui proses tertentu. Tapi malam di sini bukan malam hari — malah adalah bahan sejenis lilin yang menjadi kunci ciptaan warna.
-> Malam yang dimaksud adalah bahan sejenis lilin, bukan waktu. Fungsinya? Menghalangi zat pewarna agar tidak meresap ke bagian kain yang telah dilapisi. Dengan begitu, bagian tertentu mempertahankan warna lama, sementara bagian lain menerima warna baru.
+> Menurut KBBI, batik adalah kain bergambar yang pembuatannya secara khusus dengan menuliskan atau menerakan malam pada kain itu, kemudian pengolahannya melalui proses tertentu. Malam di sini bukan waktu malam, melainkan bahan sejenis lilin yang menjadi perintang warna.
+> Fungsinya? Menghalangi zat pewarna agar tidak meresap ke bagian kain yang telah dilapisi. Dengan begitu, bagian tertentu mempertahankan warna lama, sementara bagian lain menerima warna baru.
 > Proses pelapisan malam dan pewarnaan ini bisa diulang berulang kali. Setiap ulangan menambahkan warna baru, meningkatkan kerumitan corak. Tapi itu masih belum cukup untuk menjelaskan keindahan batik — ada teknik lain yang lebih menarik.
 
 - Subjek dan aksi: Tangan anonim menulis/menutup pola di kain; blok lilin/malam; detail makro.
@@ -125,8 +125,8 @@ Berisi adegan 3, 4, 5, 6, 7.
 - Batasan/kontinuitas: Jangan menampilkan jam untuk “malam waktu”; malam di sini adalah lilin perintang. Hindari klaim etimologi tunggal yang tidak didukung.
 
 **Nuansa per paragraf:**
-- Paragraf 5: Kata batik dari bahasa Jawa; definisi KBBI: kain bergambar dengan malam dan pengolahan tertentu.
-- Paragraf 6: Malam bukan waktu, melainkan lilin yang dipakai dalam membatik.
+- Paragraf 5: Definisi KBBI tentang batik; malam adalah bahan perintang warna, bukan waktu malam.
+- Paragraf 6: Malam menghalangi pewarna meresap ke bagian kain yang dilapisi.
 - Paragraf 7: Proses dapat diulang untuk warna dan kerumitan corak.
 
 
@@ -162,7 +162,7 @@ Berisi adegan 3, 4, 5, 6, 7.
 **Durasi perkiraan:** 0:30
 **Kutipan voice (paragraf 11, 12):**
 > Kedua, batik cap. Menggunakan stempel tembaga yang disebut cap. Cap dicelupkan ke malam panas, lalu ditekan pada kain untuk membentuk pola. Teknik ini lebih cepat daripada batik tulis dan cocok untuk menerapkan pola yang berulang.
-> Ketiga, batik lukis. Berbeda dengan dua teknik sebelumnya, batik lukis memberi kebebasan penuh kepada pembatik. Menggunakan canting maupun kuas, pembatik bisa menciptakan gambar dan corak secara langsung, tanpa batasan pola yang sudah ditetapkan.
+> Ketiga, batik lukis. Teknik ini menggunakan kuas sebagai pengganti canting atau cap untuk menerakan malam pada kain. Cara tersebut memberi ruang lebih bebas bagi pembatik untuk membentuk gambar dan corak.
 
 - Subjek dan aksi: Cap tembaga, wajan lilin, kain, dan tekanan alat; pola berulang.
 - Ekspresi/bahasa tubuh: Rasional dan efisien; gerakan repetitif.
@@ -176,8 +176,8 @@ Berisi adegan 3, 4, 5, 6, 7.
 - Batasan/kontinuitas: Gambarkan cap secara umum; jangan mengarang ukuran, bahan, atau angka produksi spesifik.
 
 **Nuansa per paragraf:**
-- Paragraf 11: Batik cap memakai stempel tembaga; lebih cepat untuk produksi massal, detail lebih kasar dari tulis.
-- Paragraf 12: Batik lukis menggabungkan canting dan kuas, memberi kebebasan membuat gambar/corak.
+- Paragraf 11: Batik cap memakai stempel tembaga dan mempercepat penerapan pola berulang.
+- Paragraf 12: Batik lukis menggunakan kuas sebagai pengganti canting atau cap untuk menerakan malam pada kain.
 
 
 
@@ -207,7 +207,7 @@ Berisi adegan 3, 4, 5, 6, 7.
 **Fungsi:** Menjelaskan kombinasi canting dan kuas serta kebebasan desain.
 **Durasi perkiraan:** 0:15
 **Kutipan voice (paragraf 14):**
-> Jawabannya? Belum benar-benar pasti. Para peneliti masih memperdebatkan asal-usul dan perkembangan awal teknik batik di Nusantara. Ada teori yang menghubungkan batik dengan tradisi tekstil dari India. Ada pula yang mengaitkannya dengan masa kerajaan Hindu-Buddha.
+> Sejarah awal batik memang belum sepenuhnya jelas. Namun, ada satu temuan material yang memberi petunjuk penting.
 
 - Subjek dan aksi: Tangan anonim dengan canting dan kuas; kain; coretan bebas.
 - Ekspresi/bahasa tubuh: Creative and free; expressive hand movement.
@@ -230,11 +230,11 @@ Berisi adegan 3, 4, 5, 6, 7.
 Berisi adegan 8, 9, 10, 11.
 
 #### Adegan 8 — Sebab-sebab tidak tunggal
-**Fungsi:** Menampilkan perdebatan asal-usul: India/Sri Lanka, Hindu-Buddha, dan ketidakpastian.
+**Fungsi:** Menampilkan temuan penelitian 2022 dan batas bukti tentang sejarah awal batik.
 **Durasi perkiraan:** 0:30
 **Kutipan voice (paragraf 15, 16):**
-> Salah satu temuan menarik muncul dari penelitian tahun 2022. Seorang peneliti menemukan kain biru-putih di Sulawesi, yang berdasarkan penanggalan radiokarbon diperkirakan berasal dari akhir abad ke-13 hingga abad ke-14. Pada kain itu ditemukan residu malam — bukti bahwa teknik perintang warna sudah digunakan.
-> Menariknya, para peneliti menduga kain tersebut ditenun di India, tetapi pola atau motifnya dibuat di Jawa. Ini menjadi salah satu bukti material tertua tentang teknik batik rumit di Asia Tenggara. Tapi jangan ditarik kesimpulan terlalu cepat.
+> Penelitian yang terbit pada 2022 membahas sebuah kain biru-putih yang ditemukan di Sulawesi. Penulis memperkirakan kain itu berasal dari abad ke-13 atau ke-14. Residu malam pada kain menunjukkan penggunaan teknik perintang warna yang serupa dengan batik.
+> Menurut penulis, kain tersebut kemungkinan ditenun di India, sementara pola atau motifnya dibuat di Jawa. Mereka menyebutnya sebagai bukti material paling awal yang sejauh ini diketahui untuk produksi batik rumit di Asia Tenggara. Namun, temuan ini belum menjawab seluruh pertanyaan tentang asal-usul batik.
 
 - Subjek dan aksi: Potongan kain biru-putih hasil rekonstruksi/ilustrasi; overlay ghost/residu malam; peta India–Jawa–Sulawesi; garis waktu; catatan batasan.
 - Ekspresi/bahasa tubuh: Rasa penasaran dan kehati-hatian; bukan kebanggaan dramatis.
@@ -248,21 +248,21 @@ Berisi adegan 8, 9, 10, 11.
 - Batasan/kontinuitas: Jangan menampilkan foto artefak spesifik atau provenance palsu. Jangan mengklaim “tertua” mutlak; naskah mengatakan “salah satu bukti material tertua”. Tampilkan batasan umur/iklim tropis.
 
 **Nuansa per paragraf:**
-- Paragraf 15: Penelitian 2022 tentang kain biru-putih di Sulawesi; karbon abad ke-13/14.
-- Paragraf 16: Residu malam menunjukkan teknik perintang mirip batik; tenun di India, motif di Jawa; salah satu bukti material tertua batik rumit di Asia Tenggara.
+- Paragraf 15: Penelitian 2022 membahas kain biru-putih dari Sulawesi yang diperkirakan berasal dari abad ke-13 atau ke-14.
+- Paragraf 16: Penulis menduga kain ditenun di India dan motif dibuat di Jawa; disebut sebagai bukti material paling awal yang sejauh ini diketahui untuk produksi batik rumit di Asia Tenggara.
 
 
 
-#### Adegan 9 — Temuan 2022
-**Fungsi:** Menampilkan temuan kain biru-putih di Sulawesi, residu malam, dugaan tenun di India dan motif di Jawa, serta batasan bukti.
+#### Adegan 9 — Batik di rumah dan keraton
+**Fungsi:** Menampilkan konteks pembuatan batik Jawa di rumah dan keraton, serta peran sosial motif keraton.
 **Durasi perkiraan:** 1:00
 **Kutipan voice (paragraf 17, 18):**
-> Asal-usul batik tidak bisa disederhanakan menjadi satu tempat atau satu masa tertentu. Tapi ada satu hal yang jelas: seiring waktu, batik berkembang pesat di lingkungan keraton-keraton Jawa.
-> Di masa kerajaan Islam seperti Mataram, Kasunanan Surakarta, dan Kesultanan Yogyakarta, batik bukan sekadar pakaian. Motif, warna, dan cara memakainya bisa mencerminkan kedudukan seseorang, nilai kehidupan, serta tradisi keraton. Apa artinya jika seseorang memakai motif tertentu?
+> Batik Jawa tidak hanya dibuat di lingkungan keraton. Perempuan Jawa secara tradisional membatik di rumah, dan batik juga dibuat di keraton-keraton Jawa Tengah.
+> Di lingkungan keraton, motif dan warna batik dapat mencerminkan kedudukan seseorang, nilai kehidupan, serta tradisi. Apa artinya jika seseorang memakai motif tertentu?
 
-- Subjek dan aksi: Altarnya keraton/istana gaya Jawa; siluet tokoh generik; panel motif sebagai penanda status; pintu/gerbang.
+- Subjek dan aksi: Split scene rumah perajin perempuan dan lingkungan keraton Jawa Tengah; panel motif sebagai penanda status sosial.
 - Ekspresi/bahasa tubuh: Solemn, hangat, dan simbolik; tanpa wajah spesifik.
-- Latar dan suasana: Halaman keraton, ruang batik, arsitektur Jawa; cahaya sore.
+- Latar dan suasana: Rumah perajin dan ruang batik di lingkungan keraton Jawa Tengah; cahaya siang hangat.
 - Pencahayaan/warna: Cahaya sore hangat, bayangan panjang, tekstur batik dan kayu.
 - Kamera/komposisi: Wide arsitektur → medium siluet → macro motif; slow push.
 - Gerakan animasi: Panel motif menyala sebagai status; pintu terbuka; pola berpindah.
@@ -272,37 +272,37 @@ Berisi adegan 8, 9, 10, 11.
 - Batasan/kontinuitas: Jangan menciptakan wajah/tokoh sejarah spesifik. Gunakan siluet/generik. Jangan menampilkan lambang atau aturan keraton yang tidak diketahui.
 
 **Nuansa per paragraf:**
-- Paragraf 17: Asal-usul tidak bisa direduksi satu tempat/masa; tapi ada satu hal yang jelas: berkembang di keraton.
-- Paragraf 18: Di keraton Islam Jawa (Mataram, Surakarta, Yogyakarta), batik mencerminkan kedudukan sosial, nilai, dan tradisi.
+- Paragraf 17: Batik Jawa dibuat di rumah perempuan dan juga di lingkungan keraton Jawa Tengah.
+- Paragraf 18: Motif dan warna batik di lingkungan keraton dapat mencerminkan kedudukan, nilai, dan tradisi.
 
 
 
 #### Adegan 10 — Keraton, status, dan motif
-**Fungsi:** Menjelaskan perkembangan di keraton Islam, fungsi status, dan pembatasan motif.
+**Fungsi:** Menjelaskan motif khusus keraton dan perkembangan keterampilan membatik di luar lingkungan keraton.
 **Durasi perkiraan:** 0:40
 **Kutipan voice (paragraf 19, 20):**
-> Pada masa itu, sejumlah motif tertentu hanya diperuntukkan bagi kalangan keraton. Ada aturan penggunaan yang ketat — melanggarnya berarti melanggar tradisi.
-> Namun batik tidak selamanya terbatas di dinding keraton. Seiring perkembangan masyarakat, keterampilan membatik menyebar ke luar. Para pembatik dan keluarga kerajaan membawa tradisi ini ke berbagai daerah.
+> Beberapa motif tertentu bahkan diperuntukkan bagi kalangan keraton dengan aturan penggunaan khusus.
+> Di luar keraton, keterampilan membatik juga berkembang. Para pembatik membawa tradisi ini ke berbagai daerah, sementara masyarakat mengembangkannya sesuai lingkungan masing-masing.
 
-- Subjek dan aksi: Pintu/gerbang keraton terbuka ke desa; tangan memindahkan kain/alat; siluet ibu-anak; pola menular.
+- Subjek dan aksi: Aktivitas membatik di rumah dan bengkel masyarakat; tangan perajin meneruskan pola pada kain; keluarga bekerja bersama tanpa penetapan gender.
 - Ekspresi/bahasa tubuh: Hangat, lembut, dan lestari; tanpa wajah spesifik.
 - Latar dan suasana: Pintu keraton → desa/rumah tangga; kayu, kain, cahaya pagi/sore.
 - Pencahayaan/warna: Cahaya hangat, lembut, tekstur rumah dan kain.
-- Kamera/komposisi: Wide pintu/desa → medium tangan → close-up tangan ibu-anak; slow push.
-- Gerakan animasi: Pola menyebar dari keraton ke kain/desa; garis keturunan ibu-anak; alat berpindah.
+- Kamera/komposisi: Wide lingkungan rumah dan bengkel → medium tangan perajin → close-up motif; slow push.
+- Gerakan animasi: Pola dan alat membatik hadir di rumah serta bengkel masyarakat; keterampilan diteruskan antargenerasi tanpa menggambarkan jalur ibu-anak sebagai satu-satunya.
 - Transisi: Desa/pola berubah ke pesisir.
 - Prompt gambar/keyframe: Generic Indonesian village/homestay setting, a gate opening to daily life, anonymous hands passing cloth/tools, mother-daughter silhouettes, warm light; 2.5D illustration; no identifiable faces, no logos.
 - Prompt video: A gate opens to a village; hands pass a cloth/tool; a generational line of hands appears; pattern spreads outward.
 - Batasan/kontinuitas: Jangan menampilkan tokoh nyata atau wajah spesifik. Hindari klaim bahwa semua pembatik adalah wanita; naskah menyebut pekerjaan kaum wanita rumah tangga sebagai meluas.
 
 **Nuansa per paragraf:**
-- Paragraf 19: Sebagian motif diperuntukkan kalangan keraton dengan aturan ketat.
-- Paragraf 20: Batik menyebar keluar keraton; pembatik dan keluarga kerajaan membawa tradisi ke berbagai daerah.
+- Paragraf 19: Beberapa motif diperuntukkan bagi kalangan keraton dengan aturan penggunaan khusus.
+- Paragraf 20: Keterampilan membatik juga berkembang di luar keraton dan diadaptasi masyarakat di berbagai daerah.
 
 
 
 #### Adegan 11 — Sebar dan warisan keluarga
-**Fungsi:** Menjelaskan sebaran keterampilan keluar keraton dan pewarisan pengetahuan membatik dalam keluarga antargenerasi.
+**Fungsi:** Menjelaskan pewarisan pengetahuan membatik antargenerasi dan perkembangan batik pesisir.
 **Durasi perkiraan:** 0:25
 **Kutipan voice (paragraf 21, 22, 23):**
 > Lambat laun, membatik menjadi mata pencaharian masyarakat. Keterampilan ini diwariskan dalam keluarga, dari satu generasi ke generasi berikutnya. Pengetahuan tentang motif, warna, dan tekniknya terus dijaga agar tidak hilang ditelan zaman.
@@ -345,9 +345,9 @@ Berisi adegan 12, 13, 14, 15.
 - Kamera/komposisi: Macro panel → top-down tapestri → slow zoom; kamera stabil.
 - Gerakan animasi: Panel membandingkan; motif bergerak dan bergabung; tapestri selesai.
 - Transisi: Tapestri menjadi latar adegan industri.
-- Prompt gambar/keyframe: Split-screen batik pattern panels, interior vs coast, then a tapestry collage of Arabic calligraphy, European florals, Chinese phoenix, Japanese sakura, and Indian/Persian peacock; stylized 2.5D; no fake museum textile photographs, no logos.
+- Prompt gambar/keyframe: Split-screen batik pattern panels, interior vs coast, then separate motif studies inspired by Arabic calligraphy, European florals, Chinese phoenix, Japanese sakura, and Indian/Persian peacock; stylized 2.5D; do not imply all motifs occur on one cloth; no fake museum textile photographs, no logos.
 - Prompt video: Panels compare two styles; motif tiles move and blend into a fuller tapestry; the camera settles on the completed pattern.
-- Batasan/kontinuitas: Tunjukkan pengaruh sebagai kombinasi, bukan satu asal tunggal. Jangan membuat klaim filosofi motif yang tidak ada di naskah.
+- Batasan/kontinuitas: Tampilkan contoh pengaruh sebagai keragaman motif dalam tradisi batik; jangan menggambarkan semua motif hadir pada satu kain. Jangan membuat klaim filosofi motif yang tidak ada di naskah.
 
 **Nuansa per paragraf:**
 - Paragraf 24: Batik pedalaman (Surakarta/Yogyakarta) corak lebih teratur, warna kalem, simbolis keraton.
@@ -356,10 +356,10 @@ Berisi adegan 12, 13, 14, 15.
 
 
 #### Adegan 13 — Dua corak dan pengaruh
-**Fungsi:** Membandingkan corak pedalaman/pesisir dan menampilkan pengaruh budaya plus sintesis.
+**Fungsi:** Membandingkan corak pedalaman/pesisir dan menampilkan keragaman pengaruh budaya menurut UNESCO.
 **Durasi perkiraan:** 1:00
 **Kutipan voice (paragraf 26, 27):**
-> Kita bisa melihat pengaruh berbagai kebudayaan dalam corak pesisir: kaligrafi Arab, rangkaian bunga Eropa, burung phoenix dari Tionghoa, bunga sakura Jepang, dan burung merak dalam tradisi India maupun Persia. Semuanya bertemu dalam satu kain.
+> UNESCO mencatat bahwa keragaman motif batik mencerminkan pengaruh berbagai budaya: kaligrafi Arab, rangkaian bunga Eropa, phoenix Tionghoa, bunga sakura Jepang, hingga merak dari tradisi India atau Persia. Pengaruh tersebut hadir dalam beragam karya batik, tidak berarti semuanya selalu muncul dalam satu kain.
 > Perpaduan ini menunjukkan bahwa batik tidak hanya tumbuh dari tradisi lokal. Batik juga adalah hasil interaksi panjang antara masyarakat Indonesia dengan dunia luar.
 
 - Subjek dan aksi: Panel corak pedalaman vs pesisir; motif kaligrafi Arab, bunga Eropa, phoenix Tionghoa, sakura Jepang, merak India/Persia; tapestri/collage.
@@ -374,7 +374,7 @@ Berisi adegan 12, 13, 14, 15.
 - Batasan/kontinuitas: Tunjukkan pengaruh sebagai kombinasi, bukan satu asal tunggal. Jangan membuat klaim filosofi motif yang tidak ada di naskah.
 
 **Nuansa per paragraf:**
-- Paragraf 26: Pengaruh: kaligrafi Arab, bunga Eropa, phoenix Tionghoa, sakura Jepang, merak India/Persia; semuanya bertemu dalam satu kain.
+- Paragraf 26: UNESCO mencatat beragam pengaruh budaya pada motif batik; pengaruh tersebut tidak selalu hadir bersamaan dalam satu kain.
 - Paragraf 27: Perpaduan menunjukkan batik tumbuh dari tradisi lokal dan interaksi dengan dunia luar.
 
 
@@ -404,26 +404,26 @@ Berisi adegan 12, 13, 14, 15.
 
 
 #### Adegan 15 — Ekspor: Afrika dan Malaya
-**Fungsi:** Menampilkan pengaruh batik ke Afrika (African wax print) dan Semenanjung Malaya, plus sintesis.
+**Fungsi:** Menjelaskan pengaruh batik Indonesia pada produksi wax print Eropa dan perkembangan batik di Semenanjung Malaya.
 **Durasi perkiraan:** 1:00
 **Kutipan voice (paragraf 30, 31):**
-> Pengaruh batik Jawa bahkan menjangkau wilayah yang lebih jauh. Pada abad ke-19, produsen Eropa mengembangkan kain cetak bermotif lilin secara mekanis dengan meniru teknik batik Indonesia. Awalnya, kain itu ditujukan untuk pasar Indonesia, tetapi tidak mendapat sambutan yang kuat. Pasar yang justru berkembang ada di Afrika Barat, terutama sejak akhir abad ke-19. Produsen Eropa kemudian menyesuaikan motif dan warna berdasarkan selera pelanggan di sana. Masyarakat Afrika Barat pun menerima dan mengadaptasi kain tersebut, hingga berkembang menjadi tekstil yang dikenal sebagai African wax print. Jadi, sejarahnya bukan sekadar batik Indonesia yang berpindah tempat, melainkan pertemuan teknik, industri, perdagangan, dan kreativitas masyarakat Afrika.
-> Batik juga menyebar ke Semenanjung Malaya, memengaruhi tradisi membatik di kawasan tersebut. Dari sini terlihat: batik tidak hanya berubah di Indonesia. Batik juga memberi warna pada perkembangan seni tekstil di berbagai belahan dunia.
+> Pengaruh batik Jawa bahkan menjangkau wilayah yang lebih jauh. Pada abad ke-19, produsen Eropa mengembangkan kain cetak bermotif lilin secara mekanis dengan meniru teknik batik Indonesia. Awalnya, kain itu ditujukan untuk pasar Indonesia, tetapi tidak mendapat sambutan yang kuat. Pasar yang justru berkembang ada di Afrika Barat, terutama sejak akhir abad ke-19. Produsen Eropa kemudian menyesuaikan motif berdasarkan selera pelanggan di sana. Masyarakat Afrika Barat turut menerima dan membentuk identitas kain tersebut. Menariknya, meski dikenal sebagai wax print, lilin jarang digunakan dalam proses produksinya.
+> Pengaruh batik Jawa juga sampai ke Semenanjung Malaya. Batik dari Jawa sudah dikenal di kawasan itu sebelum produksi lokal berkembang. Masyarakat Melayu mengadopsi teknik dan pola dari Jawa. Pada 1920-an, teknik cetak saring digunakan untuk mempercepat produksi kain bermotif; produksi batik dengan malam dan cap mulai berkembang sekitar 1930.
 
-- Subjek dan aksi: Peta jalur perdagangan, kapal umum, kain wax print Afrika, motif batik sebagai inspirasi, pasar/workshop Malaya, collage sintesis.
+- Subjek dan aksi: Peta jalur perdagangan, kain wax print hasil produksi Eropa, pasar Afrika Barat, lalu workshop batik di Semenanjung Malaya dengan teknik cetak saring dan cap.
 - Ekspresi/bahasa tubuh: Explorasi dan koneksi; bukan dramatisasi sejarah peristiwa spesifik.
 - Latar dan suasana: Peta kertas, laut/jalur perdagangan, tekstil Afrika, pasar/workshop Malaya; latar abstrak.
 - Pencahayaan/warna: Cahaya laut/studio hangat, warna indigo, tanah liat, dan wax print cerah.
 - Kamera/komposisi: Peta jalur → macro tekstil → split/comparison → sintesis; stabil.
-- Gerakan animasi: Garis jalur terbentuk; motif batik mengalir ke pola wax print; kain berpindah konteks; collage menyatu.
+- Gerakan animasi: Garis jalur perdagangan terbentuk; pola batik menjadi inspirasi desain cetak mekanis; tampilkan konteks pasar Afrika Barat dan workshop batik Malaya secara terpisah.
 - Transisi: Collage sintesis masuk ke momen UNESCO.
-- Prompt gambar/keyframe: Conceptual trade-route map, generic ships, batik motifs inspiring wax-print patterns, a generic African wax-print textile, and a Malayan market/workshop; 2.5D illustration; clearly illustrative, no specific historical events, no portraits, no fake documents.
-- Prompt video: Trade routes draw, batik motifs flow into wax-print patterns, textiles change context, and a collage connects Indonesia, Africa, and the Malay Peninsula.
-- Batasan/kontinuitas: Jangan membuat visual yang menyiratkan kain batik Indonesia langsung berubah menjadi African wax print. Gunakan bahasa inspirasi/adaptasi/pertukaran; sejarah produksi dan distribusi wax print kompleks. Beri label ilustrasi. Hindari peristiwa/patok spesifik yang tidak didukung.
+- Prompt gambar/keyframe: Conceptual trade-route map, generic European textile factory, African wax-print textile in a West African market, and a separate Malayan batik workshop; 2.5D illustration; clearly illustrative, no specific historical events, no portraits, no fake documents.
+- Prompt video: Trade routes draw; a European mechanical-print process creates wax-print cloth; cut to West African market context; then show a separate Malayan workshop using screen-print and wax-stamp techniques.
+- Batasan/kontinuitas: Jangan membuat visual yang menyiratkan kain batik Indonesia langsung berubah menjadi African wax print. Tampilkan produksi mekanis Eropa dan adaptasi pasar Afrika Barat sebagai tahapan berbeda. Untuk Malaysia, jangan menampilkan migrasi pembatik sebagai fakta; tunjukkan adopsi teknik/pola dan perkembangan teknik cetak saring serta cap.
 
 **Nuansa per paragraf:**
-- Paragraf 30: Teknik batik Indonesia menginspirasi produksi mekanis Eropa; kain wax print kemudian dipasarkan dan diadaptasi di Afrika Barat.
-- Paragraf 31: Batik menyebar ke Semenanjung Malaya; memengaruhi seni tekstil di berbagai belahan dunia.
+- Paragraf 30: Produsen Eropa meniru teknik batik Indonesia; wax print berkembang di Afrika Barat dan menjadi bagian dari identitas tekstil setempat, meski lilin jarang dipakai dalam produksinya.
+- Paragraf 31: Batik Jawa memengaruhi tradisi tekstil di Semenanjung Malaya; cetak saring 1920-an dan batik malam-cap sekitar 1930.
 
 
 
@@ -459,7 +459,7 @@ Berisi adegan 16, 17.
 **Fungsi:** Menjelaskan pemanfaatan batik dalam kehidupan, makna penghargaan, Keppres 33/2009, dan momentum 2 Oktober.
 **Durasi perkiraan:** 1:00
 **Kutipan voice (paragraf 34, 35, 36):**
-> Dari saat bayi lahir, kain batik dengan motif tertentu bisa digunakan sebagai kain gendongan yang dipercaya membawa keberuntungan. Ke nanti, batik dikenakan untuk bekerja dan belajar.
+> Dari saat bayi lahir, kain batik dengan motif tertentu bisa digunakan sebagai kain gendongan yang dipercaya membawa keberuntungan. Kemudian, batik dikenakan untuk bekerja dan belajar.
 > Motif khusus juga hadir dalam upacara pernikahan, kehamilan, pertunjukan wayang, hingga berbagai ritual tradisional. Batik melekat dalam momen-momen paling penting kehidupan.
 > Dengan kata lain, batik bukan hanya seni atau pakaian. Batik adalah bagian dari kehidupan sosial dan kebudayaan masyarakat Indonesia.
 
@@ -549,10 +549,10 @@ Berisi adegan 18, 19.
 | 8 | 4 — Malam sebagai rintang | Setiap ulangan meningkatkan kerumitan corak; ada teknik lain yang lebih menarik. | 0:25 |
 | 9 | 4 — Malam sebagai rintang | Beberapa teknik pembuatan batik dikenal masyarakat; setiap teknik punya hasil yang berbeda. | 0:25 |
 | 10 | 4 — Malam sebagai rintang | Batik tulis: canting, malam panas, titik dan garis manual; butuh ketelitian dan waktu lama. | 0:25 |
-| 11 | 5 — Tiga teknik dan batik tulis | Kedua, batik cap: stempel tembaga, lebih cepat, detail lebih kasar. | 0:30 |
+| 11 | 5 — Tiga teknik dan batik tulis | Kedua, batik cap: stempel tembaga, lebih cepat untuk pola berulang. | 0:30 |
 | 12 | 5 — Tiga teknik dan batik tulis | Ketiga, batik lukis: kebebasan penuh, canting dan kuas, tanpa batasan pola. | 0:30 |
 | 13 | 6 — Batik cap | Tiga teknik sudah ada, pertanyaan terbesar: sejak kapan Indonesia mengenal batik? | 0:20 |
-| 14 | 7 — Batik lukis | Jawaban belum pasti; para peneliti berdebat, teori India dan Hindu-Buddha. | 0:15 |
+| 14 | 7 — Batik lukis | Asal-usul belum dapat dipastikan; penelitian kain Sulawesi memberi petunjuk material. | 0:15 |
 | 15 | 8 — Sebab-sebab tidak tunggal | Penelitian 2022: kain biru-putih di Sulawesi, karbon abad ke-13/14, residu malam ditemukan. | 0:30 |
 | 16 | 8 — Sebab-sebab tidak tunggal | Dugaan tenun di India, motif di Jawa; salah satu bukti material tertua batik rumit di Asia Tenggara. | 0:30 |
 | 17 | 9 — Temuan 2022 | Asal-usul tidak bisa disederhanakan satu tempat/masa; tapi berkembang di keraton Jawa. | 1:00 |
@@ -569,7 +569,7 @@ Berisi adegan 18, 19.
 | 28 | 14 — Industri modern | Sekitar 1840, cap tembaga mulai digunakan di industri batik Jawa dan mempercepat penerapan pola berulang. | 0:40 |
 | 29 | 14 — Industri modern | Batik gaya Indische berkembang melalui percampuran pengaruh budaya; sejumlah kain memakai pewarna sintetis. | 0:40 |
 | 30 | 15 — Ekspor: Afrika dan Malaya | Produsen Eropa meniru teknik batik Indonesia, lalu mengadaptasi Dutch wax untuk pasar Afrika Barat sejak akhir abad ke-19. | 1:00 |
-| 31 | 15 — Ekspor: Afrika dan Malaya | Batik menyebar ke Semenanjung Malaya; memengaruhi seni tekstil di berbagai belahan dunia. | 1:00 |
+| 31 | 15 — Ekspor: Afrika dan Malaya | Batik Jawa memengaruhi tradisi tekstil Semenanjung Malaya; cetak saring 1920-an dan batik malam-cap sekitar 1930. | 1:00 |
 | 32 | 16 — UNESCO 2009 | 2 Oktober 2009: UNESCO memasukkan batik Indonesia ke Daftar Perwakilan Warisan Budaya Takbenda Kemanusiaan. | 0:50 |
 | 33 | 16 — UNESCO 2009 | Pengakuan karena teknik, simbolisme, dan tradisi; peran dalam berbagai tahap kehidupan. | 0:50 |
 | 34 | 17 — Hari Batik Nasional | Bayi: kain gendongan untuk keberuntungan; sehari-hari: kerja/belajar. | 1:00 |
