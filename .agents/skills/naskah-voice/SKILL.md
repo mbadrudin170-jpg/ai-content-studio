@@ -94,7 +94,7 @@ File `naskah-voice.md` hanya berisi kata-kata yang diucapkan:
 - tanpa sumber, komentar penulis, musik, efek suara, dan catatan editing;
 - tanpa tag audio.
 
-Sebelum menandai `NASKAH_FINAL`, periksa bahwa file ini tidak memuat tag ekspresi, tempo, atau jeda dalam tanda kurung. Bila kontrol audio diperlukan, susunnya di `arahan-audio.md`, bukan di naskah. Gunakan paragraf dan tanda baca sewajarnya. Simpan kerangka, timestamp, dan catatan produksi pada dokumen terpisah.
+Sebelum menandai `NASKAH_FINAL`, periksa bahwa file ini tidak memuat tag ekspresi, tempo, atau jeda dalam tanda kurung. Bila kontrol audio diperlukan, susunnya di folder `arahan-voice/` pada file sesuai tool, bukan di naskah. Gunakan paragraf dan tanda baca sewajarnya. Simpan kerangka, timestamp, dan catatan produksi pada dokumen terpisah.
 
 ## Naskah video pendek
 
@@ -128,7 +128,7 @@ Tentukan panjang dari satu pesan utama dan kebutuhan visual, bukan dari target w
 
 ### File voice
 
-Prinsip file voice sama seperti naskah panjang: hanya teks ucapan, tanpa metadata, label, arahan, visual, sumber, catatan editing, atau tag audio. Simpan kerangka, timestamp, dan catatan produksi terpisah. Jika kontrol audio diperlukan, taruh di `arahan-audio.md`.
+Prinsip file voice sama seperti naskah panjang: hanya teks ucapan, tanpa metadata, label, arahan, visual, sumber, catatan editing, atau tag audio. Simpan kerangka, timestamp, dan catatan produksi terpisah. Jika kontrol audio diperlukan, taruh di folder `arahan-voice/` pada file sesuai tool.
 
 ## Peracikan final
 
@@ -170,7 +170,7 @@ Sesuaikan panjang ucapan dengan waktu yang tersedia, termasuk kecepatan bicara, 
 
 ### Format hasil
 
-Jika pengguna memberikan bahan mentah, tampilkan hasil ucapan yang sudah diracik. Jika memberikan naskah lengkap, tampilkan naskah hasil perbaikan secara utuh sesuai cakupan permintaan. Untuk kerja, Anda dapat menyertakan catatan terpisah: ucapan final, emosi, tempo, jeda, penekanan, dan catatan TTS. Namun, `naskah-voice.md` final hanya berisi teks ucapan; catatan seperti itu tidak boleh masuk ke file tersebut. Kontrol audio ditempatkan di `arahan-audio.md`.
+Jika pengguna memberikan bahan mentah, tampilkan hasil ucapan yang sudah diracik. Jika memberikan naskah lengkap, tampilkan naskah hasil perbaikan secara utuh sesuai cakupan permintaan. Untuk kerja, Anda dapat menyertakan catatan terpisah: ucapan final, emosi, tempo, jeda, penekanan, dan catatan TTS. Namun, `naskah-voice.md` final hanya berisi teks ucapan; catatan seperti itu tidak boleh masuk ke file tersebut. Kontrol audio ditempatkan di folder `arahan-voice/` pada file sesuai tool.
 
 Jangan menambahkan penjelasan panjang untuk perubahan sederhana.
 

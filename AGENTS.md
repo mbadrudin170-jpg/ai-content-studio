@@ -28,7 +28,8 @@ Setiap topik memiliki dua file produksi utama:
 
 - `naskah-voice.md`: hanya berisi kata-kata yang benar-benar diucapkan. Tanpa judul, metadata, timestamp, label pembicara, arahan emosi, visual, kamera, musik, efek suara, prompt, atau catatan produksi.
 - `arahan-video.md`: berisi arahan visual, storyboard, shot, gerakan, kamera, kontinuitas, dan prompt. Kutipan narasi sama persis dengan naskah voice dan hanya menjadi penanda sinkronisasi.
-- `arahan-audio.md`: panduan generate audio per segmen, berisi pembicara, pemilihan model suara manual per kalimat bila diwajibkan aplikasi, serta tag audio inline yang diperlukan. Teks ucapan cocok dengan naskah voice; tag tidak dimasukkan ke file voice.
+- `arahan-voice/`: folder untuk arahan voice per situs/AI tool, satu file per tool (mis. `arahan-audio-google-ai-studio.md`, `arahan-audio-elevenlabs.md`). File ini memuat pembicara, pemilihan model suara, tag inline sesuai tool, dan teks ucapan yang cocok dengan naskah voice. Tag tidak dimasukkan ke file voice.
+- Jangan menyimpan arahan voice utama di root topik; pindahkan file lama ke `arahan-voice/`, beri nama sesuai tool, dan perbarui referensi.
 
 File pendukung:
 

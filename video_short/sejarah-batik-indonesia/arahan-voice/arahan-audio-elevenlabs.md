@@ -1,3 +1,11 @@
+# Arahan Voice — ElevenLabs
+
+- Situs/alat: ElevenLabs (Eleven v4 Audio Tags)
+- Topik: `sejarah-batik-indonesia`
+- Naskah: `../naskah-voice.md`
+- Format: tag inline `[...]`; bukan format Gemini `<...>`/style
+- File ini khusus ElevenLabs. Jangan digabung dengan arahan untuk situs/AI tool lain.
+
 [softly] Mungkin kamu sering melihat orang-orang mengenakan kain batik. Ke kantor, acara resmi, atau sekadar jalan-jalan — kain ini ada di mana-mana. Tapi tahukah kamu, di balik kain yang begitu familiar ini, tersembunyi sebuah perjalanan panjang yang mengubah identitas bangsa?
 
 Batik bukan sekadar kain bermotif indah. Di balik setiap corak, tersimpan rahasia: perpaduan kebudayaan, nilai generasi, dan cerita yang belum banyak diketahui. Apa sebenarnya yang tersembunyi di balik pola-pola itu?
@@ -64,7 +72,7 @@ Batik juga menyebar ke Semenanjung Malaya, memengaruhi tradisi membatik di kawas
 
 [softly] Dari saat bayi lahir, kain batik dengan motif tertentu bisa digunakan sebagai kain gendongan yang dipercaya membawa keberuntungan. Ke nanti, batik dikenakan untuk bekerja dan belajar.
 
-Motif khusus juga hadir dalam upacara pernikahan, kehamilan, pertunjukan wayang, hingga berbagai ritual tradisional. Batik melelat dalam momen-momen paling penting kehidupan.
+Motif khusus juga hadir dalam upacara pernikahan, kehamilan, pertunjukan wayang, hingga berbagai ritual tradisional. Batik melekat dalam momen-momen paling penting kehidupan.
 
 Dengan kata lain, batik bukan hanya seni atau pakaian. Batik adalah bagian dari kehidupan sosial dan kebudayaan masyarakat Indonesia.
 

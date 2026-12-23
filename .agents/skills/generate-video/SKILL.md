@@ -69,7 +69,7 @@ Sertakan skill yang dipakai, input final yang dipakai, alat/command generate, da
 
 - `naskah-voice`: sumber kata ucapan final.
 - `video-panjang-arahan-video` / `video-pendek-arahan-video`: sumber shot, prompt, timing, dan kontinuitas.
-- `audio-voice-over`: sumber arahan audio dan tag.
+- `audio-voice-over`: sumber arahan audio di `arahan-voice/` per tool dan tag.
 - `verifikasi-fakta-dan-sumber`: batas klaim dan konteks faktual.
 - `render-animasi-cairo`: implementasi/rendering Cairo bila relevan.
 - `produksi-video-konsisten`: gerbang empat tahap dan status `LULUS`.

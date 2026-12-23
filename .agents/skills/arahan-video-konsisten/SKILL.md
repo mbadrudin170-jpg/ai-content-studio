@@ -22,7 +22,7 @@ Memastikan file `arahan-video` adalah peta visual yang benar-benar mengikuti nas
 1. File naskah final (misalnya `naskah-voice.md`) — sumber kebenaran kata-kata yang diucapkan atau ditampilkan.
 2. `riset-sumber.md` dan sumber yang sudah diperiksa — untuk fakta, tanggal, angka, konteks, dan batasan.
 3. `arahan-video.md` — arahan visual yang dikerjakan.
-4. `arahan-audio.md` dan file daftar tag di folder `tag/` — hanya bila perlu memeriksa sinkronisasi suara.
+4. File arahan voice di `arahan-voice/` dan file daftar tag di folder `tag/` — hanya bila perlu memeriksa sinkronisasi suara.
 5. `AGENTS.md`, `README.md`, dan skill/command terkait.
 
 Prioritas: naskah untuk ucapan; riset untuk fakta; arahan video untuk visual. Jika arahan menambahkan narasi, tokoh, lokasi, angka, atau detail yang tidak ada di naskah/riset, itu temuan ketidakkonsistenan.
@@ -87,7 +87,7 @@ Satu klip satu aksi utama; jangan memaksakan satu shot untuk setiap kalimat seca
 
 ## Contoh: proyek sejarah-batik-indonesia
 
-File utama: `video_short/sejarah-batik-indonesia/arahan-video.md`. Naskah: `naskah-voice.md`. Riset: `riset-sumber.md`. Audio: `arahan-audio.md`.
+File utama: `video_short/sejarah-batik-indonesia/arahan-video.md`. Naskah: `naskah-voice.md`. Riset: `riset-sumber.md`. Audio: `arahan-voice/arahan-audio-elevenlabs.md`.
 
 Posisi contoh saat ini (periksa ulang karena bisa berubah): arahan video masih berstatus draft; naskah belum ditandai `NASKAH_FINAL`; audit tahap 3 belum dilakukan; generate belum boleh. File memuat 6 bagian, 19 adegan, 53 paragraf naskah, 19 pasang prompt gambar/video, 53 entri nuansa per paragraf, dan 53 baris tabel sinkronisasi.
 

@@ -1,3 +1,11 @@
+# Arahan Voice — ElevenLabs
+
+- Situs/alat: ElevenLabs (Eleven v4 Audio Tags)
+- Topik: `proklamasi-1945`
+- Naskah: `../naskah-voice.md`
+- Format: tag inline `[...]`; bukan format Gemini `<...>`/style
+- File ini khusus ElevenLabs. Jangan digabung dengan arahan untuk situs/AI tool lain.
+
 [softly] Halo. Ada hari yang selalu diingat oleh bangsa Indonesia, yaitu tanggal 17 Agustus 1945. Pada hari itu, kemerdekaan Indonesia dinyatakan kepada seluruh dunia.
 
 [slowly] Tapi sebelum tanggal itu tiba, situasi sangat tegang. Jepang yang menduduki Indonesia baru saja mengalami kekalahan setelah bom atom jatuh di Hiroshima pada 6 Agustus dan di Nagasaki pada 9 Agustus 1945. Pemerintahan Jepang di Indonesia, yang dulu bernama BPUPK, diganti nama menjadi PPKI pada 6 Agustus 1945 juga.
