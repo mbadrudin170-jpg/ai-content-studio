@@ -16,6 +16,7 @@ Setiap situs wajib memiliki data berikut yang terverifikasi dari halaman resmi s
 
 | Nama Situs | Pendiri | Asal Negara | Tanggal Didirikan | Sumber Verifikasi |
 |---|---|---|---|---|
+| ECOticias.com (ECOnews) | Jordi Company | Spanyol (Tarragona) | 2004 | https://www.ecoticias.com/en/p/staff/ (About us) dan https://www.ecoticias.com/en/p/propiedad/ (Ownership) |
 
 ## Situs dalam Proses Verifikasi
 

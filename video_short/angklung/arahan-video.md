@@ -134,7 +134,7 @@ Gunakan sebagai awalan atau referensi gaya untuk seluruh prompt gambar:
 **Estimasi:** 56–65 detik
 
 **Kutipan voice:**
-> Seiring perkembangan zaman, angklung terus mengalami perubahan. Pada tahun 1938, Daeng Soetigna memperkenalkan angklung dengan tangga nada diatonis, sehingga alat musik ini bisa memainkan lebih banyak jenis lagu.
+> Seiring perkembangan zaman, angklung terus mengalami perubahan. Sekitar tahun 1938, muncul variasi angklung dengan tangga nada diatonis (laras Barat) yang dikenal sebagai angklung padaeng, sehingga alat musik ini bisa memainkan lebih banyak jenis lagu.
 
 - **Visual:** transisi dari angklung tradisional ke satu set angklung diatonis yang tersusun rapi. Figur pria miniatur generik tampak dari belakang sedang memperkenalkan instrumen kepada sekelompok pemain.
 - **Aksi:** set angklung diperlihatkan satu per satu, lalu kelompok mulai memainkannya.

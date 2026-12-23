@@ -89,8 +89,8 @@ Format: daftar berurutan (Judul, Penerbit, Tanggal diakses, Tautan, Digunakan un
 | Glukosa oksidase menghasilkan peroksida hidumen | Terverifikasi | Enzim dari perut lebah; sebagian bertanggung jawab atas keasaman dan penekanan pertumbuhan bakteri. |
 | Tidak ada madu layak makan yang ditemukan di makam Mesir | Bertentangkan | Sumber Wikipedia menyatakan tidak ada madu layak makan yang ditemukan; namun CNBC Indonesia (8 Juni 2026) klaim madu di makam Mesir masih bisa dimakan setelah 3.000 tahun. Konflik belum terselesaikan; klaim makam Mesir tidak digunakan sebagai fakta dalam naskah final. |
 | Madu di makam Mesir masih bisa dimakan setelah 3.000 tahun | Bertentangkan | Klaim CNBC Indonesia mengutip penemuan arkeolog di makam Tutankhamun dan situs Lembah Nil; bertentangan dengan sumber Wikipedia yang menyatakan tidak ada madu layak makan yang ditemukan. Perlu verifikasi silang terhadap sumber primer arkeologis sebelum dapat digunakan. |
-| Kasus madu makam Mesir ternyata zat lain atau jejak kimia | Terverifikasi | Wikipedia dan Economic Times menyebut semua kasus yang dikatakan madu di makam Mesir ternyata zat lain atau hanya jejak kimia. |
-| Cairan di makam Yuya dan Thuya adalah minyak jarak (castor oil), bukan madu | Terverifikasi | Economic Times merujuk pada Alfred Lucas yang mengidentifikasi cairan di makam Yuya dan Thuya sebagai minyak ricin (castor oil) yang sangat asam, bukan madu. |
+| Kasus madu makam Mesir ternyata zat lain atau jejak kimia | Terverifikasi | Wikipedia, Economic Times, dan ECOticias menyebut semua kasus yang dikatakan madu di makam Mesir ternyata zat lain atau hanya jejak kimia. |
+| Cairan di makam Yuya dan Thuya adalah minyak jarak (castor oil), bukan madu | Terverifikasi | Economic Times dan ECOticias (dua sumber independen) merujuk pada Alfred Lucas yang mengidentifikasi cairan di makam Yuya dan Thuya sebagai minyak ricin (castor oil) yang sangat asam, bukan madu. |
 | Madu higroskopis, wadah harus tertutup | Terverifikasi | Madu menyerap kelembaban dari udara; air di atas 25% dapat memicu fermentasi. |
 | Jangan beri madu pada bayi di bawah satu tahun | Terverifikasi | Risiko botulisme anak (infant botulisme) dari spora Clostridium botulinum; aman setelah usia satu tahun. |
 | Tidak ada angka tahun spesifik untuk batas waktu madu layak makan; masa simpan tidak terbatas bila disimpan baik | Terverifikasi | Sumber menyatakan masa simpan tidak terbatas (indefinite) asalkan konsentrasi air tidak naik di atas 18%; tidak ada angka tahun pasti yang disebutkan sebagai batas konsumsi. |
@@ -137,8 +137,20 @@ Format: daftar berurutan (Judul, Penerbit, Tanggal diakses, Tautan, Digunakan un
    - Penjelasan ilmiah daya tahan madu: gula lebih dari 70%, air kurang dari 20%, pH sekitar 3,9, glukosa oksidase menghasilkan asam gluconat dan peroksida hidrogen.
    - Risiko botulisme pada bayi di bawah usia satu tahun dari spora Clostridium botulinum.
 
+8. **Judul:** Honey Pulled from Egyptian Tombs Sealed for More Than 3000 Years Has Been Found Still Edible Thanks to Chemistry That Makes It Nature's Near-Perfect Preservative
+   **Penerbit:** ECOticias.com / ECOnews (artikel oleh ECOnews Newsroom, diterbitkan 18 Juni 2026)
+   **Tanggal diakses:** 23 Desember 2026
+   **Tautan:** https://www.ecoticias.com/en/honey-pulled-from-egyptian-tombs-sealed-for-more-than-3000-years-has-been-found-still-edible-thanks-to-chemistry-that-makes-it-natures-near-perfect-preservative/33462/
+   **Digunakan untuk:**
+   - Konfirmasi silang klaim cairan di makam Yuya dan Thuya: Alfred Lucas mengidentifikasinya sebagai "very acidic castor oil, not honey" (minyak ricin yang sangat asam, bukan madu).
+   - Konfirmasi silang klaim madu di makam Tutankhamun tidak layak makan: pengujian kimia sisa kering tidak membuktikan materi masih merupakan madu layak makan; hanya jejak karamel lemah.
+   - Penjelasan ilmiah daya tahan madu: gula lebih dari 70%, air kurang dari 20%, pH sekitar 3,9, glukosa oksidase menghasilkan asam gluconat dan peroksida hidrogen.
+   - Risiko botulisme pada bayi di bawah usia satu tahun dari spora Clostridium botulinum.
+   - Referensi ke penelitian ilmiah di *Antibiotics* (MDPI).
+   - Pemandangan makam kuno menunjukkan pengaruman lebah sejak Dinasti Kedelapan belas (~1450 BCE).
+
 ## Tanggal pemeriksaan
-Semua sumber dibuka dan diperiksa pada 22 Desember 2026, kecuali sumber Economic Times diperiksa pada 23 Desember 2026.
+Semua sumber dibuka dan diperiksa pada 22 Desember 2026, kecuali sumber Economic Times dan ECOticias diperiksa pada 23 Desember 2026.
 
 ## Batasan
 - Artikel Wikipedia adalah sumber sekunder yang meringkas referensi ilmiah; untuk klaim yang akan digunakan dalam naskah final, klaim inti telah dicerminkan dari isi artikel yang dibuka.
