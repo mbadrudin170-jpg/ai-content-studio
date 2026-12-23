@@ -1,0 +1,60 @@
+# Kerangka — Angklung
+
+Topik: angklung
+Format: video pendek, satu pembicara, audiens umum, Bahasa Indonesia
+Status: draft (belum final)
+
+## Tujuan video
+Mengenalkan penonton umum pada angklung sebagai alat musik tradisional dari tanah Sunda yang terbuat dari bambu, cara bermainnya yang membutuhkan kerja sama, hubungannya dengan tradisi pertanian dan kepercayaan masyarakat Sunda, perkembangan modern melalui Daeng Soetigna, serta pengakuan UNESCO pada tahun 2010.
+
+## Audiens
+Publik umum, termasuk remaja dan dewasa yang tidak memiliki latar belakang spesialisasi dalam musik atau sejarah budaya.
+
+## Sudut pandang
+Satu pembicara yang menjelaskan langsung kepada pendengar, gaya tutur alami, bukan gaya artikel atau ensiklopedia.
+
+## Cakupan (topik yang dibahas)
+1. Apa itu angklung dan asal daerahnya
+2. Bahan (bambu) dan cara bermain (satu nada per angklung, kerja sama)
+3. Hubungan dengan kehidupan masyarakat dan tradisi pertanian (upacara tanam padi dan panen, Dewi Sri)
+4. Perkembangan modern (Daeng Soetigna, tangga nada diatonis, 1938)
+5. Pengakuan internasional (UNESCO, Warisan Budaya Takbenda Manusia, 2010)
+6. Pesan penutup (harmoni melalui kerja sama)
+
+## Struktur pembahasan
+
+### 1. Pembuka (konteks dan daya tarik)
+- Pertanyaan pembuka tentang alat musik yang berbunyi hanya dengan digoyangkan
+- Pengenalan angklung sebagai warisan budaya Indonesia dari tanah Sunda
+
+### 2. Dasar (bahan dan cara bermain)
+- Angklung terbuat dari bambu
+- Setiap angklung menghasilkan satu nada/akor tertentu
+- Beberapa pemain harus bekerja sama untuk menghasilkan melodi
+
+### 3. Makna budaya (tradisi dan kehidupan masyarakat)
+- Angklung bukan sekadar hiburan
+- Hubungan dengan tradisi pertanian: upacara menanam padi dan merayakan panen
+- Kaitan dengan penghormatan kepada Dewi Sri (Dewi Padi) — diframing sebagai kepercayaan masyarakat, bukan fakta absolut
+
+### 4. Perkembangan modern
+- Perubahan seiring zaman
+- Daeng Soetigna memperkenalkan angklung dengan tangga nada diatonis pada tahun 1938
+- Dampak: bisa memainkan lebih banyak jenis lagu
+
+### 5. Pengakuan internasional
+- Tahun 2010, UNESCO menetapkan angklung sebagai Warisan Budaya Takbenda Kemanusiaan
+
+### 6. Penutup (kesimpulan dan pesan)
+- Rangkuman inti pembahasan
+- Pesan harmoni: untuk menghasilkan harmoni, setiap orang harus saling bekerja sama
+- Tanpa CTA paksa
+
+## Estimasi durasi
+Singkat, sesuai naskah voice (sekitar 1 menit atau kurang, tergantung tempo bicara dan jeda visual).
+
+## Catatan riset terkait
+- Lihat riset-sumber.md untuk daftar klaim, status verifikasi, dan tautan sumber.
+- Klaim dengan status "Perlu konteks" (K8) tidak boleh disajikan sebagai fakta dalam naskah final sebelum lokasi diklarifikasi.
+- Klaim K6 dan K10 berkaitan dengan mitos/kepercayaan; jika digunakan, harus diframing sebagai kepercayaan masyarakat, bukan fakta absolut.
+- Klaim dengan status "Belum terverifikasi" tidak boleh disajikan sebagai fakta dalam naskah final.

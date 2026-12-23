@@ -1,6 +1,6 @@
 ---
 name: verifikasi-fakta-dan-sumber
-description: Wajib digunakan saat memilih topik, melakukan riset, menyusun, memeriksa, atau merevisi video yang memuat informasi faktual, angka, klaim, sejarah, sains, kesehatan, keuangan, peristiwa, atau pengetahuan umum.
+description: Wajib digunakan saat memilih topik, melakukan riset, menyusun, memeriksa, atau merevisi video yang memuat informasi faktual, angka, klaim, sejarah, sains, kesehatan, keuangan, peristiwa, atau pengetahuan umum; terutama ketika pengguna memberi fakta, data, kutipan, atau koreksi yang ingin ditambahkan atau diperiksa, dan wajib memverifikasi sumber sebelum menambahkan informasi ke naskah.
 ---
 
 # Verifikasi Fakta dan Sumber
@@ -37,6 +37,54 @@ Gunakan skill ini ketika:
 - Mengutip pernyataan, penelitian, dokumen, berita, atau pendapat ahli.
 - Menulis, mengubah, memadatkan, atau memeriksa naskah yang mengandung fakta.
 - Membuat judul, hook, teks layar, deskripsi, atau caption yang menyampaikan klaim faktual.
+
+## Menambahkan informasi yang diminta pengguna
+
+Prosedur ini berlaku ketika pengguna memberi kata, istilah, kalimat, fakta, angka, peristiwa, kutipan, atau koreksi yang ingin ditambahkan atau diperiksa ke naskah. Jangan langsung menulis ulang naskah. Ikuti urutan berikut; bila pengguna hanya meminta memeriksa, tidak ada file yang diubah sebelum persetujuan.
+
+### A. Pahami informasi yang diminta
+
+1. Identifikasi tepat informasi yang diminta dan bagian naskah yang berpotensial dihubungkan.
+2. Kelasifikasikan: fakta baru; penjelasan tambahan; istilah/definisi; angka/data; peristiwa sejarah; kutipan/pernyataan; atau koreksi terhadap informasi lama. Satu permintaan bisa memuat beberapa kelas; tangani masing-masing.
+3. Pisahkan informasi yang sudah ada di riset atau naskah dari yang baru. Jangan menganggap satu kalimat sebagai naskah final hanya karena pengguna menuliskannya.
+4. Jika maksud ambigu dan perbedaan tafsir dapat mengubah isi, ajukan satu klarifikasi paling penting. Jika tidak, gunakan tafsir wajar dan nyatakan asumsinya.
+
+### B. Periksa seluruh riset yang sudah tersedia
+
+1. Temukan `riset-sumber.md` pada folder topik; baca seluruh isinya, bukan hanya bagian yang cocok kata kunci.
+2. Kunjungi dan periksa tautan sumber yang relevan satu per satu. Jangan hanya mengandalkan judul, cuplikan pencarian, ringkasan, atau catatan yang sudah ada di file riset.
+3. Baca bagian artikel atau dokumen asli yang berkaitan. Pastikan sumber benar-benar mendukung informasi yang diminta, bukan hanya topiknya.
+4. Catat bukti, konteks, batasan, dan pertentangan dengan sumber lain. Periksa tanggal, metode, cakupan, dan kewenangan sumber.
+5. Jika informasi sudah ditemukan dan didukung, gunakan sumber itu. Jangan menambahkan tautan duplikat; perbarui catatan yang ada bila bukti yang dipakai lebih spesifik.
+
+### C. Cari sumber baru bila bukti belum cukup
+
+1. Cari artikel, dokumen, penelitian, atau sumber lain yang relevan.
+2. Utamakan sumber primer dan resmi; gunakan sumber sekunder tepercaya untuk konteks dan verifikasi silang.
+3. Buka sumber asli dan pastikan benar-benar membahas informasi yang diminta.
+4. Periksa tanggal, konteks, metode, batasan, dan kemungkinan pertentangan.
+5. Jangan menggunakan artikel yang hanya menyalin sumber lain sebagai bukti independen. Jangan mengarang tautan atau menganggap hasil pencarian sebagai bukti.
+6. Jika sumber memadai tidak ditemukan, nyatakan informasi belum terverifikasi dan jangan dimasukkan sebagai fakta. Sebutkan apa yang masih dibutuhkan.
+
+### D. Masukkan ke naskah
+
+Untuk memilih bagian, menulis kalimat, dan memperoleh persetujuan sebelum edit, ikuti **Menambahkan informasi dari pengguna** di `naskah-voice`. Jangan mengubah naskah sebelum bukti memadai dan persetujuan diberikan.
+
+### E. Perbarui file riset
+
+1. Gunakan `riset-sumber.md` yang sudah ada; jangan membuat file riset baru bila sudah ada.
+2. Jika sumber lama dipakai, pastikan catatannya benar-benar mencakup bukti yang digunakan. Jika sumber baru, tambahkan ke file yang sama.
+3. Catat sekurang-kurangnya: judul sumber; penulis atau penerbit; tanggal publikasi jika tersedia; tanggal pemeriksaan; URL asli; informasi atau klaim yang didukung; bagian bukti dan konteksnya; batasan atau pertentangan jika ada.
+4. Pertahankan format dan struktur file riset yang sudah dipakai; hindari sumber duplikat; jangan menghapus catatan lama tanpa alasan dan pemeriksaan.
+
+### Pemeriksaan konsistensi
+
+- Setiap informasi baru dalam naskah memiliki sumber yang dapat ditelusuri dan sumber itu benar-benar mendukung kalimatnya.
+- Tidak ada klaim yang melampaui bukti; status klaim sesuai tingkat bukti.
+- File riset mencatat semua sumber yang digunakan, termasuk sumber lama dan baru.
+- Perubahan tidak menimbulkan pertentangan dengan bagian naskah lain; gaya dan alur tetap alami.
+
+Jangan mengubah `naskah-voice.md` atau `riset-sumber.md` sebelum persetujuan. Lihat **Persetujuan sebelum mengedit** di `naskah-voice`.
 
 ## Standar sumber
 
@@ -171,6 +219,8 @@ Kedua format harus memuat informasi minimal yang sama: judul sumber, penerbit/pe
 - Jika fakta dan alur dramatis bertentangan, ubah alur dramatisnya, bukan faktanya.
 
 ## Alur kerja wajib
+
+Bila pengguna memberi informasi, fakta, atau koreksi yang ingin ditambahkan, ikuti **Menambahkan informasi yang diminta pengguna** di atas sebelum langkah 1; jangan langsung menulis ulang naskah.
 
 1. Identifikasi topik, tujuan video, audiens, dan semua klaim faktual yang mungkin digunakan.
 2. Uraikan klaim menjadi pernyataan spesifik yang dapat diperiksa.

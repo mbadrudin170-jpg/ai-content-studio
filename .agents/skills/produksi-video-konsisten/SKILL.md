@@ -148,6 +148,7 @@ Hanya setelah tahap 3 berstatus `LULUS` dan hanya untuk cakupan yang diminta:
 ## Revisi dan kaskade
 
 - Jika naskah berubah setelah tahap 2 atau 3, batalkan status kelulusan analisis. Perbarui hanya bagian arahan video yang terdampak—kutipan, timing, dan visual terkait—pertahankan bagian lain yang masih sesuai, lalu ulangi tahap 3.
+- Bila pengguna hanya meminta menambahkan atau memeriksa informasi, jangan mengedit dulu; tunjukkan bukti dan usulan kalimat, lalu tunggu persetujuan. Setelah persetujuan, batasi perubahan pada naskah dan file riset terkait; jangan mengubah arahan video, arahan voice, atau file produksi lain kecuali terdampak dan disepakati.
 - Jika perubahan naskah memengaruhi struktur besar atau keseluruhan makna, evaluasi ulang seluruh arahan video, bukan hanya satu adegan.
 - Jika hanya arahan visual yang berubah, jangan mengubah naskah tanpa alasan. Perbarui arahan dan lakukan audit ulang bila ada keselarasan yang terdampak.
 - Setiap perubahan setelah audit lulus mewajibkan audit ulang sebelum generate. Jangan biarkan status `LULUS` lama tetap ada di catatan kerja.

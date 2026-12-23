@@ -1,6 +1,6 @@
 ---
 name: naskah-voice
-description: Wajib digunakan saat menyusun, menulis, merevisi, atau memeriksa naskah voice untuk video panjang/pendek; naskah ditulis untuk didengar, bukan dibaca, dengan tanda baca ekspresif untuk ritme, intonasi, dan penekanan, serta pemeriksaan kenyamanan audio dan hasil pembacaan TTS.
+description: Wajib digunakan saat menyusun, menulis, merevisi, atau memeriksa naskah voice untuk video panjang/pendek, termasuk menambahkan informasi atau kalimat yang diberikan pengguna; naskah ditulis untuk didengar, bukan dibaca, dengan tanda baca ekspresif untuk ritme, intonasi, dan penekanan, serta pemeriksaan kenyamanan audio dan hasil pembacaan TTS.
 ---
 
 # Skill Naskah Voice
@@ -21,11 +21,53 @@ Wajib dibaca dan diterapkan ketika:
 - ada ide, catatan, potongan kalimat, atau dialog mentah yang perlu dijadikan narasi;
 - naskah terasa kaku, berulang, sulit diucapkan, seperti membaca artikel, atau tidak nyaman dipakai TTS;
 - perlu memeriksa durasi, ritme, transisi, istilah, angka, atau ketertarikan pendengar;
-- perlu menyiapkan `naskah-voice.md` final sebelum arahan video dibuat.
+- perlu menyiapkan `naskah-voice.md` final sebelum arahan video dibuat;
+- pengguna memberi informasi, kata, istilah, fakta, angka, kutipan, atau koreksi yang ingin ditambahkan atau diperiksa ke naskah.
+
+## Menambahkan informasi dari pengguna
+
+Prosedur ini berlaku ketika pengguna memberi kata, istilah, kalimat, fakta, angka, peristiwa, kutipan, atau koreksi yang ingin ditambahkan atau diperiksa ke naskah. Jangan langsung menulis ulang naskah. Untuk pemeriksaan sumber dan pembaruan file riset, ikuti `verifikasi-fakta-dan-sumber`; bagian ini fokus pada penetapan bagian, penyisipan, persetujuan, dan pemeriksaan naskah/voice.
+
+### A. Pahami dan tentukan lokasi
+
+1. Identifikasi informasi yang diminta dan kelasnya: fakta baru, penjelasan tambahan, istilah/definisi, angka/data, peristiwa sejarah, kutipan/pernyataan, atau koreksi terhadap informasi lama. Satu permintaan bisa memuat beberapa kelas.
+2. Tentukan bagian naskah yang paling tepat: sebelum, setelah, atau menggantikan kalimat tertentu. Jangan menaruh informasi di bagian yang alurnya tidak mendukung.
+3. Pisahkan yang sudah ada di naskah/riset dari yang baru. Jika informasi sudah ada, perkuat atau koreksi; jangan menambah duplikat.
+4. Jika maksud ambigu dan perbedaan tafsir dapat mengubah isi, ajukan satu klarifikasi paling penting. Jika tidak, gunakan tafsir wajar dan nyatakan asumsinya.
+
+### B. Susun usulan kalimat
+
+1. Tulis kalimat yang menyatu dengan alur, gaya tutur, dan panjang kalimat yang sehat. Pertahankan makna dan jangan melampaui bukti.
+2. Tambahkan transisi bila perlu; hindari pengulangan informasi yang sudah ada.
+3. Jangan ubah bagian lain yang tidak berkaitan. Jika informasi baru bertentangan dengan naskah lama, jelaskan pertentangannya sebelum mengubah kesimpulan.
+4. Simpan usulan sebagai teks ucapan, bukan catatan produksi. `naskah-voice.md` tetap hanya berisi kata-kata yang diucapkan.
+
+### Persetujuan sebelum mengedit
+
+Jika pengguna hanya meminta informasi ditambahkan atau diperiksa, jangan langsung mengubah file. Sampaikan terlebih dahulu:
+
+1. Informasi yang diminta.
+2. Hasil pemeriksaan tautan riset yang sudah tersedia.
+3. Sumber baru yang ditemukan, jika ada.
+4. Bukti yang mendukung informasi tersebut.
+5. Usulan kalimat untuk naskah.
+6. Bagian naskah yang akan diubah.
+7. Perubahan yang diperlukan pada file riset.
+
+Tunggu persetujuan sebelum mengedit. Setelah disetujui, ubah hanya naskah dan file riset terkait. Jangan mengubah arahan video, arahan voice, atau file produksi lain kecuali memang terdampak dan telah disepakati. Jangan commit atau push kecuali diminta secara eksplisit. Jika naskah berubah setelah arahan video dibuat, batalkan status audit lulus dan perbarui bagian visual yang terdampak serta audit ulang sebelum generate.
+
+### Pemeriksaan konsistensi
+
+- Setiap informasi baru tetap dapat ditelusuri ke file riset, dan sumber itu benar-benar mendukung kalimatnya; rincian verifikasi ada di `verifikasi-fakta-dan-sumber`.
+- Tidak ada klaim yang melampaui bukti; bila informasi baru bertentangan dengan naskah lama, jelaskan pertentangannya sebelum mengubah kesimpulan.
+- File riset mencatat semua sumber yang digunakan, termasuk sumber lama dan baru; rinciannya ada di `verifikasi-fakta-dan-sumber`.
+- Perubahan tidak menimbulkan pertentangan dengan bagian naskah lain; gaya dan alur tetap alami.
+- File `naskah-voice.md` dan file `arahan-voice/` tidak tercampur catatan riset, sumber, metadata, atau arahan produksi.
 
 ## Sumber dan ketergantungan
 
 - Untuk klaim faktual, wajib gunakan `verifikasi-fakta-dan-sumber` sebelum finalisasi. Detail status sumber, pemeriksaan angka, dan catatan riset ada di skill itu.
+- Penambahan informasi dari pengguna dan gerbang persetujuan diatur di **Menambahkan informasi dari pengguna**; jangan mengubah naskah hanya karena ada kalimat mentah dari pengguna.
 - Ikuti alur empat tahap di `AGENTS.md`: finalkan naskah sebelum membuat arahan video. Jika naskah direvisi setelah arahan tersedia, batalkan status audit lulus, perbarui bagian visual yang terdampak, dan lakukan audit ulang sebelum generate.
 - Peracikan final termasuk dalam skill ini; jangan memakai skill terpisah untuk hal yang sama.
 - Ikuti `AGENTS.md` dan struktur topik repository. Default Bahasa Indonesia, satu pembicara, audiens umum, gaya tutur alami, kecuali pengguna menentukan lain. Jika ada banyak karakter, identitas pembicara harus jelas di arahan visual atau dokumen produksi, bukan di file naskah voice.
@@ -406,7 +448,7 @@ Jangan menambahkan penjelasan panjang untuk perubahan sederhana.
 ## Alur kerja
 
 1. Pahami brief, audiens, tujuan, satu pesan utama (untuk pendek), dan batas cakupan.
-2. Riset serta verifikasi klaim faktual melalui `verifikasi-fakta-dan-sumber`.
+2. Riset serta verifikasi klaim faktual melalui `verifikasi-fakta-dan-sumber`. Bila pengguna memberi informasi untuk ditambahkan, ikuti **Menambahkan informasi dari pengguna**; jangan menulis ulang naskah sebelum bukti dan persetujuan.
 3. Tentukan apakah ini naskah panjang atau pendek; susun kerangka dan urutan pembahasan.
 4. Susun naskah dari pembuka hingga kesimpulan (panjang) atau hook hingga inti/kesimpulan (pendek).
 5. Periksa transisi dan hubungan antarbagian/antarkalimat.
