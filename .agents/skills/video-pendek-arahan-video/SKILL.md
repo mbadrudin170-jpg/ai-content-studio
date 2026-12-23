@@ -1,6 +1,6 @@
 ---
 name: video-pendek-arahan-video
-description: Wajib digunakan saat membuat storyboard, arahan visual, kontinuitas, dan prompt animasi untuk video pendek (Shorts/Reels/TikTok).
+description: Wajib digunakan saat menyusun storyboard, arahan visual, animasi, serta arahan musik, ambience, SFX, sinkronisasi, dan mixing per adegan video pendek (Shorts/Reels/TikTok).
 ---
 
 # Skill Arahan Visual Video Pendek
