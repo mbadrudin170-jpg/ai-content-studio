@@ -2,7 +2,7 @@
 
 **Status:** DRAF ARAHAN VISUAL  
 **Naskah sumber:** `naskah-voice.md`  
-**Durasi perkiraan:** 65–75 detik  
+**Durasi perkiraan:** 75–85 detik  
 **Format:** Vertikal 9:16  
 **Gaya visual:** Diorama miniatur 3D bergaya handcrafted, dengan tekstur bambu, kayu, tanah, dan kain yang lembut.
 
@@ -61,12 +61,12 @@ Gunakan sebagai awalan atau referensi gaya untuk seluruh prompt gambar:
 - **Batasan:** gambarkan suasana budaya secara umum; jangan menambahkan nama desa, lokasi spesifik, atau penanda sejarah yang tidak disebutkan.
 
 ### Adegan 3 — Terbuat dari bambu
-**Estimasi:** 13–20 detik
+**Estimasi:** 13–21 detik
 
 **Kutipan voice:**
-> Terbuat dari bambu, angklung memiliki cara bermain yang unik.
+> Terbuat dari bambu, angklung memiliki cara bermain yang unik. Setiap angklung terdiri dari dua atau lebih tabung bambu.
 
-- **Visual:** close-up rangka dan tabung angklung. Tangan figur miniatur memegang bagian rangka.
+- **Visual:** close-up rangka dan tabung angklung; beberapa tabung bambu terlihat jelas. Tangan figur miniatur memegang bagian rangka.
 - **Aksi:** tangan mengangkat angklung sedikit dan mulai menggoyangkannya.
 - **Kamera:** macro close-up pada tekstur bambu, lalu sedikit pull-back untuk memperlihatkan bentuk alat.
 - **Transisi:** potongan mengikuti gerak tangan.
@@ -74,28 +74,28 @@ Gunakan sebagai awalan atau referensi gaya untuk seluruh prompt gambar:
 - **Prompt video:** a pair of miniature hands gently lifts and shakes the angklung once, showing the bamboo tubes moving, close camera, smooth controlled motion.
 - **Batasan:** bentuk alat harus tetap masuk akal sebagai angklung; jangan menambah senar, lubang tiup, atau bagian alat musik lain.
 
-### Adegan 4 — Setiap angklung memiliki nada atau akor
-**Estimasi:** 20–28 detik
+### Adegan 4 — Satu angklung, satu nada
+**Estimasi:** 21–30 detik
 
 **Kutipan voice:**
-> Setiap angklung menghasilkan nada atau akor tertentu.
+> Saat digoyang, bagian bawahnya bergetar dan tabung-tabung itu menghasilkan satu nada.
 
 - **Visual:** tiga angklung dengan ukuran atau susunan tabung berbeda berdiri berjajar. Masing-masing mendapat sorotan secara bergantian.
-- **Aksi:** satu angklung digoyangkan, lalu sorotan berpindah ke angklung berikutnya. Gunakan simbol visual abstrak yang berbeda untuk menandai bunyi, bukan notasi musik yang tidak diperlukan.
+- **Aksi:** satu angklung digoyang, bagian bawahnya bergetar, lalu sorotan berpindah ke angklung berikutnya. Tabung bambu bergetar halus. Gunakan simbol visual abstrak yang berbeda untuk menandai bunyi, bukan notasi musik yang tidak diperlukan.
 - **Kamera:** medium close-up dengan pergeseran fokus antarinstrumen.
 - **Transisi:** ketiga angklung masuk ke komposisi kelompok.
 - **Prompt gambar:** three distinct miniature bamboo angklung instruments arranged side by side on a wooden surface, consistent traditional construction, subtle individual highlights, handcrafted 3D diorama, vertical 9:16.
 - **Prompt video:** focus shifts smoothly from the first angklung to the second and third, each instrument gently shakes in turn, restrained abstract sound-wave accents.
 - **Batasan:** jangan memberi label nada tertentu atau menampilkan notasi musik spesifik yang tidak disebutkan dalam naskah.
 
-### Adegan 5 — Kerja sama menghasilkan melodi
-**Estimasi:** 28–36 detik
+### Adegan 5 — Kerja sama membentuk akor dan melodi
+**Estimasi:** 30–39 detik
 
 **Kutipan voice:**
-> Karena itu, beberapa pemain harus bekerja sama untuk menghasilkan sebuah melodi yang indah.
+> Karena itu, beberapa pemain harus bekerja sama agar nada-nada dari berbagai angklung membentuk akor dan melodi yang indah.
 
 - **Visual:** beberapa figur miniatur berdiri berdampingan, masing-masing memegang angklung. Komposisi memperlihatkan mereka sebagai satu kelompok.
-- **Aksi:** para pemain menggoyangkan angklung secara bergantian dan terkoordinasi.
+- **Aksi:** para pemain menggoyangkan angklung secara bergantian dan terkoordinasi; nada dari masing-masing alat bergabung membentuk akor dan melodi.
 - **Kamera:** medium shot dari depan, lalu sedikit naik untuk memperlihatkan keseluruhan kelompok.
 - **Transisi:** gerakan kelompok berlanjut menjadi diorama sawah.
 - **Prompt gambar:** a small ensemble of diverse generic miniature 3D figures playing bamboo angklung together, each holding one instrument, harmonious Sundanese cultural performance atmosphere, handcrafted diorama stage, vertical 9:16.
@@ -103,21 +103,21 @@ Gunakan sebagai awalan atau referensi gaya untuk seluruh prompt gambar:
 - **Batasan:** jangan membuat satu pemain terlihat memainkan seluruh bagian melodi sendirian; fokus pada kolaborasi kelompok.
 
 ### Adegan 6 — Hubungan dengan tradisi pertanian
-**Estimasi:** 36–45 detik
+**Estimasi:** 39–50 detik
 
 **Kutipan voice:**
-> Namun, angklung bukan sekadar alat musik untuk hiburan. Sejak dahulu, angklung memiliki hubungan erat dengan kehidupan masyarakat, khususnya tradisi pertanian. Di beberapa daerah, angklung dimainkan dalam upacara menanam padi dan merayakan panen.
+> Namun, angklung bukan sekadar alat musik untuk hiburan. Sejak dahulu, angklung memiliki hubungan erat dengan kehidupan masyarakat, khususnya tradisi pertanian. Di beberapa daerah, angklung dimainkan dalam upacara menanam padi dan merayakan panen. Masyarakat Badui, yang dianggap sebagai sisa-sisa masyarakat Sunda asli, memainkannya dalam ritual awal penanaman padi.
 
-- **Visual:** diorama sawah. Figur petani miniatur menanam padi; di bagian lain kelompok kecil memainkan angklung dalam suasana kebersamaan.
+- **Visual:** diorama sawah. Figur petani miniatur menanam padi; di bagian lain kelompok kecil memainkan angklung dalam suasana kebersamaan. Ini ilustrasi umum, bukan rekonstruksi ritual khusus Badui.
 - **Aksi:** transisi visual dari tangan menanam bibit padi ke pemain yang menggoyangkan angklung.
 - **Kamera:** wide shot sawah, kemudian cut ke medium shot kelompok pemain.
 - **Transisi:** daun padi bergerak tertiup angin dan memenuhi layar.
 - **Prompt gambar:** handcrafted miniature 3D rice-field diorama in rural West Java, tiny farmers planting young rice seedlings, a small group playing angklung nearby as a cultural illustration, warm daylight, respectful everyday rural atmosphere, vertical 9:16.
 - **Prompt video:** gentle sequence from miniature hands planting rice seedlings to a small group softly playing angklung near the field, slow camera movement, peaceful atmosphere.
-- **Batasan:** ini ilustrasi hubungan tradisi pertanian, bukan rekonstruksi satu upacara atau lokasi tertentu. Jangan menambahkan kostum ritual spesifik atau detail upacara yang tidak diketahui.
+- **Batasan:** ini ilustrasi hubungan tradisi pertanian, bukan rekonstruksi satu upacara atau lokasi tertentu. Jangan menambahkan kostum ritual spesifik, tanda pengenal khusus Badui, atau detail upacara yang tidak diketahui.
 
 ### Adegan 7 — Penghormatan kepada Dewi Sri
-**Estimasi:** 45–51 detik
+**Estimasi:** 50–56 detik
 
 **Kutipan voice:**
 > Bagi masyarakat Sunda, tradisi ini juga berkaitan dengan penghormatan kepada Dewi Sri, yang dikenal sebagai Dewi Padi.
@@ -131,7 +131,7 @@ Gunakan sebagai awalan atau referensi gaya untuk seluruh prompt gambar:
 - **Batasan:** tampilkan sebagai simbol kepercayaan budaya, bukan sosok historis yang terdokumentasi atau gambaran ritual autentik. Hindari visual yang berlebihan atau tidak hormat.
 
 ### Adegan 8 — Perkembangan angklung diatonis tahun 1938
-**Estimasi:** 51–60 detik
+**Estimasi:** 56–65 detik
 
 **Kutipan voice:**
 > Seiring perkembangan zaman, angklung terus mengalami perubahan. Pada tahun 1938, Daeng Soetigna memperkenalkan angklung dengan tangga nada diatonis, sehingga alat musik ini bisa memainkan lebih banyak jenis lagu.
@@ -146,7 +146,7 @@ Gunakan sebagai awalan atau referensi gaya untuk seluruh prompt gambar:
 - **Batasan:** beri penanda “Ilustrasi sejarah”. Jangan mengarang wajah, pakaian spesifik, tempat kejadian, dialog, atau detail biografi Daeng Soetigna.
 
 ### Adegan 9 — Pengakuan UNESCO dan pesan penutup
-**Estimasi:** 60–72 detik
+**Estimasi:** 65–77 detik
 
 **Kutipan voice:**
 > Hingga akhirnya, pada tahun 2010, UNESCO menetapkan angklung sebagai Warisan Budaya Takbenda Kemanusiaan.
@@ -167,8 +167,8 @@ Gunakan sebagai awalan atau referensi gaya untuk seluruh prompt gambar:
 | Paragraf naskah | Adegan | Isi visual |
 |---|---:|---|
 | 1 | 1–2 | Hook, pengenalan angklung dan tanah Sunda |
-| 2 | 3–5 | Bahan bambu, nada/akor, kerja sama pemain |
-| 3 | 6–7 | Tradisi pertanian dan penghormatan kepada Dewi Sri |
+| 2 | 3–5 | Bahan bambu, tabung, satu nada per angklung, kerja sama membentuk akor/melodi |
+| 3 | 6–7 | Tradisi pertanian, ritual Badui, dan penghormatan kepada Dewi Sri |
 | 4 | 8 | Perkembangan angklung diatonis pada 1938 |
 | 5–6 | 9 | Pengakuan UNESCO 2010 dan pesan harmoni |
 
@@ -185,7 +185,7 @@ Gunakan sebagai awalan atau referensi gaya untuk seluruh prompt gambar:
 
 - [x] Kutipan voice di setiap adegan disalin dari naskah saat ini.
 - [x] Seluruh enam paragraf naskah mendapat cakupan visual.
-- [x] Tidak ada dialog atau narasi baru yang ditambahkan.
+- [x] Tidak ada dialog atau narasi tambahan di luar naskah yang diperbarui.
 - [x] Tradisi pertanian dan Dewi Sri ditandai sebagai ilustrasi budaya.
 - [x] Adegan Daeng Soetigna tidak mengarang potret atau detail sejarah spesifik.
 - [x] Pengakuan UNESCO ditampilkan tanpa logo atau dokumen resmi palsu.

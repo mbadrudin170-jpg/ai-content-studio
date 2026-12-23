@@ -40,7 +40,7 @@ Status file: catatan riset (bukan naskah voice, bukan arahan video)
    - Tanggal publikasi: tidak tercantum pada halaman
    - Tanggal diakses: 23 Desember 2026
    - Tautan: https://www.pkbmalfattah.sch.id/angklung
-   - Digunakan untuk: konfirmasi silang K1–K3, yaitu angklung sebagai alat musik tradisional Indonesia dari Jawa Barat/budaya Sunda yang terbuat dari bambu, tersusun dari dua atau lebih tabung bambu yang menghasilkan nada saat digoyangkan, satu nada per angklung dan biasanya dimainkan secara kelompok, serta pengakuan UNESCO pada 2010. Halaman ini juga menyebut fungsi sosial ritual (memanggil hujan dan bagian dari ritual kesuburan di pedesaan) serta nama bahan bambu (awi wulung dan awi temen), tetapi tidak membahas K4–K10 dan tidak menjelaskan ketidaksesuaian lokasi angklung gubrag.
+   - Digunakan untuk: konfirmasi silang K1–K3, yaitu angklung sebagai alat musik tradisional Indonesia dari Jawa Barat/budaya Sunda yang terbuat dari bambu, tersusun dari dua atau lebih tabung bambu; dimainkan dengan menggoyang bagian bawahnya sehingga tabung bambu bergetar dan menghasilkan nada; satu nada per angklung dan biasanya dimainkan secara kelompok; serta pengakuan UNESCO pada 2010. Halaman ini juga menyebut fungsi sosial ritual (memanggil hujan dan bagian dari ritual kesuburan di pedesaan) serta nama bahan bambu (awi wulung dan awi temen), tetapi tidak membahas K4–K10 dan tidak menjelaskan ketidaksesuaian lokasi angklung gubrag.
 
 ## Catatan
 
