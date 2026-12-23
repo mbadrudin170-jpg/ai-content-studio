@@ -10,9 +10,9 @@ metadata:
 
 ## Tujuan
 
-Menjaga karakter, objek, latar, dan gaya animasi tetap sesuai rancangan melalui dokumen Markdown yang berisi instruksi visual serta potongan kode Python Cairo sebagai referensi implementasi.
+Menjaga karakter, objek, latar, dan gaya animasi tetap sesuai rancangan melalui dokumen Markdown yang berisi instruksi visual serta skrip Python Cairo yang dapat dijalankan untuk menghasilkan visual.
 
-**Alur default bukan membuat skrip Python lengkap untuk setiap topik.** Buat dokumen referensi Markdown agar Claude Code memiliki prompt yang terarah sekaligus contoh kode konkret untuk menghasilkan visual sesuai keinginan. Skrip Python lengkap hanya dibuat ketika pengguna secara khusus meminta implementasi atau rendering.
+**Alur default untuk video animasi procedural:** buat dokumen referensi Markdown dan skrip Python lengkap sebagai output. Dokumen Markdown menjelaskan prompt dan desain visual; skrip Python lengkap dibuat agar visual/animasi dapat dirender ulang. Skrip Python tidak dibuat bila pengguna menolak kode atau memakai jalur generate non-Python (mis. generator video AI); untuk referensi visual tanpa rendering cukup dokumen Markdown.
 
 Skill ini berlaku untuk seluruh topik video di repository.
 
@@ -22,7 +22,7 @@ Skill ini berlaku untuk seluruh topik video di repository.
 2. Jangan hanya mengandalkan deskripsi teks untuk karakter atau objek yang bentuknya harus konsisten. Sertakan potongan kode yang memperjelas bentuk, proporsi, detail, atau cara menggambarnya.
 3. Gunakan pola fungsi dan helper yang kompatibel dengan renderer PyCairo proyek.
 4. Pisahkan referensi yang dapat digunakan ulang dari arahan yang khusus untuk satu topik.
-5. Jangan membuat kode lengkap atau file media sebagai keluaran default.
+5. Jangan membuat file media sebagai keluaran default; skrip Python lengkap boleh menjadi output standar untuk video animasi procedural.
 6. Jangan mengubah naskah voice melalui dokumen atau kode visual. `naskah-voice.md` tetap menjadi sumber kebenaran ucapan.
 7. Semua hasil render dan media disimpan lokal di luar repository.
 
@@ -38,30 +38,43 @@ Gunakan skill ini ketika:
 
 ## Pilihan keluaran
 
-Tentukan keluaran berdasarkan permintaan pengguna:
+Tentukan keluaran berdasarkan jenis video dan permintaan pengguna:
 
-### 1. Referensi Markdown (default)
+### 1. Video animasi procedural (default untuk generate video)
 
-Jika pengguna meminta rancangan karakter, objek, visual, atau prompt untuk Claude Code, buat atau perbarui dokumen Markdown. Jangan membuat skrip Python lengkap.
+Bila video dihasilkan dengan renderer Python (mis. PyCairo/FFmpeg), hasilkan keduanya:
 
-Dokumen dapat ditempatkan pada direktori `visual/` di dalam folder topik. Gunakan nama yang menjelaskan isi, misalnya:
+1. **Dokumen referensi Markdown** di `visual/` pada folder topik, berisi desain, aturan konsistensi, potongan kode, dan prompt Claude Code. Gunakan nama yang menjelaskan isi, misalnya `visual/karakter.md`, `visual/objek.md`, `visual/latar.md`, atau `visual/prompt-animasi.md`. Buat hanya dokumen yang dibutuhkan.
+2. **Skrip Python lengkap** yang merender/menghasilkan video, disimpan sebagai teks di repository, mis. `visual/<slug>_render.py`. Skrip ini harus dapat dijalankan ulang dan memakai helper/renderer yang benar-benar tersedia. Jangan menduplikasi helper atau membuat sistem gambar baru bila renderer sudah menyediakan fungsi yang sesuai.
 
-- `visual/karakter.md` — rancangan karakter dan potongan kode gambar karakter.
-- `visual/objek.md` — rancangan properti dan potongan kode objek.
-- `visual/latar.md` — rancangan lingkungan, latar, dan elemen pendukung.
-- `visual/prompt-animasi.md` — instruksi utama untuk Claude Code dalam menyusun animasi dari referensi visual.
+### 2. Referensi visual tanpa rendering
 
-Buat hanya dokumen yang dibutuhkan. Jangan membuat semua file tersebut secara otomatis jika satu dokumen sudah cukup.
+Jika pengguna hanya meminta rancangan karakter, objek, visual, atau prompt untuk Claude Code, atau memakai jalur generate non-Python (mis. generator video AI), buat atau perbarui dokumen Markdown saja. Jangan membuat skrip Python lengkap.
 
-### 2. Implementasi Python lengkap (hanya jika diminta)
+### 3. Saat membuat skrip atau merender
 
-Jika pengguna secara eksplisit meminta skrip atau rendering:
+Jika pengguna meminta skrip atau rendering:
 
 1. Baca seluruh dokumen referensi visual dan arahan video yang relevan.
 2. Periksa helper, konstanta, struktur, serta kontrak renderer yang sudah tersedia.
 3. Susun kode lengkap dengan mengikuti pola proyek.
 4. Jangan menduplikasi helper atau membuat sistem gambar baru jika renderer sudah menyediakan fungsi yang sesuai.
 5. Lakukan pemeriksaan atau rendering hanya jika environment dan dependensi tersedia serta pengguna meminta tahap tersebut.
+6. Simpan skrip sebagai teks di repository; simpan hasil render/media hanya di luar repository.
+
+## Skill referensi per video
+
+Setiap video yang dihasilkan menghasilkan satu skill referensi dengan pola `video-<slug>` di `.agents/skills/khusus-repo/` dan entri di `.agents/rules/skill_index/khusus-repo.md`. Skill ini adalah referensi visual untuk konten mendatang, bukan untuk meregenerate video yang sama. Bersama dokumen referensi Markdown dan skrip Python, ini menyelesaikan tiga keluaran generate video: video di luar repository, skrip Python di repository sebagai teks, dan skill referensi per video.
+
+Isi skill tersebut memuat:
+- Konsep visual satu baris, gaya, palet, dan rasio.
+- Desain karakter/objek/latar dan aturan konsistensi.
+- Daftar adegan/shot beserta prompt dan timing.
+- Jalur skrip Python (`visual/<slug>_render.py`) dan keterangan dependensi.
+- Path video hasil render di luar repository (hanya dilaporkan, tidak disimpan di repo).
+- Batasan dan hal yang tidak boleh diulang tanpa verifikasi.
+
+Nama skill hanya huruf kecil, angka, dan tanda hubung. Daftarkan skill baru di indeks sesuai folder dan salin deskripsi frontmatter utuh. Jangan membuat skill per video bila video tidak dihasilkan atau tidak ada konten visual yang direuse.
 
 ## Struktur isi dokumen referensi
 
@@ -156,10 +169,10 @@ Jangan menganggap nama, parameter, atau implementasi helper di atas pasti tersed
 
 ## Penyimpanan dan batas repository
 
-- Repository hanya menyimpan dokumen teks, prompt, dan potongan kode referensi.
-- Jangan menyimpan skrip hasil produksi lengkap sebagai pola wajib di setiap folder topik.
+- Repository hanya menyimpan dokumen teks, prompt, skrip Python, dan skill referensi per video.
+- Skrip Python hasil produksi boleh disimpan di repository sebagai teks (mis. `visual/<slug>_render.py`) agar dapat dirender ulang.
 - Jangan menyimpan atau merender video, animasi, gambar hasil produksi, audio, atau media biner di repository.
-- Simpan semua hasil generate dan editing secara lokal di luar repository.
+- Simpan semua hasil generate dan editing secara lokal di luar repository; path video dilaporkan, tidak disimpan di repo.
 - Jangan membuat folder `shorts/` di repository.
 - Jangan mengubah `.kilo2/kilo2.json` tanpa instruksi eksplisit.
 - Jangan melakukan commit tanpa persetujuan eksplisit pengguna.
@@ -172,7 +185,7 @@ Jangan menganggap nama, parameter, atau implementasi helper di atas pasti tersed
 2. Baca `arahan-video.md` dan dokumen visual yang sudah ada agar tidak membuat desain yang bertentangan.
 3. Tentukan subjek dan detail visual yang harus konsisten.
 4. Periksa helper renderer yang benar-benar tersedia sebelum menulis potongan kode.
-5. Buat atau perbarui dokumen Markdown yang berisi deskripsi, aturan konsistensi, potongan kode konkret, dan prompt Claude Code.
+5. Buat atau perbarui dokumen Markdown yang berisi deskripsi, aturan konsistensi, potongan kode konkret, dan prompt Claude Code; bila video dihasilkan, buat juga skrip Python lengkap dan skill referensi per video.
 6. Periksa keterkaitan nama fungsi, parameter, konstanta, helper, dan contoh pemakaian.
 7. Pastikan dokumen tidak memuat klaim bahwa kode sudah diuji jika belum dijalankan.
 
@@ -183,8 +196,9 @@ Jangan menganggap nama, parameter, atau implementasi helper di atas pasti tersed
 3. Periksa dependensi, helper, serta renderer aktual.
 4. Implementasikan fungsi karakter/objek dan adegan sesuai referensi.
 5. Periksa sinkronisasi narasi dan kontinuitas visual.
-6. Jalankan pemeriksaan atau render hanya jika alat dan dependensi tersedia.
-7. Simpan seluruh hasil media di luar repository.
+6. Simpan skrip Python sebagai teks di repository (mis. `visual/<slug>_render.py`).
+7. Jalankan pemeriksaan atau render hanya jika alat dan dependensi tersedia.
+8. Simpan seluruh hasil media di luar repository dan buat skill referensi per video bila video dihasilkan.
 
 ## Jika informasi atau implementasi tidak tersedia
 

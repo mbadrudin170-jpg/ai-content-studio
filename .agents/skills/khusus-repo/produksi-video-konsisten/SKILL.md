@@ -67,6 +67,7 @@ Prioritas isi: naskah untuk ucapan, riset untuk fakta, `arahan-video.md` untuk s
 - Produksi wajib mengikuti empat tahap berurutan: naskah, arahan video, analisis keselarasan, lalu generate dan editing. Jangan mengerjakan naskah dan arahan visual secara bolak-balik selama naskah masih direvisi.
 - Generate tidak boleh dimulai sebelum tahap 3 berstatus `LULUS`. Keberadaan naskah dan arahan tidak berarti aset visual atau audio sudah siap.
 - Semua hasil generate dan editing disimpan lokal di luar repository: voice-over, aset gambar/animasi, video panjang hasil render, dan Shorts hasil clipping. Repository hanya untuk teks dan dokumentasi produksi.
+- Setiap generate video yang menghasilkan media mengikuti tiga keluaran: video di luar repository, kode Python di repository sebagai teks, dan skill referensi per video yang berfungsi sebagai rujukan visual untuk konten mendatang. Generate non-Python atau tanpa renderer dinyatakan sebagai pengecualian yang jelas.
 - Jangan membuat folder `shorts/` di repository. Materi teks Shorts mandiri berada di dalam folder topiknya. Jangan mengunggah media besar ke Git atau GitHub.
 - Jangan melakukan commit tanpa persetujuan eksplisit pengguna. Jika commit, periksa status dan diff, hanya file relevan, dan gunakan pesan singkat dalam Bahasa Indonesia.
 
@@ -151,7 +152,7 @@ Hanya setelah tahap 3 berstatus `LULUS` dan hanya untuk cakupan yang diminta:
 2. Gunakan `arahan-animasi.md` sebagai panduan produksi/editing musik latar, ambience, dan SFX. Terapkan titik mulai, durasi, transisi, fade, serta sinkronisasi sesuai aksi visual dan narasi. Atur mixing agar voice-over tetap paling jelas dan musik/SFX tidak menutupi dialog.
 3. Generate visual dari `arahan-video.md` final. Jika menggunakan renderer atau kode, periksa dependensi, helper, koordinat, waktu, dan kontrak renderer yang benar-benar ada. Jalankan pemeriksaan/render hanya jika alat dan dependensi tersedia.
 4. Sinkronkan voice-over, musik, ambience, SFX, dan visual; edit menjadi video panjang master atau produk yang diminta, lalu lakukan pemeriksaan akhir: kelengkapan narasi, sinkronisasi, kontinuitas, kualitas suara, ritme, potongan, dan tidak ada narasi tambahan.
-4. Simpan seluruh media hasil generate dan editing secara lokal di luar repository. Laporkan jalur dan bukti output yang benar-benar ada. Jika alat gagal atau dependensi hilang, laporkan apa yang gagal dan apa yang masih dibutuhkan; jangan mengklaim render atau generate berhasil.
+4. Simpan seluruh media hasil generate dan editing secara lokal di luar repository, simpan skrip Python sebagai teks di repository, dan buat skill referensi per video bila media dihasilkan. Laporkan jalur dan bukti output yang benar-benar ada. Jika alat gagal atau dependensi hilang, laporkan apa yang gagal dan apa yang masih dibutuhkan; jangan mengklaim render atau generate berhasil.
 
 “Generate” dalam konteks Claude bisa berarti menghasilkan teks produksi, prompt, atau kode referensi. Itu bukan berarti media biner sudah ada. Bedakan dengan jelas: teks produksi di repository, aset media lokal di luar repository, dan hasil render final. Jangan menyamakan ketiganya.
 
@@ -178,7 +179,7 @@ Video panjang tetap prioritas utama proyek, tetapi Shorts mandiri diperbolehkan.
 | Membuat naskah | Tahap 1 selesai, `naskah-voice.md` final dan status `NASKAH_FINAL` di catatan kerja | Jangan membuat arahan visual selama naskah masih direvisi |
 | Membuat arahan video | Naskah final sudah ada; `arahan-video.md` final dan status `ARAHAN_FINAL` | Jangan generate sebelum audit `LULUS` |
 | Meminta paket lengkap | Tahap 1, tahap 2, dan audit tahap 3 sesuai permintaan | Generate hanya bila diminta dan audit lulus |
-| Meminta generate video | Audit `LULUS` lebih dulu, lalu generate voice/visual, sinkron, edit, dan laporkan output nyata | Jika tidak lulus, hentikan dan jelaskan gerbangnya |
+| Meminta generate video | Audit `LULUS` lebih dulu, lalu generate voice/visual, sinkron, edit, dan laporkan tiga keluaran: video di luar repo, kode Python di repo, skill referensi per video | Jika tidak lulus, hentikan dan jelaskan gerbangnya |
 | Merevisi | Identifikasi file yang berubah; terapkan kaskade; audit ulang bila perlu | Jangan menulis ulang bagian yang tidak terdampak |
 | Memeriksa/audisi | Hasil `LULUS`/`GAGAL` dengan temuan spesifik | Jangan mengedit diam-diam bila hanya diminta memeriksa |
 | Membuat Shorts | Clipping dari master atau naskah pendek mandiri; materi teks di folder topik | Tidak ada folder `shorts/`; media di luar repo |
@@ -197,6 +198,7 @@ Video panjang tetap prioritas utama proyek, tetapi Shorts mandiri diperbolehkan.
 - [ ] `riset-sumber.md` memuat klaim, status, sumber yang benar-benar dibuka, konteks, keterbatasan, dan tanggal pemeriksaan bila ada klaim faktual. Bila informasi ditambahkan, naskah dan riset diperbarui bersamaan setelah persetujuan dan tidak ada satu sisi yang sudah berubah sementara sisi lain belum.
 - [ ] Status `NASKAH_FINAL`, `ARAHAN_FINAL`, dan hasil audit `LULUS`/`GAGAL` dicatat di catatan kerja/metadata di luar file voice.
 - [ ] Generate hanya dilakukan setelah audit `LULUS`; output media nyata, jalur lokal di luar repo, dan tidak ada klaim berlebihan.
+- [ ] Setiap generate media menghasilkan tiga keluaran: video di luar repo, kode Python di repo sebagai teks, dan skill referensi per video terdaftar di indeks; pengecualian non-Python dinyatakan jelas.
 - [ ] Tidak ada media biner, video, animasi, gambar, atau audio di repository; tidak ada folder `shorts/`; media besar tidak diunggah.
 - [ ] Tidak ada commit tanpa persetujuan eksplisit; tidak ada perubahan `.kilo2/kilo2.json`, CI, workflow, atau file rahasia tanpa instruksi.
 - [ ] Komunikasi dan materi produksi dalam Bahasa Indonesia, tanpa pengisi durasi atau klaim berlebihan.
@@ -230,6 +232,7 @@ Video panjang tetap prioritas utama proyek, tetapi Shorts mandiri diperbolehkan.
 14. Mengubah `.kilo2/kilo2.json`, workflow CI, file rahasia, atau melakukan amend/force push tanpa instruksi eksplisit.
 15. Memperlakukan catatan pengguna mentah sebagai naskah final, mempertahankan kata yang kaku justru karena dibaca ulang, atau menambahkan fakta/pengembangan yang tidak relevan dan belum terverifikasi.
 16. Melaporkan hasil tanpa menyebut asumsi, temuan, batasan, atau keterbatasan alat; atau mengklaim selesai ketika pemeriksaan wajib belum lulus.
+17. Menganggap generate selesai hanya karena video ada, tanpa kode Python dan skill referensi per video; atau menyimpan skrip sebagai biner/arsip.
 
 ## Ringkasan gate
 
@@ -241,6 +244,7 @@ GATE PRODUKSI VIDEO
 [ ] Tahap 2: arahan dibaca dari naskah final, kutipan identik, ARAHAN_FINAL di catatan kerja
 [ ] Tahap 3: audit terpisah; LULUS dengan temuan spesifik atau GAGAL + perbaikan
 [ ] Tahap 4: generate hanya setelah LULUS; media nyata di luar repo
+[ ] Tiga keluaran: video di luar repo, kode Python di repo, skill referensi per video; pengecualian dinyatakan
 [ ] Revisi: batalkan LULUS bila naskah berubah; audit ulang sebelum generate
 [ ] Shorts: clipping dari master atau produksi mandiri; tanpa folder shorts/ dan media di repo
 [ ] Final: no media biner di repo, no commit tanpa izin, status dan batasan jujur

@@ -45,6 +45,16 @@ Jangan gunakan skill ini untuk:
 
 Jika prasyarat tidak terpenuhi, jelaskan yang kurang dan hentikan bagian yang bergantung padanya. Jangan mengklaim generate dimulai atau selesai hanya karena prompt atau skrip ditulis.
 
+## Kontrak tiga keluaran
+
+Setiap generate video yang menghasilkan media harus menghasilkan tiga keluaran:
+
+1. **Video** — file hasil render/sinkron di lokasi lokal di luar repository; dilaporkan path, durasi, dan resolusi/fps bila dikenal. Tidak disimpan dan tidak di-commit di repository.
+2. **Kode Python** — skrip pembuat/renderer (mis. PyCairo/FFmpeg) disimpan sebagai teks di repository, mis. `<topik>/visual/<slug>_render.py`, sehingga visual dapat dibuat ulang. Untuk jalur generate non-Python (mis. generator video AI), catat bahwa tidak ada kode Python dan sebutkan alat/command yang dipakai.
+3. **Skill referensi per video** — `video-<slug>` di `.agents/skills/khusus-repo/` plus entri di `.agents/rules/skill_index/khusus-repo.md`, memuat desain visual, prompt, struktur adegan, jalur skrip, dan path video sebagai referensi untuk konten mendatang. Skill ini bukan untuk meregenerate video yang sama.
+
+Ketiga keluaran wajib dilaporkan bersama hasil pemeriksaan. Jika satu keluaran tidak dibuat (mis. video non-Python atau generate tanpa renderer), nyatakan secara eksplisit dan jelaskan alasannya; jangan menyiratkan kelengkapan yang tidak ada.
+
 ## Alur kerja
 
 1. **Baca sumber.** Baca naskah final, arahan video, `kerangka.md` bila ada, dan file TTS final di `arahan-voice/` secara lengkap. Petakan bagian/adegan/klip ke teks ucapan, prompt visual, tag audio, timing, dan transisi. Pastikan tidak ada narasi di arahan yang tidak ada di naskah dan `kerangka.md` merepresentasikan struktur naskah terbaru tanpa bagian usang atau bagian penting yang hilang.
@@ -53,16 +63,16 @@ Jika prasyarat tidak terpenuhi, jelaskan yang kurang dan hentikan bagian yang be
 4. **Generate visual.** Jalankan prompt/shot sesuai arahan; jaga konsistensi karakter, lokasi, properti, palet, dan gaya. Untuk animasi Cairo, ikuti `render-animasi-cairo` dan renderer proyek; jangan membuat renderer/helper baru bila yang ada sudah sesuai. Simpan aset di luar repository.
 5. **Generate audio pendukung.** Musik, efek suara, dan vokalisasi hanya bila diperlukan dan sesuai adegan; pastikan tidak menutupi dialog. Catat kebutuhan lisensi/sumber bila relevan; jangan mengarang status lisensi.
 6. **Assemble dan sinkronkan.** Susun segmen menurut urutan naskah/storyboard; segarkan voice dengan visual dan gerakan; atur level, jeda, transisi, dan penurunan volume musik sesuai arahan. Buat master panjang; untuk Shorts, potong dari master dengan konteks cukup dan sesuaikan rasio/framing/subtitle bila perlu.
-7. **Verifikasi output.** Periksa keberadaan berkas, durasi, resolusi/fps, audio tersinkron, tidak ada potongan/tumpang tindih, kata ucapan sesuai naskah, tag sesuai model, fakta visual sesuai riset, dan kontinuitas. Putar/uji playing bila dimungkinkan. Laporkan path, durasi, resolusi, dan hasil pemeriksaan secara nyata.
+7. **Verifikasi output.** Periksa keberadaan berkas, durasi, resolusi/fps, audio tersinkron, tidak ada potongan/tumpang tindih, kata ucapan sesuai naskah, tag sesuai model, fakta visual sesuai riset, dan kontinuitas. Untuk tiga keluaran, pastikan video ada di luar repo, skrip Python ada di repo sebagai teks, dan skill referensi per video terdaftar di indeks. Putar/uji playing bila dimungkinkan. Laporkan path, durasi, resolusi, dan hasil pemeriksaan secara nyata.
 8. **Laporkan batas.** Sebut alat/command, output yang dibuat, dan hal yang tidak dapat diverifikasi. Jika alat gagal atau output tidak ada, hentikan dan jangan mengklaim berhasil.
 
 ## Format pelaporan
 
-Sertakan skill yang dipakai, input final yang dipakai, alat/command generate, daftar output (path, durasi, resolusi/fps bila dikenal), hasil pemeriksaan, dan keterbatasan. Jangan menyertakan biner media di chat atau repository; arahkan ke path lokal.
+Sertakan skill yang dipakai, input final yang dipakai, alat/command generate, daftar tiga keluaran (video di luar repo, kode Python di repo, skill referensi per video) dengan path/durasi/resolusi/fps bila dikenal, hasil pemeriksaan, dan keterbatasan. Jangan menyertakan biner media di chat atau repository; arahkan ke path lokal.
 
 ## Batas repository
 
-- Repository hanya untuk teks dan dokumentasi produksi. Jangan menaruh audio, gambar, animasi, video, atau arsip media di repository.
+- Repository hanya untuk teks dan dokumentasi produksi, termasuk skrip Python. Jangan menaruh audio, gambar, animasi, video, atau arsip media di repository.
 - Simpan semua hasil generate/editing di luar repository.
 - Jangan membuat folder `shorts/`; materi teks Shorts mandiri di dalam folder topik, media Shorts di luar repository.
 - Jangan mengunggah media besar ke Git/GitHub.
@@ -74,9 +84,9 @@ Sertakan skill yang dipakai, input final yang dipakai, alat/command generate, da
 - `video-panjang-arahan-video` / `video-pendek-arahan-video`: sumber shot, prompt, timing, dan kontinuitas.
 - `audio-voice-over`: file TTS final di `arahan-voice/` per provider (narasi + tag resmi) dan dokumentasi tag di `tag/`.
 - `verifikasi-fakta-dan-sumber`: batas klaim dan konteks faktual.
-- `render-animasi-cairo`: implementasi/rendering Cairo bila relevan.
+- `render-animasi-cairo`: implementasi/rendering Cairo bila relevan, termasuk skrip Python lengkap dan skill referensi per video.
 - `produksi-video-konsisten`: gerbang empat tahap dan status `LULUS`.
-- `membuat-dan-edit-skill`: bila perubahan ini menyangkut skill atau index.
+- `panduan-pembuatan-skill` dan `skill-index`: bila membuat skill referensi per video baru dan mendaftarkannya ke indeks.
 
 ## Gotchas
 
@@ -93,3 +103,6 @@ Sertakan skill yang dipakai, input final yang dipakai, alat/command generate, da
 - Membiarkan audio/visual tumpang tindih, terpotong, atau tidak sinkron.
 - Mengarang durasi/resolusi/lisensi/output yang tidak diketahui.
 - Melaporkan selesai tanpa menyebut alat, output, dan batasan.
+- Menganggap generate selesai hanya karena video ada, tanpa kode Python atau skill referensi per video.
+- Menyimpan skrip Python sebagai biner/arsip atau tidak melaporkan path-nya.
+- Membuat skill referensi per video tanpa mendaftarkannya ke indeks atau tanpa deskripsi frontmatter yang konsisten.
