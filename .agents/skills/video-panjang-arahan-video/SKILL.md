@@ -64,6 +64,18 @@ Tentukan sesuai kebutuhan:
 
 Satu klip sebaiknya memiliki satu aksi utama yang mudah dibaca. Rangkaian klip harus terhubung secara spasial, temporal, dan naratif.
 
+## Arahan animasi dan audio per adegan
+
+Setelah arahan visual utama selesai, susun atau perbarui `arahan-animasi.md` sebagai dokumen pelengkap. Dokumen ini tidak mengulang storyboard, prompt, komposisi, kamera, atau detail visual yang sudah ada di `arahan-video.md`. Isinya menjelaskan perilaku gerak objek dan seluruh rancangan audio yang melekat pada adegan:
+
+- **Musik latar:** karakter/genre, suasana, tempo, intensitas, bagian mulai/berhenti, perubahan, dan transisi antarbagian. Musik harus mendukung emosi narasi tanpa memaksakan suasana yang tidak sesuai.
+- **Ambience:** suara lingkungan seperti angin, hujan, hutan, air, keramaian, atau suasana ruang; tentukan lokasi, intensitas, kontinuitas, dan kapan berubah.
+- **Efek suara (SFX):** suara yang terkait langsung dengan aksi atau peristiwa, misalnya langkah kaki, daun jatuh, benda bergerak, benturan, atau bunyi objek; jangan menambahkan efek yang tidak memiliki dasar pada adegan.
+- **Sinkronisasi:** tentukan pemicu/posisi mulai, durasi, titik puncak, berhenti, fade, dan hubungan dengan aksi visual serta kutipan narasi. Gunakan timestamp atau rentang relatif adegan yang jelas; jangan mengarang timestamp final sebelum durasi media diketahui.
+- **Mixing:** jelaskan prioritas dan keseimbangan narasi, musik, ambience, serta SFX; narasi harus tetap jelas dan elemen pendukung tidak boleh menutupinya.
+
+Arahan audio adegan adalah rencana produksi/editing, bukan teks TTS dan bukan instruksi untuk mengubah kata-kata naskah. Jika suatu adegan tidak membutuhkan salah satu elemen, nyatakan tidak diperlukan daripada mengisi secara paksa. Musik, ambience, dan SFX boleh dirancang per adegan maupun berlanjut lintas adegan bila kontinuitasnya memang diperlukan.
+
 ## Fakta dan rekonstruksi
 
 Visual yang menggambarkan fakta harus sesuai sumber dan konteks. Jangan menciptakan detail spesifik yang tidak diketahui, terutama untuk peristiwa nyata, tokoh, lokasi, atau data. Jika menggunakan rekonstruksi atau ilustrasi, beri penanda yang sesuai agar tidak dianggap rekaman dokumenter asli.
