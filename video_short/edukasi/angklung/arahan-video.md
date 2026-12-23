@@ -1,6 +1,6 @@
 # Arahan Video — Angklung
 
-**Status:** DRAF ARAHAN VISUAL  
+**Status:** ARAHAN_FINAL  
 **Naskah sumber:** `naskah-voice.md`  
 **Durasi perkiraan:** 75–85 detik  
 **Format:** Vertikal 9:16  
@@ -189,4 +189,4 @@ Gunakan sebagai awalan atau referensi gaya untuk seluruh prompt gambar:
 - [x] Tradisi pertanian dan Dewi Sri ditandai sebagai ilustrasi budaya.
 - [x] Adegan Daeng Soetigna tidak mengarang potret atau detail sejarah spesifik.
 - [x] Pengakuan UNESCO ditampilkan tanpa logo atau dokumen resmi palsu.
-- [ ] Audit keselarasan tahap 3 dilakukan terpisah sebelum generate.
+- [x] Audit keselarasan tahap 3 dilakukan terpisah sebelum generate.

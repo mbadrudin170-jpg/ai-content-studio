@@ -2,7 +2,7 @@
 
 Topik: angklung
 Format: video pendek, satu pembicara, audiens umum, Bahasa Indonesia
-Status: draft (belum final)
+Status: final
 
 ## Tujuan video
 Mengenalkan penonton umum pada angklung sebagai alat musik tradisional dari tanah Sunda yang terbuat dari bambu, cara kerjanya dengan tabung bambu dan satu nada per angklung, perlunya kerja sama untuk membentuk akor dan melodi, hubungannya dengan tradisi pertanian dan kepercayaan masyarakat Sunda, perkembangan modern melalui Daeng Soetigna, serta pengakuan UNESCO pada tahun 2010.
