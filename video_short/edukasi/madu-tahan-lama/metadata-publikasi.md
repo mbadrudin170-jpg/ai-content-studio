@@ -12,7 +12,7 @@ Jangan lupa like, subscribe, dan bagikan video ini!
 madu tahan lama, mitos madu makam mesir, madu makam mesir, fakta madu, sains madu, madu ribuan tahun, madu tidak basi, enzim madu, lebah madu, madu fakta dan mitos, edukasi sains, sejarah mesir, madu arkeologi, mitos madu, madu tahan berapa lama
 
 ## Tag TikTok
-#Madu_Tahan_Lama #Mitos_Madu_Makam_Mesir #Madu_Makam_Mesir #Fakta_Madu #Sains_Madu #Madu_Ribuan_Tahun #Madu_Tidak_Basi #Enzim_Madu #Lebah_Madu #Madu_Fakta_Dan_Mitos #Edukasi_Sains #Sejarah_Mesir #Madu_Arkeologi #Mitos_Madu #Madu_Tahan_Berapa_Lama
+#madutahanlama #mitosmadumakammentir #madumakammentir #faktamadu #sainsmadu #maduribuantahun #madutidakbasi #enzimmadu #lebahmadu #mudufaktadanmitos #edukasisains #sejarahmesir #maduarkeologi #mitosmadu #madutahanberapalama
 ## Kategori
 Pendidikan
 ## Playlist

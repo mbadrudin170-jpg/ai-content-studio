@@ -20,4 +20,4 @@ Memastikan setiap konten memiliki file metadata khusus (misal `metadata-publikas
 4. Tambahkan playlist bila konten masuk seri/topik tertentu.
 5. Subtitle/caption: teks singkat dan menarik, sinkron narasi, maksimal 1-2 baris, font bersih, kontras tinggi, posisi tidak terlalu bawah, ukuran tidak terlalu besar, tanpa mengubah isi naskah.
 6. Jangan menulis ulang naskah pada metadata; gunakan ringkasan dan kata kunci.
-7. Tag TikTok tidak boleh dipisah dengan spasi; gunakan underscore sebagai pemisah (misal #Madu_Tahan_Lama).
+7. Tag TikTok: harus lowercase, tanpa spasi, tanpa underscore, dan kata digabung secara langsung (misal #madutahanlama) agar tag muncul dengan benar.

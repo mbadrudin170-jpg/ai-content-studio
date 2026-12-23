@@ -12,7 +12,7 @@ Jangan lupa like, subscribe, dan bagikan video ini!
 angklung, alat musik bambu, budaya sunda, warisan budaya indonesia, unesco angklung, musik tradisional indonesia, angklung padaeng, dewi sri, alat musik indonesia, edukasi musik
 
 ## Tag TikTok
-#Angklung #Alat_Musik_Bambu #Budaya_Sunda #Warisan_Budaya_Indonesia #Unesco_Angklung #Musik_Tradisional_Indonesia #Angklung_Padaeng #Dewi_Sri #Alat_Musik_Indonesia #Edukasi_Musik
+#angklung #alatmusikbambu #budayasunda #warisanbudayaindonesia #unescoangklung #musiktradisionalindonesia #angklungpadaeng #dewisri #alatmusikindonesia #edukasimusik
 ## Kategori
 Pendidikan
 

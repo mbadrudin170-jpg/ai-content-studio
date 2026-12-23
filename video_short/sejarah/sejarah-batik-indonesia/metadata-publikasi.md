@@ -12,7 +12,7 @@ Jangan lupa like, subscribe, dan bagikan video ini!
 sejarah batik indonesia, batik indonesia, budaya indonesia, unesco batik, kain batik, seni batik, sejarah budaya, edukasi sejarah, batik nusantara, warisan budaya indonesia
 
 ## Tag TikTok
-#Sejarah_Batik_Indonesia #Batik_Indonesia #Budaya_Indonesia #Unesco_Batik #Kain_Batik #Seni_Batik #Sejarah_Budaya #Edukasi_Sejarah #Batik_Nusantara #Warisan_Budaya_Indonesia
+#sejarahbatikindonesia #batikindonesia #budayaindonesia #unescobatik #kainbatik #senibatik #sejarahbudaya #edukasisejarah #batiknusantara #warisanbudayaindonesia
 ## Kategori
 Pendidikan
 
