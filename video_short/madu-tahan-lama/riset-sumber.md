@@ -89,7 +89,8 @@ Format: daftar berurutan (Judul, Penerbit, Tanggal diakses, Tautan, Digunakan un
 | Glukosa oksidase menghasilkan peroksida hidumen | Terverifikasi | Enzim dari perut lebah; sebagian bertanggung jawab atas keasaman dan penekanan pertumbuhan bakteri. |
 | Tidak ada madu layak makan yang ditemukan di makam Mesir | Bertentangkan | Sumber Wikipedia menyatakan tidak ada madu layak makan yang ditemukan; namun CNBC Indonesia (8 Juni 2026) klaim madu di makam Mesir masih bisa dimakan setelah 3.000 tahun. Konflik belum terselesaikan; klaim makam Mesir tidak digunakan sebagai fakta dalam naskah final. |
 | Madu di makam Mesir masih bisa dimakan setelah 3.000 tahun | Bertentangkan | Klaim CNBC Indonesia mengutip penemuan arkeolog di makam Tutankhamun dan situs Lembah Nil; bertentangan dengan sumber Wikipedia yang menyatakan tidak ada madu layak makan yang ditemukan. Perlu verifikasi silang terhadap sumber primer arkeologis sebelum dapat digunakan. |
-| Kasus madu makam Mesir ternyata zat lain atau jejak kimia | Terverifikasi | Artikel menyebut semua kasus sem itu ternyata zat lain atau hanya jejak kimia. |
+| Kasus madu makam Mesir ternyata zat lain atau jejak kimia | Terverifikasi | Wikipedia dan Economic Times menyebut semua kasus yang dikatakan madu di makam Mesir ternyata zat lain atau hanya jejak kimia. |
+| Cairan di makam Yuya dan Thuya adalah minyak jarak (castor oil), bukan madu | Terverifikasi | Economic Times merujuk pada Alfred Lucas yang mengidentifikasi cairan di makam Yuya dan Thuya sebagai minyak ricin (castor oil) yang sangat asam, bukan madu. |
 | Madu higroskopis, wadah harus tertutup | Terverifikasi | Madu menyerap kelembaban dari udara; air di atas 25% dapat memicu fermentasi. |
 | Jangan beri madu pada bayi di bawah satu tahun | Terverifikasi | Risiko botulisme anak (infant botulisme) dari spora Clostridium botulinum; aman setelah usia satu tahun. |
 | Tidak ada angka tahun spesifik untuk batas waktu madu layak makan; masa simpan tidak terbatas bila disimpan baik | Terverifikasi | Sumber menyatakan masa simpan tidak terbatas (indefinite) asalkan konsentrasi air tidak naik di atas 18%; tidak ada angka tahun pasti yang disebutkan sebagai batas konsumsi. |
@@ -125,8 +126,19 @@ Format: daftar berurutan (Judul, Penerbit, Tanggal diakses, Tautan, Digunakan un
    - Penjelasan ilmiah daya tahan madu: kadar air rendah, pH asam, hidrogen peroksida, efek osmotik.
    - Kondisi makam: kering, tertutup rapat, gelap, suhu stabil.
 
+7. **Judul:** Scientists found 3,000-year-old honey in Egyptian tombs, and it was still edible
+   **Penerbit:** The Economic Times (artikel, Muskan Singh, Global Desk, diperbarui 20 Juni 2026)
+   **Tanggal diakses:** 23 Desember 2026
+   **Tautan:** https://economictimes.indiatimes.com/news/international/us/scientists-found-3000-year-old-honey-in-egyptian-tombs-and-it-was-still-edible/articleshow/131862570.cms?from=mdr
+   **Digunakan untuk:**
+   - Klaim cairan di makam Yuya dan Thuya: dikatakan madu atau sirup, tetapi Alfred Lucas kemudian mengidentifikasinya sebagai minyak ricin (castor oil) yang sangat asam, bukan madu.
+   - Klaim madu di makam Tutankhamun: pengujian kimia pada sisa kering tidak membuktikan bahwa materi masih merupakan madu layak makan; hanya jejak karamel lemah yang ditemukan.
+   - Klaim umum madu 3.000 tahun masih bisa dimakan: tidak selalu terkonfirmasi; beberapa klaim terkenal masih tidak pasti.
+   - Penjelasan ilmiah daya tahan madu: gula lebih dari 70%, air kurang dari 20%, pH sekitar 3,9, glukosa oksidase menghasilkan asam gluconat dan peroksida hidrogen.
+   - Risiko botulisme pada bayi di bawah usia satu tahun dari spora Clostridium botulinum.
+
 ## Tanggal pemeriksaan
-Semua sumber dibuka dan diperiksa pada 22 Desember 2026.
+Semua sumber dibuka dan diperiksa pada 22 Desember 2026, kecuali sumber Economic Times diperiksa pada 23 Desember 2026.
 
 ## Batasan
 - Artikel Wikipedia adalah sumber sekunder yang meringkas referensi ilmiah; untuk klaim yang akan digunakan dalam naskah final, klaim inti telah dicerminkan dari isi artikel yang dibuka.
