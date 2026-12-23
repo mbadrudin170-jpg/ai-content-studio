@@ -1,0 +1,1 @@
+docs/.agents/rules/nama_sesi.md
