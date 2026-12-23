@@ -42,6 +42,18 @@ Gunakan skill ini ketika:
 
 Prosedur ini berlaku ketika pengguna memberi kata, istilah, kalimat, fakta, angka, peristiwa, kutipan, atau koreksi yang ingin ditambahkan atau diperiksa ke naskah. Jangan langsung menulis ulang naskah. Ikuti urutan berikut; bila pengguna hanya meminta memeriksa, tidak ada file yang diubah sebelum persetujuan.
 
+Peta 9 langkah:
+
+1. Pahami informasi yang diminta dan bagian naskah yang berpotensial dihubungkan.
+2. Periksa seluruh tautan relevan dalam `riset-sumber.md` pada topik tersebut.
+3. Buka sumber aslinya dan cari bukti yang benar-benar mendukung informasi.
+4. Jika belum ditemukan, cari sumber baru yang kredibel dan verifikasi isinya.
+5. Jika bukti tidak cukup atau sumber bertentangan, jangan masukkan klaim sebagai fakta.
+6. Jika terverifikasi, usulkan kalimat yang cocok dengan alur naskah.
+7. Setelah persetujuan, perbarui naskah dan file riset secara bersamaan.
+8. Catat sumber, bukti, tanggal pemeriksaan, konteks, dan batasan klaim di file riset.
+9. Jangan membuat file riset baru bila sudah tersedia.
+
 ### A. Pahami informasi yang diminta
 
 1. Identifikasi tepat informasi yang diminta dan bagian naskah yang berpotensial dihubungkan.
@@ -77,11 +89,15 @@ Untuk memilih bagian, menulis kalimat, dan memperoleh persetujuan sebelum edit, 
 3. Catat sekurang-kurangnya: judul sumber; penulis atau penerbit; tanggal publikasi jika tersedia; tanggal pemeriksaan; URL asli; informasi atau klaim yang didukung; bagian bukti dan konteksnya; batasan atau pertentangan jika ada.
 4. Pertahankan format dan struktur file riset yang sudah dipakai; hindari sumber duplikat; jangan menghapus catatan lama tanpa alasan dan pemeriksaan.
 
+Setelah persetujuan, perbarui `naskah-voice.md` dan `riset-sumber.md` secara bersamaan dalam satu perubahan; jangan hanya mengubah salah satu. Jika perubahan naskah mengubah urutan pembahasan, menambah/menghapus bagian, atau mengubah alur, perbarui `kerangka.md` agar sesuai naskah terbaru. Jika hanya perbaikan ejaan/tanda baca tanpa perubahan struktur/alur, `kerangka.md` tidak perlu diubah. Jangan sampai `kerangka.md` berisi bagian yang tidak ada di naskah atau melewatkan bagian penting.
+
 ### Pemeriksaan konsistensi
 
 - Setiap informasi baru dalam naskah memiliki sumber yang dapat ditelusuri dan sumber itu benar-benar mendukung kalimatnya.
 - Tidak ada klaim yang melampaui bukti; status klaim sesuai tingkat bukti.
 - File riset mencatat semua sumber yang digunakan, termasuk sumber lama dan baru.
+- Naskah dan riset diperbarui bersamaan; tidak ada satu sisi yang sudah berubah dan sisi lain belum.
+- `kerangka.md` cocok dengan naskah terbaru bila ada perubahan struktur/alur; tidak ada bagian usang atau bagian penting yang hilang.
 - Perubahan tidak menimbulkan pertentangan dengan bagian naskah lain; gaya dan alur tetap alami.
 
 Jangan mengubah `naskah-voice.md` atau `riset-sumber.md` sebelum persetujuan. Lihat **Persetujuan sebelum mengedit** di `naskah-voice`.

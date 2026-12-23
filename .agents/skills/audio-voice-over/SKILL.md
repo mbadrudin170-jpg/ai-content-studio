@@ -1,6 +1,6 @@
 ---
 name: audio-voice-over
-description: Wajib dibaca saat menyusun, memeriksa, atau merevisi file siap-generate di `arahan-voice/` untuk voice-over video panjang/pendek; file berisi narasi final dan tag TTS resmi inline saja, narasi harus identik dengan `naskah-voice.md`, dan dokumentasi tag tetap di `tag/`.
+description: Wajib dibaca saat menyusun, memeriksa, atau merevisi file siap-generate di `arahan-voice/` untuk voice-over video panjang/pendek; file berisi narasi final dan tag TTS resmi inline saja, narasi harus identik dengan `naskah-voice.md`, semua penyedia memakai arahan universal yang sama dengan adaptasi sintaks masing-masing, dan dokumentasi tag tetap di `tag/`.
 ---
 
 # Skill Audio Voice-Over
@@ -24,6 +24,8 @@ Wajib dibaca dan diterapkan ketika:
 - memeriksa atau merevisi tag TTS ekspresi, vokalisasi, delivery, pacing, karakter, atau efek suara;
 - memastikan file siap-generate hanya berisi narasi dan tag resmi inline;
 - memastikan tidak ada heading, metadata, instruksi pemilihan suara, atau catatan teknis di file tersebut;
+- membuat atau membandingkan lebih dari satu file `arahan-voice/` untuk penyedia berbeda dan memastikan semuanya memakai arahan universal yang sama;
+- menentukan tag atau mekanisme untuk provider tertentu setelah membaca dokumentasi resminya;
 - memeriksa sinkronisasi audio dengan visual/aksi.
 
 ## Sumber dan batas file
@@ -32,7 +34,8 @@ Wajib dibaca dan diterapkan ketika:
 - `arahan-voice/arahan-audio-<provider>.md`: file TTS final siap tempel. Berisi seluruh narasi yang sama dengan `naskah-voice.md` ditambah tag TTS resmi inline bila diperlukan. Tidak boleh mengubah, meringkas, menambah, atau menghilangkan kata-kata narasi. Tidak boleh ada heading, judul, nama provider/model, instruksi pemilihan suara, penjelasan teknis, metadata, timestamp, nomor segmen, label pembicara, tabel/daftar tag, contoh penggunaan, JSON/konfigurasi generator, arahan visual, musik, atau editing. File ini harus langsung bisa ditempel ke generator.
 - `tag/`: dokumentasi referensi tag resmi masing-masing provider. Dokumentasi tag tidak boleh disalin ke file siap-generate. Jangan mencampur tag antarprovider.
 - `arahan-video.md`: sumber arahan visual, bukan input TTS.
-- `tag/tag_elevenLabs.md` dan `tag/tag_google.md`: baca seluruh isi keduanya pada sesi kerja saat ini sebelum menyusun, memeriksa, atau mengubah file di `arahan-voice/`. Jangan mengandalkan ingatan, ringkasan, atau daftar tag dari percakapan sebelumnya.
+- `tag/tag_elevenLabs.md` dan `tag/tag_google.md`: baca seluruh isi keduanya pada sesi kerja saat ini sebelum menyusun, memeriksa, atau mengubah file di `arahan-voice/`. Bila ada penyedia lain, baca juga dokumentasi tag resminya. Jangan mengandalkan ingatan, ringkasan, atau daftar tag dari percakapan sebelumnya.
+- Bila satu topik memiliki beberapa file provider, semuanya harus diturunkan dari naskah dan satu arahan universal yang sama; perbedaan hanya sintaks, format tag, dan mekanisme pengaturan.
 - Simpan audio hasil generate dan seluruh media di luar repository.
 
 Catatan: jangan memakai referensi `tag_voice.md` di root; file itu sudah tidak ada dan bukan sumber resmi.
@@ -40,6 +43,7 @@ Catatan: jangan memakai referensi `tag_voice.md` di root; file itu sudah tidak a
 ## Format file siap-generate
 
 - Simpan satu file per provider/situs di `<topik>/arahan-voice/` dengan nama `arahan-audio-<provider>.md`, mis. `arahan-audio-google-ai-studio.md` atau `arahan-audio-elevenlabs.md`.
+- Bila topik memiliki beberapa provider, semua file memakai naskah dan arahan universal yang sama; perbedaan hanya sintaks, format tag, dan mekanisme pengaturan.
 - Isi file adalah teks biasa: paragraf narasi, opsional tag inline. Jangan gunakan heading, blok kode, JSON, tabel, daftar tag, atau contoh.
 - Jangan memasukkan judul, nama provider/model, instruksi pemilihan suara, gaya/voice, parameter, timestamp, nomor segmen, label pembicara, atau catatan produksi.
 - Tag hanya ditempel tepat sebelum kata/frasa yang dipengaruhi. Tag tidak wajib ada pada setiap kalimat; gunakan hanya bila ekspresi, vokalisasi, delivery, pacing, karakter, atau efek suara memang diperlukan.
@@ -59,6 +63,7 @@ Catatan: jangan memakai referensi `tag_voice.md` di root; file itu sudah tidak a
 - Jangan menaruh tag sebagai metadata terpisah di atas dialog atau di heading.
 - Tag tidak wajib ada pada setiap kalimat. Gunakan hanya ketika ekspresi, vokalisasi, delivery, pacing, karakter, atau efek suara memang diperlukan.
 - Jika ekspresi berubah di tengah dialog, letakkan tag baru tepat sebelum bagian yang berubah.
+- Jika provider menjamin emosi berkelanjutan (mis. ElevenLabs), satu tag boleh menutup rentang sampai perubahan berikutnya; jika tidak dijamin, ulangi tag di posisi yang sama. Posisi perubahan tetap sesuai arahan universal; pengulangan bukan emosi baru.
 - Jika beberapa tag diperlukan pada bagian yang sama, tulis berurutan sebelum bagian ucapan tersebut dan pastikan tidak saling bertentangan; ikuti format yang didukung provider.
 - Tag berlaku untuk bagian yang dituju. Ulangi tag ketika bagian berikutnya perlu mempertahankan efek yang sama tetapi generator tidak menjamin efek sebelumnya berlanjut.
 - Jangan menambahkan tag hanya untuk membuat dialog terdengar dramatis. Ekspresi harus sesuai konteks, karakter, dan maksud kalimat.
@@ -68,12 +73,34 @@ Catatan: jangan memakai referensi `tag_voice.md` di root; file itu sudah tidak a
 
 ## Model dan format tag per provider
 
+### Arahan universal (sumber maksud)
+
+Satu naskah boleh memiliki beberapa file provider. Semua file harus disampaikan dari satu arahan universal: urutan ekspresi, lokasi perubahan, emosi/intensitas, penekanan, tempo/karakter, jeda, vokalisasi, dan keberlanjutan. Yang boleh berbeda hanya sintaks, format tag, dan mekanisme pengaturan yang diwajibkan provider. Jangan membuat interpretasi emosi, posisi perubahan, atau intensitas yang berbeda hanya karena provider berbeda.
+
+Model arahan universal untuk setiap bagian naskah:
+
+| Elemen | Isi yang harus sama di semua provider |
+|---|---|
+| Urutan | Urutan seluruh ekspresi dari awal ke akhir |
+| Lokasi perubahan | Kata/frasa/kalimat tepat tempat emosi, penekanan, jeda, atau vokalisasi berubah |
+| Emosi/intensitas | Emosi dan kekuatannya, bukan label sintaks |
+| Penekanan | Kata/kalimat yang ditekankan |
+| Tempo/karakter | Laju dan gaya penyampaian |
+| Jeda | Posisi dan panjang relatif jeda, termasuk jeda dari tanda baca |
+| Vokalisasi | Apakah ada, jenisnya, dan posisinya |
+| Keberlanjutan | Efek yang berlanjut sampai perubahan berikutnya dan kapan harus diulang |
+
+Contoh: naskah "Ah... ternyata begitu. Saya tidak menyangka!" berarti "Ah..." diucapkan terkejut atau sesuai konteks; setelah itu nada berubah menjadi kesal; "ternyata begitu. Saya tidak menyangka!" disampaikan kesal; urutan terkejut → kesal; perubahan tepat setelah "Ah..."; tanpa emosi tambahan.
+
+Arahan universal adalah artefak perencanaan/audit, bukan isi `naskah-voice.md`. Naskah tetap hanya kata-kata yang diucapkan; universal dan tag tidak boleh masuk ke file itu.
+
 ### ElevenLabs
 
 - Rujuk `tag/tag_elevenLabs.md`.
 - Format tag inline `[...]`; bukan format Gemini `<...>` atau style.
 - Tag yang tersedia mencakup emosi, delivery/volume, pacing, reaksi manusia, aksen/karakter, efek suara, dan tag lama. Dokumentasi juga mengizinkan tag bahasa alami, tetapi tetap gunakan yang relevan dan didukung.
 - Jangan memakai `<short pause>`, `<long pause>`, atau tag bertanda kurung sudut di file ElevenLabs; format tersebut bukan untuk ElevenLabs.
+- Perubahan emosi = tag baru tepat sebelum bagian yang berubah; ikuti aturan carry-forward. Jika dokumentasi menjamin keberlanjutan, satu tag boleh menutup rentang sampai perubahan berikutnya; jika tidak, ulangi tag di posisi yang sama. Pengulangan bukan emosi baru.
 
 ### Google AI Studio / Gemini
 
@@ -81,12 +108,23 @@ Catatan: jangan memakai referensi `tag_voice.md` di root; file itu sudah tidak a
 - Format tag inline `<...>` untuk event point-in-time; `speechMetadata.style` adalah pengaturan level-turn di API, bukan bagian dari teks narasi. File siap-generate hanya berisi narasi + tag inline; style/pemilihan voice/parameter API tidak dimasukkan ke file ini.
 - `<short pause>` dan `<long pause>` adalah tag jeda resmi untuk Gemini; jangan menganggapnya otomatis tersedia untuk provider lain.
 - Jangan memakai tag `[...]` ElevenLabs di file Gemini.
+- Inline `<...>` hanya untuk event point-in-time yang tercantum, bukan emosi umum. Emosi/prosodi/tempo level-turn lewat `speechMetadata.style`; perubahan emosi tengah dialog memakai pemisahan turn dengan style masing-masing. Jangan mengarang tag inline seperti `<angry>`. Jika alat target hanya menerima satu blok teks, laporkan keterbatasan dan gunakan mekanisme turn/multi-turn yang didukung; jangan menambahkan vokalisasi/efek pengganti yang mengubah maksud.
 
 ### Umum
 
 - Pastikan tag sesuai provider yang dipakai. Jangan mencampur tag ElevenLabs dan Gemini dalam satu file/voice.
 - Jika provider/situs tidak jelas, tanyakan ke pengguna sebelum generate; jangan menebak.
 - Dokumentasi teknis, panduan penggunaan tag, dan contoh tetap di `tag/` atau skill ini, bukan di file siap-generate.
+- Satu topik boleh memiliki banyak file provider. Bandingkan semuanya lintas file: kata/urutan, lokasi perubahan emosi, urutan ekspresi, penekanan, tempo/karakter, jeda, vokalisasi, dan keberlanjutan. Hanya sintaks/format/mekanisme boleh berbeda; perbaiki perbedaan makna/posisi. Jika elemen tidak didukung, laporkan keterbatasan; jangan mengganti emosi atau menambah efek pengganti diam-diam.
+
+### Sinkronisasi dengan naskah master
+
+- `naskah-voice.md` satu-satunya sumber kata-kata yang diucapkan.
+- File provider tidak boleh mengubah, menambah, mengurangi, atau mengurutkan ulang kata-kata naskah.
+- Tag/instruksi TTS boleh ditambahkan sebelum bagian ucapan yang dipengaruhi; tag tidak boleh masuk ke `naskah-voice.md`.
+- Pertahankan urutan ucapan, lokasi perubahan emosi, jeda, dan penekanan.
+- Jika naskah berubah, turunkan ulang semua file provider dari naskah baru dan arahan universal yang sama; jangan memperbarui satu file saja.
+- Periksa juga `kerangka.md` bila naskah berubah struktur/alur; perbarui kerangka agar sesuai naskah terbaru.
 
 ## Menentukan tag secara tepat
 
@@ -101,14 +139,16 @@ Jangan menambahkan vokalisasi atau efek suara yang tidak sesuai adegan. Jangan m
 
 ## Prosedur penyusunan dan audit
 
-1. Tentukan provider target dan pilih file yang ada di `arahan-voice/` dengan nama `arahan-audio-<provider>.md`; jangan membuat file provider baru hanya untuk variasi. Baca seluruh file daftar tag resmi provider (`tag_elevenLabs.md` atau `tag_google.md`).
+1. Tentukan provider target dan model TTS; baca seluruh dokumentasi tag resmi provider (`tag_elevenLabs.md`, `tag_google.md`, atau dokumentasi penyedia lain). Pilih file yang ada di `arahan-voice/` dengan nama `arahan-audio-<provider>.md`; jangan membuat file provider baru hanya untuk variasi.
 2. Baca `naskah-voice.md` final secara lengkap.
-3. Petakan setiap paragraf naskah ke file provider. Pastikan urutan, jumlah paragraf, dan kata-kata sama.
-4. Tambahkan hanya tag resmi inline yang benar-benar diperlukan untuk bagian yang dipengaruhi.
-5. Hapus semua konten non-narasi/non-tag: heading, judul, metadata, nama provider/model, instruksi pemilihan suara, penjelasan teknis, timestamp, nomor segmen, label pembicara, tabel/daftar tag, contoh, JSON/konfigurasi, arahan visual, musik, dan editing.
-6. Periksa ulang bahwa file hanya berisi narasi dan tag; salin seluruh isinya dan pastikan dapat ditempel ke generator tanpa membersihkan apa pun.
-7. Verifikasi setiap tag terhadap dokumentasi provider. Jika tag tidak didukung, hapus atau gunakan narasi polos; jangan menggantinya dengan tag karangan.
-8. Setelah generate, periksa pengucapan, jeda, potongan, tumpang tindih, dan sinkronisasi dengan visual. Catatan teknis hasil pemeriksaan tetap di luar file siap-generate.
+3. Susun atau verifikasi satu arahan universal: urutan ekspresi, lokasi perubahan, emosi/intensitas, penekanan, tempo/karakter, jeda, vokalisasi, dan keberlanjutan.
+4. Petakan setiap paragraf naskah ke file provider. Pastikan urutan, jumlah paragraf, dan kata-kata sama.
+5. Terapkan arahan universal ke setiap elemen dengan tag/mekanisme yang benar-benar didukung; tempatkan pada bagian ucapan yang tepat; sesuaikan sintaks per provider.
+6. Hapus semua konten non-narasi/non-tag: heading, judul, metadata, nama provider/model, instruksi pemilihan suara, penjelasan teknis, timestamp, nomor segmen, label pembicara, tabel/daftar tag, contoh, JSON/konfigurasi, arahan visual, musik, dan editing.
+7. Periksa ulang bahwa file hanya berisi narasi dan tag; salin seluruh isinya dan pastikan dapat ditempel ke generator tanpa membersihkan apa pun.
+8. Verifikasi setiap tag terhadap dokumentasi provider. Jika tag tidak didukung, hapus atau gunakan narasi polos; jangan menggantinya dengan tag karangan. Jika suatu elemen tidak didukung, laporkan keterbatasannya.
+9. Jika ada lebih dari satu file provider, bandingkan semuanya lintas file: kata/urutan, lokasi perubahan emosi, urutan ekspresi, penekanan, tempo/karakter, jeda, vokalisasi, dan keberlanjutan. Hanya sintaks/format/mekanisme boleh berbeda; perbaiki perbedaan makna/posisi. Periksa sinkronisasi dengan naskah dan, bila struktur berubah, perbarui `kerangka.md`.
+10. Setelah generate, periksa pengucapan, jeda, potongan, tumpang tindih, dan sinkronisasi dengan visual. Catatan teknis hasil pemeriksaan tetap di luar file siap-generate.
 
 ## Pemeriksaan mutu
 
@@ -116,6 +156,10 @@ Jangan menambahkan vokalisasi atau efek suara yang tidak sesuai adegan. Jangan m
 - Tidak ada heading, judul, metadata, nama provider/model, instruksi pemilihan suara, penjelasan teknis, timestamp, nomor segmen, label pembicara, tabel/daftar tag, contoh, JSON/konfigurasi, arahan visual, musik, atau editing.
 - Semua tag berasal dari dokumentasi resmi provider yang sesuai dan ditempel inline pada bagian yang dipengaruhi.
 - Format tag benar untuk provider (`[...]` untuk ElevenLabs, `<...>` untuk Gemini); tidak ada campuran format atau tag antarprovider.
+- Semua file provider pada satu topik memakai naskah dan arahan universal yang sama; perbedaan hanya sintaks/format/mekanisme.
+- Lokasi perubahan emosi, urutan ekspresi, penekanan, jeda, dan vokalisasi sama di semua file; tidak ada arahan hilang atau tambahan.
+- Setiap elemen yang tidak didukung satu provider dilaporkan sebagai keterbatasan; tidak diganti dengan emosi atau efek lain.
+- Pemeriksaan teks hanya boleh diklaim konsistensi maksud dan penempatan arahan; jangan menyatakan audio identik tanpa generate dan dengarkan.
 - File langsung siap ditempel ke generator; tidak ada bagian yang perlu dibersihkan atau dihapus.
 - Dokumentasi teknis dan panduan penggunaan tag tetap di `tag/` atau skill ini.
 - Audio tidak terpotong, tidak tumpang tindih, dan sinkron dengan aksi/ekspresi visual.
@@ -144,5 +188,11 @@ Jangan menambahkan vokalisasi atau efek suara yang tidak sesuai adegan. Jangan m
 - Memasukkan efek suara yang sebenarnya lebih tepat dibuat di editing ke dalam file siap-generate.
 - Mengandalkan `tag_voice.md` yang sudah tidak ada.
 - Membiarkan tag mengubah kata-kata naskah atau membuat audio tumpang tindih/potongan.
+- Membuat interpretasi emosi, posisi perubahan, penekanan, jeda, atau vokalisasi yang berbeda antarprovider hanya karena format tag berbeda.
+- Mengarang tag/mekanisme yang tidak didokumentasikan, memakai tag emosi inline seperti `<angry>` di Gemini, atau menukar style level-turn dengan tag inline.
+- Menyusun file provider secara independen tanpa membandingkan dengan arahan universal; atau memperbarui satu provider sementara lainnya di versi naskah/arahan lama.
+- Menganggap elemen tidak didukung otomatis bisa ditiru dengan vokalisasi/efek tambahan; atau mengganti emosi dengan emosi lain.
+- Mengklaim audio identik antarprovider tanpa generate dan dengarkan; pemeriksaan teks hanya membuktikan konsistensi maksud dan penempatan arahan.
+- Mengabaikan pembaruan `kerangka.md` bila naskah berubah struktur/alur.
 - Menyimpan file TTS final di root topik atau menggabungkan dua provider dalam satu file.
 - Menganggap keberadaan file arahan berarti audio sudah siap; generate tetap memerlukan gate dan verifikasi output.

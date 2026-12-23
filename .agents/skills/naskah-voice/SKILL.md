@@ -26,7 +26,7 @@ Wajib dibaca dan diterapkan ketika:
 
 ## Menambahkan informasi dari pengguna
 
-Prosedur ini berlaku ketika pengguna memberi kata, istilah, kalimat, fakta, angka, peristiwa, kutipan, atau koreksi yang ingin ditambahkan atau diperiksa ke naskah. Jangan langsung menulis ulang naskah. Untuk pemeriksaan sumber dan pembaruan file riset, ikuti `verifikasi-fakta-dan-sumber`; bagian ini fokus pada penetapan bagian, penyisipan, persetujuan, dan pemeriksaan naskah/voice.
+Prosedur ini berlaku ketika pengguna memberi kata, istilah, kalimat, fakta, angka, peristiwa, kutipan, atau koreksi yang ingin ditambahkan atau diperiksa ke naskah. Jangan langsung menulis ulang naskah. Ikuti peta 9 langkah dan prosedur A–E di `verifikasi-fakta-dan-sumber`; bagian ini fokus pada penetapan bagian, penyisipan, persetujuan, dan pemeriksaan naskah/voice.
 
 ### A. Pahami dan tentukan lokasi
 
@@ -54,7 +54,7 @@ Jika pengguna hanya meminta informasi ditambahkan atau diperiksa, jangan langsun
 6. Bagian naskah yang akan diubah.
 7. Perubahan yang diperlukan pada file riset.
 
-Tunggu persetujuan sebelum mengedit. Setelah disetujui, ubah hanya naskah dan file riset terkait. Jangan mengubah arahan video, arahan voice, atau file produksi lain kecuali memang terdampak dan telah disepakati. Jangan commit atau push kecuali diminta secara eksplisit. Jika naskah berubah setelah arahan video dibuat, batalkan status audit lulus dan perbarui bagian visual yang terdampak serta audit ulang sebelum generate.
+Tunggu persetujuan sebelum mengedit. Setelah disetujui, perbarui `naskah-voice.md` dan `riset-sumber.md` secara bersamaan dalam satu perubahan; jangan hanya mengubah salah satu. Jika struktur atau alur naskah berubah, perbarui `kerangka.md`; bila hanya perbaikan ejaan/tanda baca tanpa perubahan struktur/alur, `kerangka.md` tidak perlu diubah. Jangan mengubah arahan video, arahan voice, atau file produksi lain kecuali memang terdampak dan telah disepakati. Jangan commit atau push kecuali diminta secara eksplisit. Jika naskah berubah setelah arahan video dibuat, batalkan status audit lulus dan perbarui bagian visual yang terdampak serta audit ulang sebelum generate.
 
 ### Pemeriksaan konsistensi
 
@@ -68,6 +68,8 @@ Tunggu persetujuan sebelum mengedit. Setelah disetujui, ubah hanya naskah dan fi
 
 - Untuk klaim faktual, wajib gunakan `verifikasi-fakta-dan-sumber` sebelum finalisasi. Detail status sumber, pemeriksaan angka, dan catatan riset ada di skill itu.
 - Penambahan informasi dari pengguna dan gerbang persetujuan diatur di **Menambahkan informasi dari pengguna**; jangan mengubah naskah hanya karena ada kalimat mentah dari pengguna.
+- Jika naskah berubah struktur atau alur, periksa dan perbarui `kerangka.md`; jangan biarkan kerangka berisi bagian usang atau melewatkan bagian penting. Hanya perbaikan ejaan/tanda baca tanpa perubahan struktur/alur tidak memerlukan perubahan kerangka.
+- Satu topik dapat memiliki beberapa file `arahan-voice/` per provider. Semua harus memakai naskah dan arahan universal yang sama; jangan menyusunnya independen. Ikuti `audio-voice-over`.
 - Ikuti alur empat tahap di `AGENTS.md`: finalkan naskah sebelum membuat arahan video. Jika naskah direvisi setelah arahan tersedia, batalkan status audit lulus, perbarui bagian visual yang terdampak, dan lakukan audit ulang sebelum generate.
 - Peracikan final termasuk dalam skill ini; jangan memakai skill terpisah untuk hal yang sama.
 - Ikuti `AGENTS.md` dan struktur topik repository. Default Bahasa Indonesia, satu pembicara, audiens umum, gaya tutur alami, kecuali pengguna menentukan lain. Jika ada banyak karakter, identitas pembicara harus jelas di arahan visual atau dokumen produksi, bukan di file naskah voice.
@@ -448,7 +450,7 @@ Jangan menambahkan penjelasan panjang untuk perubahan sederhana.
 ## Alur kerja
 
 1. Pahami brief, audiens, tujuan, satu pesan utama (untuk pendek), dan batas cakupan.
-2. Riset serta verifikasi klaim faktual melalui `verifikasi-fakta-dan-sumber`. Bila pengguna memberi informasi untuk ditambahkan, ikuti **Menambahkan informasi dari pengguna**; jangan menulis ulang naskah sebelum bukti dan persetujuan.
+2. Riset serta verifikasi klaim faktual melalui `verifikasi-fakta-dan-sumber`. Bila pengguna memberi informasi untuk ditambahkan, ikuti **Menambahkan informasi dari pengguna**; jangan menulis ulang naskah sebelum bukti dan persetujuan. Setelah persetujuan, perbarui naskah dan riset secara bersamaan; perbarui `kerangka.md` bila struktur atau alur berubah.
 3. Tentukan apakah ini naskah panjang atau pendek; susun kerangka dan urutan pembahasan.
 4. Susun naskah dari pembuka hingga kesimpulan (panjang) atau hook hingga inti/kesimpulan (pendek).
 5. Periksa transisi dan hubungan antarbagian/antarkalimat.
