@@ -1,1 +1,1 @@
-docs/react_expo/eslint.config.js
+/home/thefarmercompanyba/video_short/docs/react_expo/eslint.config.js

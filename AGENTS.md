@@ -1,1 +1,1 @@
-docs/AGENTS.md
+/home/thefarmercompanyba/video_short/docs/AGENTS.md

@@ -1,1 +1,1 @@
-docs/.kilo2/commands/code/bersihkan_riwayat_workflow.md
+/home/thefarmercompanyba/video_short/docs/.kilo2/commands/code/bersihkan_riwayat_workflow.md

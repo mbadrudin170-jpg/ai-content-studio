@@ -1,1 +1,1 @@
-docs/MEMORI.md
+/home/thefarmercompanyba/video_short/docs/MEMORI.md

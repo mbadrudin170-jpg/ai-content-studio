@@ -1,1 +1,1 @@
-docs/.kilo2/commands/code/jelaskan-kode.md
+/home/thefarmercompanyba/video_short/docs/.kilo2/commands/code/jelaskan-kode.md

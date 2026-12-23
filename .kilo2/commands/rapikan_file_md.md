@@ -1,0 +1,1 @@
+/home/thefarmercompanyba/video_short/docs/.kilo2/commands/global/rapikan_file_md.md
