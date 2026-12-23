@@ -7,6 +7,7 @@
 # Arsip yang dihasilkan:
 #   1. claude-skills-<timestamp>.zip  -> struktur direktori utuh (.agents/skills/<id>/SKILL.md)
 #   2. chatgpt-skills-<timestamp>.zip -> struktur datar (SKILL.md per skill tanpa folder induk)
+#      plus plugin.json di root arsip.
 #
 # Semua arsip disimpan di direktori workspace (root repository), atau
 # di direktori tujuan yang diberikan jika diperlukan.
@@ -66,6 +67,13 @@ echo "  ${CLAUDE_ZIP}"
 # ---------------------------------------------------------------------------
 CHATGPT_STAGING="${STAGING}/chatgpt"
 mkdir -p "${CHATGPT_STAGING}"
+
+PLUGIN_FILE="${REPO_ROOT}/plugin.json"
+if [[ ! -f "${PLUGIN_FILE}" ]]; then
+  echo "Error: plugin.json tidak ditemukan: ${PLUGIN_FILE}" >&2
+  exit 1
+fi
+cp "${PLUGIN_FILE}" "${CHATGPT_STAGING}/plugin.json"
 
 for id in "${SKILL_IDS[@]}"; do
   if [[ -f "${SKILLS_DIR}/${id}/SKILL.md" ]]; then
