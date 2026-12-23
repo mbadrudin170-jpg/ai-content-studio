@@ -1,0 +1,1 @@
+/home/thefarmercompanyba/video_short/docs/.agents/rules/skill_index/global.md
