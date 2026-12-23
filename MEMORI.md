@@ -12,7 +12,7 @@
 
 ### Pembagian Dokumen Produksi
 
-Untuk setiap topik, `arahan-video.md` menjadi sumber utama isi dan urutan adegan, storyboard, komposisi, kamera, transisi, serta prompt visual. Dokumen arahan animasi bersifat pelengkap: cukup menjelaskan prinsip dan perilaku gerak objek, tanpa menyalin storyboard, prompt, atau detail visual yang sudah tersedia. Jika terjadi perbedaan, ikuti arahan video. Pola ini diterapkan pada materi Angklung di `video_short/angklung/arahan-video.md` dan `video_short/angklung/arahan-animasi.md`.
+Untuk setiap topik, `arahan-video.md` menjadi sumber utama isi dan urutan adegan, storyboard, komposisi, kamera, transisi, serta prompt visual. `arahan-animasi.md` menjadi dokumen pelengkap yang menjelaskan prinsip/perilaku gerak objek sekaligus seluruh audio pendukung per adegan: musik latar, ambience, efek suara (SFX), sinkronisasi dengan aksi/narasi, dan mixing. Dokumen ini tidak menyalin storyboard, prompt, atau detail visual yang sudah tersedia di `arahan-video.md`; jika ada perbedaan visual, ikuti arahan video. `arahan-voice/` hanya berisi file TTS final dengan narasi dan tag provider, bukan musik atau SFX. Pola pembagian ini berlaku untuk video panjang maupun pendek.
 
 ### Contoh Kode Animasi
 
