@@ -62,14 +62,20 @@ Tentukan sesuai kebutuhan:
 
 Satu klip sebaiknya memiliki satu aksi utama yang mudah dibaca. Rangkaian klip harus terhubung secara spasial, temporal, dan naratif.
 
+## SFX yang terikat langsung pada ucapan narator
+
+Jika sound effect harus muncul tepat ketika narator mengucapkan kata atau frasa tertentu, arahan pemicunya wajib dicantumkan di `arahan-video.md` pada adegan terkait. Salin kutipan voice persis, lalu tandai kata/frasa pemicu, posisi suara (misalnya tepat setelah kata “terjatuh”), karakter suara, durasi/jeda, dan hubungan dengan aksi. Ketepatan terhadap ucapan adalah bagian dari sinkronisasi storyboard, bukan keputusan bebas saat editing.
+
+`arahan-animasi.md` boleh menjelaskan realisasi teknis SFX tersebut—misalnya sumber/jenis aset suara, durasi final, fade, level, dan mixing—dengan merujuk pemicu di `arahan-video.md`; jangan menetapkan ulang atau menggeser titik pemicunya. Tulisan efek suara di layar (misalnya “GUPLAKK!”), gerakan tambahan, getaran kamera, atau efek visual pendukung bersifat opsional. Sound effect wajib tidak otomatis mewajibkan teks atau animasi tambahan.
+
 ## Arahan animasi dan audio per adegan
 
-Setelah arahan visual utama selesai, susun atau perbarui `arahan-animasi.md` sebagai dokumen pelengkap. Jangan menyalin storyboard, prompt, komposisi, kamera, atau detail visual yang sudah ada di `arahan-video.md`. Dokumen ini memuat prinsip gerak objek dan rancangan audio yang melekat pada adegan:
+Setelah arahan visual utama selesai, susun atau perbarui `arahan-animasi.md` sebagai dokumen pelengkap. Dokumen ini tidak mengulang storyboard, prompt, komposisi, kamera, atau detail visual yang sudah ada di `arahan-video.md`. Isinya menjelaskan perilaku gerak objek dan rancangan audio pendukung yang tidak mengubah pemicu SFX terikat narasi:
 
 - **Musik latar:** genre/karakter, suasana, tempo, intensitas, titik mulai/berhenti, dan transisi. Gunakan secukupnya agar hook dan pesan utama tetap menonjol.
 - **Ambience:** suara lingkungan yang relevan, seperti angin, hujan, air, kendaraan, atau keramaian; tentukan intensitas dan durasinya.
-- **Efek suara (SFX):** suara yang mengikuti aksi/peristiwa, misalnya langkah, daun jatuh, gerakan atau benturan benda. Jangan menambahkan efek dekoratif yang tidak mendukung adegan.
-- **Sinkronisasi:** catat pemicu, posisi mulai, durasi, titik puncak, berhenti/fade, dan hubungan dengan gerak visual serta narasi. Gunakan penanda relatif adegan bila timestamp final belum tersedia.
+- **Efek suara (SFX) umum:** suara yang mengikuti aksi/peristiwa tanpa pemicu kata narator yang harus presisi, misalnya langkah, daun jatuh, atau gerakan benda. SFX yang harus muncul tepat pada kata/frasa narator ditentukan di `arahan-video.md`; di sini hanya jelaskan realisasi teknisnya.
+- **Sinkronisasi:** catat posisi mulai, durasi, titik puncak, berhenti/fade, dan hubungan dengan gerak visual untuk musik, ambience, dan SFX umum. Untuk SFX terikat narasi, ikuti pemicu persis di `arahan-video.md`; jangan menggeser titik pemicunya. Gunakan penanda relatif adegan bila timestamp final belum tersedia.
 - **Mixing:** atur prioritas narasi di atas musik, ambience, dan SFX; pastikan elemen pendukung tidak menutupi kata-kata atau mengganggu pacing.
 
 Arahan audio ini adalah rencana produksi/editing, bukan teks TTS dan tidak boleh mengubah naskah. Jangan memaksakan musik atau efek pada setiap adegan; tulis tidak diperlukan bila memang tidak ada kebutuhan. Untuk Shorts, setiap elemen audio harus mendukung satu pesan utama dan tidak memperlambat hook.
@@ -115,6 +121,8 @@ Pemeriksaan mandiri pada tahap pembuatan arahan bukan pengganti tahap 3, yaitu a
 
 - Seluruh kutipan cocok persis dengan file voice.
 - Semua bagian narasi memiliki cakupan visual yang cukup.
+- SFX yang wajib tepat mengikuti ucapan memiliki kata/frasa pemicu eksplisit di `arahan-video.md`.
+- Teks efek suara dan animasi tambahan diperlakukan sebagai pilihan terpisah, bukan kewajiban otomatis.
 - Tidak ada narasi baru yang hanya muncul di arahan video.
 - Timing memberi ruang bagi ucapan dan jeda.
 - Visual tidak mengandung klaim atau detail yang tidak didukung.

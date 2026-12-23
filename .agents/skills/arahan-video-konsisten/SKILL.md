@@ -25,7 +25,7 @@ Memastikan file `arahan-video` adalah peta visual yang benar-benar mengikuti nas
 4. File TTS final di `arahan-voice/` dan dokumentasi tag di folder `tag/` — hanya bila perlu memeriksa sinkronisasi suara.
 5. `AGENTS.md`, `README.md`, dan skill/command terkait.
 
-Prioritas: naskah untuk ucapan; riset untuk fakta; `arahan-video.md` untuk storyboard dan seluruh arahan visual; `arahan-animasi.md` untuk prinsip gerak serta musik latar, ambience, SFX, sinkronisasi audio, dan mixing per adegan. File TTS di `arahan-voice/` hanya untuk narasi dan tag TTS. Jika arahan menambahkan narasi, tokoh, lokasi, angka, aksi, atau detail faktual yang tidak ada di naskah/riset, itu temuan ketidakkonsistenan.
+Prioritas: naskah untuk ucapan; riset untuk fakta; `arahan-video.md` untuk storyboard, arahan visual, serta pemicu SFX yang wajib tepat mengikuti kata/frasa narator; `arahan-animasi.md` untuk prinsip gerak, realisasi teknis audio, musik latar, ambience, SFX umum, dan mixing per adegan. File TTS di `arahan-voice/` hanya untuk narasi dan tag TTS. SFX yang wajib muncul pada titik ucapan tertentu harus ditentukan pemicu dan posisinya di `arahan-video.md`; `arahan-animasi.md` boleh menjelaskan cara merealisasikan dan mencampurnya, tetapi tidak boleh mengubah pemicu tersebut. Jika arahan menambahkan narasi, tokoh, lokasi, angka, aksi, atau detail faktual yang tidak ada di naskah/riset, itu temuan ketidakkonsistenan.
 
 ## Aturan inti
 
@@ -44,7 +44,7 @@ Prioritas: naskah untuk ucapan; riset untuk fakta; `arahan-video.md` untuk story
 - Konsep dan gaya visual: ide besar, gaya animasi, palet, elemen tetap, kamera, dan aturan fakta/rekonstruksi.
 - Prompt utama untuk generator/Claude AI: instruksi menjaga naskah sebagai sumber kebenaran dan meminta prompt per adegan, bukan satu prompt untuk video utuh.
 - Struktur bagian: nama bagian, adegan yang tercakup, dan tujuan bagian.
-- Adegan: fungsi, durasi perkiraan, kutipan voice persis, subjek/aksi, ekspresi, latar/suasana, pencahayaan/warna, kamera/komposisi, gerakan animasi, transisi, prompt gambar/keyframe, prompt video, dan batasan/kontinuitas.
+- Adegan: fungsi, durasi perkiraan, kutipan voice persis, subjek/aksi, ekspresi, latar/suasana, pencahayaan/warna, kamera/komposisi, gerakan animasi, transisi, prompt gambar/keyframe, prompt video, dan batasan/kontinuitas. Jika ada SFX yang harus sinkron tepat dengan ucapan, cantumkan kata/frasa pemicu, titik masuk relatif terhadap ucapan, karakter suara, durasi/jeda, serta hubungan dengan aksi. Jangan menaruh detail teknis implementasi atau mixing panjang di sini.
 - Nuansa visual per paragraf/kalimat: pemetaan ucapan ke suasana/aksi visual, bila digunakan untuk sinkronisasi halus.
 - Tabel sinkronisasi: paragraf/kalimat, adegan, nuansa visual, dan durasi.
 - Pemeriksaan mandiri: cakupan, kutipan, fakta visual, kontinuitas, dan status audit.
@@ -80,6 +80,8 @@ Satu klip satu aksi utama; jangan memaksakan satu shot untuk setiap kalimat seca
 8. Keluarkan `LULUS` atau `GAGAL` dengan temuan spesifik. Jika gagal, perbaiki file yang menjadi sumber masalah, lalu audit ulang. Generate hanya setelah `LULUS` bila alur produksi mengharuskan.
 
 Saat memeriksa `arahan-animasi.md`, pastikan musik, ambience, dan SFX relevan dengan adegan; waktu mulai/durasi/berhenti selaras dengan narasi dan gerak; transisi audio tidak terputus tanpa alasan; serta mixing menjaga kejelasan narasi. Pastikan arahan audio tidak menyisipkan dialog atau mengubah isi naskah. Ketiadaan musik/SFX pada adegan tertentu bukan kesalahan jika memang tidak dibutuhkan.
+
+Saat memeriksa `arahan-animasi.md`, pastikan musik, ambience, dan SFX umum relevan dengan adegan; realisasi SFX terikat ucapan mengikuti pemicu yang sudah ditetapkan di `arahan-video.md`; waktu mulai/durasi/berhenti selaras dengan narasi dan gerak; transisi audio tidak terputus tanpa alasan; serta mixing menjaga kejelasan narasi. Pastikan arahan audio tidak menyisipkan dialog atau mengubah isi naskah. Ketiadaan musik/SFX pada adegan tertentu bukan kesalahan jika memang tidak dibutuhkan.
 
 ## Aturan revisi
 

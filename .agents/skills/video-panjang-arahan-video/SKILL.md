@@ -64,14 +64,20 @@ Tentukan sesuai kebutuhan:
 
 Satu klip sebaiknya memiliki satu aksi utama yang mudah dibaca. Rangkaian klip harus terhubung secara spasial, temporal, dan naratif.
 
+## SFX yang terikat langsung pada ucapan narator
+
+Jika sound effect harus muncul tepat ketika narator mengucapkan kata atau frasa tertentu, arahan pemicunya wajib dicantumkan di `arahan-video.md` pada adegan terkait. Salin kutipan voice persis, lalu tandai kata/frasa pemicu, posisi suara (misalnya tepat setelah kata “terjatuh”), karakter suara, durasi/jeda, dan hubungan dengan aksi. Ketepatan terhadap ucapan adalah bagian dari sinkronisasi storyboard, bukan keputusan bebas saat editing.
+
+`arahan-animasi.md` boleh menjelaskan realisasi teknis SFX tersebut—misalnya sumber/jenis aset suara, durasi final, fade, level, dan mixing—dengan merujuk pemicu di `arahan-video.md`; jangan menetapkan ulang atau menggeser titik pemicunya. Tulisan efek suara di layar (misalnya “GUPLAKK!”), gerakan tambahan, getaran kamera, atau efek visual pendukung bersifat opsional. Sound effect wajib tidak otomatis mewajibkan teks atau animasi tambahan.
+
 ## Arahan animasi dan audio per adegan
 
-Setelah arahan visual utama selesai, susun atau perbarui `arahan-animasi.md` sebagai dokumen pelengkap. Dokumen ini tidak mengulang storyboard, prompt, komposisi, kamera, atau detail visual yang sudah ada di `arahan-video.md`. Isinya menjelaskan perilaku gerak objek dan seluruh rancangan audio yang melekat pada adegan:
+Setelah arahan visual utama selesai, susun atau perbarui `arahan-animasi.md` sebagai dokumen pelengkap. Dokumen ini tidak mengulang storyboard, prompt, komposisi, kamera, atau detail visual yang sudah ada di `arahan-video.md`. Isinya menjelaskan perilaku gerak objek dan rancangan audio pendukung yang tidak mengubah pemicu SFX terikat narasi:
 
 - **Musik latar:** karakter/genre, suasana, tempo, intensitas, bagian mulai/berhenti, perubahan, dan transisi antarbagian. Musik harus mendukung emosi narasi tanpa memaksakan suasana yang tidak sesuai.
 - **Ambience:** suara lingkungan seperti angin, hujan, hutan, air, keramaian, atau suasana ruang; tentukan lokasi, intensitas, kontinuitas, dan kapan berubah.
-- **Efek suara (SFX):** suara yang terkait langsung dengan aksi atau peristiwa, misalnya langkah kaki, daun jatuh, benda bergerak, benturan, atau bunyi objek; jangan menambahkan efek yang tidak memiliki dasar pada adegan.
-- **Sinkronisasi:** tentukan pemicu/posisi mulai, durasi, titik puncak, berhenti, fade, dan hubungan dengan aksi visual serta kutipan narasi. Gunakan timestamp atau rentang relatif adegan yang jelas; jangan mengarang timestamp final sebelum durasi media diketahui.
+- **Efek suara (SFX) umum:** suara yang mengikuti aksi/peristiwa tanpa pemicu kata narator yang harus presisi, misalnya langkah kaki, daun jatuh, benda bergerak, atau ambience objek. SFX yang wajib tepat mengikuti kata/frasa narator ditentukan di `arahan-video.md`; di sini cukup jelaskan realisasi teknisnya dan rujuk titik pemicu tersebut.
+- **Sinkronisasi:** untuk musik, ambience, dan SFX umum, tentukan posisi mulai, durasi, titik puncak, berhenti, fade, dan hubungan dengan aksi visual. Untuk SFX terikat narasi, ikuti pemicu persis yang sudah dicatat di `arahan-video.md`; rincian durasi/fade boleh ditambahkan di sini tanpa mengubah posisi pemicu. Gunakan timestamp atau rentang relatif adegan yang jelas; jangan mengarang timestamp final sebelum durasi media diketahui.
 - **Mixing:** jelaskan prioritas dan keseimbangan narasi, musik, ambience, serta SFX; narasi harus tetap jelas dan elemen pendukung tidak boleh menutupinya.
 
 Arahan audio adegan adalah rencana produksi/editing, bukan teks TTS dan bukan instruksi untuk mengubah kata-kata naskah. Jika suatu adegan tidak membutuhkan salah satu elemen, nyatakan tidak diperlukan daripada mengisi secara paksa. Musik, ambience, dan SFX boleh dirancang per adegan maupun berlanjut lintas adegan bila kontinuitasnya memang diperlukan.
@@ -119,6 +125,8 @@ Pemeriksaan mandiri pada tahap pembuatan arahan bukan pengganti tahap 3, yaitu a
 - Semua bagian narasi memiliki cakupan visual yang cukup.
 - Tidak ada narasi baru yang hanya muncul di arahan video.
 - Timing memberi ruang bagi ucapan dan jeda.
+- SFX yang harus mengikuti kata/frasa narator memiliki pemicu eksplisit di `arahan-video.md`; `arahan-animasi.md` tidak menggeser pemicu tersebut.
+- Teks efek suara dan animasi tambahan tidak dianggap wajib hanya karena SFX diwajibkan.
 - Visual tidak mengandung klaim atau detail yang tidak didukung.
 - Karakter, lokasi, properti, dan gaya konsisten.
 - Ritme dan variasi visual sesuai durasi panjang.

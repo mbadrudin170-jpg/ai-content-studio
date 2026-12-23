@@ -33,8 +33,8 @@ Wajib dibaca dan diterapkan ketika:
 - `naskah-voice.md`: sumber kebenaran kata-kata yang diucapkan. Hanya teks ucapan final; tanpa tag TTS, arahan suara, label pembicara, timestamp, heading, metadata, atau catatan produksi.
 - `arahan-voice/arahan-audio-<provider>.md`: file TTS final siap tempel. Berisi seluruh narasi yang sama dengan `naskah-voice.md` ditambah tag TTS resmi inline bila diperlukan. Tidak boleh mengubah, meringkas, menambah, atau menghilangkan kata-kata narasi. Tidak boleh ada heading, judul, nama provider/model, instruksi pemilihan suara, penjelasan teknis, metadata, timestamp, nomor segmen, label pembicara, tabel/daftar tag, contoh penggunaan, JSON/konfigurasi generator, arahan visual, musik, ambience, SFX adegan, atau editing. File ini harus langsung bisa ditempel ke generator.
 - `tag/`: dokumentasi referensi tag resmi masing-masing provider. Dokumentasi tag tidak boleh disalin ke file siap-generate. Jangan mencampur tag antarprovider.
-- `arahan-video.md`: sumber storyboard dan arahan visual, bukan input TTS.
-- `arahan-animasi.md`: sumber arahan musik latar, ambience, SFX, sinkronisasi audio adegan, dan mixing. Skill ini tidak mengatur musik/ambience/SFX; semua arahan tersebut harus dicatat di `arahan-animasi.md`, bukan di file TTS.
+- `arahan-video.md`: sumber storyboard dan arahan visual, bukan input TTS. Jika SFX harus muncul tepat pada kata/frasa tertentu yang diucapkan narator, pemicu dan posisi presisinya wajib dicatat di sini sebagai bagian sinkronisasi adegan.
+- `arahan-animasi.md`: sumber arahan musik latar, ambience, SFX umum, realisasi teknis SFX terikat narasi, sinkronisasi audio adegan, dan mixing. Untuk SFX yang terikat pada ucapan, dokumen ini mengikuti pemicu di `arahan-video.md` dan tidak boleh menggesernya. Skill ini tidak mengatur produksi audio adegan secara rinci; semua arahan tersebut bukan bagian file TTS.
 - `tag/tag_elevenLabs.md` dan `tag/tag_google.md`: baca seluruh isi keduanya pada sesi kerja saat ini sebelum menyusun, memeriksa, atau mengubah file di `arahan-voice/`. Bila ada penyedia lain, baca juga dokumentasi tag resminya. Jangan mengandalkan ingatan, ringkasan, atau daftar tag dari percakapan sebelumnya.
 - Bila satu topik memiliki beberapa file provider, semuanya harus diturunkan dari naskah dan satu arahan universal yang sama; perbedaan hanya sintaks, format tag, dan mekanisme pengaturan.
 - Simpan audio hasil generate dan seluruh media di luar repository.
@@ -57,7 +57,8 @@ Catatan: jangan memakai referensi `tag_voice.md` di root; file itu sudah tidak a
 - `arahan-voice/arahan-audio-<provider>.md`: narasi final identik dengan naskah + tag resmi inline bila perlu; siap tempel ke provider tersebut.
 - `tag/`: dokumentasi referensi tag resmi; bukan input generate.
 - `arahan-video.md`: arahan visual; bukan input TTS.
-- `arahan-animasi.md`: arahan audio pendukung adegan (musik, ambience, SFX, sinkronisasi, mixing) dan perilaku gerak; bukan input TTS.
+- `arahan-video.md`: penentu pemicu SFX yang harus tepat mengikuti kata/frasa narator.
+- `arahan-animasi.md`: arahan musik, ambience, SFX umum, realisasi teknis SFX terikat narasi, sinkronisasi, mixing, dan perilaku gerak; bukan input TTS. Untuk SFX terikat narasi, titik pemicu tetap mengikuti `arahan-video.md`.
 
 ## Aturan penempatan tag
 
@@ -135,7 +136,7 @@ Arahan universal adalah artefak perencanaan/audit, bukan isi `naskah-voice.md`. 
 - **Delivery:** gunakan untuk cara menyampaikan ucapan, seperti berbisik atau berbicara perlahan.
 - **Pacing:** gunakan untuk jeda/tempo, sesuai daftar tag provider.
 - **Character:** gunakan bila memang diperlukan perubahan karakteristik suara yang didukung generator.
-- **Sound effects:** tag hanya digunakan jika suara tersebut benar-benar merupakan bagian dari keluaran voice/TTS yang didukung provider dan diperlukan pada ucapan. SFX lingkungan atau aksi visual, termasuk musik dan ambience, bukan bagian dari file TTS; catat semuanya di `arahan-animasi.md` untuk dibuat atau ditambahkan saat produksi/editing.
+- **Sound effects:** tag hanya digunakan jika suara tersebut benar-benar merupakan bagian dari keluaran voice/TTS yang didukung provider dan diperlukan sebagai bagian dari suara yang diucapkan. SFX eksternal yang harus muncul tepat pada kata/frasa narator (misalnya bunyi benturan tepat setelah kata “terjatuh”) bukan tag TTS: tetapkan pemicu dan posisinya di `arahan-video.md`, lalu jelaskan realisasi teknisnya di `arahan-animasi.md`. SFX lingkungan/aksi umum, musik, dan ambience dicatat di `arahan-animasi.md`.
 
 Jangan menambahkan vokalisasi atau efek suara yang tidak sesuai adegan. Jangan menggunakan tag suara karakter untuk mengganti pemilihan model suara pembicara.
 
@@ -187,7 +188,7 @@ Jangan menambahkan vokalisasi atau efek suara yang tidak sesuai adegan. Jangan m
 - Memakai tag dari provider yang tidak dipakai atau mencampur ElevenLabs/Gemini tanpa pemisahan.
 - Menganggap `<short pause>` atau tag `<...>` otomatis tersedia di semua provider; memakai `[...]` di Gemini atau `<...>` di ElevenLabs.
 - Menambah tag hanya agar dialog terdengar dramatis.
-- Memasukkan musik, ambience, atau SFX lingkungan/aksi visual ke dalam file TTS; arahkan semuanya melalui `arahan-animasi.md`.
+- Memasukkan musik, ambience, atau SFX eksternal ke dalam file TTS. SFX eksternal yang terikat tepat pada ucapan harus ditandai di `arahan-video.md` dan direalisasikan melalui `arahan-animasi.md`; SFX umum, musik, dan ambience dikelola di `arahan-animasi.md`.
 - Mengandalkan `tag_voice.md` yang sudah tidak ada.
 - Membiarkan tag mengubah kata-kata naskah atau membuat audio tumpang tindih/potongan.
 - Membuat interpretasi emosi, posisi perubahan, penekanan, jeda, atau vokalisasi yang berbeda antarprovider hanya karena format tag berbeda.

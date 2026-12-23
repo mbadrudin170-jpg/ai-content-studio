@@ -1,6 +1,6 @@
 # Memori Proyek video_short
 
-> Diperbarui: 2026-12-23 08:34 WIB (Asia/Jakarta)
+> Diperbarui: 2026-12-23 10:18:48 WIB (Asia/Jakarta)
 
 ### Konvensi File Voice
 
@@ -12,7 +12,7 @@
 
 ### Pembagian Dokumen Produksi
 
-Untuk setiap topik, `arahan-video.md` menjadi sumber utama isi dan urutan adegan, storyboard, komposisi, kamera, transisi, serta prompt visual. `arahan-animasi.md` menjadi dokumen pelengkap yang menjelaskan prinsip/perilaku gerak objek sekaligus seluruh audio pendukung per adegan: musik latar, ambience, efek suara (SFX), sinkronisasi dengan aksi/narasi, dan mixing. Dokumen ini tidak menyalin storyboard, prompt, atau detail visual yang sudah tersedia di `arahan-video.md`; jika ada perbedaan visual, ikuti arahan video. `arahan-voice/` hanya berisi file TTS final dengan narasi dan tag provider, bukan musik atau SFX. Pola pembagian ini berlaku untuk video panjang maupun pendek.
+Untuk setiap topik, `arahan-video.md` menjadi sumber utama isi dan urutan adegan, storyboard, komposisi, kamera, transisi, prompt visual, serta pemicu SFX yang wajib tepat mengikuti kata/frasa narator. Jika narator mengucapkan kata yang menandai aksi/peristiwa dan SFX harus muncul tepat pada kata atau sesudahnya, kutipan voice, kata pemicu, posisi masuk, karakter suara, dan durasi/jeda wajib dicatat di `arahan-video.md`. `arahan-animasi.md` menjadi dokumen pelengkap untuk prinsip/perilaku gerak objek, musik latar, ambience, SFX umum, realisasi teknis SFX terikat narasi, sinkronisasi, dan mixing; dokumen ini boleh menjelaskan aset, fade, level, dan pencampuran tetapi tidak boleh mengubah atau menggeser pemicu yang ditentukan di `arahan-video.md`. Tulisan efek suara di layar (misalnya “GUPLAKK!”), gerakan tambahan, getaran kamera, dan efek visual pendukung bersifat opsional serta diputuskan terpisah; SFX wajib tidak otomatis mewajibkan teks atau animasi tambahan. Dokumen animasi tidak menyalin storyboard, prompt, atau detail visual yang sudah tersedia di arahan video; jika ada perbedaan visual, ikuti arahan video. `arahan-voice/` hanya berisi file TTS final dengan narasi dan tag provider, bukan musik atau SFX eksternal. Pola pembagian ini berlaku untuk video panjang maupun pendek.
 
 ### Contoh Kode Animasi
 
