@@ -4,7 +4,7 @@ Terbuat dari bambu, angklung memiliki cara bermain yang unik. Setiap angklung te
 
 Namun, angklung bukan sekadar alat musik untuk hiburan. Sejak dahulu, angklung memiliki hubungan erat dengan kehidupan masyarakat, khususnya tradisi pertanian. Di beberapa daerah, angklung dimainkan dalam upacara menanam padi dan merayakan panen. Masyarakat Badui, yang dianggap sebagai sisa-sisa masyarakat Sunda asli, memainkannya dalam ritual awal penanaman padi. Bagi masyarakat Sunda, tradisi ini juga berkaitan dengan penghormatan kepada Dewi Sri, yang dikenal sebagai Dewi Padi.
 
-Seiring perkembangan zaman, angklung terus mengalami perubahan. Pada tahun 1938, Daeng Soetigna memperkenalkan angklung dengan tangga nada diatonis, sehingga alat musik ini bisa memainkan lebih banyak jenis lagu.
+Seiring perkembangan zaman, angklung terus mengalami perubahan. Sekitar tahun 1938, muncul variasi angklung dengan tangga nada diatonis (laras Barat) yang dikenal sebagai angklung padaeng, sehingga alat musik ini bisa memainkan lebih banyak jenis lagu.
 
 Hingga akhirnya, pada tahun 2010, UNESCO menetapkan angklung sebagai Warisan Budaya Takbenda Kemanusiaan.
 

@@ -223,6 +223,24 @@ Catatan sumber dapat disajikan dalam dua format, keduanya boleh dipilih berdasar
 
 Kedua format harus memuat informasi minimal yang sama: judul sumber, penerbit/penulis, tanggal, tautan yang benar-benar telah dibuka, dan ketergunaan untuk klaim mana. Jangan menggandakan isi yang sama ke keduanya dalam satu file.
 
+### Registry Situs Terpercaya (`daftar-situs-terpercaya.md`)
+
+Setiap kali situs baru ditambahkan ke `riset-sumber.md`, situs tersebut juga ditambahkan ke file `daftar-situs-terpercaya.md` pada folder topik yang relevan, tanpa duplikasi.
+
+Setiap entri wajib memiliki data berikut yang diverifikasi dari halaman resmi situs (About / Sejarah / Tentang Kami):
+
+- Nama Situs
+- Pendiri
+- Asal Negara
+- Tanggal Didirikan
+- Sumber Verifikasi (tautan ke halaman resmi yang mencantumkan data di atas)
+
+Aturan:
+
+- Tidak ada duplikasi nama situs dalam tabel.
+- Jika data pendiri, asal negara, atau tanggal didirikan tidak tersedia atau tidak dapat diverifikasi dari sumber resmi, situs tidak dimasukkan ke tabel utama.
+- File ini disesuaikan setiap kali `riset-sumber.md` diperbarui dengan situs baru.
+
 ## Hubungan dengan kreativitas dan penulisan naskah
 
 - Hook boleh menarik, tetapi tidak boleh membesar-besarkan atau memelintir fakta.
