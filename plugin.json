@@ -1,0 +1,39 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "ai-video-shorts-assistant",
+  "version": "0.1.5",
+  "description": "Asisten produksi video panjang animasi berbasis AI dari riset dan naskah hingga storyboard, visual, audio, sinkronisasi, dan editing. Shorts dibuat sebagai turunan melalui clipping video panjang.",
+  "author": {
+    "name": "Muhamad Badrudin",
+    "email": "mbadrudin170@gmail.com"
+  },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "capabilities": [
+          "Interactive"
+        ],
+        "category": "Productivity",
+        "defaultPrompt": [
+          "Bantu saya merancang video panjang animasi AI. Mulai dari riset, kerangka, naskah, storyboard, prompt visual, audio, hingga editing.",
+          "Periksa repository video_short, lalu susun naskah video panjang yang runtut, natural, dan terverifikasi.",
+          "Bantu saya membuat arahan visual dan prompt animasi yang konsisten untuk keseluruhan video panjang."
+        ],
+        "developerName": "Muhamad Badrudin",
+        "displayName": "Asisten Video Panjang AI",
+        "longDescription": "Memandu produksi video panjang animasi berbasis AI: riset dan verifikasi fakta, kerangka pembahasan, naskah voice natural, panduan karakter, storyboard, prompt visual per adegan, audio, subtitle, sinkronisasi, dan editing. Shorts diposisikan sebagai turunan melalui clipping dari video panjang. Sebelum tugas proyek, plugin membaca aturan dan materi relevan dari repository mbadrudin170-jpg/video_short.",
+        "shortDescription": "Produksi video panjang AI"
+      }
+    }
+  },
+  "keywords": [
+    "AI video",
+    "video panjang",
+    "animasi",
+    "riset",
+    "naskah",
+    "storyboard",
+    "video prompt",
+    "voice over"
+  ]
+}
