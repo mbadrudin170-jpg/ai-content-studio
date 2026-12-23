@@ -40,10 +40,13 @@ Dokumen ini hanya melengkapi `arahan-video.md`. Semua deskripsi adegan, storyboa
 - Tetesan air bergerak menjauhi wadah, tidak menyentuh wadah.
 - Sendok bersih dan kering tetap diam di samping wadah.
 
-**Tabung makam dan wadah puruna**
-- Tabung makam siluet tetap diam, tidak berubah bentuk.
-- Tanda tanya muncul dengan efek berkedip halus, tidak berkedip terlalu cepat.
-- Wadah madu tampak hampir kosong dengan jejak bahan kering di dasar, tidak berubah isi secara mendadak.
+**Tabung makam dan wadah puruna (Makam Mesir)**
+- Tabung makam siluet tetap diam, tidak berubah bentuk, tidak ditampilkan sebagai lokasi yang menyimpan madu layak makan.
+- Tanda tanya muncul dengan efek berkedip halus, tidak berkedip terlalu cepat, menandai klaim tidak terbukti.
+- Dua wadah berlabel "madu berkualitas baik" tampak hampir kosong dengan jejak bahan kering di dasar, tidak berubah isi secara mendadak.
+- Ikon uji kimia muncul reduk tanpa hasil konfirmasi, tidak digambarkan sebagai bukti positif.
+- Wadah cairan di makam Yuya–Thuya tampak sebagai cairan coklat dengan label yang berganti menjadi "minyak jarak"; label "madu" dicoret dengan tanda silang.
+- Jangan memberikan gerakan atau efek yang mengiyakan klaim madu makam Mesir masih layak dimakan.
 
 **Tanda larangan bayi**
 - Tanda larangan (lingkaran merah dengan garis) muncul perlahan di atas wadah madu.
