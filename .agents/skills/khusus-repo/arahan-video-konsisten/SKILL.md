@@ -41,8 +41,9 @@ Prioritas: naskah untuk ucapan; riset untuk fakta; `arahan-video.md` untuk story
 7. Prompt gambar/video harus dapat dijalankan generator dan tidak mengarang parameter, angka, atau fakta.
 8. Satu klip sebaiknya memiliki satu aksi utama; rangkaian klip harus membentuk alur, bukan kumpulan adegan terpisah.
 9. Prinsip di `arahan-animasi.md` adalah panduan fleksibel, bukan kunci mutlak; saat generate, penyesuaian gerakan, timing, dan detail diperbolehkan selama tetap selaras dengan `arahan-video.md` dan tidak merusak konsistensi visual.
-## Struktur file yang dianjurkan
+10. Subtitle/caption: tampilkan teks singkat dan menarik (highlight kata kunci) sinkron dengan narasi, maksimal 1-2 baris, font bersih, kontras tinggi, posisi tidak terlalu bawah, ukuran tidak terlalu besar, tanpa mengubah isi naskah.11. Setiap konten wajib memiliki file metadata khusus (misal `metadata-youtube.md`) berisi judul, deskripsi, tag, dan kategori untuk kebutuhan publikasi.
 
+## Struktur file yang dianjurkan
 - Header: judul, status kerja, sumber narasi, target durasi, asumsi format, dan catatan bahwa generate hanya boleh setelah audit lulus.
 - Konsep dan gaya visual: ide besar, gaya animasi, palet, elemen tetap, kamera, dan aturan fakta/rekonstruksi.
 - Prompt utama untuk generator/Claude AI: instruksi menjaga naskah sebagai sumber kebenaran dan meminta prompt per adegan, bukan satu prompt untuk video utuh.

@@ -1,0 +1,21 @@
+---
+name: metadata-publikasi-video
+description: Gunakan saat menyusun, memeriksa, atau merevisi metadata publikasi video (judul, deskripsi, tag, kategori, playlist, subtitle) agar konsisten dan siap unggah.
+metadata:
+  scope: khusus-repo
+  category: video-production
+---
+
+# Skill Metadata Publikasi Video
+
+## Tujuan
+
+Memastikan setiap konten memiliki file metadata khusus (misal `metadata-youtube.md`) berisi judul, deskripsi, tag, kategori, playlist, dan catatan subtitle yang siap dipakai untuk publikasi.
+
+## Aturan
+
+1. Setiap konten wajib memiliki file metadata khusus di folder kontennya.
+2. Isi minimal: judul, deskripsi, tag, kategori.
+3. Pilih kategori dari daftar resmi YouTube yang paling relevan.
+4. Tambahkan playlist bila konten masuk seri/topik tertentu.
+5. Subtitle/caption: teks singkat dan menarik, sinkron narasi, maksimal 1-2 baris, font bersih, kontras tinggi, posisi tidak terlalu bawah, ukuran tidak terlalu besar, tanpa mengubah isi naskah.6. Jangan menulis ulang naskah pada metadata; gunakan ringkasan dan kata kunci.
