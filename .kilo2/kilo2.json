@@ -140,5 +140,8 @@
     }
   ],
   "subagent_delegation": "only_when_asked",
-  "instructions": [".agents/rules/pemuatan_skill.md"]
+  "instructions": [
+    ".agents/rules/pemuatan_skill.md",
+    "AGENTS.md"
+  ]
 }
