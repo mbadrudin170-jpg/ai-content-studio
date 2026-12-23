@@ -34,7 +34,7 @@ Wajib dibaca dan diterapkan ketika:
 - ada permintaan mengedit atau meninjau file topik yang memuat produksi video;
 - ada permintaan membuat Shorts dari video panjang master atau dari topik baru.
 
-Jika tugas hanya membuat atau mengedit skill, gunakan juga `membuat-dan-edit-skill`. Jika tugas berurusan dengan fakta, gunakan `verifikasi-fakta-dan-sumber`. Jika tugas berurusan dengan naskah voice, gunakan `naskah-voice`. Jika tugas berurusan dengan arahan visual, gunakan skill arahan video yang sesuai. Skill ini tetap berfungsi sebagai lapisan gerbang di atasnya.
+Jika tugas hanya membuat atau mengedit skill, gunakan juga `membuat-dan-edit-skill`. Jika tugas berurusan dengan fakta, gunakan `verifikasi-fakta-dan-sumber`. Jika tugas berurusan dengan naskah voice, gunakan `naskah-voice`. Jika tugas adalah menjalankan generate setelah audit lulus, gunakan `generate-video`. Jika tugas berurusan dengan arahan visual, gunakan skill arahan video yang sesuai. Skill ini tetap berfungsi sebagai lapisan gerbang di atasnya.
 
 ## Sumber dan prioritas
 

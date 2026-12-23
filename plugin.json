@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "ai-video-shorts-assistant",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "description": "Asisten produksi video panjang animasi berbasis AI dari riset dan naskah hingga storyboard, visual, audio, sinkronisasi, dan editing. Shorts dibuat sebagai turunan melalui clipping video panjang.",
   "author": {
     "name": "Muhamad Badrudin",
@@ -21,7 +21,7 @@
         ],
         "developerName": "Muhamad Badrudin",
         "displayName": "Asisten Video Panjang AI",
-        "longDescription": "Memandu produksi video panjang animasi berbasis AI: riset dan verifikasi fakta, kerangka pembahasan, naskah voice natural, panduan karakter, storyboard, prompt visual per adegan, audio, subtitle, sinkronisasi, dan editing. Shorts diposisikan sebagai turunan melalui clipping dari video panjang. Plugin mengikuti alur produksi empat tahap (naskah, arahan video, analisis keselarasan, generate dan editing) sesuai AGENTS.md dan menggunakan skills: arahan-video-konsisten, audio-voice-over, verifikasi-fakta-dan-sumber, video-panjang-arahan-video, naskah-voice, video-panjang-produksi, video-pendek-arahan-video, video-pendek-produksi, render-animasi-cairo, membuat-dan-edit-skill, produksi-video-konsisten, dan unduh-folder-cloud-shell. Sebelum tugas proyek, plugin membaca aturan dan materi relevan dari repository.",
+        "longDescription": "Memandu produksi video panjang animasi berbasis AI: riset dan verifikasi fakta, kerangka pembahasan, naskah voice natural, panduan karakter, storyboard, prompt visual per adegan, audio, subtitle, sinkronisasi, dan editing. Shorts diposisikan sebagai turunan melalui clipping dari video panjang. Plugin mengikuti alur produksi empat tahap (naskah, arahan video, analisis keselarasan, generate dan editing) sesuai AGENTS.md dan menggunakan skills: arahan-video-konsisten, audio-voice-over, verifikasi-fakta-dan-sumber, video-panjang-arahan-video, naskah-voice, video-panjang-produksi, video-pendek-arahan-video, video-pendek-produksi, generate-video, render-animasi-cairo, membuat-dan-edit-skill, produksi-video-konsisten, dan unduh-folder-cloud-shell. Sebelum tugas proyek, plugin membaca aturan dan materi relevan dari repository.",
         "shortDescription": "Produksi video panjang AI"
       }
     }
