@@ -22,7 +22,7 @@ Satu pembicara yang menjelaskan langsung kepada pendengar, gaya tutur alami, buk
 2. Asal kata dan definisi batik; malam adalah bahan lilin, bukan malam hari; fungsi malam menghalangi pewarna; pengulangan pelapisan menambah warna
 3. Tiga teknik utama: batik tulis (canting, manual, teliti, lama), batik cap (stempel tembaga, lebih cepat, detail lebih kasar), batik lukis (bebas dengan canting atau kuas)
 4. Sejarah dan debat asal-usul: teori India dan kerajaan Hindu-Buddha; temuan kain biru-putih di Sulawesi pada penelitian 2022 yang diperkirakan akhir abad ke-13 hingga ke-14 dengan residu malam, diduga tenun di India tetapi motifnya dibuat di Jawa; batik berkembang pesat di lingkungan keraton-keraton Jawa
-5. Masa kerajaan Islam (Mataram, Kasunanan Surakarta, Kesultanan Yogyakarta): batik mewakili kedudukan, nilai, dan tradisi; motif tertentu untuk kalangan keraton dengan aturan ketat; keterampilan menyebar keluar dari keraton dan diwariskan dalam keluarga, terutama ibu kepada anak perempuan, hingga menjadi mata pencaharian
+5. Masa kerajaan Islam (Mataram, Kasunanan Surakarta, Kesultanan Yogyakarta): batik mewakili kedudukan, nilai, dan tradisi; motif tertentu untuk kalangan keraton dengan aturan ketat; keterampilan menyebar keluar dari keraton dan diwariskan dalam keluarga antargenerasi hingga menjadi mata pencaharian
 6. Batik pesisir dan akulturasi: pesisir utara Jawa dan Madura sebagai jalur perdagangan; pengaruh Arab, Eropa, Tionghoa, Jepang, India, dan Persia; perbedaan batik pedalaman (Surakarta/Yogyakarta) dan pesisir; perkembangan abad ke-19 hingga awal ke-20, kemampuan Tionghoa dan Indo-Eropa, teknik cap dan pewarna sintetis; pengaruh ke Afrika Barat (African wax print) dan Semenanjung Malaya
 7. Pengakuan internasional dan kehidupan sehari-hari: UNESCO 2 Oktober 2009; alasan pengakuan (teknik, simbolisme, tradisi); peran batik dari bayi lahir hingga upacara pernikahan, kehamilan, wayang, dan ritual; Keputusan Presiden 33/2009 menetapkan Hari Batik Nasional 2 Oktober; batik kini dinikmati berbagai kalangan
 8. Penutup: batik bukan sekadar pakaian indah; setiap motif menyimpan cerita sejarah, pertemuan kebudayaan, perajin, dan nilai yang diwariskan; mengenali sejarah batik berarti memahami bagian penting perjalanan kebudayaan Indonesia
@@ -65,7 +65,7 @@ Satu pembicara yang menjelaskan langsung kepada pendengar, gaya tutur alami, buk
 - Motif, warna, dan cara memakai batik dapat mencerminkan kedudukan seseorang, nilai kehidupan, serta tradisi keraton.
 - Beberapa motif tertentu hanya diperuntukkan bagi kalangan keraton dengan aturan penggunaan yang ketat.
 - Keterampilan membatik kemudian menyebar ke luar keraton; pembatik dan keluarga kerajaan membawa tradisi ke berbagai daerah.
-- Membatik menjadi mata pencaharian masyarakat; keterampilan diwariskan dalam keluarga, terutama dari ibu kepada anak perempuan, dengan warisan dedikasi dan kesabaran.
+- Membatik menjadi mata pencaharian masyarakat; keterampilan dan pengetahuan tentang motif, warna, serta teknik diwariskan dalam keluarga dari satu generasi ke generasi berikutnya.
 
 ### 6. Batik pesisir, akulturasi, dan perkembangan industri
 
@@ -75,8 +75,9 @@ Satu pembicara yang menjelaskan langsung kepada pendengar, gaya tutur alami, buk
 - Batik pesisir lebih terbuka terhadap pengaruh luar, dengan warna lebih beragam dan bentuk lebih bebas.
 - Pengaruh di corak pesisir: kaligrafi Arab, rangkaian bunga Eropa, burung phoenix dari Tionghoa, bunga sakura Jepang, dan burung merak dalam tradisi India maupun Persia.
 - Batik bukan hanya tumbuh dari tradisi lokal, tetapi hasil interaksi panjang masyarakat Indonesia dengan dunia luar.
-- Abad ke-19 hingga awal ke-20: industri batik pesat; masyarakat keturunan Tionghoa dan Indo-Eropa berperan dalam produksi dan perdagangan; inovasi teknik cap dan pewarna sintetis memungkinkan produksi lebih besar dengan pilihan warna lebih beragam.
-- Teknik perintang lilin dari Nusantara memengaruhi kain bercorak lilin di Afrika Barat, yang berkembang menjadi tekstil African wax print dengan motif dan warna khas.
+- Sekitar 1840, cap tembaga mulai digunakan dalam industri batik Jawa; teknik ini mempercepat penerapan pola berulang, sementara canting tetap dipakai untuk detail.
+- Batik gaya Indische berkembang sejak pertengahan abad ke-19 hingga 1940-an melalui perajin perempuan yang memadukan rujukan budaya Indonesia, Tionghoa, Arab, dan Belanda; sejumlah kain menggunakan pewarna sintetis untuk menghasilkan warna yang lebih berani.
+- Teknik batik Indonesia menginspirasi produsen Eropa mengembangkan kain cetak bermotif lilin secara mekanis. Produk awalnya ditujukan ke pasar Indonesia, tetapi pasar penting berkembang di Afrika Barat sejak 1890-an; produsen Eropa menyesuaikan desain dengan selera pelanggan setempat dan masyarakat Afrika Barat mengadaptasi kain tersebut menjadi bagian dari budaya mereka.
 - Batik menyebar ke Semenanjung Malaya dan memengaruhi tradisi membatik di kawasan tersebut; batik memberi warna pada perkembangan seni tekstil di berbagai belahan dunia.
 
 ### 7. Pengakuan internasional dan batik dalam kehidupan
