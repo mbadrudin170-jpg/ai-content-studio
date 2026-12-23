@@ -40,7 +40,7 @@ Satu pembicara yang menjelaskan langsung kepada pendengar, gaya tutur alami, buk
 
 ### 4. Perkembangan modern
 - Perubahan seiring zaman
-- Daeng Soetigna memperkenalkan angklung dengan tangga nada diatonis pada tahun 1938
+- Sekitar tahun 1938, muncul variasi angklung dengan tangga nada diatonis (laras Barat) yang dikenal sebagai angklung padaeng
 - Dampak: bisa memainkan lebih banyak jenis lagu
 
 ### 5. Pengakuan internasional
