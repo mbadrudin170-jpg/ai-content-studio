@@ -1,0 +1,1 @@
+docs/.kilo2/commands/code/tambah_log.md

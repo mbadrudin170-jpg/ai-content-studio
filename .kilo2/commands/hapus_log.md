@@ -1,0 +1,1 @@
+docs/.kilo2/commands/code/hapus_log.md
