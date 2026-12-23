@@ -110,7 +110,7 @@ Pembicara: satu pembicara, audiens umum, Bahasa Indonesia
 - Wikipedia Bahasa Indonesia, "Batik" — bagian Teknik pembuatan
 - UNESCO ICH, Indonesian Batik (00170): "dyed by proud craftspeople who draw designs on fabric using dots and lines of hot wax, which resists vegetable and other dyes... removing the wax with boiling water"
 
-**Konteks:** Batik tulis memungkinkan detil kecil dan halus tetapi padat karya. Batik cap lebih cepat dan efisien tetapi mengorbankan kehalusan detil. Malam berfungsi sebagai rintangan mencegah penyerapan warna, sehingga tercipta pola negatif ketika malam disisihkan.
+**Konteks:** Batik tulis memungkinkan pengerjaan garis dan detail secara manual, sedangkan cap mempercepat penerapan elemen motif berulang. Jangan menyatakan bahwa hasil cap selalu lebih kasar atau kurang detail tanpa sumber yang secara khusus membandingkan mutu detailnya. Malam berfungsi sebagai perintang agar pewarna tidak meresap ke bagian kain yang dilapisi.
 
 ---
 

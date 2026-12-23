@@ -161,7 +161,7 @@ Berisi adegan 3, 4, 5, 6, 7.
 **Fungsi:** Memperkenalkan tiga teknik lalu fokus pada batik tulis dan canting.
 **Durasi perkiraan:** 0:30
 **Kutipan voice (paragraf 11, 12):**
-> Kedua, batik cap. Menggunakan stempel tembaga yang disebut cap. Cap dicelupkan ke malam panas, lalu ditekan pada kain untuk membentuk pola. Teknik ini lebih cepat dari batik tulis, tapi ada harga yang harus dibayar: detailnya lebih kasar.
+> Kedua, batik cap. Menggunakan stempel tembaga yang disebut cap. Cap dicelupkan ke malam panas, lalu ditekan pada kain untuk membentuk pola. Teknik ini lebih cepat daripada batik tulis dan cocok untuk menerapkan pola yang berulang.
 > Ketiga, batik lukis. Berbeda dengan dua teknik sebelumnya, batik lukis memberi kebebasan penuh kepada pembatik. Menggunakan canting maupun kuas, pembatik bisa menciptakan gambar dan corak secara langsung, tanpa batasan pola yang sudah ditetapkan.
 
 - Subjek dan aksi: Cap tembaga, wajan lilin, kain, dan tekanan alat; pola berulang.
@@ -302,10 +302,10 @@ Berisi adegan 8, 9, 10, 11.
 
 
 #### Adegan 11 — Sebar dan warisan keluarga
-**Fungsi:** Menjelaskan sebaran keterampilan keluar keraton dan warisan keluarga, terutama ibu ke anak perempuan.
+**Fungsi:** Menjelaskan sebaran keterampilan keluar keraton dan pewarisan pengetahuan membatik dalam keluarga antargenerasi.
 **Durasi perkiraan:** 0:25
 **Kutipan voice (paragraf 21, 22, 23):**
-> Lambat laun, membatik menjadi mata pencaharian masyarakat. Keterampilan ini diwariskan dalam keluarga, terutama dari ibu kepada anak perempuannya. Warisan yang diwarnai dedikasi dan kesabaran.
+> Lambat laun, membatik menjadi mata pencaharian masyarakat. Keterampilan ini diwariskan dalam keluarga, dari satu generasi ke generasi berikutnya. Pengetahuan tentang motif, warna, dan tekniknya terus dijaga agar tidak hilang ditelan zaman.
 > Perkembangan batik memasuki titik balik saat mencapai wilayah pesisir utara Pulau Jawa dan Madura. Di sini, batik bertemu dengan dunia luar — dan berubah.
 > Daerah pesisir adalah jalur perdagangan yang mempertemukan masyarakat dari berbagai bangsa. Para pedagang dan pendatang membawa kebudayaan, kebiasaan, dan seni yang kemudian mewarnai batik. Hasilnya? Batik pesisir memiliki karakter yang sangat berbeda dari batik pedalaman.
 
@@ -383,8 +383,8 @@ Berisi adegan 12, 13, 14, 15.
 **Fungsi:** Menjelaskan industri batik abad ke-19–awal ke-20, peran keturunan Tionghoa dan Indo-Eropa, cap, pewarna sintetis, produksi lebih besar.
 **Durasi perkiraan:** 0:40
 **Kutipan voice (paragraf 28, 29):**
-> Memasuki abad ke-19 hingga awal ke-20, industri batik mengalami perkembangan yang sangat pesat. Di wilayah pesisir, masyarakat keturunan Tionghoa dan Indo-Eropa turut berperan dalam produksi dan perdagangan.
-> Mereka mengembangkan inovasi baru, termasuk teknik cap dan pewarna sintetis. Inovasi ini memungkinkan produksi batik dalam jumlah lebih besar, dengan pilihan warna yang semakin beragam.
+> Memasuki abad ke-19, industri batik mengalami perubahan besar. Sekitar tahun 1840, cap tembaga mulai digunakan dalam industri batik Jawa. Teknik ini membuat pola dapat diterapkan lebih cepat dan berulang, meskipun canting tetap digunakan untuk pekerjaan yang membutuhkan detail.
+> Pada periode berikutnya, batik gaya Indische berkembang melalui pertemuan berbagai latar budaya. Para perajin perempuan memadukan unsur Indonesia, Tionghoa, Arab, dan Belanda. Sejumlah kainnya tampil dengan warna-warna cerah yang menggunakan pewarna sintetis.
 
 - Subjek dan aksi: Studio/workshop produksi; cap, cetakan, bak pewarna, tangan anonim, pakain/teknologi sederhana; pola berulang dan warna baru.
 - Ekspresi/bahasa tubuh: Rasional, dinamis, dan progresif; tanpa wajah spesifik.
@@ -407,7 +407,7 @@ Berisi adegan 12, 13, 14, 15.
 **Fungsi:** Menampilkan pengaruh batik ke Afrika (African wax print) dan Semenanjung Malaya, plus sintesis.
 **Durasi perkiraan:** 1:00
 **Kutipan voice (paragraf 30, 31):**
-> Pengaruh batik Jawa bahkan menjangkau wilayah yang lebih jauh. Pada abad ke-19, teknik perintang lilin dari Nusantara memengaruhi perkembangan kain bercorak lilin di Afrika Barat. Kain itu kemudian berkembang menjadi tekstil yang dikenal sebagai African wax print, dengan karakter motif dan warna yang khas.
+> Pengaruh batik Jawa bahkan menjangkau wilayah yang lebih jauh. Pada abad ke-19, produsen Eropa mengembangkan kain cetak bermotif lilin secara mekanis dengan meniru teknik batik Indonesia. Awalnya, kain itu ditujukan untuk pasar Indonesia, tetapi tidak mendapat sambutan yang kuat. Pasar yang justru berkembang ada di Afrika Barat, terutama sejak akhir abad ke-19. Produsen Eropa kemudian menyesuaikan motif dan warna berdasarkan selera pelanggan di sana. Masyarakat Afrika Barat pun menerima dan mengadaptasi kain tersebut, hingga berkembang menjadi tekstil yang dikenal sebagai African wax print. Jadi, sejarahnya bukan sekadar batik Indonesia yang berpindah tempat, melainkan pertemuan teknik, industri, perdagangan, dan kreativitas masyarakat Afrika.
 > Batik juga menyebar ke Semenanjung Malaya, memengaruhi tradisi membatik di kawasan tersebut. Dari sini terlihat: batik tidak hanya berubah di Indonesia. Batik juga memberi warna pada perkembangan seni tekstil di berbagai belahan dunia.
 
 - Subjek dan aksi: Peta jalur perdagangan, kapal umum, kain wax print Afrika, motif batik sebagai inspirasi, pasar/workshop Malaya, collage sintesis.
@@ -422,7 +422,7 @@ Berisi adegan 12, 13, 14, 15.
 - Batasan/kontinuitas: Jangan membuat visual yang menyiratkan kain batik Indonesia langsung berubah menjadi African wax print. Gunakan bahasa inspirasi/adaptasi/pertukaran; sejarah produksi dan distribusi wax print kompleks. Beri label ilustrasi. Hindari peristiwa/patok spesifik yang tidak didukung.
 
 **Nuansa per paragraf:**
-- Paragraf 30: Pengaruh batik menjangkau wilayah jauh; Afrika Barat dan African wax print.
+- Paragraf 30: Teknik batik Indonesia menginspirasi produksi mekanis Eropa; kain wax print kemudian dipasarkan dan diadaptasi di Afrika Barat.
 - Paragraf 31: Batik menyebar ke Semenanjung Malaya; memengaruhi seni tekstil di berbagai belahan dunia.
 
 
@@ -566,9 +566,9 @@ Berisi adegan 18, 19.
 | 25 | 12 — Pesisir dan jalur perdagangan | Batik pesisir: terbuka terhadap pengaruh luar, warna beragam, bentuk bebas. | 0:35 |
 | 26 | 13 — Dua corak dan pengaruh | Pengaruh kebudayaan: kaligrafi Arab, bunga Eropa, phoenix Tionghoa, sakura Jepang, merak India/Persia. | 1:00 |
 | 27 | 13 — Dua corak dan pengaruh | Perpaduan menunjukkan batik tumbuh dari tradisi lokal dan interaksi dengan dunia luar. | 1:00 |
-| 28 | 14 — Industri modern | Abad ke-19–awal ke-20 industri batik pesat; Tionghoa dan Indo-Eropa berperan dalam produksi/perdagangan. | 0:40 |
-| 29 | 14 — Industri modern | Inovasi cap dan pewarna sintetis; produksi lebih besar, pilihan warna semakin beragam. | 0:40 |
-| 30 | 15 — Ekspor: Afrika dan Malaya | Pengaruh batik Jawa ke Afrika Barat; teknik perintang lilin berkembang menjadi African wax print. | 1:00 |
+| 28 | 14 — Industri modern | Sekitar 1840, cap tembaga mulai digunakan di industri batik Jawa dan mempercepat penerapan pola berulang. | 0:40 |
+| 29 | 14 — Industri modern | Batik gaya Indische berkembang melalui percampuran pengaruh budaya; sejumlah kain memakai pewarna sintetis. | 0:40 |
+| 30 | 15 — Ekspor: Afrika dan Malaya | Produsen Eropa meniru teknik batik Indonesia, lalu mengadaptasi Dutch wax untuk pasar Afrika Barat sejak akhir abad ke-19. | 1:00 |
 | 31 | 15 — Ekspor: Afrika dan Malaya | Batik menyebar ke Semenanjung Malaya; memengaruhi seni tekstil di berbagai belahan dunia. | 1:00 |
 | 32 | 16 — UNESCO 2009 | 2 Oktober 2009: UNESCO memasukkan batik Indonesia ke Daftar Perwakilan Warisan Budaya Takbenda Kemanusiaan. | 0:50 |
 | 33 | 16 — UNESCO 2009 | Pengakuan karena teknik, simbolisme, dan tradisi; peran dalam berbagai tahap kehidupan. | 0:50 |

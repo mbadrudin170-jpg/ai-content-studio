@@ -16,7 +16,7 @@ Dalam perkembangannya, masyarakat Indonesia dikenal beberapa teknik pembuatan ba
 
 Pertama, batik tulis. Teknik ini menggunakan canting — alat kecil untuk menggoreskan malam panas pada kain. Dengan canting, pembatik menciptakan titik, garis, dan pola secara manual. Prosesnya butuh ketelitian ekstra dan waktu yang tidak sedikit. Mengapa seseorang masih memilih teknik ini meski butuh waktu lama?
 
-Kedua, batik cap. Menggunakan stempel tembaga yang disebut cap. Cap dicelupkan ke malam panas, lalu ditekan pada kain untuk membentuk pola. Teknik ini lebih cepat dari batik tulis, tapi ada harga yang harus dibayar: detailnya lebih kasar.
+Kedua, batik cap. Menggunakan stempel tembaga yang disebut cap. Cap dicelupkan ke malam panas, lalu ditekan pada kain untuk membentuk pola. Teknik ini lebih cepat daripada batik tulis dan cocok untuk menerapkan pola yang berulang.
 
 Ketiga, batik lukis. Berbeda dengan dua teknik sebelumnya, batik lukis memberi kebebasan penuh kepada pembatik. Menggunakan canting maupun kuas, pembatik bisa menciptakan gambar dan corak secara langsung, tanpa batasan pola yang sudah ditetapkan.
 
@@ -54,9 +54,7 @@ Memasuki abad ke-19, industri batik mengalami perubahan besar. Sekitar tahun 184
 
 Pada periode berikutnya, batik gaya Indische berkembang melalui pertemuan berbagai latar budaya. Para perajin perempuan memadukan unsur Indonesia, Tionghoa, Arab, dan Belanda. Sejumlah kainnya tampil dengan warna-warna cerah yang menggunakan pewarna sintetis.
 
-Pengaruh batik Jawa bahkan menjangkau wilayah yang lebih jauh. Pada abad ke-19, produsen Eropa mengembangkan kain cetak bermotif lilin secara mekanis dengan meniru teknik batik Indonesia. Awalnya, kain itu ditujukan untuk pasar Indonesia, tetapi tidak mendapat sambutan yang kuat.
-
-Pasar yang justru berkembang ada di Afrika Barat, terutama sejak akhir abad ke-19. Produsen Eropa kemudian menyesuaikan motif dan warna berdasarkan selera pelanggan di sana. Masyarakat Afrika Barat pun menerima dan mengadaptasi kain tersebut, hingga berkembang menjadi tekstil yang dikenal sebagai African wax print. Jadi, sejarahnya bukan sekadar batik Indonesia yang berpindah tempat, melainkan pertemuan teknik, industri, perdagangan, dan kreativitas masyarakat Afrika.
+Pengaruh batik Jawa bahkan menjangkau wilayah yang lebih jauh. Pada abad ke-19, produsen Eropa mengembangkan kain cetak bermotif lilin secara mekanis dengan meniru teknik batik Indonesia. Awalnya, kain itu ditujukan untuk pasar Indonesia, tetapi tidak mendapat sambutan yang kuat. Pasar yang justru berkembang ada di Afrika Barat, terutama sejak akhir abad ke-19. Produsen Eropa kemudian menyesuaikan motif dan warna berdasarkan selera pelanggan di sana. Masyarakat Afrika Barat pun menerima dan mengadaptasi kain tersebut, hingga berkembang menjadi tekstil yang dikenal sebagai African wax print. Jadi, sejarahnya bukan sekadar batik Indonesia yang berpindah tempat, melainkan pertemuan teknik, industri, perdagangan, dan kreativitas masyarakat Afrika.
 
 Batik juga menyebar ke Semenanjung Malaya, memengaruhi tradisi membatik di kawasan tersebut. Dari sini terlihat: batik tidak hanya berubah di Indonesia. Batik juga memberi warna pada perkembangan seni tekstil di berbagai belahan dunia.
 

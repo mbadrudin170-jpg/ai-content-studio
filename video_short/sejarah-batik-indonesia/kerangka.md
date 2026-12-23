@@ -48,7 +48,7 @@ Satu pembicara yang menjelaskan langsung kepada pendengar, gaya tutur alami, buk
 ### 3. Tiga teknik pembuatan
 
 - Batik tulis: menggunakan canting untuk menggoreskan malam panas pada kain; menciptakan titik, garis, dan pola secara manual; butuh ketelitian ekstra dan waktu lama.
-- Batik cap: menggunakan stempel tembaga yang disebut cap; cap dicelupkan ke malam panas lalu ditekan pada kain; lebih cepat dari batik tulis, tetapi detailnya lebih kasar.
+- Batik cap: menggunakan stempel tembaga yang disebut cap; cap dicelupkan ke malam panas lalu ditekan pada kain; lebih cepat daripada batik tulis dan cocok untuk menerapkan pola berulang.
 - Batik lukis: memberi kebebasan penuh kepada pembatik; menggunakan canting maupun kuas untuk menciptakan gambar dan corak secara langsung, tanpa batasan pola yang sudah ditetapkan.
 
 ### 4. Sejarah, debat asal-usul, dan temuan 2022
