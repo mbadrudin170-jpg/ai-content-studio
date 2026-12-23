@@ -1,6 +1,6 @@
 ---
 name: arahan-video-konsisten
-description: Gunakan saat menyusun, memeriksa, atau merevisi isi file arahan-video agar storyboard, nuansa visual, prompt, dan timing konsisten dengan naskah final, riset, dan topik yang sedang dikerjakan; termasuk proyek sejarah-batik-indonesia.
+description: Gunakan saat menyusun, memeriksa, atau merevisi arahan video dan animasi agar storyboard, visual, gerak, audio pendukung, sinkronisasi, dan timing konsisten dengan naskah final serta riset.
 ---
 
 # Skill Konsistensi Arahan Video
