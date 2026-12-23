@@ -20,7 +20,7 @@ Tujuan bagian: menarik perhatian dalam 3-5 detik pertama dengan pertanyaan tenta
 
 #### Adegan 1.1 — Pembuka hook
 
-**Kutipan voice:** "Konon, madu yang ditemukan di makam Mesir kuno masih bisa dimakan setelah ribuan tahun. Benarkah?"
+**Kutipan voice:** "Konon, madu yang ditemukan di makam Mesir kuno masih bisa dimakan setelah ribuan tahun... Benarkah?"
 
 - Subjek dan fokus visual: estri madu berkuning keemasan dituangkan, di latar belakang siluet tabung makam Mesir yang samar.
 - Ekspresi/bahasa tubuh: tidak berlaku (tidak ada karakter manusia).
@@ -180,7 +180,7 @@ Tujuan bagian: memberi peringatan keselamatan dan menutup dengan pesan utama.
 
 #### Adegan 5.1 — Peringatan bayi
 
-**Kutipan voice:** "Dan satu hal penting: jangan berikan madu kepada bayi di bawah usia satu tahun karena risiko botulisme."
+**Kutipan voice:** "Dan satu hal penting: jangan berikan madu kepada bayi di bawah usia satu tahun, karena risiko botulisme."
 
 - Subjek dan fokus visual: siluet bayi kecil, tanda larangan (lingkaran merah dengan garis) di atas wadah madu.
 - Ekspresi/bahasa tubuh: tidak berlaku.

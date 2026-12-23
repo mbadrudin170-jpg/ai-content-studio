@@ -51,7 +51,7 @@ Baseline yang dipakai sebagian turn: `clear, conversational, natural`. Kalau ing
 Urutan mengikuti `naskah-voice.md`. Tag `<short pause>` hanya penanda jeda; kata tetap sama. Jika AI Studio tidak mendukung tag, hapus tag dan biarkan tanda baca; jangan mengubah kata.
 
 ```text
-Konon, madu yang ditemukan di makam Mesir kuno masih bisa dimakan setelah ribuan tahun. Benarkah?
+Konon, madu yang ditemukan di makam Mesir kuno masih bisa dimakan setelah ribuan tahun... Benarkah?
 
 Madu memang dikenal sangat tahan lama. Rahasianya ada pada kandungan gula yang tinggi dan sedikitnya air yang tersedia bagi mikroba. Kondisi ini membuat banyak mikroorganisme sulit berkembang.
 
@@ -69,7 +69,7 @@ Salah satunya adalah hidrogen peroksida. Senyawa ini dapat dihasilkan oleh enzim
 
 <short pause>Jadi, belum ada bukti bahwa madu dari makam Mesir masih layak dimakan setelah ribuan tahun.
 
-<short pause>Dan satu hal penting: jangan berikan madu kepada bayi di bawah usia satu tahun karena risiko botulisme.
+<short pause>Dan satu hal penting: jangan berikan madu kepada bayi di bawah usia satu tahun, karena risiko botulisme.
 
 Madu memang sangat tahan lama, tetapi bukan berarti tidak bisa rusak.
 ```
@@ -85,7 +85,7 @@ Untuk generate per turn, pisahkan blok sesuai tabel; gabungkan hasil saat editin
       "role": "user",
       "parts": [
         {
-          "text": "Konon, madu yang ditemukan di makam Mesir kuno masih bisa dimakan setelah ribuan tahun. Benarkah?",
+          "text": "Konon, madu yang ditemukan di makam Mesir kuno masih bisa dimakan setelah ribuan tahun... Benarkah?",
           "speechMetadata": {"style": "curious, conversational, natural"}
         }
       ]
