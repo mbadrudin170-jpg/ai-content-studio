@@ -1,0 +1,16 @@
+{
+    // See https://go.microsoft.com/fwlink/?LinkId=733558
+    // for the documentation about the tasks.json format
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Unduh folder .agents/skills",
+            "type": "shell",
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "command": "cd .agents && find skills -type f | grep -q . && zip -r ../agents-skills.zip skills && unzip -t ../agents-skills.zip && cd .. && cloudshell download \"$PWD/agents-skills.zip\"",
+            "problemMatcher": []
+        }
+    ]
+}
