@@ -1,6 +1,6 @@
 ---
 name: video-panjang-arahan-video
-description: Wajib digunakan saat membuat storyboard, arahan visual, kontinuitas, dan prompt animasi untuk keseluruhan video panjang.
+description: Wajib digunakan saat menyusun storyboard, arahan visual, animasi, serta arahan musik, ambience, SFX, sinkronisasi, dan mixing per adegan video panjang.
 ---
 
 # Skill Arahan Visual Video Panjang
