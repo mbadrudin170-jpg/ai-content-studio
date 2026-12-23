@@ -1,0 +1,1 @@
+/home/thefarmercompanyba/video_short/docs/.agents/rules/pemuatan_skill.md
