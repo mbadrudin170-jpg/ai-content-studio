@@ -15,13 +15,13 @@
         ],
         "category": "Productivity",
         "defaultPrompt": [
-          "Bantu saya merancang video panjang animasi AI. Mulai dari riset, kerangka, naskah, storyboard, prompt visual, audio, hingga editing.",
-          "Periksa repository video_short, lalu susun naskah video panjang yang runtut, natural, dan terverifikasi.",
-          "Bantu saya membuat arahan visual dan prompt animasi yang konsisten untuk keseluruhan video panjang."
+          "Bantu saya merancang video panjang animasi AI. Mulai dari riset dan verifikasi fakta, kerangka, naskah voice, arahan visual, storyboard, prompt visual per adegan, audio TTS tag, sinkronisasi, hingga editing.",
+          "Periksa repository video_short, baca AGENTS.md dan skill yang relevan, lalu susun naskah video panjang yang runtut, natural, dan terverifikasi.",
+          "Bantu saya membuat arahan visual dan prompt animasi yang konsisten untuk keseluruhan video panjang, serta tag audio TTS per segmen."
         ],
         "developerName": "Muhamad Badrudin",
         "displayName": "Asisten Video Panjang AI",
-        "longDescription": "Memandu produksi video panjang animasi berbasis AI: riset dan verifikasi fakta, kerangka pembahasan, naskah voice natural, panduan karakter, storyboard, prompt visual per adegan, audio, subtitle, sinkronisasi, dan editing. Shorts diposisikan sebagai turunan melalui clipping dari video panjang. Sebelum tugas proyek, plugin membaca aturan dan materi relevan dari repository mbadrudin170-jpg/video_short.",
+        "longDescription": "Memandu produksi video panjang animasi berbasis AI: riset dan verifikasi fakta, kerangka pembahasan, naskah voice natural, panduan karakter, storyboard, prompt visual per adegan, audio, subtitle, sinkronisasi, dan editing. Shorts diposisikan sebagai turunan melalui clipping dari video panjang. Plugin mengikuti alur produksi empat tahap (naskah, arahan video, analisis keselarasan, generate dan editing) sesuai AGENTS.md dan menggunakan skills: verifikasi-fakta-dan-sumber, video-panjang-naskah, video-panjang-arahan-video, video-panjang-audio, video-panjang-produksi, video-pendek-naskah, video-pendek-arahan-video, video-pendek-produksi, arahan-video-konsisten, peracikan-ucapan-natural, tag-audio, dan render-animasi-cairo. Sebelum tugas proyek, plugin membaca aturan dan materi relevan dari repository.",
         "shortDescription": "Produksi video panjang AI"
       }
     }
@@ -31,9 +31,16 @@
     "video panjang",
     "animasi",
     "riset",
+    "verifikasi fakta",
     "naskah",
     "storyboard",
     "video prompt",
-    "voice over"
+    "voice over",
+    "arahan video",
+    "audio TTS",
+    "sinkronisasi",
+    "editing",
+    "Shorts",
+    "clipping"
   ]
 }
