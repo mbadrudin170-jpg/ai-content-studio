@@ -16,6 +16,5 @@ Memastikan setiap konten memiliki file metadata khusus (misal `metadata-youtube.
 
 1. Setiap konten wajib memiliki file metadata khusus di folder kontennya.
 2. Isi minimal: judul, deskripsi, tag, kategori.
-3. Pilih kategori dari daftar resmi YouTube yang paling relevan.
-4. Tambahkan playlist bila konten masuk seri/topik tertentu.
+3. Pilih kategori dari daftar resmi YouTube yang paling relevan. Daftar kategori yang dapat dipilih: Berita & Politik, Blog & Orang, Cara & Gaya, Film & Animasi, Game, Hewan & Peliharaan, Hiburan, Komedi, Mobil & Kendaraan, Musik, Nonprofit & Aktivisme, Olahraga, Pendidikan, Perjalanan & Acara.4. Tambahkan playlist bila konten masuk seri/topik tertentu.
 5. Subtitle/caption: teks singkat dan menarik, sinkron narasi, maksimal 1-2 baris, font bersih, kontras tinggi, posisi tidak terlalu bawah, ukuran tidak terlalu besar, tanpa mengubah isi naskah.6. Jangan menulis ulang naskah pada metadata; gunakan ringkasan dan kata kunci.
