@@ -11,7 +11,7 @@ Melakukan audit menyeluruh terhadap seluruh dokumen dalam satu folder konten aga
 Contoh pemanggilan:
 
 - `/sinkronisasi angklung`
-- `/sinkronisasi video_short/angklung`
+- `/sinkronisasi video_short/edukasi/angklung`
 - `/sinkronisasi video_panjang/sejarah-batik`
 
 Perintah ini adalah audit dan diskusi kesiapan, bukan perintah untuk langsung mengubah dokumen atau men-generate media.

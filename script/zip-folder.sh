@@ -6,7 +6,7 @@
 #   ./script/zip-folder.sh
 #
 # Script meminta path folder. Path relatif diuji terhadap root repository,
-# misalnya video_short/angklung. Hasil disimpan di:
+# misalnya video_short/edukasi/angklung. Hasil disimpan di:
 #   <root>/konten_final/<nama-folder>.zip
 #
 # Jika nama zip sudah ada, script menambahkan timestamp agar tidak menimpa.
@@ -29,7 +29,7 @@ if ! command -v zip >/dev/null 2>&1; then
   exit 1
 fi
 
-read -r -p "Masukkan folder yang ingin dikzip (contoh: video_short/angklung): " INPUT || exit 1
+read -r -p "Masukkan folder yang ingin dikzip (contoh: video_short/edukasi/angklung): " INPUT || exit 1
 INPUT="$(trim "$INPUT")"
 
 if [[ -z "$INPUT" ]]; then

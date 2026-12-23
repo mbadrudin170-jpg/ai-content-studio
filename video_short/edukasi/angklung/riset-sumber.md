@@ -53,4 +53,4 @@ Status file: catatan riset (bukan naskah voice, bukan arahan video)
 - K3: laman PKBM Al-Fattah menyebut pengakuan UNESCO 2010 dengan nama "Masterpiece of the Oral and Intangible Heritage of Humanity", berbeda dari frasa "Warisan Budaya Takbenda Manusia" pada catatan Wikipedia. Laman ini hanya mendukung tahun 2010 sebagai pengakuan UNESCO, bukan menetapkan nama resmi; konfirmasi langsung ke UNESCO tetap disarankan.
 - Fungsi ritual (memanggil hujan dan ritual kesuburan) yang disebut laman PKBM Al-Fattah bersifat umum dan tanpa rujukan spesifik, sehingga tidak dipakai sebagai bukti tambahan untuk K9/K10.
 - Tidak ada klaim yang diklaim sebagai "Salah" dalam cakupan yang telah diperiksa.
-- Simpan file ini sebagai `riset-sumber.md` di `video_short/angklung/`. Jangan menambahkan sumber atau catatan riset ke `naskah-voice.md`.
+- Simpan file ini sebagai `riset-sumber.md` di `video_short/edukasi/angklung/`. Jangan menambahkan sumber atau catatan riset ke `naskah-voice.md`.
