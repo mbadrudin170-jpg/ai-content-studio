@@ -13,11 +13,14 @@
 # di direktori tujuan yang diberikan jika diperlukan.
 #
 # Penggunaan:
-#   ./unduh_skill.sh [direktori_tujuan]
+#   ./script/unduh_skill.sh [direktori_tujuan]
+#
+# Script ini berada di folder script/; root repository adalah satu tingkat di atasnya.
 
 set -euo pipefail
 
-REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+REPO_ROOT="$(cd "${SCRIPT_DIR}/.." && pwd)"
 SKILLS_DIR="${REPO_ROOT}/.agents/skills"
 DEST_DIR="${1:-${REPO_ROOT}/skill-zip}"
 TIMESTAMP="$(date +%Y%m%d-%H%M%S)"

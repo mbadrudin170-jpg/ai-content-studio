@@ -9,7 +9,7 @@
             "options": {
                 "cwd": "${workspaceFolder}"
             },
-            "command": "./unduh_skill.sh",
+            "command": "./script/unduh_skill.sh",
             "problemMatcher": []
         }
     ]

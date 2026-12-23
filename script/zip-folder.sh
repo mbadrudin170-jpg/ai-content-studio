@@ -1,0 +1,107 @@
+#!/usr/bin/env bash
+#
+# zip-folder.sh - Membuat zip dari folder yang dipakai dan menyimpannya di konten_final.
+#
+# Penggunaan:
+#   ./script/zip-folder.sh
+#
+# Script meminta path folder. Path relatif diuji terhadap root repository,
+# misalnya video_short/angklung. Hasil disimpan di:
+#   <root>/konten_final/<nama-folder>.zip
+#
+# Jika nama zip sudah ada, script menambahkan timestamp agar tidak menimpa.
+
+set -euo pipefail
+
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+REPO_ROOT="$(cd "${SCRIPT_DIR}/.." && pwd)"
+OUTPUT_DIR="${REPO_ROOT}/konten_final"
+
+trim() {
+  local s="$1"
+  s="${s#"${s%%[![:space:]]*}"}"
+  s="${s%"${s##*[![:space:]]}"}"
+  printf '%s' "$s"
+}
+
+if ! command -v zip >/dev/null 2>&1; then
+  echo "Error: perintah 'zip' tidak ditemukan. Pasang zip terlebih dahulu." >&2
+  exit 1
+fi
+
+read -r -p "Masukkan folder yang ingin dikzip (contoh: video_short/angklung): " INPUT || exit 1
+INPUT="$(trim "$INPUT")"
+
+if [[ -z "$INPUT" ]]; then
+  echo "Error: input tidak boleh kosong." >&2
+  exit 1
+fi
+
+# Perpanjangan sederhana untuk ~
+if [[ "$INPUT" == "~" ]]; then
+  INPUT="$HOME"
+elif [[ "$INPUT" == "~/"* ]]; then
+  INPUT="${HOME}${INPUT#\~}"
+fi
+
+# Bersihkan slash di akhir, kecuali root.
+while [[ "$INPUT" == */ && "$INPUT" != "/" ]]; do
+  INPUT="${INPUT%/}"
+done
+
+if [[ "$INPUT" == /* ]]; then
+  TARGET="$INPUT"
+else
+  TARGET="${REPO_ROOT}/${INPUT}"
+fi
+
+if [[ ! -d "$TARGET" ]]; then
+  echo "Error: folder tidak ditemukan: $TARGET" >&2
+  exit 1
+fi
+
+TARGET="$(cd "$TARGET" && pwd -P)"
+
+if [[ "$TARGET" == "$REPO_ROOT" ]]; then
+  echo "Error: tidak boleh mengzip root repository." >&2
+  exit 1
+fi
+
+NAME="$(basename "$TARGET")"
+if [[ -z "$NAME" || "$NAME" == "." || "$NAME" == ".." ]]; then
+  echo "Error: nama folder tidak valid." >&2
+  exit 1
+fi
+
+mkdir -p "$OUTPUT_DIR"
+
+BASE_OUTPUT="${OUTPUT_DIR}/${NAME}.zip"
+OUTPUT="$BASE_OUTPUT"
+if [[ -e "$OUTPUT" ]]; then
+  STAMP="$(date +%Y%m%d-%H%M%S)"
+  OUTPUT="${OUTPUT_DIR}/${NAME}-${STAMP}.zip"
+  N=2
+  while [[ -e "$OUTPUT" ]]; do
+    OUTPUT="${OUTPUT_DIR}/${NAME}-${STAMP}-${N}.zip"
+    N=$((N + 1))
+  done
+fi
+
+# Jangan izinkan output berada di dalam folder yang dikzip.
+case "$OUTPUT/" in
+  "${TARGET}/"*)
+    echo "Error: folder output berada di dalam folder yang dikzip." >&2
+    exit 1
+    ;;
+esac
+
+echo "Folder : $TARGET"
+echo "Output : $OUTPUT"
+
+if ! (cd "$(dirname "$TARGET")" && zip -r -q "$OUTPUT" "$NAME"); then
+  rm -f "$OUTPUT"
+  echo "Error: gagal membuat zip." >&2
+  exit 1
+fi
+
+echo "Selesai: $OUTPUT"
