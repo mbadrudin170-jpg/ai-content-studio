@@ -1,1 +1,0 @@
-/home/thefarmercompanyba/video_short/docs/react_expo/eslint.config.js
