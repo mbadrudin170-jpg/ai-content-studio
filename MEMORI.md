@@ -1,6 +1,14 @@
 # Memori Proyek video_short
 
-> Diperbarui: 2026-12-23 02:40:14 WIB (Asia/Jakarta)
+> Diperbarui: 2026-12-23 08:34 WIB (Asia/Jakarta)
+
+### Konvensi Arahan Voice
+
+- Arahan voice wajib disimpan di `<topik>/arahan-voice/`, satu file per situs/AI tool: `arahan-audio-<tool>.md` (mis. `arahan-audio-google-ai-studio.md` atau `arahan-audio-elevenlabs.md`).
+- Setiap file memuat header yang menyebut situs/alat, model, format tag, dan naskah yang dihubungkan. Jangan menggabungkan dua situs/AI tool dalam satu file atau satu voice.
+- Root topik bukan tempat arahan voice utama. File `arahan-audio.md` lama dipindah ke `arahan-voice/`, diberi nama sesuai tool, dan referensi diperbarui.
+- Untuk `madu-tahan-lama`: file voice adalah `arahan-voice/arahan-audio-google-ai-studio.md` (Gemini), dengan 11 paragraf/11 turn dan transkrip sinkron dengan `naskah-voice.md`. `arahan-video.md` disusun ulang dengan 11 adegan mengikuti urutan naskah, termasuk penyimpanan sebelum transisi mitos.
+- Catatan sebelum generate madu: kalimat tentang cairan di makam Yuya/Thuya sebagai minyak jarak belum tercantum di `riset-sumber.md`; sumber yang dipakai hanya menyatakan kasus lain berisi zat lain atau jejak kimia. Verifikasi atau ganti kalimat itu sebelum generate.
 
 ### Pembagian Dokumen Produksi
 
