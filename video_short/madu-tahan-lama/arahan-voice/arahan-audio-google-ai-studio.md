@@ -2,7 +2,7 @@
 
 - Situs/alat: Google AI Studio (Gemini TTS)
 - Topik: `video_short/madu-tahan-lama`
-- Naskah: `../naskah-voice.md` (9 paragraf)
+- Naskah: `../naskah-voice.md` (11 paragraf)
 - Format: tag inline `<...>` dan style per turn; bukan format ElevenLabs `[...]`
 - Berkas ini khusus Google AI Studio/Gemini. Bukan untuk ElevenLabs atau situs/AI tool lain.
 
@@ -33,39 +33,45 @@
 | Turn | Isi | Style | Catatan |
 |---|---|---|---|
 | 1 | Hook mitos madu Makam Mesir | `curious, conversational, natural` | Nada penasaran, tidak sensasional |
-| 2 | Madu tahan lama: gula, air, asam, antibakteri | `clear, informative, conversational` | Baseline edukatif |
-| 3 | Enzim glukosa oksidase dan hidrogen peroksida | `clear, informative, conversational` | Uji pembacaan istilah |
-| 4 | Batasan madu, fermentasi, penyimpanan | `calm, practical, clear` | Nada praktis, tidak menghakimi |
-| 5 | Lanjutan ke madu makam Mesir | `curious, conversational, natural` | Transisi pertanyaan |
-| 6 | Temuan Tutankhamun dan minyak jarak | `measured, investigative, clear` | Serius, tidak dramatis |
-| 7 | Belum ada bukti madu layak makan | `clear, conclusive, calm` | Penegasan tanpa terburu-buru |
-| 8 | Peringatan bayi di bawah satu tahun | `direct, caring, clear` | Jelas dan hangat |
-| 9 | Penutup: fakta vs cerita kuno | `warm, conclusive, natural` | Tenang, tidak mengulang |
+| 2 | Madu tahan lama: gula, air, mikroorganisme | `clear, informative, conversational` | Baseline edukatif |
+| 3 | Sifat asam dan senyawa antibakteri | `clear, informative, conversational` | Nada informatif |
+| 4 | Enzim glukosa oksidase dan hidrogen peroksida | `clear, informative, conversational` | Uji pembacaan istilah |
+| 5 | Batasan madu, fermentasi, penyimpanan | `calm, practical, clear` | Nada praktis, tidak menghakimi |
+| 6 | Transisi ke madu makam Mesir | `curious, conversational, natural` | Transisi pertanyaan |
+| 7 | Temuan Tutankhamun | `measured, investigative, clear` | Serius, tidak dramatis |
+| 8 | Cairan Yuya dan Thuya: minyak jarak, bukan madu | `measured, investigative, clear` | Netral, tidak menyimpulkan madu layak makan |
+| 9 | Belum ada bukti madu layak makan | `clear, conclusive, calm` | Penegasan tanpa terburu-buru |
+| 10 | Peringatan bayi di bawah satu tahun | `direct, caring, clear` | Jelas dan hangat |
+| 11 | Penutup: fakta vs cerita kuno | `warm, conclusive, natural` | Tenang, tidak mengulang |
 
-Baseline yang dipakai sebagian turn: `clear, conversational, natural`. Kalau ingin lebih konsisten, pakai baseline itu di semua turn dan hanya ubah turn 1, 4, 6, 7, 8, 9 bila perlu.
+Baseline yang dipakai sebagian turn: `clear, conversational, natural`. Kalau ingin lebih konsisten, pakai baseline itu di semua turn dan hanya ubah turn 1, 5, 6, 7, 8, 9, 10, 11 bila perlu.
 
 ## 4. Transkrip dengan tag
 
 Urutan mengikuti `naskah-voice.md`. Tag `<short pause>` hanya penanda jeda; kata tetap sama. Jika AI Studio tidak mendukung tag, hapus tag dan biarkan tanda baca; jangan mengubah kata.
 
 ```text
-Konon, madu dari makam Mesir kuno masih bisa dimakan setelah ribuan tahun. Benarkah?
+Konon, madu yang ditemukan di makam Mesir kuno masih bisa dimakan setelah ribuan tahun. Benarkah?
 
-Madu memang dikenal sangat tahan lama. Kandungan gulanya tinggi, sementara air yang tersedia bagi mikroba sangat sedikit. Sifat asam dan senyawa antibakteri alami juga membantu menghambat pertumbuhan mikroba.
+Madu memang dikenal sangat tahan lama. Rahasianya ada pada kandungan gula yang tinggi dan sedikitnya air yang tersedia bagi mikroba. Kondisi ini membuat banyak mikroorganisme sulit berkembang.
 
-Salah satunya adalah hidrogen peroksida, yang dapat dihasilkan melalui kerja enzim glukosa oksidase.
+Selain itu, madu memiliki sifat asam dan beberapa senyawa yang dapat menghambat pertumbuhan mikroba.
 
-<short pause>Namun, madu bukan berarti kebal terhadap kerusakan. Jika menyerap terlalu banyak air atau tercemar, madu bisa mengalami fermentasi. Karena itu, simpan dalam wadah tertutup dan gunakan sendok yang bersih serta kering.
+Salah satunya adalah hidrogen peroksida. Senyawa ini dapat dihasilkan oleh enzim glukosa oksidase ketika madu diencerkan. Jadi, madu memiliki beberapa mekanisme alami yang membuatnya lebih tahan terhadap kerusakan.
 
-<short pause>Lalu, bagaimana dengan madu makam Mesir?
+<short pause>Namun, bukan berarti madu tidak bisa rusak. Jika kadar airnya meningkat, ragi yang tahan terhadap gula dapat berkembang dan memicu fermentasi. Karena itu, madu sebaiknya disimpan dalam wadah tertutup dan diambil menggunakan sendok yang bersih serta kering.
 
-Di makam Tutankhamun ditemukan wadah bertuliskan madu berkualitas baik. Namun, isinya hampir kosong dan hanya menyisakan jejak bahan kering. Pengujian kimia saat itu tidak berhasil memastikan bahwa jejak tersebut masih merupakan madu. Bahkan, cairan lain yang sempat dikira madu ternyata adalah minyak jarak.
+<short pause>Lalu, bagaimana dengan madu dari makam Mesir?
+
+<short pause>Di makam Tutankhamun ditemukan dua wadah yang diberi keterangan madu berkualitas baik. Namun, wadah tersebut hampir kosong dan hanya menyisakan bahan kering. Pengujian kimia tidak berhasil memastikan bahwa sisa tersebut masih merupakan madu.
+
+<short pause>Sementara itu, cairan yang ditemukan di makam Yuya dan Thuya ternyata diidentifikasi sebagai minyak jarak, bukan madu.
 
 <short pause>Jadi, belum ada bukti bahwa madu dari makam Mesir masih layak dimakan setelah ribuan tahun.
 
-<short pause>Dan ingat, jangan berikan madu kepada bayi di bawah satu tahun karena risiko botulisme.
+<short pause>Dan satu hal penting: jangan berikan madu kepada bayi di bawah usia satu tahun karena risiko botulisme.
 
-Madu memang bisa bertahan sangat lama, tetapi cerita kuno tetap perlu dibuktikan.
+Madu memang sangat tahan lama, tetapi bukan berarti tidak bisa rusak.
 ```
 
 Untuk generate per turn, pisahkan blok sesuai tabel; gabungkan hasil saat editing. Satu request panjang boleh dipakai bila style diinginkan konsisten, tetapi perubahan gaya di tengah teks tidak akan sesuai style per turn.
@@ -79,7 +85,7 @@ Untuk generate per turn, pisahkan blok sesuai tabel; gabungkan hasil saat editin
       "role": "user",
       "parts": [
         {
-          "text": "Konon, madu dari makam Mesir kuno masih bisa dimakan setelah ribuan tahun. Benarkah?",
+          "text": "Konon, madu yang ditemukan di makam Mesir kuno masih bisa dimakan setelah ribuan tahun. Benarkah?",
           "speechMetadata": {"style": "curious, conversational, natural"}
         }
       ]
@@ -98,7 +104,7 @@ Contoh ini ilustrasi; sesuaikan nama model/voice/field dengan antarmuka Google A
 
 ## 6. Catatan pengucapan dan kualitas
 
-- Uji dulu pembacaan: `Tutankhamun`, `glukosa oksidase`, `hidrogen peroksida`, `fermentasi`, `botulisme`.
+- Uji dulu pembacaan: `Tutankhamun`, `glukosa oksidase`, `hidrogen peroksida`, `fermentasi`, `botulisme`, `Yuya`, `Thuya`, `minyak jarak`.
 - Jika ada istilah yang salah dibaca, ubah transkrip secara eksplisit, catat alasannya, dan sinkronkan dengan `naskah-voice.md`/audit. Jangan mengubah fakta hanya agar terdengar bagus.
 - Musik/efek suara tidak dimasukkan ke file ini; buat di editing bila perlu.
 - Periksa hasil: tidak terpotong, tidak tumpang tindih, satu voice, style konsisten, dan kata sesuai naskah.
@@ -106,7 +112,7 @@ Contoh ini ilustrasi; sesuaikan nama model/voice/field dengan antarmuka Google A
 
 ## 7. Sinkronisasi dan gerbang
 
-- Urutan turn di sini mengikuti `naskah-voice.md`.
-- Periksa `arahan-video.md`: bagian penyimpanan (4.1) saat ini berada setelah bagian mitos (3.3), sedangkan naskah menaruh penyimpanan sebelum transisi ke mitos. Sebelum generate, samakan urutan visual dengan naskah atau konfirmasi perubahan urutan pada naskah.
+- Urutan turn di sini mengikuti `naskah-voice.md`; ada 11 paragraf dan 11 turn.
+- `arahan-video.md` disusun ulang agar urutan adegan mengikuti naskah, termasuk bagian penyimpanan sebelum transisi ke mitos Makam Mesir.
 - Generate hanya setelah audit keselarasan `LULUS`. File ini bukan bukti audit.
 - Setelah generate, sinkronkan audio dengan visual dan periksa kembali durasi/jeda.

@@ -14,12 +14,13 @@
 
 ## Struktur bagian
 
-### Bagian 1 — Hook dan klaim populer
+### Bagian 1 — Hook dan klaim populer (0–7 detik)
 
-Tujuan bagian: menarik perhatian dalam 3-5 detik pertama dengan pertanyaan tentang mitos madu Makam Mesir. Rentang waktu: 0–7 detik.
+Tujuan bagian: menarik perhatian dalam 3-5 detik pertama dengan pertanyaan tentang mitos madu Makam Mesir.
 
 #### Adegan 1.1 — Pembuka hook
-**Kutipan voice:** "Konon, madu dari makam Mesir kuno masih bisa dimakan setelah ribuan tahun. Benarkah?"
+
+**Kutipan voice:** "Konon, madu yang ditemukan di makam Mesir kuno masih bisa dimakan setelah ribuan tahun. Benarkah?"
 
 - Subjek dan fokus visual: estri madu berkuning keemasan dituangkan, di latar belakang siluet tabung makam Mesir yang samar.
 - Ekspresi/bahasa tubuh: tidak berlaku (tidak ada karakter manusia).
@@ -33,12 +34,13 @@ Tujuan bagian: menarik perhatian dalam 3-5 detik pertama dengan pertanyaan tenta
 - Prompt video: "aliran madu lembut dari estri, kamera zoom in perlahan, tabung makam samar redup di latar belakang."
 - Batasan kontinu: warna madu konsisten kuning emas, tidak menambahkan karakter manusia.
 
-### Bagian 2 — Kenapa madu tahan lama
+### Bagian 2 — Kenapa madu tahan lama (7–22 detik)
 
-Tujuan bagian: menjelaskan alasan ilmiah madu tahan lama secara alami. Rentang waktu: 7–22 detik.
+Tujuan bagian: menjelaskan alasan ilmiah madu tahan lama secara alami.
 
-#### Adegan 2.1 — Kandungan gula dan air
-**Kutipan voice:** "Madu memang dikenal sangat tahan lama. Kandungan gulanya tinggi, sementara air yang tersedia bagi mikroba sangat sedikit."
+#### Adegan 2.1 — Kandungan gula, air, dan mikroorganisme
+
+**Kutipan voice:** "Madu memang dikenal sangat tahan lama. Rahasianya ada pada kandungan gula yang tinggi dan sedikitnya air yang tersedia bagi mikroba. Kondisi ini membuat banyak mikroorganisme sulit berkembang."
 
 - Subjek dan fokus visual: ilustrasi molekular gula (persegi panjang kuning) dan titik air kecil di sekitarnya, latar putih.
 - Ekspresi/bahasa tubuh: tidak berlaku.
@@ -53,7 +55,8 @@ Tujuan bagian: menjelaskan alasan ilmiah madu tahan lama secara alami. Rentang w
 - Batasan kontinu: jangan menggambarkan mikroba sebagai monster atau menakutkan, tetap ilustratif dan sederhana.
 
 #### Adegan 2.2 — Sifat asam dan antibakteri alami
-**Kutipan voice:** "Sifat asam dan senyawa antibakteri alami juga membantu menghambat pertumbuhan mikroba."
+
+**Kutipan voice:** "Selain itu, madu memiliki sifat asam dan beberapa senyawa yang dapat menghambat pertumbuhan mikroba."
 
 - Subjek dan fokus visual: ilustrasi molekul asam dan senyawa antibakteri (bentuk sederhana kuning-coklat), mikroba abu-abu terhalang di sekitarnya, latar putih.
 - Ekspresi/bahasa tubuh: tidak berlaku.
@@ -68,11 +71,12 @@ Tujuan bagian: menjelaskan alasan ilmiah madu tahan lama secara alami. Rentang w
 - Batasan kontinu: jangan menggambarkan mikroba sebagai monster atau menakutkan, tetap ilustratif dan sederhana.
 
 #### Adegan 2.3 — Enzim lebah dan peroksida hidrogen
-**Kutipan voice:** "Salah satunya adalah hidrogen peroksida, yang dapat dihasilkan melalui kerja enzim glukosa oksidase."
+
+**Kutipan voice:** "Salah satunya adalah hidrogen peroksida. Senyawa ini dapat dihasilkan oleh enzim glukosa oksidase ketika madu diencerkan. Jadi, madu memiliki beberapa mekanisme alami yang membuatnya lebih tahan terhadap kerusakan."
 
 - Subjek dan fokus visual: ilustrasi lebah sederhana dan simbol enzim (bentuk kunci yang membuka bekas), bakteri berwarna abu-abu menyusut.
 - Ekspresi/bahasa tubuh: tidak berlaku.
-- Aksi, kondisi awal, urutan gerak, dan kondisi akhir: enzim dari lebah mengaktifkan reaksi, bakteri berkurang jumlahnya.
+- Aksi, kondisi awal, urutan gerak, dan kondisi akhir: enzim dari lebah mengaktifkan reaksi saat madu diencerkan, bakteri berkurang jumlahnya.
 - Latar, waktu, properti, dan suasana: latar biru muda, properti lebah, enzim, dan bakteri, suasana edukatif.
 - Pencahayaan/warna: pencahayaan cerah, dominan biru muda, coklat keemasan, dan abu-abu.
 - Kamera/komposisi: medium shot, kamera diam, fokus pada interaksi enzim dan bakteri.
@@ -82,12 +86,33 @@ Tujuan bagian: menjelaskan alasan ilmiah madu tahan lama secara alami. Rentang w
 - Prompt video: "enzim bergerak mengaktifkan reaksi, bakteri menyusut, kamera diam."
 - Batasan kontinu: bakteri digambarkan sederhana, tidak menakutkan, enzim sebagai simbol abstrak.
 
-### Bagian 3 — Pembongkaran mitos Makam Mesir
+### Bagian 3 — Batasan madu dan penyimpanan (22–31 detik)
 
-Tujuan bagian: membenarkan klaim tentang madu makam Mesir yang tidak terbukti. Rentang waktu: 22–37 detik.
+Tujuan bagian: menjelaskan bahwa madu bisa rusak dan cara menyimpannya dengan benar.
 
-#### Adegan 3.1 — Pertanyaan tentang makam Mesir
-**Kutipan voice:** "Lalu, bagaimana dengan madu makam Mesir?"
+#### Adegan 3.1 — Batasan madu, fermentasi, dan penyimpanan
+
+**Kutipan voice:** "Namun, bukan berarti madu tidak bisa rusak. Jika kadar airnya meningkat, ragi yang tahan terhadap gula dapat berkembang dan memicu fermentasi. Karena itu, madu sebaiknya disimpan dalam wadah tertutup dan diambil menggunakan sendok yang bersih serta kering."
+
+- Subjek dan fokus visual: wadah madu dengan tutup ditutup erat, tetesan air menjauhi wadah, sendok bersih dan kering di samping wadah; ilustrasi kecil ragi/fermentasi di latar tampak ditahan.
+- Ekspresi/bahasa tubuh: tidak berlaku.
+- Aksi, kondisi awal, urutan gerak, dan kondisi akhir: tutup wadah ditutup erat, tetesan air bergerak menjauh, sendok bersih dan kering tetap di samping.
+- Latar, waktu, properti, dan suasana: latar putih, properti wadah madu, tutup, tetesan air, dan sendok, suasana praktis.
+- Pencahayaan/warna: pencahayaan rata, dominan putih dan kuning emas.
+- Kamera/komposisi: close-up wadah madu, kamera diam.
+- Gerakan animasi: tutup ditutup erat, tetesan air bergerak menjauh, ilustrasi ragi tenang.
+- Transisi: potong langsung ke pertanyaan tentang madu makam Mesir.
+- Prompt gambar/keyframe: "wadah madu kaca dengan tutup rapat, tetesan air menjauh, sendok bersih dan kering di samping, latar putih, ilustrasi 2D bersih, warna kuning emas dan putih."
+- Prompt video: "tutup wadah ditutup erat, tetesan air bergerak menjauh, kamera diam."
+- Batasan kontinu: jangan menunjukkan madu yang basah atau terkontaminasi air, wadah selalu tertutup.
+
+### Bagian 4 — Pembongkaran mitos Makam Mesir (31–48 detik)
+
+Tujuan bagian: menyatakan bahwa klaim madu makam Mesir masih layak makan tidak terbukti, dengan jelasan temuan dan kasus lain.
+
+#### Adegan 4.1 — Pertanyaan tentang makam Mesir
+
+**Kutipan voice:** "Lalu, bagaimana dengan madu dari makam Mesir?"
 
 - Subjek dan fokus visual: siluet tabung makam Mesir dengan tanda tanya besar, latar pasir atau coklat muda.
 - Ekspresi/bahasa tubuh: tidak berlaku.
@@ -101,22 +126,40 @@ Tujuan bagian: membenarkan klaim tentang madu makam Mesir yang tidak terbukti. R
 - Prompt video: "tanda tanya muncul, kamera diam."
 - Batasan kontinu: jangan menggambarkan madu di dalam makam sebagai fakta, tanda tanya menunjukkan tidak terbukti.
 
-#### Adegan 3.2 — Penemuan di makam Tutankhamun
-**Kutipan voice:** "Di makam Tutankhamun ditemukan wadah bertuliskan madu berkualitas baik. Namun, isinya hampir kosong dan hanya menyisakan jejak bahan kering. Pengujian kimia saat itu tidak berhasil memastikan bahwa jejak tersebut masih merupakan madu. Bahkan, cairan lain yang sempat dikira madu ternyata adalah minyak jarak."
+#### Adegan 4.2 — Temuan di makam Tutankhamun
 
-- Subjek dan fokus visual: siluet tabung makam Mesir, wadah madu yang hampir kosong dengan jejak bahan kering di dasar, ilustrasi cairan lain (minyak jarak) sebagai penjelasan alternatif.
+**Kutipan voice:** "Di makam Tutankhamun ditemukan dua wadah yang diberi keterangan madu berkualitas baik. Namun, wadah tersebut hampir kosong dan hanya menyisakan bahan kering. Pengujian kimia tidak berhasil memastikan bahwa sisa tersebut masih merupakan madu."
+
+- Subjek dan fokus visual: siluet tabung makam Mesir, dua wadah bertuliskan "madu berkualitas baik" yang hampir kosong dengan jejak bahan kering di dasar, ilustrasi uji kimia sebagai penjelasan alternatif.
 - Ekspresi/bahasa tubuh: tidak berlaku.
-- Aksi, kondisi awal, urutan gerak, dan kondisi akhir: tabung makam dan wadah ditampilkan, wadah tampak hampir kosong dengan jejak kering di dasar, cairan lain ditunjukkan sebagai bukan madu.
-- Latar, waktu, properti, dan suasana: latar pasir atau coklat muda, properti tabung makam, wadah madu, dan jejak bahan kering, suasana penyelidikan arkeologis.
+- Aksi, kondisi awal, urutan gerak, dan kondisi akhir: dua wadah ditampilkan, tutupnya terasa sepuh, isi hampir kosong dengan jejak kering di dasar, lalu penanda uji kimia muncul tanpa hasil konfirmasi.
+- Latar, waktu, properti, dan suasana: latar pasir atau coklat muda, properti tabung makam, dua wadah, jejak bahan kering, dan alat uji sederhana, suasana penyelidikan arkeologis.
 - Pencahayaan/warna: pencahayaan cerah, dominan coklat muda, kuning, dan abu-abu.
-- Kamera/komposisi: medium shot tabung makam dan wadah, kamera diam.
-- Gerakan animasi: wadah tampak hampir kosong, jejak bahan kering terlihat di dasar, penanda cairan lain muncul redup.
-- Transisi: potong langsung ke kesimpulan bahwa tidak ada bukti.
-- Prompt gambar/keyframe: "siluet tabung makam Mesir, wadah madu hampir kosong dengan jejak bahan kering di dasar, latar coklat muda, ilustrasi 2D bersih, gaya edukatif, warna coklat, kuning, abu-abu."
+- Kamera/komposisi: medium shot dua wadah dan tabung makam, kamera diam.
+- Gerakan animasi: wadah tampak hampir kosong, jejak bahan kering terlihat di dasar, ikon uji kimia muncul redup.
+- Transisi: potong langsung ke kasus lain yang sempat dikira madu.
+- Prompt gambar/keyframe: "dua wadah berlabel madu berkualitas baik yang hampir kosong dengan jejak bahan kering, siluet tabung makam Mesir, latar coklat muda, ilustrasi 2D bersih, gaya edukatif, warna coklat, kuning, abu-abu."
 - Prompt video: "wadah tampak hampir kosong, jejak kering terlihat di dasar, kamera diam."
 - Batasan kontinu: jangan menggambarkan madu layak makan di dalam makam sebagai fakta, wadah hampir kosong menunjukkan tidak ada madu layak makan.
 
-#### Adegan 3.3 — Tidak ada bukti
+#### Adegan 4.3 — Kisah lain: cairan bukan madu
+
+**Kutipan voice:** "Sementara itu, cairan yang ditemukan di makam Yuya dan Thuya ternyata diidentifikasi sebagai minyak jarak, bukan madu."
+
+- Subjek dan fokus visual: siluet makam kuno dengan beberapa wadah tersegel, satu wadah ditandai cairan minyak jarak, tanda silang merah pada label "madu".
+- Ekspresi/bahasa tubuh: tidak berlaku.
+- Aksi, kondisi awal, urutan gerak, dan kondisi akhir: beberapa wadah ditampilkan, salah satu berisi cairan berwarna coklat, lalu labelnya berganti menjadi "minyak jarak" dan label "madu" mencoret.
+- Latar, waktu, properti, dan suasana: latar pasir atau coklat tua, properti wadah tersegel dan label, suasana netral dan investigatif.
+- Pencahayaan/warna: pencahayaan cerah, dominan coklat tua, kuning, dan abu-abu.
+- Kamera/komposisi: medium shot deretan wadah, kamera diam.
+- Gerakan animasi: label berubah dari "madu" menjadi "minyak jarak", tanda silang muncul pada label madu.
+- Transisi: potong langsung ke kesimpulan bahwa tidak ada bukti.
+- Prompt gambar/keyframe: "beberapa wadah tersegel di makam kuno, satu wadah berisi cairan coklat berlabel minyak jarak, label madu dicoret dengan tanda silang merah, latar coklat tua, ilustrasi 2D bersih, gaya edukatif, warna coklat, kuning, abu-abu."
+- Prompt video: "label berubah dari madu menjadi minyak jarak, tanda silang muncul, kamera diam."
+- Batasan kontinu: jangan menampilkan wajah tokoh atau rekaman dokumen; gunakan siluet makam dan wadah. Jangan menyajikan cairan itu sebagai madu layak makan.
+
+#### Adegan 4.4 — Tidak ada bukti
+
 **Kutipan voice:** "Jadi, belum ada bukti bahwa madu dari makam Mesir masih layak dimakan setelah ribuan tahun."
 
 - Subjek dan fokus visual: siluet tabung makam Mesir dengan tanda tanya besar, ilustrasi wadah madu kosong.
@@ -126,32 +169,18 @@ Tujuan bagian: membenarkan klaim tentang madu makam Mesir yang tidak terbukti. R
 - Pencahayaan/warna: pencahayaan cerah, dominan coklat muda, kuning, dan abu-abu.
 - Kamera/komposisi: medium shot tabung makam, kamera diam dengan tanda tanya muncul.
 - Gerakan animasi: tanda tanya berkedip, wadah madu tampak kosong.
-- Transisi: potong langsung ke peringatan penyimpanan.
+- Transisi: potong langsung ke peringatan bayi.
 - Prompt gambar/keyframe: "siluet tabung makam Mesir dengan tanda tanya besar, wadah madu kosong, latar coklat muda, ilustrasi 2D bersih, gaya edukatif, warna coklat, kuning, abu-abu."
 - Prompt video: "tanda tanya muncul, wadah madu tampak kosong, kamera diam."
-- Batasan kontinu: jangan menggambarkan madu di dalam makam sebagai fakta, tanda tanya menunjukkan tidak terbukti.
+- Batasan kontinu: jangan menggambarkan madu layak makan di dalam makam sebagai fakta, tanda tanya menunjukkan tidak ada bukti.
 
-### Bagian 4 — Penyimpanan dan peringatan
+### Bagian 5 — Peringatan bayi dan kesimpulan (48–58 detik)
 
-Tujuan bagian: saran penyimpanan yang benar dan peringatan bayi. Rentang waktu: 37–50 detik.
+Tujuan bagian: memberi peringatan keselamatan dan menutup dengan pesan utama.
 
-#### Adegan 4.1 — Batasan madu dan penyimpanan
-**Kutipan voice:** "Namun, madu bukan berarti kebal terhadap kerusakan. Jika menyerap terlalu banyak air atau tercemar, madu bisa mengalami fermentasi. Karena itu, simpan dalam wadah tertutup dan gunakan sendok yang bersih serta kering."
+#### Adegan 5.1 — Peringatan bayi
 
-- Subjek dan fokus visual: wadah madu dengan tutup ditutup erat, tetesan air menjauhi wadah, sendok bersih dan kering di samping wadah.
-- Ekspresi/bahasa tubuh: tidak berlaku.
-- Aksi, kondisi awal, urutan gerak, dan kondisi akhir: tutup wadah ditutup erat, tetesan air meluncur menjauh dari wadah, sendok bersih dan kering tetap di samping.
-- Latar, waktu, properti, dan suasana: latar putih, properti wadah madu, tutup, tetesan air, dan sendok, suasana praktis.
-- Pencahayaan/warna: pencahayaan rata, dominan putih dan kuning emas.
-- Kamera/komposisi: close-up wadah madu, kamera diam.
-- Gerakan animasi: tutup ditutup erat, tetesan air bergerak menjauh.
-- Transisi: potong langsung ke ilustrasi bayi.
-- Prompt gambar/keyframe: "wadah madu kaca dengan tutup rapat, tetesan air menjauh, sendok bersih dan kering di samping, latar putih, ilustrasi 2D bersih, warna kuning emas dan putih."
-- Prompt video: "tutup wadah ditutup erat, tetesan air bergerak menjauh, kamera diam."
-- Batasan kontinu: jangan menunjukkan madu yang basah atau terkontaminasi air, wadah selalu tertutup.
-
-#### Adegan 4.2 — Peringatan bayi
-**Kutipan voice:** "Dan ingat, jangan berikan madu kepada bayi di bawah satu tahun karena risiko botulisme."
+**Kutipan voice:** "Dan satu hal penting: jangan berikan madu kepada bayi di bawah usia satu tahun karena risiko botulisme."
 
 - Subjek dan fokus visual: siluet bayi kecil, tanda larangan (lingkaran merah dengan garis) di atas wadah madu.
 - Ekspresi/bahasa tubuh: tidak berlaku.
@@ -165,32 +194,30 @@ Tujuan bagian: saran penyimpanan yang benar dan peringatan bayi. Rentang waktu: 
 - Prompt video: "tanda larangan muncul di atas wadah madu, kamera diam."
 - Batasan kontinu: jangan menggambarkan wajah bayi spesifik, gunakan siluet; tanda larangan sebagai peringatan, bukan sensasi.
 
-### Bagian 5 — Kesimpulan
+#### Adegan 5.2 — Penutup
 
-Tujuan bagian: menutup dengan pesan utama singkat. Rentang waktu: 50–58 detik.
+**Kutipan voice:** "Madu memang sangat tahan lama, tetapi bukan berarti tidak bisa rusak."
 
-#### Adegan 5.1 — Penutup
-**Kutipan voice:** "Madu memang bisa bertahan sangat lama, tetapi cerita kuno tetap perlu dibuktikan."
-
-- Subjek dan fokus visual: estri madu terakhir, tabung makam samar di belakang dengan tanda "mitos" yang redup.
+- Subjek dan fokus visual: estri madu terakhir, tabung makam samar di belakang dengan tanda "mitos" yang redup, wadah madu tertutup rapat.
 - Ekspresi/bahasa tubuh: tidak berlaku.
-- Aksi, kondisi awal, urutan gerak, dan kondisi akhir: madu mengalir terakhir, layar redup ke hitam atau putih.
-- Latar, waktu, properti, dan suasana: latar biru muda, properti estri madu dan tabung makam, suasana penutup.
+- Aksi, kondisi awal, urutan gerak, dan kondisi akhir: madu mengalir terakhir, wadah ditutup rapat, layar redup ke hitam atau putih.
+- Latar, waktu, properti, dan suasana: latar biru muda, properti estri madu, wadah tertutup, dan tabung makam, suasana penutup.
 - Pencahayaan/warna: pencahayaan cerah kemudian perlahan redup.
 - Kamera/komposisi: close-up estri madu, kamera diam, redup ke akhir.
-- Gerakan animasi: aliran madu terakhir, layar redup.
+- Gerakan animasi: aliran madu terakhir, tutup wadah rapat, layar redup.
 - Transisi: akhir video.
-- Prompt gambar/keyframe: "estri madu terakhir, tabung makam samar dengan tanda mitos redup, latar biru muda, ilustrasi 2D bersih, gaya edukatif, warna kuning emas dan biru."
-- Prompt video: "aliran madu terakhir, layar perlahan redup ke akhir."
-- Batasan kontinu: jangan menambahkan kalimat suara baru, video berakhir setelah ucapan selesai.
+- Prompt gambar/keyframe: "estri madu terakhir, wadah madu tertutup rapat, tabung makam samar dengan tanda mitos redup, latar biru muda, ilustrasi 2D bersih, gaya edukatif, warna kuning emas dan biru."
+- Prompt video: "aliran madu terakhir, tutup wadah rapat, layar perlahan redup ke akhir."
+- Batasan kontinu: jangan menambahkan kalimat suara baru, video berakhir setelah ucapan selesai; madu tetap digambarkan tahan lama tetapi tidak kebal.
 
 ## Pemeriksaan sinkronisasi
 
-- Seluruh kutipan voice identik karakter per karakter dengan file naskah-voice.md.
-- Semua bagian narasi dalam naskah-voice.md (9 paragraf) tercakup secara visual, masing-masing satu adegan, tanpa narasi terlewat atau narasi tambahan.
+- Seluruh kutipan voice identik karakter per karakter dengan file `naskah-voice.md`.
+- Naskah memiliki 11 paragraf dan `arahan-video.md` memiliki 11 adegan; semua bagian narasi tercakup secara visual, masing-masing satu adegan, tanpa narasi terlewat atau narasi tambahan.
+- Urutan adegan mengikuti naskah: penyimpanan (3.1) berada sebelum transisi ke mitos Makam Mesir (4.1), bukan sesudahnya.
 - Tidak ada narasi baru yang hanya muncul di arahan video.
 - Timing memberi ruang bagi ucapan dan jeda (perkiraan total 0–58 detik).
-- Visual tidak mengandung klaim atau detail yang tidak didukung (madu makam Mesir ditandai sebagai tidak terbukti, tidak digambarkan sebagai fakta).
+- Visual tidak mengandung klaim atau detail yang tidak didukung (madu makam Mesir ditandai sebagai tidak terbukti, tidak digambarkan sebagai fakta; kisah Yuya/Thuya disajikan sebagai kasus lain yang bukan madu).
 - Karakter, lokasi, properti, gaya, dan pemberian kutipan konsisten seluruh bagian.
 - Ritme dan variasi visual sesuai durasi (perkiraan 50–58 detik).
 - Transisi antarbabak tidak membingungkan.
