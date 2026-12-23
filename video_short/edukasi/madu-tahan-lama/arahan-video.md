@@ -11,7 +11,7 @@
 - Satu pesan visual utama: madu tahan lama secara alami, tetapi mitos "madu makam Mesir masih layak makan" tidak terbukti.
 - Semua visual yang menggambarkan fakta harus sesuai sumber; rekonstruksi makam Mesir ditandai sebagai ilustrasi, bukan rekaman dokumenter.
 - Semua hasil gambar, animasi, dan render disimpan lokal di luar repository.
-
+- Subtitle: tampilkan teks singkat dan menarik (highlight kata kunci) sinkron dengan narasi, maksimal 1-2 baris, font bersih, kontras tinggi, tanpa mengubah isi naskah.
 ## Struktur bagian
 
 ### Bagian 1 — Hook dan klaim populer (0–7 detik)
