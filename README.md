@@ -40,7 +40,7 @@ Shorts memiliki dua pilihan sumber:
 
 Video panjang tetap menjadi konten utama proyek, tetapi Shorts mandiri diperbolehkan sebagai jalur tambahan. Untuk keduanya, verifikasi klaim faktual dan simpan seluruh media hasil produksi secara lokal di luar repository.
 
-Durasi video mengikuti kebutuhan topik dan kedalaman pembahasan. Tidak ada batas satu menit sebagai default untuk video panjang. Shorts umumnya berdurasi di bawah 60 detik, tetapi durasi ditentukan oleh satu pesan utama dan kebutuhan visual, bukan target waktu yang dipaksakan.
+Durasi video mengikuti kebutuhan topik dan kedalaman pembahasan. Tidak ada batas satu menit sebagai default untuk video panjang. Shorts umumnya berdurasi di bawah 60 detik, tetapi durasi ditentukan oleh satu pesan utama dan kebutuhan visual, bukan target waktu yang dipaksakan. Durasi di bawah 3 menit bukan target wajib; keputusan format dan pembagian materi mengikuti `video-pendek-produksi`.
 
 ## Penyimpanan
 

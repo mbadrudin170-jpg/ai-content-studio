@@ -31,7 +31,7 @@ Sebelum memecah adegan, tentukan:
 
 ## Struktur durasi pendek
 
-Bagi video menjadi bagian, adegan, lalu shot/klip produksi. Pendek umumnya hanya memiliki satu atau dua bagian utama. Jangan membuat satu shot untuk setiap kalimat secara otomatis. Kelompokkan kalimat jika satu visual dapat menjelaskan beberapa kalimat; pecah bila terjadi perubahan lokasi, aksi, informasi, atau emosi.
+Bagi video menjadi bagian, adegan, lalu shot/klip produksi. Estimasi durasi dan pacing mengikuti keputusan format dan durasi yang ditetapkan di `video-pendek-produksi`; tidak ada target durasi kaku. Pendek umumnya hanya memiliki satu atau dua bagian utama. Jangan membuat satu shot untuk setiap kalimat secara otomatis. Kelompokkan kalimat jika satu visual dapat menjelaskan beberapa kalimat; pecah bila terjadi perubahan lokasi, aksi, informasi, atau emosi.
 
 Rancang variasi visual yang efektif dalam waktu singkat:
 - shot karakter/pembicara;

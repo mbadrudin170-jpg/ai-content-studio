@@ -344,7 +344,7 @@ Sebelum menandai `NASKAH_FINAL`, periksa bahwa file ini tidak memuat tag ekspres
 
 ### Tujuan dan satu pesan utama
 
-Naskah pendek harus inti, cepat difahami, dan nyaman didengar. Pilih satu ide inti saja untuk seluruh pendek; hindari membahas banyak topik sekaligus. Video pendek umumnya berdurasi di bawah 60 detik, tetapi durasi ditentukan oleh satu pesan utama dan kebutuhan visual, bukan target waktu yang dipaksakan. Jika pendek diambil dari video panjang master, gunakan segmen naskah master secara persis tanpa mengubah kata-kata; jangan meringkas atau memparafrasekan narasi master.
+Naskah pendek harus inti, cepat difahami, dan nyaman didengar. Pilih satu ide inti saja untuk seluruh pendek; hindari membahas banyak topik sekaligus. Durasi mengikuti kebutuhan materi, bukan target waktu yang dipaksakan; keputusan format (satu Shorts, serial Shorts, atau video panjang) dan pembagian materi mengikuti `video-pendek-produksi`. Jika pendek diambil dari video panjang master, gunakan segmen naskah master secara persis tanpa mengubah kata-kata; jangan meringkas atau memparafrasekan narasi master.
 
 ### Pembuka dan hook
 
@@ -368,7 +368,7 @@ Prinsipnya sama: setiap kalimat harus membuat pendengar ingin mendengar kalimat 
 
 ### Durasi dan ritme
 
-Tentukan panjang dari satu pesan utama dan kebutuhan visual, bukan dari target waktu paksa. Umumnya di bawah 60 detik, tetapi jangan memaksa semua waktu terisi. Atur ritme dengan variasi kalimat, contoh, dan jeda; beri ruang untuk visual dan jeda.
+Tentukan panjang dari satu pesan utama dan kebutuhan visual, bukan dari target waktu paksa. Durasi di bawah 3 menit bukan target wajib; jangan memperpanjang naskah hanya untuk mencapai durasi tertentu. Atur ritme dengan variasi kalimat, contoh, dan jeda; beri ruang untuk visual dan jeda. Jika materi melebihi 3 menit, pertimbangkan serial Shorts atau video panjang sesuai `video-pendek-produksi`.
 
 ### File voice
 
