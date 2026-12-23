@@ -26,14 +26,15 @@ Wajib dibaca dan diterapkan ketika:
 - memastikan tidak ada heading, metadata, instruksi pemilihan suara, atau catatan teknis di file tersebut;
 - membuat atau membandingkan lebih dari satu file `arahan-voice/` untuk penyedia berbeda dan memastikan semuanya memakai arahan universal yang sama;
 - menentukan tag atau mekanisme untuk provider tertentu setelah membaca dokumentasi resminya;
-- memeriksa sinkronisasi audio dengan visual/aksi.
+- memeriksa sinkronisasi performa voice-over dengan narasi dan aksi visual.
 
 ## Sumber dan batas file
 
 - `naskah-voice.md`: sumber kebenaran kata-kata yang diucapkan. Hanya teks ucapan final; tanpa tag TTS, arahan suara, label pembicara, timestamp, heading, metadata, atau catatan produksi.
-- `arahan-voice/arahan-audio-<provider>.md`: file TTS final siap tempel. Berisi seluruh narasi yang sama dengan `naskah-voice.md` ditambah tag TTS resmi inline bila diperlukan. Tidak boleh mengubah, meringkas, menambah, atau menghilangkan kata-kata narasi. Tidak boleh ada heading, judul, nama provider/model, instruksi pemilihan suara, penjelasan teknis, metadata, timestamp, nomor segmen, label pembicara, tabel/daftar tag, contoh penggunaan, JSON/konfigurasi generator, arahan visual, musik, atau editing. File ini harus langsung bisa ditempel ke generator.
+- `arahan-voice/arahan-audio-<provider>.md`: file TTS final siap tempel. Berisi seluruh narasi yang sama dengan `naskah-voice.md` ditambah tag TTS resmi inline bila diperlukan. Tidak boleh mengubah, meringkas, menambah, atau menghilangkan kata-kata narasi. Tidak boleh ada heading, judul, nama provider/model, instruksi pemilihan suara, penjelasan teknis, metadata, timestamp, nomor segmen, label pembicara, tabel/daftar tag, contoh penggunaan, JSON/konfigurasi generator, arahan visual, musik, ambience, SFX adegan, atau editing. File ini harus langsung bisa ditempel ke generator.
 - `tag/`: dokumentasi referensi tag resmi masing-masing provider. Dokumentasi tag tidak boleh disalin ke file siap-generate. Jangan mencampur tag antarprovider.
-- `arahan-video.md`: sumber arahan visual, bukan input TTS.
+- `arahan-video.md`: sumber storyboard dan arahan visual, bukan input TTS.
+- `arahan-animasi.md`: sumber arahan musik latar, ambience, SFX, sinkronisasi audio adegan, dan mixing. Skill ini tidak mengatur musik/ambience/SFX; semua arahan tersebut harus dicatat di `arahan-animasi.md`, bukan di file TTS.
 - `tag/tag_elevenLabs.md` dan `tag/tag_google.md`: baca seluruh isi keduanya pada sesi kerja saat ini sebelum menyusun, memeriksa, atau mengubah file di `arahan-voice/`. Bila ada penyedia lain, baca juga dokumentasi tag resminya. Jangan mengandalkan ingatan, ringkasan, atau daftar tag dari percakapan sebelumnya.
 - Bila satu topik memiliki beberapa file provider, semuanya harus diturunkan dari naskah dan satu arahan universal yang sama; perbedaan hanya sintaks, format tag, dan mekanisme pengaturan.
 - Simpan audio hasil generate dan seluruh media di luar repository.
@@ -56,6 +57,7 @@ Catatan: jangan memakai referensi `tag_voice.md` di root; file itu sudah tidak a
 - `arahan-voice/arahan-audio-<provider>.md`: narasi final identik dengan naskah + tag resmi inline bila perlu; siap tempel ke provider tersebut.
 - `tag/`: dokumentasi referensi tag resmi; bukan input generate.
 - `arahan-video.md`: arahan visual; bukan input TTS.
+- `arahan-animasi.md`: arahan audio pendukung adegan (musik, ambience, SFX, sinkronisasi, mixing) dan perilaku gerak; bukan input TTS.
 
 ## Aturan penempatan tag
 
@@ -133,7 +135,7 @@ Arahan universal adalah artefak perencanaan/audit, bukan isi `naskah-voice.md`. 
 - **Delivery:** gunakan untuk cara menyampaikan ucapan, seperti berbisik atau berbicara perlahan.
 - **Pacing:** gunakan untuk jeda/tempo, sesuai daftar tag provider.
 - **Character:** gunakan bila memang diperlukan perubahan karakteristik suara yang didukung generator.
-- **Sound effects:** gunakan hanya bila efek tersebut memang perlu dihasilkan oleh generator audio. Jika efek lebih tepat dibuat terpisah saat editing, catat sebagai arahan efek di dokumen produksi, jangan campurkan ke file siap-generate.
+- **Sound effects:** tag hanya digunakan jika suara tersebut benar-benar merupakan bagian dari keluaran voice/TTS yang didukung provider dan diperlukan pada ucapan. SFX lingkungan atau aksi visual, termasuk musik dan ambience, bukan bagian dari file TTS; catat semuanya di `arahan-animasi.md` untuk dibuat atau ditambahkan saat produksi/editing.
 
 Jangan menambahkan vokalisasi atau efek suara yang tidak sesuai adegan. Jangan menggunakan tag suara karakter untuk mengganti pemilihan model suara pembicara.
 
@@ -144,7 +146,7 @@ Jangan menambahkan vokalisasi atau efek suara yang tidak sesuai adegan. Jangan m
 3. Susun atau verifikasi satu arahan universal: urutan ekspresi, lokasi perubahan, emosi/intensitas, penekanan, tempo/karakter, jeda, vokalisasi, dan keberlanjutan.
 4. Petakan setiap paragraf naskah ke file provider. Pastikan urutan, jumlah paragraf, dan kata-kata sama.
 5. Terapkan arahan universal ke setiap elemen dengan tag/mekanisme yang benar-benar didukung; tempatkan pada bagian ucapan yang tepat; sesuaikan sintaks per provider.
-6. Hapus semua konten non-narasi/non-tag: heading, judul, metadata, nama provider/model, instruksi pemilihan suara, penjelasan teknis, timestamp, nomor segmen, label pembicara, tabel/daftar tag, contoh, JSON/konfigurasi, arahan visual, musik, dan editing.
+6. Hapus semua konten non-narasi/non-tag: heading, judul, metadata, nama provider/model, instruksi pemilihan suara, penjelasan teknis, timestamp, nomor segmen, label pembicara, tabel/daftar tag, contoh, JSON/konfigurasi, arahan visual, musik, ambience, SFX adegan, dan editing.
 7. Periksa ulang bahwa file hanya berisi narasi dan tag; salin seluruh isinya dan pastikan dapat ditempel ke generator tanpa membersihkan apa pun.
 8. Verifikasi setiap tag terhadap dokumentasi provider. Jika tag tidak didukung, hapus atau gunakan narasi polos; jangan menggantinya dengan tag karangan. Jika suatu elemen tidak didukung, laporkan keterbatasannya.
 9. Jika ada lebih dari satu file provider, bandingkan semuanya lintas file: kata/urutan, lokasi perubahan emosi, urutan ekspresi, penekanan, tempo/karakter, jeda, vokalisasi, dan keberlanjutan. Hanya sintaks/format/mekanisme boleh berbeda; perbaiki perbedaan makna/posisi. Periksa sinkronisasi dengan naskah dan, bila struktur berubah, perbarui `kerangka.md`.
@@ -163,7 +165,7 @@ Jangan menambahkan vokalisasi atau efek suara yang tidak sesuai adegan. Jangan m
 - File langsung siap ditempel ke generator; tidak ada bagian yang perlu dibersihkan atau dihapus.
 - Dokumentasi teknis dan panduan penggunaan tag tetap di `tag/` atau skill ini.
 - Audio tidak terpotong, tidak tumpang tindih, dan sinkron dengan aksi/ekspresi visual.
-- Musik dan efek suara tidak menutupi dialog.
+- Performa voice-over tetap jelas dan sesuai naskah. Musik, ambience, dan SFX adegan diperiksa serta diatur melalui `arahan-animasi.md`, bukan file TTS.
 
 ## Penerapan untuk video panjang dan pendek
 
@@ -185,7 +187,7 @@ Jangan menambahkan vokalisasi atau efek suara yang tidak sesuai adegan. Jangan m
 - Memakai tag dari provider yang tidak dipakai atau mencampur ElevenLabs/Gemini tanpa pemisahan.
 - Menganggap `<short pause>` atau tag `<...>` otomatis tersedia di semua provider; memakai `[...]` di Gemini atau `<...>` di ElevenLabs.
 - Menambah tag hanya agar dialog terdengar dramatis.
-- Memasukkan efek suara yang sebenarnya lebih tepat dibuat di editing ke dalam file siap-generate.
+- Memasukkan musik, ambience, atau SFX lingkungan/aksi visual ke dalam file TTS; arahkan semuanya melalui `arahan-animasi.md`.
 - Mengandalkan `tag_voice.md` yang sudah tidak ada.
 - Membiarkan tag mengubah kata-kata naskah atau membuat audio tumpang tindih/potongan.
 - Membuat interpretasi emosi, posisi perubahan, penekanan, jeda, atau vokalisasi yang berbeda antarprovider hanya karena format tag berbeda.
