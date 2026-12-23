@@ -25,7 +25,7 @@ Memastikan file `arahan-video` adalah peta visual yang benar-benar mengikuti nas
 4. File TTS final di `arahan-voice/` dan dokumentasi tag di folder `tag/` — hanya bila perlu memeriksa sinkronisasi suara.
 5. `AGENTS.md`, `README.md`, dan skill/command terkait.
 
-Prioritas: naskah untuk ucapan; riset untuk fakta; arahan video untuk visual. Jika arahan menambahkan narasi, tokoh, lokasi, angka, atau detail yang tidak ada di naskah/riset, itu temuan ketidakkonsistenan.
+Prioritas: naskah untuk ucapan; riset untuk fakta; `arahan-video.md` untuk storyboard dan seluruh arahan visual; `arahan-animasi.md` untuk prinsip gerak serta musik latar, ambience, SFX, sinkronisasi audio, dan mixing per adegan. File TTS di `arahan-voice/` hanya untuk narasi dan tag TTS. Jika arahan menambahkan narasi, tokoh, lokasi, angka, aksi, atau detail faktual yang tidak ada di naskah/riset, itu temuan ketidakkonsistenan.
 
 ## Aturan inti
 
@@ -49,6 +49,7 @@ Prioritas: naskah untuk ucapan; riset untuk fakta; arahan video untuk visual. Ji
 - Tabel sinkronisasi: paragraf/kalimat, adegan, nuansa visual, dan durasi.
 - Pemeriksaan mandiri: cakupan, kutipan, fakta visual, kontinuitas, dan status audit.
 - Catatan produksi: lokasi media, cara generate per adegan, dan aturan revisi.
+- Arahan animasi dan audio: prinsip gerak objek serta musik latar, ambience, SFX, sinkronisasi dengan aksi/narasi, dan mixing per adegan. Detail storyboard/prompt visual tetap hanya di `arahan-video.md`.
 
 ## Format per adegan
 
@@ -77,6 +78,8 @@ Satu klip satu aksi utama; jangan memaksakan satu shot untuk setiap kalimat seca
 6. Periksa timing dan ritme visual; pastikan ada ruang untuk narasi, jeda, dan aksi.
 7. Periksa kontinuitas: karakter, lokasi, properti, palet, gaya, dan transisi.
 8. Keluarkan `LULUS` atau `GAGAL` dengan temuan spesifik. Jika gagal, perbaiki file yang menjadi sumber masalah, lalu audit ulang. Generate hanya setelah `LULUS` bila alur produksi mengharuskan.
+
+Saat memeriksa `arahan-animasi.md`, pastikan musik, ambience, dan SFX relevan dengan adegan; waktu mulai/durasi/berhenti selaras dengan narasi dan gerak; transisi audio tidak terputus tanpa alasan; serta mixing menjaga kejelasan narasi. Pastikan arahan audio tidak menyisipkan dialog atau mengubah isi naskah. Ketiadaan musik/SFX pada adegan tertentu bukan kesalahan jika memang tidak dibutuhkan.
 
 ## Aturan revisi
 
