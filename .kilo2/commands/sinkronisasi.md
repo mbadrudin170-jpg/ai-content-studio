@@ -58,16 +58,19 @@ Jika tahap berstatus `GAGAL` atau `PERLU KEPUTUSAN`, hentikan urutan audit pada 
 ### Tahap 1 — Riset dan sumber: `riset-sumber.md`
 
 1. Periksa apakah `riset-sumber.md` tersedia. Jika konten faktual memerlukannya tetapi file tidak ada, beri status `GAGAL`.
-2. Baca seluruh isi riset, daftar klaim, catatan, dan semua URL yang dicantumkan.
-3. Buka setiap tautan sumber dan baca bagian halaman yang benar-benar mendukung klaim. Jangan hanya mengandalkan judul, snippet, ringkasan AI, atau daftar pustaka.
-4. Periksa sumber primer terlebih dahulu, kemudian sumber sekunder tepercaya untuk konteks dan pemeriksaan silang. Nilai otoritas, tanggal, relevansi, cakupan, definisi, metode, serta keterbatasan sumber.
-5. Cocokkan setiap klaim dalam riset dengan bukti pada sumbernya. Periksa nama, angka, tanggal, lokasi, kronologi, kutipan, hubungan sebab-akibat, konteks, dan batas kepastian.
-6. Pastikan status klaim di riset akurat: terverifikasi, perlu konteks, belum terverifikasi, bertentangan, atau salah. Klaim yang hanya berupa mitos/kepercayaan/interpretasi harus diberi framing yang sesuai.
-7. Jika tautan tidak mendukung klaim, sudah berubah, tidak dapat diakses, atau bukti belum cukup, cari sumber lain yang kredibel dan relevan. Buka serta verifikasi sumber pengganti sebelum merekomendasikannya. Jangan mengarang URL atau menyatakan sumber sudah diperiksa jika belum.
-8. Cocokkan seluruh klaim yang akan dipakai dengan naskah. Catat klaim naskah yang tidak memiliki dukungan, klaim riset yang tidak digunakan, serta informasi penting yang hilang.
-9. Jangan mengedit riset atau naskah secara diam-diam. Sajikan bukti, tautan, perbedaan, dan usulan koreksi terlebih dahulu.
+2. Baca seluruh isi riset, daftar klaim, catatan, dan inventaris seluruh URL yang dicantumkan. Beri nomor unik pada setiap URL; jangan melewatkan tautan yang berada di tabel, catatan kaki, kutipan, atau bagian lampiran.
+3. **Wajib membuka isi setiap URL secara nyata, satu per satu.** Gunakan tool `webfetch` untuk mengambil isi halaman dari URL tersebut. Jangan hanya membaca judul, metadata, snippet hasil pencarian, ringkasan AI, daftar pustaka, atau teks tautan. Jangan menyatakan tautan sudah dibaca jika isi halaman tidak berhasil diperoleh.
+4. Untuk setiap URL, catat dalam tabel pemeriksaan sumber: nomor, URL asli, URL akhir setelah redirect bila ada, judul halaman, penerbit/penulis, tanggal publikasi atau pembaruan bila tersedia, status akses, bagian halaman yang relevan, kutipan bukti singkat, klaim riset/naskah yang didukung, dan keterbatasan sumber. Status akses harus jelas: `DIBACA PENUH`, `DIBACA SEBAGIAN`, atau `GAGAL DIAKSES`.
+5. Anggap sumber hanya `DIBACA PENUH` jika isi utama halaman berhasil diambil dan bagian yang relevan benar-benar diperiksa. Halaman paywall, halaman yang hanya menampilkan abstrak, metadata, judul, cuplikan, halaman error, atau konten yang tidak memuat bukti relevan tidak boleh dianggap mendukung klaim. Tandai sebagai sebagian/gagal dan jelaskan batasnya.
+6. Buat matriks klaim untuk seluruh pernyataan faktual dalam riset yang akan digunakan naskah. Pecah kalimat majemuk menjadi klaim-klaim terpisah. Setiap klaim harus dipasangkan dengan URL spesifik, bagian/kutipan bukti, dan penilaian: `TERVERIFIKASI`, `PERLU KONTEKS`, `TIDAK DIDUKUNG`, `BERTENTANGAN`, atau `SALAH`. Jangan memakai satu tautan sebagai dukungan umum untuk klaim lain yang tidak dibahas sumber tersebut.
+7. Prioritaskan sumber primer/resmi untuk fakta yang memang menjadi kewenangannya; gunakan sumber sekunder tepercaya untuk konteks dan pemeriksaan silang. Nilai otoritas, tanggal, relevansi, cakupan, definisi, metode, serta keterbatasan sumber. Untuk klaim penting, kontroversial, angka, kronologi, atau hubungan sebab-akibat, cari konfirmasi independen bila diperlukan.
+8. Jika URL gagal diakses, isinya tidak relevan, atau tidak mendukung klaim, cari sumber pengganti menggunakan `websearch` jika tool tersebut tersedia. Setelah menemukan kandidat, **wajib buka kandidat itu dengan `webfetch`** dan periksa isi yang mendukung klaim. Hasil pencarian dan snippet hanya petunjuk untuk menemukan sumber, bukan bukti.
+9. Jika `webfetch` atau `websearch` tidak tersedia/gagal, nyatakan nama tool yang tidak tersedia atau error yang terlihat. Jangan menggantinya dengan ingatan model, pengetahuan umum, atau asumsi. Jika sumber pengganti tidak berhasil dibaca, klaim tetap `TIDAK DIDUKUNG`/belum terverifikasi.
+10. Periksa nama, angka, tanggal, lokasi, kronologi, kutipan, hubungan sebab-akibat, konteks, dan batas kepastian. Bedakan fakta terdokumentasi dari mitos, kepercayaan, interpretasi, hipotesis, dan dugaan; gunakan framing yang tepat.
+11. Cocokkan seluruh klaim yang akan dipakai dengan naskah. Catat klaim naskah tanpa bukti langsung, klaim riset yang tidak digunakan, informasi penting yang hilang, serta pernyataan yang lebih kuat daripada sumber.
+12. Jangan mengedit riset atau naskah secara diam-diam. Sajikan URL yang benar-benar dibaca, bukti, perbedaan, keterbatasan, dan usulan koreksi terlebih dahulu.
 
-Kriteria `LULUS`: semua klaim faktual yang dipakai naskah memiliki dukungan sumber yang dapat ditelusuri; konteks dan status klaim benar; tidak ada konflik penting yang belum diselesaikan; tautan penting telah dibuka dan diperiksa.
+**Gerbang keras Tahap 1:** status hanya boleh `LULUS` jika semua klaim faktual yang akan dipakai naskah memiliki dukungan yang dapat ditelusuri ke isi sumber yang benar-benar dibaca, konteks/status klaim tepat, dan tidak ada konflik penting yang belum diselesaikan. Jika ada klaim inti yang belum didukung, sumber penting tidak dapat dibaca, atau isi URL belum diperiksa, beri status `GAGAL` atau `PERLU KEPUTUSAN` sesuai masalahnya dan hentikan audit. Jangan melanjutkan ke Tahap 2 atau menyatakan riset lulus hanya berdasarkan daftar tautan.
 
 ### Tahap 2 — Naskah: naskah-voice.md
 
@@ -77,10 +80,12 @@ Audit Tahap 2 memiliki empat gerbang yang semuanya wajib lulus:
 
 #### A. Akurasi fakta
 
-1. Baca naskah lengkap.
-2. Cocokkan setiap klaim faktual dengan riset yang sudah diverifikasi.
-3. Periksa apakah naskah menyimpulkan lebih jauh daripada bukti, menghilangkan konteks penting, salah menyebut nama/angka/tanggal/lokasi, mengubah kronologi atau makna sumber, atau menyajikan dugaan sebagai fakta.
-4. Jangan meluluskan klaim yang belum terverifikasi, bertentangan, atau salah. Jika klaim inti belum memiliki bukti memadai, status GAGAL.
+1. Baca naskah lengkap dan pecah setiap kalimat faktual menjadi klaim yang dapat diperiksa secara terpisah.
+2. Cocokkan setiap klaim dengan matriks bukti Tahap 1 dan isi sumber yang benar-benar telah dibaca. Jangan menerima catatan riset, ringkasan, judul, atau tautan tanpa bukti halaman sebagai pengganti verifikasi.
+3. Untuk setiap klaim, pastikan tersedia URL spesifik, bagian/kutipan pendukung, serta status penilaian. Jika hubungan antara klaim dan bukti tidak jelas, buka kembali sumber dan periksa konteks paragraf/bagian sekitarnya.
+4. Periksa apakah naskah menyimpulkan lebih jauh daripada bukti, menghilangkan konteks penting, salah menyebut nama/angka/tanggal/lokasi, mengubah kronologi atau makna sumber, atau menyajikan dugaan sebagai fakta.
+5. Jangan meluluskan klaim yang belum terverifikasi, tidak didukung, bertentangan, atau salah. Jika klaim inti belum memiliki bukti memadai, status GAGAL.
+6. Jika naskah memakai klaim yang belum tercakup dalam matriks Tahap 1, kembali ke sumber atau lakukan pencarian dan pembacaan sumber tambahan terlebih dahulu. Jangan menebak atau menganggap klaim tersebut otomatis benar.
 
 #### B. Kualitas narasi dan pengalaman pendengar
 
