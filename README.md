@@ -56,7 +56,7 @@ Jangan membuat folder `shorts/`. Materi teks Shorts mandiri disimpan di dalam fo
 ## Standar konten
 
 - Bahasa Indonesia dan satu pembicara sebagai default. Jika ada beberapa karakter, setiap dialog harus memiliki identitas pembicara yang jelas.
-- Tag audio hanya digunakan bila diperlukan dan harus mengikuti daftar resmi `tag_voice.md` di root repository. Baca seluruh isi file tersebut sebelum membuat atau mengubah `arahan-audio.md`; tag ditempel inline sebelum bagian ucapan yang dipengaruhi.
+- Tag audio hanya digunakan bila diperlukan dan harus mengikuti daftar resmi di folder `tag/` (`tag_elevenLabs.md` dan `tag_google.md`). Baca seluruh isi file tersebut sebelum membuat atau mengubah `arahan-audio.md`; tag ditempel inline sebelum bagian ucapan yang dipengaruhi.
 - Naskah terdengar seperti seseorang berbicara langsung kepada pendengar, bukan membacakan artikel.
 - Pembahasan harus runtut, cukup konteks, dan tidak mengulang demi durasi.
 - Klaim faktual wajib diverifikasi dan dapat ditelusuri ke sumber.

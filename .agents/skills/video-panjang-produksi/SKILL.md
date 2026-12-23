@@ -40,12 +40,12 @@ Setiap bagian harus memiliki tujuan dan kontribusi yang jelas. Hindari pengulang
 
 ### 4. Tahap 1 — Finalisasi naskah
 Gunakan masukan pengguna sebagai bahan untuk memahami gagasan, bukan teks yang harus disalin. Kembangkan dan susun gagasan menjadi narasi utuh; pertahankan maksudnya, perbaiki urutan dan penjelasan, serta tambahkan konteks atau contoh hanya jika relevan dan terverifikasi. Hormati permintaan eksplisit untuk mempertahankan kata-kata tertentu.
-Gunakan skill `video-panjang-naskah` dan `peracikan-ucapan-natural`. Riset dan verifikasi klaim, susun kerangka, tulis, revisi, lalu periksa alur, konteks, pengulangan, transisi, istilah, angka, pengucapan TTS, dan kenyamanan saat didengar. Finalkan `naskah-voice.md` sebelum membuat arahan visual. Jangan bolak-balik memperbarui dua file selama naskah masih dalam proses revisi.
+Gunakan skill `naskah-voice`. Riset dan verifikasi klaim, susun kerangka, tulis, revisi, lalu periksa alur, konteks, pengulangan, transisi, istilah, angka, pengucapan TTS, dan kenyamanan saat didengar. Finalkan `naskah-voice.md` sebelum membuat arahan visual. Jangan bolak-balik memperbarui dua file selama naskah masih dalam proses revisi.
 
-File `naskah-voice.md` hanya berisi ucapan final. Simpan judul, kerangka, timestamp, arahan suara, dan catatan produksi di luar file tersebut. Jika ada dialog multi-karakter atau kontrol audio khusus, buat `arahan-audio.md` menggunakan skill `video-panjang-audio`. Jangan masukkan label pembicara, instruksi pemilihan suara, atau tag audio ke `naskah-voice.md`.
+File `naskah-voice.md` hanya berisi ucapan final. Simpan judul, kerangka, timestamp, arahan suara, dan catatan produksi di luar file tersebut. Jika ada dialog multi-karakter atau kontrol audio khusus, buat `arahan-audio.md` menggunakan skill `audio-voice-over`. Jangan masukkan label pembicara, instruksi pemilihan suara, atau tag audio ke `naskah-voice.md`.
 
 ### 5. Tahap 2 — Pembuatan arahan video
-Gunakan skill `video-panjang-arahan-video` dan `prompt-adegan-ai` setelah naskah final tersedia. Tetapkan panduan karakter, lokasi, gaya, palet, properti, dan aturan kontinuitas. Pecah naskah menjadi bagian, adegan, dan klip yang dapat diproduksi. Variasikan shot, ilustrasi, diagram, demonstrasi, dan visual pendukung agar video panjang tidak monoton. Kutipan voice harus disalin persis dari naskah final.
+Gunakan skill `video-panjang-arahan-video` setelah naskah final tersedia. Tetapkan panduan karakter, lokasi, gaya, palet, properti, dan aturan kontinuitas. Pecah naskah menjadi bagian, adegan, dan klip yang dapat diproduksi. Variasikan shot, ilustrasi, diagram, demonstrasi, dan visual pendukung agar video panjang tidak monoton. Kutipan voice harus disalin persis dari naskah final.
 
 ### 6. Tahap 3 — Analisis keselarasan
 Audit kedua file setelah arahan video selesai. Periksa kecocokan kutipan persis, cakupan semua narasi, kesesuaian makna/urutan adegan, timing, fakta visual, dan kontinuitas. Catat hasil `LULUS` atau `GAGAL` beserta temuan. Perbaiki bagian yang gagal dan ulangi audit. Generate dilarang sebelum status `LULUS`.

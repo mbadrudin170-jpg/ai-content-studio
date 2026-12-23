@@ -22,7 +22,7 @@ Memastikan file `arahan-video` adalah peta visual yang benar-benar mengikuti nas
 1. File naskah final (misalnya `naskah-voice.md`) — sumber kebenaran kata-kata yang diucapkan atau ditampilkan.
 2. `riset-sumber.md` dan sumber yang sudah diperiksa — untuk fakta, tanggal, angka, konteks, dan batasan.
 3. `arahan-video.md` — arahan visual yang dikerjakan.
-4. `arahan-audio.md` dan `tag_voice.md` — hanya bila perlu memeriksa sinkronisasi suara.
+4. `arahan-audio.md` dan file daftar tag di folder `tag/` — hanya bila perlu memeriksa sinkronisasi suara.
 5. `AGENTS.md`, `README.md`, dan skill/command terkait.
 
 Prioritas: naskah untuk ucapan; riset untuk fakta; arahan video untuk visual. Jika arahan menambahkan narasi, tokoh, lokasi, angka, atau detail yang tidak ada di naskah/riset, itu temuan ketidakkonsistenan.
