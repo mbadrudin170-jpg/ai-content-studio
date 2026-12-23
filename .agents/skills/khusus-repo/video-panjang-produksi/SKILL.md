@@ -1,6 +1,9 @@
 ---
 name: video-panjang-produksi
 description: Gunakan saat merancang dan memproduksi video panjang animasi AI dari riset, kerangka, naskah, storyboard, prompt visual, audio, hingga editing; Shorts hanya turunan clipping.
+metadata:
+  scope: khusus-repo
+  category: video-production
 ---
 
 # Produksi Video Panjang Animasi AI

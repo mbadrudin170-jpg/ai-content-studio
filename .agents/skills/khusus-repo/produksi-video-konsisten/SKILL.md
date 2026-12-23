@@ -1,6 +1,9 @@
 ---
 name: produksi-video-konsisten
 description: Wajib dibaca saat menghasilkan, menyusun, atau merevisi materi produksi video panjang/pendek agar Claude mengikuti AGENTS.md: empat tahap, standar naskah dan arahan, verifikasi fakta, audit LULUS, dan batas repository.
+metadata:
+  scope: khusus-repo
+  category: video-production
 ---
 
 # Produksi Video Konsisten

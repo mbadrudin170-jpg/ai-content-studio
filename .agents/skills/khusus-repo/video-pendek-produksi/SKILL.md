@@ -1,6 +1,9 @@
 ---
 name: video-pendek-produksi
 description: Gunakan saat merancang dan memproduksi video pendek (Shorts/Reels/TikTok) dari master video panjang atau sebagai konsep pendek mandiri yang merujuk topik master.
+metadata:
+  scope: khusus-repo
+  category: video-production
 ---
 
 # Produksi Video Pendek

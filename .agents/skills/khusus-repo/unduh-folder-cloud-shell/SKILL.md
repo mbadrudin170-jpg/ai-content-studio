@@ -1,6 +1,9 @@
 ---
 name: unduh-folder-cloud-shell
 description: Wajib dibaca saat mengunduh folder atau arsip dari Google Cloud Shell ke komputer lokal, termasuk kompresi, perintah cloudshell download, dan penanganan mode ephemeral.
+metadata:
+  scope: khusus-repo
+  category: automation
 ---
 
 # Unduhi Folder dari Google Cloud Shell

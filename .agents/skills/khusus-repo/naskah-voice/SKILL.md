@@ -1,6 +1,9 @@
 ---
 name: naskah-voice
 description: Wajib digunakan saat menyusun, menulis, merevisi, atau memeriksa naskah voice untuk video panjang/pendek, termasuk menambahkan informasi atau kalimat yang diberikan pengguna; naskah ditulis untuk didengar, bukan dibaca, dengan tanda baca ekspresif untuk ritme, intonasi, dan penekanan, serta pemeriksaan kenyamanan audio dan hasil pembacaan TTS.
+metadata:
+  scope: khusus-repo
+  category: audio-production
 ---
 
 # Skill Naskah Voice

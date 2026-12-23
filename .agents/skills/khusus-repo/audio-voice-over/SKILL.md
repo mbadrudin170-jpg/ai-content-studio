@@ -1,6 +1,9 @@
 ---
 name: audio-voice-over
 description: Wajib dibaca saat menyusun, memeriksa, atau merevisi file siap-generate di `arahan-voice/` untuk voice-over video panjang/pendek; file berisi narasi final dan tag TTS resmi inline saja, narasi harus identik dengan `naskah-voice.md`, semua penyedia memakai arahan universal yang sama dengan adaptasi sintaks masing-masing, dan dokumentasi tag tetap di `tag/`.
+metadata:
+  scope: khusus-repo
+  category: audio-production
 ---
 
 # Skill Audio Voice-Over

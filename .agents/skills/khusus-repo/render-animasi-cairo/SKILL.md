@@ -1,6 +1,9 @@
 ---
 name: render-animasi-cairo
 description: Wajib digunakan saat merancang referensi visual, prompt animasi, potongan kode Python Cairo, atau implementasi rendering animasi untuk topik video di repositori ini.
+metadata:
+  scope: khusus-repo
+  category: video-production
 ---
 
 # Referensi Visual dan Rendering Animasi Cairo

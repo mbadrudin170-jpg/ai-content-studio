@@ -1,6 +1,9 @@
 ---
 name: verifikasi-fakta-dan-sumber
 description: Wajib digunakan saat memilih topik, melakukan riset, menyusun, memeriksa, atau merevisi video yang memuat informasi faktual, angka, klaim, sejarah, sains, kesehatan, keuangan, peristiwa, atau pengetahuan umum; terutama ketika pengguna memberi fakta, data, kutipan, atau koreksi yang ingin ditambahkan atau diperiksa, dan wajib memverifikasi sumber sebelum menambahkan informasi ke naskah.
+metadata:
+  scope: khusus-repo
+  category: research
 ---
 
 # Verifikasi Fakta dan Sumber
