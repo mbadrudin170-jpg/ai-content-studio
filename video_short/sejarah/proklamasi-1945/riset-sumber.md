@@ -151,4 +151,4 @@ Urutan saran (disesuaikan dengan alur pembicara):
 7. **Dampak dan pengakuan** — Revolusi 1945–1949; 27 Desember 1949 PBB; 2005 Belanda *de facto*; 17 Agustus hari libur (1946). (Klaim: K21, K22, K23)
 8. **Penutup** — Arti proklamasi bagi bangsa Indonesia saat ini; ajakan menghargai kemerdekaan. (Interpretasi, bukan klaim faktual baru)
 
-Catatan produksi: Simpan file ini sebagai `riset-sumber.md` di `topik/proklamasi-1945/`. Jangan menambahkan sumber, tangkalan, atau catatan riset ke `naskah-voice.md`. Naskah voice hanya berisi kata-kata yang diucapkan.
+Catatan produksi: Simpan file ini sebagai `riset-sumber.md` di `video_short/sejarah/proklamasi-1945/`. Jangan menambahkan sumber, tangkalan, atau catatan riset ke `naskah-voice.md`. Naskah voice hanya berisi kata-kata yang diucapkan.
