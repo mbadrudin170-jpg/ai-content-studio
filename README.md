@@ -19,7 +19,7 @@ topik/
 
 - `naskah-voice.md`: hanya teks ucapan final untuk generator suara.
 - `arahan-video.md`: arahan visual per adegan/shot, dikaitkan dengan kutipan voice yang identik.
-- `arahan-voice/`: folder arahan generate audio per situs/AI tool, satu file per tool (mis. `arahan-audio-google-ai-studio.md`, `arahan-audio-elevenlabs.md`), termasuk pembicara, pemilihan model suara, dan tag ekspresi sesuai tool. Tag ditempel langsung sebelum ucapan.
+- `arahan-voice/`: folder file TTS final per provider, satu file per provider (mis. `arahan-audio-google-ai-studio.md`, `arahan-audio-elevenlabs.md`). File ini berisi narasi final yang sama dengan `naskah-voice.md` ditambah tag TTS resmi inline bila diperlukan. Tidak boleh ada heading, judul, metadata, nama provider/model, instruksi pemilihan suara, penjelasan teknis, JSON, contoh, atau arahan visual/musik/editing; file langsung siap ditempel ke generator. Tag ditempel inline sebelum ucapan.
 - `riset-sumber.md`: catatan verifikasi, data, referensi, dan sumber; digunakan bila diperlukan.
 
 ## Alur produksi empat tahap
@@ -56,7 +56,7 @@ Jangan membuat folder `shorts/`. Materi teks Shorts mandiri disimpan di dalam fo
 ## Standar konten
 
 - Bahasa Indonesia dan satu pembicara sebagai default. Jika ada beberapa karakter, setiap dialog harus memiliki identitas pembicara yang jelas.
-- Tag audio hanya digunakan bila diperlukan dan harus mengikuti daftar resmi di folder `tag/`. Baca seluruh isi file tersebut sebelum membuat atau mengubah file arahan voice di `arahan-voice/`; tag ditempel inline sebelum bagian ucapan yang dipengaruhi.
+- Tag audio hanya digunakan bila diperlukan dan harus mengikuti daftar resmi di folder `tag/`. Baca seluruh isi file tersebut sebelum membuat atau mengubah file TTS final di `arahan-voice/`; tag ditempel inline sebelum bagian ucapan yang dipengaruhi. Dokumentasi tag dan panduan penggunaannya tetap di `tag/`, bukan di file siap-generate.
 - Naskah terdengar seperti seseorang berbicara langsung kepada pendengar, bukan membacakan artikel.
 - Pembahasan harus runtut, cukup konteks, dan tidak mengulang demi durasi.
 - Klaim faktual wajib diverifikasi dan dapat ditelusuri ke sumber.

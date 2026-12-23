@@ -42,7 +42,7 @@ Setiap bagian harus memiliki tujuan dan kontribusi yang jelas. Hindari pengulang
 Gunakan masukan pengguna sebagai bahan untuk memahami gagasan, bukan teks yang harus disalin. Kembangkan dan susun gagasan menjadi narasi utuh; pertahankan maksudnya, perbaiki urutan dan penjelasan, serta tambahkan konteks atau contoh hanya jika relevan dan terverifikasi. Hormati permintaan eksplisit untuk mempertahankan kata-kata tertentu.
 Gunakan skill `naskah-voice`. Riset dan verifikasi klaim, susun kerangka, tulis, revisi, lalu periksa alur, konteks, pengulangan, transisi, istilah, angka, pengucapan TTS, dan kenyamanan saat didengar. Finalkan `naskah-voice.md` sebelum membuat arahan visual. Jangan bolak-balik memperbarui dua file selama naskah masih dalam proses revisi.
 
-File `naskah-voice.md` hanya berisi ucapan final. Simpan judul, kerangka, timestamp, arahan suara, dan catatan produksi di luar file tersebut. Jika ada dialog multi-karakter atau kontrol audio khusus, buat file arahan voice di `arahan-voice/` sesuai tool menggunakan skill `audio-voice-over`. Jangan masukkan label pembicara, instruksi pemilihan suara, atau tag audio ke `naskah-voice.md`.
+File `naskah-voice.md` hanya berisi ucapan final. Simpan judul, kerangka, timestamp, arahan suara, dan catatan produksi di luar file tersebut. Jika ada dialog multi-karakter atau kebutuhan TTS, siapkan file siap-generate di `arahan-voice/` sesuai provider menggunakan skill `audio-voice-over`. File itu hanya berisi narasi final yang sama dengan naskah ditambah tag resmi inline bila perlu; tidak ada heading, metadata, instruksi pemilihan suara, JSON, contoh, atau arahan visual/musik/editing. Jangan masukkan label pembicara, instruksi pemilihan suara, atau tag audio ke `naskah-voice.md`.
 
 ### 5. Tahap 2 — Pembuatan arahan video
 Gunakan skill `video-panjang-arahan-video` setelah naskah final tersedia. Tetapkan panduan karakter, lokasi, gaya, palet, properti, dan aturan kontinuitas. Pecah naskah menjadi bagian, adegan, dan klip yang dapat diproduksi. Variasikan shot, ilustrasi, diagram, demonstrasi, dan visual pendukung agar video panjang tidak monoton. Kutipan voice harus disalin persis dari naskah final.
@@ -80,7 +80,7 @@ Sesuaikan keluaran dengan permintaan. Untuk paket lengkap, susun:
 5. Panduan kontinuitas karakter dan visual.
 6. Storyboard/daftar adegan.
 7. Prompt gambar dan video per klip.
-8. Rencana voice, musik, dan efek suara; sertakan arahan voice di `arahan-voice/` bila diperlukan.
+8. Rencana voice, musik, dan efek suara; sertakan file TTS final di `arahan-voice/` bila diperlukan.
 9. Timeline editing dan subtitle.
 10. Checklist final dan rencana clipping Shorts.
 

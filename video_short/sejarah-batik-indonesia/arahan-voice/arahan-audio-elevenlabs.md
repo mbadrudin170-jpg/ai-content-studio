@@ -1,11 +1,3 @@
-# Arahan Voice — ElevenLabs
-
-- Situs/alat: ElevenLabs (Eleven v4 Audio Tags)
-- Topik: `sejarah-batik-indonesia`
-- Naskah: `../naskah-voice.md`
-- Format: tag inline `[...]`; bukan format Gemini `<...>`/style
-- File ini khusus ElevenLabs. Jangan digabung dengan arahan untuk situs/AI tool lain.
-
 [softly] Mungkin kamu sering melihat orang-orang mengenakan kain batik. Ke kantor, acara resmi, atau sekadar jalan-jalan — kain ini ada di mana-mana. Tapi tahukah kamu, di balik kain yang begitu familiar ini, tersembunyi sebuah perjalanan panjang yang mengubah identitas bangsa?
 
 Batik bukan sekadar kain bermotif indah. Di balik setiap corak, tersimpan rahasia: perpaduan kebudayaan, nilai generasi, dan cerita yang belum banyak diketahui. Apa sebenarnya yang tersembunyi di balik pola-pola itu?

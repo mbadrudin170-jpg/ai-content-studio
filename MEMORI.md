@@ -2,12 +2,12 @@
 
 > Diperbarui: 2026-12-23 08:34 WIB (Asia/Jakarta)
 
-### Konvensi Arahan Voice
+### Konvensi File Voice
 
-- Arahan voice wajib disimpan di `<topik>/arahan-voice/`, satu file per situs/AI tool: `arahan-audio-<tool>.md` (mis. `arahan-audio-google-ai-studio.md` atau `arahan-audio-elevenlabs.md`).
-- Setiap file memuat header yang menyebut situs/alat, model, format tag, dan naskah yang dihubungkan. Jangan menggabungkan dua situs/AI tool dalam satu file atau satu voice.
-- Root topik bukan tempat arahan voice utama. File `arahan-audio.md` lama dipindah ke `arahan-voice/`, diberi nama sesuai tool, dan referensi diperbarui.
-- Untuk `madu-tahan-lama`: file voice adalah `arahan-voice/arahan-audio-google-ai-studio.md` (Gemini), dengan 11 paragraf/11 turn dan transkrip sinkron dengan `naskah-voice.md`. `arahan-video.md` disusun ulang dengan 11 adegan mengikuti urutan naskah, termasuk penyimpanan sebelum transisi mitos.
+- File TTS final wajib disimpan di `<topik>/arahan-voice/`, satu file per provider: `arahan-audio-<provider>.md` (mis. `arahan-audio-google-ai-studio.md` atau `arahan-audio-elevenlabs.md`).
+- File itu hanya berisi narasi final yang sama dengan `naskah-voice.md` ditambah tag TTS resmi inline bila diperlukan. Tidak ada heading, metadata, nama provider/model, instruksi pemilihan suara, penjelasan teknis, timestamp, label pembicara, tabel/daftar tag, contoh, JSON, arahan visual, musik, atau editing. File langsung siap ditempel ke generator tanpa membersihkan apa pun.
+- Root topik bukan tempat file TTS final. File `arahan-audio.md` lama dipindah ke `arahan-voice/`, diberi nama sesuai provider, dan referensi diperbarui.
+- Untuk `madu-tahan-lama`: file `arahan-voice/arahan-audio-google-ai-studio.md` berisi 11 paragraf narasi + tag `<short pause>` sebelum paragraf 5–10, sesuai naskah. `arahan-video.md` disusun ulang dengan 11 adegan mengikuti urutan naskah, termasuk penyimpanan sebelum transisi mitos.
 - Catatan sebelum generate madu: kalimat tentang cairan di makam Yuya/Thuya sebagai minyak jarak belum tercantum di `riset-sumber.md`; sumber yang dipakai hanya menyatakan kasus lain berisi zat lain atau jejak kimia. Verifikasi atau ganti kalimat itu sebelum generate.
 
 ### Pembagian Dokumen Produksi

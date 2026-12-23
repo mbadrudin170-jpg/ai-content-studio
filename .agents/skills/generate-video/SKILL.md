@@ -27,7 +27,7 @@ Jangan gunakan skill ini untuk:
 
 - Menulis atau merevisi naskah voice; gunakan `naskah-voice`.
 - Menyusun storyboard/arahan visual; gunakan `video-panjang-arahan-video` atau `video-pendek-arahan-video`.
-- Menyiapkan arahan audio/tag; gunakan `audio-voice-over`.
+- Menyiapkan atau memperbaiki file TTS final dan tag; gunakan `audio-voice-over`.
 - Riset/fakta; gunakan `verifikasi-fakta-dan-sumber`.
 - Membuat atau mengedit skill; gunakan `membuat-dan-edit-skill`.
 
@@ -44,9 +44,9 @@ Jika prasyarat tidak terpenuhi, jelaskan yang kurang dan hentikan bagian yang be
 
 ## Alur kerja
 
-1. **Baca sumber.** Baca naskah final, arahan video, dan arahan audio secara lengkap. Petakan bagian/adegan/klip ke teks ucapan, prompt visual, tag audio, timing, dan transisi. Pastikan tidak ada narasi di arahan yang tidak ada di naskah.
+1. **Baca sumber.** Baca naskah final, arahan video, dan file TTS final di `arahan-voice/` secara lengkap. Petakan bagian/adegan/klip ke teks ucapan, prompt visual, tag audio, timing, dan transisi. Pastikan tidak ada narasi di arahan yang tidak ada di naskah.
 2. **Rencana generate.** Tentukan urutan dan ketergantungan: voice biasanya dasar timing; visual mengikuti shot; musik/efek setelah bentuk adegan jelas; assembly terakhir. Pisahkan pekerjaan independen agar dapat dijalankan paralel bila alat mendukung. Tetapkan satu aksi utama per klip dan hindari generate berlebih.
-3. **Generate voice.** Salin kata-kata dari naskah tanpa mengubah isi; tempel tag inline hanya di arahan audio dan hanya dari model yang dipakai. Gunakan model suara/voice sesuai brief; jangan mencampur tag ElevenLabs/Gemini tanpa pemisahan. Periksa pengucapan, jeda, dan panjang segmen.
+3. **Generate voice.** Salin kata-kata dari naskah tanpa mengubah isi; tempel tag resmi inline hanya di file TTS final dan hanya dari provider yang dipakai. Gunakan model suara/voice sesuai brief; jangan mencampur tag ElevenLabs/Gemini tanpa pemisahan. Periksa pengucapan, jeda, dan panjang segmen.
 4. **Generate visual.** Jalankan prompt/shot sesuai arahan; jaga konsistensi karakter, lokasi, properti, palet, dan gaya. Untuk animasi Cairo, ikuti `render-animasi-cairo` dan renderer proyek; jangan membuat renderer/helper baru bila yang ada sudah sesuai. Simpan aset di luar repository.
 5. **Generate audio pendukung.** Musik, efek suara, dan vokalisasi hanya bila diperlukan dan sesuai adegan; pastikan tidak menutupi dialog. Catat kebutuhan lisensi/sumber bila relevan; jangan mengarang status lisensi.
 6. **Assemble dan sinkronkan.** Susun segmen menurut urutan naskah/storyboard; segarkan voice dengan visual dan gerakan; atur level, jeda, transisi, dan penurunan volume musik sesuai arahan. Buat master panjang; untuk Shorts, potong dari master dengan konteks cukup dan sesuaikan rasio/framing/subtitle bila perlu.
@@ -69,7 +69,7 @@ Sertakan skill yang dipakai, input final yang dipakai, alat/command generate, da
 
 - `naskah-voice`: sumber kata ucapan final.
 - `video-panjang-arahan-video` / `video-pendek-arahan-video`: sumber shot, prompt, timing, dan kontinuitas.
-- `audio-voice-over`: sumber arahan audio di `arahan-voice/` per tool dan tag.
+- `audio-voice-over`: file TTS final di `arahan-voice/` per provider (narasi + tag resmi) dan dokumentasi tag di `tag/`.
 - `verifikasi-fakta-dan-sumber`: batas klaim dan konteks faktual.
 - `render-animasi-cairo`: implementasi/rendering Cairo bila relevan.
 - `produksi-video-konsisten`: gerbang empat tahap dan status `LULUS`.

@@ -5,7 +5,7 @@ Berikut adalah daftar semua skill yang ada di repository, dengan nama dan deskri
 | # | Nama Skill | Deskripsi |
 |---|------------|-----------|
 | 1 | arahan-video-konsisten | Gunakan saat menyusun, memeriksa, atau merevisi isi file arahan-video agar storyboard, nuansa visual, prompt, dan timing konsisten dengan naskah final, riset, dan topik yang sedang dikerjakan; termasuk proyek sejarah-batik-indonesia. |
-| 2 | audio-voice-over | Wajib dibaca saat menyiapkan, memeriksa, atau merevisi arahan audio dan tag TTS untuk voice-over video panjang/pendek, termasuk pemilihan tag ElevenLabs/Gemini, penempatan inline, dan sinkronisasi dengan naskah voice. |
+| 2 | audio-voice-over | Wajib dibaca saat menyusun, memeriksa, atau merevisi file siap-generate di `arahan-voice/` untuk voice-over video panjang/pendek; file berisi narasi final dan tag TTS resmi inline saja, narasi harus identik dengan `naskah-voice.md`, dan dokumentasi tag tetap di `tag/`. |
 | 3 | verifikasi-fakta-dan-sumber | Wajib digunakan saat memilih topik, melakukan riset, menyusun, memeriksa, atau merevisi video yang memuat informasi faktual, angka, klaim, sejarah, sains, kesehatan, keuangan, peristiwa, atau pengetahuan umum. |
 | 4 | video-panjang-arahan-video | Wajib digunakan saat membuat storyboard, arahan visual, kontinuitas, dan prompt animasi untuk keseluruhan video panjang. |
 | 5 | naskah-voice | Wajib digunakan saat menyusun, menulis, merevisi, atau memeriksa naskah voice untuk video panjang/pendek; naskah ditulis untuk didengar, bukan dibaca, dengan tanda baca ekspresif untuk ritme, intonasi, dan penekanan, serta pemeriksaan kenyamanan audio dan hasil pembacaan TTS. |

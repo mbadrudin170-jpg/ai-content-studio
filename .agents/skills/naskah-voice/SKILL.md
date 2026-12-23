@@ -28,7 +28,7 @@ Wajib dibaca dan diterapkan ketika:
 - Untuk klaim faktual, wajib gunakan `verifikasi-fakta-dan-sumber` sebelum finalisasi. Detail status sumber, pemeriksaan angka, dan catatan riset ada di skill itu.
 - Ikuti alur empat tahap di `AGENTS.md`: finalkan naskah sebelum membuat arahan video. Jika naskah direvisi setelah arahan tersedia, batalkan status audit lulus, perbarui bagian visual yang terdampak, dan lakukan audit ulang sebelum generate.
 - Peracikan final termasuk dalam skill ini; jangan memakai skill terpisah untuk hal yang sama.
-- Ikuti `AGENTS.md` dan struktur topik repository. Default Bahasa Indonesia, satu pembicara, audiens umum, gaya tutur alami, kecuali pengguna menentukan lain. Jika ada banyak karakter, identitas pembicara harus jelas di arahan audio, bukan di file naskah voice.
+- Ikuti `AGENTS.md` dan struktur topik repository. Default Bahasa Indonesia, satu pembicara, audiens umum, gaya tutur alami, kecuali pengguna menentukan lain. Jika ada banyak karakter, identitas pembicara harus jelas di arahan visual atau dokumen produksi, bukan di file naskah voice.
 
 ## Prinsip dasar
 
@@ -212,7 +212,7 @@ Perhatikan bahwa contoh yang lebih sesuai tidak sekadar menambahkan tanda baca. 
 4. **Semua kalimat dibuat dramatis.** Jangan membuat semua kalimat menggunakan elipsis, tanda seru, atau pertanyaan. Narasi tetap memerlukan bagian yang tenang, informatif, serius, dan netral. Perubahan emosi harus mengikuti isi pembahasan.
 5. **Memakai pola yang sama berulang kali.** Jangan membuat semua paragraf memiliki pola seperti "Kalimat pendek... kalimat penjelasan! Pertanyaan?". Variasikan struktur dan ritme secara alami.
 6. **Mengorbankan akurasi.** Jangan mengubah fakta, menambahkan sensasi, atau membuat klaim lebih dramatis hanya untuk menghasilkan narasi yang menarik. Fakta tetap harus mengikuti hasil verifikasi sumber.
-7. **Memasukkan arahan audio ke file naskah.** Standar tanda baca ekspresif tidak mengubah fungsi `naskah-voice.md`. File tersebut tetap hanya berisi kata-kata yang diucapkan. Jangan memasukkan label adegan, timestamp, nama pembicara, arahan visual, arahan emosi dalam tanda kurung, catatan musik atau efek suara, instruksi produksi, atau tag TTS dan tag audio. Jika diperlukan, arahan audio ditulis di folder `arahan-voice/` pada file sesuai tool.
+7. **Memasukkan arahan audio ke file naskah.** Standar tanda baca ekspresif tidak mengubah fungsi `naskah-voice.md`. File tersebut tetap hanya berisi kata-kata yang diucapkan. Jangan memasukkan label adegan, timestamp, nama pembicara, arahan visual, arahan emosi dalam tanda kurung, catatan musik atau efek suara, instruksi produksi, atau tag TTS dan tag audio. Jika diperlukan, file TTS final siap-generate ditulis di folder `arahan-voice/` sesuai provider; file ini hanya narasi final + tag resmi inline, tanpa heading/metadata/instruksi.
 
 ### Penerapan pada video panjang dan pendek
 
@@ -294,7 +294,7 @@ File `naskah-voice.md` hanya berisi kata-kata yang diucapkan:
 - tanpa sumber, komentar penulis, musik, efek suara, dan catatan editing;
 - tanpa tag audio.
 
-Sebelum menandai `NASKAH_FINAL`, periksa bahwa file ini tidak memuat tag ekspresi, tempo, atau jeda dalam tanda kurung. Bila kontrol audio diperlukan, susunnya di folder `arahan-voice/` pada file sesuai tool, bukan di naskah. Gunakan paragraf dan tanda baca untuk mendukung ritme dan kenyamanan pembacaan, bukan untuk meniru tata bahasa artikel. Simpan kerangka, timestamp, dan catatan produksi pada dokumen terpisah.
+Sebelum menandai `NASKAH_FINAL`, periksa bahwa file ini tidak memuat tag ekspresi, tempo, atau jeda dalam tanda kurung. Bila perlu tag TTS, tempelkan di file siap-generate di folder `arahan-voice/` sesuai provider, bukan di naskah; file tersebut hanya narasi final + tag resmi inline. Gunakan paragraf dan tanda baca untuk mendukung ritme dan kenyamanan pembacaan, bukan untuk meniru tata bahasa artikel. Simpan kerangka, timestamp, dan catatan produksi pada dokumen terpisah.
 
 ## Naskah video pendek
 
@@ -328,7 +328,7 @@ Tentukan panjang dari satu pesan utama dan kebutuhan visual, bukan dari target w
 
 ### File voice
 
-Prinsip file voice sama seperti naskah panjang: hanya teks ucapan, tanpa metadata, label, arahan, visual, sumber, catatan editing, atau tag audio. Simpan kerangka, timestamp, dan catatan produksi terpisah. Jika kontrol audio diperlukan, taruh di folder `arahan-voice/` pada file sesuai tool.
+Prinsip file voice sama seperti naskah panjang: hanya teks ucapan, tanpa metadata, label, arahan, visual, sumber, catatan editing, atau tag audio. Simpan kerangka, timestamp, dan catatan produksi terpisah. Jika perlu tag TTS, taruh di file siap-generate di folder `arahan-voice/` sesuai provider; file tersebut hanya narasi final + tag resmi inline.
 
 ## Peracikan final
 
