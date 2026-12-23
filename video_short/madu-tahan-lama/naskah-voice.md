@@ -1,5 +1,5 @@
 
-Konon, madu yang ditemukan di makam Mesir kuno masih bisa dimakan setelah ribuan tahun... Benarkah?
+Konon, madu yang ditemukan di makam Mesir kuno masih bisa dimakan setelah ribuan tahun. Benarkah?
 
 Madu memang dikenal sangat tahan lama. Rahasianya ada pada kandungan gula yang tinggi dan sedikitnya air yang tersedia bagi mikroba. Kondisi ini membuat banyak mikroorganisme sulit berkembang.
 
@@ -17,6 +17,6 @@ Sementara itu, cairan yang ditemukan di makam Yuya dan Thuya ternyata diidentifi
 
 Jadi, belum ada bukti bahwa madu dari makam Mesir masih layak dimakan setelah ribuan tahun.
 
-Dan satu hal penting: jangan berikan madu kepada bayi di bawah usia satu tahun, karena risiko botulisme.
+Dan satu hal penting: jangan berikan madu kepada bayi di bawah usia satu tahun karena risiko botulisme.
 
 Madu memang sangat tahan lama, tetapi bukan berarti tidak bisa rusak.
