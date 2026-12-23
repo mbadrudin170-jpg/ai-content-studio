@@ -46,14 +46,14 @@ Sebelum audit:
 
 ## Urutan audit dan gerbang tahap
 
-Kerjakan tahap berikut secara berurutan. Tahap berikutnya hanya boleh dimulai jika tahap sebelumnya berstatus `LULUS`. Gunakan status:
+Kerjakan tahap secara berurutan. Jika tahap berstatus `GAGAL` atau `PERLU KEPUTUSAN`, hentikan audit dan bahas temuan sebelum melanjutkan. Status `BELUM TERSEDIA` boleh dicatat lalu audit dokumen lain tetap dilanjutkan jika file tersebut tidak menjadi prasyarat isi tahap berikutnya; namun status ini selalu menghalangi kesimpulan siap generate bila file tersebut dibutuhkan. Gunakan status:
 
 - `LULUS`: seluruh kriteria tahap terpenuhi dan didukung bukti.
 - `GAGAL`: ditemukan ketidaksesuaian yang harus diperbaiki.
 - `PERLU KEPUTUSAN`: terdapat ambiguitas atau pertentangan yang membutuhkan keputusan pengguna.
 - `BELUM TERSEDIA`: file atau materi belum dibuat; jangan menganggapnya lulus.
 
-Jika tahap berstatus `GAGAL` atau `PERLU KEPUTUSAN`, hentikan urutan audit pada tahap tersebut. Laporkan temuan dan diskusikan perbaikannya. Jangan melompati tahap atau meneruskan seolah-olah lulus. Setelah perbaikan disetujui dan dilakukan melalui instruksi terpisah, audit ulang tahap yang terdampak serta seluruh tahap berikutnya yang mungkin terpengaruh.
+Jika tahap berstatus `GAGAL` atau `PERLU KEPUTUSAN`, hentikan urutan audit pada tahap tersebut. Laporkan temuan dan diskusikan perbaikannya. Jangan melompati tahap atau meneruskan seolah-olah lulus. Status `BELUM TERSEDIA` bukan kelulusan; lanjutkan hanya pemeriksaan yang tidak bergantung pada file tersebut dan pertahankan statusnya di laporan. Setelah perbaikan disetujui dan dilakukan melalui instruksi terpisah, audit ulang tahap yang terdampak serta seluruh tahap berikutnya yang mungkin terpengaruh.
 
 ### Tahap 1 — Riset dan sumber: `riset-sumber.md`
 
