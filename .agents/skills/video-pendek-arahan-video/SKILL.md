@@ -62,6 +62,18 @@ Tentukan sesuai kebutuhan:
 
 Satu klip sebaiknya memiliki satu aksi utama yang mudah dibaca. Rangkaian klip harus terhubung secara spasial, temporal, dan naratif.
 
+## Arahan animasi dan audio per adegan
+
+Setelah arahan visual utama selesai, susun atau perbarui `arahan-animasi.md` sebagai dokumen pelengkap. Jangan menyalin storyboard, prompt, komposisi, kamera, atau detail visual yang sudah ada di `arahan-video.md`. Dokumen ini memuat prinsip gerak objek dan rancangan audio yang melekat pada adegan:
+
+- **Musik latar:** genre/karakter, suasana, tempo, intensitas, titik mulai/berhenti, dan transisi. Gunakan secukupnya agar hook dan pesan utama tetap menonjol.
+- **Ambience:** suara lingkungan yang relevan, seperti angin, hujan, air, kendaraan, atau keramaian; tentukan intensitas dan durasinya.
+- **Efek suara (SFX):** suara yang mengikuti aksi/peristiwa, misalnya langkah, daun jatuh, gerakan atau benturan benda. Jangan menambahkan efek dekoratif yang tidak mendukung adegan.
+- **Sinkronisasi:** catat pemicu, posisi mulai, durasi, titik puncak, berhenti/fade, dan hubungan dengan gerak visual serta narasi. Gunakan penanda relatif adegan bila timestamp final belum tersedia.
+- **Mixing:** atur prioritas narasi di atas musik, ambience, dan SFX; pastikan elemen pendukung tidak menutupi kata-kata atau mengganggu pacing.
+
+Arahan audio ini adalah rencana produksi/editing, bukan teks TTS dan tidak boleh mengubah naskah. Jangan memaksakan musik atau efek pada setiap adegan; tulis tidak diperlukan bila memang tidak ada kebutuhan. Untuk Shorts, setiap elemen audio harus mendukung satu pesan utama dan tidak memperlambat hook.
+
 ## Fakta dan rekonstruksi
 
 Visual yang menggambarkan fakta harus sesuai sumber dan konteks. Jangan menciptakan detail spesifik yang tidak diketahui, terutama untuk peristiwa nyata, tokoh, lokasi, atau data. Jika menggunakan rekonstruksi atau ilustrasi, beri penanda yang sesuai agar tidak dianggap rekaman dokumenter asli.
