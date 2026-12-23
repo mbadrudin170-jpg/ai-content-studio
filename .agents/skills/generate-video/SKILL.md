@@ -37,16 +37,16 @@ Jangan gunakan skill ini untuk:
 2. `naskah-voice.md` final (`NASKAH_FINAL`) dan `arahan-video.md` final (`ARAHAN_FINAL`) ada dan utuh.
 3. Analisis keselarasan tahap 3 berstatus `LULUS` dengan temuan/bukti. Jika `GAGAL` atau belum ada, hentikan dan perbaiki dulu; jangan generate.
 4. Alat dan jalur output lokal di luar repository tersedia. Tentukan alat per kebutuhan (TTS, generator visual/video, renderer, editor) dan bahwa output dapat diverifikasi.
-5. Kontinuitas properti visual dan daftar tag model sudah tersedia. Untuk audio, baca seluruh `tag/tag_elevenLabs.md` dan `tag/tag_google.md` sesuai model yang dipakai.
+5. Kontinuitas properti visual dan daftar tag model sudah tersedia. Untuk audio, baca seluruh `tag/tag_elevenLabs.md` dan `tag/tag_google.md` sesuai model yang dipakai. Bila ada lebih dari satu file `arahan-voice/` pada topik, semua file harus memakai naskah dan satu arahan universal yang sama; perbedaan hanya sintaks/format/mekanisme.
 6. Jika ini clipping dari master: master dan konteks segmen tersedia; generate ulang hanya segmen yang memang perlu.
 
 Jika prasyarat tidak terpenuhi, jelaskan yang kurang dan hentikan bagian yang bergantung padanya. Jangan mengklaim generate dimulai atau selesai hanya karena prompt atau skrip ditulis.
 
 ## Alur kerja
 
-1. **Baca sumber.** Baca naskah final, arahan video, dan file TTS final di `arahan-voice/` secara lengkap. Petakan bagian/adegan/klip ke teks ucapan, prompt visual, tag audio, timing, dan transisi. Pastikan tidak ada narasi di arahan yang tidak ada di naskah.
+1. **Baca sumber.** Baca naskah final, arahan video, `kerangka.md` bila ada, dan file TTS final di `arahan-voice/` secara lengkap. Petakan bagian/adegan/klip ke teks ucapan, prompt visual, tag audio, timing, dan transisi. Pastikan tidak ada narasi di arahan yang tidak ada di naskah dan `kerangka.md` merepresentasikan struktur naskah terbaru tanpa bagian usang atau bagian penting yang hilang.
 2. **Rencana generate.** Tentukan urutan dan ketergantungan: voice biasanya dasar timing; visual mengikuti shot; musik/efek setelah bentuk adegan jelas; assembly terakhir. Pisahkan pekerjaan independen agar dapat dijalankan paralel bila alat mendukung. Tetapkan satu aksi utama per klip dan hindari generate berlebih.
-3. **Generate voice.** Salin kata-kata dari naskah tanpa mengubah isi; tempel tag resmi inline hanya di file TTS final dan hanya dari provider yang dipakai. Gunakan model suara/voice sesuai brief; jangan mencampur tag ElevenLabs/Gemini tanpa pemisahan. Periksa pengucapan, jeda, dan panjang segmen.
+3. **Generate voice.** Salin kata-kata dari naskah tanpa mengubah isi; tempel tag resmi inline hanya di file TTS final dan hanya dari provider yang dipakai. Gunakan model suara/voice sesuai brief; jangan mencampur tag ElevenLabs/Gemini tanpa pemisahan. Semua file provider pada topik memakai naskah dan arahan universal yang sama; perbedaan hanya sintaks/format/mekanisme. Periksa pengucapan, jeda, dan panjang segmen.
 4. **Generate visual.** Jalankan prompt/shot sesuai arahan; jaga konsistensi karakter, lokasi, properti, palet, dan gaya. Untuk animasi Cairo, ikuti `render-animasi-cairo` dan renderer proyek; jangan membuat renderer/helper baru bila yang ada sudah sesuai. Simpan aset di luar repository.
 5. **Generate audio pendukung.** Musik, efek suara, dan vokalisasi hanya bila diperlukan dan sesuai adegan; pastikan tidak menutupi dialog. Catat kebutuhan lisensi/sumber bila relevan; jangan mengarang status lisensi.
 6. **Assemble dan sinkronkan.** Susun segmen menurut urutan naskah/storyboard; segarkan voice dengan visual dan gerakan; atur level, jeda, transisi, dan penurunan volume musik sesuai arahan. Buat master panjang; untuk Shorts, potong dari master dengan konteks cukup dan sesuaikan rasio/framing/subtitle bila perlu.
@@ -82,7 +82,8 @@ Sertakan skill yang dipakai, input final yang dipakai, alat/command generate, da
 - Mengklaim render/generate berhasil tanpa berkas output atau pemeriksaan.
 - Menaruh media biner di repository atau membuat folder `shorts/`.
 - Mengubah naskah/arahan saat generate untuk menyesuaikan hasil.
-- Memakai tag model salah atau mencampur ElevenLabs/Gemini.
+- Memakai tag model salah, mencampur ElevenLabs/Gemini, atau menyusun file provider independen tanpa satu arahan universal dan perbandingan lintas file.
+- Mengabaikan kesesuaian `kerangka.md` dengan naskah saat struktur/alur berubah; kerangka tidak boleh berisi bagian usang atau melewatkan bagian penting.
 - Regenerasi seluruh master untuk clipping; potong segmen yang dibutuhkan.
 - Mengabaikan kontinuitas karakter/lokasi/properti/gaya.
 - Membuat musik/efek yang menutupi dialog atau tidak sesuai adegan.

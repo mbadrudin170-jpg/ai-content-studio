@@ -24,7 +24,9 @@ Repository ini mengelola materi teks untuk produksi animasi AI dengan **video pa
 
 ## Standar materi setiap video panjang
 
-Setiap topik memiliki dua file produksi utama:
+Setiap konten wajib memiliki file `kerangka.md` dan file produksi berikut:
+
+- `kerangka.md`: representasi struktur dan alur narasi, wajib ada untuk semua konten video panjang maupun pendek. Berisi pembukaan/hook, urutan pembahasan, poin-poin informasi utama, transisi antarbagian, klimaks atau bagian terpenting, dan penutup.
 
 - `naskah-voice.md`: hanya berisi kata-kata yang benar-benar diucapkan. Tanpa judul, metadata, timestamp, label pembicara, arahan emosi, visual, kamera, musik, efek suara, prompt, atau catatan produksi.
 - `arahan-video.md`: berisi arahan visual, storyboard, shot, gerakan, kamera, kontinuitas, dan prompt. Kutipan narasi sama persis dengan naskah voice dan hanya menjadi penanda sinkronisasi.
@@ -34,7 +36,7 @@ Setiap topik memiliki dua file produksi utama:
 File pendukung:
 
 - `riset-sumber.md`: catatan klaim, bukti, sumber, konteks, dan tanggal pemeriksaan; wajib bila video memuat informasi faktual yang memerlukan riset.
-- Dokumen kerangka/outline boleh dibuat terpisah saat diperlukan untuk merancang pembahasan panjang, tetapi jangan mencampurkannya ke file voice final.
+- `kerangka.md` wajib diperiksa dan diperbarui setiap kali `naskah-voice.md` dibuat atau berubah agar sesuai struktur naskah terbaru. Jika perubahan naskah mengubah urutan pembahasan, menambah/menghapus bagian, atau mengubah alur cerita, perubahan itu wajib tercermin dalam `kerangka.md`. Jika perubahan hanya perbaikan ejaan/tanda baca tanpa mengubah struktur dan alur, `kerangka.md` tidak perlu diubah. `kerangka.md` tidak boleh berisi bagian yang sudah tidak ada dalam naskah atau melewatkan bagian penting yang sudah ditambahkan. Saat audit konten, periksa kesesuaian antara `kerangka.md`, `naskah-voice.md`, dan file arahan produksi yang relevan. `naskah-voice.md` adalah sumber utama isi narasi; `kerangka.md` adalah representasi struktur dan alur narasi; keduanya wajib sinkron. Jangan mencampur `kerangka.md` ke file voice final.
 
 ## Alur produksi wajib empat tahap
 
@@ -123,8 +125,8 @@ Rencanakan ritme visual untuk durasi panjang: variasikan shot, ilustrasi, diagra
 ## Struktur dan penamaan topik
 
 - Satu direktori per topik di bawah `topik/`, gunakan huruf kecil dan tanda hubung.
+- Setiap topik wajib memiliki `kerangka.md` dan `naskah-voice.md`; `kerangka.md` harus tetap sinkron dengan naskah terbaru sesuai ketentuan di atas.
 - Letakkan `naskah-voice.md` dan `arahan-video.md` langsung di folder topik.
-- Simpan `riset-sumber.md` dan dokumen kerangka bila diperlukan.
 - Jangan membuat folder `shorts/` di repository. Materi teks Shorts mandiri tetap berada di folder topik masing-masing.
 - Jika satu topik memiliki beberapa video panjang, diskusikan struktur episode sebelum menambah tingkat direktori.
 - Ikuti `topik/README.md`.

@@ -83,7 +83,7 @@ Prioritas isi: naskah untuk ucapan, riset untuk fakta, `arahan-video.md` untuk v
 
 1. Tentukan tujuan, audiens, sudut pandang, dan cakupan topik.
 2. Lakukan riset dan verifikasi seluruh klaim faktual menggunakan `verifikasi-fakta-dan-sumber`.
-3. Susun kerangka pembahasan yang runtut: pembuka, pengembangan, dan penutup yang proporsional, dengan transisi antarbagian dan antaride.
+3. Susun dan tulis `kerangka.md` dengan pembukaan/hook, urutan pembahasan, poin utama, transisi antarbagian, bagian terpenting/klimaks, dan penutup.
 4. Tulis, periksa, dan revisi naskah sebagai ucapan alami menggunakan `naskah-voice`.
 5. Finalkan `naskah-voice.md` setelah alur, akurasi, kelengkapan, dan gaya tutur disetujui. Tandai status `NASKAH_FINAL` di catatan kerja/metadata produksi di luar file voice.
 6. Jangan mulai membuat `arahan-video.md` sebelum tahap ini selesai.
@@ -91,7 +91,7 @@ Prioritas isi: naskah untuk ucapan, riset untuk fakta, `arahan-video.md` untuk v
 Aturan naskah:
 
 - File ini hanya berisi teks ucapan final. Gunakan paragraf dan tanda baca untuk mendukung ritme dan kenyamanan pembacaan, bukan hanya tata bahasa artikel; jangan menambahkan judul, heading, metadata, timestamp, label pembicara, arahan emosi, visual, kamera, musik, efek suara, prompt, catatan produksi, catatan riset, atau tag audio.
-- File TTS final di `arahan-voice/` berisi narasi final yang sama dengan naskah voice ditambah tag resmi inline bila diperlukan; tidak ada heading, metadata, instruksi pemilihan suara, JSON, contoh, atau arahan visual/musik/editing. Tag audio hanya di file itu dan hanya dari folder `tag/`; tag tidak dimasukkan ke naskah voice.
+- File TTS final di `arahan-voice/` berisi narasi final yang sama dengan naskah voice ditambah tag resmi inline bila diperlukan; tidak ada heading, metadata, instruksi pemilihan suara, JSON, contoh, atau arahan visual/musik/editing. Tag audio hanya di file itu dan hanya dari folder `tag/`; tag tidak dimasukkan ke naskah voice. Bila satu topik punya beberapa file provider, semuanya diturunkan dari naskah dan satu arahan universal yang sama; perbedaan hanya sintaks/format/mekanisme.
 - Jangan memasukkan catatan riset, sumber, atau penjelasan internal ke naskah voice.
 - Hindari pengulangan dan pengisi durasi. Jangan memadatkan sampai konteks penting hilang. Jangan memaksa durasi atau memperpanjang hanya untuk mengisi waktu.
 - Setiap kalimat harus membangun alur dan menarik pendengar untuk terus mendengar, tanpa sensasi menyesatkan atau klaim melampaui bukti.
@@ -104,7 +104,7 @@ Aturan naskah:
 2. Susun panduan kontinuitas, pembagian bagian/adegan/shot, timing, visual, gerakan, kamera, transisi, dan prompt.
 3. Salin kutipan voice secara persis dari naskah final sebagai penanda sinkronisasi.
 4. Finalkan `arahan-video.md` dan tandai `ARAHAN_FINAL` di catatan kerja/metadata produksi di luar file voice.
-5. Jika file TTS final diperlukan, siapkan file di `arahan-voice/` sesuai provider setelah membaca seluruh file daftar tag di folder `tag/`. Isi hanya narasi final yang cocok dengan naskah dan tag resmi inline bila diperlukan; tidak ada pemilih model suara, heading, metadata, instruksi, JSON, atau contoh. Tag hanya untuk bagian yang dipengaruhi dan tidak dimasukkan ke naskah voice.
+5. Jika file TTS final diperlukan, siapkan file di `arahan-voice/` sesuai provider setelah membaca seluruh file daftar tag di folder `tag/`. Isi hanya narasi final yang cocok dengan naskah dan tag resmi inline bila diperlukan; tidak ada pemilih model suara, heading, metadata, instruksi, JSON, atau contoh. Tag hanya untuk bagian yang dipengaruhi dan tidak dimasukkan ke naskah voice. Bila ada lebih dari satu provider, semua file memakai satu arahan universal yang sama; perbedaan hanya sintaks/format/mekanisme.
 
 Aturan arahan video:
 
@@ -130,6 +130,7 @@ Periksa setidaknya:
 | Timing dan durasi | Estimasi memberi ruang wajar untuk narasi, jeda, dan aksi. Tidak ada pemaksaan durasi atau kecepatan, pengisian waktu, atau visual yang terlalu cepat/slow tanpa alasan. |
 | Fakta visual | Visual tidak bertentangan dengan fakta atau menggambarkan detail yang tidak diketahui sebagai fakta. Rekonstruksi/ilustrasi terlabel; grafik memakai data terverifikasi. |
 | Kontinuitas | Karakter, lokasi, properti, gaya, palet, pencahayaan, kamera, dan transisi konsisten. Tidak ada pergeseran identitas tanpa alasan. |
+| Kesesuaian kerangka | `kerangka.md` merepresentasikan struktur naskah terbaru: tidak ada bagian usang, tidak ada bagian penting yang hilang, dan perubahan urutan/struktur tercermin. Perubahan ejaan/tanda baca tanpa perubahan struktur tidak menuntut pembaruan kerangka. |
 | Kesiapan produksi | Prompt sesuai kemampuan generator; satu aksi utama per klip; variasi visual sesuai durasi; tidak ada detail yang tidak dapat diproduksi. |
 
 Keluaran `LULUS` atau `GAGAL` beserta daftar temuan yang spesifik: lokasi file/adegan, masalah, dampak, dan perbaikan yang diperlukan. Jika `GAGAL`, perbaiki file yang menjadi sumber masalah, lalu ulangi audit. Jangan melanjutkan ke generate sebelum seluruh pemeriksaan wajib lulus. Jangan menandai `LULUS` hanya karena self-check atau keinginan menyelesaikan tugas.
@@ -148,7 +149,7 @@ Hanya setelah tahap 3 berstatus `LULUS` dan hanya untuk cakupan yang diminta:
 ## Revisi dan kaskade
 
 - Jika naskah berubah setelah tahap 2 atau 3, batalkan status kelulusan analisis. Perbarui hanya bagian arahan video yang terdampak—kutipan, timing, dan visual terkait—pertahankan bagian lain yang masih sesuai, lalu ulangi tahap 3.
-- Bila pengguna hanya meminta menambahkan atau memeriksa informasi, jangan mengedit dulu; tunjukkan bukti dan usulan kalimat, lalu tunggu persetujuan. Setelah persetujuan, batasi perubahan pada naskah dan file riset terkait; jangan mengubah arahan video, arahan voice, atau file produksi lain kecuali terdampak dan disepakati.
+- Bila pengguna hanya meminta menambahkan atau memeriksa informasi, jangan mengedit dulu; tunjukkan bukti dan usulan kalimat, lalu tunggu persetujuan. Setelah persetujuan, perbarui naskah dan file riset terkait secara bersamaan dalam satu perubahan; jangan mengubah arahan video, arahan voice, atau file produksi lain kecuali terdampak dan disepakati. Periksa dan perbarui `kerangka.md` bila struktur atau alur naskah berubah; perbaikan ejaan/tanda baca tanpa perubahan struktur/alur tidak menuntut perubahan kerangka.
 - Jika perubahan naskah memengaruhi struktur besar atau keseluruhan makna, evaluasi ulang seluruh arahan video, bukan hanya satu adegan.
 - Jika hanya arahan visual yang berubah, jangan mengubah naskah tanpa alasan. Perbarui arahan dan lakukan audit ulang bila ada keselarasan yang terdampak.
 - Setiap perubahan setelah audit lulus mewajibkan audit ulang sebelum generate. Jangan biarkan status `LULUS` lama tetap ada di catatan kerja.
@@ -181,8 +182,9 @@ Video panjang tetap prioritas utama proyek, tetapi Shorts mandiri diperbolehkan.
 - [ ] Brief, audiens, sudut pandang, cakupan, bahasa, jumlah pembicara, durasi, dan format jelas; asumsi atau klarifikasi penting ditangani.
 - [ ] `naskah-voice.md` hanya berisi ucapan, tanpa metadata, label, arahan, tag, visual, atau catatan produksi.
 - [ ] `arahan-video.md` memuat kutipan identik, cakupan seluruh naskah, makna/urutan tepat, timing wajar, fakta visual tepat, dan kontinuitas konsisten.
-- [ ] File di `arahan-voice/` hanya bila diperlukan; satu file per provider dan nama file menyebut provider; isi hanya narasi yang cocok dengan naskah ditambah tag resmi inline; tidak ada heading/metadata/instruksi; tag hanya dari folder `tag/` dan sesuai provider.
-- [ ] `riset-sumber.md` memuat klaim, status, sumber yang benar-benar dibuka, konteks, keterbatasan, dan tanggal pemeriksaan bila ada klaim faktual.
+- [ ] File di `arahan-voice/` hanya bila diperlukan; satu file per provider dan nama file menyebut provider; isi hanya narasi yang cocok dengan naskah ditambah tag resmi inline; tidak ada heading/metadata/instruksi; tag hanya dari folder `tag/` dan sesuai provider. Bila ada beberapa provider, semua file memakai naskah dan arahan universal yang sama; perbandingan lintas file wajib meliputi kata/urutan, lokasi perubahan emosi, urutan ekspresi, penekanan, tempo/karakter, jeda, vokalisasi, dan keberlanjutan; hanya sintaks/format/mekanisme boleh berbeda.
+- [ ] `kerangka.md` ada di setiap topik dan representasi struktur/alur sesuai naskah terbaru: pembuka, urutan pembahasan, poin utama, transisi, bagian terpenting/klimaks, dan penutup. Tidak ada bagian usang dan tidak ada bagian penting yang hilang. Perubahan ejaan/tanda baca tanpa perubahan struktur/alur tidak menuntut pembaruan kerangka.
+- [ ] `riset-sumber.md` memuat klaim, status, sumber yang benar-benar dibuka, konteks, keterbatasan, dan tanggal pemeriksaan bila ada klaim faktual. Bila informasi ditambahkan, naskah dan riset diperbarui bersamaan setelah persetujuan dan tidak ada satu sisi yang sudah berubah sementara sisi lain belum.
 - [ ] Status `NASKAH_FINAL`, `ARAHAN_FINAL`, dan hasil audit `LULUS`/`GAGAL` dicatat di catatan kerja/metadata di luar file voice.
 - [ ] Generate hanya dilakukan setelah audit `LULUS`; output media nyata, jalur lokal di luar repo, dan tidak ada klaim berlebihan.
 - [ ] Tidak ada media biner, video, animasi, gambar, atau audio di repository; tidak ada folder `shorts/`; media besar tidak diunggah.
