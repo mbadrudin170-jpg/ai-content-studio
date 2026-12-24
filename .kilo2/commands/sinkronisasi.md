@@ -240,15 +240,15 @@ Tujuannya menentukan bagaimana narator membawakan konten, bukan mengubah kata-ka
 
 Tampilkan ringkasan tahap dengan tabel:
 
-| Tahap | File/area | Status | Temuan utama |
-|---|---|---|---|
-| 1 | Riset dan sumber | ... | ... |
-| 2 | Naskah | ... | ... |
-| 3 | Kerangka | ... | ... |
-| 4 | Folder arahan-voice | ... | ... |
-| 5 | Arahan video | ... | ... |
-| 6 | Arahan animasi | ... | ... |
-| Akhir | Diskusi arahan audio | ... | ... |
+| Tahap | File/area            | Status | Temuan utama |
+| ----- | -------------------- | ------ | ------------ |
+| 1     | Riset dan sumber     | ...    | ...          |
+| 2     | Naskah               | ...    | ...          |
+| 3     | Kerangka             | ...    | ...          |
+| 4     | Folder arahan-voice  | ...    | ...          |
+| 5     | Arahan video         | ...    | ...          |
+| 6     | Arahan animasi       | ...    | ...          |
+| Akhir | Diskusi arahan audio | ...    | ...          |
 
 Untuk setiap temuan, sertakan path file, bagian/heading, kutipan atau klaim yang bermasalah, bukti pembanding, dampak, dan usulan koreksi. Cantumkan URL sumber yang benar-benar dibuka. Bedakan temuan pasti dari hal yang belum dapat diverifikasi.
 
@@ -258,3 +258,5 @@ Akhiri dengan salah satu kesimpulan yang sesuai:
 - **Dokumen sinkron, arahan audio menunggu persetujuan:** seluruh tahap pemeriksaan dokumen lulus, tetapi arahan audio belum disetujui.
 - **Belum siap generate:** sebut file/provider atau persetujuan yang masih belum tersedia.
 - **Siap masuk tahap generate:** hanya jika semua audit lulus, seluruh file TTS yang diperlukan tersedia dan sesuai, serta arahan audio telah disetujui. Perintah ini sendiri tidak menjalankan generate.
+
+setiap konten wajib mempunyai file metadatanya.
