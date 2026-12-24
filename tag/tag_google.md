@@ -36,19 +36,28 @@ Kapitalisasi kata dalam transkrip, bersama tanda baca dan inline tags, untuk men
 
 ## Burst vokal dan suara non-ucapan
 
-Letakkan vokalisasi manusia non-ucapan inline dalam `<...>` pada titik terjadinya. Gunakan vokalisasi manusia, bukan efek suara non-vokal (misalnya tepuk tangan). Tag vokal yang direkomendasikan:
+Letakkan vokalisasi manusia non-ucapan inline dalam `<...>` pada titik terjadinya. Gunakan vokalisasi manusia, bukan efek suara non-vokal (misalnya tepuk tangan). Tag vokal yang direkomendasikan (artinya):
 
-| Tag | Tag | Tag | Tag |
+| Tag | Arti singkat | Tag | Arti singkat |
 |---|---|---|---|
-| `<argh>` | `<breath>` | `<heavy breath>` | `<exhales>` |
-| `<cackle>` | `<cheer>` | `<chuckle>` / `<chuckles>` | `<cough>` |
-| `<cry>` | `<gasp>` | `<giggle>` | `<groan>` |
-| `<growl>` | `<grunt>` | `<grr>` | `<hiss>` |
-| `<laugh>` / `<laughter>` | `<moan>` | `<pant>` | `<pff>` / `<phew>` |
-| `<scream>` | `<shout>` | `<shriek>` | `<sigh>` / `<sighs>` |
-| `<sneeze>` | `<snicker>` | `<snort>` | `<sob>` |
-| `<throat-clearing>` | `<tsk>` | `<whimper>` | `<whispers>` / `<whispering>` |
-| `<yawn>` | `<short pause>` | `<long pause>` |   |
+| `<argh>` | seru kesal/sakit | `<breath>` | tarik napas ringan |
+| `<heavy breath>` | napas berat | `<exhales>` | menghembuskan napas |
+| `<cackle>` | tawa cekikikan | `<cheer>` | sorak semangat |
+| `<chuckle>` / `<chuckles>` | senyum tawa kecil | `<cough>` | batuk |
+| `<cry>` | menangis | `<gasp>` | terkejut/terengah |
+| `<giggle>` | cekikikan | `<groan>` | erangan |
+| `<growl>` | mendengus/gertak | `<grunt>` | desahan pendek |
+| `<grr>` | geraman | `<hiss>` | mendesis |
+| `<laugh>` / `<laughter>` | tawa | `<moan>` | rintihan |
+| `<pant>` | terengah-engah | `<pff>` / `<phew>` | lega/desah |
+| `<scream>` | teriak | `<shout>` | berseru |
+| `<shriek>` | jeritan | `<sigh>` / `<sighs>` | menghela napas |
+| `<sneeze>` | bersin | `<snicker>` | tawa sinis |
+| `<snort>` | mendengus | `<sob>` | isak |
+| `<throat-clearing>` | bersihkan tenggorokan | `<tsk>` | cecak/desah |
+| `<whimper>` | merintih | `<whispers>` / `<whispering>` | berbisik |
+| `<yawn>` | menguap | `<short pause>` | jeda singkat |
+| `<long pause>` | jeda panjang |   |   |
 
 Catatan: Jika transkrip bukan bahasa Inggris, tetap gunakan inline tags dalam bahasa Inggris untuk hasil terbaik.
 
