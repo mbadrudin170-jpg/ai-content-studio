@@ -59,7 +59,7 @@ Jika menggunakan Python Cairo, periksa helper gambar, titik pivot, sistem koordi
 - Bila naskah disimpan sebagai teks satu blok, gunakan baris untuk batas adegan/kutipan dan `|` untuk batas frasa. Pecah frasa menjadi kata, lalu kelompokkan kata menjadi caption singkat.
 - Simpan data timing agar bisa dicari frasa/kata dan mengambil waktu mulai. Jangan menghubungkan gerakan hanya dengan nomor baris.
 - Caption ditampilkan singkat dengan penekanan kata kunci; gerakan boleh dipicu pada kata kunci tersebut, tetapi tidak boleh menambah narasi.
-- Posisi caption tidak terlalu bawah: letakkan di area tengah sekitar 50–65% dari tinggi frame (dari atas), dengan jarak aman dari tepi bawah dan tombol/UI platform. Hindari menaruhnya di sepertiga bawah frame, dan pakai posisi yang konsisten untuk seluruh video.
+- Posisi caption tidak masuk 40% bagian bawah frame: letakkan minimal 40% dari tepi bawah (sekitar 40–60% dari tinggi frame dari atas), dengan jarak aman dari tombol/UI platform. Pakai posisi yang konsisten untuk seluruh video.
 - Contoh pola generik (bukan helper proyek; sesuaikan dengan renderer dan durasi audio final):
 
 ```python
