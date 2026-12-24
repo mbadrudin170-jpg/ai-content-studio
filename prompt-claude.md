@@ -1,8 +1,15 @@
-Buat video animasi 3D untuk TikTok yang cantik dan menarik bagi audiens. Durasi harus sesuai audio yang saya berikan dan tidak dipotong. Selalu mulai dengan tampilan menarik dan akhiri dengan tampilan elegan.
-cari gambar di web untuk di jadikan referensi dan harus relevan
-Output: video, kode Python, thumbnail, dan skill.
+Buat video animasi 3D untuk TikTok yang cantik dan menarik bagi audiens.
 
-subtitle 30%-40% saja, tidak boleh terlalu besar dan tidak boleh terlalu kecil, yang tampil cukup satu baris, dan higlligth per kata saja, untuk background sesuaikan agar tidak menyatu dengan konten untuk warna subtitle juga sesuaikan sebisa mungkin warna putih dan higlight perkata nya sesuaikan agar enak di baca.
+- Durasi harus sesuai audio yang saya berikan dan tidak dipotong.
+- Selalu mulai dengan tampilan menarik dan akhiri dengan tampilan elegan.
+- Cari gambar di web sebagai referensi; harus relevan.
+- Output: video, kode Python, thumbnail, dan skill.
 
-untuk background scane sesuaikan agar menarik sebisa mungkin gunakan gradient dan untuk background harus bisa menyesuaikan dengan isi konten nya.
+Subtitle 30%-40% saja; tidak boleh terlalu besar atau kecil, cukup satu baris, dan highlight per kata saja. Background disesuaikan agar tidak menyatu dengan konten; warna subtitle disesuaikan sebisa mungkin, sebaiknya putih, dengan highlight per kata agar mudah dibaca.
+
+Background scene harus menarik sebaik mungkin, memakai gradient, dan menyesuaikan dengan isi konten.
+
+buat penonton betah untuk melihat video nya hingga akhir,
+
+guanakan transisi yang halus dan tidak monoton.
 
