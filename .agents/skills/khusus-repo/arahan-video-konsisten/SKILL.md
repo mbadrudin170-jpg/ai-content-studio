@@ -45,6 +45,7 @@ Bila file referensi tidak relevan dengan topik, catat alasannya singkat dan lanj
 
 ## Aturan inti
 
+0. Gunakan 3D sebisa mungkin untuk animasi: prioritaskan visual dengan kedalaman/ruang (3D atau 2.5D dengan depth) bila memungkinkan; bila terpaksa 2D, catat alasan dan pertahankan konsistensi gaya.
 1. Kutipan voice harus disalin persis, termasuk ejaan dan tanda baca, sebagai penanda sinkronisasi. Jangan memparafrase, meringkas, atau menambahkan kata.
 2. Seluruh bagian naskah harus tercakup. Tidak ada narasi terlewat dan tidak ada narasi tambahan yang hanya ada di arahan.
 3. Setiap adegan harus punya fungsi dan hubungan dengan adegan sebelumnya/sesudahnya. Urutan dan makna tidak boleh berubah.

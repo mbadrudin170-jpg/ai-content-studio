@@ -18,7 +18,8 @@ Skill ini berlaku untuk seluruh topik video di repository.
 
 ## Prinsip utama
 
-1. Prompt menjelaskan hasil visual yang harus dibuat; potongan kode menunjukkan pola teknis yang diharapkan.
+1. Prioritaskan visual 3D/depth sebisa mungkin; jika renderer hanya 2D, simulasikan kedalaman dengan shading, perspektif, dan parallax tanpa mengubah ciri visual.
+2. Prompt menjelaskan hasil visual yang harus dibuat; potongan kode menunjukkan pola teknis yang diharapkan.
 2. Jangan hanya mengandalkan deskripsi teks untuk karakter atau objek yang bentuknya harus konsisten. Sertakan potongan kode yang memperjelas bentuk, proporsi, detail, atau cara menggambarnya.
 3. Gunakan pola fungsi dan helper yang kompatibel dengan renderer PyCairo proyek.
 4. Pisahkan referensi yang dapat digunakan ulang dari arahan yang khusus untuk satu topik.
