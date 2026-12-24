@@ -1,7 +1,7 @@
 ---
 id: Q02
 title: Perjalanan yang Berubah Menjadi 29 Tahun
-status: verified
+status: pending
 target_section: Riset tematik
 shorts_candidate: true
 answer_file: riset/Q02-perjalanan-29-tahun.answer.md
