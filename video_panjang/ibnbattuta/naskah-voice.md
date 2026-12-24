@@ -10,7 +10,7 @@ Tapi ada satu pertanyaan yang patut kita tanyakan: berapa banyak dalam catatan i
 
 Ibn Battuta lahir di Tangier pada 24 Februari 1304. Keluarganya berpendidikan agama, dan sejak muda ia dilatih dalam hukum Islam. Dalam bahasa Arab, seorang hakim seperti itu disebut qadi.
 
-1325, usia sekitar dua puluh tahun, ia berangkat dari Tangier menuju Mekkah untuk haji. Itu haji pertamanya. Setelah itu, ia tidak lagi berhenti.
+1325, usia sekitar dua puluh tahun, ia berangkat dari Tangier menuju Mekkah untuk haji. Itu haji pertamanya; haji itu baru selesai pada 1326. Setelah itu, ia tidak lagi berhenti.
 
 Tahun 1334, ia tiba di Delhi, ibu kota Kesultanan India. Sultan setempat, Muhammad bin Tughluq, mempekerjakannya sebagai qadi — bahkan tanpa pernah bertemu sebelumnya.
 

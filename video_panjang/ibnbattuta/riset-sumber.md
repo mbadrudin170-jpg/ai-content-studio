@@ -12,21 +12,23 @@
 ### Klaim 1 — Tanggal dan tempat lahir
 **Klaim:** Ibn Battuta lahir di Tangier, Maroko, pada 24 Februari 1304.
 **Status:** Terverifikasi.
-**Sumber:** The Conversation, "Ibn Battuta, a 14th-century judge and ambassador, travelled further than Marco Polo. The Rihla records his adventures", Ismail Albayrak (Australian Catholic University), 24 Juni 2025.
-**Bukti:** "Ibn Battuta, was born in Tangier, Morocco, on February 24, 1304."
-**Batasan:** Satu sumber yang dibuka langsung; halaman Britannica (403) tidak dapat dibuka untuk silang.
+**Sumber:** The Conversation, "Ibn Battuta, a 14th-century judge and ambassador, travelled further than Marco Polo. The Rihla records his adventures", Ismail Albayrak (Australian Catholic University), 24 Juni 2025; ORIAS UC Berkeley, "Across North Africa to Cairo: 1325".
+**Bukti:** The Conversation: "Ibn Battuta, was born in Tangier, Morocco, on February 24, 1304." ORIAS: "Ibn Battuta was born in Tangier, Morocco into a family of Muslim legal scholars in 1304."
+**Batasan:** ORIAS hanya mencantumkan tahun 1304, bukan tanggal hari. Keduanya tidak mencantumkan nama lengkap/gelap dan tidak memberi konfirmasi independen di luar Rihla. Halaman Britannica (403) tetap tidak dibuka.
 
 ### Klaim 2 — Latar belakang pendidikan dan profesi
-**Klaim:** Ia berasal dari keluarga intelek/agama dan dilatih dalam hukum Islam; profesi ancestralnya adalah urusan hukum. Dalam bahasa Arab, seorang hakim seperti itu disebut *qadi*.
-**Status:** Terverifikasi (intinya); istilah *qadi* adalah terjemahan deskriptif dari naskah aslinya.
-**Sumber:** The Conversation (24 Juni 2025): "From a statement in his celebrated travel book the Rihla ('legal affairs are my ancestral profession,')..."
-**Batasan:** "keluarga intelek" adalah parafrasa sumber; gunakan kata "keluarga yang berpendidikan agama" agar tidak melampaui.
+**Klaim:** Ia berasal dari keluarga ulama hukum dan mempelajari hukum Islam sebagai remaja; profesi ancestralnya adalah urusan hukum. Dalam bahasa Arab, seorang hakim seperti itu disebut *qadi*.
+**Status:** Terverifikasi untuk latar dan studi hukum; jabatan qadi sebelum 1325 belum terkonfirmasi.
+**Sumber:** ORIAS UC Berkeley, "Across North Africa to Cairo: 1325"; The Conversation (24 Juni 2025).
+**Bukti:** ORIAS: "born in Tangier, Morocco into a family of Muslim legal scholars in 1304. He studied Muslim law as a young man." ... "Ibn Battuta must have thought about getting a fine job a qadi ... after gaining certificates of learning from great scholars of his time." The Conversation: "From a statement in his celebrated travel book the Rihla ('legal affairs are my ancestral profession,') he evidently came from an intellectually distinguished family."
+**Batasan:** "keluarga intelek" adalah parafrasa; yang lebih tepat "keluarga ulama hukum". Kutipan ORIAS "must have thought" adalah spekulasi, bukan bukti ia sudah menjabat hakim sebelum 1325. The Conversation menyatakan detail keluarga berasal dari pernyataan dalam Rihla, bukan rekaman kontemporer independen.
 
 ### Klaim 3 — Keberangkatan pertama dan haji pertama
-**Klaim:** 1325, usia sekitar 20 tahun, ia berangkat dari Tangier menuju Mekkah untuk haji. Itu adalah haji pertamanya.
+**Klaim:** 1325, usia sekitar 20–22 tahun, ia berangkat dari Tangier menuju Mekkah untuk haji dan mengunjungi makam Nabi di Madinah; itu haji pertamanya, diselesaikan 1326.
 **Status:** Terverifikasi.
-**Sumber:** ORIAS UC Berkeley, "The Travels of Ibn Battuta" (halaman utama): "Ibn Battuta started on his travels in 1325, when he was 20 years old. His main reason to travel was to go on a Hajj..."; The Conversation: embark at age 22 in 1325.
-**Batasan:** Usia keberangkatan bervariasi menurut sumber (20 menurut ORIAS, 22 menurut The Conversation); naskah gunakan "sekitar 20 tahun" dan tidak menekankan angka usia pasti.
+**Sumber:** ORIAS UC Berkeley, halaman utama; ORIAS "Across North Africa to Cairo: 1325"; ORIAS kronologi "Cairo to Jerusalem, Damascus, Medina, and Mecca: 1326"; The Conversation (24 Juni 2025).
+**Bukti:** ORIAS utama: "Ibn Battuta started on his travels in 1325, when he was 20 years old. His main reason to travel was to go on a Hajj... to fulfill the fifth pillar of Islam." ORIAS bab: "Then in 1325, he left Tangier to make a pilgrimage to Mecca... He was 21 years old..." dan kutipan Rihla tentang makam Nabi di Madinah. The Conversation: "embarked on his travels from Tangier at the age of 22 with the intention of performing the Hajj... in 1325" dan "completing his first Hajj in 1326".
+**Batasan:** Usia 20/21/22 bervariasi; naskah memakai "sekitar dua puluh tahun", yang bisa diperketat menjadi "sekitar dua puluh-an". Haji berangkat 1325 dan selesai 1326; jangan katakan selesai 1325. Haji adalah kelima pondasi Islam, bukan ibadah jenazah.
 
 ### Klaim 4 — Panjang dan luas perjalanan
 **Klaim:** Perjalanan berlangsung sekitar 29 tahun, mencakup sekitar 75.000 batu (kira-kira 120.000 km), melintasi wilayah yang kini menyelimuti sekitar 44 negara modern, sebagian besar di Dar al-Islam.
