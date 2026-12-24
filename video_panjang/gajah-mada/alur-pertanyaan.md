@@ -9,15 +9,16 @@ Bank pertanyaan untuk riset video panjang. Pertanyaan utama membangun cerita sec
 | Urutan | Bagian cerita | Pertanyaan |
 |---:|---|---|
 | 1 | pembuka | [Q01 — Hook dan Identitas](pertanyaan/Q01-hook-dan-identitas.md) |
-| 2 | karier-awal | [Q02 — Asal-usul dan Karier Awal](pertanyaan/Q02-asal-usul-dan-karier-awal.md) |
-| 3 | sumpah-palapa | [Q03 — Sumber dan Isi Sumpah Palapa](pertanyaan/Q03-sumber-dan-isi-sumpah-palapa.md) |
-| 4 | sumpah-palapa | [Q04 — Makna dan Reaksi terhadap Sumpah Palapa](pertanyaan/Q04-makna-dan-reaksi-sumpah-palapa.md) |
-| 5 | ekspansi | [Q05 — Strategi Ekspansi Majapahit](pertanyaan/Q05-strategi-ekspansi-majapahit.md) |
-| 6 | ekspansi | [Q06 — Wilayah dan Bentuk Pengaruh Majapahit](pertanyaan/Q06-wilayah-dan-bentuk-pengaruh.md) |
-| 7 | ekspansi | [Q07 — Apakah Sumpah Palapa Terpenuhi?](pertanyaan/Q07-apakah-sumpah-terpenuhi.md) |
-| 8 | perang-bubat | [Q08 — Perang Bubat dan Sumber Sejarahnya](pertanyaan/Q08-perang-bubat-dan-sumbernya.md) |
-| 9 | akhir-kehidupan | [Q09 — Dampak Bubat dan Akhir Hidup Gajah Mada](pertanyaan/Q09-dampak-bubat-dan-akhir-hidup.md) |
-| 10 | warisan | [Q10 — Wajah dan Warisan Sejarah](pertanyaan/Q10-wajah-dan-warisan-sejarah.md) |
+| 2 | asal-usul | [Q13 — Masa Kecil dan Asal-usul Gajah Mada](pertanyaan/Q13-masa-kecil-dan-asal-usul.md) |
+| 3 | karier-awal | [Q02 — Perjalanan Karier Awal dan Penyelamatan Jayanagara](pertanyaan/Q02-asal-usul-dan-karier-awal.md) |
+| 4 | sumpah-palapa | [Q03 — Sumber dan Isi Sumpah Palapa](pertanyaan/Q03-sumber-dan-isi-sumpah-palapa.md) |
+| 5 | sumpah-palapa | [Q04 — Makna dan Reaksi terhadap Sumpah Palapa](pertanyaan/Q04-makna-dan-reaksi-sumpah-palapa.md) |
+| 6 | ekspansi | [Q05 — Strategi Ekspansi Majapahit](pertanyaan/Q05-strategi-ekspansi-majapahit.md) |
+| 7 | ekspansi | [Q06 — Wilayah dan Bentuk Pengaruh Majapahit](pertanyaan/Q06-wilayah-dan-bentuk-pengaruh.md) |
+| 8 | ekspansi | [Q07 — Apakah Sumpah Palapa Terpenuhi?](pertanyaan/Q07-apakah-sumpah-terpenuhi.md) |
+| 9 | perang-bubat | [Q08 — Perang Bubat dan Sumber Sejarahnya](pertanyaan/Q08-perang-bubat-dan-sumbernya.md) |
+| 10 | akhir-kehidupan | [Q09 — Dampak Bubat dan Akhir Hidup Gajah Mada](pertanyaan/Q09-dampak-bubat-dan-akhir-hidup.md) |
+| 11 | warisan | [Q10 — Wajah dan Warisan Sejarah](pertanyaan/Q10-wajah-dan-warisan-sejarah.md) |
 
 ## Pertanyaan eksplorasi
 
@@ -36,4 +37,4 @@ Hasilnya dapat menjadi selingan, tambahan alur utama, calon Shorts, atau dikelua
 
 ## Catatan awal
 
-Materi yang sudah ada di `kerangka.md`, `riset-sumber.md`, dan `naskah-voice.md` menjadi bahan awal, bukan bukti final otomatis. Klaim yang masih bertumpu pada Wikipedia perlu ditelusuri ke sumber primer atau kajian akademik, terutama kronologi pengangkatan, ekspansi wilayah, Perang Bubat, dan akhir kehidupan Gajah Mada.
+Materi yang sudah ada di `kerangka.md`, `riset-sumber.md`, dan `naskah-voice.md` menjadi bahan awal, bukan bukti final otomatis. Klaim yang masih bertumpu pada Wikipedia perlu ditelusuri ke sumber primer atau kajian akademik, terutama asal-usul dan masa kecil, kronologi pengangkatan, ekspansi wilayah, Perang Bubat, dan akhir kehidupan Gajah Mada.
