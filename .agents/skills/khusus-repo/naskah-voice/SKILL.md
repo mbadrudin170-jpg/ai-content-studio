@@ -9,7 +9,6 @@ metadata:
 # Skill Naskah Voice
 
 ## Tujuan
-
 Menghasilkan naskah voice utuh, akurat, runtut, terdengar seperti seseorang berbicara langsung ke pendengar. Berlaku untuk video panjang (pembahasan bertahap) dan pendek (satu pesan utama + hook cepat). Naskah ditulis untuk didengar, bukan dibaca: dirancang berdasarkan bagaimana kalimat terdengar diucapkan, bukan tampilannya. Termasuk peracikan final, pemeriksaan ritme suara, dan pengujian TTS bila tersedia.
 
 ## Peran AI
