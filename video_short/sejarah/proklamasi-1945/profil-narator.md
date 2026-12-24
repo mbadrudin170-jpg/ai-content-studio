@@ -1,6 +1,6 @@
 # Profil Narator — Proklamasi Kemerdekaan Indonesia 17 Agustus 1945
 
-Status: rekomendasi (belum final, menunggu persetujuan pengguna)
+Status: rekomendasi final untuk lima episode Shorts 45 detik; pemilihan model dan Voice ID masih menunggu persetujuan pengguna
 
 ## Identitas suara narator
 
@@ -11,7 +11,7 @@ Status: rekomendasi (belum final, menunggu persetujuan pengguna)
 | Bahasa | Indonesia |
 | Pelafalan | Baku, ejaan jelas, tidak ada dialek daerah yang mencolok |
 | Aksen | Jakarta/Indonesia umum, neutral |
-| Provider | Belum ditentukan (kandidat: ElevenLabs atau Google AI Studio/Gemini) |
+| Provider | ElevenLabs (file di `arahan-voice/arahan-audio-elevenlabs.md`); model dan Voice ID belum ditentukan |
 | Model | Belum ditentukan |
 | Voice ID / Voice Name | Belum ditentukan |
 | Status persetujuan | Belum disetujui pengguna |
@@ -27,6 +27,7 @@ Berdasarkan topik sejarah yang dihargai dan audiens umum, disarankan suara narat
 
 ## Catatan
 
+- Naskah akhir terdiri atas lima episode Shorts 45 detik; profil suara harus konsisten lintas episode.
 - Identitas suara di atas adalah rekomendasi, bukan keputusan final.
 - Pengguna wajib menyetujui provider, model, dan Voice ID/Voice Name sebelum generate.
 - Jika provider berbeda, maksud penyampaian (emosi, tempo, jeda, penekanan) tetap sama; hanya sintaks tag atau mekanisme provider yang berbeda.

@@ -74,13 +74,13 @@ Pembicara: satu pembicara, audiens umum, Bahasa Indonesia
 
 **Status:** Perlu konteks.
 
-**Bukti:** UNESCO menjelaskan penggunaan titik dan garis malam panas sebagai perintang warna. Powerhouse dan RISD menjelaskan canting serta cap tembaga. Sumber akademik Universitas Multimedia Nusantara menjelaskan batik lukis sebagai teknik melukis dengan malam secara spontan.
+**Bukti:** UNESCO menjelaskan penggunaan titik dan garis malam panas sebagai perintang warna. Powerhouse dan RISD menjelaskan canting serta cap tembaga. Telkom University menjelaskan batik lukis sebagai teknik melukis dengan kuas sebagai alternatif canting.
 
 **Sumber:**
 - UNESCO ICH: https://ich.unesco.org/en/RL/indonesian-batik-00170
 - Powerhouse Collection, *Two batik stamps, 1940–1950*: https://collection.powerhouse.com.au/object/11464
 - RISD Museum, *Batiks from Indonesia*: https://risdmuseum.org/exhibitions-events/exhibitions/batiks-indonesia
-- Universitas Multimedia Nusantara, *Laporan Tugas Akhir — Batik Bogor*: https://kc.umn.ac.id/id/eprint/2126/3/BAB%20II.pdf
+- Telkom University, *Pemanfaatan Kuas sebagai Pengganti Canting untuk Motif Batik Kontemporer*: https://openlibrarypublications.telkomuniversity.ac.id/index.php/artdesign/en/article/view/25192
 
 **Konteks:** Cap mempercepat penerapan pola berulang; canting tetap digunakan untuk detail. Jangan menyatakan hasil cap selalu lebih kasar atau kurang detail karena sumber yang diperiksa tidak membuktikan generalisasi tersebut.
 
@@ -110,9 +110,12 @@ Pembicara: satu pembicara, audiens umum, Bahasa Indonesia
 
 **Status:** Terverifikasi dengan konteks.
 
-**Bukti:** RISD Museum menjelaskan batik gaya Indische diproduksi sejak pertengahan abad ke-19 hingga 1940-an oleh perajin perempuan. Mereka mengembangkan gaya visual dengan memadukan rujukan Indonesia, Tionghoa, Arab, Belanda, dan latar campuran. Beberapa kain menggunakan pewarna sintetis untuk menghasilkan palet warna yang berani.
+**Bukti:** Galeri Batik YBI / Museum Bakt Indonesia menjelaskan batik pesisir berkembang pada abad ke-19 dengan campuran budaya Cina, India, Arab, dan Belanda, serta perkembangan oleh pedagang Cina dan Indo-Belanda. CNN Indonesia mengonfirmasi perempuan Cina peranakan sebagai pembatik pesisir. Pemerintah Kabupaten Batang mengonfirmasi pewarna sintetis diperkenalkan bangsa Eropa ke Indonesia.
 
-**Sumber:** RISD Museum, *Indische Style: Batiks for the International Market*: https://risdmuseum.org/exhibitions-events/exhibitions/indische-style
+**Sumber:**
+- Galeri Batik YBI / Museum Batik Indonesia, *Batik Pesisir: Coastal Batik*: https://artsandculture.google.com/story/batik-pesisir-coastal-batik-galeri-batik-ybi/iwVBWr514u9LKg?hl=en
+- CNN Indonesia, *Tersihir Batik Pesisir*: https://www.cnnindonesia.com/gaya-hidup/20160218212122-277-111951/tersihir-batik-pesisir
+- Pemerintah Kabupaten Batang, *Batik Pesisir Punya Pengaruh Eropa*: https://berita.batangkab.go.id/detail-foto/3169/batik-pesisir-punya-pengaruh-eropa
 
 **Konteks:** Klaim ini khusus membahas batik gaya Indische dan tidak boleh digeneralisasi untuk seluruh batik pesisir atau seluruh pembatik pada abad ke-19.
 
@@ -150,9 +153,11 @@ Pembicara: satu pembicara, audiens umum, Bahasa Indonesia
 
 **Status:** Terverifikasi.
 
-**Bukti:** Keppres Nomor 33 Tahun 2009, bagian Diktum KESATU, menetapkan tanggal 2 Oktober sebagai Hari Batik Nasional.
+**Bukti:** Mirror resmi DJPP dan JDIH BKN mencatat Keputusan Presiden Nomor 33 Tahun 2009, bagian KESATU, menetapkan tanggal 2 Oktober sebagai Hari Batik Nasional, ditetapkan pada 17 November 2009 oleh Presiden DR. H. SUSILO BAMBANG YUDHOYONO.
 
-**Sumber:** https://peraturan.bpk.go.id/Download/44882/Keppres%2033%20Tahun%202009.pdf
+**Sumber:**
+- Mirror resmi DJPP, *Keputusan Presiden Nomor 33 Tahun 2009*: https://www.flevin.com/id/lgso/legislation/Mirror/czoyNDoiZD0yMDAwKzkmZj1rcDMzLTIwMDkuaHRtIjs=.html
+- JDIH BKN, *Keputusan Presiden Nomor 33 Tahun 2009 tentang Hari Batik Nasional*: https://jdih.bkn.go.id/Detail_peraturan/breaking/1482
 
 ## Catatan audit
 
@@ -165,7 +170,8 @@ Pembicara: satu pembicara, audiens umum, Bahasa Indonesia
 - African wax print diproduksi secara mekanis di Eropa; lilin jarang digunakan dalam produksinya.
 - Pengaruh batik Jawa pada Malaysia didukung sumber museum, tetapi rincian migrasi pembatik Jawa pada 1920-an belum dibuktikan sumber yang diperiksa.
 - Klaim Soeharto memperkenalkan batik di Konferensi PBB tidak digunakan.
-- Tanggal pemeriksaan pembaruan ini: 23 Desember 2026.
+- Tiga sumber asli tidak dapat diakses (UMN PDF, RISD indische-style 403, BPK PDF 403) dan telah diganti dengan sumber alternatif yang dibaca penuh: Telkom University (batik lukis), Galeri Batik YBI/CNN Indonesia/Batang kab.go.id (batik Indische dan pewarna sintetis), mirror DJPP + JDIH BKN (Keppres 33/2009).
+- Tanggal pemeriksaan pembaruan ini: 24 Desember 2026.
 
 
 ## Metadata sumber yang diperiksa
@@ -178,10 +184,10 @@ Pembicara: satu pembicara, audiens umum, Bahasa Indonesia
 | A 700-years old blue-and-white batik from Indonesia | Sandra Sardjono dan Christopher Buckley | 10 Agu 2022 | Temuan kain Sulawesi |
 | Batik: Spectacular Textiles of Java | Asian Art Museum | Diakses 23 Des 2026 | Produksi batik di rumah dan keraton |
 | Batiks from Indonesia | RISD Museum | Diakses 23 Des 2026 | Cap, canting, konteks batik keraton |
-| Indische Style: Batiks for the International Market | RISD Museum | Pameran 20 Mar–5 Jul 2015 | Batik Indische dan pewarna sintetis |
+| Indische Style: Batiks for the International Market | Galeri Batik YBI / CNN Indonesia / Pemerintah Kabupaten Batang | Diakses 24 Des 2026 | Batik Indische dan pewarna sintetis |
 | Two batik stamps | Powerhouse Collection | Objek koleksi 1940–1950; diperiksa 23 Des 2026 | Cap tembaga sekitar 1840 |
 | Africa fashion: cloth of a continent | Victoria and Albert Museum | Diakses 23 Des 2026 | African wax print |
 | Brown Fleming and the Haarlem collection | Rijksmuseum / Helen Elands | Publikasi 2024 | Dutch wax dan pasar Afrika Barat |
 | A Hundred Years of Batik in Malaysia | Museum of Cultural History, University of Oslo | Terbit 27 Mar 2020; diperbarui 26 Apr 2022 | Pengaruh Jawa di Malaysia |
-| Keppres No. 33 Tahun 2009 | Database Peraturan BPK | 17 Nov 2009 | Hari Batik Nasional |
-| Laporan Tugas Akhir — Batik Bogor | Universitas Multimedia Nusantara | 2014 | Teknik batik lukis |
+| Keppres No. 33 Tahun 2009 | Mirror DJPP + JDIH BKN | 17 Nov 2009 | Hari Batik Nasional |
+| Teknik Batik Lukis | Telkom University | 1 Des 2024 | Teknik batik lukis (kuas sebagai pengganti canting) |

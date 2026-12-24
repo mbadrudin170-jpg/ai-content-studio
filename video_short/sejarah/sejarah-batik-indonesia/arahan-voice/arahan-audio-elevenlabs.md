@@ -1,4 +1,8 @@
-[softly] Mungkin kamu sering melihat orang-orang mengenakan kain batik. Ke kantor, acara resmi, atau sekadar jalan-jalan — kain ini ada di mana-mana. Tapi tahukah kamu, di balik kain yang begitu familiar ini, tersembunyi sebuah perjalanan panjang yang mengubah identitas bangsa?
+[softly] Mungkin kamu sering melihat orang-orang mengenakan kain batik. Ke kantor, acara resmi, atau sekadar jalan-jalan — kain ini ada di mana-mana.
+
+[softly] Tapi tahukah kamu, di balik kain yang sudah akrab ini, tersembunyi sebuah perjalanan panjang?
+
+[softly] Perjalanan yang mengubah identitas bangsa.
 
 Batik bukan sekadar kain bermotif indah. Di balik setiap corak, tersimpan rahasia: perpaduan kebudayaan, nilai generasi, dan cerita yang belum banyak diketahui. Apa sebenarnya yang tersembunyi di balik pola-pola itu?
 
@@ -68,7 +72,7 @@ Motif khusus juga hadir dalam upacara pernikahan, kehamilan, pertunjukan wayang,
 
 Dengan kata lain, batik bukan hanya seni atau pakaian. Batik adalah bagian dari kehidupan sosial dan kebudayaan masyarakat Indonesia.
 
-Sebagai penghargaan terhadap warisan ini, pemerintah Indonesia menetapkan 2 Oktober sebagai Hari Batik Nasional melalui [slowly] Keputusan Presiden Nomor 33 Tahun 2009. Setiap tahun, tanggal ini menjadi momentum untuk mengenakan, mengenal, dan melestarikan batik.
+Sebagai penghargaan terhadap warisan ini, pemerintah Indonesia menetapkan 2 Oktober sebagai Hari Batik Nasional melalui Keputusan Presiden Nomor 33 Tahun 2009. [slowly] Setiap tahun, tanggal ini menjadi momentum untuk mengenakan, mengenal, dan melestarikan batik.
 
 [pause] Saat ini, batik terus berkembang. Motif dan desainnya semakin beragam. Batik tidak lagi hanya untuk acara resmi atau kalangan tertentu.
 

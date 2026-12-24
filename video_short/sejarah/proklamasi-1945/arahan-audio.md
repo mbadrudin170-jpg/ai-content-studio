@@ -43,21 +43,11 @@ Dokumen panduan karakter dan performa narator. BUKAN file siap-tempel TTS. Tidak
 
 | Bagian naskah | Emosi | Delivery | Keterangan |
 |---|---|---|---|
-| Baris 1 (Pembuka) | Hangat, menghargai | Sedang, nada naik ringan pada "17 Agustus 1945" | Membuka dengan ajakan menghargai |
-| Baris 2–3 (Latar) | Serius, tegang | Sedang–lambat, penekanan pada "6 Agustus" dan "9 Agustus 1945" | Menyelaraskan nada dengan situasi tegang |
-| Baris 5 (Tekanan pemuda/golongan tua) | Kontras: semangat vs khawatir | Cepat pada bagian pemuda, lambat pada bagian golongan tua | Nada berbeda untuk dua golongan |
-| Baris 7 (Rengasdengklok) | Emosional, dramatis | Cepat pada debat, lambat pada mediasi | Nada naik pada "debat yang panas" |
-| Baris 9 (Penulisan naskah) | Terkonsentrasi, serius | Lambat, nada netral | Nada tenang untuk proses penulisan |
-| Baris 11 (Perpindahan tempat) | Informative | Sedang, nada netral | Nada menjelaskan alasan keamanan |
-| Baris 13 (Pembacaan pukul 10.00) | Formal, hormat | Sedang–tinggi, nada naik pada "pukul 10.00 pagi" | Nada upacara resmi |
-| Baris 15 (Isi naskah) | Penuh dihargai | Lambat, penekanan pada setiap kalimat naskah proklamasi | Nada utama, tidak berlebihan |
-| Baris 17 (Tahun 05) | Informative, penegasan | Sedang, nada netral | Menegaskan bedaan tahun 05 vs 2005 |
-| Baris 19 (Perayaan) | Gembag, suci | Sedang–tinggi, nada naik pada "Indonesia Raya" | Nada perayaan |
-| Baris 21 (Sesudah proklamasi) | Informative | Sedang, nada netral | Nada menjelaskan dampak |
-| Baris 23 (Revolusi dan pengakuan) | Serius, historis | Sedang–lambat, nada rendah pada "27 Desember 1949" | Nada refleksi sejarah |
-| Baris 25 (Hari libur) | Informative | Sedang, nada netral | Nada fakta historis |
-| Baris 27 (Monumen) | Menghargai, sunyi | Lambat, nada rendah | Nada refleksi |
-| Baris 29 (Penutup) | Harapan, ajakan | Sedang–tinggi, nada naik pada akhir kalimat | Penutup dengan ajakan menghargai |
+| Episode 1 — Pembukaan dan perayaan | Hangat, menghargai | Sedang; nada naik ringan pada "17 Agustus 1945" dan "pukul sepuluh pagi"; penekanan pada "kemerdekaan Indonesia" | Membuka dengan ajakan menghargai |
+| Episode 2 — Latar dan dua pendapat | Serius, tegang; lalu kontras semangat vs khawatir | Sedang–lambat untuk bom dan PPKI; penekanan pada "6 Agustus" (Hiroshima), "9 Agustus 1945" (Nagasaki), dan "7 Agustus 1945" (pergantian BPUPK→PPKI); cepat pada bagian pemuda, lambat pada golongan tua | Menyelaraskan nada dengan situasi tegang |
+| Episode 3 — Rengasdengklok dan penulisan naskah | Emosional, dramatis, lalu terkonsentrasi | Cepat pada debat, lambat pada mediasi dan proses menulis | Nada naik pada "debat yang panas"; nada tenang untuk penulisan |
+| Episode 4 — Negara, berita, dan pengakuan | Informatif, serius, historis | Sedang; lebih lambat pada tanggal dan istilah de jure/de facto | Nada menjelaskan dampak dan pengakuan |
+| Episode 5 — Warisan dan penutup | Menghargai, sunyi, harapan | Lambat pada monumen dan refleksi; naik ringan pada ajakan akhir | Penutup dengan ajakan menghargai |
 
 ## Konsistensi karakter suara dari awal sampai akhir
 
@@ -67,7 +57,7 @@ Dokumen panduan karakter dan performa narator. BUKAN file siap-tempel TTS. Tidak
 
 ## Kemampuan provider/model yang dipilih untuk mewujudkan arahan ini
 
-- Belum ditentukan. Perlu disesuaikan dengan provider TTS yang dipilih (mis. ElevenLabs atau Google AI Studio/Gemini).
+- Provider: ElevenLabs (file di `arahan-voice/arahan-audio-elevenlabs.md`); model belum ditentukan.
 - Jika provider mendukung kontrol emosi dan pacing, arahan di atas dapat diterjemahkan ke tag atau parameter yang sesuai.
 - Jika provider tidak mendukung kontrol emosi secara granular, gunakan narasi polos dan atur emosi melalui editing audio setelah generate.
 

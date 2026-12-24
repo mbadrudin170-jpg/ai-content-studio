@@ -8,7 +8,7 @@ Status file: catatan riset (bukan naskah voice, bukan arahan video)
 
 Topik: Peristiwa Proklamasi Kemerdekaan Indonesia pada 17 Agustus 1945, mencakup latar belakang (Bom Hiroshima/Nagasaki, perubahan BPUPK menjadi PPKI, pertemuan Dalat dengan Marsekal Terauchi), Peristiwa Rengasdengklok (16 Agustus), penyusunan naskah di rumah Laksamana Tadashi Maeda, pembacaan naskah oleh Soekarno di Jalan Pegangsaan Timur No. 56 pukul 10.00 pagi, pengibaran Bendera Sang Saka Merah Putih yang jahitan Fatmawati, serta dampak dan pengakuan kemerdekaan (1945–2005).
 
-Keseluruhan klaim inti (tanggal, tempat, pelaksana, naskah, bendera, UUD 1945, pengakuan Belanda/PBB) **Terverifikasi** melalui sumber primer Pemerintah RI (setneg.go.id) yang dikontrol silang dengan sumber sekunder terpercaya (Wikipedia mengutip karya Kahin, Ricklefs, Anderson, Gouda, Friend, Vickers, dan berita Jakarta Post/Kompas/Tempo).
+Keseluruhan klaim inti (tanggal, tempat, pelaksana, naskah, bendera, UUD 1945, pengakuan Belanda/PBB) **Terverifikasi atau Terverifikasi dengan catatan** melalui sumber primer Pemerintah RI (setneg.go.id) yang dikontrol silang dengan sumber sekunder terpercaya (Wikipedia mengutip karya Kahin, Ricklefs, Anderson, Gouda, Friend, Vickers, dan berita Jakarta Post/Kompas/Tempo).
 
 Ada sejumlah ketidakpastian kecil yang perlu diberi konteks dalam naskah (waktu upacara, ejaan nama pegang naskah, siapa yang mengusulkan kalimat pertama/terakhir naskah), serta satu kontroversi interpretasi (peran Shigetada Nishijina dalam penyusunan naskah). Detail ada di bagian 5 dan 6.
 
@@ -38,11 +38,25 @@ Sub-pertanyaan yang menjadi kerangka riset:
 | No | Sumber | Jenis | Tanggal | Tautan | Catatan |
 |---|---|---|---|---|---|
 | S3 | Wikipedia Bahasa Indonesia, "Proklamasi Kemerdekaan Indonesia" | Ensiklopedia, mengutip banyak karya akademik | Revisi diakses 21 Desember 2026 | https://id.wikipedia.org/wiki/Proklamasi_Kemerdekaan_Indonesia | Rujukan: Kahin (1952), Ricklefs (2008), Anderson (2006), Gouda (2002), Friend (2014), Vickers (2013), Inomata (1952), Sluimers (1996), Touwen-Bouwsma (1996), Mela Arnani (2020/Kompas), setneg.go.id (2019). |
-| S4 | Jakarta Post, "Dutch govt expresses regrets over killings in RI" (arsip) | Berita internasional | 18 Agustus 2005 | https://web.archive.org/web/20110607140113/http://www.thejakartapost.com/news/2005/08/18/dutch-govt-expresses-regrets-over-killings-ri.html | Bentarasan pernyataan Belanda 2005 bahwa terima *de facto* 17 Agustus 1945. |
+| S4 | Jakarta Post, "Dutch govt expresses regrets over killings in RI" (arsip) | Berita internasional | 18 Agustus 2005 | https://web.archive.org/web/20110607140113/http://www.thejakartapost.com/news/2005/08/18/dutch-govt-expresses-regrets-over-killings-ri.html | Pernyataan pemerintah Belanda pada 2005 bahwa mereka menerima 17 Agustus 1945 secara *de facto*. |
 | S5 | Kompas, "Kapan Soekarno Rekaman Suara Pembacaan Teks Proklamasi Indonesia?" (Mela Arnani) | Berita/media | 17 Agustus 2020 | https://www.kompas.com/tren/read/2020/08/17/170500765/kapan-soekarno-rekaman-suara-pembacaan-teks-proklamasi-indonesia | Rekaman suara asli 1951 di studio RRI, bukan 1945; inisiasi Jusuf Ronodipuro. |
 | S6 | Perserikatan Bangsa-Bangsa (UN), "Trust and Non-Self-Governing Territories (1945-1999)" | Sumber resmi PBB | Tidak tersedia tanggal akses dalam cuplikan | http://www.un.org/en/decolonization/nonselfgov.shtml | PBB mengakui 27 Desember 1949 sebagai tanggal kemerdekaan Indonesia (*de jure*). |
 
-Catatan: Semua tautan di atas telah dibuka dan diperiksa isinya kecuali S6 (cuplikan hanya melalui referensi Wikipedia; tautan UN dibuka tidak menghasilkan konten penuh dalam hasil fetch, namun diterima sebagai rujukan dalam Wikipedia yang terpercaya). Jika diperlukan akses penuh S6, silakan dibuka secara terpisah.
+### Sumber tambahan
+
+| No | Sumber | Jenis | Tautan | Hasil pemeriksaan |
+|---|---|---|---|---|
+| A1 | KPU Kabupaten Tolikara, "Hasil Sidang PPKI 18, 19, 22 Agustus 1945 Lengkap dan Rinci" | Artikel lokal | https://kab-tolikara.kpu.go.id/blog/read/7972_hasil-sidang-ppki-18-19-22-agustus-1945-lengkap-dan-rinci | Menyatakan PPKI dibentuk pada 7 Agustus 1945 menggantikan BPUPKI yang dibubarkan pada 6 Agustus 1945. |
+| A2 | Wikipedia bahasa Indonesia, "Panitia Persiapan Kemerdekaan Indonesia" | Ensiklopedia | https://id.wikipedia.org/wiki/PPKI | Kotak informasi menyebut pembentukan 7 Agustus 1945; badan artikel mencatat perdebatan: Mohammad Yamin menulis 18 Agustus 1945, A. B. Kusuma menulis 12 Agustus 1945 setelah izin Terauchi. |
+
+### Sumber pengganti untuk S5 dan S6
+
+| No | Sumber pengganti | Jenis | Tautan | Hasil pemeriksaan |
+|---|---|---|---|---|
+| R1 | Marjinal.id, "Rekaman Suara Soekarno Bacakan Teks Proklamasi Kemerdekaan Indonesia" | Artikel media | https://marjinal.id/rekaman-suara-soekarno-bacakan-teks-proklamasi-kemerdekaan-indonesia | Memuat pernyataan bahwa rekaman Soekarno yang beredar adalah rekaman ulang tahun 1951 di studio RRI, bukan rekaman 17 Agustus 1945; inisiasi Jusuf Ronodipuro. |
+| R2 | Wayback Machine, arsip UN "Trust and Non-Self-Governing Territories (1945-1999)" | Arsip resmi | https://web.archive.org/web/20170112191222/https://www.un.org/en/decolonization/nonselfgov.shtml | Memuat tabel "Netherlands / Netherlands Indies / Independence as Indonesia / 1949"; tidak mencantumkan tanggal 27 Desember secara eksplisit. Tanggal tersebut hanya didukung S3. |
+
+Catatan: S5 dan S6 asli tidak mengembalikan konten penuh (S5 tanpa isi, S6 HTTP 404). Pengganti yang dibuka: R1 Marjinal.id untuk klaim rekaman 1951, dan R2 arsip Wayback Machine untuk tabel PBB 1949. A1 dan A2 ditambahkan untuk membuktikan tanggal pembentukan PPKI dan perdebatan historisnya. Seluruh sumber yang dipakai dalam matriks klaim telah dibuka atau diverifikasi melalui penggantinya.
 
 ## 4. Daftar klaim dan status verifikasi
 
@@ -56,25 +70,25 @@ Status mengikuti pedoman `.agents/skills/verifikasi-fakta-dan-sumber/SKILL.md`: 
 | K4 | Pembacaan oleh Soekarno, didampingi Mohammad Hatta | Terverifikasi | S1, S3 | Hatta tidak membaca naskah, hanya diampingi dan menandatangani. |
 | K5 | Naskah ditandatangani oleh Soekarno dan Mohammad Hatta | Terverifikasi | S1, S3 | Hanya keduanya atas nama bangsa Indonesia (usul Sukarni yang diterima). |
 | K6 | Naskah disusun di rumah Laksamana Tadashi Maeda, Jalan Imam Bonjol No. 1 | Terverifikasi | S1 | Ruang makan; Maeda mengundurkan diri ke kamar tidur saat peristiwa. |
-| K7 | Soekarno menulis konsep naskah; Hatta dan Ahmad Soebardjo menyumbangkan pikiran lisan | Terverifikasi | S1 | S1 menyebut kalimat pertama usul Soebardjo (dari Dokuritsu Junbi Cosakai), kalimat terakhir sumbangan Hatta. S3 menyebut Soekarno menulis konsep. Tidak bertentangan secara inti, hanya berbeda penaekanan. |
+| K7 | Soekarno menulis konsep naskah; Hatta dan Ahmad Soebardjo menyumbangkan pikiran lisan | Terverifikasi | S1 | S1 menyebut kalimat pertama usul Soebardjo (dari Dokuritsu Junbi Cosakai), kalimat terakhir sumbangan Hatta. S3 menyebut Soekarno menulis konsep. Tidak bertentangan secara inti, hanya berbeda penekanan. |
 | K8 | Naskah diketik oleh Sayuti/Sajuti Melik | Terverifikasi | S1 ("Sajuti Melik"), S3 ("Mohamad Ibnu Sayuti Melik", "Sayuti Melik") | Perbedaan ejaan "Sayuti" vs "Sajuti" antara sumber. Gunakan "Sayuti Melik" (lebih banyak dipakai S3 dan referensi lain) atau sebutkan tanpa menegakkan ejaan satu. |
 | K9 | Teks naskah asli ("Proklamasi Klad") tulisan tangan Soekarno, tidak ditandatangani; naskah otentik hasil ketikan, ditandatangani | Terverifikasi | S3 | Perbedaan teks antara Klad dan Otentik telah tercatat (kata "Hal2"→"Hal-hal", "tempoh"→"tempo", "Wakil2 bangsa Indonesia"→"Atas nama bangsa Indonesia", dll.). |
 | K10 | "tahun 05" dalam naskah = tahun 2605 (penanggalan Jepang Kōki / Shōwa tahun 20) | Terverifikasi | S3 | Konteks penting agar penonton tidak berpikir tahun 2005. |
 | K11 | Peristiwa Rengasdengklok: Soekarno dan Hatta dibawa pemuda ke Rengasdengklok, Karawang pada 16 Agustus 1945 pukul 04.00 dinihari | Terverifikasi | S1 | Pemuda: Chaerul Saleh, Sukarni, Wikana. Fatmawati dan Guntur (di bawah 1 tahun) ikut serta. |
-| K12 | BPUPK berganti nama menjadi PPKI pada 6 Agustus 1945 (setelah bom Hiroshima) | Terverifikasi | S3 | S3 menyebut 6 Agustus 1945. |
+| K12 | BPUPK dibubarkan dan digantikan PPKI pada 7 Agustus 1945 (setelah bom Hiroshima); tanggal resmi dibahas secara historis | Terverifikasi dengan catatan | S3 ("sehari kemudian" setelah 6 Agustus); A1; A2 | S3 menempatkan pergantian sehari setelah bom Hiroshima, yaitu 7 Agustus. A1 menyatakan PPKI dibentuk 7 Agustus 1945 menggantikan BPUPKI yang dibubarkan 6 Agustus 1945. A2 mencatat perdebatan: Mohammad Yamin menulis 18 Agustus 1945, A. B. Kusuma menulis 12 Agustus 1945. Naskah memakai 7 Agustus sebagai versi umum; riset mempertahankan perdebatan. |
 | K13 | Bom atom Hiroshima 6 Agustus 1945 dan Nagasaki 9 Agustus 1945 | Terverifikasi | S3 (konten sejarah umum) | Fakta sejarah umum, tidak perlu perdebatan dalam video kecuali sebagai latar belakang singkat. |
 | K14 | Pertemuan Soekarno, Hatta, Radjiman Wedyodiningrat dengan Marsekal Hisaichi Terauchi di Dalat (~12 Agustus 1945); Terauchi menginginkan proklamasi 24 Agustus | Terverifikasi | S3 | Jepang menyatakan akan memberikan kemerdekaan; ada internasionalisasi tentang apakah ini "hadiah" Jepang atau perjuangan bangsa sendiri (S1/S3). |
 | K15 | PPKI mengesahkan UUD 1945 pada 18 Agustus 1945; Soekarno dipilih presiden dan Hatta wakil presiden | Terverifikasi | S3 | Dikeluarkan keputusan PPKI 18 Agustus 1945. |
-| K16 | Bendera Sang Saka Merah Putih jahitan Nyonya Fatmawati Soekarno; ngibarkan oleh Latief Hendraningrat (PETA), assisted by S. Suhud | Terverifikasi | S1 | S3 menyebut asisten bernama Soehoed (variasi nama S. Suhud). Ukuran bendera tidak standar (kain tidak sempurna). |
+| K16 | Bendera Sang Saka Merah Putih jahitan Nyonya Fatmawati Soekarno; ngibarkan oleh Latief Hendraningrat (PETA), dibantu S. Suhud | Terverifikasi | S1 | S3 menyebut asisten bernama Soehoed (variasi nama S. Suhud). Ukuran bendera tidak standar (kain tidak sempurna). |
 | K17 | Lagu Indonesia Raya dinyanyikan spontan setelah pengibaran bendera | Terverifikasi | S1, S3 | — |
 | K18 | Acara pembacaan berlangsung sekitar 1 jam, sederhana tanpa protokol | Terverifikasi | S1 | "Peristiwa ... berlangsung hanya satu jam". |
 | K19 | Berita proklamasi disiarkan via Kantor Berita Domei (sekarang ANTARA), pemancar disegel Jepang 20 Agustus, kemudian pemancar baru DJK 1 di Menteng 31 | Terverifikasi | S3 | Detail distribusi; boleh diangkat sebagai warna. |
 | K20 | Foto peristiwa diambil Frans Mendur dan Alex Mendur (Domei/Asia Raya); negatif Alex disita, Frans menyembunyikan; hanya 3 lembar plat film tersisa | Terverifikasi | S1 | Warna dokumentasi. |
 | K21 | 17 Agustus ditetapkan hari libur nasional via keputusan pemerintah pada 18 Juni 1946 | Terverifikasi | S3 (mengutip Osman 1953) | — |
-| K22 | PBB mengakui 27 Desember 1949 sebagai tanggal kemerdekaan Indonesia (*de jure*) | Terverifikasi | S3, S6 | — |
+| K22 | PBB mengakui 27 Desember 1949 sebagai tanggal kemerdekaan Indonesia (*de jure*) | Terverifikasi | S3, R2 | R2 hanya memuat tahun 1949; tanggal 27 Desember didukung S3. |
 | K23 | Pemerintah Belanda menyatakan terima 17 Agustus 1945 sebagai tanggal kemerdekaan *de facto* pada 2005 | Terverifikasi | S3, S4 (Jakarta Post 18 Ags 2005) | Belanda belum mengakui 17 Agustus 1945 *de jure*; ada kasus Rawagede (Pengadilan Belanda 14 Sep 2011) yang menunjukkan kompleksitas hukum. |
 | K24 | Rumah asli proklamasi sudah hancur; Tugu Proklamasi masih berdiri | Terverifikasi | S3 | — |
-| K25 | Rekaman suara Soekarno membacakan proklamasi yang beredar sekarang adalah rekaman 1951 di studio RRI, bukan rekaman langsung 17 Agustus 1945 (tidak ada rekaman 1945) | Terverifikasi | S3, S5 (Kompas/Mela Arnani 2020) | Inisiasi Jusuf Ronodipuro. Penting agar tidak menyebut rekaman itu sebagai "rekaman asli 1945". |
+| K25 | Rekaman suara Soekarno membacakan proklamasi yang beredar sekarang adalah rekaman 1951 di studio RRI, bukan rekaman langsung 17 Agustus 1945 (tidak ada rekaman 1945) | Terverifikasi | S3, R1 | Inisiasi Jusuf Ronodipuro. Penting agar tidak menyebut rekaman itu sebagai "rekaman asli 1945". |
 | K26 | Klaim Shigetada Nishijima bahwa dia ikut mencampuri penyusunan teks dan menyarankan pemindahan kekuasaan hanya administratif | Bertentangan / Perlu konteks | S3 | Hatta, Soebardjo, B.M. Diah, Sukarni, Sudiro, Sayuti tidak membenarkan klaim Nishijima, tetapi di beberapa kalangan klaim itu masih didengungkan. Sejarawan Anderson menyebut teks harus menyeimbangkan kepentingan Indonesia dan Jepang. Jangan ambil pihak; sebutkan sebagai catatan interpretasi bila diperlukan. |
 | K27 | Sepatukah proklamasi merupakan "hadiah" Jepang atau perjuangan bangsa sendiri | Interpretasi (opini sejarawan) | S1, S3 | Syahrir/PPKI golongan muda melihat PPKI sebagai badan buatan Jepang; Soekarno menegaskan hak PPKI. Berikan sebagai konteks politik, bukan fakta tunggal. |
 
@@ -84,7 +98,7 @@ Tidak ada klaim yang terdeteksi sebagai **Salah** dalam cakupan yang telah diper
 
 ### Bagian A — Latar belakang (sebelum 17 Agustus)
 - 6 Agustus 1945: bom atom di Hiroshima; 9 Agustus: Nagasaki. Moral tentara Jepang menurun.
-- 6 Agustus 1945: BPUPK diganti nama PPKI.
+- 7 Agustus 1945: BPUPK dibubarkan dan digantikan PPKI (setelah bom Hiroshima 6 Agustus); sebagian perdebatan mencatat 12 atau 18 Agustus sebagai tanggal resmi.
 - ~12 Agustus 1945: Soekarno, Hatta, Radjiman bertemu Marsekal Terauchi di Dalat; Jepang siap memberikan kemerdekaan, Terauchi usulkan 24 Agustus.
 - 10-15 Agustus: tekanan pemuda (Chaerul Saleh, Sukarni, Wikana) dorong proklamasi segera; golongan tua (Soekarno, Hatta, Soebardjo) takut pertumpahan darah dan menolak terburu-buru.
 - Sumber: S1 (perdebatan 15 Agustus ~22.00 di Pegangsaan Timur), S3.
@@ -132,23 +146,29 @@ Tidak ada klaim yang terdeteksi sebagai **Salah** dalam cakupan yang telah diper
 | Item | Perbedaan | Rekomendasi penanganan dalam naskah |
 |---|---|---|
 | Waktu upacara | S1: 10.00 pagi; S3 infobox: 10.00 JST; S3 narasi: 11.30 Waktu Nippon | Sebutkan "pukul 10.00 pagi" saja, tanpa zona waktu; catat bahwa pada waktu itu berlaku waktu pendudukan Jepang. |
+| Tanggal resmi pembentukan PPKI | S1/S3/A1 umumnya 7 Agustus 1945; A2 mencatat perdebatan 12 Agustus (A. B. Kusuma) dan 18 Agustus (Mohammad Yamin) | Pakai 7 Agustus di naskah sebagai versi umum, dengan catatan perdebatan di riset; jangan menyebut satu tanggal sebagai satus-satunya fakta tanpa konteks. |
 | Ejaan pegang naskah | "Sayuti Melik" (S3) vs "Sajuti Melik" (S1) | Gunakan "Sayuti Melik" atau sebutkan tanpa menegakkan ejaan. |
 | Asisten ngibarkan bendera | "S. Suhud" (S1) vs "Soehoed" (S3) | Gunakan "S. Suhud" (sumber primer S1). |
 | Kalimat pertama/terakhir naskah | S1: Soebardjo (kalimat pertama, Dokuritsu Junbi Cosakai) dan Hatta (kalimat terakhir); S3: Soekarno menulis konsep | Sebutkan secara luas: "disusun bersama Soekarno, Hatta, dan Ahmad Soebardjo"; jangan atribusikan kalimat spesifik kecuali ingin mencantumkan catatan. |
 | Peran Nishijima | Klaim Nishijima vs penaikan oleh tokoh lain | Hindari dalam naskah utama; bila perlu, sebutkan sebagai "ada berbagai versi mengenai peran masing-masing dalam penyusunan naskah" tanpa detail kontroversial. |
 | Pengakuan Belanda | Indonesia: 17 Agustus 1945; Belanda: *de facto* 2005, *de jure* 27 Desember 1949 (PBB) | Sajikan keduanya sebagai fakta yang berbeda tanpa menilai mana yang lebih benar. |
 
-## 7. Rekomendasi urutan materi untuk kerangka video panjang
+## 7. Rekomendasi urutan materi untuk lima episode Shorts
 
-Urutan saran (disesuaikan dengan alur pembicara):
+Urutan materi mengikuti alur naskah: pembuka dan perayaan; latar dan dua pendapat; Rengasdengklok dan penulisan naskah; negara, berita, dan pengakuan; warisan dan penutup. Bagian 8 memetakan setiap episode ke klaim dan adegan.
 
-1. **Pembuka** — Konteks: Indonesia dalam pendudukan Jepang, suasana pertengahan Agustus 1945, tekanan kemerdekaan. (Klaim: K1, K12, K13, K14)
-2. **Rengasdengklok dan dilema 16 Agustus** — Pemuda vs golongan tua; Soekarno-Hatta di Rengasdengklok; jaminan 17 Agustus. (Klaim: K11, K14)
-3. **Penyusunan naskah** — Rumah Maeda; pembahasan Soekarno-Hatta-Soebardjo; naskah ditandatangani Soekarno/Hatta. (Klaim: K6, K7, K8, K9, K10)
-4. **17 Agustus, pukul 10.00 pagi** — Pembacaan Soekarno di Pegangsaan Timur 56; pidato pembuka; isi inti naskah. (Klaim: K1, K2, K3, K4, K5)
-5. **Bendera dan Indonesia Raya** — Fatmawati jahit, Latief ngibarkan, lagu dinyanyikan. (Klaim: K16, K17)
-6. **Sesudah pembacaan** — UUD 1945 (18 Agustus), jabatan Soekarno/Hatta, penyebaran berita. (Klaim: K15, K19, K20)
-7. **Dampak dan pengakuan** — Revolusi 1945–1949; 27 Desember 1949 PBB; 2005 Belanda *de facto*; 17 Agustus hari libur (1946). (Klaim: K21, K22, K23)
-8. **Penutup** — Arti proklamasi bagi bangsa Indonesia saat ini; ajakan menghargai kemerdekaan. (Interpretasi, bukan klaim faktual baru)
+Catatan: rekomendasi urutan lama untuk video panjang tidak dipakai karena format final adalah lima Shorts 45 detik.
+
+## 8. Pembagian untuk lima episode Shorts (45 detik)
+
+| Episode | Fokus dan hook | Klaim utama |
+|---|---|---|
+| 1 — 17 Agustus 1945: Tanggal yang Mengubah Segalanya | Pembacaan, isi proklamasi, penanggalan "tahun 05", pengibaran bendera, lagu, dan durasi acara | K1, K2, K3, K4, K5, K10, K16, K17, K18 |
+| 2 — Sebelum 17 Agustus: Kekalahan Jepang dan Dua Pendapat | Bom atom, pergantian BPUPK menjadi PPKI, tekanan pemuda, kekhawatiran golongan tua | K12, K13 |
+| 3 — Rengasdengklok dan Penulisan Naskah | Peristiwa 16 Agustus, jaminan waktu, penyusunan naskah di rumah Maeda, ketikan, dan tanda tangan | K6, K7, K8, K9, K10, K11 |
+| 4 — Setelah Proklamasi: Negara, Berita, dan Pengakuan | Perpindahan tempat dari Lapangan Ikada, pengesahan UUD 1945, penyebaran berita, Revolusi Nasional, pengakuan PBB dan Belanda | K6, K15, K19, K22, K23 |
+| 5 — Warisan dan Penutup | Hari libur nasional, kehancuran rumah asli, Tugu Proklamasi, dan makna sejarah 17 Agustus | K21, K24, plus penutup interpretatif |
+
+Catatan: K25 (rekaman 1951) dan K26–K27 (Nishijima dan interpretasi "hadiah") tidak dipakai di naskah lima episode; K25 tetap relevan sebagai catatan produksi agar rekaman yang dipakai tidak disebut sebagai rekaman langsung 1945.
 
 Catatan produksi: Simpan file ini sebagai `riset-sumber.md` di `video_short/sejarah/proklamasi-1945/`. Jangan menambahkan sumber, tangkalan, atau catatan riset ke `naskah-voice.md`. Naskah voice hanya berisi kata-kata yang diucapkan.

@@ -1,12 +1,13 @@
 # Kerangka — Proklamasi Kemerdekaan Indonesia 17 Agustus 1945
 
 Topik: proklamasi-1945
-Format: video satu pembicara, audiens umum, Bahasa Indonesia
+Format: lima video pendek/Shorts, satu pembicara, audiens umum, Bahasa Indonesia
+Target: 45 detik per episode, sekitar 80–100 kata per episode
 Status: draft (belum final)
 
 ## Tujuan video
 
-Menjelaskan latar dan rangkaian peristiwa sekitar proklamasi kemerdekaan Indonesia pada 17 Agustus 1945: situasi setelah kekalahan Jepang, pergeseran nama badan pemerintahan, tekanan pemuda dan kekhawatiran golongan tua, peristiwa Rengasdengklok serta penetapan jadwal, penulisan naskah proklamasi, pembacaan dan perayaan di Jakarta, pengesahan UUD 1945, penyebaran berita, pertahanan kemerdekaan melalui Revolusi Nasional, pengakuan 1949, penetapan hari libur nasional, dan makna sejarah 17 Agustus.
+Menjelaskan latar dan rangkaian peristiwa sekitar proklamasi kemerdekaan Indonesia pada 17 Agustus 1945 dalam lima episode pendek. Setiap episode punya fokus dan hook berbeda: Episode 1 berisi pembacaan dan perayaan; Episode 2 latar sebelum proklamasi; Episode 3 Rengasdengklok dan penulisan naskah; Episode 4 negara, berita, dan pengakuan; Episode 5 warisan dan penutup.
 
 ## Audiens
 
@@ -16,86 +17,154 @@ Publik umum, termasuk remaja dan dewasa yang tidak memiliki latar belakang spesi
 
 Satu pembicara yang menjelaskan langsung kepada pendengar, gaya tutur alami, bukan gaya artikel atau ensiklopedia.
 
-## Cakupan (topik yang dibahas)
+## Rencana lima episode
 
-1. Pembuka: peringatan 17 Agustus 1945 sebagai saat kemerdekaan dinyatakan
-2. Situasi tegang sebelum 17 Agustus: kekalahan Jepang setelah bom atom di Hiroshima (6 Agustus) dan Nagasaki (9 Agustus 1945); Badan yang dulu bernama BPUPK, dibentuk oleh pemerintah pendudukan Jepang, diganti nama menjadi PPKI pada 6 Agustus 1945
-3. Tekanan dan kekhawatiran: pemuda (Chaerul Saleh, Sukarni, Wikana) menekan agar proklamasi segera; golongan tua termasuk Soekarno, Hatta, dan Ahmad Soebardjo khawatir pertumpahan darah dan menolak terburu-buru
-4. Rengasdengklok: 16 Agustus 1945 pukul 04.00, Soekarno dan Hatta dibawa pemuda ke Rengasdengklok, Karawang; debat panas; Soekarno tegar soal waktu tepat dan angka 17; mediasi dan jaminan proklamasi paling lambat pukul 12.00 pada 17 Agustus; kembali ke Jakarta sekitar pukul 23.00
-5. Penulisan naskah: rumah Laksamana Tadashi Maeda di Jalan Imam Bonjol Nomor 1; Soekarno menulis konsep, Hatta dan Ahmad Soebardjo menyumbangkan pikiran lisan, Sayuti Melik mengetik, tanda tangan Soekarno dan Mohammad Hatta atas nama bangsa
-6. Perubahan tempat: rencana Lapangan Ikada beralih ke rumah Soekarno di Jalan Pegangsaan Timur Nomor 56 karena alasan keamanan
-7. Pembacaan 17 Agustus 1945 pukul 10.00: acara sederhana tanpa protokol rumit; Soekarno membacakan pidato pembuka lalu naskah; Hatta datang lima menit sebelum dan berpakaian putih; Hatta tidak membaca, hanya diampingi dan menandatangani; isi inti naskah; penjelasan "tahun 05" berarti 2605 menurut penanggalan Jepang, bukan 2005
-8. Perayaan: bendera dijahit Nyonya Fatmawati Soekarno diibarkan oleh Latief Hendraningrat dari PETA dengan bantuan S. Suhud; Indonesia Raya dinyanyikan spontan; acara sekitar satu jam
-9. Setelah proklamasi: PPKI mengesahkan UUD 1945 pada 18 Agustus 1945; Soekarno presiden dan Hatta wakil presiden; berita melalui Kantor Berita Domei (kemudian ANTARA), koran, dan plakat
-10. Pertahanan kemerdekaan: Revolusi Nasional 1945–1949; PBB mengakui 27 Desember 1949 sebagai kemerdekaan de jure; Belanda menerima 17 Agustus 1945 sebagai kemerdekaan de facto pada tahun 2005; 18 Juni 1946 17 Agustus ditetapkan hari libur nasional
-11. Monumen dan penutup: rumah asli tempat pembacaan sudah hancur tetapi Tugu Proklamasi masih berdiri; 17 Agustus bukan sekadar tanggal, melainkan momen bangsa menyatakan diri merdeka; ajakan menghargai dan melestarikan warisan kemerdekaan
+| No | Judul dan hook | Fokus | Klaim | Adegan | Target kata |
+|---|---|---|---|---|---|
+| 1 | 17 Agustus 1945: Tanggal yang Mengubah Segalanya | Pembacaan, isi proklamasi, penanggalan "tahun 05", pengibaran bendera, lagu, dan durasi acara | K1, K2, K3, K4, K5, K10, K16, K17, K18 | 1, 11–16 | 81 |
+| 2 | Sebelum 17 Agustus: Kekalahan Jepang dan Dua Pendapat | Bom atom, pergantian BPUPK menjadi PPKI, tekanan pemuda, kekhawatiran golongan tua | K12, K13 | 2–5 | 80 |
+| 3 | Rengasdengklok dan Penulisan Naskah | Peristiwa 16 Agustus, jaminan waktu, penyusunan naskah di rumah Maeda, ketikan, dan tanda tangan | K6, K7, K8, K9, K10, K11 | 6–9 | 86 |
+| 4 | Setelah Proklamasi: Negara, Berita, dan Pengakuan | Perpindahan tempat dari Lapangan Ikada, pengesahan UUD 1945, penyebaran berita, Revolusi Nasional, pengakuan PBB dan Belanda | K6, K15, K19, K22, K23 | 10, 17–19 | 82 |
+| 5 | Warisan dan Penutup | Hari libur nasional, kehancuran rumah asli, Tugu Proklamasi, dan makna sejarah 17 Agustus | K21, K24, plus penutup interpretatif | 20–22 | 81 |
 
-## Struktur pembahasan
+## Episode 1 — 17 Agustus 1945: Tanggal yang Mengubah Segalanya
 
-### 1. Pembuka (konteks dan hari yang diingat)
+### Fokus
 
-- Mengingat tanggal 17 Agustus 1945 sebagai hari kemerdekaan Indonesia dinyatakan kepada dunia.
+Pembacaan proklamasi di rumah Soekarno, isi inti, penjelasan "tahun 05", pengibaran bendera, dan lagu Indonesia Raya.
 
-### 2. Latar: kekalahan Jepang dan perubahan kementerian/badan
+### Hook
 
-- Situasi sangat tegang sebelum 17 Agustus.
-- Jepang yang menduduki Indonesia baru saja mengalami kekalahan setelah bom atom jatuh di Hiroshima pada 6 Agustus dan Nagasaki pada 9 Agustus 1945.
-- Badan yang dulu bernama BPUPK, dibentuk oleh pemerintah pendudukan Jepang, diganti nama menjadi PPKI pada 6 Agustus 1945.
+"17 Agustus 1945. Pukul sepuluh pagi, di rumah Soekarno di Jalan Pegangsaan Timur 56, Jakarta, acara sederhana dimulai tanpa protokol rumit."
 
-### 3. Tekanan pemuda dan kekhawatiran golongan tua
+### Alur
 
-- Pemuda mendorong proklamasi segera; tokoh yang disebut: Chaerul Saleh, Sukarni, dan Wikana.
-- Golongan tua termasuk Soekarno, Hatta, dan Ahmad Soebardjo khawatir pertumpahan darah dan menolak terburu-buru.
+- Acara dimulai pukul 10.00 pagi secara sederhana, tanpa protokol rumit.
+- Soekarno membacakan pidato pembuka, lalu naskah proklamasi.
+- Hatta datang lima menit sebelum acara; keduanya berpakaian putih.
+- Hatta tidak membaca naskah, hanya diampingi dan menandatangani.
+- Isi inti proklamasi menyatakan kemerdekaan Indonesia; "tahun 05" berarti 2605 menurut penanggalan Jepang, bukan 2005.
+- Bendera yang jahit Fatmawati diibarkan Latief Hendraningrat dengan bantuan S. Suhud; Indonesia Raya dinyanyikan spontan.
+- Acara berlangsung sekitar satu jam.
 
-### 4. Peristiwa Rengasdengklok
+### Adegan
 
-- 16 Agustus 1945 pukul 04.00: Soekarno dan Hatta dibawa sekelompok pemuda ke Rengasdengklok, Karawang.
-- Terjadi debat panas; Soekarno tegar tentang menunggu waktu yang tepat, termasuk angka 17 yang menurutnya memiliki mistik tersendiri.
-- Setelah mediasi, jaminan diberikan bahwa proklamasi akan dilaksanakan paling lambat pukul 12.00 pada 17 Agustus.
-- Keduanya dibawa kembali ke Jakarta sekitar pukul 23.00.
+Adegan 1 (pembuka), 11 (upacara dimulai), 12 (Soekarno membaca), 13 (isi inti naskah), 14 (penjelasan tahun 05), 15 (pengibaran bendera), dan 16 (lagu Indonesia Raya).
 
-### 5. Penulisan naskah proklamasi
+### Catatan produksi
 
+Narasi memakai ejaan modern. Dokumen sejarah di layar memakai ejaan asli sesuai sumber; jangan menyatakan transkripsi modern identik dengan dokumen asli. Kutipan pada `arahan-video.md` harus sama persis dengan naskah.
+
+## Episode 2 — Sebelum 17 Agustus: Kekalahan Jepang dan Dua Pendapat
+
+### Fokus
+
+Kekalahan Jepang setelah bom atom, pergantian BPUPK menjadi PPKI, tekanan pemuda, dan kekhawatiran golongan tua.
+
+### Hook
+
+"Sebelum 17 Agustus 1945, situasi tegang."
+
+### Alur
+
+- Jepang yang menduduki Indonesia baru terkalahkan setelah bom atom jatuh di Hiroshima pada 6 Agustus dan Nagasaki pada 9 Agustus.
+- Badan yang dulu bernama BPUPK dibentuk pemerintah pendudukan Jepang, lalu diganti nama menjadi PPKI pada 7 Agustus 1945.
+- Pemuda seperti Chaerul Saleh, Sukarni, dan Wikana menekan agar proklamasi segera.
+- Golongan tua, termasuk Soekarno, Hatta, dan Ahmad Soebardjo, khawatir pertumpahan darah dan menolak terburu-buru.
+- Dua pendapat itu akhirnya bertemu pada 16 Agustus.
+
+### Adegan
+
+Adegan 2 (Hiroshima dan Nagasaki), 3 (BPUPK menjadi PPKI), 4 (pemuda mendorong), dan 5 (golongan tua khawatir).
+
+### Catatan produksi
+
+Tanggal 7 Agustus 1945 adalah versi umum. Riset mempertahankan catatan perdebatan historis: A. B. Kusuma menulis 12 Agustus 1945, Mohammad Yamin menulis 18 Agustus 1945. Jangan menyebut 7 Agustus sebagai satu-satunya tanggal resmi tanpa konteks.
+
+## Episode 3 — Rengasdengklok dan Penulisan Naskah
+
+### Fokus
+
+Peristiwa 16 Agustus 1945, debat dan jaminan waktu, penyusunan naskah di rumah Laksamana Tadashi Maeda, ketikan oleh Sayuti Melik, dan tanda tangan Soekarno-Hatta.
+
+### Hook
+
+"Pada 16 Agustus 1945 pukul 04.00 dinihari, Soekarno dan Hatta dibawa pemuda ke Rengasdengklok, Karawang."
+
+### Alur
+
+- Soekarno dan Hatta dibawa pemuda ke Rengasdengklok, Karawang.
+- Di sana terjadi debat panas; Soekarno tegar menunggu waktu yang tepat, termasuk angka 17 yang menurutnya mistik.
+- Setelah mediasi, jaminan diberikan: proklamasi paling lambat pukul 12.00 pada 17 Agustus.
+- Keduanya kembali ke Jakarta sekitar pukul 23.00.
 - Malam itu, naskah disusun di rumah Laksamana Tadashi Maeda di Jalan Imam Bonjol Nomor 1.
-- Soekarno menulis konsepnya; Hatta dan Ahmad Soebardjo menyumbangkan pikiran lisan.
-- Naskah diketik oleh Sayuti Melik dan ditandatangani oleh Soekarno serta Mohammad Hatta atas nama bangsa Indonesia.
+- Soekarno menulis konsep; Hatta dan Ahmad Soebardjo menyumbangkan pikiran lisan.
+- Sayuti Melik mengetik; Soekarno dan Hatta menandatangani atas nama bangsa.
 
-### 6. Perubahan tempat pembacaan
+### Adegan
 
-- Rencana awal: pembacaan di Lapangan Ikada.
-- Alasan keamanan membuat acara dipindahkan ke rumah Soekarno di Jalan Pegangsaan Timur Nomor 56, Jakarta.
+Adegan 6 (dibawa ke Rengasdengklok), 7 (debat dan angka 17), 8 (jaminan dan kembali ke Jakarta), dan 9 (penyusunan naskah di rumah Maeda).
 
-### 7. Pembacaan proklamasi di 17 Agustus 1945
+### Catatan produksi
 
-- Pukul 10.00 pagi, acara dimulai secara sederhana, tanpa protokol yang rumit.
-- Soekarno membacakan pidato pembuka lalu naskah proklamasi.
-- Mohammad Hatta datang lima menit sebelum acara dan keduanya berpakaian putih; Hatta tidak membaca naskah, hanya diampingi dan menandatangani.
-- Isi inti naskah: "Kami bangsa Indonesia dengan ini menjatakan kemerdekaan Indonesia. Hal-hal yang mengenai pemindahan kekoeasaan, dll., diselenggarakan dengan cara saksama dan dalam tempo yang sesingkat-singkatnya. Jakarta, hari 17 bulan 8 tahun 05. Atas nama bangsa Indonesia. Soekarno/Hatta."
-- Penjelasan: "tahun 05" berarti tahun 2605 menurut penanggalan Jepang, bukan tahun 2005.
+Naskah di layar memakai ejaan asli; narasi memakai ejaan modern. Jangan mengklaim kutipan modern sebagai salinan identik dokumen asli.
 
-### 8. Perayaan dan pengibaran bendera
+## Episode 4 — Setelah Proklamasi: Negara, Berita, dan Pengakuan
 
-- Bendera Sang Saka Merah Putih yang jahitan oleh Nyonya Fatmawati Soekarno diibarkan oleh Latief Hendraningrat dari PETA, dengan bantuan S. Suhud.
-- Lagu Indonesia Raya dinyanyikan secara spontan oleh hadirin; acara berlangsung sekitar satu jam.
+### Fokus
 
-### 9. Setelah proklamasi: pengesahan, penyebaran berita, dan revolusi
+Perpindahan tempat dari Lapangan Ikada ke rumah Soekarno, pengesahan UUD 1945, penyebaran berita, Revolusi Nasional, dan pengakuan PBB/Belanda.
 
-- 18 Agustus 1945: PPKI mengesahkan Undang-Undang Dasar 1945; Soekarno dipilih presiden dan Mohammad Hatta wakil presiden.
-- Berita proklamasi menyebar melalui Kantor Berita Domei (kemudian dikenal sebagai ANTARA), koran, dan plakat.
+### Hook
+
+"Rencana pembacaan di Lapangan Ikada dipindah ke rumah Soekarno di Jalan Pegangsaan Timur 56 karena alasan keamanan."
+
+### Alur
+
+- Rencana pembacaan di Lapangan Ikada dipindah ke rumah Soekarno di Jalan Pegangsaan Timur 56 karena alasan keamanan.
+- Sesudah proklamasi, pada 18 Agustus 1945, PPKI mengesahkan Undang-Undang Dasar 1945; Soekarno dipilih presiden dan Hatta wakil presiden.
+- Berita proklamasi menyebar lewat Kantor Berita Domei, yang kemudian dikenal sebagai ANTARA, serta melalui koran dan plakat.
 - Selama Revolusi Nasional 1945–1949, Indonesia mempertahankan kemerdekaannya.
-- PBB mengakui 27 Desember 1949 sebagai tanggal kemerdekaan Indonesia secara de jure.
-- Pemerintah Belanda menyatakan menerima 17 Agustus 1945 sebagai tanggal kemerdekaan Indonesia secara de facto pada tahun 2005.
-- 18 Juni 1946: 17 Agustus ditetapkan sebagai hari libur nasional.
+- PBB mengakui 27 Desember 1949 sebagai tanggal kemerdekaan Indonesia secara de jure; Belanda menerima 17 Agustus 1945 secara de facto pada tahun 2005.
 
-### 10. Monumen dan penutup
+### Adegan
 
-- Rumah asli tempat proklamasi dibaca sudah hancur; Tugu Proklamasi masih berdiri di sana sebagai pengingat.
-- 17 Agustus 1945 bukan sekadar tanggal di kalender, melainkan momen bangsa Indonesia menyatakan diri sebagai bangsa merdeka.
-- Ajakan menghargai dan melestarikan warisan kemerdekaan yang diturunkan dari generasi ke generasi; tanpa CTA paksa.
+Adegan 10 (perpindahan tempat), 17 (PPKI mengesahkan UUD 1945), 18 (penyebaran berita), dan 19 (Revolusi Nasional dan pengakuan internasional).
+
+### Catatan produksi
+
+Pisahkan fakta de jure dan de facto tanpa menilai mana yang lebih benar. Perdebatan tanggal PPKI tetap di riset, bukan dicontohkan ke episode ini.
+
+## Episode 5 — Warisan dan Penutup
+
+### Fokus
+
+Hari libur nasional, kehancuran rumah asli, Tugu Proklamasi, dan makna sejarah 17 Agustus.
+
+### Hook
+
+"Pada 18 Juni 1946, 17 Agustus ditetapkan sebagai hari libur nasional."
+
+### Alur
+
+- Pada 18 Juni 1946, 17 Agustus ditetapkan sebagai hari libur nasional.
+- Rumah asli tempat proklamasi dibaca sudah hancur, tetapi Tugu Proklamasi masih berdiri sebagai pengingat.
+- Tugu Proklamasi yang berdiri mengingatkan bahwa pengorbanan itu perlu terus dipelihara dan diwariskan.
+- Kemerdekaan bukan hanya pernyataan, tetapi juga proses mempertahankannya.
+- 17 Agustus 1945 bukan sekadar tanggal di kalender; itu momen bangsa Indonesia menyatakan diri sebagai bangsa merdeka.
+- Ajakan menghargai dan melestarikan warisan kemerdekaan dari generasi ke generasi.
+
+### Adegan
+
+Adegan 20 (hari libur nasional), 21 (rumah hancur dan Tugu Proklamasi), dan 22 (penutup).
+
+### Catatan produksi
+
+Penutup adalah ajakan interpretatif, bukan klaim faktual baru. Jangan menambahkan janji atau angka di luar naskah/riset.
 
 ## Estimasi durasi
 
-Tergantung pada kecepatan bicara dan jeda visual; perkiraan sedang sesuai jumlah bagian dan substansi di atas.
+Lima episode, target 45 detik per episode. Naskah masing-masing episode 80–86 kata; durasi final bergantung pada kecepatan bicara, jeda, dan visual. Tidak ada episode yang diperkirakan melebihi 60 detik.
 
 ## Catatan riset terkait
 
@@ -104,3 +173,4 @@ Tergantung pada kecepatan bicara dan jeda visual; perkiraan sedang sesuai jumlah
 - Tahun 2605 pada penanggalan Jepang dan penafsiran "tahun 05" wajib disampaikan sesuai sumber yang sudah diverifikasi.
 - Pernyataan tentang de jure/de facto dan tahun 2005 perlu dilihat kembali apakah memang sesuai sumber atau merupakan koreksi naskah.
 - Klaim tokoh, jam, lokasi, dan peristiwa harus tetap dalam batas bukti riset.
+- Naskah memakai ejaan modern untuk narasi; dokumen sejarah di layar memakai ejaan asli. Jangan mengklaim keduanya identik.

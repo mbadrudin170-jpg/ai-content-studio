@@ -38,6 +38,9 @@ Berikut situs yang terdaftar di `riset-sumber.md` pada salah satu topik namun be
 13. CNN Indonesia (cnnindonesia.com)
 14. CNBC Indonesia (cnbcindonesia.com)
 15. The Economic Times (economictimes.indiatimes.com)
+16. KPU Kabupaten Tolikara (kab-tolikara.kpu.go.id)
+17. Marjinal.id (marjinal.id)
+18. Wayback Machine (web.archive.org)
 
 ## Aturan
 
