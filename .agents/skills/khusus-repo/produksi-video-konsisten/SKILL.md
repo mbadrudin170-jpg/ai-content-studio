@@ -202,6 +202,7 @@ Video panjang tetap prioritas utama proyek, tetapi Shorts mandiri diperbolehkan.
 - [ ] Tidak ada media biner, video, animasi, gambar, atau audio di repository; tidak ada folder `shorts/`; media besar tidak diunggah.
 - [ ] Tidak ada commit tanpa persetujuan eksplisit; tidak ada perubahan `.kilo2/kilo2.json`, CI, workflow, atau file rahasia tanpa instruksi.
 - [ ] Komunikasi dan materi produksi dalam Bahasa Indonesia, tanpa pengisi durasi atau klaim berlebihan.
+- [ ] Audience retention dicek: hook 10–30 detik pertama sudah ada, janji judul/thumbnail terpenuhi di awal, pattern interrupt setiap 30–45 detik, pacing padat tanpa jeda panjang, dan penutup singkat dengan opsi loop agar penonton bertahan hingga akhir.
 
 ## Batas repository dan tindakan dilarang
 
@@ -247,6 +248,7 @@ GATE PRODUKSI VIDEO
 [ ] Tiga keluaran: video di luar repo, kode Python di repo, skill referensi per video; pengecualian dinyatakan
 [ ] Revisi: batalkan LULUS bila naskah berubah; audit ulang sebelum generate
 [ ] Shorts: clipping dari master atau produksi mandiri; tanpa folder shorts/ dan media di repo
+[ ] Retensi: hook 10–30 detik, janji judul/thumbnail, pattern interrupt, pacing padat, penutup singkat/loop dicek sebelum generate
 [ ] Final: no media biner di repo, no commit tanpa izin, status dan batasan jujur
 ```
 

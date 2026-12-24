@@ -48,6 +48,15 @@ Rancang variasi visual yang efektif dalam waktu singkat:
 
 Jangan mempertahankan satu framing terlalu lama tanpa alasan. Variasi tidak boleh mengganggu fokus atau membuat visual lebih dramatis daripada fakta.
 
+### Pedoman Retensi Penonton untuk Video Pendek
+
+- **Hook 3 detik pertama:** Frame pertama dan teks pembuka harus langsung menunjukkan konteks dan manfaat. Jangan memulai dengan salam atau pengantar panjang.
+- **Hasil dulu, proses setelahnya:** Tunjukkan hasil atau cuplikan akhir yang menarik sebelum membahas konteks, sehingga penonton punya alasan bertahan.
+- **Janji spesifik dan realistis:** Sampaikan satu kalimat janji yang spesifik dalam pembuka, lalu tambahkan konteks setelah penonton bertahan beberapa detik.
+- **Pattern interrupt:** Ganti sudut kamera, tambah teks layar, atau gunakan B-roll setiap 30–45 detik untuk mencegah rasa bosan.
+- **Loop halus:** Akhiri dengan pertanyaan yang dijawab di detik pertama, atau tutup dengan preview yang muncul lagi di pembuka, agar replay naik secara natural.
+- **Penutup singkat:** Rangkuman singkat dengan satu ajakan yang jelas. Hindari penutup terlalu lama yang membuat penonton keluar sebelum video selesai.
+
 ## Elemen per adegan/shot
 
 Tentukan sesuai kebutuhan:

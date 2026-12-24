@@ -60,6 +60,17 @@ Bila file referensi tidak relevan dengan topik, catat alasannya singkat dan lanj
 10. Subtitle/caption: tampilkan teks singkat dan menarik (highlight kata kunci) sinkron dengan narasi, font bersih, kontras tinggi, ukuran tidak terlalu besar, tanpa mengubah isi naskah. Batasi maksimal 1–2 baris. Untuk video vertikal pendek, satu caption satu baris dengan maksimal 4 kata; kalimat panjang dipecah menjadi caption berurutan, dan kata dalam satu caption muncul bersamaan. Data timing per kata boleh dipakai untuk memicu gerakan, tetapi tampilan caption digabung per baris. Posisi tidak masuk 40% bagian bawah frame: minimal 40% dari tepi bawah (sekitar 40–60% dari tinggi frame dari atas), aman dari tombol/UI platform, dan konsisten.
 11. Setiap konten wajib memiliki file metadata khusus (misal `metadata-publikasi.md`) berisi judul, deskripsi, tag, dan kategori untuk kebutuhan publikasi.
 
+## Pedoman Retensi Penonton (Audience Retention)
+
+Setiap arahan visual harus dirancang untuk mempertahankan perhatian penonton dari detik pertama hingga akhir, berdasarkan temuan riset audience retention:
+
+1. **Hook 10–30 detik pertama:** Mulai dengan visual yang langsung menunjukkan manfaat atau hasil utama. Jangan memulai dengan salam panjang, logo, atau pengantar tanpa nilai. Penonton memutuskan bertahan atau pergi dalam 10 detik pertama.
+2. **Janji judul/thumbnail harus terpenuhi di awal:** Jika judul dan thumbnail janjikan topik tertentu, isi tersebut harus muncul dalam 20 detik pertama. Jangan menunda janji ke menit kedua.
+3. **Pattern interrupt:** Tambahkan perubahan visual atau audio setiap 30–45 detik (ganti sudut kamera, tambah teks layar, B-roll, atau ubah pencahayaan) agar otak penonton tetap terjaga dan tidak bosan.
+4. **Pacing yang padat:** Hindari jeda panjang, kalimat bertele-tele, dan informasi pengisi. Setiap adegan harus memiliki satu aksi utama yang jelas.
+5. **Penutup singkat dan loop:** Tutup dengan rangkuman singkat dan satu ajakan yang jelas. Hindari penutup yang terlalu panjang yang membuat penonton keluar sebelum selesai. Buat akhir yang nyambung kembali ke awal agar penonton menonton ulang (replay).
+6. **Setiap adegan harus membuat penasaran:** Setiap kalimat narasi harus memiliki pemicu ketertarikan (pertanyaan tersirat, kontras, janji penjelasan, atau glimps dari yang akan datang) sehingga penonton ingin mendengar kalimat berikutnya.
+
 ## Struktur file yang dianjurkan
 - Header: judul, status kerja, sumber narasi, target durasi, asumsi format, dan catatan bahwa generate hanya boleh setelah audit lulus.
 - Konsep dan gaya visual: ide besar, gaya animasi, palet, elemen tetap, kamera, dan aturan fakta/rekonstruksi.

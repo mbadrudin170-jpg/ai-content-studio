@@ -50,6 +50,15 @@ Rancang variasi visual sepanjang video:
 
 Jangan mempertahankan satu framing terlalu lama tanpa alasan. Variasi tidak boleh mengganggu fokus atau membuat visual lebih dramatis daripada fakta.
 
+### Pedoman Retensi Penonton untuk Video Panjang
+
+- **Hook 10–30 detik pertama:** Mulai dengan visual yang langsung menunjukkan manfaat atau hasil utama. Jangan memulai dengan salam panjang, logo, atau pengantar tanpa nilai. Penonton memutuskan bertahan atau pergi dalam 10 detik pertama.
+- **Pattern interrupt setiap 30–45 detik:** Ganti sudut kamera, tambah teks layar, B-roll, atau ubah pencahayaan agar otak penonton tetap terjaga dan tidak bosan di bagian tengah video.
+- **Pacing padat di segmen tengah:** Hindari jeda panjang dan kalimat bertele-tele. Potong repetisi dan tambah bukti visual jika grafik retention turun tajam di tengah.
+- **Janji judul/thumbnail terpenuhi di awal:** Isi yang dijanjikan judul dan thumbnail harus muncul dalam 20 detik pertama, jangan menunda ke menit kedua.
+- **Penutup singkat dan loop:** Tutup dengan rangkuman singkat dan satu ajakan yang jelas. Buat akhir yang nyambung kembali ke pembuka agar penonton menonton ulang (replay).
+- **Setiap bagian harus membuat penasaran:** Setiap kalimat narasi harus memiliki pemicu ketertarikan (pertanyaan tersirat, kontras, janji penjelasan, atau glimps dari yang akan datang) sehingga penonton ingin mendengar kalimat berikutnya.
+
 ## Elemen per adegan/shot
 
 Tentukan sesuai kebutuhan:

@@ -353,6 +353,15 @@ Naskah pendek harus inti, cepat difahami, dan nyaman didengar. Pilih satu ide in
 
 Buka dengan hook dalam 3–5 detik pertama: pertanyaan, konteks relevan, atau pernyataan menarik yang tidak menyesatkan. Sampaikan penjelasan inti secepat mungkin tanpa pengantar panjang. Akhiri dengan kesimpulan singkat atau CTA yang sesuai bila diperlukan.
 
+### Pedoman Retensi Penonton (Audience Retention) dalam Naskah
+
+- Setiap kalimat wajib membuat pendengar penasaran untuk mendengar kalimat berikutnya hingga akhir. Hindari kalimat datar tanpa pemicu ketertarikan lanjutan (pertanyaan tersirat, kontras, janji penjelasan, revelasi, atau glimps dari yang akan datang).
+- Jangan memulai dengan salam panjang, logo, atau pengantar tanpa nilai. Mulai langsung dengan manfaat atau hasil utama dalam 10 detik pertama.
+- Janji yang dibuat di awal naskah harus terpenuhi dalam 20 detik pertama; jangan menunda topik utama ke bagian akhir video.
+- Setiap paragraf harus memiliki satu informasi penting atau pemicu ketertarikan baru, bukan sekadar pengulangan informasi sebelumnya.
+- Penutup harus singkat dan jelas. Hindari penutup yang terlalu panjang yang membuat pendengar keluar sebelum selesai. Untuk video pendek, buat akhir yang nyambung kembali ke pembuka agar penonton menonton ulang (replay).
+- Pemicu ketertarikan harus didasarkan pada fakta yang diverifikasi, bukan klaim rekaan atau sensasi menyesatkan.
+
 ### Isi dan pengisi durasi
 
 - Sampaikan satu pesan utama saja.

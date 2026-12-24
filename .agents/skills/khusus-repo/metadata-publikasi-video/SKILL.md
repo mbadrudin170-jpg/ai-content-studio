@@ -20,4 +20,5 @@ Memastikan setiap konten memiliki file metadata khusus (misal `metadata-publikas
 4. Tambahkan playlist bila konten masuk seri/topik tertentu.
 5. Subtitle/caption: ikuti standar di `arahan-video-konsisten` (teks singkat dan sinkron, batas baris/kata, kata muncul bersamaan, posisi aman dari 40% bagian bawah, tanpa mengubah isi naskah).
 6. Jangan menulis ulang naskah pada metadata; gunakan ringkasan dan kata kunci.
-7. Tag TikTok: harus lowercase, tanpa spasi, dan kata digabung secara langsung tanpa pemisah (misal #madutahanlama) agar tag muncul dengan benar, kecuali pengguna secara eksplisit meminta pemisah lain (misal garis bawah pada `#alat_musik_bambu`); instruksi eksplisit pengguna memiliki prioritas lebih tinggi dari aturan default ini.
+7. Judul dan thumbnail harus kohéren dengan isi video: janji yang dibuat judul dan thumbnail harus terpenuhi dalam 20 detik pertama video. Jangan menjanjikan topik di judul namun baru membahasnya di menit kedua, karena penonton akan merasa tertipu dan meninggalkan video dini.
+8. Tag TikTok: harus lowercase, tanpa spasi, dan kata digabung secara langsung tanpa pemisah (misal #madutahanlama) agar tag muncul dengan benar, kecuali pengguna secara eksplisit meminta pemisah lain (misal garis bawah pada `#alat_musik_bambu`); instruksi eksplisit pengguna memiliki prioritas lebih tinggi dari aturan default ini.
