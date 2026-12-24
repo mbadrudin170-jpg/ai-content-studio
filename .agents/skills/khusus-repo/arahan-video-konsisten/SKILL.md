@@ -30,6 +30,19 @@ Memastikan file `arahan-video` adalah peta visual yang benar-benar mengikuti nas
 
 Prioritas: naskah untuk ucapan; riset untuk fakta; `arahan-video.md` untuk storyboard, arahan visual, serta pemicu SFX yang wajib tepat mengikuti kata/frasa narator; `arahan-animasi.md` untuk prinsip gerak, realisasi teknis audio, musik latar, ambience, SFX umum, dan mixing per adegan. File TTS di `arahan-voice/` hanya untuk narasi dan tag TTS. SFX yang wajib muncul pada titik ucapan tertentu harus ditentukan pemicu dan posisinya di `arahan-video.md`; `arahan-animasi.md` boleh menjelaskan cara merealisasikan dan mencampurnya, tetapi tidak boleh mengubah pemicu tersebut. Jika arahan menambahkan narasi, tokoh, lokasi, angka, aksi, atau detail faktual yang tidak ada di naskah/riset, itu temuan ketidakkonsistenan.
 
+## Referensi `referensi_github`
+
+Sebelum menyusun atau merevisi `arahan-video.md` dan `arahan-animasi.md`, baca seluruh file di `referensi_github/` sebagai referensi awal: `link_github.md`, `code-py/`, dan `skills/`. Gunakan hasil bacaan untuk memahami pola, struktur, dan batasan yang relevan; jangan menyalin kode, naskah, atau keterangan secara mentah.
+
+Isi yang tersedia:
+- `link_github.md`: tautan repositori referensi `https://github.com/madhavsomani/animation-skills.git`; gunakan sebagai panduan luar, bukan bukti atau sumber fakta untuk video.
+- `code-py/animasi_madu.py`: contoh animasi procedural Python/Pillow 1080x1920/24 fps dengan sprite, adegan, timing kata, dan encoding FFmpeg. Skrip ini memakai posisi caption di y=1700 dan data timing per kata; jangan menyalin posisi atau pembagian caption mentah karena perlu disesuaikan dengan standar caption (satu baris, maksimal 4 kata, posisi tidak masuk 40% bagian bawah).
+- `code-py/thumbnail_madu.py`: bantuan thumbnail yang mengimpor `animasi_madu`; referensi saja, belum divalidasi/dijalankan.
+- `code-py/1_code.py`, `code-py/gemini_2.py`, dan `code-py/gemini-3-code.py`: contoh analisis video dengan OpenCV/NumPy untuk metadata, deteksi potongan, ekstraksi keyframe, dan laporan beat/shot. Periksa dependensi dan input video; ini referensi pipeline, bukan helper proyek.
+- `skills/1.md`, `skills/gemini-2-skill.md`, dan `skills/gemini-3-skilll.md`: contoh skill referensi untuk menganalisis video pendek pola podcast, narasi, dan promo animasi kode. Gunakan strukturnya sebagai pembanding, jangan menyalin isi atau klaimnya.
+
+Bila file referensi tidak relevan dengan topik, catat alasannya singkat dan lanjutkan. Jangan memakai `referensi_github` sebagai sumber fakta, naskah final, atau pengganti `arahan-video.md`/`arahan-animasi.md`.
+
 ## Aturan inti
 
 1. Kutipan voice harus disalin persis, termasuk ejaan dan tanda baca, sebagai penanda sinkronisasi. Jangan memparafrase, meringkas, atau menambahkan kata.
