@@ -1,1 +1,1 @@
-/home/thefarmercompanyba/video_short/docs/.kilo2/commands/global/perbarui_readme.md
+/home/mbadrudin170/video_short/docs/.kilo2/commands/global/perbarui_readme.md

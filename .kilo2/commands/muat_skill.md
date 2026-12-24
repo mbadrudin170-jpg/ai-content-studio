@@ -1,1 +1,1 @@
-/home/thefarmercompanyba/video_short/docs/.kilo2/commands/global/muat_skill.md
+/home/mbadrudin170/video_short/docs/.kilo2/commands/global/muat_skill.md
