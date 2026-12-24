@@ -32,15 +32,17 @@ Perintah ini adalah audit dan diskusi kesiapan, bukan perintah untuk langsung me
 Sebelum audit:
 
 1. Baca `AGENTS.md`, `README.md`, `MEMORI.md` bila tersedia, seluruh aturan lokal yang berlaku, dan command/skill terkait.
-2. Wajib baca skill berikut dari repository aktif, jika tersedia:
-   - `.agents/skills/produksi-video-konsisten/SKILL.md`
-   - `.agents/skills/verifikasi-fakta-dan-sumber/SKILL.md`
-   - `.agents/skills/naskah-voice/SKILL.md`
-   - `.agents/skills/audio-voice-over/SKILL.md`
-   - `.agents/skills/arahan-video-konsisten/SKILL.md`
-   - Skill arahan video panjang atau pendek yang sesuai jenis konten.
-   - `.agents/skills/render-animasi-cairo/SKILL.md` jika arahan animasi menggunakan atau merujuk Cairo.
-3. Baca seluruh referensi wajib yang disebutkan oleh skill yang terpicu. Jangan mengandalkan ingatan, ringkasan lama, judul tautan, atau cuplikan pencarian.
+2. Wajib baca skill berikut dari repository aktif sebelum memulai audit:
+   - `.agents/skills/khusus-repo/produksi-video-konsisten/SKILL.md` — gerbang umum: empat tahap, standar dokumen, verifikasi fakta, audit `LULUS`, dan batas repository.
+   - `.agents/skills/khusus-repo/verifikasi-fakta-dan-sumber/SKILL.md` — audit Tahap 1 dan setiap klaim faktual.
+   - `.agents/skills/khusus-repo/naskah-voice/SKILL.md` — audit kualitas naskah, tanda baca, ritme, dan kelayakan TTS.
+   - `.agents/skills/khusus-repo/audio-voice-over/SKILL.md` — audit file `arahan-voice/`, tag provider, dan kesamaan narasi.
+   - `.agents/skills/khusus-repo/arahan-video-konsisten/SKILL.md` — aturan keselarasan arahan visual dan animasi.
+   - `.agents/skills/khusus-repo/video-panjang-produksi/SKILL.md` — bila konten video panjang; alur empat tahap, master, dan klipping Shorts.
+   - `.agents/skills/khusus-repo/video-pendek-produksi/SKILL.md` — bila konten video pendek; satu pesan utama, hook, dan hubungan dengan master.
+   - `.agents/skills/khusus-repo/video-panjang-arahan-video/SKILL.md` atau `.agents/skills/khusus-repo/video-pendek-arahan-video/SKILL.md` — sesuai jenis konten, untuk audit tahap 5 dan 6.
+   - `.agents/skills/khusus-repo/render-animasi-cairo/SKILL.md` — hanya jika arahan animasi menggunakan atau merujuk Cairo/renderer Python.
+3. Bila topik memuat video panjang dan pendek, baca kedua skill produksi dan kedua skill arahan yang relevan; jangan hanya memuat satu jenis. Baca seluruh referensi wajib yang disebutkan oleh skill yang terpicu. Jangan mengandalkan ingatan, ringkasan lama, judul tautan, atau cuplikan pencarian.
 4. Jika skill wajib atau referensi wajib tidak dapat dibaca setelah mencoba cara alternatif, catat keterbatasannya dan jangan menyatakan tahap yang bergantung padanya lulus.
 5. Jangan menganggap dokumen sudah benar hanya karena pernah diaudit atau memiliki label FINAL/LULUS. Audit ulang isi aktual pada sesi ini.
 
