@@ -1,0 +1,1 @@
+/home/mbadrudin170/video_short/docs/.kilo2/commands/code/tambah_log.md
