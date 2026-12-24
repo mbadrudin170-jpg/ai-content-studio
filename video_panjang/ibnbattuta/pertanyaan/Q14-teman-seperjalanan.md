@@ -1,7 +1,7 @@
 ---
 id: Q14
 title: Orang-Orang yang Menemani Perjalanan Ibnu Battuta
-status: pending
+status: verified
 target_section: Perjalanan dan jaringan sosial
 shorts_candidate: true
 answer_file: riset/Q14-teman-seperjalanan.answer.md

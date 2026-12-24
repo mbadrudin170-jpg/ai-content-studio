@@ -107,6 +107,18 @@
 
 **Batasan:** Tidak ada angka pasti jumlah pernikahan dari Rihla itu sendiri; sumber akademis memberikan angka yang berbeda (4, 6, 9, atau 10). Nama istri tidak disebutkan. Tidak ada bukti pernikahan sebelum keberangkatan 1325 atau pasca-pulang Maroko.
 
+### Klaim 15 — Keluarga yang ditinggalkan
+
+**Klaim:** Sebelum keberangkatan 1325, kedua orang tua Ibnu Battuta masih hidup. Ayah bernama Abdallah (dari patronimik nama lengkapnya), nama ibu tidak diketahui. Ia berasal dari keluarga ulama hukum (qadi) dalam klan Lawata di Tangier. Tidak ada bukti saudara kandung. Ayah meninggal di Tangier sekitar 15 tahun sebelum Ia belajar tentangnya di Damascus (kira-kira 1333–1334). Ibu meninggal di Tangier akibat wabah penyarang, beberapa bulan sebelum Ia tiba di Taza musim semi 1349. Ia kunjungi makam ibunya di Tangier. Tidak ada bukti pertemuan dengan saudara atau kerabat setelah pulang ke Maroko.
+
+**Status:** Terverifikasi untuk status orang tua saat berangkat, kematian ayah dan ibu, dan kunjungan makam ibu; Belum terkonfirmasi untuk nama ibu, saudara kandung, dan reuni keluarga setelah pulang.
+
+**Sumber:** Fordham University Medieval Sourcebook, "Ibn Battuta (1304-1368/69): Travels in Asia and Africa, 1325-1354" (kutipan asli Rihla: orang tua masih hidup saat berangkat); Wikipedia, "Ibn Battuta" (nama lengkap, patronimik); ARAMCO World, "The Longest Hajj: Part 3" (kematian ayah di Damascus, kematian ibu di Taza 1349, kunjungan makam, tidak ada keturunan di Maroko).
+
+**Bukti:** Fordham: "As my parents were still alive, it weighed grievously upon me to part from them." Wikipedia: nama lengkap "Shams al-Din Abu 'Abdallah Muhammad ibn 'Abdallah ibn Muhammad ibn Ibrahim ibn Muhammad ibn Yusuf Lawati al-Tanji ibn Battuta". ARAMCO World: "In Damascus Ibn Battuta learned that ... his own father had died no fewer than 15 years earlier in Tangier."; "[In the spring of 1349] ... I reached the city of Taza, where I learned that my mother had died of the plague... I sought to visit my mother's grave [in Tangier and] visited it."; "He had no known descendants in Morocco."
+
+**Batasan:** Nama ibu tidak disebutkan dalam sumber. Tidak ada bukti saudara kandung. Tidak ada bukti reuni keluarga setelah pulang.
+
 ## Klaim yang sengaja TIDAK digunakan
 
 - "Bertemu Mansa Musa": tidak didukung; Mansa Musa wafat sekitar 1332, sedangkan Ibn Battuta tiba Mali 1352. Yang ditemuinya adalah Mansa Sulayman.
@@ -127,6 +139,7 @@
 | 7 | Ibn Battuta, a 14th-century judge and ambassador... | The Conversation, Ismail Albayrak (Australian Catholic University) | 24 Juni 2025 | 24 Des 2026 | https://theconversation.com/ibn-battuta-a-14th-century-judge-and-ambassador-travelled-further-than-marco-polo-the-rihla-records-his-adventures-246148 | Tanggal lahir 24 Februari 1304, haji pertama 1326, warisan (bandara Tangier, crater bulan, museum, Tahun Ibn Battuta 1996–1997), pernikahan dengan wanita lokal di banyak tempat |
 | 8 | Ibn Battuta (1304-1368/69): Travels in Asia and Africa, 1325-1354 | Fordham University Medieval Sourcebook | Diakses 24 Des 2026 | 24 Des 2026 | https://sourcebooks.web.fordham.edu/source/1354-ibnbattuta.asp | Kutipan asli Rihla: pernikahan di Sfax (1325–1326), pernikahan dengan putri mahasiswa dari Fez |
 | 9 | The Travels of Ibn Battuta: Side Trips | ORIAS, Universitas California, Berkeley | Diakses 24 Des 2026 | 24 Des 2026 | https://orias.berkeley.edu/resources-teachers/travels-ibn-battuta/travels-ibn-battuta-side-trips | Pernikahan di Damascus (putra tidak jumpai), India (putri), Maladewa (beberapa istri, putra ditinggalkan bersama ibu), anak dengan budawi (Yunani dan India) |
+| 10 | The Longest Hajj: The Journeys of Ibn Battuta, Part 3 | ARAMCO World, Douglas Bullis | Juli/Agustus 2000 | 24 Des 2026 | https://archive.aramcoworld.com/issue/200004/the.longest.hajj.the.journeys.of.ibn.battuta.part.3-from.traveler.to.memoirist.china.mali.and.home.htm | Kematian ayah (Damascus, ~15 tahun sebelum 1348), kematian ibu (Taza, musim semi 1349, penyarang), kunjungan makam ibu di Tangier, tidak ada keturunan yang diketahui di Maroko, karavan Sahara 63 hari |
 
 ## Catatan metode
 
@@ -135,9 +148,9 @@
 - Tidak ada kutipan dramatis yang diciptakan sendiri; kutipan dalam riset diambil langsung dari halaman sumber yang dibuka.
 - File `daftar-situs-terpercaya.md` di folder ini mencatat identitas situs yang digunakan sesuai standar verifikasi proyek.
 
-## Status pencarian pertanyaan (Q02–Q12)
+## Status pencarian pertanyaan (Q02–Q15)
 
-Tanggal pemeriksaan: 24 Desember 2026 (WIB). Q01 sudah berstatus `verified` dan tidak di-riset ulang. Q02–Q11 diubah dari `planned` ke `verified` setelah jawaban pasangannya dibuat di `riset/`. Q12 diubah dari `pending` ke `verified` setelah jawaban pasangannya dibuat di `riset/`. Seluruh sumber utama tetap yang sudah tercatat; tidak ada situs baru ditambahkan ke `daftar-situs-terpercaya.md` (Fordham University Medieval Sourcebook direferensikan sebagai kutipan asli Rihla tetapi identitas situsnya tidak dapat diverifikasi dari halaman resmi About).
+Tanggal pemeriksaan: 24 Desember 2026 (WIB). Q01 sudah berstatus `verified` dan tidak di-riset ulang. Q02–Q11 diubah dari `planned` ke `verified` setelah jawaban pasangannya dibuat di `riset/`. Q12–Q15 diubah dari `pending` ke `verified` setelah jawaban pasangannya dibuat di `riset/`. Seluruh sumber utama tetap yang sudah tercatat; tidak ada situs baru ditambahkan ke `daftar-situs-terpercaya.md` (Fordham University Medieval Sourcebook dan ARAMCO World direferensikan sebagai kutipan asli Rihla tetapi identitas situsnya tidak dapat diverifikasi dari halaman resmi About).
 
 | ID | Pertanyaan | File jawaban | Status | Catatan utama |
 |---|---|---|---|---|
@@ -152,6 +165,9 @@ Tanggal pemeriksaan: 24 Desember 2026 (WIB). Q01 sudah berstatus `verified` dan 
 | Q10 | Penjelajah atau pejabat | `riset/Q10-penjelajah-atau-pejabat.answer.md` | verified | Kombinasi qadi/dutaben/penjelajah; jabatan sebelum 1325 dan sesudah Rihla tidak terkonfirmasi; frasa "little formal education" ambigu |
 | Q11 | Warisan sejarah | `riset/Q11-warisan-sejarah.answer.md` | verified | Nilai sumber sosial-politik, keterbatasan, dampak abad ke-19, warisan modern; 60 sultan/2.000 tokoh hanya dari The Conversation; makam diperdebatkan |
 | Q12 | Kehidupan pernikahan dan keluarga | `riset/Q12-kehidupan-pernikahan.answer.md` | verified | Pernikahan di Sfax (1325–1326), putri mahasiswa Fez, Damascus (putra tidak jumpai), India (putri), Maladewa (beberapa istri, putra ditinggalkan bersama ibu), anak dengan budawi (Yunani dan India); jumlah pernikahan pasti belum terkonfirmasi (4/6/9/10), nama istri tidak tercatat, tidak ada bukti pernikahan pasca-pulang Maroko |
+| Q13 | Keluarga yang ditinggalkan | `riset/Q13-keluarga-yang-ditinggalkan.answer.md` | verified | Orang tua masih hidup saat berangkat 1325; ayah Abdallah (melalui patronimik), nama ibu tidak diketahui; tidak ada bukti saudara kandung; ayah meninggal di Tangier ~1333–1334 (diketahui di Damascus); ibu meninggal Taza musim semi 1349 akibat penyarang; kunjungan makam ibu di Tangier; tidak ada bukti reuni keluarga setelah pulang |
+| Q14 | Teman seperjalanan | `riset/Q14-teman-seperjalanan.answer.md` | verified | Berangkat sendirian dari Tangier 1325; bergabung dengan kafilah haji dari Tunis, caravan haji dari Damascus, rombongan kedutaan China (15 utas China), rombongan Ozbek Khan ke Konstantinopel, karavan Sahara ke Mali; tidak ada nama teman tetap yang disebut |
+| Q15 | Kendaraan dan cara perjalanan | `riset/Q15-sarana-perjalanan.answer.md` | verified | Berjalan kaki, unca (Sahara), kuda (Maladewa, akhir perjalanan), duyun (Maladewa), kapal (Calicut, pulang ke Maroko, Spanyol ke India); tidak memiliki kendaraan sendiri; biaya transportasi tidak tercatat |
 
 ### Perbedaan sumber yang perlu dicatat
 - Delhi: The Conversation 1333 dan tujuh tahun; ORIAS akhir 1334–1341. Naskah memakai rentang ORIAS.

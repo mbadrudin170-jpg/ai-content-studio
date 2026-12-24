@@ -1,7 +1,7 @@
 ---
 id: Q13
 title: Keluarga yang Ditinggalkan Ibnu Battuta
-status: pending
+status: verified
 target_section: Kehidupan pribadi dan keluarga
 shorts_candidate: true
 answer_file: riset/Q13-keluarga-yang-ditinggalkan.answer.md

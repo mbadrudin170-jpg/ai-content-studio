@@ -1,7 +1,7 @@
 ---
 id: Q15
 title: Kendaraan dan Cara Perjalanan Ibnu Battuta
-status: pending
+status: verified
 target_section: Perjalanan dan logistik
 shorts_candidate: false
 answer_file: riset/Q15-sarana-perjalanan.answer.md
