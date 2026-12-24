@@ -14,4 +14,6 @@ Cara sederhana: coba tempelkan magnet di dasar panci. Jika menempel, besar kemun
 
 Perhatian: kompor tidak memanaskan kaca secara langsung. Tapi kaca bisa panas karena menyentuh panci panas. Jadi, jangan menyentuh permukaan kompor setelah panci dilepas.
 
+Secara historis, kompor induksi bukan ide baru. Patent pertama datang dari Arthur Francis Berry di Inggris, tahun 1906. Baru populer dan komersial pada tahun 1970-an, lewat Westinghouse.
+
 Singkatnya, kompor induksi memanaskan panci tanpa api, melalui medan magnet yang mengubah energi listrik menjadi panas di dalam logam panci.

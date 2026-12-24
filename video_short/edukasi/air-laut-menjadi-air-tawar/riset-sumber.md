@@ -17,6 +17,7 @@ Tanggal pemeriksaan: 24 Desember 2026
 | 7 | Kapasitas desalinasi global masih banyak berbasis termal (MSF/MED), terutama di Teluk. | Terverifikasi | ScienceDirect | Kapasitas desalinasi dunia masih sebagian besar berbasis proses termal seperti MED dan MSF, terutama di kawasan Teluk. |
 | 8 | Produk sampingan desalinasi adalah air pekat (brine) yang berdampak lingkungan. | Terverifikasi | ScienceDirect | Air pekat (brine) hasil desalinasi memiliki konsentrasi garam tinggi dan menjadi isu lingkungan yang diteliti. |
 | 9 | Tren terbaru: integrasi energi terbarukan (surya/angin) dan AI untuk optimasi. | Terverifikasi | MDPI | Review menuju desalinasi rendah karbon mengintegrasikan teknologi termal dan membran dengan energi terbarukan dan optimasi AI serta penilaian siklus hidup. |
+| 10 | Server/pusat data umumnya tetap memakai air tawar untuk pendinginan, bukan air laut, karena garam/mineral menyebabkan kerak dan korosi pada sistem evaporatif standar; air laut baru bisa dipakai jika dipisahkan dalam loop khusus dengan material tahan karat. | Terverifikasi | Datacenter Knowledge, Megawattlas, Environment America, mrkt30 | Evaporative cooling menguapkan air dan menyisakan garam/mineral (kerak/korosi); air laut memerlukan loop terpisah (contoh Google Hamina); sekitar 80% air yang ditarik data center menguap selama pendinginan. |
 
 ## Detail Sumber
 
@@ -107,6 +108,61 @@ Tanggal pemeriksaan: 24 Desember 2026
 - **Digunakan untuk:** Klaim 9
 - **Bagian bukti:** In each effect, seawater is evaporated using heat supplied from a vessel, and the generated vapor is then transferred to the next stage. Review membahas integrasi teknologi termal dan membran dengan energi terbarukan dan optimasi AI.
 - **Konteks/Keterbatasan:** Artikel review; tidak menyebutkan instalasi komersial spesifik yang sudah beroperasi penuh dengan AI.
+
+### Sumber 9 — MDPI (Desalinasi Rendah Karbon)
+
+- **Judul:** Toward Low-Carbon Seawater Desalination: Integrating Thermal and Membrane Technologies, Renewable Energy, and AI Optimization with Life-Cycle Assessment
+- **Penerbit/Penulis:** MDPI (Journal of Marine Science and Engineering)
+- **Tanggal publikasi:** 2025
+- **Tanggal diakses:** 24 Desember 2026
+- **Tautan:** https://www.mdpi.com/2297-8739/13/10/292/htm
+- **Digunakan untuk:** Klaim 9
+- **Bagian bukti:** In each effect, seawater is evaporated using heat supplied from a vessel, and the generated vapor is then transferred to the next stage. Review membahas integrasi teknologi termal dan membran dengan energi terbarukan dan optimasi AI.
+- **Konteks/Keterbatasan:** Artikel review; tidak menyebutkan instalasi komersial spesifik yang sudah beroperasi penuh dengan AI.
+
+### Sumber 10 — Datacenter Knowledge (Pendinginan Air Laut)
+
+- **Judul:** Turning Off the Tap: The Case for Seawater Cooling in Data Centers
+- **Penerbit/Penulis:** Datacenter Knowledge
+- **Tanggal publikasi:** Tidak disebutkan (halaman web)
+- **Tanggal diakses:** 24 Desember 2026
+- **Tautan:** https://datacenterknowledge.com/cooling/turning-off-the-tap-the-case-for-seawater-cooling-in-data-centers
+- **Digunakan untuk:** Klaim 10
+- **Bagian bukti:** With salt water, salt and other minerals are left behind during the evaporation process; in a data center cooling system, this residue would quickly build up.
+- **Konteks/Keterbatasan:** Perspektif industri; tidak menyebutkan biaya spesifik instalasi loop terpisah.
+
+### Sumber 11 — Megawattlas (Konsumsi Air Data Center)
+
+- **Judul:** How Much Water Does a Data Center Use, and Why?
+- **Penerbit/Penulis:** Megawattlas
+- **Tanggal publikasi:** Tidak disebutkan (halaman web)
+- **Tanggal diakses:** 24 Desember 2026
+- **Tautan:** https://megawattlas.com/guides/how-much-water-does-a-data-center-use
+- **Digunakan untuk:** Klaim 10
+- **Bagian bukti:** Seawater cannot replace fresh make-up water in an ordinary cooling tower; what works is keeping seawater in a separate loop. Google’s data center in Hamina, Finland, built on the site of a paper mill.
+- **Konteks/Keterbatasan:** Contoh spesifik satu fasilitas; tidak semua data center memiliki akses air laut.
+
+### Sumber 12 — Environment America (Penguapan Air)
+
+- **Judul:** The truth about data center water use
+- **Penerbit/Penulis:** Environment America
+- **Tanggal publikasi:** Tidak disebutkan (halaman web)
+- **Tanggal diakses:** 24 Desember 2026
+- **Tautan:** https://environmentamerica.org/articles/the-truth-about-data-center-water-use/
+- **Digunakan untuk:** Klaim 10
+- **Bagian bukti:** Around 80% of the water drawn by data centers evaporates during the cooling process.
+- **Konteks/Keterbatasan:** Angka umum; dapat bervariasi antar fasilitas dan teknologi pendinginan.
+
+### Sumber 13 — mrkt30 (Korosi Air Laut)
+
+- **Judul:** Data Centres Are Draining Fresh Water. Why Not Just Use Seawater?
+- **Penerbit/Penulis:** mrkt30
+- **Tanggal publikasi:** Tidak disebutkan (halaman web)
+- **Tanggal diakses:** 24 Desember 2026
+- **Tautan:** https://mrkt30.com/underwater-data-centres-seawater-cooling/
+- **Digunakan untuk:** Klaim 10
+- **Bagian bukti:** Salt eats ordinary steel and copper and grows slime in the pipes, so a seawater plant cannot use the same kit as a shed.
+- **Konteks/Keterbatasan:** Artikel populer; tidak menyebutkan standar material spesifik.
 
 ## Catatan Tambahan
 

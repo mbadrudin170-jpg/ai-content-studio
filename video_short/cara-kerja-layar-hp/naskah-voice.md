@@ -36,6 +36,12 @@ Layar sentuh ini tidak baru. Ditemukan pada tahun 1965.
 
 Eric Arthur Johnson, insinyur di Inggris, yang pertama kali mengembangkan layar sentuh untuk kontrol lalu lintas udara.
 
+Dia mendapat paten dari Amerika Serikat pada tahun 1969, setelah membuat modelnya pada tahun 1967.
+
+Pada tahun 1972, Bent Stumpe di CERN juga mengembangkan layar sentuh.
+
+Layar pertama dipasang pada tahun 1973 dan beroperasi hingga tahun 2008.
+
 Sebelum disentuh, setiap titik di layar punya muatan listrik yang sama.
 
 Ketika jari menyentuh... sebagian muatan listrik alami tubuh kita berpindah ke jari.
@@ -59,6 +65,26 @@ Sarung tangan kain biasa? Nggak bakal berhasil.
 Karena kain tidak menghantarkan listrik.
 
 Jadi layar tidak merasakan perubahan apa pun.
+
+Tapi ada hal yang perlu diwaspadai.
+
+Layar HP memancarkan sinar biru, atau blue light.
+
+Cahaya ini punya energi tinggi.
+
+Kalau terlalu lama menatap layar, mata akan cepat lelah.
+
+Mata kering, penglihatan kabur, bahkan sakit.
+
+Sinar biru juga menekan hormon melatonin.
+
+Hormon yang mengatur tidur kita.
+
+Jadi, main HP malam hari bisa bikin susah tidur.
+
+Kalau terus-menerus, bisa merusak jaringan dalam mata.
+
+Dan meningkatkan risiko gangguan penglihatan di usia lanjut.
 
 Sederhana, kan?
 

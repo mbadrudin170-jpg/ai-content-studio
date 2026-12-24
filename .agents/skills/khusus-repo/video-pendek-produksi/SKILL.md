@@ -39,7 +39,6 @@ Durasi Shorts harus mengikuti kebutuhan materi, bukan target durasi yang kaku.
 7. Jangan menghilangkan fakta penting hanya untuk memenuhi batas durasi.
 
 Ketentuan tambahan:
-
 - Durasi di bawah 3 menit bukan target wajib.
 - Jangan memperpanjang naskah hanya untuk mencapai durasi tertentu.
 - Jangan memendekkan naskah dengan menghilangkan konteks atau informasi penting.
@@ -51,7 +50,6 @@ Ketentuan tambahan:
 ### Standar pengambilan keputusan
 
 Sebelum naskah final, tentukan format konten:
-
 1. Pahami keseluruhan materi.
 2. Tentukan pesan utama.
 3. Evaluasi apakah materi cocok untuk satu Shorts, serial Shorts, atau video panjang.
@@ -111,5 +109,5 @@ Jangan buat folder Shorts atau simpan media di repository.
 - Hook menarik tanpa membesar-besarkan fakta.
 - Durasi mengikuti kebutuhan materi dan tidak dipaksa mengisi waktu.
 - Visual dan voice tersinkron, satu aksi utama per klip.
-- Klaim faktual dapat ditelusori ke sumber.
+- Klaim faktual dapat ditelusuri ke sumber.
 - Tidak ada media hasil generate yang masuk repository.

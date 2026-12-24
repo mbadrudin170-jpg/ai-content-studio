@@ -10,6 +10,8 @@ Sensor di dalam scanner menangkap pantulan cahaya itu, lalu mengubahnya menjadi 
 
 Dekoder menganalisis pola sinyal tersebut dan mengubahnya menjadi angka — kode produk.
 
+Angka terakhir barcode bukan sembarang angka. Itu check digit, hasil perhitungan matematis dari 12 angka sebelumnya. Jika ada kesalahan saat pemindaian, check digit tidak cocok dan sistem menolak.
+
 Sistem kasir mencocokkan kode itu dengan database barang. Nama produk dan harga langsung tampil.
 
 Semua terjadi dalam hitungan detik.

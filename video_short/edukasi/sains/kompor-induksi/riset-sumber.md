@@ -25,6 +25,14 @@ Format target: video pendek/edukasi; durasi belum ditentukan
 | 13 | Jangan mengaduk dengan sendok logam di dua panci sekaligus atau menyentuh bagian logam panci; sendok kayu/plastik tidak menghasilkan arus bocor. | Terverifikasi dengan konteks | FOPH | Arus bocor tergantung situasi; dalam 3 dari 4 kompor uji, dua sendok logam melebihi batas hingga 50%. |
 | 14 | Jangan pakai panci dasar melengkung, terlalu kecil, atau yang tidak menutup zona penuh; panci harus pas dan rata. | Terverifikasi | FOPH, Bosch | Panci yang tidak menutup zona sepenuhnya bisa memperbesar bidang sisa; deteksi gagal atau panas tidak merata. |
 | 15 | Tegangan masukan listrik rumah di Indonesia standarnya 220 V, 50 Hz; kompor induksi umum ber rating 220–240 V AC, 50/60 Hz; portable di Amerika bisa 120 V. | Terverifikasi dengan konteks | PLN/SPLN, Modena, Hafele Indonesia, Arashi, Home Depot, MECS, NYSERDA | Standar PLN/SPLN No.1:1978 menyebut 220 V 50 Hz; manual kompor induksi Indonesia (Modena, Hafele, Arashi) menyebut 220–240 V, 50/60 Hz; portable AS 120 V. |
+| 16 | Patent kompor induksi pertama diajukan oleh Arthur Francis Berry di Inggris pada tahun 1906, diterbitkan/dikoncessikan 1907. | Terverifikasi | Wikipedia, Google Patents | GB190612333A, "Improvements in or relating to Apparatus for the Electrical Production of Heat for Cooking and other purposes", inventor Arthur Francis Berry, tanggal pengajuan 1906-05-26, tanggal publikasi 1907-05-25. |
+| 17 | Patent Jerman untuk kompor induksi diajukan oleh Simon Hohlfeld pada tahun 1909. | Terverifikasi | Wikipedia | Sebutan dalam sejarah pemasakan induksi; patent Jerman tahun 1909. |
+| 18 | Frigidaire (divisi General Motors) memperlihatkan kompor induksi pada showcase touring tahun pertengahan 1950-an, namun unit tidak masuk produksi massal. | Terverifikasi dengan konteks | Wikipedia | Demonstrasi pada "Kitchen of the Future", Popular Mechanics April 1956; tidak diproduksi. |
+| 19 | Komersialisasi kompor induksi pertama kali oleh Westinghouse pada awal 1970-an (model Cool Top 2 / CT2, produksi 1973–1975). | Terverifikasi | Wikipedia | Tim R&D Westinghouse dipimpin Bill Moreland dan Terry Malarkey; pertama kali dipamerkan pada pameran NAHB 1971 di Houston; produksi 1973–1975. |
+
+## Catatan tambahan sejarah
+
+Ada klaim bahwa kompor induksi diperkenalkan di Pameran Dunia Chicago 1933, tetapi klaim ini tidak didukung oleh sumber primer yang telah diperiksa (Wikipedia merujuk pada paten dan jurnal IEEE, bukan pada pameran 1933). Nikola Tesla juga disebutkan beberapa sumber populer terkait induksi, tetapi tidak ada bukti paten atau dokumen konkret yang mengaitkannya langsung dengan kompor induksi; oleh karena itu tidak dimasukkan sebagai fakta dalam naskah.
 
 ## Detail Sumber
 
@@ -189,6 +197,36 @@ Format target: video pendek/edukasi; durasi belum ditentukan
   - Portable induction cooktop bisa pakai stopkontak standar 120 volt; kompor built-in/range umumnya butuh rangkaian terpadu 220–240 volt.  
 - **Konteks/Keterbatasan:** Sumber Amerika Serikat; menunjukkan perbedaan tegangan rumah antara Amerika (120 V) dan Indonesia/Eropa (220–240 V).
 
+### Sumber 13 — Wikipedia, “Induction cooking”
+
+- **Judul:** Induction cooking  
+- **Penerbit/Penulis:** Wikipedia (kontribusi komunitas)  
+- **Tanggal publikasi:** revisi terbaru 16 Desember 2026 (lihat halaman)  
+- **Tanggal diakses:** 24 Desember 2026  
+- **Tautan:** https://en.wikipedia.org/wiki/Induction_cooking  
+- **Digunakan untuk:** Klaim 16, 17, 18, 19  
+- **Bagian bukti:**  
+  - Bagian History: paten pertama issued in early 1900s, Arthur Berry UK patent 1906, Simon Hohlfeld German patent 1909; Frigidaire/General Motors demonstrasi mid-1950s, tidak produksi; Westinghouse R&D awal 1970-an, Cool Top 2, produksi 1973–1975.  
+  - Referensi 3: GB patent 190612333A, Berry, Arthur Francis, publikasi 1907-05-25.  
+  - Referensi 6: Moreland, W. C. (1973), IEEE Transactions on Industry Applications.  
+- **Konteks/Keterbatasan:** Ensiklopedia online yang mengutip paten dan jurnal teknis (IEEE). Baik untukTimeline historis, tapi beberapa bagian (tampilkan pameran 1933) tidak memiliki citation primer yang memadai. Digunakan sebagai pemandu lokasi sumber primer (paten dan jurnal IEEE).
+
+### Sumber 14 — Google Patents, GB190612333A
+
+- **Judul:** GB190612333A — Improvements in or relating to Apparatus for the Electrical Production of Heat for Cooking and other purposes.  
+- **Penerbit/Penulis:** Google Patents (data dari UK Intellectual Property Office)  
+- **Tanggal publikasi:** 1907-05-25  
+- **Tanggal diakses:** 24 Desember 2026  
+- **Tautan:** https://patents.google.com/patent/GB190612333A/en  
+- **Digunakan untuk:** Klaim 16  
+- **Bagian bukti:**  
+  - Inventor: Arthur Francis Berry  
+  - Tanggal pengajuan/prioritas: 1906-05-26  
+  - Tanggal publikasi: 1907-05-25  
+  - Status: Expired  
+  - Abstract memaparkan apparatus pemanasan listrik untuk cooking menggunakan arus terinduksi.  
+- **Konteks/Keterbatasan:** Dokumen paten resmi; bukti paling kuat untuk klaim Arthur Francis Berry sebagai pematen pertama kompor induksi.
+
 ## Catatan Tambahan
 
 - Istilah asing: **eddy current** = arus sirkuit pembelingan; **skin effect** = efek kulit, arus berkonsentrasi di lapisan luar konduktor pada frekuensi tinggi; **histeresis** = rugi-rugi energi saat pemagnetan dan pembatalan mediat berulang; **inverter** = pemutar arus yang mengubah frekuensi listrik; **ferromagnetik** = bahan sangat terpengaruh medan magnet, seperti besi.
@@ -201,5 +239,5 @@ Format target: video pendek/edukasi; durasi belum ditentukan
 ## Berkas Terkait
 
 - `video_short/edukasi/sains/kompor-induksi/riset-sumber.md` — file ini  
-- `video_short/edukasi/sains/kompor-induksi/naskah-voice.md` — sudah dibuat (mencakup tegangan listrik)  
+- `video_short/edukasi/sains/kompor-induksi/naskah-voice.md` — sudah dibuat (mencakup tegangan listrik dan sejarah penemuan)  
 - `video_short/edukasi/sains/kompor-induksi/arahan-video.md` — belum dibuat

@@ -25,12 +25,15 @@ Jangan mengasumsikan durasi, rasio, platform, atau gaya visual. Tentukan sesuai 
 ## Alur produksi
 
 ### 1. Tetapkan brief
+
 Tentukan tujuan, audiens, topik, sudut pandang, cakupan, format, dan batasan. Jika ada detail yang tidak menentukan, tetapkan asumsi wajar; ajukan hanya satu pertanyaan jika informasi penting belum tersedia.
 
 ### 2. Riset dan verifikasi
+
 Gunakan skill `verifikasi-fakta-dan-sumber`. Pecah topik menjadi klaim yang dapat diperiksa. Utamakan sumber primer, periksa tanggal dan konteks, verifikasi angka, serta catat ketidakpastian. Jangan menulis kesimpulan sebelum bukti memadai.
 
 ### 3. Susun kerangka pembahasan
+
 Buat struktur yang membantu penonton memahami topik dari awal sampai akhir:
 - pembuka yang menjelaskan persoalan atau pertanyaan utama;
 - konteks dan konsep yang perlu diketahui;
@@ -42,25 +45,31 @@ Buat struktur yang membantu penonton memahami topik dari awal sampai akhir:
 Setiap bagian harus memiliki tujuan dan kontribusi yang jelas. Hindari pengulangan dan subtopik yang tidak mendukung fokus utama.
 
 ### 4. Tahap 1 — Finalisasi naskah
+
 Gunakan masukan pengguna sebagai bahan untuk memahami gagasan, bukan teks yang harus disalin. Kembangkan dan susun gagasan menjadi narasi utuh; pertahankan maksudnya, perbaiki urutan dan penjelasan, serta tambahkan konteks atau contoh hanya jika relevan dan terverifikasi. Hormati permintaan eksplisit untuk mempertahankan kata-kata tertentu.
+
 Gunakan skill `naskah-voice`. Riset dan verifikasi klaim, susun kerangka, tulis, revisi, lalu periksa alur, konteks, pengulangan, transisi, istilah, angka, pengucapan TTS, dan kenyamanan saat didengar. Finalkan `naskah-voice.md` sebelum membuat arahan visual. Jangan bolak-balik memperbarui dua file selama naskah masih dalam proses revisi.
 
 File `naskah-voice.md` hanya berisi ucapan final. Simpan judul, kerangka, timestamp, arahan suara, dan catatan produksi di luar file tersebut. Jika ada dialog multi-karakter atau kebutuhan TTS, siapkan file siap-generate di `arahan-voice/` sesuai provider menggunakan skill `audio-voice-over`. File itu hanya berisi narasi final yang sama dengan naskah ditambah tag resmi inline bila perlu; tidak ada heading, metadata, instruksi pemilihan suara, JSON, contoh, atau arahan visual/musik/editing. Jangan masukkan label pembicara, instruksi pemilihan suara, atau tag audio ke `naskah-voice.md`.
 
 ### 5. Tahap 2 — Pembuatan arahan video
+
 Gunakan skill `video-panjang-arahan-video` setelah naskah final tersedia. Tetapkan panduan karakter, lokasi, gaya, palet, properti, dan aturan kontinuitas. Pecah naskah menjadi bagian, adegan, dan klip yang dapat diproduksi. Variasikan shot, ilustrasi, diagram, demonstrasi, dan visual pendukung agar video panjang tidak monoton. Kutipan voice harus disalin persis dari naskah final.
 
 ### 6. Tahap 3 — Analisis keselarasan
+
 Audit kedua file setelah arahan video selesai. Periksa kecocokan kutipan persis, cakupan semua narasi, kesesuaian makna/urutan adegan, timing, fakta visual, dan kontinuitas. Catat hasil `LULUS` atau `GAGAL` beserta temuan. Perbaiki bagian yang gagal dan ulangi audit. Generate dilarang sebelum status `LULUS`.
 
 ### 7. Tahap 4 — Generate dan editing
-Hanya setelah analisis lulus, generate voice dan visual, sinkronkan, lalu edit menjadi video panjang master. Gunakan skill audio yang relevan. Jangan menganggap generator visual otomatis menghasilkan audio yang tepat.
-Gunakan skill audio yang relevan. Pisahkan voice-over, musik, dan efek suara. Tentukan timing, jeda, tempo, dan titik sinkronisasi. Jangan menganggap generator visual otomatis menghasilkan audio yang tepat.
+
+Hanya setelah analisis lulus, generate voice dan visual, sinkronkan, lalu edit menjadi video panjang master. Gunakan skill audio yang relevan. Pisahkan voice-over, musik, dan efek suara. Tentukan timing, jeda, tempo, dan titik sinkronisasi. Jangan menganggap generator visual otomatis menghasilkan audio yang tepat.
 
 ### 8. Produksi dan editing
+
 Generate voice dan aset visual sesuai kemampuan alat. Gabungkan berdasarkan urutan naskah dan storyboard. Periksa sinkronisasi, kontinuitas, kualitas suara, ritme, dan kelengkapan isi. Jangan mengklaim media telah dirender jika tidak ada alat yang benar-benar menghasilkan berkas.
 
 ### 9. Clipping Shorts setelah master selesai
+
 Pilih bagian yang memiliki konteks cukup dan dapat dipahami sendiri. Catat titik masuk/keluar secara lokal, potong dari master, lalu sesuaikan rasio, subtitle, framing, dan pembuka bila diperlukan. Jangan mengulang generate seluruh voice atau animasi. Generate ulang hanya segmen yang memang perlu.
 
 ## File proyek

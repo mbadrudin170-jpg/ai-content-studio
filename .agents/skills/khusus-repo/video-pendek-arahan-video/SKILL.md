@@ -80,9 +80,9 @@ Satu klip sebaiknya memiliki satu aksi utama yang mudah dibaca. Rangkaian klip h
 
 ## SFX yang terikat langsung pada ucapan narator
 
-Jika sound effect harus muncul tepat ketika narator mengucapkan kata atau frasa tertentu, arahan pemicunya wajib dicantumkan di `arahan-video.md` pada adegan terkait. Salin kutipan voice persis, lalu tandai kata/frasa pemicu, posisi suara (misalnya tepat setelah kata “terjatuh”), karakter suara, durasi/jeda, dan hubungan dengan aksi. Ketepatan terhadap ucapan adalah bagian dari sinkronisasi storyboard, bukan keputusan bebas saat editing.
+Jika sound effect harus muncul tepat ketika narator mengucapkan kata atau frasa tertentu, arahan pemicunya wajib dicantumkan di `arahan-video.md` pada adegan terkait. Salin kutipan voice persis, lalu tandai kata/frasa pemicu, posisi suara (misalnya tepat setelah kata "terjatuh"), karakter suara, durasi/jeda, dan hubungan dengan aksi. Ketepatan terhadap ucapan adalah bagian dari sinkronisasi storyboard, bukan keputusan bebas saat editing.
 
-`arahan-animasi.md` boleh menjelaskan realisasi teknis SFX tersebut—misalnya sumber/jenis aset suara, durasi final, fade, level, dan mixing—dengan merujuk pemicu di `arahan-video.md`; jangan menetapkan ulang atau menggeser titik pemicunya. Tulisan efek suara di layar (misalnya “GUPLAKK!”), gerakan tambahan, getaran kamera, atau efek visual pendukung bersifat opsional. Sound effect wajib tidak otomatis mewajibkan teks atau animasi tambahan.
+`arahan-animasi.md` boleh menjelaskan realisasi teknis SFX tersebut—misalnya sumber/jenis aset suara, durasi final, fade, level, dan mixing—dengan merujuk pemicu di `arahan-video.md`; jangan menetapkan ulang atau menggeser titik pemicunya. Tulisan efek suara di layar (misalnya "GUPLAKK!"), gerakan tambahan, getaran kamera, atau efek visual pendukung bersifat opsional. Sound effect wajib tidak otomatis mewajibkan teks atau animasi tambahan.
 
 ## Arahan animasi dan audio per adegan
 
@@ -106,6 +106,7 @@ Grafik dan diagram harus menggunakan angka serta label yang telah diverifikasi. 
 
 Gunakan struktur yang memudahkan produksi dan pencarian:
 
+```
 # Arahan Video — [Judul]
 
 ## Panduan kontinuitas
@@ -128,6 +129,7 @@ Tujuan bagian dan rentang waktu.
 - Prompt gambar/keyframe:
 - Prompt video:
 - Batasan:
+```
 
 Ulangi sesuai kebutuhan. Gunakan nomor bagian/adegan/shot yang konsisten.
 

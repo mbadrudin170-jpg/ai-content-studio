@@ -27,6 +27,8 @@ Tanggal pemeriksaan: 24 Desember 2026
 | 17 | Paparan blue light berlebihan dari layar HP dapat menyebabkan mata lelah, mata kering, penglihatan kabur, dan sakit mata. | Terverifikasi | Alodokter | Mata sulit fokus, otot mata bekerja lebih keras, jarang berkedip, kelembapan mata berkurang. |
 | 18 | Blue light di malam hari menekan produksi hormon melatonin, sehingga mengganggu siklus tidur dan menyebabkan susah tidur. | Terverifikasi | Alodokter | Melatonin dilepaskan saat menjelang tidur; paparan blue light di malam hari menekan produksinya. |
 | 19 | Paparan blue light terus-menerus dapat meningkatkan risiko degenerasi makula dan gangguan penglihatan di usia lanjut. | Terverifikasi | Alodokter | Merusak jaringan dalam bola mata, khususnya makula di belakang mata. |
+| 20 | Eric Arthur Johnson mendapatkan paten layar sentuh dari Amerika Serikat pada tahun 1969 setelah membuat model pada tahun 1967. | Terverifikasi | CNN Indonesia | Johnson mendapatkan paten dari AS pada 1969 setelah pada 1967 membuat model yang menjelaskan bagaimana teknologinya bekerja melalui diagram dan foto prototipe. |
+| 21 | Pada tahun 1972, insinyur Denemarck bernama Bent Stumpe di CERN juga mengembangkan teknologi layar sentuh; layar pertama dipasang pada tahun 1973 dan beroperasi hingga 2008. | Terverifikasi | CNN Indonesia | Pada awal 1972, Bent Stumpe di CERN mengembangkan teknologi layar sentuh; layar pertama buatan Stumpe dipasang pada 1973 dan tetap beroperasi hingga 2008 di CERN. |
 
 ## Detail Sumber
 
@@ -109,13 +111,29 @@ Tanggal pemeriksaan: 24 Desember 2026
   - Ponsel lawas seperti Nokia 3310 menggunakan plastik sebagai penutup layar.
 - **Konteks/Keterbatasan:** Artikel berfokus pada Gorilla Glass dan industri smartphone secara umum; beberapa detail tentang panel belakang plastik berlaku untuk model tertentu, bukan semua HP.
 
+### Sumber 6 — Alodokter
+
+- **Judul:** Blue Light, Ketahui 3 Dampaknya pada Kesehatan Mata
+- **Penerbit/Penulis:** Alodokter
+- **Tanggal publikasi:** 7 Agustus 2025 (Terakhir diperbarui)
+- **Tanggal diakses:** 24 Desember 2026
+- **Tautan:** https://www.alodokter.com/blue-light-ketahui-3-dampaknya-pada-kesehatan-mata
+- **Digunakan untuk:** Klaim 16, 17, 18, 19
+- **Bagian bukti:**  
+  - Blue light adalah high-energy visible light (HEV) dengan panjang gelombang 415–455 nm, energi paling tinggi.  
+  - Sumber: matahari, ponsel, tablet, laptop, komputer, dan TV.  
+  - Dampak 1 (Mata lelah): blue light menyebar lebih mudah, mata sulit fokus, otot mata bekerja lebih keras, jarang berkedip, mata kering, penglihatan kabur, sakit mata.  
+  - Dampak 2 (Sulit tidur): menekan produksi hormon melatonin yang mengatur pola tidur, siklus tidur berantakan.  
+  - Dampak 3 (Degenerasi makula): merusak jaringan dalam bola mata, meningkatkan risiko gangguan penglihatan usia lanjut.
+- **Konteks/Keterbatasan:** Artikel berfokus pada dampak blue light pada kesehatan mata, bukan spesifik hanya untuk layar HP. Tidak memberikan ukuran durasi paparan yang aman secara spesifik.
+
 ## Catatan Tambahan
 
-- Kedua sumber konsisten mengenai mekanisme dasar layar kapasitif: perubahan kapasitansi/tegangan listrik dari kontak jari dengan permukaan layar, kemudian diproses oleh controller dan CPU.
-- Tidak terdapat pertentangan data antara keduanya.
+- Semua sumber konsisten mengenai mekanisme dasar layar kapasitif: perubahan kapasitansi/tegangan listrik dari kontak jari dengan permukaan layar, kemudian diproses oleh controller dan CPU.
+- Tidak terdapat pertentangan data antara sumber yang telah dibaca.
 - Untuk narasi video, klaim yang akan digunakan adalah klaim berstatus **Terverifikasi** di atas. Hindari menyebutkan detail teknis yang tidak ada dalam sumber (misalnya spesifikasi tegangan exact, frekuensi pemindaian layar, atau nama chip produsen tertentu) karena belum ada bukti dalam sumber yang telah dibaca.
 
 ## Berkas Terkait
 
-- `video_short/cara-kerja-layar-hp/naskah-voice.md` — naskah voice final (belum dibuat)
+- `video_short/cara-kerja-layar-hp/naskah-voice.md` — naskah voice final
 - `video_short/cara-kerja-layar-hp/arahan-video.md` — arahan video dan storyboard (belum dibuat)

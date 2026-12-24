@@ -12,6 +12,8 @@ Tapi tidak semua air laut berubah jadi air tawar. Dari 100 persen air laut, hany
 
 Sisanya? Air pekat... yang harus dibuang dengan hati-hati, karena berdampak ke lingkungan.
 
+Tapi kenapa server (pusat data) masih pakai air tawar? Karena pendinginan evaporatif menguapkan air... dan garam dari air laut tertinggal, menyebabkan kerak dan korosi pada pipa. Air laut baru bisa dipakai jika dipisahkan dalam loop khusus dengan material tahan karat.
+
 Selain reverse osmosis, ada juga cara termal... memanaskan air laut hingga menguap, lalu mengembunkannya kembali. Metode ini masih banyak dipakai, terutama di kawasan Teluk.
 
 Dan kini, desalinasi mulai beralih ke energi terbarukan... matahari dan angin. Bahkan AI mulai dipakai untuk mengoptimalkan prosesnya.
