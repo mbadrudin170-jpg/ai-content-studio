@@ -50,3 +50,24 @@
 **Klaim:** Agus Aris Munandar mengajukan hipotesis bahwa Gajah Mada adalah keturunan Kertanagara berdasarkan pembangunan caitya bagi Kertanagara (Prasasti Gajah Mada 1351). Ini interpretasi, bukan fakta pasti.
 **Status:** Belum terverifikasi (hipotesis).
 **Sumber:** Wikipedia id "Gajah Mada"; Agus Aris Munandar.
+
+### Klaim 9 — Masa kecil dan asal-usul (Q13)
+**Klaim:** Sumber primer (Pararaton, Nagarakretagama) tidak mencatat tempat lahir, orang tua, keluarga, atau masa kecil Gajah Mada. Semua versi asal-usul (Babad Gajah Mada, Usana Jawa/Belanda, kepercayaan Bali, hipotesis Agus Aris Munandar, tradisi Desa Modo) adalah tradisi latar atau interpretasi kemudian yang tidak dapat diverifikasi.
+**Status:** Terverifikasi (keterbatasan bukti dikonfirmasi).
+**Sumber:** Pararaton; Nagarakretagama; detik.com/detikpedia (d-5818899); mastumapel.com (2023); en.wikipedia.org/wiki/Gajah_Mada.
+**Batasan:** Tidak ada informasi biografi awal dari sumber primer.
+
+### Klaim 10 — Pahlawan atau pejabat kerajaan (Q14)
+**Klaim:** Gajah Mada pada zamannya adalah pejabat kerajaan (Mahapatih) dan panglima militer Majapahit, bukan "pahlawan" dalam arti modern. Label "pahlawan" dan "simbol persatuan Nusantara" adalah pemberian generasi kemudian (nasionalisme Indonesia abad ke-20, Sukarno, Mohammad Yamin). Penerapan label modern pada pejabat abad ke-14 adalah anakronisme.
+**Status:** Terverifikasi.
+**Sumber:** id.wikipedia.org/wiki/Gajah_Mada; en.wikipedia.org/wiki/Gajah_Mada; detik.com/detikpedia (d-5818899); unsia.ac.id/gajah-mada-dan-penyatuan-nusantara/.
+
+### Klaim 11 — Kepribadian (Q15)
+**Klaim:** Nagarakretagama dan Pararaton memberikan gambaran karakter resmi Gajah Mada (bijaksana, berani, setia, jujur, tekun, diplomat), tetapi ini adalah deskripsi dari karya sastra/pujian abad ke-14–16, bukan catatan objektif tentang kepribadian pribadi. Tidak cukup bukti untuk mengetahui perilaku pribadinya di luar konteks jabatan resmi.
+**Status:** Terverifikasi (batasan bukti dikonfirmasi).
+**Sumber:** Nagarakretagama (Mpu Prapanca); Pararaton; phdi.parisada.or.id/artikel/maja-dan-mada; artshangkala.wordpress.com (2009); katadata.co.id/lifestyle/varia/63fd9362a910a/.
+
+### Klaim 12 — Agama pribadi (Q16)
+**Klaim:** Tidak ada sumber primer yang secara eksplisit menyebutkan agama pribadi Gajah Mada. Agama kingdom Majapahit adalah Siwa-Buddha (sinkretisme Hindu-Buddha). Asosiasi modern (Saiwa Hindu, pemuja Siwa melalui deifikasi sebagai Bima) adalah interpretasi, bukan bukti langsung tentang keyakinan pribadi.
+**Status:** Terverifikasi (keterbatasan bukti dikonfirmasi).
+**Sumber:** en.wikipedia.org/wiki/Gajah_Mada; id.wikipedia.org/wiki/Gajah_Mada; majapost.com/2026/02/gajah-mada-mahapatih-legendaris.html; liputan6.com (Benarkah Gajah Mada Pemeluk Islam?).

@@ -1,7 +1,7 @@
 ---
 id: Q15
 title: Kepribadian Gajah Mada
-status: pending
+status: verified
 target_section: eksplorasi
 shorts_candidate: false
 answer_file: riset/Q15-kepribadian-gajah-mada.answer.md

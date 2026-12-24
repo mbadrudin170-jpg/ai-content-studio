@@ -1,7 +1,7 @@
 ---
 id: Q14
 title: Pahlawan atau Penguasa?
-status: pending
+status: verified
 target_section: eksplorasi
 shorts_candidate: true
 answer_file: riset/Q14-pahlawan-atau-penguasa.answer.md

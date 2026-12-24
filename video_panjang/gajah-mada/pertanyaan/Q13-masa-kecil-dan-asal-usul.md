@@ -1,7 +1,7 @@
 ---
 id: Q13
 title: Masa Kecil dan Asal-usul Gajah Mada
-status: pending
+status: verified
 target_section: pembuka
 shorts_candidate: false
 answer_file: riset/Q13-masa-kecil-dan-asal-usul.answer.md

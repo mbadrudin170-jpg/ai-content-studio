@@ -1,7 +1,7 @@
 ---
 id: Q16
 title: Agama Gajah Mada
-status: pending
+status: verified
 target_section: eksplorasi
 shorts_candidate: true
 answer_file: riset/Q16-agama-gajah-mada.answer.md
