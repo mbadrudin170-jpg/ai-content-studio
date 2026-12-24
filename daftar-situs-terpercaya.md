@@ -56,6 +56,11 @@ Berikut situs yang terdaftar di `riset-sumber.md` pada salah satu topik namun be
 31. Nature (nature.com)
 32. Complete Water (complete-water.com)
 33. Jerusalem Post (jpost.com)
+34. UtilityRadar (utilityradar.com)
+35. TapWaterGuide (tapwaterguide.org)
+36. NEWaterDesal (newaterdesal.com)
+37. Elemental Water Makers (elementalwatermakers.com)
+38. University of Rochester (rochester.edu)
 
 ## Aturan
 

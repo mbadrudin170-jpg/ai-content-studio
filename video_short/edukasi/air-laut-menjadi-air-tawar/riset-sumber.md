@@ -17,7 +17,7 @@ Tanggal pemeriksaan: 24 Desember 2026
 | 7 | Kapasitas desalinasi global masih banyak berbasis termal (MSF/MED), terutama di Teluk. | Terverifikasi | ScienceDirect | Kapasitas desalinasi dunia masih sebagian besar berbasis proses termal seperti MED dan MSF, terutama di kawasan Teluk. |
 | 8 | Produk sampingan desalinasi adalah air pekat (brine) yang berdampak lingkungan. | Terverifikasi | ScienceDirect | Air pekat (brine) hasil desalinasi memiliki konsentrasi garam tinggi dan menjadi isu lingkungan yang diteliti. |
 | 9 | Tren terbaru: integrasi energi terbarukan (surya/angin) dan AI untuk optimasi. | Terverifikasi | MDPI | Review menuju desalinasi rendah karbon mengintegrasikan teknologi termal dan membran dengan energi terbarukan dan optimasi AI serta penilaian siklus hidup. |
-| 11 | Membran reverse osmosis praktis ditemukan tahun 1959 oleh Sidney Loeb dan Srinivasa Sourirajan di UCLA; dipatenkan 1964; diuji 1965; pabrik seawater RO pertama beroperasi 1975. | Terverifikasi | Wikipedia, Nature, ScienceDirect, Complete Water, Jerusalem Post | Osmosis pertama diamati 1748 oleh Nollet; membran Loeb–Sourirajan 1959; istilah RO mungkin Hassler 1956; pabrik pertama 1975. |
+| 13 | Air hasil desalinasi aman diminum jika sistem dirancang untuk air minum, diperlakukan dan diremineralisasi, serta memenuhi standar air minum WHO; mungkin mengandung boron, bromate, dan THMs yang perlu post-treatment. | Terverifikasi | WHO, TapWaterGuide, NEWaterDesal, Elemental Water Makers, MDPI, University of Rochester | WHO: desalinasi semakin layak sebagai sumber air minum aman; MDPI: desalinated water umumnya memenuhi standar minum tetapi dapat mengandung boron, bromate, THMs. |
 
 ## Detail Sumber
 
@@ -207,6 +207,61 @@ Tanggal pemeriksaan: 24 Desember 2026
 - **Digunakan untuk:** Klaim 11
 - **Bagian bukti:** At UCLA in 1959, Sidney Loeb and Srinivasa Sourirajan invented the Loeb-Sourirajan membrane that separated the salt, withstood...
 - **Konteks/Keterbatasan:** Artikel penghormatan; tidak menyebutkan detail paten.
+
+### Sumber 18 — ScienceDirect (RO Share)
+
+- **Judul:** Global energy, costs, and emissions from reverse osmosis desalination under future water scarcity
+- **Penerbit/Penulis:** ScienceDirect (Elsevier, Water Research)
+- **Tanggal publikasi:** 2025
+- **Tanggal diakses:** 24 Desember 2026
+- **Tautan:** https://www.sciencedirect.com/science/article/pii/S0043135425017282
+- **Digunakan untuk:** Klaim 12
+- **Bagian bukti:** Three technologies dominate global desalination, accounting for 94 % of global capacity: reverse osmosis makes up 69 %, followed by multi-stage flash at 18 %, and multi-effect distillation at 7 %.
+- **Konteks/Keterbatasan:** Analisis model berbasis data; bukan pengukuran langsung semua pabrik.
+
+### Sumber 19 — UtilityRadar (Share 2025)
+
+- **Judul:** How Many Desalination Plants in the World?
+- **Penerbit/Penulis:** UtilityRadar
+- **Tanggal publikasi:** 2025
+- **Tanggal diakses:** 24 Desember 2026
+- **Tautan:** https://utilityradar.com/blog-post/how-many-desalination-plants-are-there-in-the-world
+- **Digunakan untuk:** Klaim 12
+- **Bagian bukti:** Reverse osmosis (RO) ~70% capacity 2025; MSF ~15%; MED ~10%; lainnya ~5%.
+- **Konteks/Keterbatasan:** Ringkasan industri; tidak menyebutkan metode pengumpulan data.
+
+### Sumber 20 — WHO (Air Minum Desalinasi)
+
+- **Judul:** Safe drinking-water from desalination
+- **Penerbit/Penulis:** World Health Organization (WHO)
+- **Tanggal publikasi:** 2011 (dokumen)
+- **Tanggal diakses:** 24 Desember 2026
+- **Tautan:** https://www.who.int/publications/i/item/WHO-HSE-WSH-11.03
+- **Digunakan untuk:** Klaim 13
+- **Bagian bukti:** Advances in membrane technology have made desalination of seawater and brackish waters an increasingly viable alternative to produce safe drinking-water.
+- **Konteks/Keterbatasan:** Dokumen panduan; tidak menyebutkan teknologi spesifik terbaru.
+
+### Sumber 21 — MDPI (Kontaminan Air Desalinasi)
+
+- **Judul:** Brine Discharge from Desalination Plants: Environmental Contaminants, Pollution Control Processes and Mitigation Strategies
+- **Penerbit/Penulis:** MDPI (Processes)
+- **Tanggal publikasi:** 2025
+- **Tanggal diakses:** 24 Desember 2026
+- **Tautan:** https://www.mdpi.com/2227-9717/14/15/2391
+- **Digunakan untuk:** Klaim 13
+- **Bagian bukti:** Desalinated water generally meets drinking water standards, but it contains hazardous chemicals such as boron, bromate, and trihalomethanes (THMs).
+- **Konteks/Keterbatasan:** Fokus pada limbah brine; tidak membahas post-treatment secara mendalam.
+
+### Sumber 22 — Elemental Water Makers (WHO Standards)
+
+- **Judul:** Can you drink desalinated water?
+- **Penerbit/Penulis:** Elemental Water Makers
+- **Tanggal publikasi:** Tidak disebutkan (halaman web)
+- **Tanggal diakses:** 24 Desember 2026
+- **Tautan:** https://elementalwatermakers.com/knowledge-base/desalination/can-you-drink-desalinated-water
+- **Digunakan untuk:** Klaim 13
+- **Bagian bukti:** Yes, you can drink desalinated water. Desalination removes salt and impurities from seawater, producing freshwater that meets WHO drinking water standards.
+- **Konteks/Keterbatasan:** Sumber komersial; verifikasi ke sumber resmi (WHO) disarankan.
 
 ## Catatan Tambahan
 

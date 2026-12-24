@@ -29,6 +29,11 @@ Format target: video pendek/edukasi; durasi belum ditentukan
 | 17 | Patent Jerman untuk kompor induksi diajukan oleh Simon Hohlfeld pada tahun 1909. | Terverifikasi | Wikipedia | Sebutan dalam sejarah pemasakan induksi; patent Jerman tahun 1909. |
 | 18 | Frigidaire (divisi General Motors) memperlihatkan kompor induksi pada showcase touring tahun pertengahan 1950-an, namun unit tidak masuk produksi massal. | Terverifikasi dengan konteks | Wikipedia | Demonstrasi pada "Kitchen of the Future", Popular Mechanics April 1956; tidak diproduksi. |
 | 19 | Komersialisasi kompor induksi pertama kali oleh Westinghouse pada awal 1970-an (model Cool Top 2 / CT2, produksi 1973–1975). | Terverifikasi | Wikipedia | Tim R&D Westinghouse dipimpin Bill Moreland dan Terry Malarkey; pertama kali dipamerkan pada pameran NAHB 1971 di Houston; produksi 1973–1975. |
+| 20 | Kompor induksi memancarkan medan elektromagnetik non-ionisasi (frekuensi rendah), bukan radiasi pengion seperti sinar X yang dapat merusak DNA sel. | Terverifikasi dengan konteks | Continental Hospitals, FOPH | Radiasi non-ionisasi tidak memiliki energi cukup untuk merusak sel atau DNA; berbeda dari radiasi pengion berbahaya. |
+| 21 | Bagi orang sehat, kompor induksi aman jika digunakan dengan benar; paparan EMF berada dalam batas standar keselamatan internasional. | Terverifikasi dengan konteks | Continental Hospitals, FOPH, BfS | Tingkat paparan selama memasak normal jauh lebih rendah dari batas yang ditetapkan otoritas kesehatan global; medan menurun dengan cepat seiring jarak. |
+| 22 | Kompor induksi lebih rendah risiko luka bakar dan polusi udara dalam ruangan dibanding kompor gas; tidak ada api terbuka dan tidak buang gas pembakaran. | Terverifikasi | Continental Hospitals | Tidak membakar bahan bakar, lebih bersih untuk udara dalam ruangan; hanya memanaskan peralatan masak, bukan seluruh permukaan, mengurangi risiko luka bakar tidak sengaja. |
+| 23 | Orang dengan pacemaker/implan elektronik harus menjaga jarak aman (mis. 60 cm) dari kompor dan berkonsultasi dokter; medan magnet dekat bisa mengganggu detak jantung implan. | Terverifikasi dengan konteks | PubMed/Irnich, BHF, Medtronic, FOPH | Risiko jika implan unipolar, kiri, dan berdiri terlalu dekat; panci tidak konsentrik; sarankan jarak minimal 60 cm dari zona pemanas. |
+| 24 | Wajan tidak menempel atau melekat ke kompor induksi saat memasak. Wajan hanya diletakkan di atas permukaan kaca; di bawah kaca ada kumparan kawat (biasanya tembaga) yang dialiri listrik bolak-balik berfrekuensi tinggi, menghasilkan medan magnet yang memicu arus di dasar wajan. Frekuensi tinggi mencegah gaya magnetis menggeser panci di permukaan kompor. | Terverifikasi | Explain That Stuff, Bosch | Kumparan logam di dalam kaca diaruhi arus bolak-balik; frekuensi tinggi mencegah gaya magnetis menggeser panci di cooktop. Wajan diletakkan di atas zona pemanas; tanpa panci, zona tetap dingin. |
 
 ## Catatan tambahan sejarah
 
@@ -58,13 +63,14 @@ Ada klaim bahwa kompor induksi diperkenalkan di Pameran Dunia Chicago 1933, teta
 - **Tanggal publikasi:** tidak tercantum secara spesifik di halaman  
 - **Tanggal diakses:** 24 Desember 2026  
 - **Tautan:** https://www.bosch-home.com/us/owner-support/get-support/how-does-induction-cooktop-work  
-- **Digunakan untuk:** Klaim 1, 2, 4, 5, 6, 7, 8  
+- **Digunakan untuk:** Klaim 1, 2, 4, 5, 6, 7, 8, 24
 - **Bagian bukti:**  
   - Panci itu sendiri menjadi generator panas.  
   - Arus listrik ke kumparan di bawah kaca menghasilkan medan magnet osilasi yang memicu arus kecil di panci.  
   - Energi sebagian besar diubah menjadi panas; hanya panci dari logam tertentu yang bekerja.  
   - Hasil: hasil merata, air mendidih hampir setengah waktu biasanya, kompor cepat dingin.  
   - Uji sederhana: magnet yang menempel di dasar panci berarti panci kompatibel.  
+  - Arus listrik dikirim ke kumparan di bawah kaca cooktop, menghasilkan medan magnet osilasi yang memicu arus kecil di panci.  
 - **Konteks/Keterbatasan:** Halaman pemasok; klaim kecepatan dan penghematan perlu ditafsirkan sebagai klaim pabrikan, bukan fakta universal.
 
 ### Sumber 3 — Bosch Home Appliances, “What is induction cookware?”
@@ -107,10 +113,11 @@ Ada klaim bahwa kompor induksi diperkenalkan di Pameran Dunia Chicago 1933, teta
 - **Tanggal publikasi:** 8 April 2011, diperbarui 18 Agustus 2023  
 - **Tanggal diakses:** 24 Desember 2026  
 - **Tautan:** https://www.explainthatstuff.com/induction-cooktops.html  
-- **Digunakan untuk:** Klaim 5  
+- **Digunakan untuk:** Klaim 5, 24
 - **Bagian bukti:**  
   - Kompor tidak memanaskan kaca secara langsung; kaca bisa panas karena kontak dengan panci panas.  
   - Jangan menyentuh kompor yang baru digunakan karena mungkin berbahaya panas dari panci di atasnya.  
+  - Di dalam kaca ada kumparan logam yang diaruhi arus bolak-balik; arus bolak-balik berfrekuensi tinggi melalui kumparan; frekuensi tinggi mencegah gaya magnetis menggeser panci di cooktop; tanpa panci di zona pemanas, tidak ada panas yang dihasilkan.  
 - **Konteks/Keterbatasan:** Artikel penjelasan umum, bukan dokumentasi teknis pabrikan; gunakan sebagai ilustrasi, bukan sumber utama spesifikasi frekuensi atau daya.
 
 ### Sumber 6 — Wikipedia, “Daftar tegangan, frekuensi, dan colokan listrik menurut negara”
@@ -227,6 +234,59 @@ Ada klaim bahwa kompor induksi diperkenalkan di Pameran Dunia Chicago 1933, teta
   - Abstract memaparkan apparatus pemanasan listrik untuk cooking menggunakan arus terinduksi.  
 - **Konteks/Keterbatasan:** Dokumen paten resmi; bukti paling kuat untuk klaim Arthur Francis Berry sebagai pematen pertama kompor induksi.
 
+### Sumber 15 — Continental Hospitals, “Bagaimana kompor induksi menggunakan medan elektromagnetik dan apakah aman bagi manusia?”
+
+- **Judul:** Bagaimana kompor induksi menggunakan medan elektromagnetik dan apakah aman bagi manusia?  
+- **Penerbit/Penulis:** Continental Hospitals (ditinjau medis oleh Dr. Sujith Chadala)  
+- **Tanggal publikasi:** 14 Maret 2026  
+- **Tanggal diakses:** 24 Desember 2026  
+- **Tautan:** https://continentalhospitals.com/id/blog/how-induction-stoves-use-electromagnetic-fields-whether-its-safe-for-humans/  
+- **Digunakan untuk:** Klaim 20, 21, 22  
+- **Bagian bukti:**  
+  - Kompor menghasilkan medan elektromagnetik frekuensi rendah = radiasi non-ionisasi, tidak dapat merusak sel atau DNA; berbeda dari radiasi pengion (sinar X).  
+  - Tingkat paparan EMF pada kompor induksi umumnya dalam batas aman untuk penggunaan rumah tangga normal; standar internasional ketat.  
+  - Menurunkan polusi udara dalam ruangan dibanding kompor gas (tidak buang nitrogen dioksida dan karbon monoksida).  
+  - Risiko luka bakar lebih rendah; hanya memanaskan peralatan masak, bukan permukaan kompor.  
+  - Aman untuk wanita hamil (paparan jauh di bawah batas bahaya biologis).  
+  - Orang dengan pacemaker/implan elektronik harus ambil tindakan pencegahan, ikuti instruksi produsen, jaga jarak aman.  
+- **Konteks/Keterbatasan:** Blog kesehatan rumah sakit yang ditinjau medis; cocok untuk konteks keamanan umum, bukan spesifikasi teknis kompor tertentu.
+
+### Sumber 16 — PubMed, Irnich W, “Do induction cooktops interfere with cardiac pacemakers?”
+
+- **Judul:** Do induction cooktops interfere with cardiac pacemakers?  
+- **Penerbit/Penulis:** W. Irnih, PubMed (jurnal medis)  
+- **Tanggal publikasi:** 2006  
+- **Tanggal diakses:** 24 Desember 2026  
+- **Tautan:** https://pubmed.ncbi.nlm.nih.gov/16635999/  
+- **Digunakan untuk:** Klaim 23  
+- **Bagian bukti:**  
+  - Pasien berisiko jika implan unipolar dan kiri, berdiri sejauh mungkin dekat kompor induksi, dan panci tidak konsentrik.  
+- **Konteks/Keterbatasan:** Studi medis klinis tentang interferensi pacemaker; bukti kuat untuk klaim risiko pacemaker.
+
+### Sumber 17 — British Heart Foundation (BHF), “Pacemakers: 15 everyday things you can and cannot do with one”
+
+- **Judul:** Pacemakers: 15 everyday things you can and cannot do with one  
+- **Penerbit/Penulis:** British Heart Foundation  
+- **Tanggal publikasi:** tidak tercantum secara spesifik  
+- **Tanggal diakses:** 24 Desember 2026  
+- **Tautan:** https://www.bhf.org.uk/informationsupport/heart-matters-magazine/medical/how-does-a-pacemaker-work/frequently-asked-pacemaker-questions  
+- **Digunakan untuk:** Klaim 23  
+- **Bagian bukti:**  
+  - Boleh menggunakan kompor induksi dengan pacemaker, tapi jaga jarak minimal 60 cm (2 kaki) antara kompor dan pacemaker.  
+- **Konteks/Keterbatasan:** Organisasi kesehatan jantung UK; pedoman praktis untuk pengguna pacemaker.
+
+### Sumber 18 — Medtronic, “Electromagnetic Interference (EMI)” letter
+
+- **Judul:** Electromagnetic Interference (EMI)  
+- **Penerbit/Penulis:** Medtronic  
+- **Tanggal publikasi:** 26 September 2016  
+- **Tanggal diakses:** 24 Desember 2026  
+- **Tautan:** https://wwwp.medtronic.com/crs-upload/letters/88/88_CQES-IPG-StandardLetter-EMI-EnRhythmRevoAdvisaSyncraConsultaVivaMicra-2016-Sep26.pdf  
+- **Digunakan untuk:** Klaim 23  
+- **Bagian bukti:**  
+  - Simpan perangkat setidaknya 60 cm (24 inci) dari zona pemanas ketika kompor induksi menyala.  
+- **Konteks/Keterbatasan:** Surat resmi produsen implan jantung; batas jarak spesifik untuk pengguna pacemaker Medtronic.
+
 ## Catatan Tambahan
 
 - Istilah asing: **eddy current** = arus sirkuit pembelingan; **skin effect** = efek kulit, arus berkonsentrasi di lapisan luar konduktor pada frekuensi tinggi; **histeresis** = rugi-rugi energi saat pemagnetan dan pembatalan mediat berulang; **inverter** = pemutar arus yang mengubah frekuensi listrik; **ferromagnetik** = bahan sangat terpengaruh medan magnet, seperti besi.
@@ -239,5 +299,5 @@ Ada klaim bahwa kompor induksi diperkenalkan di Pameran Dunia Chicago 1933, teta
 ## Berkas Terkait
 
 - `video_short/edukasi/sains/kompor-induksi/riset-sumber.md` — file ini  
-- `video_short/edukasi/sains/kompor-induksi/naskah-voice.md` — sudah dibuat (mencakup tegangan listrik dan sejarah penemuan)  
+- `video_short/edukasi/sains/kompor-induksi/naskah-voice.md` — sudah dibuat (mencakup tegangan listrik, sejarah penemuan, keamanan, dan wajan tidak menempel)  
 - `video_short/edukasi/sains/kompor-induksi/arahan-video.md` — belum dibuat

@@ -42,6 +42,18 @@ Pada tahun 1972, Bent Stumpe di CERN juga mengembangkan layar sentuh.
 
 Layar pertama dipasang pada tahun 1973 dan beroperasi hingga tahun 2008.
 
+Tapi kalau ditanya kenapa tahun 2000-an jarang hp layar sentuh...
+
+Pertama, hp layar sentuh pertama, IBM Simon, sudah ada sejak 1994. Tapi mahal banget, besar dan berat, baterai hanya tahan satu jam. Terjual cuma 50 ribu unit, baru tahan enam bulan di pasaran.
+
+Kedua, sebagian besar hp tahun 2000-an masih pakai layar resistif. Harus ditekan pakai stylus, tidak bisa disentuh jari bebas seperti sekarang.
+
+Ketiga, layar kapasitif modern tanpa stylus baru populer setelah iPhone hadir tahun 2007. Sebelumnya ada LG Prada, tapi harganya sangat mahal.
+
+Di era 2000-an, hp dengan tombol fisik masih raja. BlackBerry, Palm Treo, Windows Mobile, dan Nokia mendominasi.
+
+Baru iPhone tahun 2007 yang mengubah semuanya.
+
 Sebelum disentuh, setiap titik di layar punya muatan listrik yang sama.
 
 Ketika jari menyentuh... sebagian muatan listrik alami tubuh kita berpindah ke jari.
