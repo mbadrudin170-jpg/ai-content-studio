@@ -75,6 +75,7 @@ Catatan: jangan memakai referensi `tag_voice.md` di root; file itu sudah tidak a
 - Jika beberapa tag diperlukan pada bagian yang sama, tulis berurutan sebelum bagian ucapan tersebut dan pastikan tidak saling bertentangan; ikuti format yang didukung provider.
 - Tag berlaku untuk bagian yang dituju. Ulangi tag ketika bagian berikutnya perlu mempertahankan efek yang sama tetapi generator tidak menjamin efek sebelumnya berlanjut.
 - Jangan menambahkan tag hanya untuk membuat dialog terdengar dramatis. Ekspresi harus sesuai konteks, karakter, dan maksud kalimat.
+- Gunakan tag hanya saat ingin mengekspresikan sesuatu; selain itu cukup gunakan tanda baca. Jeda antar paragraf berbeda dengan jeda dalam paragraf; jangan menambah paragraf hanya untuk memperpanjang jeda. Jika ingin jeda lebih lama, gunakan tag jeda resmi provider.
 - Jangan membaca nama pembicara, nomor segmen, atau instruksi pemilihan suara sebagai dialog.
 - Gunakan hanya tag yang tercantum di dokumentasi resmi `tag/` untuk provider tersebut. Jangan membuat tag baru, menerjemahkan tag, atau mengubah ejaan/kurung tag.
 - Jika tag tidak didukung provider, jangan menggantinya dengan tag hasil karangan. Hapus tag atau gunakan narasi polos; tentukan format yang benar berdasarkan dokumentasi provider.
@@ -87,16 +88,16 @@ Satu naskah boleh memiliki beberapa file provider. Semua file harus disampaikan 
 
 Model arahan universal untuk setiap bagian naskah:
 
-| Elemen | Isi yang harus sama di semua provider |
-|---|---|
-| Urutan | Urutan seluruh ekspresi dari awal ke akhir |
+| Elemen           | Isi yang harus sama di semua provider                                           |
+| ---------------- | ------------------------------------------------------------------------------- |
+| Urutan           | Urutan seluruh ekspresi dari awal ke akhir                                      |
 | Lokasi perubahan | Kata/frasa/kalimat tepat tempat emosi, penekanan, jeda, atau vokalisasi berubah |
-| Emosi/intensitas | Emosi dan kekuatannya, bukan label sintaks |
-| Penekanan | Kata/kalimat yang ditekankan |
-| Tempo/karakter | Laju dan gaya penyampaian |
-| Jeda | Posisi dan panjang relatif jeda, termasuk jeda dari tanda baca |
-| Vokalisasi | Apakah ada, jenisnya, dan posisinya |
-| Keberlanjutan | Efek yang berlanjut sampai perubahan berikutnya dan kapan harus diulang |
+| Emosi/intensitas | Emosi dan kekuatannya, bukan label sintaks                                      |
+| Penekanan        | Kata/kalimat yang ditekankan                                                    |
+| Tempo/karakter   | Laju dan gaya penyampaian                                                       |
+| Jeda             | Posisi dan panjang relatif jeda, termasuk jeda dari tanda baca                  |
+| Vokalisasi       | Apakah ada, jenisnya, dan posisinya                                             |
+| Keberlanjutan    | Efek yang berlanjut sampai perubahan berikutnya dan kapan harus diulang         |
 
 Contoh: naskah "Ah... ternyata begitu. Saya tidak menyangka!" berarti "Ah..." diucapkan terkejut atau sesuai konteks; setelah itu nada berubah menjadi kesal; "ternyata begitu. Saya tidak menyangka!" disampaikan kesal; urutan terkejut → kesal; perubahan tepat setelah "Ah..."; tanpa emosi tambahan.
 
@@ -145,6 +146,15 @@ Arahan universal adalah artefak perencanaan/audit, bukan isi `naskah-voice.md`. 
 
 Jangan menambahkan vokalisasi atau efek suara yang tidak sesuai adegan. Jangan menggunakan tag suara karakter untuk mengganti pemilihan model suara pembicara.
 
+## Paragraf, jeda, dan pemakaian tag
+
+- Gunakan tag hanya saat ada ekspresi yang benar-benar perlu disampaikan, misalnya emosi, karakter, vokalisasi, atau delivery/pacing yang penting. Narasi plain cukup memakai tanda baca; jangan menambah tag hanya agar terdengar dramatis.
+- Paragraf baru menambahkan jeda singkat pada nada bicara. Gunakan paragraf hanya pada batas alur/narasi yang memang perlu; jangan menambah paragraf sekunder hanya untuk membuat jeda lebih lama.
+- Bila memerlukan jeda lebih panjang, gunakan tag jeda resmi provider (`<long pause>` untuk Gemini, `[long pause]` untuk ElevenLabs), bukan tambahan paragraf.
+- Contoh: `aku akan kesana karena dia` dan `aku akan kesana
+
+karena dia` berbeda karena baris kosong membuat jeda. Untuk jeda yang jauh lebih lama, pakai tag jeda resmi provider, bukan banyak paragraf.
+
 ## Prosedur penyusunan dan audit
 
 1. Tentukan provider target dan model TTS; baca seluruh dokumentasi tag resmi provider (`tag_elevenLabs.md`, `tag_google.md`, atau dokumentasi penyedia lain). Pilih file yang ada di `arahan-voice/` dengan nama `arahan-audio-<provider>.md`; jangan membuat file provider baru hanya untuk variasi.
@@ -166,6 +176,7 @@ Jangan menambahkan vokalisasi atau efek suara yang tidak sesuai adegan. Jangan m
 - Format tag benar untuk provider (`[...]` untuk ElevenLabs, `<...>` untuk Gemini); tidak ada campuran format atau tag antarprovider.
 - Semua file provider pada satu topik memakai naskah dan arahan universal yang sama; perbedaan hanya sintaks/format/mekanisme.
 - Lokasi perubahan emosi, urutan ekspresi, penekanan, jeda, dan vokalisasi sama di semua file; tidak ada arahan hilang atau tambahan.
+- Paragraf dan jeda: jumlah paragraf mengikuti naskah; tidak ada paragraf berlebihan; jeda lebih panjang memakai tag resmi provider, bukan banyak paragraf.
 - Setiap elemen yang tidak didukung satu provider dilaporkan sebagai keterbatasan; tidak diganti dengan emosi atau efek lain.
 - Pemeriksaan teks hanya boleh diklaim konsistensi maksud dan penempatan arahan; jangan menyatakan audio identik tanpa generate dan dengarkan.
 - File langsung siap ditempel ke generator; tidak ada bagian yang perlu dibersihkan atau dihapus.
@@ -204,3 +215,14 @@ Jangan menambahkan vokalisasi atau efek suara yang tidak sesuai adegan. Jangan m
 - Mengabaikan pembaruan `kerangka.md` bila naskah berubah struktur/alur.
 - Menyimpan file TTS final di root topik atau menggabungkan dua provider dalam satu file.
 - Menganggap keberadaan file arahan berarti audio sudah siap; generate tetap memerlukan gate dan verifikasi output.
+
+gunakan tag hanya pada saat ingin mengekspresikan sesuatu, jika hanya ada narasi cukup gunakan tanda baca saja. tapi ketika narator ingin mengekspresikan misalnya ada karakter yang ingin marah maka baru tambahkan tag selalin itu cukup gunakan tanda baca. untuk paragraf setiap paragraf menambah jeda singkat ke nada bicara jadi gunakan paragraf dengan bijak.
+
+karean contoh
+` aku akan kesana
+karena dia`
+dan
+` aku akan kesana
+
+karena dia`
+itu jeda nya juga beda, jika ingin menambahkan jeda agak lama gunakan tag jangan banyakain paragraf.
