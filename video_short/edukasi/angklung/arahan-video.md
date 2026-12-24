@@ -106,15 +106,15 @@ Gunakan sebagai awalan atau referensi gaya untuk seluruh prompt gambar:
 **Estimasi:** 39–50 detik
 
 **Kutipan voice:**
-> Namun, angklung bukan sekadar alat musik untuk hiburan. Sejak dahulu, angklung memiliki hubungan erat dengan kehidupan masyarakat, khususnya tradisi pertanian. Di beberapa daerah, angklung dimainkan dalam upacara menanam padi dan merayakan panen. Masyarakat Badui, yang dianggap sebagai sisa-sisa masyarakat Sunda asli, memainkannya dalam ritual awal penanaman padi.
+> Namun, angklung bukan sekadar alat musik untuk hiburan. Sejak dahulu, angklung memiliki hubungan erat dengan kehidupan masyarakat, khususnya tradisi pertanian. Di beberapa daerah, angklung dimainkan dalam upacara menanam padi dan merayakan panen. Masyarakat Baduy, yang dianggap sebagai sisa-sisa masyarakat Sunda asli, memainkannya dalam ritual awal penanaman padi.
 
-- **Visual:** diorama sawah. Figur petani miniatur menanam padi; di bagian lain kelompok kecil memainkan angklung dalam suasana kebersamaan. Ini ilustrasi umum, bukan rekonstruksi ritual khusus Badui.
+- **Visual:** diorama sawah. Figur petani miniatur menanam padi; di bagian lain kelompok kecil memainkan angklung dalam suasana kebersamaan. Ini ilustrasi umum, bukan rekonstruksi ritual khusus Baduy.
 - **Aksi:** transisi visual dari tangan menanam bibit padi ke pemain yang menggoyangkan angklung.
 - **Kamera:** wide shot sawah, kemudian cut ke medium shot kelompok pemain.
 - **Transisi:** daun padi bergerak tertiup angin dan memenuhi layar.
 - **Prompt gambar:** handcrafted miniature 3D rice-field diorama in rural West Java, tiny farmers planting young rice seedlings, a small group playing angklung nearby as a cultural illustration, warm daylight, respectful everyday rural atmosphere, vertical 9:16.
 - **Prompt video:** gentle sequence from miniature hands planting rice seedlings to a small group softly playing angklung near the field, slow camera movement, peaceful atmosphere.
-- **Batasan:** ini ilustrasi hubungan tradisi pertanian, bukan rekonstruksi satu upacara atau lokasi tertentu. Jangan menambahkan kostum ritual spesifik, tanda pengenal khusus Badui, atau detail upacara yang tidak diketahui.
+- **Batasan:** ini ilustrasi hubungan tradisi pertanian, bukan rekonstruksi satu upacara atau lokasi tertentu. Jangan menambahkan kostum ritual spesifik, tanda pengenal khusus Baduy, atau detail upacara yang tidak diketahui.
 
 ### Adegan 7 — Penghormatan kepada Dewi Sri
 **Estimasi:** 50–56 detik
@@ -168,7 +168,7 @@ Gunakan sebagai awalan atau referensi gaya untuk seluruh prompt gambar:
 |---|---:|---|
 | 1 | 1 | Hook: satu angklung berbunyi sendiri vs akor/melodi butuh beberapa pemain |
 | 2 | 2–5 | Asal tanah Sunda, warisan budaya, bahan bambu, tabung, satu nada per angklung, kerja sama membentuk akor/melodi |
-| 3 | 6–7 | Tradisi pertanian, ritual Badui, dan penghormatan kepada Dewi Sri |
+| 3 | 6–7 | Tradisi pertanian, ritual Baduy, dan penghormatan kepada Dewi Sri |
 | 4 | 8 | Perkembangan angklung diatonis pada 1938 |
 | 5–6 | 9 | Pengakuan UNESCO 2010 dan pesan harmoni |
 

@@ -1,12 +1,13 @@
 # Catatan Produksi — Angklung
 
 - NASKAH_REVISI: naskah-voice.md direvisi; hanya berisi ucapan; status menunggu audit ulang.
-- ARAHAN_REVISI: arahan-video.md direvisi; kutipan voice adegan 1–2 diupdate; status menunggu audit ulang.
-- Audit tahap 3: BELUM LULUS — revisi 24 Desember 2026; audit ulang diperlukan.
+- ARAHAN_REVISI: arahan-video.md direvisi; kutipan voice adegan 1–2 dan 6 diupdate; status menunggu audit ulang.
+- Audit tahap 3: BELUM LULUS — revisi hook dan standarisasi ejaan 24 Desember 2026; audit ulang diperlukan.
 - Revisi hook: "Satu angklung berbunyi sendiri. Tapi akor dan melodi butuh beberapa pemain."
+- Standarisasi ejaan: istilah suku ini ditulis Baduy di naskah, arahan, kerangka, riset, dan TTS (12 titik di 6 file); audit ulang tetap diperlukan.
 
 Rangkuman audit:
-- Kutipan: kutipan adegan 1–2 diupdate sesuai naskah revisi; kutipan adegan 3–9 masih identik. Audit ulang diperlukan.
+- Kutipan: kutipan adegan 1–2 dan 6 diupdate sesuai naskah revisi; adegan 3–5 dan 7–9 tidak berubah. Audit ulang diperlukan.
 - Cakupan: seluruh enam paragraf naskah masih tercakup; peta cakupan diperbarui.
 - Makna/urutan: sesuai alur naskah revisi.
 - Timing: estimasi 75–85 detik; hook lebih pendek, durasi akhir mengikuti audio final.

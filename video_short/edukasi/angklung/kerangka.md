@@ -16,7 +16,7 @@ Satu pembicara yang menjelaskan langsung kepada pendengar, gaya tutur alami, buk
 ## Cakupan (topik yang dibahas)
 1. Apa itu angklung dan asal daerahnya
 2. Bahan dan cara kerja (bambu, dua atau lebih tabung, menggoyang bagian bawah, satu nada per angklung, kerja sama membentuk akor/melodi)
-3. Hubungan dengan kehidupan masyarakat dan tradisi pertanian (upacara tanam padi dan panen, contoh ritual Badui, Dewi Sri)
+3. Hubungan dengan kehidupan masyarakat dan tradisi pertanian (upacara tanam padi dan panen, contoh ritual Baduy, Dewi Sri)
 4. Perkembangan modern (Daeng Soetigna, tangga nada diatonis, 1938)
 5. Pengakuan internasional (UNESCO, Warisan Budaya Takbenda Manusia, 2010)
 6. Pesan penutup (harmoni melalui kerja sama)
@@ -35,7 +35,7 @@ Satu pembicara yang menjelaskan langsung kepada pendengar, gaya tutur alami, buk
 ### 3. Makna budaya (tradisi dan kehidupan masyarakat)
 - Angklung bukan sekadar hiburan
 - Hubungan dengan tradisi pertanian: upacara menanam padi dan merayakan panen
-- Masyarakat Badui (dianggap sisa-sisa masyarakat Sunda asli) memainkan angklung dalam ritual awal penanaman padi sebagai contoh
+- Masyarakat Baduy (dianggap sisa-sisa masyarakat Sunda asli) memainkan angklung dalam ritual awal penanaman padi sebagai contoh
 - Kaitan dengan penghormatan kepada Dewi Sri (Dewi Padi) — diframing sebagai kepercayaan masyarakat, bukan fakta absolut
 
 ### 4. Perkembangan modern
