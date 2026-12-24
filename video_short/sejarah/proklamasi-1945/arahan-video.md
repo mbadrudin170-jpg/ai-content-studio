@@ -80,16 +80,18 @@ Subtitle adalah teks pembantu, bukan pengganti narasi. Setiap baris maksimal 4 k
 
 **Kutipan voice:** "Mohammad Hatta datang lima menit sebelum acara; keduanya berpakaian putih. Hatta tidak membaca naskah, hanya diampingi dan menandatangani."
 
-- Subjek dan aksi: Seorang karakter di depan mikrofon membaca, karakter lain diampingi dalam pakaian putih.
+- Subjek dan aksi: Seorang karakter di depan mikrofon membaca, karakter lain diampingi memakai setelan jas putih.
 - Ekspresi/bahasa tubuh: Tangan memegang kertas, bibir bergerak, tubuh tegak.
 - Latar dan suasana: Halaman rumah dengan mikrofon, suasana formal sederhana.
-- Pencahayaan/warna: Putih pakaian, creme latar.
+- Pencahayaan/warna: Setelan jas putih; pembaca memakai peci hitam, teman tanpa peci; creme latar.
 - Kamera/komposisi: Medium shot pembicara di depan mikrofon.
 - Gerakan animasi: Bibir bergerak, tangan memegang kertas, karakter lain berdiri diam.
 - Transisi: Ink bleed ke adegan berikutnya.
-- Prompt gambar/keyframe: Orang di depan mikrofon membaca naskah, pakaian putih, teman diampingi, gaya 2.5D painterly.
+- Prompt gambar/keyframe: Orang di depan mikrofon membaca naskah dengan setelan jas putih dan peci hitam, teman diampingi setelan jas putih tanpa peci, gaya 2.5D painterly.
 - Prompt video: Bibir bergerak, kertas bergeser, karakter lain diam.
 - Batasan: Tidak ada wajah Soekarno/Hatta spesifik, mikrofon era 1945 ilustrasi.
+- Atribut pakaian: setelan jas putih; pembaca memakai peci hitam, teman tanpa peci. Jangan menambahkan detail lain (aksesori, bahan, atau nama baju) yang tidak ada di sumber.
+- Catatan sumber: rincian ini dari pencarian web (Kompas, iNews, Museum Kemenbud); naskah/riset utama hanya menyebut "berpakaian putih".
 
 ### Adegan 13 — Isi inti naskah proklamasi
 
