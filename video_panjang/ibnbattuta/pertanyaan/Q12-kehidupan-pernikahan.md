@@ -1,7 +1,7 @@
 ---
 id: Q12
 title: Kehidupan Pernikahan dan Keluarga Ibnu Battuta
-status: pending
+status: verified
 target_section: Kehidupan pribadi dan keluarga
 shorts_candidate: true
 answer_file: riset/Q12-kehidupan-pernikahan.answer.md

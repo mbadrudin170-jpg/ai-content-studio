@@ -95,6 +95,18 @@
 **Sumber:** ORIAS UC Berkeley, "Writing the Rihla: 1355" ("Ibn Battuta died in 1368 or 1369. Tour guides in Tangier take tourists to see an unmarked grave that they claim to be his, but no one can confirm it..."; airport/tomb mentions); The Conversation (24 Juni 2025): bandara Tangier, crater bulan, museum Tangier, Tahun Ibn Battuta 1996–1997.
 **Batasan:** Tanggal wafat berviriasi (1368/1369 atau 1377 menurut beberapa sumber). Gunakan "1368 atau 1369" dan sebutkan ada sumber yang menyebut 1377 jika perlu.
 
+### Klaim 14 — Pernikahan dan keluarga
+
+**Klaim:** Ibnu Battuta menikah beberapa kali selama perjalanannya. Pernikahan pertama di Sfax (Tunisia) selama perjalanan haji pertama (1325–1326), dengan putri salah satu syndik di Tunis; perceraian setelah perselisihan dengan ayah istri di Tripoli. Kemudian menikah dengan putri mahasiswa dari Fez. Di Damascus, menikah dan memiliki seorang putra yang tidak pernah jumpai. Di India, menikah dan memiliki seorang putri. Di Maladewa, beberapa istri dan seorang putra yang ditinggalkan bersama ibunya. Juga memiliki anak dengan setidaknya dua budawi (Yunani dan India). Nama istri tidak disebutkan dalam Rihla. Tidak ada bukti pernikahan sebelum 1325 di Tangier, dan tidak ada bukti istri atau anak setelah pulang ke Maroko 1354.
+
+**Status:** Terverifikasi untuk peristiwa pernikahan dan anak yang disebutkan; Belum terkonfirmasi untuk jumlah pernikahan pasti (sumber bilang 4, 6, 9, atau 10), nama istri, pernikahan sebelum 1325, dan istri/anak pasca-pulang Maroko.
+
+**Sumber:** ORIAS UC Berkeley, "The Travels of Ibn Battuta: Side Trips" (pernikahan di Damascus, India, Maladewa, anak dengan budawi); Fordham University Medieval Sourcebook, "Ibn Battuta (1304-1368/69): Travels in Asia and Africa, 1325-1354" (kutipan asli Rihla: pernikahan di Sfax dan Fez); The Conversation, Ismail Albayrak, 24 Juni 2025 (menikah dengan wanita lokal di banyak tempat, kaum biasa dan keluarga administratif); Q05 (pernikahan dan perceraian di Maladewa).
+
+**Bukti:** ORIAS Side Trips: "Ibn Battuta married his first wife on his way across North Africa... In Damascus he married again and fathered a son whom he never met. In India he married again and had a daughter by her. In the Maldive islands he had several wives and then divorced them. He had a child by at least one of them, a son whom he left with the child's mother in the Maldive Islands."; "He fathered children by at least two of his slaves (one from Greece and one from India)." Fordham: "I had made a contract of marriage at Sfax with the daughter of one of the syndics at Tunis... I then married the daughter of a student from Fez." The Conversation: "He married or was married to local women in many of the places he stayed. Among his wives were ordinary people as well as the daughters of the administrative class."
+
+**Batasan:** Tidak ada angka pasti jumlah pernikahan dari Rihla itu sendiri; sumber akademis memberikan angka yang berbeda (4, 6, 9, atau 10). Nama istri tidak disebutkan. Tidak ada bukti pernikahan sebelum keberangkatan 1325 atau pasca-pulang Maroko.
+
 ## Klaim yang sengaja TIDAK digunakan
 
 - "Bertemu Mansa Musa": tidak didukung; Mansa Musa wafat sekitar 1332, sedangkan Ibn Battuta tiba Mali 1352. Yang ditemuinya adalah Mansa Sulayman.
@@ -112,7 +124,9 @@
 | 4 | Escape from Delhi to the Maldive Islands and Sri Lanka: 1341 - 1344 | ORIAS, Universitas California, Berkeley | Diakses 24 Des 2026 | 24 Des 2026 | https://orias.berkeley.edu/resources-teachers/travels-ibn-battuta/journey/escape-delhi-maldive-islands-and-sri-lanka-1341-1344 | Kedutaan China 15 utas, badai Calicut, tenggelamnya kapal, kehilangan harta, Maladewa sebagai qadi hampir sembilan bulan, Sri Lanka/Bukit Adam |
 | 5 | Through the Strait of Malacca to China: 1345 - 1346 | ORIAS, Universitas California, Berkeley | Diakses 24 Des 2026 | 24 Des 2026 | https://orias.berkeley.edu/resources-teachers/travels-ibn-battuta/journey/through-strait-malacca-china-1345-1346 | Quanzhou, 40 hari pelayaran, sutra/porselein, kejut budaya, klaim Beijing samar |
 | 6 | Journey to Mali: 1350 - 1351 | ORIAS, Universitas California, Berkeley | Diakses 24 Des 2026 | 24 Des 2026 | https://orias.berkeley.edu/resources-teachers/travels-ibn-battuta/journey/journey-mali-1350-1351 | Sijilmasa empat bulan, Sahara Februari 1352, Taghaza, Walata, Sungai Niger, Mansa Sulayman, 8 bulan, pulang Fez 1354 |
-| 7 | Ibn Battuta, a 14th-century judge and ambassador... | The Conversation, Ismail Albayrak (Australian Catholic University) | 24 Juni 2025 | 24 Des 2026 | https://theconversation.com/ibn-battuta-a-14th-century-judge-and-ambassador-travelled-further-than-marco-polo-the-rihla-records-his-adventures-246148 | Tanggal lahir 24 Februari 1304, haji pertama 1326, warisan (bandara Tangier, crater bulan, museum, Tahun Ibn Battuta 1996–1997) |
+| 7 | Ibn Battuta, a 14th-century judge and ambassador... | The Conversation, Ismail Albayrak (Australian Catholic University) | 24 Juni 2025 | 24 Des 2026 | https://theconversation.com/ibn-battuta-a-14th-century-judge-and-ambassador-travelled-further-than-marco-polo-the-rihla-records-his-adventures-246148 | Tanggal lahir 24 Februari 1304, haji pertama 1326, warisan (bandara Tangier, crater bulan, museum, Tahun Ibn Battuta 1996–1997), pernikahan dengan wanita lokal di banyak tempat |
+| 8 | Ibn Battuta (1304-1368/69): Travels in Asia and Africa, 1325-1354 | Fordham University Medieval Sourcebook | Diakses 24 Des 2026 | 24 Des 2026 | https://sourcebooks.web.fordham.edu/source/1354-ibnbattuta.asp | Kutipan asli Rihla: pernikahan di Sfax (1325–1326), pernikahan dengan putri mahasiswa dari Fez |
+| 9 | The Travels of Ibn Battuta: Side Trips | ORIAS, Universitas California, Berkeley | Diakses 24 Des 2026 | 24 Des 2026 | https://orias.berkeley.edu/resources-teachers/travels-ibn-battuta/travels-ibn-battuta-side-trips | Pernikahan di Damascus (putra tidak jumpai), India (putri), Maladewa (beberapa istri, putra ditinggalkan bersama ibu), anak dengan budawi (Yunani dan India) |
 
 ## Catatan metode
 
@@ -121,9 +135,9 @@
 - Tidak ada kutipan dramatis yang diciptakan sendiri; kutipan dalam riset diambil langsung dari halaman sumber yang dibuka.
 - File `daftar-situs-terpercaya.md` di folder ini mencatat identitas situs yang digunakan sesuai standar verifikasi proyek.
 
-## Status pencarian pertanyaan (Q02–Q11)
+## Status pencarian pertanyaan (Q02–Q12)
 
-Tanggal pemeriksaan: 24 Desember 2026 (WIB). Q01 sudah berstatus `verified` dan tidak di-riset ulang. Q02–Q11 diubah dari `planned` ke `verified` setelah jawaban pasangannya dibuat di `riset/`. Seluruh sumber utama tetap yang sudah tercatat; tidak ada situs baru.
+Tanggal pemeriksaan: 24 Desember 2026 (WIB). Q01 sudah berstatus `verified` dan tidak di-riset ulang. Q02–Q11 diubah dari `planned` ke `verified` setelah jawaban pasangannya dibuat di `riset/`. Q12 diubah dari `pending` ke `verified` setelah jawaban pasangannya dibuat di `riset/`. Seluruh sumber utama tetap yang sudah tercatat; tidak ada situs baru ditambahkan ke `daftar-situs-terpercaya.md` (Fordham University Medieval Sourcebook direferensikan sebagai kutipan asli Rihla tetapi identitas situsnya tidak dapat diverifikasi dari halaman resmi About).
 
 | ID | Pertanyaan | File jawaban | Status | Catatan utama |
 |---|---|---|---|---|
@@ -137,6 +151,7 @@ Tanggal pemeriksaan: 24 Desember 2026 (WIB). Q01 sudah berstatus `verified` dan 
 | Q09 | Keandalan Rihla | `riset/Q09-keandalan-rihla.answer.md` | verified | Dictation 1354, Ibn Juzayy, peminjaman Ibn Jubayr, denger-denger, reputasi "liar" vs pembela, dampak kecil sebelum abad ke-19; tidak semua bagian pengalaman langsung |
 | Q10 | Penjelajah atau pejabat | `riset/Q10-penjelajah-atau-pejabat.answer.md` | verified | Kombinasi qadi/dutaben/penjelajah; jabatan sebelum 1325 dan sesudah Rihla tidak terkonfirmasi; frasa "little formal education" ambigu |
 | Q11 | Warisan sejarah | `riset/Q11-warisan-sejarah.answer.md` | verified | Nilai sumber sosial-politik, keterbatasan, dampak abad ke-19, warisan modern; 60 sultan/2.000 tokoh hanya dari The Conversation; makam diperdebatkan |
+| Q12 | Kehidupan pernikahan dan keluarga | `riset/Q12-kehidupan-pernikahan.answer.md` | verified | Pernikahan di Sfax (1325–1326), putri mahasiswa Fez, Damascus (putra tidak jumpai), India (putri), Maladewa (beberapa istri, putra ditinggalkan bersama ibu), anak dengan budawi (Yunani dan India); jumlah pernikahan pasti belum terkonfirmasi (4/6/9/10), nama istri tidak tercatat, tidak ada bukti pernikahan pasca-pulang Maroko |
 
 ### Perbedaan sumber yang perlu dicatat
 - Delhi: The Conversation 1333 dan tujuh tahun; ORIAS akhir 1334–1341. Naskah memakai rentang ORIAS.
