@@ -128,7 +128,16 @@ Madu memang sangat tahan lama,|tetapi bukan berarti|tidak bisa rusak.""".split("
 CAP=[]
 for i,line in enumerate(C):
     ps=line.split("|"); n=[len(p)+(8 if p[-1] in ".?" else 0) for p in ps]; a=T[i]+(.25 if i else 0); span=T[i+1]-.2-a
-    for p,k in zip(ps,n): e=a+span*k/sum(n); CAP.append((a,e,p)); a=e
+    for p,k in zip(ps,n):
+        e=a+span*k/sum(n)
+        words=p.split()
+        if words:
+            wtotal=sum(len(w) for w in words) or len(words)
+            for w in words:
+                we=a+(e-a)*len(w)/wtotal
+                CAP.append((a,we,w)); a=we
+        else:
+            CAP.append((a,e,p)); a=e
 def at(i,phrase):
     for a,e,p in CAP:
         if phrase in p and a>=T[i]-.1: return a-T[i]
