@@ -14,6 +14,8 @@ Hingga kini, reverse osmosis masih mendominasi... sekitar 70 persen kapasitas de
 
 Air hasil desalinasi aman diminum... asalkan diperlakukan dan diremineralisasi sesuai standar WHO.
 
+Biaya desalinasi air laut berkisar sekitar 0,45 hingga 2,50 dolar per meter kubik, tergantung skala dan energi.
+
 Tapi tidak semua air laut berubah jadi air tawar. Dari 100 persen air laut, hanya sekitar 40 sampai 50 persen yang jadi air tawar.
 
 Sisanya? Air pekat... yang harus dibuang dengan hati-hati, karena berdampak ke lingkungan.

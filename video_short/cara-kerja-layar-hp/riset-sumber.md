@@ -33,7 +33,7 @@ Tanggal pemeriksaan: 24 Desember 2026
 | 23 | IBM Simon mahal: harga $1.100, atau $900 dengan kontrak 2 tahun BellSouth, kemudian turun menjadi $600. | Terverifikasi | TIME | Harga $1.100; kontrak 2 tahun $900; harga akhirnya turun menjadi $600. |
 | 24 | Sebagian besar hp layar sentuh tahun 2000-an menggunakan layar resistif yang memerlukan stylus dan tekanan, bukan bisa disentuh jari seperti layar kapasitif modern. | Terverifikasi | Nagaswara FM, TIME | IBM Simon menggunakan layar sentuh resistif yang membutuhkan stylus untuk menavigasi menu; sebagian besar perangkat layar sentuh masa itu resistif dan memerlukan tekanan. |
 | 25 | Layar kapasitif (tanpa stylus, seperti hp modern) baru populer setelah iPhone diluncurkan tahun 2007; sebelumnya LG Prada (2006/2007) menjadi hp kapasitif pertama namun mahal ($777). | Terverifikasi | Wikipedia LG Prada, CNET via Facebook, TIME | LG Prada adalah perangkat seluler pertama dengan layar sentuh kapasitif, tidak membutuhkan stylus; LG Prada Phone dijual seharga $777 dan terjual lebih dari satu juta unit. |
-| 26 | Tahun 2000-an didominasi hp dengan tombol fisik (BlackBerry, Palm Treo, Windows Mobile, Nokia), bukan layar sentuh. | Terverifikasi | TIME, Wikipedia Palm | Tombol fisik masih menjadi standar; Palm Treo dan Windows Mobile menggunakan tombol fisik dengan layar kecil; iPhone (2007) baru mengubah paradigma dengan layar sentuh penuh tanpa tombol fisik. |
+| 26 | Tahun 2000-an didominasi hp dengan tombol fisik (BlackBerry, Palm Treo, Windows Mobile, Nokia), bukan layar sentuh. | Terverifikasi | TIME, Wikipedia Palm | Tombol fisik masih menjadi standar; Palm Treo dan Windows Mobile menggunakan tombol fisik dengan layar kecil; iPhone (2007) baru mengubah paradigma dengan layar sentuh penuh tanpa tombol fisik. |\n| 27 | Sarung tangan atau penghalang yang tidak menghantarkan listrik (insulator) mencegah layar kapasitif mendeteksi sentuhan, karena sinyal listrik dari jari tidak sampai ke layar. | Terverifikasi | KTC, detikEdu | Material insulator seperti kain, kulit, karet menghalangi sinyal listrik; layar tidak dapat mendeteksi sentuhan dengan jelas. |\n| 28 | Beberapa sarung tangan khusus masih bisa mengoperasikan layar sentuh karena ujung jari dilengkapi bahan konduktif yang mentransfer sinyal listrik. | Terverifikasi | Disway/Riau | Sarung tangan dengan material konduktif atau benang konduktif di ujung jari memungkinkan sensor kapasitif mendeteksi sentuhan. |\n| 29 | Apakah penghalang mengganggu sentuhan tergantung pada bahan dan ketebalannya; kain tipis kadang masih bekerja, sedangkan kain tebal, kulit, dan karet biasanya memblokir sepenuhnya. | Terverifikasi | KTC, detikEdu | Bahan insulator yang tebal lebih sulit melewatkan sinyal listrik; bahan tipis atau konduktif masih bisa terdeteksi. |
 
 ## Detail Sumber
 
@@ -187,6 +187,32 @@ Tanggal pemeriksaan: 24 Desember 2026
   - Harga $777.
   - Terjual lebih dari satu juta unit.
 - **Konteks/Keterbatasan:** Artikel berita teknologi; harga $777 adalah satu titik data dari salah satu model, tidak mewakili semua hp kapasitif masa itu.
+
+### Sumber 11 — KTC, "Why Gloves Don't Work on Your Capacitive Touch Screen"
+
+- **Judul:** Why Gloves Don't Work on Your Capacitive Touch Screen
+- **Penerbit/Penulis:** KTC
+- **Tanggal publikasi:** (lihat halaman)
+- **Tanggal diakses:** 24 Desember 2026
+- **Tautan:** https://us.ktcplay.com/blogs/support-tips/why-gloves-dont-work-on-capacitive-touch-screens
+- **Digunakan untuk:** Klaim 27, 29
+- **Bagian bukti:**  
+  - Capacitive touch screens stop working with gloves because the material is an insulator that blocks electrical signals.  
+  - If the material is not conductive, the screen cannot "see" your touch clearly enough to register a tap, swipe, or pinch.  
+  - Wool, cotton, rubber, synthetic fabric, and many untreated leathers reduce the signal.
+- **Konteks/Keterbatasan:** Artikel support dari produsen monitor; penjelasan umum tentang kapasitif dan glove, bukan spesifik untuk merek HP tertentu.
+
+### Sumber 12 — Disway/Riau, "Mengapa Ada Sarung Tangan yang Bisa Dipakai untuk Mengoperasikan Layar Sentuh HP"
+
+- **Judul:** Mengapa Ada Sarung Tangan yang Bisa Dipakai untuk Mengoperasikan Layar Sentuh HP
+- **Penerbit/Penulis:** Disway / Riau
+- **Tanggal publikasi:** (lihat halaman)
+- **Tanggal diakses:** 24 Desember 2026
+- **Tautan:** https://riau.disway.id/lifestyle/read/3767/mengapa-ada-sarung-tangan-yang-bisa-dipakai-untuk-mengoperasikan-layar-sentuh-hp/30
+- **Digunakan untuk:** Klaim 28
+- **Bagian bukti:**  
+  - Sarung tangan tertentu dapat digunakan untuk mengoperasikan layar HP karena dilengkapi material konduktif yang memungkinkan sensor kapasitif mendeteksi sentuhan.
+- **Konteks/Keterbatasan:** Artikel gaya hidup; tidak memberikan spesifikasi teknis sensor atau daftar bahan konduktif yang digunakan.
 
 ## Catatan Tambahan
 

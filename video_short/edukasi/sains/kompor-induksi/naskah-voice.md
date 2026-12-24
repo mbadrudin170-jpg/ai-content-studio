@@ -14,6 +14,8 @@ Cara sederhana: coba tempelkan magnet di dasar panci. Jika menempel, besar kemun
 
 Wajan tidak menempel ke kompor. Wajan hanya diletakkan di atas permukaan kaca. Di bawah kaca ada kumparan kawat yang dialiri listrik bolak-balik sangat cepat, menghasilkan medan magnet. Medan itulah yang memanaskan dasar wajan — bukan kompor yang menarik wajan ke atasnya.
 
+Dan ini juga tidak sama dengan memanggang atau grill. Kompor induksi memanaskan wajan terlebih dahulu, lalu panas baru berpindah ke makanan. Sedangkan memanggang memanaskan makanan secara langsung dari api atau sumber panas di bawahnya, biasanya menghasilkan rasa asap dan tekstur kulit renyah. Jadi kompor induksi bukan alat memanggang.
+
 Perhatian: kompor tidak memanaskan kaca secara langsung. Tapi kaca bisa panas karena menyentuh panci panas. Jadi, jangan menyentuh permukaan kompor setelah panci dilepas.
 
 Secara historis, kompor induksi bukan ide baru. Patent pertama datang dari Arthur Francis Berry di Inggris, tahun 1906. Baru populer dan komersial pada tahun 1970-an, lewat Westinghouse.

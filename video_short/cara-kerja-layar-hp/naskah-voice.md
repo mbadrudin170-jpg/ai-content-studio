@@ -78,6 +78,16 @@ Karena kain tidak menghantarkan listrik.
 
 Jadi layar tidak merasakan perubahan apa pun.
 
+Tapi kadang masih bisa, kalau penghalangnya tipis atau terbuat dari bahan yang menghantarkan listrik.
+
+Ada sarung tangan khusus dengan ujung jari konduktif.
+
+Tapi kain tebal, kulit, dan karet biasanya blokir sinyal.
+
+Layar butuh kontak langsung dengan muatan listrik dari tubuh kita.
+
+Jadi tergantung bahan penghalangnya.
+
 Tapi ada hal yang perlu diwaspadai.
 
 Layar HP memancarkan sinar biru, atau blue light.

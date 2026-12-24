@@ -34,6 +34,7 @@ Format target: video pendek/edukasi; durasi belum ditentukan
 | 22 | Kompor induksi lebih rendah risiko luka bakar dan polusi udara dalam ruangan dibanding kompor gas; tidak ada api terbuka dan tidak buang gas pembakaran. | Terverifikasi | Continental Hospitals | Tidak membakar bahan bakar, lebih bersih untuk udara dalam ruangan; hanya memanaskan peralatan masak, bukan seluruh permukaan, mengurangi risiko luka bakar tidak sengaja. |
 | 23 | Orang dengan pacemaker/implan elektronik harus menjaga jarak aman (mis. 60 cm) dari kompor dan berkonsultasi dokter; medan magnet dekat bisa mengganggu detak jantung implan. | Terverifikasi dengan konteks | PubMed/Irnich, BHF, Medtronic, FOPH | Risiko jika implan unipolar, kiri, dan berdiri terlalu dekat; panci tidak konsentrik; sarankan jarak minimal 60 cm dari zona pemanas. |
 | 24 | Wajan tidak menempel atau melekat ke kompor induksi saat memasak. Wajan hanya diletakkan di atas permukaan kaca; di bawah kaca ada kumparan kawat (biasanya tembaga) yang dialiri listrik bolak-balik berfrekuensi tinggi, menghasilkan medan magnet yang memicu arus di dasar wajan. Frekuensi tinggi mencegah gaya magnetis menggeser panci di permukaan kompor. | Terverifikasi | Explain That Stuff, Bosch | Kumparan logam di dalam kaca diaruhi arus bolak-balik; frekuensi tinggi mencegah gaya magnetis menggeser panci di cooktop. Wajan diletakkan di atas zona pemanas; tanpa panci, zona tetap dingin. |
+| 25 | Memasak dengan kompor induksi tidak sama dengan memanggang (grill). Kompor induksi memanaskan panci/wajan melalui medan magnet, lalu panas dipindahkan ke makanan via konduksi dan konveksi; memanggang memanaskan makanan secara langsung dengan panas dari api atau sumber panas di bawahnya, biasanya menghasilkan rasa asap dan tekstur kulit renyah. | Terverifikasi dengan konteks | Explain That Stuff, Serious Eats | Kompor induksi panas dihasilkan di dalam panci, bukan api langsung; grilling = pemanggangan dengan panas langsung, tekstur kulit renyah, rasa asap. Grill pan hanya mendekati hasil grill, tidak sama. |
 
 ## Catatan tambahan sejarah
 
@@ -113,11 +114,12 @@ Ada klaim bahwa kompor induksi diperkenalkan di Pameran Dunia Chicago 1933, teta
 - **Tanggal publikasi:** 8 April 2011, diperbarui 18 Agustus 2023  
 - **Tanggal diakses:** 24 Desember 2026  
 - **Tautan:** https://www.explainthatstuff.com/induction-cooktops.html  
-- **Digunakan untuk:** Klaim 5, 24
+- **Digunakan untuk:** Klaim 5, 24, 25
 - **Bagian bukti:**  
   - Kompor tidak memanaskan kaca secara langsung; kaca bisa panas karena kontak dengan panci panas.  
   - Jangan menyentuh kompor yang baru digunakan karena mungkin berbahaya panas dari panci di atasnya.  
   - Di dalam kaca ada kumparan logam yang diaruhi arus bolak-balik; arus bolak-balik berfrekuensi tinggi melalui kumparan; frekuensi tinggi mencegah gaya magnetis menggeser panci di cooktop; tanpa panci di zona pemanas, tidak ada panas yang dihasilkan.  
+  - Kompor induksi panas dihasilkan di dalam panci, bukan api langsung; beda dengan grilling yang memanaskan makanan secara langsung dari api/sumber panas di bawahnya.  
 - **Konteks/Keterbatasan:** Artikel penjelasan umum, bukan dokumentasi teknis pabrikan; gunakan sebagai ilustrasi, bukan sumber utama spesifikasi frekuensi atau daya.
 
 ### Sumber 6 — Wikipedia, “Daftar tegangan, frekuensi, dan colokan listrik menurut negara”
@@ -286,6 +288,19 @@ Ada klaim bahwa kompor induksi diperkenalkan di Pameran Dunia Chicago 1933, teta
 - **Bagian bukti:**  
   - Simpan perangkat setidaknya 60 cm (24 inci) dari zona pemanas ketika kompor induksi menyala.  
 - **Konteks/Keterbatasan:** Surat resmi produsen implan jantung; batas jarak spesifik untuk pengguna pacemaker Medtronic.
+
+### Sumber 19 — Serious Eats, “Do Grill Pans Actually Mimic Grilling? | Ask The Food Lab”
+
+- **Judul:** Do Grill Pans Actually Mimic Grilling? | Ask The Food Lab  
+- **Penerbit/Penulis:** Serious Eats  
+- **Tanggal publikasi:** tidak tercantum secara spesifik di cuplikan  
+- **Tanggal diakses:** 24 Desember 2026  
+- **Tautan:** https://www.seriouseats.com/ask-the-food-lab-do-grill-pans-actually-mimic-grilling  
+- **Digunakan untuk:** Klaim 25  
+- **Bagian bukti:**  
+  - Grilling = pemanggangan dengan panas langsung dari api/sumber panas di bawah makanan, memberikan tekstur kulit renyah dan rasa asap.  
+  - Grill pan (panggang teflon/pan dengan corak grill) hanya mendekati hasil grill, tidak sama dengan grill asli; hasilnya berbeda (lebih sedikit asap, tekstur berbeda).  
+- **Konteks/Keterbatasan:** Artikel penjelasan kuliner; cocok untuk membedakan memasak di wajan/kompor dengan pemanggangan (grill) asli.
 
 ## Catatan Tambahan
 
