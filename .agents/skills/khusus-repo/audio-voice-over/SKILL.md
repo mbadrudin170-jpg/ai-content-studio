@@ -66,6 +66,8 @@ Catatan: jangan memakai referensi `tag_voice.md` di root; file itu sudah tidak a
 ## Aturan penempatan tag
 
 - Tempel tag tepat sebelum kata atau bagian ucapan yang dipengaruhinya, misalnya `[angry] Jangan lakukan itu!`.
+- Tag boleh ditempatkan di antar kata/kalimat, bukan hanya di awal paragraf. Gunakan posisi yang paling tepat sesuai arahan universal (urutan ekspresi, lokasi perubahan, emosi, penekanan, jeda, vokalisasi, keberlanjutan). Jangan menumpuk semua tag di awal paragraf jika perubahan emosi/penekanan terjadi di tengah kalimat.
+- Gunakan tag sesuai kebutuhan; jangan berlebihan. Tambahkan tag hanya pada posisi perubahan emosi, penekanan, atau jeda yang memang diperlukan. Tidak setiap kalimat memerlukan tag.
 - Jangan menaruh tag sebagai metadata terpisah di atas dialog atau di heading.
 - Tag tidak wajib ada pada setiap kalimat. Gunakan hanya ketika ekspresi, vokalisasi, delivery, pacing, karakter, atau efek suara memang diperlukan.
 - Jika ekspresi berubah di tengah dialog, letakkan tag baru tepat sebelum bagian yang berubah.
