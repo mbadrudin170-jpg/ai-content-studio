@@ -26,6 +26,9 @@ Hasilnya dapat menjadi selingan, tambahan alur utama, calon Shorts, atau dikelua
 
 - [Q11 — Keluarga dan Silsilah Gajah Mada](pertanyaan/Q11-keluarga-dan-silsilah.md): Apakah sumber sejarah menyebut istri, anak, orang tua, atau hubungan keturunan Gajah Mada dengan Kertanagara?
 - [Q12 — Kekuasaan dan Relasi Politik](pertanyaan/Q12-kekuasaan-dan-relasi-politik.md): Seberapa besar wewenang seorang Mahapatih, siapa pendukung atau lawan politik Gajah Mada, dan apa bukti keterlibatannya dalam operasi militer?
+- [Q14 — Pahlawan atau Penguasa?](pertanyaan/Q14-pahlawan-atau-penguasa.md): Apakah Gajah Mada benar-benar seorang pahlawan, atau ia kemudian dikenang demikian oleh generasi setelahnya?
+- [Q15 — Kepribadian Gajah Mada](pertanyaan/Q15-kepribadian-gajah-mada.md): Apakah sumber sejarah memberi gambaran yang dapat dipercaya tentang sifat dan perilaku pribadinya?
+- [Q16 — Agama Gajah Mada](pertanyaan/Q16-agama-gajah-mada.md): Apa agama yang dianut Gajah Mada, dan adakah bukti yang memastikan keyakinan pribadinya?
 
 ## Aturan pengolahan
 
