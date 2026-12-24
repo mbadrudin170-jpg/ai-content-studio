@@ -1,7 +1,7 @@
 ---
 id: Q11
 title: Warisan Sejarah Ibnu Battuta
-status: planned
+status: verified
 target_section: Riset tematik
 shorts_candidate: false
 answer_file: riset/Q11-warisan-sejarah.answer.md

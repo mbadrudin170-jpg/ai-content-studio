@@ -14,7 +14,7 @@
 ### 2. Jabatan dan pekerjaan yang tercatat [FAKTA]
 - Delhi 1334–1341: qadi di bawah Sultan Muhammad bin Tughluq, direkrut "sight-unseen", gaji 5.000 dinar perak, dua asisten, tugas makam Qutb al-Din Mubarak, dan penagihan utang. [FAKTA — ORIAS, halaman Delhi]
 - Maladewa 1341–1344: qadi pada pemerintah setempat hampir sembilan bulan, dengan syarat transportasi dan ikatan perkawinan. [FAKTA — ORIAS, halaman Escape]
-- Tiongkok: ia diangkat menjadi besar kedutaan (ambassador) ke pengadilan Mongol, menyertai 15 utas China dan membawa hadiah. [FAKTA — ORIAS, halaman Delhi/Escape]
+- Tiongkok: ia diangkat menjadi besar duta ke pengadilan Mongol, menyertai 15 utas China dan membawa hadiah. [FAKTA — ORIAS, halaman Delhi/Escape]
 - Setelah Rihla: ORIAS menulis "He probably got a job as a qadi (judge), but we don't know where. Little is known about this period of his life." [KLAIM CATATAN — ORIAS, "Writing the Rihla: 1355"]
 - The Conversation menutukan ia menjabat hakim di beberapa tempat setelah pulang dan wafat sekitar 1368–9 sambil menjabat hakim di Maroko. Ini lebih spesifik daripada ORIAS; perlu diperlakukan sebagai klaim yang tidak dikonfirmasi oleh sumber primer yang dibuka. [KLAIM CATATAN — perbedaan sumber]
 

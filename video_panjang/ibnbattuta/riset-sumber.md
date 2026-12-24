@@ -120,3 +120,30 @@
 - Angka jarak (75.000 batu) dan jumlah negara (44) adalah estimasi konvensional dari ORIAS; dikoreksi dengan catatan bahwa The Conversation mencantumkan 73.000 batu dan lebih dari 50 negara.
 - Tidak ada kutipan dramatis yang diciptakan sendiri; kutipan dalam riset diambil langsung dari halaman sumber yang dibuka.
 - File `daftar-situs-terpercaya.md` di folder ini mencatat identitas situs yang digunakan sesuai standar verifikasi proyek.
+
+## Status pencarian pertanyaan (Q02–Q11)
+
+Tanggal pemeriksaan: 24 Desember 2026 (WIB). Q01 sudah berstatus `verified` dan tidak di-riset ulang. Q02–Q11 diubah dari `planned` ke `verified` setelah jawaban pasangannya dibuat di `riset/`. Seluruh sumber utama tetap yang sudah tercatat; tidak ada situs baru.
+
+| ID | Pertanyaan | File jawaban | Status | Catatan utama |
+|---|---|---|---|---|
+| Q02 | Perjalanan yang berubah menjadi 29 tahun | `riset/Q02-perjalanan-29-tahun.answer.md` | verified | Kronologi ORIAS 1325–1355; 29 tahun adalah estimasi retrospektif; 75.000 batu/44 negara vs 73.000/50+ negara |
+| Q03 | Bahaya dan risiko perjalanan | `riset/Q03-bahaya-perjalanan.answer.md` | verified | Kekerasan istana, gua lima bulan, perampokan, tenggelamnya kapal, perompak, bahaya gurun, penyakit; sebagian dari Rihla |
+| Q04 | Menjadi hakim di negeri asing | `riset/Q04-hakim-di-negeri-asing.answer.md` | verified | Delhi sight-unseen, gaji 5.000 dinar, dua asisten, makam Qutb, qadi Maladewa, kemungkinan pekerjaan setelah Rihla; The Conversation 1333/7 tahun dan 1,5 tahun vs ORIAS |
+| Q05 | Kehidupan di Maladewa | `riset/Q05-kehidupan-di-maladewa.answer.md` | verified | 26 atoll, ekonomi serat kelapa/kerang cowrie, qadi hampir 9 bulan, perkawinan/ceraian, reforma hukum yang gagal; The Conversation 1,5 tahun |
+| Q06 | Perbedaan budaya | `riset/Q06-perbedaan-budaya.answer.md` | verified | India, Maladewa, Tiongkok, Mali; pemisahan pengamatan, penilaian pribadi, dan cerita pihak ketiga; detail The Conversation sebagian belum terverifikasi |
+| Q07 | Sejauh mana menjelajahi Tiongkok | `riset/Q07-kisah-perjalanan-ke-tiongkok.answer.md` | verified | Chittagong–Sylhet–Samudra–Quanzhou (±40 hari), Hangzhou/Fuzhou; Beijing samar dan banyak sejarawan meragukan; The Conversation menyebut Guangzhou vs ORIAS Quanzhou |
+| Q08 | Kerajaan Mali | `riset/Q08-kerajaan-mali.answer.md` | verified | Mansa Musa 1307–1332, ekonomi emas, rute 1351–1352, Mansa Sulayman, delapan bulan, Timbuktu, pulang Fez 1354; kanibal adalah cerita yang didengar |
+| Q09 | Keandalan Rihla | `riset/Q09-keandalan-rihla.answer.md` | verified | Dictation 1354, Ibn Juzayy, peminjaman Ibn Jubayr, denger-denger, reputasi "liar" vs pembela, dampak kecil sebelum abad ke-19; tidak semua bagian pengalaman langsung |
+| Q10 | Penjelajah atau pejabat | `riset/Q10-penjelajah-atau-pejabat.answer.md` | verified | Kombinasi qadi/dutaben/penjelajah; jabatan sebelum 1325 dan sesudah Rihla tidak terkonfirmasi; frasa "little formal education" ambigu |
+| Q11 | Warisan sejarah | `riset/Q11-warisan-sejarah.answer.md` | verified | Nilai sumber sosial-politik, keterbatasan, dampak abad ke-19, warisan modern; 60 sultan/2.000 tokoh hanya dari The Conversation; makam diperdebatkan |
+
+### Perbedaan sumber yang perlu dicatat
+- Delhi: The Conversation 1333 dan tujuh tahun; ORIAS akhir 1334–1341. Naskah memakai rentang ORIAS.
+- Maladewa: The Conversation sekitar satu setengah tahun; ORIAS hampir sembilan bulan. Naskah memakai ORIAS.
+- Badai kapal: The Conversation 1345 di pesisir Calcutta; ORIAS 1341 di Calicut. Naskah memakai ORIAS.
+- Tiongkok: The Conversation menyebut Guangzhou; ORIAS menyebut Quanzhou. Keduanya dibahas; naskah memakai Quanzhou.
+- Wafat/kuburan: The Conversation menutukan wafat sambil menjabat hakim dan dikubur di Tangier; ORIAS menutukan makam tak berlabel yang tidak dapat dikonfirmasi. Naskah memakai versi ORIAS.
+- Jumlah haji: The Conversation menyebut enam kali; riset tidak memakai angka pasti karena sumber berbeda-beda.
+- Warisan: The Conversation menutukan museum Tangier dan Tahun Ibn Battuta 1996–1997; ORIAS menekankan bandara, krunik bulan, dan makam tak berlabel. Keduanya bisa dicatat sebagai warisan modern dengan keterangan sumber.
+- Angka 60 sultan/2.000 tokoh hanya ada di The Conversation; belum terverifikasi di sumber primer dan sebaiknya tidak dipakai tanpa konfirmasi tambahan.
