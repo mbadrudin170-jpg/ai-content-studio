@@ -1,6 +1,6 @@
 Halo. Ada hari yang selalu diingat oleh bangsa Indonesia, yaitu tanggal 17 Agustus 1945. Pada hari itu, kemerdekaan Indonesia dinyatakan kepada seluruh dunia.
 
-Tapi sebelum tanggal itu tiba, situasi sangat tegang. Jepang yang menduduki Indonesia baru saja mengalami kekalahan setelah bom atom jatuh di Hiroshima pada 6 Agustus dan di Nagasaki pada 9 Agustus 1945. Pemerintahan Jepang di Indonesia, yang dulu bernama BPUPK, diganti nama menjadi PPKI pada 6 Agustus 1945 juga.
+Tapi sebelum tanggal itu tiba, situasi sangat tegang. Jepang yang menduduki Indonesia baru saja mengalami kekalahan setelah bom atom jatuh di Hiroshima pada 6 Agustus dan di Nagasaki pada 9 Agustus 1945. Badan yang dulu bernama BPUPK, dibentuk oleh pemerintah pendudukan Jepang, diganti nama menjadi PPKI pada 6 Agustus 1945 juga.
 
 Di sisi lain, pemuda di Indonesia dorong agar proklamasi segera dilakukan. Chaerul Saleh, Sukarni, dan Wikana adalah beberapa tokoh yang menekan agar Soekarno dan Hatta segera menyatakan kemerdekaan. Tetapi golongan tua, termasuk Soekarno, Hatta, dan Ahmad Soebardjo, khawatir akan pertumpahan darah dan menolak terburu-buru.
 
@@ -12,7 +12,7 @@ Rencana awalnya pembacaan akan dilakukan di Lapangan Ikada, tetapi alasan keaman
 
 Pada 17 Agustus 1945, pukul 10.00 pagi, acara dimulai secara sederhana, tanpa protokol yang rumit. Soekarno membacakan pidato pembuka lalu naskah proklamasi. Mohammad Hatta datang lima menit sebelum acara dan keduanya berpakaian putih. Hatta tidak membaca naskah, hanya diampingi dan menandatangani.
 
-Isi inti naskah proklamasi lautet: "Kami bangsa Indonesia dengan ini menjatakan kemerdekaan Indonesia. Hal-hal yang mengenai pemindahan kekoeasaan, dll., diselenggarakan dengan cara saksama dan dalam tempo yang sesingkat-singkatnya. Jakarta, hari 17 bulan 8 tahun 05. Atas nama bangsa Indonesia. Soekarno/Hatta."
+Isi inti naskah proklamasi dinyatakan: "Kami bangsa Indonesia dengan ini menjatakan kemerdekaan Indonesia. Hal-hal yang mengenai pemindahan kekoeasaan, dll., diselenggarakan dengan cara saksama dan dalam tempo yang sesingkat-singkatnya. Jakarta, hari 17 bulan 8 tahun 05. Atas nama bangsa Indonesia. Soekarno/Hatta."
 
 Di sini, "tahun 05" tidak berarti tahun 2005, melainkan tahun 2605 menurut penanggalan Jepang.
 
@@ -20,7 +20,7 @@ Setelah naskah dibacakan, Bendera Sang Saka Merah Putih yang jahitan oleh Nyonya
 
 Sesudah proklamasi, pada 18 Agustus 1945, PPKI mengesahkan Undang-Undang Dasar 1945. Soekarno dipilih sebagai presiden dan Mohammad Hatta sebagai wakil presiden. Berita proklamasi menyebar melalui Kantor Berita Domei, yang kemudian dikenal sebagai ANTARA, serta melalui koran dan plakat.
 
-Selama Revolusi Nasional dari 1945 hingga 1949, Indonesia mempertahankan kemerdekaannya. Perserikatan Bangsa-Bangsa atau PBB mengakui 27 Desember 1949 sebagai tanggal kemerdehana Indonesia secara de jure. Sementara itu, Pemerintah Belanda menyatakan menerima 17 Agustus 1945 sebagai tanggal kemerdehana Indonesia secara de facto pada tahun 2005.
+Selama Revolusi Nasional dari 1945 hingga 1949, Indonesia mempertahankan kemerdekaannya. Perserikatan Bangsa-Bangsa atau PBB mengakui 27 Desember 1949 sebagai tanggal kemerdekaan Indonesia secara de jure. Sementara itu, Pemerintah Belanda menyatakan menerima 17 Agustus 1945 sebagai tanggal kemerdekaan Indonesia secara de facto pada tahun 2005.
 
 Pada 18 Juni 1946, 17 Agustus ditetapkan sebagai hari libur nasional.
 
