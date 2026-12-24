@@ -13,9 +13,20 @@ answer_file: riset/Q02-perjalanan-29-tahun.answer.md
 
 Mengapa perjalanan Ibnu Battuta yang bermula dengan tujuan berhaji berkembang menjadi perjalanan panjang selama puluhan tahun?
 
+## Pertanyaan Turunan
+
+1. Apa tujuan awal keberangkatannya dari Tangier pada 1325?
+2. Apakah sejak awal ia berniat menjelajahi banyak negeri, atau hanya merencanakan perjalanan haji?
+3. Apa yang membuatnya melanjutkan perjalanan setelah menunaikan haji?
+4. Bagaimana pertemuan dengan ulama, penguasa, pekerjaan, dan kesempatan perjalanan memengaruhi rute berikutnya?
+5. Apakah alasan dan tujuan perjalanannya berubah dari satu wilayah ke wilayah lain?
+6. Kapan ia memutuskan kembali ke Maroko, dan apa yang diketahui tentang kepulangannya?
+
 ## Target Verifikasi
 
-- Kronologi keberangkatan, titik perubahan rute, durasi perjalanan menurut sumber, serta bagian yang berasal dari perhitungan atau tradisi biografi.
+- Kronologi keberangkatan, tujuan haji, titik perubahan rute, durasi perjalanan menurut sumber, serta bagian yang berasal dari perhitungan atau tradisi biografi.
+- Bedakan tujuan awal yang tercatat dari alasan perjalanan berikutnya; jangan menganggap seluruh perjalanan 29 tahun telah direncanakan sejak awal.
+- Jangan menyimpulkan motif batin tanpa bukti langsung dari sumber.
 - Cantumkan tanggal, angka, rute, dan istilah dengan rujukan yang dapat diperiksa.
 - Bedakan fakta sejarah, klaim dalam Rihla, dan hal yang masih diperdebatkan.
 
