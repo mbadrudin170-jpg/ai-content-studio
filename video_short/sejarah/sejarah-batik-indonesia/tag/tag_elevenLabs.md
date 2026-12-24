@@ -3,6 +3,8 @@
 Dokumen referensi tag resmi untuk file TTS provider ElevenLabs.
 Format tag: `[...]` (kurung siku).
 
+Sumber verifikasi: https://elevenlabs.io/docs/overview/capabilities/text-to-speech/best-practices (dibaca 24 Des 2026).
+
 ## Tag emosi
 - [happy]
 - [sad]
