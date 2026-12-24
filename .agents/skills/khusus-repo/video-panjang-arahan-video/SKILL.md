@@ -76,7 +76,7 @@ Jika sound effect harus muncul tepat ketika narator mengucapkan kata atau frasa 
 
 ## Arahan animasi dan audio per adegan
 
-Setelah arahan visual utama selesai, susun atau perbarui `arahan-animasi.md` sebagai dokumen pelengkap. Dokumen ini tidak mengulang storyboard, prompt, komposisi, kamera, atau detail visual yang sudah ada di `arahan-video.md`. Isinya menjelaskan perilaku gerak objek dan rancangan audio pendukung yang tidak mengubah pemicu SFX terikat narasi:
+Setelah arahan visual utama selesai, susun atau perbarui `arahan-animasi.md` sebagai dokumen pelengkap. Dokumen ini tidak mengulang storyboard, prompt, komposisi, kamera, atau detail visual yang sudah ada di `arahan-video.md`. Isinya menjelaskan perilaku gerak objek dan rancangan audio pendukung yang tidak mengubah pemicu SFX terikat narasi. `arahan-animasi.md` disusun sebagai prompt untuk Claude AI: instruksi langsung, terstruktur, dan dapat dijalankan.
 
 - **Musik latar:** karakter/genre, suasana, tempo, intensitas, bagian mulai/berhenti, perubahan, dan transisi antarbagian. Musik harus mendukung emosi narasi tanpa memaksakan suasana yang tidak sesuai.
 - **Ambience:** suara lingkungan seperti angin, hujan, hutan, air, keramaian, atau suasana ruang; tentukan lokasi, intensitas, kontinuitas, dan kapan berubah.

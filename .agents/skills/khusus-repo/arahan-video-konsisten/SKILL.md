@@ -55,6 +55,7 @@ Bila file referensi tidak relevan dengan topik, catat alasannya singkat dan lanj
 7. Prompt gambar/video harus dapat dijalankan generator dan tidak mengarang parameter, angka, atau fakta.
 8. Satu klip sebaiknya memiliki satu aksi utama; rangkaian klip harus membentuk alur, bukan kumpulan adegan terpisah.
 9. Prinsip di `arahan-animasi.md` adalah panduan fleksibel, bukan kunci mutlak; saat generate, penyesuaian gerakan, timing, dan detail diperbolehkan selama tetap selaras dengan `arahan-video.md` dan tidak merusak konsistensi visual.
+10. `arahan-animasi.md` disusun sebagai prompt untuk Claude AI: instruksi langsung, terstruktur, dan dapat dijalankan, bukan catatan bebas.
 10. Subtitle/caption: tampilkan teks singkat dan menarik (highlight kata kunci) sinkron dengan narasi, font bersih, kontras tinggi, ukuran tidak terlalu besar, tanpa mengubah isi naskah. Batasi maksimal 1–2 baris. Untuk video vertikal pendek, satu caption satu baris dengan maksimal 4 kata; kalimat panjang dipecah menjadi caption berurutan, dan kata dalam satu caption muncul bersamaan. Data timing per kata boleh dipakai untuk memicu gerakan, tetapi tampilan caption digabung per baris. Posisi tidak masuk 40% bagian bawah frame: minimal 40% dari tepi bawah (sekitar 40–60% dari tinggi frame dari atas), aman dari tombol/UI platform, dan konsisten.
 11. Setiap konten wajib memiliki file metadata khusus (misal `metadata-publikasi.md`) berisi judul, deskripsi, tag, dan kategori untuk kebutuhan publikasi.
 
