@@ -24,6 +24,10 @@ Tanggal pemeriksaan: 24 Desember 2026
 | 14 | Cahaya merah relatif aman bagi mata manusia dibandingkan cahaya biru atau UV. | Terverifikasi | Maverick Label | Cahaya merah pada 650 nm relatif aman untuk mata, tidak seperti cahaya biru atau UV yang dapat merusak retina. |
 | 15 | Barcode yang dicetak dengan tinta merah, oranye, kuning, atau cokelat muda tidak terbaca oleh scanner merah karena warna-warna tersebut memantulkan cahaya merah seperti putih. | Terverifikasi | GS1 US, Scanbot SDK, Maverick Label | Bar merah, oranye, kuning, dan cokelat muda memantulkan cahaya merah sehingga menjadi "tidak terlihat" oleh scanner. |
 | 16 | Tidak semua scanner menggunakan cahaya merah: imager 2D (kamera) bisa menggunakan cahaya putih atau infrared. | Terverifikasi | explainthatstuff.com, Maverick Label | Imager 2D menggunakan kamera untuk memotret barcode lalu menganalisisnya secara digital; beberapa model menggunakan cahaya putih atau infrared. |
+| 17 | Barcode EAN-13 terdiri dari 13 digit: kode negara (2–3 digit), kode produsen (4–5 digit), kode produk (5 digit), dan check digit (1 digit). | Terverifikasi | karuvigal.com, barcode.onl, Zebra | Struktur EAN-13: digit 1–3 kode negara/wilayah, digit 4–7/8 kode produsen, digit 8–12 kode produk, digit 13 check digit. |
+| 18 | Check digit (digit terakhir barcode) dihitung secara matematis dari 12 digit lainnya untuk mendeteksi kesalahan pemindaian. | Terverifikasi | upcdatabase.org, Honeywell, Wikipedia | Jika barcode dipindai secara keliru, check digit tidak cocok dan sistem menolak pembacaan. |
+| 19 | Dua set garis tipis (guard bars) di awal, tengah, dan akhir barcode membantu scanner mendeteksi batas kode dan orientasinya. | Terverifikasi | explainthatstuff.com | Guard bars menunjukkan di mana barcode dimulai dan berakhir, serta membantu scanner menentukan arah pembacaan. |
+| 20 | Setiap digit dalam barcode direpresentasikan oleh 7 blok berukuran sama yang diwarnai hitam atau putih. | Terverifikasi | explainthatstuff.com | Pola 7 blok per digit dirancang agar tidak bisa tertukar meskipun barcode dibalik. |
 
 ## Detail Sumber
 

@@ -23,6 +23,10 @@ Tanggal pemeriksaan: 24 Desember 2026
 | 13 | Warna layar dihasilkan oleh unsur tanah jarang seperti europium (merah/biru) dan terbium (hijau). | Terverifikasi | C&EN / ACS | Unsur tanah jarang seperti europium untuk merah/biru dan terbium untuk hijau digunakan untuk menghasilkan warna layar. |
 | 14 | Beberapa HP menggunakan polikarbonat (plastik) untuk panel belakang, bukan kaca. | Terverifikasi | Hybrid.co.id | Samsung Galaxy S21 standar menggunakan panel belakang polikarbonat; beberapa ponsel lawas menggunakan plastik sebagai penutup layar. |
 | 15 | Layar lipat (foldable) menggunakan kaca ultratebal dilapis pelindung polimer seperti colorless polyimide (CPI) atau polyethylene terephthalate (PET). | Terverifikasi | C&EN / ACS | Layar lipat menggunakan kaca ultratebal dengan pelindung polimer seperti colorless polyimide (CPI) atau polyethylene terephthalate (PET). |
+| 16 | Layar HP memancarkan sinar biru (blue light), termasuk high-energy visible light dengan panjang gelombang 415–455 nm. | Terverifikasi | Alodokter | Blue light termasuk HEV (high-energy visible light), panjang gelombang 415–455 nm, energi paling tinggi. |
+| 17 | Paparan blue light berlebihan dari layar HP dapat menyebabkan mata lelah, mata kering, penglihatan kabur, dan sakit mata. | Terverifikasi | Alodokter | Mata sulit fokus, otot mata bekerja lebih keras, jarang berkedip, kelembapan mata berkurang. |
+| 18 | Blue light di malam hari menekan produksi hormon melatonin, sehingga mengganggu siklus tidur dan menyebabkan susah tidur. | Terverifikasi | Alodokter | Melatonin dilepaskan saat menjelang tidur; paparan blue light di malam hari menekan produksinya. |
+| 19 | Paparan blue light terus-menerus dapat meningkatkan risiko degenerasi makula dan gangguan penglihatan di usia lanjut. | Terverifikasi | Alodokter | Merusak jaringan dalam bola mata, khususnya makula di belakang mata. |
 
 ## Detail Sumber
 
