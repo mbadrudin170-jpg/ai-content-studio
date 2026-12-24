@@ -2,19 +2,22 @@
 
 Repository ini mengelola materi teks untuk produksi animasi AI dengan **video panjang sebagai konten utama**, sekaligus mendukung Shorts sebagai format konten tersendiri. Shorts dapat dibuat melalui clipping video panjang atau diproduksi secara mandiri dari topik baru.
 
-## Struktur topik
+## Struktur folder konten
 
-Setiap topik memiliki folder sendiri di `topik/`, dengan nama huruf kecil dan tanda hubung.
+Materi video panjang disimpan di `video_panjang/`, sedangkan Shorts mandiri disimpan di `video_short/`. Setiap topik memiliki folder sendiri dengan nama huruf kecil dan tanda hubung.
 
 ```text
-topik/
-├── saham/
-│   ├── naskah-voice.md
-│   ├── arahan-video.md
-│   └── riset-sumber.md  # bila diperlukan
-└── teknologi-ai/
+video_panjang/
+└── kertas/
     ├── naskah-voice.md
-    └── arahan-video.md
+    ├── arahan-video.md
+    ├── kerangka.md
+    └── riset-sumber.md  # bila diperlukan
+
+video_short/
+└── cara-kerja-layar-hp/
+    ├── naskah-voice.md
+    └── riset-sumber.md  # bila diperlukan
 ```
 
 - `naskah-voice.md`: hanya teks ucapan final untuk generator suara.
@@ -51,7 +54,7 @@ GitHub hanya menyimpan materi teks dan dokumentasi produksi. Simpan secara lokal
 - video Shorts hasil clipping;
 - seluruh media dan hasil editing lainnya.
 
-Jangan membuat folder `shorts/`. Materi teks Shorts mandiri disimpan di dalam folder topik masing-masing pada `topik/`. Jangan mengunggah media besar ke repository.
+Jangan membuat folder `shorts/`. Materi teks Shorts mandiri disimpan di dalam folder masing-masing pada `video_short/`. Jangan mengunggah media besar ke repository.
 
 ## Standar konten
 
@@ -62,4 +65,4 @@ Jangan membuat folder `shorts/`. Materi teks Shorts mandiri disimpan di dalam fo
 - Klaim faktual wajib diverifikasi dan dapat ditelusuri ke sumber.
 - Gaya visual dan kontinuitas harus direncanakan untuk keseluruhan video.
 
-Baca `AGENTS.md` dan `topik/README.md` sebelum membuat materi. Skill Kilo Code berada di `.agents/skills/`, sedangkan command berada di `.kilo2/commands/`.
+Baca `AGENTS.md` sebelum membuat materi. Skill Kilo Code berada di `.agents/skills/` (melalui submodule `docs/`), sedangkan command berada di `.kilo2/commands/`.
