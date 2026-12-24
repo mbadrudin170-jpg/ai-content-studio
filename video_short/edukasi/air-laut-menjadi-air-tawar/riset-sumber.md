@@ -17,7 +17,7 @@ Tanggal pemeriksaan: 24 Desember 2026
 | 7 | Kapasitas desalinasi global masih banyak berbasis termal (MSF/MED), terutama di Teluk. | Terverifikasi | ScienceDirect | Kapasitas desalinasi dunia masih sebagian besar berbasis proses termal seperti MED dan MSF, terutama di kawasan Teluk. |
 | 8 | Produk sampingan desalinasi adalah air pekat (brine) yang berdampak lingkungan. | Terverifikasi | ScienceDirect | Air pekat (brine) hasil desalinasi memiliki konsentrasi garam tinggi dan menjadi isu lingkungan yang diteliti. |
 | 9 | Tren terbaru: integrasi energi terbarukan (surya/angin) dan AI untuk optimasi. | Terverifikasi | MDPI | Review menuju desalinasi rendah karbon mengintegrasikan teknologi termal dan membran dengan energi terbarukan dan optimasi AI serta penilaian siklus hidup. |
-| 13 | Air hasil desalinasi aman diminum jika sistem dirancang untuk air minum, diperlakukan dan diremineralisasi, serta memenuhi standar air minum WHO; mungkin mengandung boron, bromate, dan THMs yang perlu post-treatment. | Terverifikasi | WHO, TapWaterGuide, NEWaterDesal, Elemental Water Makers, MDPI, University of Rochester | WHO: desalinasi semakin layak sebagai sumber air minum aman; MDPI: desalinated water umumnya memenuhi standar minum tetapi dapat mengandung boron, bromate, THMs. |
+| 14 | Biaya desalinasi air laut (SWRO) berkisar sekitar $0.45–$0.80/m³ (large-scale), fully loaded $0.80–$2.50/m³ (medium–large); benchmark terendah Taweelah ~$0.31/m³. | Terverifikasi | Sustainable Atlas, Ampac, Hiju Water Treatment, ScienceDirect | Sustainable Atlas: large-scale SWRO $0.45–$0.80/m³; Ampac: fully loaded $0.80–$2.50/m³; Taweelah $0.31/m³. |
 
 ## Detail Sumber
 
@@ -262,6 +262,39 @@ Tanggal pemeriksaan: 24 Desember 2026
 - **Digunakan untuk:** Klaim 13
 - **Bagian bukti:** Yes, you can drink desalinated water. Desalination removes salt and impurities from seawater, producing freshwater that meets WHO drinking water standards.
 - **Konteks/Keterbatasan:** Sumber komersial; verifikasi ke sumber resmi (WHO) disarankan.
+
+### Sumber 23 — Sustainable Atlas (Biaya Desalinasi)
+
+- **Judul:** Desalination & advanced water treatment: the 20 most-asked questions, answered
+- **Penerbit/Penulis:** Sustainable Atlas
+- **Tanggal publikasi:** Tidak disebutkan (halaman web)
+- **Tanggal diakses:** 24 Desember 2026
+- **Tautan:** https://sustainableatlas.org/post/desalination-advanced-water-treatment-the-20-most-asked-questions-answered-3641
+- **Digunakan untuk:** Klaim 14
+- **Bagian bukti:** Large-scale seawater reverse osmosis (SWRO) plants produce water at $0.45 to $0.80 per cubic meter. The Sorek B plant in Israel...
+- **Konteks/Keterbatasan:** Ringkasan industri; angka bervariasi tergantung lokasi dan energi.
+
+### Sumber 24 — Ampac Water Systems (Biaya Fully Loaded)
+
+- **Judul:** How Much Does Desalination Cost? CAPEX, OPEX and ROI for Water Treatment Plants
+- **Penerbit/Penulis:** Ampac Water Systems
+- **Tanggal publikasi:** Tidak disebutkan (halaman web)
+- **Tanggal diakses:** 24 Desember 2026
+- **Tautan:** https://ampacwatersystems.com/true-cost-desalination-capex-opex-roi-water-treatment-plants
+- **Digunakan untuk:** Klaim 14
+- **Bagian bukti:** Fully loaded, seawater desalination costs about $0.80 to $2.50 per cubic meter at medium to large plants.
+- **Konteks/Keterbatasan:** Sumber komersial; angka perkiraan, bukan data audit.
+
+### Sumber 25 — Hiju Water Treatment (CAPEX)
+
+- **Judul:** Desalination Plant Costs: CAPEX, OPEX & Lifecycle
+- **Penerbit/Penulis:** Hiju Water Treatment
+- **Tanggal publikasi:** 2025
+- **Tanggal diakses:** 24 Desember 2026
+- **Tautan:** https://hijuwatertreatment.com/desalination-plant-costs
+- **Digunakan untuk:** Klaim 14
+- **Bagian bukti:** Order-of-magnitude CAPEX for an SWRO plant is often quoted near $1,000–$2,500 per cubic meter per day of nameplate capacity (2025 USD, capital works only).
+- **Konteks/Keterbatasan:** Perkiraan umum; tidak menyebutkan proyek spesifik.
 
 ## Catatan Tambahan
 

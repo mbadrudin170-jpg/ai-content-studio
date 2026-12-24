@@ -88,6 +88,24 @@ Layar butuh kontak langsung dengan muatan listrik dari tubuh kita.
 
 Jadi tergantung bahan penghalangnya.
 
+Layar sentuh kapasitif didesain untuk deteksi kulit manusia.
+
+Kulit kita menghantarkan listrik.
+
+Karena ada air dan elektrolit di dalam tubuh.
+
+Jadi saat jari menyentuh, layar merasakan perubahan muatan listrik.
+
+Tapi tidak hanya kulit.
+
+Stylus kapasitif juga bisa.
+
+Sarung tangan konduktif juga bisa.
+
+Bahkan hidung bisa, kalau menghantarkan listrik.
+
+Intinya, layar butuh benda yang menghantarkan listrik, bukan tekanan.
+
 Tapi ada hal yang perlu diwaspadai.
 
 Layar HP memancarkan sinar biru, atau blue light.

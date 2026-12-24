@@ -61,6 +61,9 @@ Berikut situs yang terdaftar di `riset-sumber.md` pada salah satu topik namun be
 36. NEWaterDesal (newaterdesal.com)
 37. Elemental Water Makers (elementalwatermakers.com)
 38. University of Rochester (rochester.edu)
+39. Sustainable Atlas (sustainableatlas.org)
+40. Ampac Water Systems (ampacwatersystems.com)
+41. Hiju Water Treatment (hijuwatertreatment.com)
 
 ## Aturan
 

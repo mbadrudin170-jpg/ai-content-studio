@@ -33,7 +33,7 @@ Tanggal pemeriksaan: 24 Desember 2026
 | 23 | IBM Simon mahal: harga $1.100, atau $900 dengan kontrak 2 tahun BellSouth, kemudian turun menjadi $600. | Terverifikasi | TIME | Harga $1.100; kontrak 2 tahun $900; harga akhirnya turun menjadi $600. |
 | 24 | Sebagian besar hp layar sentuh tahun 2000-an menggunakan layar resistif yang memerlukan stylus dan tekanan, bukan bisa disentuh jari seperti layar kapasitif modern. | Terverifikasi | Nagaswara FM, TIME | IBM Simon menggunakan layar sentuh resistif yang membutuhkan stylus untuk menavigasi menu; sebagian besar perangkat layar sentuh masa itu resistif dan memerlukan tekanan. |
 | 25 | Layar kapasitif (tanpa stylus, seperti hp modern) baru populer setelah iPhone diluncurkan tahun 2007; sebelumnya LG Prada (2006/2007) menjadi hp kapasitif pertama namun mahal ($777). | Terverifikasi | Wikipedia LG Prada, CNET via Facebook, TIME | LG Prada adalah perangkat seluler pertama dengan layar sentuh kapasitif, tidak membutuhkan stylus; LG Prada Phone dijual seharga $777 dan terjual lebih dari satu juta unit. |
-| 26 | Tahun 2000-an didominasi hp dengan tombol fisik (BlackBerry, Palm Treo, Windows Mobile, Nokia), bukan layar sentuh. | Terverifikasi | TIME, Wikipedia Palm | Tombol fisik masih menjadi standar; Palm Treo dan Windows Mobile menggunakan tombol fisik dengan layar kecil; iPhone (2007) baru mengubah paradigma dengan layar sentuh penuh tanpa tombol fisik. |\n| 27 | Sarung tangan atau penghalang yang tidak menghantarkan listrik (insulator) mencegah layar kapasitif mendeteksi sentuhan, karena sinyal listrik dari jari tidak sampai ke layar. | Terverifikasi | KTC, detikEdu | Material insulator seperti kain, kulit, karet menghalangi sinyal listrik; layar tidak dapat mendeteksi sentuhan dengan jelas. |\n| 28 | Beberapa sarung tangan khusus masih bisa mengoperasikan layar sentuh karena ujung jari dilengkapi bahan konduktif yang mentransfer sinyal listrik. | Terverifikasi | Disway/Riau | Sarung tangan dengan material konduktif atau benang konduktif di ujung jari memungkinkan sensor kapasitif mendeteksi sentuhan. |\n| 29 | Apakah penghalang mengganggu sentuhan tergantung pada bahan dan ketebalannya; kain tipis kadang masih bekerja, sedangkan kain tebal, kulit, dan karet biasanya memblokir sepenuhnya. | Terverifikasi | KTC, detikEdu | Bahan insulator yang tebal lebih sulit melewatkan sinyal listrik; bahan tipis atau konduktif masih bisa terdeteksi. |
+| 26 | Tahun 2000-an didominasi hp dengan tombol fisik (BlackBerry, Palm Treo, Windows Mobile, Nokia), bukan layar sentuh. | Terverifikasi | TIME, Wikipedia Palm | Tombol fisik masih menjadi standar; Palm Treo dan Windows Mobile menggunakan tombol fisik dengan layar kecil; iPhone (2007) baru mengubah paradigma dengan layar sentuh penuh tanpa tombol fisik. |\n| 27 | Sarung tangan atau penghalang yang tidak menghantarkan listrik (insulator) mencegah layar kapasitif mendeteksi sentuhan, karena sinyal listrik dari jari tidak sampai ke layar. | Terverifikasi | KTC, detikEdu | Material insulator seperti kain, kulit, karet menghalangi sinyal listrik; layar tidak dapat mendeteksi sentuhan dengan jelas. |\n| 28 | Beberapa sarung tangan khusus masih bisa mengoperasikan layar sentuh karena ujung jari dilengkapi bahan konduktif yang mentransfer sinyal listrik. | Terverifikasi | Disway/Riau | Sarung tangan dengan material konduktif atau benang konduktif di ujung jari memungkinkan sensor kapasitif mendeteksi sentuhan. |\n| 29 | Apakah penghalang mengganggu sentuhan tergantung pada bahan dan ketebalannya; kain tipis kadang masih bekerja, sedangkan kain tebal, kulit, dan karet biasanya memblokir sepenuhnya. | Terverifikasi | KTC, detikEdu | Bahan insulator yang tebal lebih sulit melewatkan sinyal listrik; bahan tipis atau konduktif masih bisa terdeteksi. |\n| 30 | Layar sentuh kapasitif didesain untuk mendeteksi konduktivitas listrik dari kulit manusia; kulit menghantarkan listrik karena kandungan air dan elektrolit dalam tubuh. | Terverifikasi | ScienceAlert, TechTarget | Kulit manusia menghantarkan listrik; jari menurunkan muatan di titik kapasitansi pada grid layar, lalu mikroprosesor menghitung lokasi kontak. |\n| 31 | Layar kapasitif tidak eksklusif untuk kulit manusia; stylus kapasitif, sarung tangan konduktif, bahkan hidung juga bisa mengaktifkannya karena semuanya mengganggu medan elektrostatik sama. | Terverifikasi | ScienceAlert, TechTarget | Stylus kapasitif, sarung tangan khusus, atau hidung bisa bekerja karena menghantarkan listrik dan mengubah medan elektrostatik layar. |\n| 32 | Kulit manusia konduktif karena kandungan air dan elektrolit, sehingga mampu mengubah kapasitansi di permukaan layar saat disentuh. | Terverifikasi | ScienceAlert | Kulit manusia menghantarkan listrik, yang merupakan dasar respons layar kapasitif terhadap jari. |
 
 ## Detail Sumber
 
@@ -213,6 +213,36 @@ Tanggal pemeriksaan: 24 Desember 2026
 - **Bagian bukti:**  
   - Sarung tangan tertentu dapat digunakan untuk mengoperasikan layar HP karena dilengkapi material konduktif yang memungkinkan sensor kapasitif mendeteksi sentuhan.
 - **Konteks/Keterbatasan:** Artikel gaya hidup; tidak memberikan spesifikasi teknis sensor atau daftar bahan konduktif yang digunakan.
+
+### Sumber 13 — ScienceAlert, "How Does a Touchscreen Actually Work?"
+
+- **Judul:** How Does a Touchscreen Actually Work?
+- **Penerbit/Penulis:** ScienceAlert, Signe Dean
+- **Tanggal publikasi:** 09 Oktober 2015
+- **Tanggal diakses:** 24 Desember 2026
+- **Tautan:** https://www.sciencealert.com/how-does-a-touchscreen-actually-work
+- **Digunakan untuk:** Klaim 30, 31, 32
+- **Bagian bukti:**  
+  - Human skin conducts electricity, which is how a capacitive touchscreen responds.  
+  - Finger decreases the charge at the intersection of the grid where the capacitor is located; microprocessor calculates which contact points were activated.  
+  - Capacitive touchscreens don't respond to pressure at all.  
+  - Need for electrical conductivity is why you can't operate a smartphone with gloves or a plastic stylus, which are insulators.  
+  - Swiping the screen with your nose will work just as well as a finger.
+- **Konteks/Keterbatasan:** Artikel populer sains dari 2015; penjelasan umum tentang kapasitif, tidak spesifik untuk merek HP tertentu.
+
+### Sumber 14 — TechTarget, "capacitive touchscreen"
+
+- **Judul:** capacitive touchscreen
+- **Penerbit/Penulis:** TechTarget, Andrew Zola
+- **Tanggal publikasi:** 18 November 2022
+- **Tanggal diakses:** 24 Desember 2026
+- **Tautan:** https://www.techtarget.com/news/capacitive-touch-screen/872274/
+- **Digunakan untuk:** Klaim 30, 31
+- **Bagian bukti:**  
+  - A capacitive touchscreen is a control display that uses the conductive touch of a human finger or a specialized input device for input and control.  
+  - Capacitive touchscreen panels must be touched with a finger, a special capacitive pen or a glove.  
+  - When a capacitive panel is touched, it draws a small charge to the point of contact; change in electrostatic field is measured to find the location.
+- **Konteks/Keterbatasan:** Ensiklopedia teknis online; menjelaskan definisi dan cara kerja kapasitif secara umum.
 
 ## Catatan Tambahan
 
