@@ -1,7 +1,7 @@
 ---
 id: Q10
 title: Penjelajah atau Pejabat?
-status: planned
+status: in-progress
 target_section: Riset tematik
 shorts_candidate: false
 answer_file: riset/Q10-penjelajah-atau-pejabat.answer.md

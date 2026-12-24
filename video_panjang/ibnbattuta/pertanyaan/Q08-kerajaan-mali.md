@@ -1,7 +1,7 @@
 ---
 id: Q08
 title: Ibnu Battuta dan Kerajaan Mali
-status: in-progress
+status: verified
 target_section: Riset tematik
 shorts_candidate: false
 answer_file: riset/Q08-kerajaan-mali.answer.md

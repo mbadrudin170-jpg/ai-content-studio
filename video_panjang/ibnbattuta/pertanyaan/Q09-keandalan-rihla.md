@@ -1,7 +1,7 @@
 ---
 id: Q09
 title: Seberapa Dapat Dipercaya Catatan Rihla?
-status: planned
+status: verified
 target_section: Riset tematik
 shorts_candidate: true
 answer_file: riset/Q09-keandalan-rihla.answer.md
