@@ -8,20 +8,16 @@ Materi video panjang disimpan di `video_panjang/`, sedangkan Shorts mandiri disi
 
 ```text
 video_panjang/
-├── kertas/
-│   ├── naskah-voice.md
-│   ├── arahan-video.md
-│   ├── kerangka.md
-│   └── riset-sumber.md  # bila diperlukan
-└── cara-kerja-layar-hp/
+└── kertas/
     ├── naskah-voice.md
+    ├── arahan-video.md
+    ├── kerangka.md
     └── riset-sumber.md  # bila diperlukan
 
 video_short/
-└── <kategori>/
-    └── <topik>/
-        ├── naskah-voice.md
-        └── riset-sumber.md  # bila diperlukan
+└── cara-kerja-layar-hp/
+    ├── naskah-voice.md
+    └── riset-sumber.md  # bila diperlukan
 ```
 
 - `naskah-voice.md`: hanya teks ucapan final untuk generator suara.

@@ -18,10 +18,6 @@ Setelah scan, layar kasir langsung menampilkan nama produk, harga, diskon jika a
 
 Kenapa produk sejenis punya barcode yang sama? Karena barcode terdiri dari kode produsen dan kode produk. Semua produk dari produsen yang sama punya kode produsen yang sama. Dan varian yang sama punya kode produk yang sama. Jadi semua unit produk yang identik berbagi barcode yang sama. Barcode mengidentifikasi jenis produk, bukan item individual.
 
-Tapi tidak semua scanner bisa membaca QR code. Scanner laser merah tradisional hanya bisa membaca barcode garis. Untuk membaca QR code, dibutuhkan scanner 2D yang menggunakan kamera.
-
-Barcode sendiri ditemukan oleh Norman Joseph Woodland dan Bernard Silver pada 1949. Tapi bentuk garis vertikal yang kita kenal sekarang baru dikembangkan oleh George Laurer di IBM pada 1971. Scanner komersial pertama baru dipakai pada 26 Juni 1974 di supermarket Marsh, Ohio — memindai 10 bungkus permen karet Wrigley's.
-
 Semua terjadi dalam hitungan detik.
 
 Sederhana kan? Tapi di baliknya ada teknologi optik yang canggih.

@@ -1,7 +1,7 @@
 # Riset Sumber — Cara Kerja Layar Sentuh HP
 
 Topik: Bagaimana layar HP tahu jari kita menyentuhnya  
-Folder: `video_panjang/cara-kerja-layar-hp/`  
+Folder: `video_short/cara-kerja-layar-hp/`  
 Tanggal pemeriksaan: 24 Desember 2026  
 
 ## Klaim Faktual dan Status Verifikasi
@@ -252,5 +252,5 @@ Tanggal pemeriksaan: 24 Desember 2026
 
 ## Berkas Terkait
 
-- `video_panjang/cara-kerja-layar-hp/naskah-voice.md` — naskah voice final
-- `video_panjang/cara-kerja-layar-hp/arahan-video.md` — arahan video dan storyboard (belum dibuat)
+- `video_short/cara-kerja-layar-hp/naskah-voice.md` — naskah voice final
+- `video_short/cara-kerja-layar-hp/arahan-video.md` — arahan video dan storyboard (belum dibuat)
