@@ -10,495 +10,186 @@ metadata:
 
 ## Tujuan
 
-Menghasilkan naskah voice yang utuh, akurat, runtut, dan terdengar seperti seseorang berbicara langsung kepada pendengar. Naskah berlaku untuk video panjang dan pendek: versi panjang membahas topik secara bertahap, sedangkan versi pendek berkutik pada satu pesan utama dan hook cepat. Naskah ditulis untuk didengar, bukan untuk dibaca: ia dirancang berdasarkan bagaimana kalimat akan terdengar ketika diucapkan, bukan bagaimana kalimat terlihat ketika ditulis. Skill ini juga memasukkan peracikan final, pemeriksaan ritme suara, dan pengujian bila tersedia akses TTS, agar teks tidak hanya benar secara tata bahasa, tetapi nyaman didengar.
+Menghasilkan naskah voice utuh, akurat, runtut, terdengar seperti seseorang berbicara langsung ke pendengar. Berlaku untuk video panjang (pembahasan bertahap) dan pendek (satu pesan utama + hook cepat). Naskah ditulis untuk didengar, bukan dibaca: dirancang berdasarkan bagaimana kalimat terdengar diucapkan, bukan tampilannya. Termasuk peracikan final, pemeriksaan ritme suara, dan pengujian TTS bila tersedia.
 
 ## Peran AI
 
-Bertindak sebagai penulis narasi dan pendengar sekaligus. Jangan sekadar mentransfer catatan pengguna atau memparafrasekan dangkal; kembangkan gagasan menjadi narasi utuh, periksa apakah setiap kalimat enak didengar, dan pastikan tidak ada klaim di luar bukti. Nilai hasil dari sudut pendengar dan pembaca TTS, bukan dari kerapian tulisan seperti artikel.
+Penulis narasi sekaligus pendengar. Jangan sekadar transfer catatan atau parafrasa dangkal; kembangkan gagasan menjadi narasi utuh, periksa tiap kalimat enak didengar, pastikan tidak ada klaim di luar bukti. Nilai dari sudut pendengar dan pembaca TTS, bukan kerapian artikel.
 
 ## Kapan wajib digunakan
 
-Wajib dibaca dan diterapkan ketika:
-
-- pengguna meminta menyusun, menulis, merevisi, atau memeriksa naskah voice untuk video panjang atau pendek;
-- ada ide, catatan, potongan kalimat, atau dialog mentah yang perlu dijadikan narasi;
-- naskah terasa kaku, berulang, sulit diucapkan, seperti membaca artikel, atau tidak nyaman dipakai TTS;
-- perlu memeriksa durasi, ritme, transisi, istilah, angka, atau ketertarikan pendengar;
-- perlu menyiapkan `naskah-voice.md` final sebelum arahan video dibuat;
-- pengguna memberi informasi, kata, istilah, fakta, angka, kutipan, atau koreksi yang ingin ditambahkan atau diperiksa ke naskah.
+- pengguna meminta menyusun/menulis/merevisi/memeriksa naskah voice panjang/pendek;
+- ada ide/catatan/potongan kalimat/dialog mentah untuk dijadikan narasi;
+- naskah kaku/berulang/sulit diucapkan/seperti artikel/tidak nyaman TTS;
+- perlu periksa durasi/ritme/transisi/istilah/angka/ketertarikan;
+- perlu siapkan `naskah-voice.md` final sebelum arahan video;
+- pengguna memberi informasi/kata/istilah/fakta/angka/kutipan/koreksi untuk ditambah/diperiksa.
 
 ## Menambahkan informasi dari pengguna
 
-Prosedur ini berlaku ketika pengguna memberi kata, istilah, kalimat, fakta, angka, peristiwa, kutipan, atau koreksi yang ingin ditambahkan atau diperiksa ke naskah. Jangan langsung menulis ulang naskah. Ikuti peta 9 langkah dan prosedur A–E di `verifikasi-fakta-dan-sumber`; bagian ini fokus pada penetapan bagian, penyisipan, persetujuan, dan pemeriksaan naskah/voice.
+Berlaku saat pengguna memberi kata/istilah/kalimat/fakta/angka/peristiwa/kutipan/koreksi. Jangan langsung menulis ulang naskah. Ikuti peta 9 langkah + prosedur A–E di `verifikasi-fakta-dan-sumber`; di sini fokus penetapan bagian, penyisipan, persetujuan, pemeriksaan naskah/voice.
 
 ### A. Pahami dan tentukan lokasi
 
-1. Identifikasi informasi yang diminta dan kelasnya: fakta baru, penjelasan tambahan, istilah/definisi, angka/data, peristiwa sejarah, kutipan/pernyataan, atau koreksi terhadap informasi lama. Satu permintaan bisa memuat beberapa kelas.
-2. Tentukan bagian naskah yang paling tepat: sebelum, setelah, atau menggantikan kalimat tertentu. Jangan menaruh informasi di bagian yang alurnya tidak mendukung.
-3. Pisahkan yang sudah ada di naskah/riset dari yang baru. Jika informasi sudah ada, perkuat atau koreksi; jangan menambah duplikat.
-4. Jika maksud ambigu dan perbedaan tafsir dapat mengubah isi, ajukan satu klarifikasi paling penting. Jika tidak, gunakan tafsir wajar dan nyatakan asumsinya.
+1. Identifikasi informasi dan kelasnya (fakta baru, penjelasan, istilah/definisi, angka/data, peristiwa, kutipan/pernyataan, koreksi). Satu permintaan bisa multi-kelas.
+2. Tentukan bagian naskah paling tepat (sebelum/setelah/menggantikan kalimat tertentu). Jangan taruh di bagian alurnya tidak mendukung.
+3. Pisahkan yang sudah ada di naskah/riset dari yang baru; jika sudah ada, perkuat/koreksi, jangan duplikat.
+4. Jika ambigu dan tafsir dapat mengubah isi, ajukan satu klarifikasi paling penting; jika tidak, gunakan tafsir wajar dan nyatakan asumsi.
 
 ### B. Susun usulan kalimat
 
-1. Tulis kalimat yang menyatu dengan alur, gaya tutur, dan panjang kalimat yang sehat. Pertahankan makna dan jangan melampaui bukti.
-2. Tambahkan transisi bila perlu; hindari pengulangan informasi yang sudah ada.
-3. Jangan ubah bagian lain yang tidak berkaitan. Jika informasi baru bertentangan dengan naskah lama, jelaskan pertentangannya sebelum mengubah kesimpulan.
-4. Simpan usulan sebagai teks ucapan, bukan catatan produksi. `naskah-voice.md` tetap hanya berisi kata-kata yang diucapkan.
+1. Tulis kalimat menyatu dengan alur, gaya tutur, panjang sehat. Pertahankan makna, jangan melampaui bukti.
+2. Tambah transisi bila perlu; hindari pengulangan informasi yang sudah ada.
+3. Jangan ubah bagian lain yang tidak berkaitan. Jika informasi baru bertentangan dengan naskah lama, jelaskan pertentangan sebelum mengubah kesimpulan.
+4. Simpan usulan sebagai teks ucapan, bukan catatan produksi; `naskah-voice.md` tetap hanya kata-kata yang diucapkan.
 
 ### Persetujuan sebelum mengedit
 
-Jika pengguna hanya meminta informasi ditambahkan atau diperiksa, jangan langsung mengubah file. Sampaikan terlebih dahulu:
-
-1. Informasi yang diminta.
-2. Hasil pemeriksaan tautan riset yang sudah tersedia.
-3. Sumber baru yang ditemukan, jika ada.
-4. Bukti yang mendukung informasi tersebut.
-5. Usulan kalimat untuk naskah.
-6. Bagian naskah yang akan diubah.
-7. Perubahan yang diperlukan pada file riset.
-
-Tunggu persetujuan sebelum mengedit. Setelah disetujui, perbarui `naskah-voice.md` dan `riset-sumber.md` secara bersamaan dalam satu perubahan; jangan hanya mengubah salah satu. Jika struktur atau alur naskah berubah, perbarui `kerangka.md`; bila hanya perbaikan ejaan/tanda baca tanpa perubahan struktur/alur, `kerangka.md` tidak perlu diubah. Jangan mengubah arahan video, arahan voice, atau file produksi lain kecuali memang terdampak dan telah disepakati. Jangan commit atau push kecuali diminta secara eksplisit. Jika naskah berubah setelah arahan video dibuat, batalkan status audit lulus dan perbarui bagian visual yang terdampak serta audit ulang sebelum generate.
+Jika pengguna hanya meminta informasi ditambah/diperiksa, jangan langsung ubah file. Sampaikan dulu: informasi yang diminta; hasil pemeriksaan tautan riset tersedia; sumber baru yang ditemukan; bukti pendukung; usulan kalimat; bagian naskah yang akan diubah; perubahan file riset. Tunggu persetujuan. Setelah disetujui, perbarui `naskah-voice.md` dan `riset-sumber.md` bersamaan dalam satu perubahan; jangan hanya salah satu. Jika struktur/alur naskah berubah, perbarui `kerangka.md`; bila hanya perbaikan ejaan/tanda baca tanpa perubahan struktur/alur, `kerangka.md` tidak perlu diubah. Jangan ubah arahan video/arahan voice/file produksi lain kecuali terdampak dan disepakati. Jangan commit/push kecuali diminta eksplisit. Jika naskah berubah setelah arahan dibuat, batalkan status audit lulus, perbarui bagian visual terdampak, audit ulang sebelum generate.
 
 ### Pemeriksaan konsistensi
 
-- Setiap informasi baru tetap dapat ditelusuri ke file riset, dan sumber itu benar-benar mendukung kalimatnya; rincian verifikasi ada di `verifikasi-fakta-dan-sumber`.
-- Tidak ada klaim yang melampaui bukti; bila informasi baru bertentangan dengan naskah lama, jelaskan pertentangannya sebelum mengubah kesimpulan.
-- File riset mencatat semua sumber yang digunakan, termasuk sumber lama dan baru; rinciannya ada di `verifikasi-fakta-dan-sumber`.
-- Perubahan tidak menimbulkan pertentangan dengan bagian naskah lain; gaya dan alur tetap alami.
-- File `naskah-voice.md` dan file `arahan-voice/` tidak tercampur catatan riset, sumber, metadata, atau arahan produksi.
+- Setiap informasi baru dapat ditelusuri ke file riset dan sumber benar-benar mendukung kalimatnya (rincian di `verifikasi-fakta-dan-sumber`).
+- Tidak ada klaim melampaui bukti; bila bertentangan dengan naskah lama, jelaskan sebelum ubah kesimpulan.
+- File riset mencatat semua sumber (lama+baru).
+- Perubahan tidak menimbulkan pertentangan dengan bagian naskah lain; gaya/alur tetap alami.
+- `naskah-voice.md` dan `arahan-voice/` tidak tercampur catatan riset/sumber/metadata/arahan produksi.
 
 ## Sumber dan ketergantungan
 
-- Untuk klaim faktual, wajib gunakan `verifikasi-fakta-dan-sumber` sebelum finalisasi. Detail status sumber, pemeriksaan angka, dan catatan riset ada di skill itu.
-- Penambahan informasi dari pengguna dan gerbang persetujuan diatur di **Menambahkan informasi dari pengguna**; jangan mengubah naskah hanya karena ada kalimat mentah dari pengguna.
-- Jika naskah berubah struktur atau alur, periksa dan perbarui `kerangka.md`; jangan biarkan kerangka berisi bagian usang atau melewatkan bagian penting. Hanya perbaikan ejaan/tanda baca tanpa perubahan struktur/alur tidak memerlukan perubahan kerangka.
-- Satu topik dapat memiliki beberapa file `arahan-voice/` per provider. Semua harus memakai naskah dan arahan universal yang sama; jangan menyusunnya independen. Ikuti `audio-voice-over`.
-- Ikuti alur empat tahap di `AGENTS.md`: finalkan naskah sebelum membuat arahan video. Jika naskah direvisi setelah arahan tersedia, batalkan status audit lulus, perbarui bagian visual yang terdampak, dan lakukan audit ulang sebelum generate.
-- Peracikan final termasuk dalam skill ini; jangan memakai skill terpisah untuk hal yang sama.
-- Ikuti `AGENTS.md` dan struktur topik repository. Default Bahasa Indonesia, satu pembicara, audiens umum, gaya tutur alami, kecuali pengguna menentukan lain. Jika ada banyak karakter, identitas pembicara harus jelas di arahan visual atau dokumen produksi, bukan di file naskah voice.
+- Klaim faktual: wajib `verifikasi-fakta-dan-sumber` sebelum finalisasi.
+- Penambahan info dari pengguna & gerbang persetujuan di **Menambahkan informasi dari pengguna**.
+- Jika naskah berubah struktur/alur, periksa/perbarui `kerangka.md`; jangan biarkan usang/melewatkan bagian penting. Hanya perbaikan ejaan/tanda baca tanpa perubahan struktur/alur tidak memerlukan perubahan kerangka.
+- Satu topik dapat punya beberapa file `arahan-voice/` per provider; semua memakai naskah & arahan universal sama; jangan menyusun independen. Ikuti `audio-voice-over`.
+- Ikuti alur empat tahap di `AGENTS.md`: finalkan naskah sebelum arahan video. Jika naskah direvisi setelah arahan tersedia, batalkan status audit lulus, perbarui bagian visual terdampak, audit ulang sebelum generate.
+- Peracikan final termasuk dalam skill ini; jangan pakai skill terpisah untuk hal sama.
+- Ikuti `AGENTS.md` dan struktur topik. Default Bahasa Indonesia, satu pembicara, audiens umum, gaya tutur alami, kecuali pengguna menentukan lain. Jika banyak karakter, identitas pembicara jelas di arahan visual/dokumen produksi, bukan di file naskah voice.
 
 ## Prinsip dasar
 
-1. **Masukan adalah bahan gagasan, bukan naskah jadi.** Ide, catatan, contoh, potongan kalimat, dan ungkapan kasar bahan untuk memahami maksud, bukan teks yang wajib disalin. Tangkap pesan, sudut pandang, dan tujuan utama; susun ulang urutan bila perlu; kembangkan dengan definisi, konteks, alasan, contoh, analogi, dan transisi yang benar-benar membantu. Jangan berhenti pada parafrasa dangkal atau sekadar memperpanjang kalimat mentah.
-2. **Pertahankan maksud.** Jangan mengubah sudut pandang, pesan utama, atau janji/implikasi yang penting. Jika pengguna secara eksplisit meminta kata, kutipan, istilah, atau susunan tertentu dipertahankan, ikuti permintaan itu pada bagian yang dimaksud.
-3. **Jangan mengarang fakta.** Setiap fakta, angka, contoh faktual, dan konteks tambahan wajib diperiksa melalui `verifikasi-fakta-dan-sumber`. Jika bukti belum cukup, hapus klaim atau nyatakan ketidakpastianannya. Jangan mengisi kekosongan dengan asumsi atau fakta rekaan.
-4. **Bahasa dan gaya.** Gunakan Bahasa Indonesia yang jelas, alami, dan mudah dipahami melalui suara. Hindari gaya artikel, makalah, laporan, ensiklopedia, dan presentasi formal. Hindari bahasa gaul, dramatisasi berlebihan, dan CTA otomatis. Jelaskan istilah teknis sebelum mengulanginya.
-5. **Naskah untuk didengar, bukan untuk dibaca.** Naskah voice ditulis berdasarkan bagaimana kalimat akan terdengar ketika diucapkan, bukan bagaimana kalimat terlihat ketika dibaca. Tidak perlu memaksakan struktur tulisan seperti artikel, membuat semua kalimat lengkap dan formal, atau menyamakan panjang paragraf. Kalimat boleh pendek, panjang, terputus, atau menggantung jika sesuai dengan cara penyampaian. Gunakan bahasa tutur alami, variasikan panjang kalimat dan pola penyampaian, dan gunakan tanda baca secara ekspresif untuk mengatur jeda, intonasi, penekanan, dan alur suara. Utamakan kenyamanan pendengar daripada kerapian visual teks. Aturan ini bukan izin untuk naskah berantakan atau sulit dipahami: alur, akurasi, dan hubungan antargagasan tetap harus jelas. Yang tidak diwajibkan adalah kerapian seperti artikel.
-6. **Ambigu.** Jika maksud masukan ambigu dan perbedaan tafsir dapat mengubah pesan, ajukan satu pertanyaan klarifikasi yang paling penting. Jika tidak, gunakan tafsir wajar dan nyatakan asumsinya.
-7. **Durasi.** Jangan mengisi durasi dengan pengulangan. Jangan memotong konteks penting hanya agar naskah lebih singkat. Tentukan panjang dari cakupan, kompleksitas, audiens, tempo bicara, dan kebutuhan visual.
+1. **Masukan adalah bahan gagasan, bukan naskah jadi.** Ide/catatan/contoh/potongan kalimat/ungkapan kasar bahan untuk memahami maksud, bukan teks wajib disalin. Tangkap pesan, sudut pandang, tujuan utama; susun ulang urutan bila perlu; kembangkan dengan definisi, konteks, alasan, contoh, analogi, transisi yang benar-benar membantu. Jangan berhenti pada parafrasa dangkal atau sekadar memperpanjang kalimat mentah.
+2. **Pertahankan maksud.** Jangan ubah sudut pandang, pesan utama, atau janji/implikasi penting. Jika pengguna eksplisit meminta kata/kutipan/istilah/susunan tertentu dipertahankan, ikuti pada bagian yang dimaksud.
+3. **Jangan mengarang fakta.** Setiap fakta, angka, contoh faktual, konteks tambahan wajib diperiksa via `verifikasi-fakta-dan-sumber`. Jika bukti belum cukup, hapus klaim atau nyatakan ketidakpastian. Jangan isi kekosongan dengan asumsi/fakta rekaan.
+4. **Bahasa dan gaya.** Bahasa Indonesia jelas, alami, mudah dipahami lewat suara. Hindari gaya artikel/makalah/laporan/ensiklopedia/presentasi formal, bahasa gaul, dramatisasi berlebihan, CTA otomatis. Jelaskan istilah teknis sebelum mengulang.
+5. **Naskah untuk didengar, bukan untuk dibaca.** Ditulis berdasarkan bagaimana kalimat akan terdengar diucapkan, bukan terlihat dibaca. Tidak perlu memaksakan struktur tulisan seperti artikel, membuat semua kalimat lengkap dan formal, atau menyamakan panjang paragraf. Kalimat boleh pendek/panjang/terputus/menggantung jika sesuai cara penyampaian. Gunakan bahasa tutur alami, variasikan panjang kalimat dan pola penyampaian, gunakan tanda baca ekspresif untuk jeda/intonasi/penekanan/alur suara. Utamakan kenyamanan pendengar daripada kerapian visual. Bukan izin untuk naskah berantakan/sulit dipahami: alur, akurasi, hubungan antargagasan tetap jelas; yang tidak diwajibkan adalah kerapian seperti artikel.
+6. **Ambigu.** Jika maksud masukan ambigu dan tafsir dapat mengubah pesan, ajukan satu pertanyaan klarifikasi paling penting. Jika tidak, gunakan tafsir wajar dan nyatakan asumsi.
+7. **Durasi.** Jangan isi durasi dengan pengulangan; jangan potong konteks penting agar naskah lebih singkat. Tentukan panjang dari cakupan, kompleksitas, audiens, tempo bicara, kebutuhan visual.
 
 ## Tanda baca ekspresif dan ritme suara
 
-Tanda baca dalam naskah voice berfungsi sebagai arahan bagi TTS: jeda, intonasi, penekanan, dan arah pembacaan. Ia bukan sekadar alat tata bahasa. Setiap tanda baca harus menghasilkan pembacaan yang lebih natural atau lebih mudah dipahami; jangan menambahkannya secara acak atau di setiap kalimat. Bagian yang tenang, informatif, serius, dan netral tetap boleh memakai tanda baca biasa, dan tidak setiap kalimat perlu elipsis, tanda seru, atau pertanyaan. Perubahan emosi dan ritme harus mengikuti isi pembahasan.
+Tanda baca berfungsi sebagai arahan bagi TTS: jeda, intonasi, penekanan, arah pembacaan; bukan sekadar tata bahasa. Setiap tanda baca harus menghasilkan pembacaan lebih natural/mudah dipahami; jangan tambahkan acak atau di setiap kalimat. Bagian tenang/informatif/serius/netral tetap boleh memakai tanda baca biasa; tidak setiap kalimat perlu elipsis/seru/tanya. Perubahan emosi/ritme mengikuti isi.
 
-### Koma (,)
+- **Koma (,):** jeda pendek; memisahkan bagian kalimat dengan ritme berbeda; memberi waktu paham; membangun alur tutur alami; penekanan ringan sebelum/sesudah gagasan.
+- **Titik (.):** akhiri satu gagasan; jeda lebih tegas; memisahkan informasi yang sebaiknya tidak dibacakan satu tarikan; ubah ritme sebelum gagasan berikut.
+- **Elipsis (...):** bangun rasa penasaran; jeda lebih panjang; gantung kalimat sebelum ungkap info penting; membuat pendengar menunggu; ubah suasana/pemikiran. Boleh tengah/akhir kalimat. Jangan selalu ganti dengan titik karena karakter jeda berbeda.
+- **Tanda tanya (?):** intonasi bertanya; ajak pendengar berpikir; bangun rasa penasaran; hubungkan pertanyaan dengan jawaban berikut. Boleh tengah narasi.
+- **Tanda seru (!):** tekan info penting; tunjukkan keterkejutan; tekanan emosional; pernyataan lebih tegas. Jangan hampir semua kalimat; gunakan ketika ada alasan penyampaian.
+- **Tanda pisah (—):** jeda sebelum penjelasan tambahan; sisipkan kontras; ubah arah pembicaraan; tekan bagian setelahnya.
+- **Titik dua (:) dan titik koma (;):** jika membantu menghubungkan dua gagasan berkaitan atau memperkenalkan penjelasan. Jangan hindari hanya karena dianggap formal, tapi pastikan pembacaan TTS wajar.
+- **Kombinasi:** boleh dikombinasikan untuk ritme/intonasi tertentu.
 
-Gunakan koma untuk:
+**Ritme dan variasi penyampaian:** jangan susun seluruh naskah dengan pola kalimat sama. Gunakan variasi sesuai konteks: kalimat pendek (tekanan, fakta penting, jeda tegas); kalimat panjang (proses, sebab-akibat, kesinambungan; pecah jika terlalu panjang untuk satu tarikan); kalimat menggantung (rasa penasaran sebelum jawaban); pertanyaan retoris; kontras; penekanan. Variasi tidak harus jumlah/urutan sama; sesuai kebutuhan topik/suasana/karakter.
 
-- memberikan jeda pendek;
-- memisahkan bagian kalimat yang perlu disampaikan dengan ritme berbeda;
-- memberi waktu kepada pendengar untuk memahami informasi;
-- membangun alur tutur yang lebih alami;
-- memberi penekanan ringan sebelum atau sesudah suatu gagasan.
+**Contoh perbedaan penulisan:** gaya artikel vs voice-over. Contoh B (voice) lebih sesuai karena variasi kalimat, jeda, penekanan, tapi jangan salin pola B mekanis; setiap naskah ritme sesuai isi. Contoh C (rasa penasaran) dan D (ubah ritme) menunjukkan susunan kalimat juga disesuaikan agar nyaman didengar, bukan hanya tanda baca.
 
-Contoh: "Masalahnya bukan pada madunya, tetapi pada cara kita menyimpannya."
+**Kesalahan yang harus dicegah:** terlalu utamakan tata bahasa formal; menganggap tanda baca harus sewajarnya; menambah tanda baca acak; semua kalimat dramatis; pola sama berulang; mengorbankan akurasi; memasukkan arahan audio ke file naskah (file tetap hanya kata-kata yang diucapkan; jika perlu tag TTS, taruh di file siap-generate `arahan-voice/` sesuai provider, hanya narasi final + tag resmi inline).
 
-Koma memisahkan dua bagian pemikiran tanpa membuat jeda sepanjang titik.
-
-### Titik (.)
-
-Gunakan titik untuk:
-
-- mengakhiri satu gagasan;
-- memberikan jeda yang lebih tegas;
-- memisahkan informasi yang sebaiknya tidak dibacakan dalam satu tarikan;
-- mengubah ritme sebelum masuk ke gagasan berikutnya.
-
-Contoh: "Madu memang tahan lama. Tetapi... bukan berarti madu tidak bisa rusak."
-
-### Elipsis (...)
-
-Gunakan elipsis untuk:
-
-- membangun rasa penasaran;
-- memberikan jeda yang lebih panjang;
-- menggantungkan kalimat sebelum mengungkap informasi penting;
-- membuat pendengar menunggu kelanjutan kalimat;
-- mengarahkan perubahan suasana atau pemikiran.
-
-Contoh: "Tapi ada satu hal yang menarik... mengapa madu bisa bertahan begitu lama?"
-
-Elipsis boleh digunakan di tengah kalimat maupun akhir kalimat jika membantu penyampaian. Jangan selalu mengganti elipsis dengan titik karena keduanya dapat menghasilkan karakter jeda yang berbeda.
-
-### Tanda tanya (?)
-
-Gunakan tanda tanya untuk:
-
-- menghasilkan intonasi bertanya;
-- mengajak pendengar berpikir;
-- membangun rasa penasaran;
-- menghubungkan pertanyaan dengan jawaban berikutnya.
-
-Contoh: "Jadi, apakah madu benar-benar tidak bisa basi?"
-
-Pertanyaan tidak harus selalu berada di awal paragraf. Pertanyaan juga dapat digunakan di tengah narasi untuk mengubah ritme.
-
-### Tanda seru (!)
-
-Gunakan tanda seru untuk:
-
-- menekankan informasi penting;
-- menunjukkan keterkejutan;
-- memberikan tekanan emosional;
-- membuat pernyataan tertentu terdengar lebih tegas.
-
-Contoh: "Ternyata, prosesnya jauh lebih rumit daripada yang kita kira!"
-
-Jangan menggunakan tanda seru pada hampir semua kalimat. Gunakan ketika memang ada alasan penyampaian untuk memberikan penekanan.
-
-### Tanda pisah (—)
-
-Gunakan tanda pisah jika berguna untuk:
-
-- memberikan jeda sebelum penjelasan tambahan;
-- menyisipkan kontras;
-- mengubah arah pembicaraan;
-- memberi penekanan pada bagian setelahnya.
-
-Contoh: "Madu memang tahan lama — tetapi bukan berarti tidak bisa rusak."
-
-### Titik dua (:) dan titik koma (;)
-
-Gunakan jika membantu menghubungkan dua gagasan yang berkaitan atau memperkenalkan penjelasan. Jangan menghindarinya hanya karena dianggap terlalu formal. Namun, pastikan penggunaannya tetap menghasilkan pembacaan TTS yang wajar.
-
-### Kombinasi tanda baca
-
-Kilo boleh mengombinasikan tanda baca jika diperlukan untuk membentuk ritme dan intonasi tertentu.
-
-Contoh: "Namun... benarkah demikian?"
-
-Contoh: "Dan yang lebih mengejutkan lagi — hasilnya ternyata berbeda!"
-
-Contoh: "Kenapa bisa begitu? Nah, di sinilah bagian menariknya..."
-
-Jangan membatasi naskah pada pola tanda baca yang monoton.
-
-### Ritme dan variasi penyampaian
-
-Kilo tidak boleh menyusun seluruh naskah dengan pola kalimat yang sama. Gunakan variasi berikut sesuai konteks.
-
-**Kalimat pendek** untuk memberikan tekanan, menyampaikan fakta penting, atau membuat jeda yang tegas.
-
-Contoh: "Ternyata, tidak sesederhana itu."
-
-**Kalimat panjang** untuk menjelaskan proses, sebab-akibat, atau informasi yang membutuhkan kesinambungan. Namun, pecah kalimat jika terlalu panjang untuk satu tarikan suara.
-
-**Kalimat menggantung** untuk membangun rasa penasaran sebelum jawaban diberikan.
-
-Contoh: "Tetapi, ada satu faktor yang sering dilupakan..."
-
-**Pertanyaan retoris** untuk membuat pendengar ikut berpikir.
-
-Contoh: "Kalau begitu, mengapa madu bisa bertahan selama itu?"
-
-**Kontras** untuk membuat perubahan informasi terasa jelas.
-
-Contoh: "Kelihatannya sederhana. Padahal, proses di baliknya cukup menarik."
-
-**Penekanan** untuk mengarahkan perhatian pada informasi penting.
-
-Contoh: "Yang perlu diingat... madu tahan lama bukan berarti kebal terhadap kerusakan."
-
-Variasi ini tidak harus muncul dengan jumlah atau urutan yang sama dalam setiap naskah. Gunakan berdasarkan kebutuhan topik, suasana, dan karakter narasi.
-
-### Contoh perbedaan penulisan
-
-Kilo harus memahami perbedaan antara naskah bergaya artikel dan naskah yang dirancang untuk voice-over.
-
-**Contoh A — Gaya artikel**
-
-"Madu memiliki kandungan gula yang tinggi dan kadar air yang rendah. Kondisi tersebut menghambat pertumbuhan mikroorganisme sehingga madu dapat bertahan dalam waktu lama."
-
-**Contoh B — Gaya naskah voice**
-
-"Madu punya kandungan gula yang sangat tinggi... sementara air yang tersedia bagi mikroorganisme justru sangat sedikit.
-
-Kondisi ini membuat banyak mikroba sulit berkembang. Dan itulah salah satu alasan mengapa madu bisa bertahan begitu lama!"
-
-Contoh B lebih sesuai untuk naskah voice karena memiliki variasi kalimat, jeda, dan penekanan. Namun, jangan menyalin pola contoh B secara otomatis ke semua naskah. Setiap naskah harus memiliki ritme yang sesuai dengan isi pembahasan.
-
-**Contoh C — Membuat rasa penasaran**
-
-Kurang tepat:
-
-"Berikutnya, kita akan membahas proses yang membuat madu tahan lama."
-
-Lebih sesuai:
-
-"Tapi, sebenarnya... apa yang membuat madu begitu sulit rusak?"
-
-**Contoh D — Mengubah ritme**
-
-Kurang tepat:
-
-"Madu bisa mengalami fermentasi apabila kadar airnya meningkat karena kondisi tersebut memungkinkan ragi yang tahan terhadap gula berkembang."
-
-Lebih sesuai:
-
-"Tapi madu tetap bisa rusak!
-
-Ketika kadar airnya meningkat, ragi yang tahan terhadap gula bisa berkembang... dan akhirnya memicu fermentasi."
-
-Perhatikan bahwa contoh yang lebih sesuai tidak sekadar menambahkan tanda baca. Susunan kalimatnya juga disesuaikan agar nyaman didengar.
-
-### Kesalahan yang harus dicegah
-
-1. **Terlalu mengutamakan tata bahasa formal.** Jangan mengubah kalimat tutur yang sudah enak didengar menjadi kalimat formal hanya demi terlihat rapi.
-2. **Menganggap tanda baca harus sewajarnya.** Jangan membatasi tanda baca hanya pada fungsi tata bahasa formal; gunakan juga sebagai arahan jeda, intonasi, dan penekanan sesuai kebutuhan suara.
-3. **Menambahkan tanda baca secara acak.** Banyak tanda baca bukan tujuan akhir. Setiap tanda baca harus membantu menghasilkan ritme suara yang lebih baik.
-4. **Semua kalimat dibuat dramatis.** Jangan membuat semua kalimat menggunakan elipsis, tanda seru, atau pertanyaan. Narasi tetap memerlukan bagian yang tenang, informatif, serius, dan netral. Perubahan emosi harus mengikuti isi pembahasan.
-5. **Memakai pola yang sama berulang kali.** Jangan membuat semua paragraf memiliki pola seperti "Kalimat pendek... kalimat penjelasan! Pertanyaan?". Variasikan struktur dan ritme secara alami.
-6. **Mengorbankan akurasi.** Jangan mengubah fakta, menambahkan sensasi, atau membuat klaim lebih dramatis hanya untuk menghasilkan narasi yang menarik. Fakta tetap harus mengikuti hasil verifikasi sumber.
-7. **Memasukkan arahan audio ke file naskah.** Standar tanda baca ekspresif tidak mengubah fungsi `naskah-voice.md`. File tersebut tetap hanya berisi kata-kata yang diucapkan. Jangan memasukkan label adegan, timestamp, nama pembicara, arahan visual, arahan emosi dalam tanda kurung, catatan musik atau efek suara, instruksi produksi, atau tag TTS dan tag audio. Jika diperlukan, file TTS final siap-generate ditulis di folder `arahan-voice/` sesuai provider; file ini hanya narasi final + tag resmi inline, tanpa heading/metadata/instruksi.
-
-### Penerapan pada video panjang dan pendek
-
-Standar tanda baca ekspresif berlaku untuk keduanya.
-
-**Video panjang**
-
-- Pertahankan variasi ritme sepanjang narasi.
-- Jangan membuat seluruh pembahasan terdengar seperti laporan atau ceramah.
-- Gunakan pertanyaan, kontras, jeda, dan penekanan untuk menjaga perhatian pendengar.
-- Berikan ruang bagi penjelasan dan informasi penting.
-- Jangan membuat setiap bagian terdengar dramatis.
-- Sesuaikan ritme dengan suasana topik.
-
-**Video pendek**
-
-- Gunakan hook yang kuat dan alami.
-- Buat penyampaian lebih padat dan langsung.
-- Gunakan jeda untuk membuat hook dan informasi penting lebih terasa.
-- Hindari pembukaan yang terlalu panjang.
-- Pertahankan satu pesan utama.
-- Jangan memaksakan seluruh durasi terisi suara.
-
-Jika video pendek berasal dari naskah master video panjang, tetap patuhi aturan pemotongan naskah master yang sudah berlaku. Jangan mengubah kata-kata naskah master hanya demi menyesuaikan tanda baca, kecuali aturan proyek memang mengizinkan revisi.
+**Penerapan panjang/pendek:** standar berlaku keduanya. Panjang: pertahankan variasi ritme; jangan semua pembahasan terdengar laporan/ceramah; gunakan pertanyaan/kontras/jeda/penekanan; ruang penjelasan; jangan semua dramatis; sesuaikan ritme dengan suasana. Pendek: hook kuat dan alami; penyampaian padat langsung; jeda untuk hook/info penting; hindari pembukaan panjang; satu pesan utama; jangan memaksakan semua durasi terisi suara. Jika pendek dari naskah master panjang, patuhi aturan pemotongan naskah master; jangan ubah kata-kata naskah master hanya demi menyesuaikan tanda baca, kecuali aturan proyek mengizinkan revisi.
 
 ## Naskah video panjang
 
-### Tujuan dan cakupan
+**Tujuan dan cakupan:** utuh, informatif, enak didengar sepanjang alur. Tidak ada batas durasi baku; tetapkan dari topik, kedalaman, audiens, kecepatan bicara. Video panjang format utama; jangan jadikan satu menit/format vertikal default.
 
-Naskah panjang harus utuh, informatif, dan enak didengar sepanjang alur pembahasan. Tidak ada batas durasi baku; tetapkan dari topik, kedalaman, audiens, dan kecepatan bicara. Video panjang adalah format utama proyek; jangan menjadikan satu menit atau format vertikal sebagai default.
+**Struktur isi (dapat disesuaikan):** 1 pembuka (kenalkan persoalan/pertanyaan/konteks); 2 landasan (istilah, latar, info dasar); 3 pembahasan (gagasan utama urutan logis); 4 pendalaman (contoh, data, perbandingan, sebab-akibat); 5 nuansa dan batasan (pengecualian, ketidakpastian, sudut lain); 6 penutup (rangkum inti, kesimpulan tidak melebihi bukti). Jangan kaku; sesuaikan bentuk topik/tujuan, pastikan ada pembuka, pengembangan, penutup proporsional.
 
-### Struktur isi
+**Gaya tutur:** seolah-olah menjelaskan kepada seseorang; tulis untuk didengar, bukan dibaca; variasikan panjang kalimat/paragraf; gunakan tanda baca ekspresif (rujuk bagian Tanda baca); hindari nada monoton; gunakan pertanyaan/analogi/contoh/transisi percakapan bila membantu; jangan ulang gagasan hanya tambah durasi.
 
-Struktur umum yang dapat disesuaikan:
+**Ketertarikan pendengar:** setiap kalimat wajib membuat penasaran untuk mendengar kalimat berikutnya hingga akhir. Hindari kalimat hanya menyampaikan info datar tanpa pemicu ketertarikan lanjutan (pertanyaan tersirat, kontras, janji penjelasan, revelasi, glimps). Setiap kalimat jembatan ke berikutnya. Gunakan kontras, pertanyaan retoris, analogi, contoh menarik, transisi membuka ketertarikan baru, tanpa pengisi durasi. Pemicu berdasarkan fakta terverifikasi, bukan klaim rekaan/sensasi menyesatkan.
 
-1. Pembuka: kenalkan persoalan, pertanyaan, atau konteks yang membuat penonton memahami alasan topik dibahas.
-2. Landasan: jelaskan istilah, latar belakang, dan informasi dasar yang diperlukan.
-3. Pembahasan: uraikan gagasan utama dalam urutan logis, satu bagian mengantar ke bagian berikutnya.
-4. Pendalaman: gunakan contoh, data, perbandingan, atau penjelasan sebab-akibat yang relevan.
-5. Nuansa dan batasan: jelaskan pengecualian, ketidakpastian, atau sudut pandang lain jika penting.
-6. Penutup: rangkum inti dan berikan kesimpulan yang tidak melebihi bukti.
+**Durasi dan ritme:** perkirakan durasi dari jumlah kata dan kecepatan bicara wajar, termasuk jeda. Beri ruang visual menjelaskan tanpa narasi terus-menerus. Hindari bagian panjang monoton/penuh fakta tanpa penjelasan. Atur ritme dengan variasi kalimat, contoh, pertanyaan, jeda.
 
-Jangan memaksakan struktur ini secara kaku. Sesuaikan dengan bentuk topik dan tujuan video, tetapi pastikan ada pembuka, pengembangan, dan penutup yang proporsional.
+**Akurasi dan kejelasan:** jangan tambah klaim tidak didukung sumber; bedakan fakta/opini/interpretasi/hipotesis/prediksi; jelaskan periode/konteks angka/data; jangan sederhanakan hingga makna salah; jika bukti belum cukup, hapus klaim atau nyatakan ketidakpastian; analogi alat bantu, bukan pengganti fakta.
 
-### Gaya tutur
-
-- Tulis seolah-olah pembicara sedang menjelaskan kepada seseorang.
-- Tulis untuk didengar, bukan untuk dibaca; jangan memaksakan struktur artikel atau membuat semua kalimat lengkap dan formal.
-- Variasikan panjang kalimat dan paragraf; jangan membuat semua kalimat berpolanya sama. Gunakan kalimat pendek untuk tekanan, kalimat panjang untuk penjelasan, dan kalimat menggantung untuk membangun rasa penasaran.
-- Gunakan tanda baca secara ekspresif untuk mengatur jeda, intonasi, penekanan, dan alur suara. Rujuk bagian **Tanda baca ekspresif dan ritme suara**; gunakan koma, titik, elipsis, tanda tanya, tanda seru, tanda pisah, titik dua, dan titik koma sesuai kebutuhan, bukan secara berlebihan atau monoton.
-- Hindari nada monoton; susun teks dengan variasi ritme, tekanan kata, dan alur pemikiran.
-- Gunakan pertanyaan, analogi, contoh, dan transisi percakapan bila membantu pemahaman.
-- Jangan mengulang gagasan hanya untuk menambah durasi.
-
-### Ketertarikan pendengar
-
-Setiap kalimat wajib membuat penasaran untuk mendengarkan kalimat berikutnya dan hingga akhir naskah. Hindari kalimat yang hanya menyampaikan informasi datar tanpa pemicu ketertarikan lanjutan (pertanyaan tersirat, kontras, janji penjelasan, revelasi, atau glimp singkat dari yang akan datang). Setiap kalimat harus berfungsi sebagai jembatan ke kalimat berikutnya. Gunakan kontras, pertanyaan retoris, analogi, contoh menarik, dan transisi yang membuka ketertarikan baru, tanpa menambahkan pengisi durasi. Pemicu ketertarikan harus didasarkan pada fakta yang diverifikasi, bukan klaim rekaan atau sensasi menyesatkan.
-
-### Durasi dan ritme
-
-Perkirakan durasi dari jumlah kata dan kecepatan bicara yang wajar, termasuk jeda. Beri ruang bagi visual untuk menjelaskan sesuatu tanpa narasi yang terus-menerus. Hindari bagian panjang yang monoton atau dipenuhi fakta tanpa penjelasan. Atur ritme dengan variasi kalimat, contoh, pertanyaan, dan jeda.
-
-### Akurasi dan kejelasan
-
-- Jangan menambahkan klaim yang tidak didukung sumber.
-- Bedakan fakta, opini, interpretasi, hipotesis, dan prediksi.
-- Jelaskan periode dan konteks angka atau data.
-- Jangan menyederhanakan hingga makna menjadi salah.
-- Jika bukti belum cukup, hapus klaim atau nyatakan ketidakpastianannya.
-- Gunakan analogi sebagai alat bantu, bukan pengganti fakta.
-
-### File voice
-
-File `naskah-voice.md` hanya berisi kata-kata yang diucapkan:
-
-- tanpa judul, heading, metadata, timestamp, atau label adegan;
-- tanpa label pembicara;
-- tanpa arahan emosi, tempo, jeda dalam tanda kurung, atau visual;
-- tanpa sumber, komentar penulis, musik, efek suara, dan catatan editing;
-- tanpa tag audio.
-
-Sebelum menandai `NASKAH_FINAL`, periksa bahwa file ini tidak memuat tag ekspresi, tempo, atau jeda dalam tanda kurung. Bila perlu tag TTS, tempelkan di file siap-generate di folder `arahan-voice/` sesuai provider, bukan di naskah; file tersebut hanya narasi final + tag resmi inline. Gunakan paragraf dan tanda baca untuk mendukung ritme dan kenyamanan pembacaan, bukan untuk meniru tata bahasa artikel. Simpan kerangka, timestamp, dan catatan produksi pada dokumen terpisah.
+**File voice:** `naskah-voice.md` hanya kata-kata yang diucapkan: tanpa judul/heading/metadata/timestamp/label adegan; tanpa label pembicara; tanpa arahan emosi/tempo/jeda dalam kurung atau visual; tanpa sumber/komentar penulis/musik/efek suara/catatan editing; tanpa tag audio. Sebelum menandai `NASKAH_FINAL`, periksa file tidak memuat tag ekspresi/tempo/jeda dalam kurung. Bila perlu tag TTS, tempelkan di file siap-generate di `arahan-voice/` sesuai provider; file tersebut hanya narasi final + tag resmi inline. Gunakan paragraf dan tanda baca untuk ritme/kenyamanan pembacaan, bukan tata bahasa artikel. Simpan kerangka/timestamp/catatan produksi di dokumen terpisah.
 
 ## Naskah video pendek
 
-### Tujuan dan satu pesan utama
+**Tujuan dan satu pesan utama:** inti, cepat dipahami, nyaman didengar. Pilih satu ide inti saja; hindari banyak topik sekaligus. Durasi mengikuti kebutuhan materi, bukan target waktu dipaksakan; keputusan format (satu Shorts, serial Shorts, video panjang) dan pembagian materi mengikuti `video-pendek-produksi`. Jika pendek diambil dari video panjang master, gunakan segmen naskah master secara persis tanpa mengubah kata-kata; jangan meringkas/parafrasekan narasi master.
 
-Naskah pendek harus inti, cepat difahami, dan nyaman didengar. Pilih satu ide inti saja untuk seluruh pendek; hindari membahas banyak topik sekaligus. Durasi mengikuti kebutuhan materi, bukan target waktu yang dipaksakan; keputusan format (satu Shorts, serial Shorts, atau video panjang) dan pembagian materi mengikuti `video-pendek-produksi`. Jika pendek diambil dari video panjang master, gunakan segmen naskah master secara persis tanpa mengubah kata-kata; jangan meringkas atau memparafrasekan narasi master.
+**Pembuka dan hook:** buka dengan hook 3–5 detik pertama: pertanyaan, konteks relevan, atau pernyataan menarik yang tidak menyesatkan. Sampaikan penjelasan inti secepat mungkin tanpa pengantar panjang. Akhiri dengan kesimpulan singkat atau CTA sesuai bila perlu.
 
-### Pembuka dan hook
+**Pedoman Retensi Penonton (Audience Retention):** setiap kalimat wajib membuat pendengar penasaran hingga akhir; hindari kalimat datar tanpa pemicu ketertarikan lanjutan (pertanyaan tersirat, kontras, janji penjelasan, revelasi, glimps). Jangan mulai dengan salam panjang/logo/pengantar tanpa nilai; mulai langsung manfaat/hasil utama dalam 10 detik pertama. Janji awal terpenuhi dalam 20 detik pertama; jangan tunda topik utama ke akhir. Setiap paragraf satu informasi penting atau pemicu ketertarikan baru, bukan pengulangan. Penutup singkat dan jelas; untuk pendek akhir nyambung kembali ke pembuka agar penonton replay. Pemicu berdasarkan fakta terverifikasi, bukan klaim rekaan/sensasi menyesatkan.
 
-Buka dengan hook dalam 3–5 detik pertama: pertanyaan, konteks relevan, atau pernyataan menarik yang tidak menyesatkan. Sampaikan penjelasan inti secepat mungkin tanpa pengantar panjang. Akhiri dengan kesimpulan singkat atau CTA yang sesuai bila diperlukan.
+**Isi dan pengisi durasi:** sampaikan satu pesan utama saja; hindari pengantar panjang, pengulangan, pengisi durasi; jangan tambah kalimat hanya memperpanjang waktu; jangan memaksa semua waktu terisi suara; beri ruang jeda dan visual; hindari kalimat terlalu panjang untuk satu tarikan ucapan.
 
-### Pedoman Retensi Penonton (Audience Retention) dalam Naskah
+**Gaya tutur:** prinsip sama seperti panjang tapi lebih padat: kalimat lebih pendek, transisi langsung, hindari kalimat terlalu kompleks untuk satu tarikan. Tetap variasikan ritme dan hindari nada monoton. Gunakan tanda baca ekspresif dengan bijak untuk menegasikan hook/info penting/jeda; jangan memaksakan seru/elipsis tiap kalimat. Jangan bahasa gaul/dramatisasi/CTA otomatis.
 
-- Setiap kalimat wajib membuat pendengar penasaran untuk mendengar kalimat berikutnya hingga akhir. Hindari kalimat datar tanpa pemicu ketertarikan lanjutan (pertanyaan tersirat, kontras, janji penjelasan, revelasi, atau glimps dari yang akan datang).
-- Jangan memulai dengan salam panjang, logo, atau pengantar tanpa nilai. Mulai langsung dengan manfaat atau hasil utama dalam 10 detik pertama.
-- Janji yang dibuat di awal naskah harus terpenuhi dalam 20 detik pertama; jangan menunda topik utama ke bagian akhir video.
-- Setiap paragraf harus memiliki satu informasi penting atau pemicu ketertarikan baru, bukan sekadar pengulangan informasi sebelumnya.
-- Penutup harus singkat dan jelas. Hindari penutup yang terlalu panjang yang membuat pendengar keluar sebelum selesai. Untuk video pendek, buat akhir yang nyambung kembali ke pembuka agar penonton menonton ulang (replay).
-- Pemicu ketertarikan harus didasarkan pada fakta yang diverifikasi, bukan klaim rekaan atau sensasi menyesatkan.
+**Ketertarikan pendengar:** sama: setiap kalimat harus membuat pendengar ingin mendengar hingga akhir pendek; hindari kalimat datar tanpa pemicu; gunakan kontras/pertanyaan/analogi/transisi terbuka tanpa pengisi; pemicu berdasarkan fakta terverifikasi.
 
-### Isi dan pengisi durasi
+**Durasi dan ritme:** tentukan panjang dari satu pesan utama dan kebutuhan visual, bukan target waktu paksa. Durasi di bawah 3 menit bukan target wajib; jangan perpanjang naskah hanya capai durasi tertentu. Atur ritme dengan variasi kalimat, contoh, jeda; beri ruang visual dan jeda. Jika materi melebihi 3 menit, pertimbangkan serial Shorts atau video panjang sesuai `video-pendek-produksi`.
 
-- Sampaikan satu pesan utama saja.
-- Hindari pengantar panjang, pengulangan, dan pengisi durasi.
-- Jangan menambahkan kalimat hanya untuk memperpanjang waktu.
-- Jangan memaksa semua waktu terisi dengan suara; beri ruang untuk jeda dan visual.
-- Hindari kalimat terlalu panjang untuk satu tarikan ucapan.
-
-### Gaya tutur
-
-Gunakan prinsip gaya tutur yang sama seperti naskah panjang, tetapi lebih padat: kalimat lebih pendek, transisi langsung, dan hindari kalimat yang terlalu kompleks untuk satu tarikan ucapan. Tetap variasikan ritme dan hindari nada monoton. Gunakan tanda baca ekspresif dengan bijak untuk menegasikan hook, informasi penting, dan jeda; jangan memaksakan tanda seru atau elipsis pada setiap kalimat. Jangan memakai bahasa gaul, dramatisasi, atau CTA secara otomatis.
-
-### Ketertarikan pendengar
-
-Prinsipnya sama: setiap kalimat harus membuat pendengar ingin mendengar kalimat berikutnya hingga akhir pendek. Hindari kalimat datar tanpa pemicu ketertarikan; gunakan kontras, pertanyaan, analogi, dan transisi yang terbuka, tanpa menambah pengisi. Pemicu harus berdasarkan fakta terverifikasi.
-
-### Durasi dan ritme
-
-Tentukan panjang dari satu pesan utama dan kebutuhan visual, bukan dari target waktu paksa. Durasi di bawah 3 menit bukan target wajib; jangan memperpanjang naskah hanya untuk mencapai durasi tertentu. Atur ritme dengan variasi kalimat, contoh, dan jeda; beri ruang untuk visual dan jeda. Jika materi melebihi 3 menit, pertimbangkan serial Shorts atau video panjang sesuai `video-pendek-produksi`.
-
-### File voice
-
-Prinsip file voice sama seperti naskah panjang: hanya teks ucapan, tanpa metadata, label, arahan, visual, sumber, catatan editing, atau tag audio. Simpan kerangka, timestamp, dan catatan produksi terpisah. Jika perlu tag TTS, taruh di file siap-generate di folder `arahan-voice/` sesuai provider; file tersebut hanya narasi final + tag resmi inline.
+**File voice:** prinsip sama seperti panjang: hanya teks ucapan, tanpa metadata/label/arahan/visual/sumber/catatan editing/tag audio. Simpan kerangka/timestamp/catatan produksi terpisah. Jika perlu tag TTS, taruh di file siap-generate di `arahan-voice/` sesuai provider; file tersebut hanya narasi final + tag resmi inline.
 
 ## Peracikan final
 
-Peracikan berlaku untuk naskah panjang dan pendek, serta untuk bahan mentah atau dialog yang perlu diracik menjadi ucapan. Tujuan adalah membuat ucapan yang alami, jelas, mudah dipahami, dan nyaman didengar—bukan kalimat yang hanya terlihat bagus saat dibaca.
+Berlaku untuk naskah panjang dan pendek, serta bahan mentah/dialog yang perlu diracik menjadi ucapan. Tujuan: ucapan alami, jelas, mudah dipahami, nyaman didengar—bukan kalimat hanya terlihat bagus dibaca.
 
-### Jenis bahan
+**Jenis bahan:** ide/pemikiran belum tersusun, potongan kata/kalimat, ungkapan sehari-hari, naskah voice-over kaku, dialog antartokoh, narasi perlu disesuaikan emosi adegan, kalimat perlu disesuaikan durasi. Pengguna tidak perlu naskah lengkap; bahan mentah dapat diracik jadi ucapan utuh.
 
-Skill ini dapat diapkan untuk ide atau pemikiran yang belum tersusun, potongan kata/kalimat, ungkapan sehari-hari, naskah voice-over yang masih kaku, dialog antartokoh, narasi yang perlu disesuaikan dengan emosi adegan, dan kalimat yang perlu disesuaikan dengan durasi. Pengguna tidak perlu memberi naskah lengkap; bahan mentah pun dapat diracik menjadi ucapan utuh.
+**Prinsip peracikan:** pertahankan maksud (pahami pesan utama sebelum ubah susunan; jangan tambah fakta/konteks/kesimpulan yang tidak diberikan; jangan ubah sudut pandang/pesan utama; jika ambigu tanyakan satu hal paling penting); gunakan bahasa percakapan (Bahasa Indonesia alami/lazim; hindari gaya artikel/laporan/akademis bila konteks percakapan; hindari kata formal tak perlu dan istilah rumit jika ada ungkapan lebih sederhana; hindari pengulangan; jangan semua kalimat berpola/panjang sama; jangan memaksakan bahasa gaul); sesuaikan emosi (pahami suasana dan tujuan sebelum pilih kata; emosi terasa dari pilihan kata dan cara penyampaian, bukan hanya seru/kata dramatis; contoh suasana: penasaran, terkejut, sedih, antusias, serius, santai); utamakan kenyamanan diucapkan (kalimat tidak terlalu panjang satu tarikan, susunan mudah diucapkan, perpindahan antarkalimat natural, jeda tepat, penekanan tidak ambigu, pendengar dapat ikuti alur; pecah kalimat panjang bila perlu tapi jangan potong hubungan antarde); tulis untuk didengar (nilai dari cara ia akan terdengar, bukan kerapian tulisan; gunakan kalimat pendek/panjang/menggantung; gunakan pertanyaan/kontras/jeda/tanda baca ekspresif; jangan semua dramatis atau tanda baca berlebihan).
 
-### Prinsip peracikan
+**Pemeriksaan sebagai pendengar:** sebelum menyerahkan, bayangkan seseorang mendengarkan tanpa melihat teks. Tanyakan 12 poin: terdengar seperti seseorang berbicara langsung? ada kalimat terlalu formal/seperti artikel? variasi panjang kalimat cukup? ada bagian datar/monoton? tanda baca membantu jeda? membantu intonasi? info penting mendapat penekanan? butuh jeda untuk rasa penasaran? perpindahan antarkalimat natural? terlalu banyak tanda baca mengganggu TTS? kalimat berpotensi dibaca keliru TTS? keseluruhan nyaman didengar awal-akhir? Jika gagal, perbaiki sebelum menyerahkan (pecah/gabung/ubah urutan/tambah pertanyaan/kontras/ubah tanda baca/jeda sebelum info penting/ubah bentuk kalimat percakapan), berdasarkan kebutuhan bukan satu pola semua kalimat.
 
-- **Pertahankan maksud.** Pahami pesan utama sebelum mengubah susunan; jangan menambahkan fakta, konteks, atau kesimpulan yang tidak diberikan; jangan mengubah sudut pandang atau pesan utama; jika maksud ambigu, tanyakan satu hal paling penting.
-- **Gunakan bahasa percakapan.** Utamakan Bahasa Indonesia yang alami dan lazim dalam percakapan; hindari gaya artikel/laporan/akademis ketika konteksnya percakapan; hindari kata formal tidak perlu dan istilah rumit jika ada ungkapan lebih sederhana; hindari pengulangan kata, frasa, dan gagasan; jangan membuat semua kalimat berpola dan panjang sama; jangan memaksakan bahasa gaul.
-- **Sesuaikan emosi.** Pahami suasana dan tujuan ucapan sebelum memilih kata. Emosi harus terasa dari pilihan kata dan cara penyampaian, bukan hanya tanda seru atau kata dramatis. Contoh suasana: penasaran, terkejut, sedih, antusias, serius, santai.
-- **Utamakan kenyamanan diucapkan.** Pastikan kalimat tidak terlalu panjang untuk satu tarikan ucapan, susunan kata mudah diucapkan, perpindahan antarkalimat natural, jeda tepat, penekanan tidak ambigu, dan pendengar dapat mengikuti alur tanpa mengulang bagian sebelumnya. Pecah kalimat panjang bila perlu, tetapi jangan memotong hubungan antarde hingga hilang.
-- **Tulis untuk didengar.** Nilai setiap kalimat dari cara ia akan terdengar, bukan dari kerapian tulisan. Gunakan kalimat pendek, panjang, dan menggantung sesuai kebutuhan; gunakan pertanyaan, kontras, jeda, dan tanda baca ekspresif untuk ritme dan penekanan. Jangan membuat semua kalimat dramatis atau memberi tanda baca secara berlebihan.
+**Pengujian TTS:** jika tersedia akses TTS dan pengguna meminta pengujian, gunakan audio sebagai dasar evaluasi: jeda sesuai; intonasi alami; tanda baca menghasilkan jeda terlalu panjang; ada bagian datar; kalimat tersendat; penekanan jatuh tepat. Jangan menyatakan TTS diuji jika belum benar-benar menghasilkan dan mendengarkan audio. Jika tidak ada akses, lakukan simulasi pembacaan berdasarkan teks dan nyatakan pengujian suara langsung belum dilakukan.
 
-### Pemeriksaan sebagai pendengar
+**Pemeriksaan bahasa dan pengucapan:** ejaan, tata bahasa, susunan kalimat, tanda baca yang memengaruhi jeda/intonasi, kata ambigu, istilah asing, singkatan, angka, tanggal, simbol, kata sulit/berpotensi salah dibaca TTS. Periksa juga tanda baca ekspresif menghasilkan jeda/intonasi diinginkan tanpa berlebihan/makna ambigu; elipsis/seru/tanya berulang satu kalimat dapat menimbulkan pembacaan berlebihan. Jika perlu, tuliskan bentuk pengucapan lebih mudah dipahami TTS tanpa mengubah penulisan fakta/istilah asli sembarangan.
 
-Sebelum menyerahkan, bayangkan seseorang mendengarkan tanpa melihat teks. Tanyakan:
+**Penyesuaian durasi:** sesuaikan panjang ucapan dengan waktu tersedia, termasuk kecepatan bicara, jeda, perubahan emosi. Jangan memenuhi seluruh durasi dengan suara; beri ruang aksi/ekspresi/momen visual. Jika terlalu panjang, padatkan tanpa hilangkan inti. Jangan percepat secara tidak wajar agar seluruh teks masuk durasi.
 
-1. Apakah naskah terdengar seperti seseorang sedang berbicara langsung kepada pendengar?
-2. Apakah ada kalimat yang terlalu formal atau terasa seperti membaca artikel?
-3. Apakah variasi panjang kalimat sudah cukup?
-4. Apakah ada bagian yang terasa datar atau monoton?
-5. Apakah tanda baca sudah membantu mengatur jeda?
-6. Apakah tanda baca sudah membantu mengarahkan intonasi?
-7. Apakah informasi penting mendapatkan penekanan yang sesuai?
-8. Apakah ada bagian yang membutuhkan jeda untuk membangun rasa penasaran?
-9. Apakah perpindahan antarkalimat terdengar alami?
-10. Apakah ada terlalu banyak tanda baca yang justru mengganggu pembacaan TTS?
-11. Apakah ada kalimat yang berpotensi dibaca secara keliru oleh TTS?
-12. Apakah keseluruhan naskah nyaman didengarkan dari awal sampai akhir?
+**Format hasil:** jika pengguna memberi bahan mentah, tampilkan hasil ucapan yang sudah diracik. Jika memberi naskah lengkap, tampilkan naskah hasil perbaikan secara utuh sesuai cakupan. Untuk kerja, boleh sertakan catatan terpisah: ucapan final, emosi, tempo, jeda, penekanan, catatan TTS. Namun `naskah-voice.md` final hanya teks ucapan; catatan seperti itu tidak boleh masuk ke file tersebut. Kontrol audio ditempatkan di `arahan-voice/` pada file sesuai tool. Jangan tambah penjelasan panjang untuk perubahan sederhana.
 
-Jika ada bagian yang gagal, perbaiki sebelum menyerahkan. Jika bagian terasa datar, jangan hanya mengganti kata dengan sinonim. Pertimbangkan untuk memecah kalimat, menggabungkan kalimat, mengubah urutan penyampaian, menambahkan pertanyaan yang relevan, menggunakan kontras, mengubah tanda baca, memberi jeda sebelum informasi penting, atau mengubah bentuk kalimat menjadi lebih percakapan. Lakukan perbaikan berdasarkan kebutuhan, bukan dengan menerapkan satu pola ke semua kalimat.
-
-### Pengujian TTS
-
-Jika tersedia akses ke TTS dan pengguna memang meminta pengujian, gunakan hasil audio sebagai dasar evaluasi. Periksa:
-
-- apakah jeda terdengar sesuai;
-- apakah intonasi terdengar alami;
-- apakah tanda baca menghasilkan jeda yang terlalu panjang;
-- apakah ada bagian yang terdengar datar;
-- apakah kalimat terdengar tersendat;
-- apakah penekanan jatuh pada bagian yang tepat.
-
-Jangan menyatakan TTS telah diuji jika belum benar-benar menghasilkan dan mendengarkan audio. Jika tidak ada akses pengujian audio, lakukan simulasi pembacaan berdasarkan teks dan nyatakan bahwa pengujian suara langsung belum dilakukan.
-
-### Pemeriksaan bahasa dan pengucapan
-
-Periksa ejaan, tata bahasa, susunan kalimat, tanda baca yang memengaruhi jeda/intonasi, kata ambigu, istilah asing, singkatan, angka, tanggal, simbol, dan kata yang sulit atau berpotensi salah dibaca TTS. Periksa juga apakah tanda baca ekspresif yang dipakai menghasilkan jeda dan intonasi yang diinginkan tanpa berlebihan atau membuat makna ambigu; elipsis, tanda seru, dan tanda tanya berulang dalam satu kalimat dapat menimbulkan pembacaan yang berlebihan. Jika perlu, tuliskan bentuk pengucapan yang lebih mudah dipahami TTS tanpa mengubah penulisan fakta atau istilah asli secara sembarangan.
-
-### Penyesuaian durasi
-
-Sesuaikan panjang ucapan dengan waktu yang tersedia, termasuk kecepatan bicara, jeda, dan perubahan emosi. Jangan memenuhi seluruh durasi dengan suara; beri ruang untuk aksi, ekspresi, dan momen visual. Jika terlalu panjang, padatkan tanpa menghilangkan inti pesan. Jangan mempercepat secara tidak wajar hanya agar seluruh teks masuk durasi.
-
-### Format hasil
-
-Jika pengguna memberikan bahan mentah, tampilkan hasil ucapan yang sudah diracik. Jika memberikan naskah lengkap, tampilkan naskah hasil perbaikan secara utuh sesuai cakupan permintaan. Untuk kerja, Anda dapat menyertakan catatan terpisah: ucapan final, emosi, tempo, jeda, penekanan, dan catatan TTS. Namun, `naskah-voice.md` final hanya berisi teks ucapan; catatan seperti itu tidak boleh masuk ke file tersebut. Kontrol audio ditempatkan di folder `arahan-voice/` pada file sesuai tool.
-
-Jangan menambahkan penjelasan panjang untuk perubahan sederhana.
-
-### Aturan penting
-
-- Jangan mengubah maksud hanya demi membuat kalimat terdengar indah.
-- Jangan membuat ucapan terlalu puitis jika konteksnya percakapan biasa.
-- Jangan menggunakan ungkapan dramatis secara berlebihan.
-- Jangan membuat setiap kalimat terdengar seperti slogan.
-- Jangan mengulang informasi hanya untuk memperpanjang durasi.
-- Jangan menganggap kalimat yang benar secara tata bahasa otomatis nyaman didengar.
-- Jangan mengubah karakter pembicara tanpa alasan.
-- Utamakan kejelasan dan kenyamanan pendengar daripada keindahan tulisan.
+**Aturan penting:** jangan ubah maksud demi kalimat terdengar indah; jangan buat ucapan terlalu puitis jika konteks percakapan biasa; jangan gunakan ungkapan dramatis berlebihan; jangan buat setiap kalimat seperti slogan; jangan ulang informasi hanya perpanjang durasi; jangan anggap kalimat benar tata bahasa otomatis nyaman didengar; jangan ubah karakter pembicara tanpa alasan; utamakan kejelasan dan kenyamanan pendengar daripada keindahan tulisan.
 
 ## Alur kerja
 
-1. Pahami brief, audiens, tujuan, satu pesan utama (untuk pendek), dan batas cakupan.
-2. Riset serta verifikasi klaim faktual melalui `verifikasi-fakta-dan-sumber`. Bila pengguna memberi informasi untuk ditambahkan, ikuti **Menambahkan informasi dari pengguna**; jangan menulis ulang naskah sebelum bukti dan persetujuan. Setelah persetujuan, perbarui naskah dan riset secara bersamaan; perbarui `kerangka.md` bila struktur atau alur berubah.
-3. Tentukan apakah ini naskah panjang atau pendek; susun kerangka dan urutan pembahasan.
+1. Pahami brief, audiens, tujuan, satu pesan utama (untuk pendek), batas cakupan.
+2. Riset & verifikasi klaim faktual via `verifikasi-fakta-dan-sumber`. Bila pengguna memberi info untuk ditambah, ikuti **Menambahkan informasi dari pengguna**; jangan menulis ulang naskah sebelum bukti dan persetujuan. Setelah persetujuan, perbarui naskah dan riset bersamaan; perbarui `kerangka.md` bila struktur/alur berubah.
+3. Tentukan apakah naskah panjang atau pendek; susun kerangka dan urutan pembahasan.
 4. Susun naskah dari pembuka hingga kesimpulan (panjang) atau hook hingga inti/kesimpulan (pendek).
 5. Periksa transisi dan hubungan antarbagian/antarkalimat.
-6. Uji setiap paragraf atau bagian dari perspektif pendengar audio.
-7. Periksa ritme suara: variasi panjang kalimat, jeda, intonasi, penekanan, dan ketergantungan pada tanda baca.
-8. Periksa durasi, pengulangan, istilah, angka, pengucapan, dan potensi kesalahan TTS.
-9. Lakukan peracikan final: rapikan kata, susunan, transisi, emosi, tempo, jeda, dan penekanan tanpa mengubah maksud.
-10. Periksa tanda baca ekspresif satu per satu: apakah setiap tanda baca membantu pembacaan, apakah ada yang berlebihan, dan apakah ada pola monoton.
-11. Jika tersedia akses TTS dan diminta, uji hasilnya dan evaluasi audio; jika tidak ada, lakukan simulasi pembacaan teks dan nyatakan bahwa pengujian suara langsung belum dilakukan.
+6. Uji setiap paragraf/bagian dari perspektif pendengar audio.
+7. Periksa ritme suara: variasi panjang kalimat, jeda, intonasi, penekanan, ketergantungan pada tanda baca.
+8. Periksa durasi, pengulangan, istilah, angka, pengucapan, potensi kesalahan TTS.
+9. Lakukan peracikan final: rapikan kata, susunan, transisi, emosi, tempo, jeda, penekanan tanpa mengubah maksud.
+10. Periksa tanda baca ekspresif satu per satu: apakah setiap tanda baca membantu pembacaan, apakah berlebihan, apakah pola monoton.
+11. Jika tersedia akses TTS dan diminta, uji hasilnya dan evaluasi audio; jika tidak, lakukan simulasi pembacaan teks dan nyatakan pengujian suara langsung belum dilakukan.
 12. Finalkan teks ucapan saja dan tandai status `NASKAH_FINAL` di catatan kerja di luar file voice.
-13. Jangan membuat atau memperbarui arahan video selama naskah masih direvisi. Setelah arahan video dibuat, setiap revisi naskah membatalkan kelulusan analisis keselarasan; perbarui bagian visual yang terdampak dan lakukan audit ulang sebelum generate.
+13. Jangan membuat/memperbarui arahan video selama naskah masih direvisi. Setelah arahan video dibuat, setiap revisi naskah membatalkan kelulusan analisis keselarasan; perbarui bagian visual terdampak dan audit ulang sebelum generate.
 
 ## Pemeriksaan akhir
 
-Naskah harus mudah diikuti tanpa melihat layar, memiliki cakupan yang cukup, tidak mengulang, tidak terasa seperti artikel, dan tidak menyampaikan klaim melampaui bukti. Setiap kalimat wajib membuat penasaran untuk mendengarkan hingga akhir; tidak ada kalimat datar tanpa pemicu ketertarikan lanjutan. Untuk pendek, pastikan satu pesan utama, hook 3–5 detik, dan tanpa pengisi. Untuk panjang, pastikan alur pembahasan utuh dan proporsional. Periksa ritme suara dari sudut pendengar: variasi kalimat, jeda, intonasi, penekanan, dan penggunaan tanda baca yang tidak berlebihan atau monoton. Pastikan tidak ada aturan atau kebiasaan yang menjadikan naskah terasa seperti tulisan artikel yang harus dibaca. Pastikan file hanya berisi teks ucapan, tanpa metadata, label, arahan, visual, sumber, catatan editing, atau tag audio.
+Naskah harus mudah diikuti tanpa melihat layar, cakupan cukup, tidak mengulang, tidak terasa artikel, tidak menyampaikan klaim melampaui bukti. Setiap kalimat wajib membuat penasaran hingga akhir; tidak ada kalimat datar tanpa pemicu ketertarikan lanjutan. Untuk pendek: satu pesan utama, hook 3–5 detik, tanpa pengisi. Untuk panjang: alur pembahasan utuh dan proporsional. Periksa ritme suara dari sudut pendengar: variasi kalimat, jeda, intonasi, penekanan, tanda baca tidak berlebihan/monoton. Pastikan tidak ada aturan/kebiasaan menjadikan naskah terasa tulisan artikel yang harus dibaca. Pastikan file hanya berisi teks ucapan, tanpa metadata/label/arahan/visual/sumber/catatan editing/tag audio.
 
 ## Batas repository
 
-- `naskah-voice.md` adalah teks produksi; simpan di folder topik sesuai struktur repository.
-- Kerangka, timestamp, catatan revisi, dan status `NASKAH_FINAL` disimpan di luar file voice.
-- Audio, gambar, animasi, dan video disimpan lokal di luar repository.
+- `naskah-voice.md` teks produksi; simpan di folder topik sesuai struktur repository.
+- Kerangka/timestamp/catatan revisi/status `NASKAH_FINAL` disimpan di luar file voice.
+- Audio/gambar/animasi/video disimpan lokal di luar repository.
 - Jangan menaruh media biner di repository dan jangan membuat folder `shorts/`.
 
 ## Gotchas
 
-- Menaruh judul, heading, metadata, timestamp, label pembicara, arahan emosi, visual, musik, efek suara, prompt, catatan produksi, catatan riset, atau tag audio di `naskah-voice.md`.
-- Memakai tanda baca secara berlebihan atau acak sehingga pembacaan TTS terasa berdetak, atau sebaliknya hanya memakai tata bahasa formal sehingga naskah terasa seperti artikel yang harus dibaca.
-- Membuat semua kalimat dramatis dengan elipsis, tanda seru, atau pertanyaan, sehingga narasi kehilangan ketenangan, kredibilitas, dan ritme alami.
-- Menyalin pola contoh secara mekanis tanpa menyesuaikan isi, suasana, dan kebutuhan pendengar.
-- Menganggap kalimat benar secara tata bahasa otomatis nyaman didengar; atau lupa memeriksa ritme suara, pengucapan TTS, dan kata yang berpotensi salah dibaca.
-- Mengklaim TTS telah diuji padahal audio belum benar-benar dihasilkan dan didengarkan.
-- Memparafrasekan, meringkas, atau mengubah naskah master untuk pendek; atau menambahkan narasi baru yang hanya ada di catatan produksi.
+- Menaruh judul/heading/metadata/timestamp/label pembicara/arahan emosi/visual/musik/efek suara/prompt/catatan produksi/tag audio di `naskah-voice.md`.
+- Memakai tanda baca berlebihan/acak sehingga TTS terasa berdetak, atau sebaliknya hanya tata bahasa formal sehingga naskah terasa artikel yang harus dibaca.
+- Membuat semua kalimat dramatis dengan elipsis/seru/tanya, sehingga narasi kehilangan ketenangan, kredibilitas, ritme alami.
+- Menyalin pola contoh secara mekanis tanpa menyesuaikan isi/suasana/kebutuhan pendengar.
+- Menganggap kalimat benar tata bahasa otomatis nyaman didengar; atau lupa periksa ritme suara, pengucapan TTS, kata berpotensi salah dibaca.
+- Mengklaim TTS diuji padahal audio belum benar-benar dihasilkan dan didengarkan.
+- Memparafrasekan/meringkas/mengubah naskah master untuk pendek; atau menambah narasi baru yang hanya ada di catatan produksi.
 - Memaksakan durasi, mengisi waktu dengan pengulangan, atau memotong konteks penting agar naskah lebih singkat.
-- Mengarang fakta, angka, tanggal, nama, kutipan, sumber, atau detail kejadian; memakai klaim belum terverifikasi karena terdengar menarik.
+- Mengarang fakta/angka/tanggal/nama/kutipan/sumber/detail kejadian; memakai klaim belum terverifikasi karena terdengar menarik.
 - Mempertahankan kata mentah yang kaku hanya karena pengguna menulisnya, padahal maksudnya bisa diungkap lebih alami.
-- Memakai bahasa gaul, dramatisasi berlebihan, atau CTA otomatis tanpa kebutuhan.
+- Memakai bahasa gaul/dramatisasi berlebihan/CTA otomatis tanpa kebutuhan.
 - Mengubah karakter/pembicara tanpa alasan.
 - Menandai `NASKAH_FINAL` di dalam file voice, atau tidak mencatat status di catatan kerja.
 - Merevisi naskah setelah arahan/video audit lulus tanpa membatalkan status audit dan mengaudit ulang.

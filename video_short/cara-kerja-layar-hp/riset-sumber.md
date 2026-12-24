@@ -83,7 +83,7 @@ Tanggal pemeriksaan: 24 Desember 2026
 - **Tautan:** https://cen.acs.org/materials/inorganic-chemistry/periodic-graphic-mobile-cell-phone-glass/104/web/2026/10
 - **Digunakan untuk:** Klaim 9, 10, 11, 12, 13, 15
 - **Bagian bukti:**  
-  - Layar dibuat dari kaca aluminosilikat yang disegarn melalui pertukaran ion, kadang dengan kristal keramik nano.  
+  - Layar dibuat dari kaca aluminosilikat yang disegarkan melalui pertukaran ion, kadang dengan kristal keramik nano.  
   - Layar lipat menggunakan kaca ultratebal dengan pelindung polimer seperti colorless polyimide (CPI) atau polyethylene terephthalate (PET).  
   - Warna layar menggunakan unsur tanah jarang seperti europium (merah/biru) dan terbium (hijau).  
   - HP baru menggunakan OLED, HP lama menggunakan LCD.  
