@@ -1,7 +1,7 @@
 ---
 id: Q05
 title: Kehidupan Ibnu Battuta di Maladewa
-status: planned
+status: verified
 target_section: Riset tematik
 shorts_candidate: false
 answer_file: riset/Q05-kehidupan-di-maladewa.answer.md

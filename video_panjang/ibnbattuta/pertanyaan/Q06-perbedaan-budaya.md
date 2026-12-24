@@ -1,7 +1,7 @@
 ---
 id: Q06
 title: Perbedaan Budaya di Berbagai Wilayah
-status: planned
+status: verified
 target_section: Riset tematik
 shorts_candidate: false
 answer_file: riset/Q06-perbedaan-budaya.answer.md

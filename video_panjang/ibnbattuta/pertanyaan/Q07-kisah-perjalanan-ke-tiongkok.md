@@ -1,7 +1,7 @@
 ---
 id: Q07
 title: Sejauh Mana Ia Menjelajahi Tiongkok?
-status: planned
+status: verified
 target_section: Riset tematik
 shorts_candidate: true
 answer_file: riset/Q07-kisah-perjalanan-ke-tiongkok.answer.md
