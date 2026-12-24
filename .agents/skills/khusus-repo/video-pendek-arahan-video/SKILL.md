@@ -56,6 +56,9 @@ Jangan mempertahankan satu framing terlalu lama tanpa alasan. Variasi tidak bole
 - **Pattern interrupt:** Ganti sudut kamera, tambah teks layar, atau gunakan B-roll setiap 30–45 detik untuk mencegah rasa bosan.
 - **Loop halus:** Akhiri dengan pertanyaan yang dijawab di detik pertama, atau tutup dengan preview yang muncul lagi di pembuka, agar replay naik secara natural.
 - **Penutup singkat:** Rangkuman singkat dengan satu ajakan yang jelas. Hindari penutup terlalu lama yang membuat penonton keluar sebelum video selesai.
+- **Ajakan interaksi di akhir:** Akhiri video dengan pertanyaan ringan yang relevan bagi penonton (misalnya, "Mitos apa lagi yang ingin dibahas fakta ilmiahnya?") untuk memicu komentar dan diskusi. Hindari akhiri hanya dengan catatan keamanan atau kesimpulan tanpa dorongan interaksi.
+- **Durasi ideal Shorts:** Untuk video pendek edukasi, targetkan 30–60 detik. Jangan memaksa durasi melewati 60 detik jika materi inti sudah disampaikan; durasi terlalu panjang membuat penonton cenderung berhenti setelah mendapatkan informasi yang dibutuhkan.
+- **Jembatan penasaran sebelum topik beralih:** Sebelum berpindah topik (misalnya dari "apa itu angklung" ke "sejarah/Dewi Sri"), sampaikan kalimat pemicu rasa ingin tahu terlebih dahulu di detik 20–25. Jangan langsung berganti topik tanpa jembatan, karena penonton yang merasa sudah mendapat inti informasi akan berhenti menonton saat topik berubah.
 
 ## Elemen per adegan/shot
 
