@@ -19,7 +19,7 @@ Satu pembicara yang menjelaskan langsung kepada pendengar, gaya tutur alami, buk
 ## Cakupan (topik yang dibahas)
 
 1. Pembuka: peringatan 17 Agustus 1945 sebagai saat kemerdekaan dinyatakan
-2. Situasi tegang sebelum 17 Agustus: kekalahan Jepang setelah bom atom di Hiroshima (6 Agustus) dan Nagasaki (9 Agustus 1945); pemerintahan Jepang yang dulu bernama BPUPK diganti nama menjadi PPKI pada 6 Agustus 1945
+2. Situasi tegang sebelum 17 Agustus: kekalahan Jepang setelah bom atom di Hiroshima (6 Agustus) dan Nagasaki (9 Agustus 1945); Badan yang dulu bernama BPUPK, dibentuk oleh pemerintah pendudukan Jepang, diganti nama menjadi PPKI pada 6 Agustus 1945
 3. Tekanan dan kekhawatiran: pemuda (Chaerul Saleh, Sukarni, Wikana) menekan agar proklamasi segera; golongan tua termasuk Soekarno, Hatta, dan Ahmad Soebardjo khawatir pertumpahan darah dan menolak terburu-buru
 4. Rengasdengklok: 16 Agustus 1945 pukul 04.00, Soekarno dan Hatta dibawa pemuda ke Rengasdengklok, Karawang; debat panas; Soekarno tegar soal waktu tepat dan angka 17; mediasi dan jaminan proklamasi paling lambat pukul 12.00 pada 17 Agustus; kembali ke Jakarta sekitar pukul 23.00
 5. Penulisan naskah: rumah Laksamana Tadashi Maeda di Jalan Imam Bonjol Nomor 1; Soekarno menulis konsep, Hatta dan Ahmad Soebardjo menyumbangkan pikiran lisan, Sayuti Melik mengetik, tanda tangan Soekarno dan Mohammad Hatta atas nama bangsa
@@ -40,7 +40,7 @@ Satu pembicara yang menjelaskan langsung kepada pendengar, gaya tutur alami, buk
 
 - Situasi sangat tegang sebelum 17 Agustus.
 - Jepang yang menduduki Indonesia baru saja mengalami kekalahan setelah bom atom jatuh di Hiroshima pada 6 Agustus dan Nagasaki pada 9 Agustus 1945.
-- Pemerintahan Jepang di Indonesia yang dulu bernama BPUPK diganti nama menjadi PPKI pada 6 Agustus 1945.
+- Badan yang dulu bernama BPUPK, dibentuk oleh pemerintah pendudukan Jepang, diganti nama menjadi PPKI pada 6 Agustus 1945.
 
 ### 3. Tekanan pemuda dan kekhawatiran golongan tua
 

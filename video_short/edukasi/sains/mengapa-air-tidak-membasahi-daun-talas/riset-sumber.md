@@ -33,6 +33,7 @@ Topik: video pendek edukasi sains tentang fenomena daun talas (Colocasia esculen
 | Tetesan air yang menggelinding dapat membawa partikel kotoran, sehingga daun tetap bersih | Terverifikasi | Wikipedia, Lotus effect; PMC review lotus self-cleaning |
 | Daun talas juga disebut superhidrofobik dengan struktur honeycomb | Terverifikasi | Wikipedia, Lotus effect (Barthlott 1997) |
 | Permukaan taro leaf dapat menolak fouling oleh koloid dan bakteri dalam kondisi terendam | Terverifikasi | ACS Langmuir 2011 |
+| Talas (Colocasia esculenta) berasal dari India Selatan dan Asia Tenggara | Terverifikasi | Wikipedia "Taro"; Ahmed et al. 2020 |
 
 ## Sumber tambahan
 
@@ -40,6 +41,8 @@ Topik: video pendek edukasi sains tentang fenomena daun talas (Colocasia esculen
 6. PMC, "The purity of sacred lotus: superhydrophobic self-cleaning plant surfaces and the consequences revisited", diakses 2026-12-24. URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC12926244/
 7. AskNature, "Surface Allows Self-Cleaning", diakses 2026-12-24. URL: https://asknature.org/strategy/surface-allows-self-cleaning/
 8. IKP Press, "Natural Hydrophobicity of Taro Leaves", diakses 2026-12-24. URL: https://ikprress.org/index.php/JOBARI/article/view/10129
+9. Wikipedia, "Taro", diakses 2026-12-24. URL: https://en.wikipedia.org/wiki/Taro
+10. Ahmed et al., "Evolutionary origins of taro (Colocasia esculenta) in Southeast Asia", Ecology and Evolution, 2020. URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC7713977/
 
 ## Usulan tambahan naskah (menunggu persetujuan)
 

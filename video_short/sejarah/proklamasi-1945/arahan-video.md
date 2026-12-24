@@ -12,7 +12,7 @@ Generate hanya diperbolehkan setelah audit keselarasan berstatus LULUS.
 - Lokasi utama: rumah Laksamana Tadashi Maeda (Jalan Imam Bonjol No. 1), rumah Soekarno (Jalan Pegangsaan Timur No. 56), Rengasdengklok (Karawang).
 - Transisi utama: pattern wipe, ink bleed, dan lipatan kain; durasi 0,5–1 detik. Kamera medium/macro untuk detail, wide untuk establishing; gerak lambat dan stabil.
 - Semua adegan sejarah adalah ilustrasi/rekonstruksi, bukan rekaman asli. Beri label ilustrasi agar tidak dianggap dokumen asli.
-- Kaption/subtitle: satu baris, maksimal 4 kata, font bersih, kontras tinggi, posisi aman di atas 40% bagian bawah frame.
+- Kaption/subtitle: satu baris, maksimal 4 kata, font bersih, kontras tinggi, posisi 30% dari bawah frame.
 
 ## Struktur bagian
 

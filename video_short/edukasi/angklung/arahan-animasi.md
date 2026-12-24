@@ -1,101 +1,30 @@
-# Arahan Animasi — Angklung
+# Prompt Claude — Arahan Animasi Angklung
 
-Dokumen ini hanya melengkapi `arahan-video.md`. Semua deskripsi adegan, storyboard, kamera, transisi, komposisi, dan prompt generator tetap mengacu pada `arahan-video.md`. Jangan menyalin atau mengulang detail tersebut di sini.
+Anda adalah direktur animasi dan audio untuk video edukasi panjang berbahasa Indonesia tentang angklung. Naskah voice di `naskah-voice.md` adalah sumber kebenaran kata-kata; `arahan-video.md` adalah sumber utama storyboard dan arahan visual. Jangan mengubah narasi, fakta, urutan, atau kutipan. Arahan animasi ini hanya melengkapi kebutuhan gerak dan audio pendukung, bukan mengganti storyboard.
 
-## Prinsip gerakan
+Baca `naskah-voice.md`, `arahan-video.md`, dan `riset-sumber.md` sebelum mengerjakan. Jangan membuat wajah tokoh spesifik, dokumen resmi palsu, atau detail yang tidak didukung naskah/riset.
 
-- Gerakan harus halus, sederhana, dan memiliki bobot; hindari gerakan patah, berlebihan, atau objek berubah bentuk.
-- Satu klip cukup memiliki satu gerakan utama. Gerakan pendukung dibuat minimal.
-- Awali dan akhiri gerakan dengan easing agar tidak terasa mendadak.
-- Sisakan jeda ketika objek sudah mencapai posisi akhir.
-- Pertahankan bentuk, ukuran, jumlah tabung, bahan, dan warna angklung pada seluruh frame.
-- Jangan menambahkan aksi atau detail budaya/sejarah yang tidak ditetapkan dalam `arahan-video.md`.
+## Tugas
+Gunakan animasi 3D sebisa mungkin (prioritaskan visual dengan kedalaman/ruang; bila terpaksa 2D, catat alasan dan pertahankan konsistensi gaya). Untuk setiap adegan di `arahan-video.md`, hasilkan arahan animasi dan audio pendukung yang sesuai, dengan format:
 
-## Gerakan objek utama
+1. Nomor adegan dan fungsi.
+2. Prinsip gerak objek/karakter (gerakan halus, sederhana, memiliki bobot; satu gerakan utama per klip; awali dan akhiri dengan easing; sisakan jeda; pertahankan bentuk, ukuran, jumlah tabung, bahan, dan warna angklung; tangan menggenggam rangka secara konsisten; gerakan pemain mengikuti urutan atau koordinasi yang ditetapkan; daun dan padi bergerak perlahan).
+3. Gerakan objek utama: angklung (goyangkan rangka ke kiri dan kanan; tabung bambu mengikuti dengan keterlambatan dan getaran cepat mereda; rangka, simpul, dan tabung tetap utuh), tangan dan pemain (konsisten, sumber gerak), lingkungan (daun dan padi bergerak perlahan).
+4. Musik latar: instrumental hangat, lembut, tidak menutupi narasi; volume background di bawah voice-over; fade in/out antarbagian.
+5. Ambience: suara lingkungan sesuai adegan (angin, daun, dll.); volume sangat rendah.
+6. SFX umum: suara pendukung visual (goyangan angklung, getaran tabung, dll.); volume sedang, sinkron dengan aksi visual.
+7. Sinkronisasi: semua audio sinkron dengan narasi dan aksi visual; caption satu baris maksimal 4 kata, kata dalam satu caption muncul bersamaan; posisi caption tidak masuk 40% bagian bawah frame.
+8. Mixing: voice-over paling jelas; musik dan SFX tidak menutupi dialog.
 
-**Angklung**
-- Goyangkan rangka secara terkontrol ke kiri dan kanan.
-- Tabung bambu mengikuti gerakan rangka dengan sedikit keterlambatan dan getaran yang cepat mereda.
-- Rangka, simpul, dan tabung harus tetap utuh serta memiliki proporsi yang sama.
+## Batasan
+- Jangan meniru storyboard, prompt, kamera, komposisi, atau detail visual utama yang menjadi tanggung jawab `arahan-video.md`.
+- Jangan menduplikasi atau mengganti storyboard, prompt, komposisi, kamera, transisi, maupun detail visual utama.
+- Jangan menambah gerakan atau objek baru yang mengubah fakta, konteks, atau makna adegan.
+- Jika terjadi perbedaan visual, `arahan-video.md` menjadi sumber utama.
+- Tidak ada dialog tambahan atau narasi baru di luar `naskah-voice.md`.
 
-**Tangan dan pemain**
-- Tangan menggenggam bagian rangka secara konsisten; jari tidak boleh menembus atau berubah jumlah.
-- Gerakan tangan menjadi sumber gerak angklung. Hindari angklung bergerak sendiri tanpa sebab.
-- Untuk kelompok, gerakan pemain mengikuti urutan atau koordinasi yang sudah ditentukan dalam arahan video.
-
-**Lingkungan**
-- Daun dan padi cukup bergerak perlahan seperti tertiup angin ringan.
-- Gerakan objek latar tidak boleh mengalihkan perhatian dari aksi utama.
-
-## Pola teknis gerakan
-
-Contoh fungsi matematis berikut hanya referensi untuk gerak angklung yang berosilasi dan getaran tabung yang mereda. Sesuaikan dengan renderer atau generator yang benar-benar digunakan; jangan menganggap proyek sudah memiliki helper ini.
-
-```python
-import math
-
-
-def sudut_goyang_angklung(waktu, frekuensi=2.0, amplitudo=0.10):
-    return amplitudo * math.sin(2.0 * math.pi * frekuensi * waktu)
-
-
-def getaran_tabung(waktu, waktu_mulai, durasi=0.45):
-    progres = (waktu - waktu_mulai) / durasi
-    if not 0.0 <= progres <= 1.0:
-        return 0.0
-
-    redaman = 1.0 - progres
-    return redaman * math.sin(2.0 * math.pi * 9.0 * progres)
-```
-
-Jika menggunakan Python Cairo, periksa helper gambar, titik pivot, sistem koordinat, dan pengaturan waktu pada renderer sebelum mengintegrasikan fungsi. Potongan ini bukan skrip renderer lengkap dan belum diuji pada proyek.
-
-## Sinkronisasi naskah, caption, dan gerak
-
-- `naskah-voice.md` tetap sumber kebenaran teks. Caption tidak boleh menambah, mengubah, atau meringkas isi naskah.
-- Satu caption tampil sebagai satu baris, maksimal 4 kata. Jangan menampilkan dua baris sekaligus atau kalimat panjang dalam satu cue.
-- Pecah kalimat panjang menjadi beberapa caption berurutan. Setiap caption punya waktu mulai–selesai sendiri.
-- Kata dalam satu caption muncul bersamaan, bukan satu per satu. Data timing per kata boleh dipakai untuk memicu gerakan, tetapi tampilannya digabung per baris.
-- Bila naskah disimpan sebagai teks satu blok, gunakan baris untuk batas adegan/kutipan dan `|` untuk batas frasa. Pecah frasa menjadi kata, lalu kelompokkan kata menjadi caption singkat.
-- Simpan data timing agar bisa dicari frasa/kata dan mengambil waktu mulai. Jangan menghubungkan gerakan hanya dengan nomor baris.
-- Caption ditampilkan singkat dengan penekanan kata kunci; gerakan boleh dipicu pada kata kunci tersebut, tetapi tidak boleh menambah narasi.
-- Posisi caption tidak masuk 40% bagian bawah frame: letakkan minimal 40% dari tepi bawah (sekitar 40–60% dari tinggi frame dari atas), dengan jarak aman dari tombol/UI platform. Pakai posisi yang konsisten untuk seluruh video.
-- Contoh pola generik (bukan helper proyek; sesuaikan dengan renderer dan durasi audio final):
-
-```python
-MAX_KATA = 4
-
-# Setiap entri CAP: (waktu_mulai, waktu_selesai, teks_caption)
-C = "masuk ke rumah yang sunyi\nbuka pintu dan masuk"
-T = [0.0, 2.0]
-CAP = []
-
-for i, line in enumerate(C.split("\n")):
-    line_start = T[i]
-    line_end = T[i + 1] - 0.2 if i + 1 < len(T) else line_start + 5.0
-    kata = line.split()
-    for j in range(0, len(kata), MAX_KATA):
-        bagian = kata[j:j + MAX_KATA]
-        mulai = line_start + (line_end - line_start) * j / len(kata)
-        selesai = line_start + (line_end - line_start) * (j + len(bagian)) / len(kata)
-        CAP.append((mulai, selesai, " ".join(bagian)))
-```
-
-- Pencarian caption sederhana:
-
-```python
-def waktu_mulai(teks):
-    for mulai, selesai, caption in CAP:
-        if teks in caption:
-            return mulai
-    return 0.0
-```
-
-- Contoh ini hanya ilustrasi pola; waktu final mengikuti audio dan harus diuji pada renderer yang dipakai. Caption tetap ditambahkan saat editing agar keterbacaannya terjaga.
-
-## Batas tanggung jawab
-
-- `arahan-video.md` adalah sumber utama untuk isi dan urutan adegan serta seluruh arahan visual.
-- `arahan-animasi.md` hanya menjelaskan prinsip, perilaku gerak, dan sinkronisasi dengan narasi yang perlu diperhatikan.
-- Jika ada perbedaan, ikuti `arahan-video.md`; jangan membuat adegan, prompt, atau gerakan kamera baru dari dokumen ini.
-- Keyframe dan hasil animasi belum dibuat hanya dengan adanya dokumen arahan ini.
+## Keluaran yang diharapkan
+- Arahan animasi per adegan dalam format terstruktur.
+- Musik latar, ambience, SFX umum, sinkronisasi, dan mixing per adegan.
+- Prinsip gerak objek/karakter yang konsisten dengan `arahan-video.md`.
+- (a) Video animasi per adegan sesuai arahan (prioritas 3D).\n- (b) Kode Python (procedural/FFmpeg) untuk render/generate.\n- (c) Skill/panduan yang dapat digunakan ulang untuk topik serupa.\n- Status: draft, menunggu persetujuan pengguna sebelum generate.

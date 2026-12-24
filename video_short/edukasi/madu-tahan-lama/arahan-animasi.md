@@ -1,72 +1,30 @@
-# Arahan Animasi — Madu Tahan Lama
+# Prompt Claude — Arahan Animasi Madu Tahan Lama
 
-Dokumen ini hanya melengkapi `arahan-video.md`. Semua deskripsi adegan, storyboard, kamera, transisi, komposisi, dan prompt generator tetap mengacu pada `arahan-video.md`. Jangan menyalin atau mengulang detail adegan di sini.
+Anda adalah direktur animasi dan audio untuk video edukasi panjang berbahasa Indonesia tentang madu tahan lama. Naskah voice di `naskah-voice.md` adalah sumber kebenaran kata-kata; `arahan-video.md` adalah sumber utama storyboard dan arahan visual. Jangan mengubah narasi, fakta, urutan, atau kutipan. Arahan animasi ini hanya melengkapi kebutuhan gerak dan audio pendukung, bukan mengganti storyboard.
 
-## Sifat dokumen ini
+Baca `naskah-voice.md`, `arahan-video.md`, dan `riset-sumber.md` sebelum mengerjakan. Jangan membuat wajah tokoh spesifik, dokumen resmi palsu, atau detail yang tidak didukung naskah/riset.
 
-- Poin-poin di bawah adalah **panduan fleksibel**, bukan aturan kaku atau kunci mutlak.
-- Saat generate video, Claude boleh menyesuaikan gerakan, timing, jumlah, dan detail sesuai kebutuhan adegan, asalkan tetap selaras dengan `arahan-video.md` dan tidak merusak konsistensi visual utama.
-- Jika suatu gerakan terasa kaku atau tidak natural, prioritaskan hasil akhir yang halus dan natural daripada mengikuti teks ini secara literal.
+## Tugas
+Gunakan animasi 3D sebisa mungkin (prioritaskan visual dengan kedalaman/ruang; bila terpaksa 2D, catat alasan dan pertahankan konsistensi gaya). Untuk setiap adegan di `arahan-video.md`, hasilkan arahan animasi dan audio pendukung yang sesuai, dengan format:
 
-## Prinsip gerakan
+1. Nomor adegan dan fungsi.
+2. Prinsip gerak objek/karakter (gerakan halus, sederhana, memiliki bobot; satu gerakan utama per klip; awali dan akhiri dengan easing; pertahankan bentuk, ukuran, jumlah, bahan, dan warna objek madu, wadah, dan tabung makam; mikroorganisme digambarkan sederhana, tidak menakutkan).
+3. Gerakan objek utama: aliran madu (lentur, viskos, kuning emas konsisten), lebah (sederhana, abstrak, tanpa wajah spesifik), ilustrasi molekuler dan mikroba (perlahan, jumlah konsisten), enzim dan peroksida hidrogen (simbol kunci berputar halus, bakteri menyusut satu per satu), wadah dan penyimpanan (tutup ditutup erat, tetesan air menjauh), tabung makam (diam, tanda tanya berkedip halus, label "madu" dicoret), tanda larangan bayi (muncul perlahan).
+4. Musik latar: instrumental hangat, lembut, tidak menutupi narasi; volume background di bawah voice-over; fade in/out antarbagian.
+5. Ambience: suara lingkungan sesuai adegan (angin, gemericik air, dll.); volume sangat rendah.
+6. SFX umum: suara pendukung visual (aliran madu, tutup wadah, dll.); volume sedang, sinkron dengan aksi visual.
+7. Sinkronisasi: semua audio sinkron dengan narasi dan aksi visual; narasi selalu prioritas utama.
+8. Mixing: voice-over paling jelas; musik dan SFX tidak menutupi dialog.
 
-- Gerakan sebaiknya halus, sederhana, dan memiliki bobot; hindari gerakan patah, berlebihan, atau objek berubah bentuk tiba-tiba bila memungkinkan.
-- Satu klip sebaiknya memiliki satu gerakan utama; gerakan pendukung dibuat minimal.
-- Awali dan akhiri gerakan dengan easing agar tidak terasa mendadak.
-- Sisakan jeda ketika objek sudah mencapai posisi akhir, bila sesuai adegan.
-- Pertahankan bentuk, ukuran, jumlah, bahan, dan warna objek madu, wadah, dan tabung makam pada seluruh frame, kecuali adegan memang memerlukan perubahan.
-- Jangan menambahkan aksi atau detail yang tidak ditetapkan dalam `arahan-video.md`, kecuali penyesuaian kecil yang meningkatkan kualitas visual.
-- Mikroorganisme dan bakteri digambarkan sederhana, tidak menakutkan, tidak berbentuk monster.
+## Batasan
+- Jangan meniru storyboard, prompt, kamera, komposisi, atau detail visual utama yang menjadi tanggung jawab `arahan-video.md`.
+- Jangan menduplikasi atau mengganti storyboard, prompt, komposisi, kamera, transisi, maupun detail visual utama.
+- Jangan menambah gerakan atau objek baru yang mengubah fakta, konteks, atau makna adegan.
+- Jika terjadi perbedaan visual, `arahan-video.md` menjadi sumber utama.
+- Tidak ada dialog tambahan atau narasi baru di luar `naskah-voice.md`.
 
-## Gerakan objek utama
-
-**Aliran madu**
-- Madu mengalir dari estri ke wadah dengan gerakan lentur dan viskos (kental), tidak memburu ke bawah.
-- Aliran madu sebaiknya berwarna kuning emas konsisten.
-- Estri dan wadah tidak berubah bentuk atau posisi secara mendadak.
-
-**Lebah**
-- Lebah digambarkan sederhana, abstrak, tanpa wajah spesifik atau ekspresi manusia.
-- Lebah tidak berterbangan melintasi layar secara bebas; gerakannya terbatas pada area simbol enzim yang terkait dengan lebah.
-- Saat simbol enzim (bentuk kunci yang membuka bekas) berputar, lebah tetap diam atau bergeser sangat perlahan sebagai penanda sumber enzim.
-- Bentuk, ukuran, jumlah, warna, dan bagian lebah (sayap, tubuh) konsisten pada seluruh frame.
-- Jangan menambahkan sarang lebah, cell, atau aktivitas panen madu yang tidak ditetapkan dalam `arahan-video.md`.
-
-**Ilustrasi molekuler dan mikroba**
-- Molekul gula (persegi panjang kuning) tetap diam atau bergerak sangat perlahan.
-- Mikroba (bulatan abu-abu kecil) bergerak perlahan lalu berhenti saat mendekati molekul gula padat atau senyawa asam.
-- Mikroba tidak berkembang atau berjumlah banyak; jumlah mikroba konsisten.
-
-**Enzim dan peroksida hidrogen**
-- Simbol enzim (bentuk kunci yang membuka bekas) berputar halus saat mengaktifkan reaksi.
-- Bakteri abu-abu menyusut jumlahnya satu per satu, tidak menghilang tiba-tiba.
-
-**Wadah dan penyimpanan**
-- Tutup wadah ditutup erat dengan gerakan halus.
-- Tetesan air bergerak menjauhi wadah, tidak menyentuh wadah.
-- Sendok bersih dan kering tetap diam di samping wadah.
-
-**Tabung makam dan wadah puruna (Makam Mesir)**
-- Tabung makam siluet tetap diam, tidak berubah bentuk, tidak ditampilkan sebagai lokasi yang menyimpan madu layak makan.
-- Tanda tanya muncul dengan efek berkedip halus, tidak berkedip terlalu cepat, menandai klaim tidak terbukti.
-- Dua wadah berlabel "madu berkualitas baik" tampak hampir kosong dengan jejak bahan kering di dasar, tidak berubah isi secara mendadak.
-- Ikon uji kimia muncul reduk tanpa hasil konfirmasi, tidak digambarkan sebagai bukti positif.
-- Wadah cairan di makam Yuya–Thuya tampak sebagai cairan coklat dengan label yang berganti menjadi "minyak jarak"; label "madu" dicoret dengan tanda silang.
-- Jangan memberikan gerakan atau efek yang mengiyakan klaim madu makam Mesir masih layak dimakan.
-
-**Tanda larangan bayi**
-- Tanda larangan (lingkaran merah dengan garis) muncul perlahan di atas wadah madu.
-- Siluet bayi tetap diam, tidak berubah ekspresi atau bentuk.
-
-## Penutup dan akhir
-
-- Aliran madu terakhir lalu layar perlahan redup ke akhir.
-- Tidak ada gerakan kamera baru di bagian akhir yang belum ditetapkan dalam `arahan-video.md`.
-
-## Batas tanggung jawab
-
-- `arahan-video.md` adalah sumber utama untuk isi dan urutan adegan serta seluruh arahan visual.
-- `arahan-animasi.md` hanya menjelaskan prinsip dan perilaku gerak yang perlu diperhatikan.
-- Jika ada perbedahan, ikuti `arahan-video.md`; jangan membuat adegan, prompt, atau gerakan kamera baru dari dokumen ini.
-- Keyframe dan hasil animasi belum dibuat hanya dengan adanya dokumen arahan ini.
-- Semua hasil animasi disimpan lokal di luar repository.
+## Keluaran yang diharapkan
+- Arahan animasi per adegan dalam format terstruktur.
+- Musik latar, ambience, SFX umum, sinkronisasi, dan mixing per adegan.
+- Prinsip gerak objek/karakter yang konsisten dengan `arahan-video.md`.
+- (a) Video animasi per adegan sesuai arahan (prioritas 3D).\n- (b) Kode Python (procedural/FFmpeg) untuk render/generate.\n- (c) Skill/panduan yang dapat digunakan ulang untuk topik serupa.\n- Status: draft, menunggu persetujuan pengguna sebelum generate.
