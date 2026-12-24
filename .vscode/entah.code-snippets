@@ -5,7 +5,35 @@
     "body": [
       "- ${CURRENT_YEAR}-${CURRENT_MONTH}-${CURRENT_DATE}",
       "  - Salahnya: ${1:apa yang dilakukan AI}",
-      "  - Harusnya: ${2:perilaku yang benar}$0"
-    ]
-  }
+      "  - Harusnya: ${2:perilaku yang benar}$0",
+    ],
+  },
+  "Kilo Research Question File": {
+    "prefix": "qriset",
+    "body": [
+      "---",
+      "id: ${1:Q04}",
+      "title: ${2:Judul Singkat Pertanyaan}",
+      "status: pending",
+      "target_chapter: ${3:Chapter 3}",
+      "shorts_candidate: ${4|false,true|}",
+      "answer_file: answers/${1:Q04}-${5:slug-topik}.answer.md",
+      "---",
+      "",
+      "# ${1:Q04} - ${2:Judul Singkat Pertanyaan}",
+      "",
+      "## Pertanyaan (Sudut Pandang Pendengar)",
+      "${6:Tulis satu pertanyaan spesifik dari sudut pandang pendengar.}",
+      "",
+      "## Target Verifikasi Kilo Code",
+      "- ${7:Satu klaim atau perbandingan yang perlu dicek sumbernya.}",
+      "",
+      "## Aturan Jawaban",
+      "- Wajib memakai tag [FAKTA], [KLAIM CATATAN], atau [BELUM TERKONFIRMASI] per klaim.",
+      "- Sertakan rujukan sumber untuk tanggal, angka, rute, dan perdebatan.",
+      "- Jangan mengarang detail biografi; pisahkan catatan visual sebagai [ILUSTRASI AI].",
+      "",
+    ],
+    "description": "Template file pertanyaan per unit untuk alur riset Kilo Code",
+  },
 }
