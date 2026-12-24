@@ -151,9 +151,7 @@ Jangan menambahkan vokalisasi atau efek suara yang tidak sesuai adegan. Jangan m
 - Gunakan tag hanya saat ada ekspresi yang benar-benar perlu disampaikan, misalnya emosi, karakter, vokalisasi, atau delivery/pacing yang penting. Narasi plain cukup memakai tanda baca; jangan menambah tag hanya agar terdengar dramatis.
 - Paragraf baru menambahkan jeda singkat pada nada bicara. Gunakan paragraf hanya pada batas alur/narasi yang memang perlu; jangan menambah paragraf sekunder hanya untuk membuat jeda lebih lama.
 - Bila memerlukan jeda lebih panjang, gunakan tag jeda resmi provider (`<long pause>` untuk Gemini, `[long pause]` untuk ElevenLabs), bukan tambahan paragraf.
-- Contoh: `aku akan kesana karena dia` dan `aku akan kesana
-
-karena dia` berbeda karena baris kosong membuat jeda. Untuk jeda yang jauh lebih lama, pakai tag jeda resmi provider, bukan banyak paragraf.
+- Contoh: `aku akan kesana karena dia` satu paragraf; `aku akan kesana` lalu baris kosong lalu `karena dia` membuat jeda lebih panjang. Untuk jeda yang jauh lebih lama, pakai tag jeda resmi provider, bukan banyak paragraf.
 
 ## Prosedur penyusunan dan audit
 
@@ -215,14 +213,3 @@ karena dia` berbeda karena baris kosong membuat jeda. Untuk jeda yang jauh lebih
 - Mengabaikan pembaruan `kerangka.md` bila naskah berubah struktur/alur.
 - Menyimpan file TTS final di root topik atau menggabungkan dua provider dalam satu file.
 - Menganggap keberadaan file arahan berarti audio sudah siap; generate tetap memerlukan gate dan verifikasi output.
-
-gunakan tag hanya pada saat ingin mengekspresikan sesuatu, jika hanya ada narasi cukup gunakan tanda baca saja. tapi ketika narator ingin mengekspresikan misalnya ada karakter yang ingin marah maka baru tambahkan tag selalin itu cukup gunakan tanda baca. untuk paragraf setiap paragraf menambah jeda singkat ke nada bicara jadi gunakan paragraf dengan bijak.
-
-karean contoh
-` aku akan kesana
-karena dia`
-dan
-` aku akan kesana
-
-karena dia`
-itu jeda nya juga beda, jika ingin menambahkan jeda agak lama gunakan tag jangan banyakain paragraf.
