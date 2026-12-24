@@ -1,7 +1,7 @@
 ---
 id: Q04
 title: Menjadi Hakim di Negeri Asing
-status: planned
+status: verified
 target_section: Riset tematik
 shorts_candidate: true
 answer_file: riset/Q04-hakim-di-negeri-asing.answer.md

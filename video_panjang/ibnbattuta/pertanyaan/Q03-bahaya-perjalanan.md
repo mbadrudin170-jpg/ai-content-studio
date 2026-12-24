@@ -1,7 +1,7 @@
 ---
 id: Q03
 title: Bahaya dan Risiko Perjalanan
-status: planned
+status: verified
 target_section: Riset tematik
 shorts_candidate: false
 answer_file: riset/Q03-bahaya-perjalanan.answer.md
