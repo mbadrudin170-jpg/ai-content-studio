@@ -1,6 +1,6 @@
-[curious] Pernahkah kamu melihat alat musik yang bisa menghasilkan suara hanya dengan digoyangkan? Alat musik itu bernama angklung, salah satu warisan budaya Indonesia yang berasal dari tanah Sunda.
+[curious] Satu angklung berbunyi sendiri. Tapi akor dan melodi butuh beberapa pemain.
 
-[peaceful] Terbuat dari bambu, angklung memiliki cara bermain yang unik. Setiap angklung terdiri dari dua atau lebih tabung bambu. Saat digoyang, bagian bawahnya bergetar dan tabung-tabung itu menghasilkan satu nada. Karena itu, beberapa pemain harus bekerja sama agar nada-nada dari berbagai angklung membentuk akor dan melodi yang indah.
+[peaceful] Alat musik itu berasal dari tanah Sunda dan merupakan warisan budaya Indonesia. Terbuat dari bambu, angklung memiliki cara bermain yang unik. Setiap angklung terdiri dari dua atau lebih tabung bambu. Saat digoyang, bagian bawahnya bergetar dan tabung-tabung itu menghasilkan satu nada. Karena itu, beberapa pemain harus bekerja sama agar nada-nada dari berbagai angklung membentuk akor dan melodi yang indah.
 
 [peaceful] Namun, angklung bukan sekadar alat musik untuk hiburan. Sejak dahulu, angklung memiliki hubungan erat dengan kehidupan masyarakat, khususnya tradisi pertanian. Di beberapa daerah, angklung dimainkan dalam upacara menanam padi dan merayakan panen. Masyarakat Badui, yang dianggap sebagai sisa-sisa masyarakat Sunda asli, memainkannya dalam ritual awal penanaman padi. Bagi masyarakat Sunda, tradisi ini juga berkaitan dengan penghormatan kepada Dewi Sri, yang dikenal sebagai Dewi Padi.
 

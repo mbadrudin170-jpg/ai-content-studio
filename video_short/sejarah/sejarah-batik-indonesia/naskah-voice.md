@@ -1,6 +1,16 @@
-Mungkin kamu sering melihat orang-orang mengenakan kain batik. Ke kantor, acara resmi, atau sekadar jalan-jalan — kain ini ada di mana-mana. Tapi tahukah kamu, di balik kain yang begitu familiar ini, tersembunyi sebuah perjalanan panjang yang mengubah identitas bangsa?
+Mungkin kamu sering melihat orang-orang mengenakan kain batik.
 
-Batik bukan sekadar kain bermotif indah. Di balik setiap corak, tersimpan rahasia: perpaduan kebudayaan, nilai generasi, dan cerita yang belum banyak diketahui. Apa sebenarnya yang tersembunyi di balik pola-pola itu?
+Ke kantor, acara resmi, atau sekadar jalan-jalan — kain ini ada di mana-mana.
+
+Tapi tahukah kamu, di balik kain yang sudah akrab ini... tersembunyi sebuah perjalanan panjang?
+
+Perjalanan yang mengubah identitas bangsa.
+
+Batik bukan sekadar kain bermotif indah.
+
+Di balik setiap corak, tersimpan rahasia: perpaduan kebudayaan, nilai generasi, dan cerita yang belum banyak diketahui.
+
+Apa sebenarnya yang tersembunyi di balik pola-pola itu?
 
 Batik Indonesia telah diakui UNESCO sebagai Warisan Budaya Takbenda Kemanusiaan sejak 2009. Tapi kenapa kain yang begitu dekat dengan kehidupan sehari-hari, baru mendapat pengakuan internasional pada tahun itu?
 

@@ -1,6 +1,6 @@
 # Arahan Video — Angklung
 
-**Status:** ARAHAN_FINAL  
+**Status:** ARAHAN_REVISI
 **Naskah sumber:** `naskah-voice.md`  
 **Durasi perkiraan:** 75–85 detik  
 **Format:** Vertikal 9:16  
@@ -32,25 +32,25 @@ Gunakan sebagai awalan atau referensi gaya untuk seluruh prompt gambar:
 
 ## Storyboard
 
-### Adegan 1 — Hook: alat musik yang digoyangkan
+### Adegan 1 — Hook: satu angklung vs akor/melodi
 **Estimasi:** 0–6 detik
 
 **Kutipan voice:**
-> Pernahkah kamu melihat alat musik yang bisa menghasilkan suara hanya dengan digoyangkan?
+> Satu angklung berbunyi sendiri. Tapi akor dan melodi butuh beberapa pemain.
 
-- **Visual:** satu angklung miniatur berdiri di atas alas kayu. Latar belakang berupa diorama rumpun bambu yang sedikit blur.
-- **Aksi:** angklung bergoyang perlahan ke kiri dan kanan. Tabung bambu bergetar halus.
-- **Kamera:** close-up dari sudut sedikit rendah, lalu dorong kamera perlahan mendekat.
-- **Transisi:** gerakan goyang menjadi penghubung ke adegan pengenalan.
+- **Visual:** satu angklung miniatur berdiri di atas alas kayu. Latar belakang berupa diorama rumpun bambu yang sedikit blur. Angklung bergoyang perlahan; tabung bambu bergetar halus. Di akhir adegan, potongan cepat ke beberapa angklung/pemain mini berdiri berdampingan, membayangkan akor dan melodi yang belum tergabung.
+- **Aksi:** angklung bergoyang ke kiri dan kanan; tabung bambu bergetar. Lalu potongan cepat ke beberapa alat/pemain mini dalam komposisi kelompok singkat.
+- **Kamera:** close-up dari sudut sedikit rendah, lalu dorong kamera perlahan mendekat; potongan cepat ke medium shot kelompok.
+- **Transisi:** gerakan goyang dan potongan cepat menjadi penghubung ke adegan pengenalan.
 - **Prompt gambar:** miniature 3D bamboo angklung standing on a small wooden platform, detailed bamboo tubes and wooden frame, miniature bamboo grove in the background, warm morning light, close-up, vertical 9:16.
-- **Prompt video:** the bamboo angklung gently shakes from side to side, its bamboo tubes vibrate subtly, slow camera push-in, stable composition, one continuous action.
-- **Batasan:** jangan menampilkan notasi atau gelombang suara seolah-olah merupakan rekaman akustik yang terukur.
+- **Prompt video:** the bamboo angklung gently shakes from side to side, its bamboo tubes vibrate subtly, slow camera push-in, then a quick cut to a small group of miniature angklung and players standing together, stable composition, gentle motion.
+- **Batasan:** jangan menampilkan notasi atau gelombang suara seolah-olah merupakan rekaman akustik yang terukur; jangan menampilkan akor/melodi sebagai notasi, cukup gambarkan keberadaan pemain dan alat.
 
 ### Adegan 2 — Angklung berasal dari tanah Sunda
 **Estimasi:** 6–13 detik
 
 **Kutipan voice:**
-> Alat musik itu bernama angklung, salah satu warisan budaya Indonesia yang berasal dari tanah Sunda.
+> Alat musik itu berasal dari tanah Sunda dan merupakan warisan budaya Indonesia.
 
 - **Visual:** kamera memperlihatkan diorama pedesaan Sunda: rumah panggung, rumpun bambu, dan angklung di bagian depan.
 - **Aksi:** kamera bergerak dari rumpun bambu menuju angklung sebagai fokus utama.
@@ -166,8 +166,8 @@ Gunakan sebagai awalan atau referensi gaya untuk seluruh prompt gambar:
 
 | Paragraf naskah | Adegan | Isi visual |
 |---|---:|---|
-| 1 | 1–2 | Hook, pengenalan angklung dan tanah Sunda |
-| 2 | 3–5 | Bahan bambu, tabung, satu nada per angklung, kerja sama membentuk akor/melodi |
+| 1 | 1 | Hook: satu angklung berbunyi sendiri vs akor/melodi butuh beberapa pemain |
+| 2 | 2–5 | Asal tanah Sunda, warisan budaya, bahan bambu, tabung, satu nada per angklung, kerja sama membentuk akor/melodi |
 | 3 | 6–7 | Tradisi pertanian, ritual Badui, dan penghormatan kepada Dewi Sri |
 | 4 | 8 | Perkembangan angklung diatonis pada 1938 |
 | 5–6 | 9 | Pengakuan UNESCO 2010 dan pesan harmoni |
@@ -189,4 +189,4 @@ Gunakan sebagai awalan atau referensi gaya untuk seluruh prompt gambar:
 - [x] Tradisi pertanian dan Dewi Sri ditandai sebagai ilustrasi budaya.
 - [x] Adegan Daeng Soetigna tidak mengarang potret atau detail sejarah spesifik.
 - [x] Pengakuan UNESCO ditampilkan tanpa logo atau dokumen resmi palsu.
-- [x] Audit keselarasan tahap 3 dilakukan terpisah sebelum generate.
+- [ ] Audit keselarasan tahap 3 dilakukan terpisah sebelum generate; status menunggu audit ulang setelah revisi.

@@ -24,7 +24,7 @@ Satu pembicara yang menjelaskan langsung kepada pendengar, gaya tutur alami, buk
 ## Struktur pembahasan
 
 ### 1. Pembuka (konteks dan daya tarik)
-- Pertanyaan pembuka tentang alat musik yang berbunyi hanya dengan digoyangkan
+- Pernyataan kontras: satu angklung berbunyi sendiri, tetapi akor dan melodi butuh beberapa pemain
 - Pengenalan angklung sebagai warisan budaya Indonesia dari tanah Sunda
 
 ### 2. Dasar (bahan dan cara kerja)

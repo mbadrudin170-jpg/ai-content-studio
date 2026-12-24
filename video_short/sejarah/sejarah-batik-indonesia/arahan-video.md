@@ -57,8 +57,19 @@ Berisi adegan 1, 2.
 **Fungsi:** Pembuka: mengaitkan batik dengan keseharian dan memperkenalkan motif “perjalanan kain”.
 **Durasi perkiraan:** 0:30
 **Kutipan voice (paragraf 1, 2):**
-> Mungkin kamu sering melihat orang-orang mengenakan kain batik. Ke kantor, acara resmi, atau sekadar jalan-jalan — kain ini ada di mana-mana. Tapi tahukah kamu, di balik kain yang begitu familiar ini, tersembunyi sebuah perjalanan panjang yang mengubah identitas bangsa?
-> Batik bukan sekadar kain bermotif indah. Di balik setiap corak, tersimpan rahasia: perpaduan kebudayaan, nilai generasi, dan cerita yang belum banyak diketahui. Apa sebenarnya yang tersembunyi di balik pola-pola itu?
+> Mungkin kamu sering melihat orang-orang mengenakan kain batik.
+>
+> Ke kantor, acara resmi, atau sekadar jalan-jalan — kain ini ada di mana-mana.
+>
+> Tapi tahukah kamu, di balik kain yang sudah akrab ini... tersembunyi sebuah perjalanan panjang?
+>
+> Perjalanan yang mengubah identitas bangsa.
+>
+> Batik bukan sekadar kain bermotif indah.
+>
+> Di balik setiap corak, tersimpan rahasia: perpaduan kebudayaan, nilai generasi, dan cerita yang belum banyak diketahui.
+>
+> Apa sebenarnya yang tersembunyi di balik pola-pola itu?
 
 - Subjek dan aksi: Suatu kain batik indigo yang berkaliber kain mori; tangan-tangan anonim dan suasana rumah/jalan Indonesia yang hangat.
 - Ekspresi/bahasa tubuh: Tidak ada wajah tokoh utama; fokus pada gerak tangan, lipatan kain, dan ekspresi lewat suasana.
@@ -82,6 +93,7 @@ Berisi adegan 1, 2.
 **Durasi perkiraan:** 0:15
 **Kutipan voice (paragraf 3, 4):**
 > Batik Indonesia telah diakui UNESCO sebagai Warisan Budaya Takbenda Kemanusiaan sejak 2009. Tapi kenapa kain yang begitu dekat dengan kehidupan sehari-hari, baru mendapat pengakuan internasional pada tahun itu?
+>
 > Lalu, bagaimana perjalanan batik dari kain sederhana menjadi salah satu identitas terbesar Indonesia?
 
 - Subjek dan aksi: Kartu teks bersih dan peta/timeline kertas; kain indigo di meja.
