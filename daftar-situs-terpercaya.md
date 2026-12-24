@@ -48,6 +48,14 @@ Berikut situs yang terdaftar di `riset-sumber.md` pada salah satu topik namun be
 23. Lenntech (lenntech.com)
 24. Sydney Desalination Plant (sydneydesal.com.au)
 25. MDPI (mdpi.com)
+26. Datacenter Knowledge (datacenterknowledge.com)
+27. Megawattlas (megawattlas.com)
+28. Environment America (environmentamerica.org)
+29. mrkt30 (mrkt30.com)
+30. Wikipedia (wikipedia.org)
+31. Nature (nature.com)
+32. Complete Water (complete-water.com)
+33. Jerusalem Post (jpost.com)
 
 ## Aturan
 

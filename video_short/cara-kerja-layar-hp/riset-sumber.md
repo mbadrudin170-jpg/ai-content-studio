@@ -15,7 +15,7 @@ Tanggal pemeriksaan: 24 Desember 2026
 | 5 | Sinyal sentuhan diubah menjadi koordinat digital X dan Y, lalu diproses oleh CPU. | Terverifikasi | IDN Times | Sinyal dari layar diubah menjadi koordinat digital X dan Y, lalu diproses oleh CPU untuk perintah seperti scrolling atau membuka menu. |
 | 6 | Layar kapasitif tidak merespons sarung tangan kain biasa. | Terverifikasi | IDN Times | Kain tidak menghantarkan listrik, sehingga tidak mengubah kapasitansi di permukaan layar. |
 | 7 | Ada empat jenis utama layar sentuh: kapasitif, resistif, inframerah, dan surface acoustic. | Terverifikasi | detikEdu | detikEdu mencantumkan keempat jenis tersebut dengan cara kerja masing-masing. |
-| 8 | Layar sentuh pertama kali dikembangkan oleh Eric Arthur Johnson pada tahun 1965 di Royal Radar Establishment, Malvern, Inggris, untuk kontrol lalu lintas udara. | Terverifikasi | CNN Indonesia | Eric Arthur Johnson, insinyur di Royal Radar Establishment di Malvern, Inggris, disebut orang pertama yang mengembangkan teknologi layar sentuh pada 1965. |
+| 8 | Layar sentuh pertama kali dikembangkan oleh Eric Arthur Johnson pada tahun 1965 di Royal Radar Establishment, Malvern, Inggris, untuk kontrol lalu lintas udara. | Terverifikasi | CNN Indonesia, Wikipedia | Eric Arthur Johnson, insinyur di Royal Radar Establishment di Malvern, Inggris, disebut orang pertama yang mengembangkan teknologi layar sentuh pada 1965; Wikipedia mencantumkan artikel pendek tahun 1965 dan artikel lebih lengkap dengan foto dan diagram pada 1967. |
 | 9 | Lapisan terluar layar HP terbuat dari kaca aluminosilikat yang disegarkan melalui proses pertukaran ion, misalnya Gorilla Glass dari Corning. | Terverifikasi | C&EN / ACS, Hybrid.co.id | Kaca aluminosilikat disegarkan melalui ion exchange; Gorilla Glass terbuat dari kaca aluminosilikat yang di_renderam_ dalam garam kalium cair. |
 | 10 | Bahan mentah kaca layar HP adalah silikon dioksida (pasir), batu kapur, dan natrium karbonat. | Terverifikasi | Hybrid.co.id | Teknik fusion draw mencampur silikon dioksida, batu kapur, dan natrium karbonat menjadi lelehan kaca aluminosilikat. |
 | 11 | Lapisan konduktor sentuh terbuat dari indium tin oxide (ITO) yang membentuk kisi elektrostatik halus. | Terverifikasi | IDN Times, C&EN / ACS | Elektroda terbuat dari tembaga atau indium tin oxide (ITO); lapisan konduktor ITO atas kaca menciptakan medan elektrostatik. |
@@ -27,8 +27,13 @@ Tanggal pemeriksaan: 24 Desember 2026
 | 17 | Paparan blue light berlebihan dari layar HP dapat menyebabkan mata lelah, mata kering, penglihatan kabur, dan sakit mata. | Terverifikasi | Alodokter | Mata sulit fokus, otot mata bekerja lebih keras, jarang berkedip, kelembapan mata berkurang. |
 | 18 | Blue light di malam hari menekan produksi hormon melatonin, sehingga mengganggu siklus tidur dan menyebabkan susah tidur. | Terverifikasi | Alodokter | Melatonin dilepaskan saat menjelang tidur; paparan blue light di malam hari menekan produksinya. |
 | 19 | Paparan blue light terus-menerus dapat meningkatkan risiko degenerasi makula dan gangguan penglihatan di usia lanjut. | Terverifikasi | Alodokter | Merusak jaringan dalam bola mata, khususnya makula di belakang mata. |
-| 20 | Eric Arthur Johnson mendapatkan paten layar sentuh dari Amerika Serikat pada tahun 1969 setelah membuat model pada tahun 1967. | Terverifikasi | CNN Indonesia | Johnson mendapatkan paten dari AS pada 1969 setelah pada 1967 membuat model yang menjelaskan bagaimana teknologinya bekerja melalui diagram dan foto prototipe. |
-| 21 | Pada tahun 1972, insinyur Denemarck bernama Bent Stumpe di CERN juga mengembangkan teknologi layar sentuh; layar pertama dipasang pada tahun 1973 dan beroperasi hingga 2008. | Terverifikasi | CNN Indonesia | Pada awal 1972, Bent Stumpe di CERN mengembangkan teknologi layar sentuh; layar pertama buatan Stumpe dipasang pada 1973 dan tetap beroperasi hingga 2008 di CERN. |
+| 20 | Eric Arthur Johnson mendapatkan paten layar sentuh dari Amerika Serikat pada tahun 1969 setelah membuat model pada tahun 1967. | Terverifikasi | CNN Indonesia, Wikipedia | Johnson mendapatkan paten dari AS pada 1969 setelah pada 1967 membuat model yang menjelaskan bagaimana teknologinya bekerja melalui diagram dan foto prototipe; Wikipedia mencantumkan artikel 1965 dan artikel lebih lengkap dengan foto dan diagram pada 1967, serta paten AS US3482241A yang diterbitkan 1969. |
+| 21 | Pada tahun 1972, insinyur Denemarck bernama Bent Stumpe di CERN juga mengembangkan teknologi layar sentuh; layar pertama dipasang pada tahun 1973 dan beroperasi hingga 2008. | Terverifikasi | CNN Indonesia, Wikipedia | Pada awal 1972, Bent Stumpe di CERN mengembangkan teknologi layar sentuh; layar pertama buatan Stumpe dipasang pada 1973 dan tetap beroperasi hingga 2008 di CERN; Wikipedia mencantumkan layar sentuh transparan CERN yang mulai digunakan pada 1973 dan layar self-capacitance Stumpe pada 1972. |
+| 22 | HP layar sentuh pertama, IBM Simon, dijual pada tahun 1994 namun hanya terjual sekitar 50.000 unit dan tayang di pasaran hanya 6 bulan. | Terverifikasi | TIME, Nagaswara FM | IBM Simon dijual ke publik pada 16 Agustus 1994; terjual sekitar 50.000 unit; tayang di pasaran hanya 6 bulan; baterai lemot sekitar 1 jam. |
+| 23 | IBM Simon mahal: harga $1.100, atau $900 dengan kontrak 2 tahun BellSouth, kemudian turun menjadi $600. | Terverifikasi | TIME | Harga $1.100; kontrak 2 tahun $900; harga akhirnya turun menjadi $600. |
+| 24 | Sebagian besar hp layar sentuh tahun 2000-an menggunakan layar resistif yang memerlukan stylus dan tekanan, bukan bisa disentuh jari seperti layar kapasitif modern. | Terverifikasi | Nagaswara FM, TIME | IBM Simon menggunakan layar sentuh resistif yang membutuhkan stylus untuk menavigasi menu; sebagian besar perangkat layar sentuh masa itu resistif dan memerlukan tekanan. |
+| 25 | Layar kapasitif (tanpa stylus, seperti hp modern) baru populer setelah iPhone diluncurkan tahun 2007; sebelumnya LG Prada (2006/2007) menjadi hp kapasitif pertama namun mahal ($777). | Terverifikasi | Wikipedia LG Prada, CNET via Facebook, TIME | LG Prada adalah perangkat seluler pertama dengan layar sentuh kapasitif, tidak membutuhkan stylus; LG Prada Phone dijual seharga $777 dan terjual lebih dari satu juta unit. |
+| 26 | Tahun 2000-an didominasi hp dengan tombol fisik (BlackBerry, Palm Treo, Windows Mobile, Nokia), bukan layar sentuh. | Terverifikasi | TIME, Wikipedia Palm | Tombol fisik masih menjadi standar; Palm Treo dan Windows Mobile menggunakan tombol fisik dengan layar kecil; iPhone (2007) baru mengubah paradigma dengan layar sentuh penuh tanpa tombol fisik. |
 
 ## Detail Sumber
 
@@ -126,6 +131,62 @@ Tanggal pemeriksaan: 24 Desember 2026
   - Dampak 2 (Sulit tidur): menekan produksi hormon melatonin yang mengatur pola tidur, siklus tidur berantakan.  
   - Dampak 3 (Degenerasi makula): merusak jaringan dalam bola mata, meningkatkan risiko gangguan penglihatan usia lanjut.
 - **Konteks/Keterbatasan:** Artikel berfokus pada dampak blue light pada kesehatan mata, bukan spesifik hanya untuk layar HP. Tidak memberikan ukuran durasi paparan yang aman secara spesifik.
+
+### Sumber 7 — Wikipedia, "Touchscreen"
+
+- **Judul:** Touchscreen
+- **Penerbit/Penulis:** Wikipedia (kontribusi komunitas)
+- **Tanggal publikasi:** revisi terbaru 16 Desember 2026 (lihat halaman)
+- **Tanggal diakses:** 24 Desember 2026
+- **Tautan:** https://en.wikipedia.org/wiki/Touchscreen
+- **Digunakan untuk:** Klaim 8, 20, 21
+- **Bagian bukti:**
+  - Bagian History → Early predecessors (1940s–1960s): The first finger-driven touchscreen was developed by Eric Johnson of the Royal Radar Establishment located in Malvern, England. Short article published 1965; more fully with photographs and diagrams in 1967.
+  - Bagian History → Capacitive and resistive displays (1970s): Bent Stumpe dan Frank Beck dari CERN mengembangkan layar sentuh transparan awal 1970-an, mulai digunakan 1973; self-capacitance touchscreen 1972.
+- **Konteks/Keterbatasan:** Ensiklopedia online yang mengutip paten dan jurnal teknis. Baik untuk riwayat historis, tapi beberapa detail paten (nomor paten AS, tanggal exact) perlu diperkuat dengan dokumen paten primer (US3482241A).
+
+### Sumber 8 — TIME, "First Smartphone Turns 20: Fun Facts About Simon"
+
+- **Judul:** First Smartphone Turns 20: Fun Facts About Simon
+- **Penerbit/Penulis:** TIME, Doug Aamoth
+- **Tanggal publikasi:** 18 Agustus 2014, 8:23 PM UTC
+- **Tanggal diakses:** 24 Desember 2026
+- **Tautan:** https://time.com/3137005/first-smartphone-ibm-simon/
+- **Digunakan untuk:** Klaim 22, 23, 24
+- **Bagian bukti:**
+  - IBM Simon dijual ke publik pada 16 Agustus 1994.
+  - Terjual sekitar 50.000 unit.
+  - Tayang di pasaran hanya 6 bulan.
+  - Baterai lemot sekitar 1 jam.
+  - Harga $1.100, atau $900 dengan kontrak 2 tahun BellSouth, kemudian turun menjadi $600.
+  - Navigasi layar sentuh menggunakan stylus yang disertakan.
+- **Konteks/Keterbatasan:** Artikel berfokus pada IBM Simon sebagai ponsel pintar pertama, tidak membahas secara spesifik hp lain tahun 2000-an.
+
+### Sumber 9 — Wikipedia, "LG Prada"
+
+- **Judul:** LG Prada
+- **Penerbit/Penulis:** Wikipedia (kontribusi komunitas)
+- **Tanggal publikasi:** revisi terbaru (lihat halaman)
+- **Tanggal diakses:** 24 Desember 2026
+- **Tautan:** https://en.wikipedia.org/wiki/LG_Prada
+- **Digunakan untuk:** Klaim 25
+- **Bagian bukti:**
+  - LG Prada adalah perangkat seluler pertama dengan layar sentuh kapasitif, tidak membutuhkan penggunaan stylus.
+- **Konteks/Keterbatasan:** Artikel ensiklopedia online; tidak mencantumkan detail harga spesifik (harga $777 berasal dari CNET melalui posting Facebook).
+
+### Sumber 10 — CNET (via posting Facebook), "LG once out-iPhoned the iPhone. Now it's exiting the phone business completely."
+
+- **Judul:** LG once out-iPhoned the iPhone. Now it's exiting the phone business completely.
+- **Penerbit/Penulis:** CNET
+- **Tanggal publikasi:** (lihat halaman)
+- **Tanggal diakses:** 24 Desember 2026
+- **Tautan:** https://www.cnet.com/tech/mobile/lg-once-out-iphoned-the-iphone-now-its-exiting-the-phone-business-completely/
+- **Digunakan untuk:** Klaim 25
+- **Bagian bukti:**
+  - LG Prada Phone adalah hp sentuh kapasitif pertama.
+  - Harga $777.
+  - Terjual lebih dari satu juta unit.
+- **Konteks/Keterbatasan:** Artikel berita teknologi; harga $777 adalah satu titik data dari salah satu model, tidak mewakili semua hp kapasitif masa itu.
 
 ## Catatan Tambahan
 

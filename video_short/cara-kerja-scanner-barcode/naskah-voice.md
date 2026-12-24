@@ -14,6 +14,8 @@ Angka terakhir barcode bukan sembarang angka. Itu check digit, hasil perhitungan
 
 Sistem kasir mencocokkan kode itu dengan database barang. Nama produk dan harga langsung tampil.
 
+Tapi tidak semua scanner bisa membaca QR code. Scanner laser merah tradisional hanya bisa membaca barcode garis. Untuk membaca QR code, dibutuhkan scanner 2D yang menggunakan kamera.
+
 Semua terjadi dalam hitungan detik.
 
 Sederhana kan? Tapi di baliknya ada teknologi optik yang canggih.

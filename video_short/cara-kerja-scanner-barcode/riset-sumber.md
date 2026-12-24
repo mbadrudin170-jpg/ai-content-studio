@@ -28,6 +28,11 @@ Tanggal pemeriksaan: 24 Desember 2026
 | 18 | Check digit (digit terakhir barcode) dihitung secara matematis dari 12 digit lainnya untuk mendeteksi kesalahan pemindaian. | Terverifikasi | upcdatabase.org, Honeywell, Wikipedia | Jika barcode dipindai secara keliru, check digit tidak cocok dan sistem menolak pembacaan. |
 | 19 | Dua set garis tipis (guard bars) di awal, tengah, dan akhir barcode membantu scanner mendeteksi batas kode dan orientasinya. | Terverifikasi | explainthatstuff.com | Guard bars menunjukkan di mana barcode dimulai dan berakhir, serta membantu scanner menentukan arah pembacaan. |
 | 20 | Setiap digit dalam barcode direpresentasikan oleh 7 blok berukuran sama yang diwarnai hitam atau putih. | Terverifikasi | explainthatstuff.com | Pola 7 blok per digit dirancang agar tidak bisa tertukar meskipun barcode dibalik. |
+| 21 | Scanner barcode menggunakan algoritma edge detection untuk membaca barcode yang buram, rusak, atau tergores. | Terverifikasi | explainthatstuff.com, rakinda.com | Edge detection mencari perubahan kecerahan (gelap ke terang) untuk merekonstruksi pola barcode yang rusak. |
+| 22 | Scanner 1D linear mampu membaca hingga 200 scan per detik. | Terverifikasi | kiosbarcode.com | Scanner class 1D linear mampu memproses 200 scan per detik. |
+| 23 | Pemindaian barcode komersial pertama terjadi pada 26 Juni 1974 pukul 08:01 di Marsh Supermarket, Troy, Ohio. Produk pertama: 10 bungkus Wrigley's Juicy Fruit gum seharga 67 sen. | Terverifikasi | history.com, si.edu, homegrowngreat.com | Clyde Dawson, direktur riset Marsh Supermarket, memindai 10-pack Wrigley's Juicy Fruit gum pada pukul 08:01 pagi. |
+| 24 | Scanner 1D (laser/CCD) hanya bisa membaca barcode garis (1D) seperti EAN-13, UPC, dan Code 128; tidak bisa membaca QR code. | Terverifikasi | tera-digital.com, kanasolusi.co.id, barcodeonline.co.id | Scanner 1D bekerja dengan menembakkan seberkas sinar laser merah (atau LED linear) melintasi seluruh lebar garis barcode; hanya bisa membaca pola garis searah. |
+| 25 | Scanner 2D (area imager/kamera) bisa membaca keduanya: barcode 1D dan QR code (2D). | Terverifikasi | tera-digital.com, syncotek.com, kanasolusi.co.id | Scanner 2D menggunakan kamera/image sensor untuk memotret pola dua dimensi, sehingga mampu membaca QR Code, Data Matrix, dan PDF417 selain barcode 1D. |
 
 ## Detail Sumber
 

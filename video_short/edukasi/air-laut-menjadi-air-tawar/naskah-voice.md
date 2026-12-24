@@ -8,6 +8,8 @@ Air laut disaring dulu, lalu dipaksa lewat membran semi-permeabel dengan tekanan
 
 Airnya lolos. Garamnya tertahan. Hasilnya... air tawar yang bisa diminum.
 
+Membran reverse osmosis praktis sendiri ditemukan tahun 1959 oleh Sidney Loeb dan Srinivasa Sourirajan.
+
 Tapi tidak semua air laut berubah jadi air tawar. Dari 100 persen air laut, hanya sekitar 40 sampai 50 persen yang jadi air tawar.
 
 Sisanya? Air pekat... yang harus dibuang dengan hati-hati, karena berdampak ke lingkungan.
