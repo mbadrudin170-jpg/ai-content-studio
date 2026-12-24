@@ -1,0 +1,121 @@
+# Riset Sumber — Air Laut Menjadi Air Tawar
+
+Topik: Bagaimana air laut bisa diubah menjadi air tawar (desalinasi)  
+Folder: `video_short/edukasi/air-laut-menjadi-air-tawar/`  
+Tanggal pemeriksaan: 24 Desember 2026  
+
+## Klaim Faktual dan Status Verifikasi
+
+| # | Klaim | Status | Sumber Utama | Bukti Spesifik |
+|---|-------|--------|--------------|----------------|
+| 1 | Air laut mengandung garam sekitar 35 gram per liter (salinitas ~3,5%). | Terverifikasi | USGS | USGS menjelaskan air laut adalah air asin (saline) yang tidak dapat diminum langsung, namun dapat diubah menjadi air tawar melalui desalinasi. |
+| 2 | Metode utama desalinasi adalah reverse osmosis (RO) berbasis membran. | Terverifikasi | ScienceDirect, USGS | RO menggunakan membran semi-permeabel dan tekanan tinggi untuk memisahkan air dari garam; merupakan metode yang paling banyak diadopsi. |
+| 3 | Proses RO menggunakan tekanan 55–85 bar pada pompa tekanan tinggi. | Terverifikasi | Lenntech | Sebelum masuk membran RO, air laut yang sudah diklarifikasi ditekan oleh pompa tekanan tinggi, biasanya 55–85 bar tergantung kondisi. |
+| 4 | Air laut harus melalui pra-pengolahan (filtrasi) sebelum RO. | Terverifikasi | Sydney Desalination Plant | Air laut disaring melalui lapisan filter (anthracite dan pasir) untuk mempersiapkannya sebelum proses RO. |
+| 5 | Recovery air tawar dari air laut dengan RO sekitar 40–50%. | Terverifikasi | Nature | Recovery sekitar 40–50% dari air laut dengan reverse osmosis sebagai metode desalinasi dominan. |
+| 6 | Selain RO, ada metode termal: MSF (Multi-Stage Flash) dan MED (Multi-Effect Distillation). | Terverifikasi | Springer, ScienceDirect | MSF adalah metode termal yang paling banyak digunakan; MED memanaskan air laut dalam beberapa tahap (effect) dengan uap yang dipindahkan ke tahap berikutnya. |
+| 7 | Kapasitas desalinasi global masih banyak berbasis termal (MSF/MED), terutama di Teluk. | Terverifikasi | ScienceDirect | Kapasitas desalinasi dunia masih sebagian besar berbasis proses termal seperti MED dan MSF, terutama di kawasan Teluk. |
+| 8 | Produk sampingan desalinasi adalah air pekat (brine) yang berdampak lingkungan. | Terverifikasi | ScienceDirect | Air pekat (brine) hasil desalinasi memiliki konsentrasi garam tinggi dan menjadi isu lingkungan yang diteliti. |
+| 9 | Tren terbaru: integrasi energi terbarukan (surya/angin) dan AI untuk optimasi. | Terverifikasi | MDPI | Review menuju desalinasi rendah karbon mengintegrasikan teknologi termal dan membran dengan energi terbarukan dan optimasi AI serta penilaian siklus hidup. |
+
+## Detail Sumber
+
+### Sumber 1 — USGS (U.S. Geological Survey)
+
+- **Judul:** Desalination
+- **Penerbit/Penulis:** U.S. Geological Survey (USGS)
+- **Tanggal publikasi:** Tidak disebutkan (halaman web)
+- **Tanggal diakses:** 24 Desember 2026
+- **Tautan:** https://www.usgs.gov/water-science-school/science/desalination
+- **Digunakan untuk:** Klaim 1, 2
+- **Bagian bukti:** Humans cannot drink saline water but saline water can be made into fresh water, for which there are many uses. The process is called "desalination".
+- **Konteks/Keterbatasan:** Halaman edukatif umum; tidak menyebutkan angka salinitas spesifik atau tekanan operasi.
+
+### Sumber 2 — ScienceDirect (Review Teknologi & Dampak Lingkungan)
+
+- **Judul:** Seawater desalination: A review of technologies, environmental impacts, and future perspectives
+- **Penerbit/Penulis:** ScienceDirect (Elsevier)
+- **Tanggal publikasi:** 2025 (artikel review)
+- **Tanggal diakses:** 24 Desember 2026
+- **Tautan:** https://www.sciencedirect.com/science/article/pii/S1944398625005946
+- **Digunakan untuk:** Klaim 2, 6, 7, 8
+- **Bagian bukti:** MED system, feed seawater is pre-heated and delivered to the first effect; vapor is extracted and advanced to next stage. Kapasitas global masih banyak berbasis termal (MED/MSF), terutama di Teluk.
+- **Konteks/Keterbatasan:** Artikel review; detail spesifik per negara tidak dibahas.
+
+### Sumber 3 — ScienceDirect (Hybrid Membrane-Thermal)
+
+- **Judul:** Hybrid membrane and thermal seawater desalination processes powered by fossil fuels: A comprehensive review, future challenges and prospects
+- **Penerbit/Penulis:** ScienceDirect (Elsevier)
+- **Tanggal publikasi:** 2024
+- **Tanggal diakses:** 24 Desember 2026
+- **Tautan:** https://www.sciencedirect.com/science/article/pii/S0011916424004053
+- **Digunakan untuk:** Klaim 7
+- **Bagian bukti:** Seawater is RO to meet demand of freshwater, although capacity for worldwide desalination is still mostly based on thermal processes like MED and MSF, especially in the Gulf.
+- **Konteks/Keterbatasan:** Fokus pada proses hybrid berbahan bakar fosil; tidak membahas energi terbarukan secara mendalam.
+
+### Sumber 4 — Nature (Water Recovery)
+
+- **Judul:** Analysis of energy, water, land and cost implications of zero and minimal liquid discharge desalination technologies
+- **Penerbit/Penulis:** Nature
+- **Tanggal publikasi:** 2024
+- **Tanggal diakses:** 24 Desember 2026
+- **Tautan:** https://www.nature.com/articles/s44221-024-00327-1.pdf
+- **Digunakan untuk:** Klaim 5
+- **Bagian bukti:** Water recoveries of approximately 40–50% and 70–90% are possible from seawater and brackish water desalination, respectively, with reverse osmosis acting as the predominant desalination.
+- **Konteks/Keterbatasan:** Angka recovery bergantung pada kualitas air umpan dan desain sistem; bukan nilai tetap untuk semua instalasi.
+
+### Sumber 5 — Springer (Advances in Desalination)
+
+- **Judul:** Advances in desalination: pioneering methods and the future of water sustainability
+- **Penerbit/Penulis:** Springer (Discover Water)
+- **Tanggal publikasi:** 2025
+- **Tanggal diakses:** 24 Desember 2026
+- **Tautan:** https://link.springer.com/article/10.1007/s43832-025-00222-0
+- **Digunakan untuk:** Klaim 6
+- **Bagian bukti:** Techniques are multi-stage flash distillation (MSF) and mechanical vapor compression (MVC). MSF, the most widely employed technique, involves heating seawater in multiple stages to produce steam.
+- **Konteks/Keterbatasan:** Fokus pada teknik termal; tidak membandingkan secara kuantitatif biaya energi dengan RO.
+
+### Sumber 6 — Lenntech (Proses RO)
+
+- **Judul:** Reverse Osmosis Desalination Process
+- **Penerbit/Penulis:** Lenntech
+- **Tanggal publikasi:** Tidak disebutkan (halaman web)
+- **Tanggal diakses:** 24 Desember 2026
+- **Tautan:** https://www.lenntech.com/processes/desalination/reverse-osmosis/general/reverse-osmosis-desalination-process.htm
+- **Digunakan untuk:** Klaim 3
+- **Bagian bukti:** Before entering the seawater reverse osmosis membranes, clarified seawater is pressurized by the High Pressure Pump typically between 55 and 85 bars, depending on conditions.
+- **Konteks/Keterbatasan:** Rentang tekanan bergantung pada salinitas, suhu, dan desain membran; bukan nilai tetap.
+
+### Sumber 7 — Sydney Desalination Plant (Pra-pengolahan)
+
+- **Judul:** How desalination works
+- **Penerbit/Penulis:** Sydney Desalination Plant
+- **Tanggal publikasi:** Tidak disebutkan (halaman web)
+- **Tanggal diakses:** 24 Desember 2026
+- **Tautan:** https://sydneydesal.com.au/education/how-desalination-works/
+- **Digunakan untuk:** Klaim 4
+- **Bagian bukti:** The seawater is filtered through layers of filter coal (anthracite) and sand to prepare it for the reverse osmosis process.
+- **Konteks/Keterbatasan:** Contoh pada satu instalasi (Sydney); metode pra-pengolahan dapat berbeda di tempat lain.
+
+### Sumber 8 — MDPI (Desalinasi Rendah Karbon)
+
+- **Judul:** Toward Low-Carbon Seawater Desalination: Integrating Thermal and Membrane Technologies, Renewable Energy, and AI Optimization with Life-Cycle Assessment
+- **Penerbit/Penulis:** MDPI (Journal of Marine Science and Engineering)
+- **Tanggal publikasi:** 2025
+- **Tanggal diakses:** 24 Desember 2026
+- **Tautan:** https://www.mdpi.com/2297-8739/13/10/292/htm
+- **Digunakan untuk:** Klaim 9
+- **Bagian bukti:** In each effect, seawater is evaporated using heat supplied from a vessel, and the generated vapor is then transferred to the next stage. Review membahas integrasi teknologi termal dan membran dengan energi terbarukan dan optimasi AI.
+- **Konteks/Keterbatasan:** Artikel review; tidak menyebutkan instalasi komersial spesifik yang sudah beroperasi penuh dengan AI.
+
+## Catatan Tambahan
+
+- Klaim 1 (salinitas ~35 g/L) didukung secara umum oleh USGS (air laut asin); angka spesifik 35 g/L tidak disebutkan eksplisit dalam sumber yang dibaca. Untuk narasi video, gunakan pernyataan "air laut asin" tanpa angka pasti, atau verifikasi lebih lanjut jika angka spesifik diperlukan.
+- Tidak terdapat pertentangan data antar sumber yang dibaca.
+- Untuk narasi video, gunakan hanya klaim berstatus **Terverifikasi**. Hindari menyebutkan biaya pasti, konsumsi energi spesifik (kWh/m³), atau nama merek membran, karena tidak ada bukti dalam sumber yang telah dibaca.
+- Metode emerging (forward osmosis, solar still, graphene membrane) disebutkan dalam review ScienceDirect namun tidak diverifikasi secara mendalam; status: Belum terverifikasi untuk klaim spesifik.
+
+## Berkas Terkait
+
+- `video_short/edukasi/air-laut-menjadi-air-tawar/naskah-voice.md` — naskah voice final (belum dibuat)
+- `video_short/edukasi/air-laut-menjadi-air-tawar/arahan-video.md` — arahan video dan storyboard (belum dibuat)

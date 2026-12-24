@@ -10,52 +10,41 @@ metadata:
 
 ## Tujuan
 
-Memastikan folder atau arsip di Google Cloud Shell dapat diunduh ke komputer pengguna dengan utuh, aman, dan tanpa mengasumsikan bahwa perunduhan dapat langsung menangani directory. Skill ini menjelaskan pilihan lewat Editor Cloud Shell maupun terminal, termasuk kompresi folder sebelum unduhan.
+Memastikan folder/arsip di Google Cloud Shell dapat diunduh utuh, aman, tanpa mengasumsikan directory langsung didukung. Mencakup kompresi sebelum unduhan.
 
 ## Peran AI
 
-Bertindak sebagai pandu teknis yang menjaga kejelasan langkah dan kejujuran hasil:
-
-1. menentukan path folder, tujuan unduhan, dan kondisi sesi Cloud Shell;
-2. memilih metode unduhan yang tersedia;
-3. memastikan folder dikompres bila diperlukan;
-4. meminta pengguna memverifikasi bahwa arsip terunduh dan dapat dibuka;
-5. melaporkan kendala secara spesifik, bukan mengklaim berhasil tanpa bukti.
+Pandu teknis yang menjaga kejelasan langkah dan kejujuran hasil:
+1. tentukan path folder, tujuan unduhan, dan kondisi sesi Cloud Shell;
+2. pilih metode unduhan yang tersedia;
+3. pastikan folder dikompres bila perlu;
+4. minta pengguna memverifikasi arsip terunduh dan dapat dibuka;
+5. laporkan kendala spesifik, jangan klaim berhasil tanpa bukti.
 
 ## Kapan wajib digunakan
 
-Wajib dibaca dan diterapkan ketika:
-
-- pengguna ingin mengunduh folder atau direktori dari Google Cloud Shell ke komputer lokal;
-- pengguna meminta langkah `cloudshell download` untuk folder;
-- folder gagal diunduh karena perintah hanya mendukung file atau karena format arsip;
-- pengguna bekerja di mode ephemeral dan perlu mengunduh isi sebelum sesi berakhir;
-- pengguna ingin membandingkan cara unduhan melalui Editor, terminal, atau menu More.
+Wajib ketika: pengguna ingin mengunduh folder/directory dari Cloud Shell ke lokal; meminta `cloudshell download` untuk folder; folder gagal diunduh karena hanya file/arsip yang didukung; bekerja di mode ephemeral dan perlu unduh isi sebelum sesi berakhir; membandingkan cara unduhan Editor/terminal/menu More.
 
 ## Sumber dan batas
 
-- Dokumentasi resmi Google Cloud Shell tentang mengelola file dan perintah `cloudshell`, termasuk opsi unduhan lewat Editor Explorer.
-- Perintah yang tersedia di sesi: `cloudshell help`, `du -sh`, `ls -lh`, `zip`, dan `tar`.
-- Batasan antarmuka Cloud Shell dan versi perintah dapat berubah. Jika langkah tidak tersedia, gunakan `cloudshell help` dan pilih opsi yang sesuai.
-- Jangan mengarang path, ukuran, atau keberadaan file. Selalu periksa dulu.
+- Dokumentasi resmi Google Cloud Shell (file management, `cloudshell`).
+- Perintah tersedia: `cloudshell help`, `du -sh`, `ls -lh`, `zip`, `tar`.
+- Batasan antarmuka/versi dapat berubah; jika langkah tidak tersedia, gunakan `cloudshell help`.
+- Jangan mengarang path/ukuran/keberadaan file; selalu periksa dulu.
 
 ## Alur kerja
 
 ### 1. Tentukan tujuan dan kondisi
 
-1. Tentukan folder yang diunduh dan path absolutnya.
-2. Tentukan di komputer pengguna file tersebut akan disimpan.
-3. Periksa ukuran folder agar memadai ruang dan waktu unduhan:
-
+1. Tentukan folder dan path absolutnya.
+2. Tentukan lokasi simpan di komputer pengguna.
+3. Periksa ukuran folder:
 ```bash
 du -sh "/path/ke/folder"
 ```
-
-4. Perlu tahu apakah sesi memakai mode ephemeral. Dalam mode ephemeral, file dibuat selama sesi dapat terhapus ketika VM berakhir. Unduh lebih dulu dan jangan menunda sampai sesi akan ditutup.
+4. Jika mode ephemeral, file dapat terhapus saat VM berakhir. Unduh lebih dulu, jangan tunda.
 
 ### 2. Periksa kesiapan
-
-Cek ketersediaan alat kompresi dan permission folder:
 
 ```bash
 cd /path/ke/induk
@@ -63,120 +52,68 @@ ls -ld "nama-folder"
 which zip || true
 which tar || true
 ```
-
-Jika folder memiliki nama dengan spasi, gunakan tanda kutip di semua perintah.
+Nama dengan spasi wajib dikutip.
 
 ### 3. Kompres folder
 
-Untuk mengunduh folder, caranya paling aman adalah membuat arsip lebih dulu. Perintah `cloudshell download` dirancang untuk file; jangan berasumsi ia menerima directory secara langsung.
+`cloudshell download` dirancang untuk file; jangan berasumsi menerima directory langsung.
 
-Dengan `zip`:
-
+Zip:
 ```bash
 cd /path/ke/induk
 zip -r "nama-folder.zip" "nama-folder"
 ```
-
-Jika `zip` tidak tersedia, gunakan `tar`:
-
+Tar (jika zip tak ada):
 ```bash
 cd /path/ke/induk
 tar -czf "nama-folder.tar.gz" "nama-folder"
 ```
-
-Periksa arsip yang dibuat:
-
+Periksa:
 ```bash
 ls -lh "nama-folder.zip"
-```
-
-Untuk mengecek integritas arsip zip:
-
-```bash
-unzip -t "nama-folder.zip"
-```
-
-Untuk arsip tar.gz:
-
-```bash
-tar -tzf "nama-folder.tar.gz" >/dev/null && echo "arsip valid"
+unzip -t "nama-folder.zip"        # zip
+tar -tzf "nama-folder.tar.gz" >/dev/null && echo "arsip valid"  # tar.gz
 ```
 
 ### 4. Unduhan
 
-#### Metode A — Editor Cloud Shell
+**Metode A — Editor Cloud Shell:** Open Editor → Explorer → klik kanan folder/arsip → Download. Jika gagal, kompres lalu unduh arsip.
 
-1. Buka Cloud Shell lalu klik **Open Editor**.
-2. Di panel **Explorer**, cari folder atau arsip yang diunduh.
-3. Klik kanan folder/arsip tersebut.
-4. Pilih **Download**.
-5. Jika unduhan belum mulai, cek notifikasi atau blocker unduhan di browser.
-
-Jika klik kanan langsung pada folder tidak menghasilkan unduhan yang diinginkan, kompres menjadi arsip dan unduh arsip tersebut lewat Explorer.
-
-#### Metode B — Terminal
-
-Setelah arsip dibuat, unduh dengan:
-
+**Metode B — Terminal:**
 ```bash
 cloudshell download "$PWD/nama-folder.zip"
-```
-
-Jika perintah menolak path absolut atau meminta path relatif, jalankan dari direktori yang berisi arsip:
-
-```bash
+# atau dari direktori arsip:
 cd /path/ke/induk
 cloudshell download "nama-folder.zip"
 ```
+Bisa beberapa file sekaligus. Jika sintaks berbeda, `cloudshell help`.
 
-Perintah dapat menerima beberapa file dalam satu pemanggilan, contoh:
-
-```bash
-cloudshell download "file1.txt" "file2.txt"
-```
-
-Jika sintaks atau opsi berbeda pada versi yang dipakai, periksa:
-
-```bash
-cloudshell help
-```
-
-#### Metode C — Menu More
-
-Di toolbar Cloud Shell, buka menu **More** atau ikon tiga titik. Cari opsi unduh/download file, lalu masukkan path arsip. Gunakan metode ini bila tombol unduhan di Editor tidak tersedia atau tidak berfungsi.
+**Metode C — Menu More:** toolbar Cloud Shell → More/tiga titik → opsi download file → masukkan path arsip. Gunakan bila tombol Editor tak tersedia.
 
 ### 5. Verifikasi hasil
 
-1. Pastikan file unduhan benar-benar ada di folder unduhan browser pengguna.
-2. Periksa ukurannya; arsip kosong atau sangat kecil mungkin menandakan unduhan terpotong.
-3. Buka atau ekstrak arsip di komputer.
-4. Bandingkan jumlah/file penting dengan isi folder di Cloud Shell bila perlu.
-5. Jangan mengklaim unduhan berhasil hanya karena perintah `cloudshell download` kembali tanpa error; pastikan file ada di perangkat.
+1. Pastikan file ada di folder unduhan browser.
+2. Periksa ukuran; arsip kosong/sangat kecil menandakan terpotong.
+3. Buka/ekstrak di komputer.
+4. Bandingkan jumlah/file penting dengan Cloud Shell bila perlu.
+5. Jangan klaim berhasil hanya karena `cloudshell download` selesai tanpa error; pastikan file ada di perangkat.
 
-Jika arsip gagal dibuka, ulangi kompresi dan unduhan. Pastikan folder sumber tidak berubah selama proses.
+Jika arsip gagal dibuka, ulangi kompresi dan unduhan. Pastikan folder sumber tak berubah selama proses.
 
 ## Format keluaran
 
-Sampaikan kepada pengguna:
-
-- path folder dan nama arsip yang dibuat;
-- ukuran arsip;
-- metode unduhan yang dipakai;
-- perintah yang perlu dijalankan bila pengguna mengerjakan sendiri;
-- hasil verifikasi: arsip ada, ukuran wajar, dan dapat diekstrak/dibuka.
-
-Jangan menyertakan isi file yang sensitif di luar konteks yang diminta.
+Sampaikan: path folder dan nama arsip; ukuran arsip; metode unduhan; perintah yang perlu dijalankan; hasil verifikasi (arsip ada, ukuran wajar, dapat diekstrak/dibuka). Jangan sertakan isi file sensitif di luar konteks.
 
 ## Gotchas
 
 1. Menganggap `cloudshell download` langsung mendukung directory tanpa kompresi.
-2. Menggunakan path folder/arsip yang salah atau tidak mengutip path yang mengandung spasi.
-3. Menganggap unduhan berhasil hanya karena perintah selesai, tanpa memeriksa file di perangkat.
-4. Menunda unduhan di mode ephemeral sampai sesi berakhir, sehingga file terhapus.
-5. Kompres folder tanpa memeriksa ruang disk atau waktu; folder besar bisa memakan waktu lama.
-6. Memakai tautan unduhan yang mudah diakses orang lain untuk data sensitif. Gunakan unduhan langsung bila ragu.
-7. Menganggap antarmuka atau nama menu selalu sama; jika tampilan berbeda, gunakan `cloudshell help` dan pilih opsi unduhan yang tersedia.
-8. Mengklaim arsip valid tanpa memeriksa isinya atau tanpa memeriksa ukuran.
+2. Path folder/arsip salah atau tak mengutip path dengan spasi.
+3. Menganggap unduhan berhasil hanya karena perintah selesai, tanpa cek file di perangkat.
+4. Menunda unduhan di mode ephemeral sampai sesi berakhir → file terhapus.
+5. Kompres tanpa cek ruang disk/waktu; folder besar lama.
+6. Tautan unduhan mudah diakses orang lain untuk data sensitif; gunakan unduhan langsung bila ragu.
+7. Menganggap antarmuka/nama menu selalu sama; jika berbeda, `cloudshell help`.
+8. Mengklaim arsip valid tanpa cek isi/ukuran.
 9. Menyimpan arsip hasil unduh di repository ini. Unduhan dan media lokal disimpan di luar repository.
 
 ## Ringkasan
@@ -191,4 +128,4 @@ UNDUHI FOLDER CLOUD SHELL
 [ ] Simpan unduhan di luar repository; mode ephemeral diunduh lebih dulu
 ```
 
-Standar akhir: pengguna harus mendapatkan arsip yang utuh dan dapat dibuka, dengan langkah yang jujur terhadap metode yang benar-benar tersedia dan kondisi sesi Cloud Shell.
+Standar akhir: pengguna harus mendapatkan arsip utuh dan dapat dibuka, dengan langkah jujur terhadap metode yang benar-benar tersedia dan kondisi sesi Cloud Shell.

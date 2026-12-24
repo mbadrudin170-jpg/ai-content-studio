@@ -1,0 +1,205 @@
+# Riset Sumber — Kompor Induksi Tanpa Api
+
+Topik: Bagaimana kompor induksi memanaskan panci tanpa api (video edukasi sains/teknologi)  
+Folder: `video_short/edukasi/sains/kompor-induksi/`  
+Tanggal pemeriksaan: 24 Desember 2026  
+Pembicara: satu pembicara, audiens umum, Bahasa Indonesia  
+Format target: video pendek/edukasi; durasi belum ditentukan
+
+## Klaim Faktual dan Status Verifikasi
+
+| # | Klaim | Status | Sumber Utama | Bukti Spesifik |
+|---|-------|--------|--------------|----------------|
+| 1 | Kompor induksi tidak menggunakan api atau pembakaran; panas lahir di dasar panci melalui medan magnet. | Terverifikasi | FOPH, Bosch, BfS | Medan magnet lolos kaca keramik dan memicu arus di dasar panci; panci memanaskan dirinya sendiri. |
+| 2 | Kumparan di bawah kaca diberi arus bolak-balik berfrekuensi 20–100 kHz, umumnya sekitar 25 kHz. | Terverifikasi | FOPH, Bosch, BfS | Frekuensi médium dihasilkan oleh inverter; kaca keramik tidak menghambat medan magnet. |
+| 3 | Dasar panci harus ferromagnetik/magnetik; aluminium dan tembaga biasanya butuh lapisan dasar magnetik. | Terverifikasi | Bosch, FOPH | Uji praktis: magnet menempel di dasar panci kompatibel; panci non-kompatibel tidak terdeteksi atau panas tidak cukup. |
+| 4 | Medan magnet berubah-ubah memicu arus sirkuit pembelingan (eddy current) di dasar panci; hambatan logam mengubahnya menjadi panas; pemagnetan berulang juga menghasilkan panas (histeresis); arus lebih padat di lapisan luar (skin effect). | Terverifikasi | FOPH, BfS | Medan magnet yang berubah memicu arus sirkuit; resistansi logam mengubah energi menjadi panas (Joule heating). |
+| 5 | Panas berpindah ke makanan via konduksi dan konveksi; kaca bisa panas dari kontak panci, bukan karena medan magnet memanaskan kaca langsung. | Terverifikasi dengan konteks | FOPH, Bosch, ExplainThatStuff | Tidak ada zona masak panas dari kompor itu sendiri, tapi permukaan kaca dapat panas setelah panci diletakkan di atasnya. |
+| 6 | Daya diatur melalui frekuensi/resonansi atau modulasi amplitudo pulsa; ada mode boost; zona tanpa panci biasanya tidak aktif atau mematikan dirinya. | Terverifikasi | FOPH, Bosch | Frekuensi menyimpang dari resonansi mengurangi arus dan daya; pulsa menyala-mati mengatur panjang waktu medan aktif. |
+| 7 | Air mendidih hampir setengah waktu dibandingkan kompor gas. | Perlu konteks | Bosch | Klaim pabrikan; hasil tergantung panci, daya kompor, bahan masakan, dan ukuran zona, bukan jaminan universal. |
+| 8 | Kompor induksi lebih hemat energi dan respons cepat secara umum. | Perlu konteks | FOPH, Bosch | Panas langsung di dasar panci mengurangi kerugian transfer, namun penghematan nyata tergantung pola penggunaan dan pembanding. |
+| 9 | Medan magnet kompor bisa di bawah atau di atas batas paparan yang dirancang untuk mencegah risiko kesehatan; tidak bisa disimpulkan pasti aman atau berbahaya. | Terverifikasi dengan konteks | FOPH | Batas paparan termasuk margin keselamatan; FOPH menyatakan tidak bisa menyimpulkan secara pastis apakah medan kompor berisiko kesehatan. |
+| 10 | WHO tidak menemukan bukti kuat efek jangka panjang medan frekuensi menengah, namun studi masih sedikit. | Terverifikasi dengan konteks | FOPH | Temuan WHO bersifat umum untuk frekuensi menengah, tidak spesifik kompor induksi. |
+| 11 | Saran jarak 15 cm (FOPH) atau 5–10 cm (BfS); gunakan zona belakang pada daya tinggi; ikuti manual pabrikan. | Terverifikasi dengan konteks | FOPH, BfS | Panduan berbeda antar lembaga; tidak mengganti manual pabrikan. |
+| 12 | Orang dengan implan elektronik perlu konsultasi dokter; medan dekat bisa mengganggu implan pada jarak 20–35 cm, jarak lebih dekat belum pasti. | Perlu konteks | FOPH | Studi menunjukkan ketergantungan pada jarak, panci, dan posisi panci; tidak semua kondisi teruji. |
+| 13 | Jangan mengaduk dengan sendok logam di dua panci sekaligus atau menyentuh bagian logam panci; sendok kayu/plastik tidak menghasilkan arus bocor. | Terverifikasi dengan konteks | FOPH | Arus bocor tergantung situasi; dalam 3 dari 4 kompor uji, dua sendok logam melebihi batas hingga 50%. |
+| 14 | Jangan pakai panci dasar melengkung, terlalu kecil, atau yang tidak menutup zona penuh; panci harus pas dan rata. | Terverifikasi | FOPH, Bosch | Panci yang tidak menutup zona sepenuhnya bisa memperbesar bidang sisa; deteksi gagal atau panas tidak merata. |
+| 15 | Tegangan masukan listrik rumah di Indonesia standarnya 220 V, 50 Hz; kompor induksi umum ber rating 220–240 V AC, 50/60 Hz; portable di Amerika bisa 120 V. | Terverifikasi dengan konteks | PLN/SPLN, Modena, Hafele Indonesia, Arashi, Home Depot, MECS, NYSERDA | Standar PLN/SPLN No.1:1978 menyebut 220 V 50 Hz; manual kompor induksi Indonesia (Modena, Hafele, Arashi) menyebut 220–240 V, 50/60 Hz; portable AS 120 V. |
+
+## Detail Sumber
+
+### Sumber 1 — Swiss Federal Office of Public Health (FOPH)
+
+- **Judul:** Induction cookers  
+- **Penerbit/Penulis:** Federal Department of Home Affairs FDHA, Federal Office of Public Health FOPH  
+- **Tanggal publikasi:** 1 Februari 2026  
+- **Tanggal diakses:** 24 Desember 2026  
+- **Tautan:** https://www.bag.admin.ch/dam/en/sd-web/Q-QOAC2li-HY/Fact%20sheet%20induction%20hob.pdf  
+- **Digunakan untuk:** Klaim 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14  
+- **Bagian bukti:**  
+  - Bagian 1.2: kumparan di bawah kaca keramik, arus bolak-balik 20–100 kHz, medan magnet lolos kaca, memicu arus sirkuit pembelingan di dasar panci, efek kulit, dan rugi-rugi histeresis.  
+  - Bagian 1.3: pengaturan daya via frekuensi/resonansi dan modulasi amplitudo pulsa; contoh daya penuh pada resonansi 17,5 kHz, daya empat kali lebih rendah pada 41,7 kHz.  
+  - Bagian 3: bidang sisa lebih besar jika panci tidak terpusat, terlalu kecil, atau tidak menutup zona secara penuh.  
+  - Bagian 6: batas paparan, WHO, studi epidemiologi, dan implan elektronik.  
+- **Konteks/Keterbatasan:** Dokumen resmi lembaga kesehatan, tetapi berfokus pada paparan medan magnet dan keamanan, bukan spesifikasi teknis lengkap semua merek kompor. Angka performa seperti “setengah waktu” berasal dari pabrikan, bukan FOPH.
+
+### Sumber 2 — Bosch Home Appliances, “How does an induction cooktop work?”
+
+- **Judul:** How does an induction cooktop work?  
+- **Penerbit/Penulis:** BSH Home Appliances Corporation (Bosch)  
+- **Tanggal publikasi:** tidak tercantum secara spesifik di halaman  
+- **Tanggal diakses:** 24 Desember 2026  
+- **Tautan:** https://www.bosch-home.com/us/owner-support/get-support/how-does-induction-cooktop-work  
+- **Digunakan untuk:** Klaim 1, 2, 4, 5, 6, 7, 8  
+- **Bagian bukti:**  
+  - Panci itu sendiri menjadi generator panas.  
+  - Arus listrik ke kumparan di bawah kaca menghasilkan medan magnet osilasi yang memicu arus kecil di panci.  
+  - Energi sebagian besar diubah menjadi panas; hanya panci dari logam tertentu yang bekerja.  
+  - Hasil: hasil merata, air mendidih hampir setengah waktu biasanya, kompor cepat dingin.  
+  - Uji sederhana: magnet yang menempel di dasar panci berarti panci kompatibel.  
+- **Konteks/Keterbatasan:** Halaman pemasok; klaim kecepatan dan penghematan perlu ditafsirkan sebagai klaim pabrikan, bukan fakta universal.
+
+### Sumber 3 — Bosch Home Appliances, “What is induction cookware?”
+
+- **Judul:** What is induction cookware? / Pans for induction hobs: suitable or not?  
+- **Penerbit/Penulis:** BSH Home Appliances Ltd (Bosch)  
+- **Tanggal publikasi:** tidak tercantum secara spesifik di halaman  
+- **Tanggal diakses:** 24 Desember 2026  
+- **Tautan:** https://www.bosch-home.com/ne/service/get-support/what-is-induction-cookware  
+- **Digunakan untuk:** Klaim 2, 3, 4, 6, 14  
+- **Bagian bukti:**  
+  - Arus 50 Hz diubah menjadi sekitar 25 kHz oleh transformer/inverter sebelum dikirim ke kumparan.  
+  - Panci itu sendiri menghasilkan panas; diperlukan panci magnetis.  
+  - Bahan yang bekerja: besi, baja, cast iron, baja berengal, atau stainless steel bersifat magnetik.  
+  - Bahan yang tidak bekerja: aluminium, kaca, tembaga, kecuali terdapat lapisan dasar magnetik.  
+  - Jika dasar tidak sepenuhnya ferromagnetik, hanya area yang bisa dimagnetisasi yang panas, sehingga hasil bisa tidak merata.  
+  - Diameter daerah ferromagnetik sebaiknya sesuai ukuran pembakar.  
+- **Konteks/Keterbatasan:** Tidak semua stainless steel magnetik; uji magnet adalah indikasi, bukan jaminan. Cek label pabrikan.
+
+### Sumber 4 — Bundesamt für Strahlenschutz (BfS), “Induction hob”
+
+- **Judul:** Induction hob  
+- **Penerbit/Penulis:** Bundesamt für Strahlenschutz (BfS)  
+- **Tanggal publikasi:** tidak tercantum secara spesifik di halaman  
+- **Tanggal diakses:** 24 Desember 2026  
+- **Tautan:** https://www.bfs.de/EN/topics/emf/lff/application/induction-hob/induction-hob.html  
+- **Digunakan untuk:** Klaim 1, 2, 3, 4, 11, 13, 14  
+- **Bagian bukti:**  
+  - Medan magnet berubah-ubah memicu arus sirkuit pembelingan di objek konduktor listrik; arus memanaskan peralatan masak dan isinya secara tidak langsung.  
+  - Arus bolak-balik 20–100 kHz melalui satu atau beberapa kumparan.  
+  - Panci harus dari bahan yang cocok untuk memusatkan medan dalam peralatan masak.  
+  - Kompor flex dan permukaan penuh memiliki banyak kumparan yang dapat diaktifkan secara independen; kumparan yang tidak tertutup panci tetap mati.  
+  - Saran jarak 5–10 cm dari tepi depan kompor atau zona aktif untuk menurunkan paparan.  
+- **Konteks/Keterbatasan:** Halaman pemeriksaan radiasi; cocok untuk konteks keamanan medan magnet, bukan penjelasan resep memasak.
+
+### Sumber 5 — Chris Woodford, Explain That Stuff, “How do induction cooktops work?”
+
+- **Judul:** How do induction cooktops work?  
+- **Penerbit/Penulis:** Chris Woodford  
+- **Tanggal publikasi:** 8 April 2011, diperbarui 18 Agustus 2023  
+- **Tanggal diakses:** 24 Desember 2026  
+- **Tautan:** https://www.explainthatstuff.com/induction-cooktops.html  
+- **Digunakan untuk:** Klaim 5  
+- **Bagian bukti:**  
+  - Kompor tidak memanaskan kaca secara langsung; kaca bisa panas karena kontak dengan panci panas.  
+  - Jangan menyentuh kompor yang baru digunakan karena mungkin berbahaya panas dari panci di atasnya.  
+- **Konteks/Keterbatasan:** Artikel penjelasan umum, bukan dokumentasi teknis pabrikan; gunakan sebagai ilustrasi, bukan sumber utama spesifikasi frekuensi atau daya.
+
+### Sumber 6 — Wikipedia, “Daftar tegangan, frekuensi, dan colokan listrik menurut negara”
+
+- **Judul:** Daftar tegangan, frekuensi, dan colokan listrik menurut negara  
+- **Penerbit/Penulis:** Wikipedia  
+- **Tanggal publikasi:** tidak diketahui  
+- **Tanggal diakses:** 24 Desember 2026  
+- **Tautan:** https://id.wikipedia.org/wiki/Daftar_tegangan,_frekuensi,_dan_colokan_listrik_menurut_negara  
+- **Digunakan untuk:** Klaim 15  
+- **Bagian bukti:**  
+  - Indonesia tercatat 220/380 V, 50 Hz.  
+- **Konteks/Keterbatasan:** Sumber sekunder yang mengagregat data national; cocok sebagai referensi awal standar negara, tapi untuk klaim teknis spesifik kompor lebih baik diandalkan manual pabrikan.
+
+### Sumber 7 — Modena, “Buku Petunjuk Penggunaan Kompor Tanam Induksi”
+
+- **Judul:** Kompor Tanam Induksi — Buku Petunjuk Penggunaan  
+- **Penerbit/Penulis:** Modena  
+- **Tanggal publikasi:** tidak tercantum secara spesifik  
+- **Tanggal diakses:** 24 Desember 2026  
+- **Tautan:** https://media.web.modena.com/web-media/ha_manual_book/IDN__MB_Built-InGasHob_BIxxxxF_L.pdf  
+- **Digunakan untuk:** Klaim 15  
+- **Bagian bukti:**  
+  - Tegangan Listrik: 220-240 V; Frekuensi Listrik: 50-60 Hz.  
+- **Konteks/Keterbatasan:** Manual produk Indonesia; cocok untuk kompor induksi built-in di pasar Indonesia.
+
+### Sumber 8 — Hafele Indonesia, “User Manual Built-In Induction Cooker”
+
+- **Judul:** KOMPOR INDUKSI TANAM (BUILT-IN INDUCTION HOB) — HRI User Manual  
+- **Penerbit/Penulis:** Hafele Indonesia  
+- **Tanggal publikasi:** tidak tercantum secara spesifik  
+- **Tanggal diakses:** 24 Desember 2026  
+- **Tautan:** https://customer-care.hafeleindonesia.online/manual/Induction%20Hob/HRI%20User%20Manual_Built-In%20Induction%20Cooker_Lambard_533.66.480.pdf  
+- **Digunakan untuk:** Klaim 15  
+- **Bagian bukti:**  
+  - Tegangan Listrik: 220-240 V ~ 50/60 Hz; Daya Listrik Total: 7200 W.  
+- **Konteks/Keterbatasan:** Manual pemasok resmi Indonesia; rating untuk built-in multi-zona, daya tinggi.
+
+### Sumber 9 — Arashi Indonesia, “Kompor Induksi”
+
+- **Judul:** Kompor Induksi  
+- **Penerbit/Penulis:** Arashi  
+- **Tanggal publikasi:** tidak tercantum secara spesifik  
+- **Tanggal diakses:** 24 Desember 2026  
+- **Tautan:** https://www.arashi.co.id/produk/peralatan-dapur/kompor-induksi/  
+- **Digunakan untuk:** Klaim 15  
+- **Bagian bukti:**  
+  - Tegangan: 220 volt / 50-60 Hz.  
+- **Konteks/Keterbatasan:** Halaman produk pemasok Indonesia; cocok sebagai indikasi kompor portable standar Indonesia.
+
+### Sumber 10 — Home Depot, “Induction Cooktop” manual
+
+- **Judul:** INDUCTION COOKTOP  
+- **Penerbit/Penulis:** Home Depot  
+- **Tanggal publikasi:** tidak tercantum secara spesifik  
+- **Tanggal diakses:** 24 Desember 2026  
+- **Tautan:** https://images.thdstatic.com/catalog/pdfImages/4a/4a46db0e275046cfbc255c98f8fa7ab8.pdf  
+- **Digunakan untuk:** Klaim 15  
+- **Bagian bukti:**  
+  - Voltage: AC 220-240V; Frequency: 50Hz.  
+- **Konteks/Keterbatasan:** Manual pasar Amerika untuk model 220–240 V; menunjukkan rentang standar internasional.
+
+### Sumber 11 — MECS, “Induction Stove Repair Manual”
+
+- **Judul:** Induction Stove Repair Manual  
+- **Penerbit/Penulis:** MECS  
+- **Tanggal publikasi:** 2024  
+- **Tanggal diakses:** 24 Desember 2026  
+- **Tautan:** https://mecs.org.uk/wp-content/uploads/2024/05/Repair-Manual-Induction-Stove-1.pdf  
+- **Digunakan untuk:** Klaim 15  
+- **Bagian bukti:**  
+  - Tegangan nominal pasokan 230 volt; rentang 220 sampai 240 volt dianggap normal.  
+- **Konteks/Keterbatasan:** Manual teknis pemulihan; cocok untuk konteks 230 V nominal (Eropa/UK).
+
+### Sumber 12 — NYSERDA, “The Buyer's Guide to Induction Cooktops”
+
+- **Judul:** The Buyer's Guide to Induction Cooktops  
+- **Penerbit/Penulis:** NYSERDA  
+- **Tanggal publikasi:** tidak tercantum secara spesifik  
+- **Tanggal diakses:** 24 Desember 2026  
+- **Tautan:** https://www.nyserda.ny.gov/Featured-Stories/The-Buyers-Guide-to-Induction-Cooktops  
+- **Digunakan untuk:** Klaim 15  
+- **Bagian bukti:**  
+  - Portable induction cooktop bisa pakai stopkontak standar 120 volt; kompor built-in/range umumnya butuh rangkaian terpadu 220–240 volt.  
+- **Konteks/Keterbatasan:** Sumber Amerika Serikat; menunjukkan perbedaan tegangan rumah antara Amerika (120 V) dan Indonesia/Eropa (220–240 V).
+
+## Catatan Tambahan
+
+- Istilah asing: **eddy current** = arus sirkuit pembelingan; **skin effect** = efek kulit, arus berkonsentrasi di lapisan luar konduktor pada frekuensi tinggi; **histeresis** = rugi-rugi energi saat pemagnetan dan pembatalan mediat berulang; **inverter** = pemutar arus yang mengubah frekuensi listrik; **ferromagnetik** = bahan sangat terpengaruh medan magnet, seperti besi.
+- Jangan menyatakan “kompor selalu dingin” atau “semua panci bisa digunakan pada kompor induksi”.
+- Klaim kecepatan dan penghematan energi ditandai **Perlu konteks** karena bergantung pada panci, daya, bahan masakan, dan pembanding.
+- Klaim EMF/keshatan ditandai **Perlu konteks** atau **Terverifikasi dengan konteks**; jangan menyatakan kompor aman atau berbahaya secara mutlak.
+- Uji magnet adalah indikasi praktis, bukan jaminan kompatibilitas; cek label pabrikan dan ukuran dasar panci terhadap zona kompor.
+- File riset ini hanya untuk verifikasi fakta. `naskah-voice.md` dan `arahan-video.md` belum dibuat.
+
+## Berkas Terkait
+
+- `video_short/edukasi/sains/kompor-induksi/riset-sumber.md` — file ini  
+- `video_short/edukasi/sains/kompor-induksi/naskah-voice.md` — sudah dibuat (belum mencakup tegangan listrik)  
+- `video_short/edukasi/sains/kompor-induksi/arahan-video.md` — belum dibuat

@@ -2,23 +2,53 @@ Pernah nggak sih, ngerti kenapa layar HP bisa tahu kita menyentuhnya?
 
 Layarnya kelihatan mulus. Rata. Tidak ada tombol fisik.
 
-Tapi setiap sentuhan langsung dibalas.
+Tapi setiap kali jari menyentuh, layar langsung merespons.
 
-Ternyata, di balik kaca layar ada sensor yang dialiri arus listrik.
+Buka aplikasi. Geser. Ketik.
+
+Ternyata, di balik kaca layar ada empat lapisan utama.
+
+Lapis pertama, cover lens, kaca yang kita sentuh langsung.
+
+Lapis kedua, touch sensor, panel transparan dialiri arus listrik.
+
+Lapis ketiga, layar tampilan, biasanya LCD atau AMOLED.
+
+Lapis keempat, perangkat lunak yang mengubah sinyal listrik menjadi perintah.
+
+Bahan dasarnya apa sih?
+
+Lapisan terluar terbuat dari kaca aluminosilikat. Kaca yang kuat dan tahan gores, seperti Gorilla Glass.
+
+Bahan mentahnya sederhana: pasir, batu kapur, dan natrium karbonat.
+
+Di dalamnya ada lapisan konduktor terbuat dari indium tin oxide, atau singkatnya ITO.
+
+Lapisan ini menciptakan medan elektrostatik yang mendeteksi sentuhan jari.
+
+Layar tampilan biasanya OLED di HP baru, atau LCD di HP lama.
+
+Warna di layar dihasilkan oleh unsur tanah jarang, seperti europium untuk merah dan biru, serta terbium untuk hijau.
+
+Ada juga HP yang pakai plastik untuk panel belakangnya, bukan kaca.
+
+Layar sentuh ini tidak baru. Ditemukan pada tahun 1965.
+
+Eric Arthur Johnson, insinyur di Inggris, yang pertama kali mengembangkan layar sentuh untuk kontrol lalu lintas udara.
 
 Sebelum disentuh, setiap titik di layar punya muatan listrik yang sama.
 
 Ketika jari menyentuh... sebagian muatan listrik alami tubuh kita berpindah ke jari.
 
-Itu membuat kapasitansi di titik yang disentuh berubah.
+Itu membuat daya tampung listrik di titik yang disentuh berubah.
 
 Touch controller mendeteksi perubahan itu.
 
-Lalu menentukan koordinat X dan Y.
+Lalu menentukan lokasi yang kita sentuh, koordinat X dan Y.
 
 CPU memprosesnya.
 
-Dan layar merespons: membuka aplikasi, menggulir, atau mengetik.
+Dan layar merespons.
 
 Itu sebabnya layar kapasitif tidak butuh tekanan.
 

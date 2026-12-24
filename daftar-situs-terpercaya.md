@@ -41,6 +41,13 @@ Berikut situs yang terdaftar di `riset-sumber.md` pada salah satu topik namun be
 16. KPU Kabupaten Tolikara (kab-tolikara.kpu.go.id)
 17. Marjinal.id (marjinal.id)
 18. Wayback Machine (web.archive.org)
+19. USGS (usgs.gov)
+20. ScienceDirect (sciencedirect.com)
+21. Nature (nature.com)
+22. Springer (springer.com)
+23. Lenntech (lenntech.com)
+24. Sydney Desalination Plant (sydneydesal.com.au)
+25. MDPI (mdpi.com)
 
 ## Aturan
 
