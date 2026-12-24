@@ -1,7 +1,7 @@
 ---
 id: Q01
 title: Hook dan Identitas
-status: pending
+status: verified
 target_section: pembuka
 shorts_candidate: true
 answer_file: riset/Q01-hook-dan-identitas.answer.md

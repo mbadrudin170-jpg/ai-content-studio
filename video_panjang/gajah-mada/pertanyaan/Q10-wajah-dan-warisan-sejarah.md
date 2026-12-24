@@ -1,7 +1,7 @@
 ---
 id: Q10
 title: Wajah dan Warisan Sejarah
-status: pending
+status: verified
 target_section: warisan
 shorts_candidate: true
 answer_file: riset/Q10-wajah-dan-warisan-sejarah.answer.md

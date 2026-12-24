@@ -1,7 +1,7 @@
 ---
 id: Q09
 title: Dampak Bubat dan Akhir Hidup Gajah Mada
-status: pending
+status: verified
 target_section: akhir-kehidupan
 shorts_candidate: true
 answer_file: riset/Q09-dampak-bubat-dan-akhir-hidup.answer.md

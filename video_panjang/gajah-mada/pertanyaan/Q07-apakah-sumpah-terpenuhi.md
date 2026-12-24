@@ -1,7 +1,7 @@
 ---
 id: Q07
 title: Apakah Sumpah Palapa Terpenuhi?
-status: pending
+status: verified
 target_section: ekspansi
 shorts_candidate: true
 answer_file: riset/Q07-apakah-sumpah-terpenuhi.answer.md

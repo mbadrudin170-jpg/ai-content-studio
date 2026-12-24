@@ -1,7 +1,7 @@
 ---
 id: Q05
 title: Strategi Ekspansi Majapahit
-status: pending
+status: verified
 target_section: ekspansi
 shorts_candidate: true
 answer_file: riset/Q05-strategi-ekspansi-majapahit.answer.md

@@ -1,7 +1,7 @@
 ---
 id: Q04
 title: Makna dan Reaksi terhadap Sumpah Palapa
-status: pending
+status: verified
 target_section: sumpah-palapa
 shorts_candidate: true
 answer_file: riset/Q04-makna-dan-reaksi-sumpah-palapa.answer.md

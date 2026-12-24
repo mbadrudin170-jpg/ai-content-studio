@@ -1,7 +1,7 @@
 ---
 id: Q12
 title: Kekuasaan dan Relasi Politik
-status: pending
+status: verified
 target_section: eksplorasi
 shorts_candidate: true
 answer_file: riset/Q12-kekuasaan-dan-relasi-politik.answer.md

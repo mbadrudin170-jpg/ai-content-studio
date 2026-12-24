@@ -1,7 +1,7 @@
 ---
 id: Q08
 title: Perang Bubat dan Sumber Sejarahnya
-status: pending
+status: verified
 target_section: perang-bubat
 shorts_candidate: true
 answer_file: riset/Q08-perang-bubat-dan-sumbernya.answer.md

@@ -1,7 +1,7 @@
 ---
 id: Q03
 title: Sumber dan Isi Sumpah Palapa
-status: pending
+status: verified
 target_section: sumpah-palapa
 shorts_candidate: true
 answer_file: riset/Q03-sumber-dan-isi-sumpah-palapa.answer.md

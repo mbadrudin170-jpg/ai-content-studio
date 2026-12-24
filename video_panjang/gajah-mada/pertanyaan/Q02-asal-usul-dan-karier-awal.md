@@ -1,7 +1,7 @@
 ---
 id: Q02
 title: Asal-usul dan Karier Awal
-status: pending
+status: verified
 target_section: karier-awal
 shorts_candidate: false
 answer_file: riset/Q02-asal-usul-dan-karier-awal.answer.md

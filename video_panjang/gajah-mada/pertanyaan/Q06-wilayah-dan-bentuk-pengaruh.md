@@ -1,7 +1,7 @@
 ---
 id: Q06
 title: Wilayah dan Bentuk Pengaruh Majapahit
-status: pending
+status: verified
 target_section: ekspansi
 shorts_candidate: true
 answer_file: riset/Q06-wilayah-dan-bentuk-pengaruh.answer.md

@@ -1,7 +1,7 @@
 ---
 id: Q11
 title: Keluarga dan Silsilah Gajah Mada
-status: pending
+status: verified
 target_section: eksplorasi
 shorts_candidate: false
 answer_file: riset/Q11-keluarga-dan-silsilah.answer.md
