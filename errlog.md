@@ -1,1 +1,3 @@
-error
+- 2026-12-24
+- Salahnya: menghapus semua file .bashalaises di folder docs
+- Harusnya: jangan peernah hapus semua

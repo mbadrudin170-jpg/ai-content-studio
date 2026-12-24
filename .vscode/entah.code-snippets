@@ -1,14 +1,11 @@
 {
-  "AI Error Log Template": {
+  "AI Error Log": {
     "prefix": "errlog",
-    "description": "Template catatan kesalahan AI untuk pembaruan SKILL.md",
+    "description": "Catatan error singkat dengan tanggal otomatis",
     "body": [
-      "- Tanggal: ${CURRENT_YEAR}-${CURRENT_MONTH}-${CURRENT_DATE} | Skill: ${1:nama-skill}",
-      "  - Salahnya: ${2:apa yang dilakukan AI}",
-      "  - Harusnya: ${3:perilaku yang benar}",
-      "  - Akar: ${4|trigger-salah,konflik-skill,kurang-larangan,konteks-kurang|}",
-      "  - Draft aturan: ${5:1 kalimat larangan/syarat untuk masuk SKILL.md}",
-      "$0",
-    ],
-  },
+      "- ${CURRENT_YEAR}-${CURRENT_MONTH}-${CURRENT_DATE}",
+      "  - Salahnya: ${1:apa yang dilakukan AI}",
+      "  - Harusnya: ${2:perilaku yang benar}$0"
+    ]
+  }
 }
