@@ -1,0 +1,1 @@
+disini saya memposisikan menjadi audiens dan tugas AI adalah mencari jawaban nya di web riset lalu cari apakah ada jawaban nya dan fakta, jika iya tambahkan ke naskah dan riset, tapi untuk naskah susun dulu sesuai skill yang ada.

@@ -10,82 +10,72 @@ metadata:
 
 ## Tujuan
 
-Menjaga karakter, objek, latar, dan gaya animasi tetap sesuai rancangan melalui dokumen Markdown yang berisi instruksi visual serta skrip Python Cairo yang dapat dijalankan untuk menghasilkan visual.
+Menjaga karakter, objek, latar, dan gaya animasi tetap sesuai rancangan melalui dokumen Markdown berisi instruksi visual serta skrip Python Cairo yang dapat dijalankan untuk menghasilkan visual.
 
-**Alur default untuk video animasi procedural:** buat dokumen referensi Markdown dan skrip Python lengkap sebagai output. Dokumen Markdown menjelaskan prompt dan desain visual; skrip Python lengkap dibuat agar visual/animasi dapat dirender ulang. Skrip Python tidak dibuat bila pengguna menolak kode atau memakai jalur generate non-Python (mis. generator video AI); untuk referensi visual tanpa rendering cukup dokumen Markdown.
-
-Skill ini berlaku untuk seluruh topik video di repository.
+**Alur default untuk video animasi procedural:** buat dokumen referensi Markdown dan skrip Python lengkap sebagai output. Dokumen Markdown menjelaskan prompt dan desain visual; skrip Python lengkap dibuat agar visual/animasi dapat dirender ulang. Skrip Python tidak dibuat bila pengguna menolak kode atau memakai jalur generate non-Python (mis. generator video AI); untuk referensi visual tanpa rendering cukup dokumen Markdown. Berlaku untuk seluruh topik video di repository.
 
 ## Prinsip utama
 
-1. Prioritaskan visual 3D/depth sebisa mungkin; jika renderer hanya 2D, simulasikan kedalaman dengan shading, perspektif, dan parallax tanpa mengubah ciri visual.
+1. Prioritaskan visual 3D/depth sebisa mungkin; jika renderer hanya 2D, simulasikan kedalaman dengan shading, perspektif, parallax tanpa mengubah ciri visual.
 2. Prompt menjelaskan hasil visual yang harus dibuat; potongan kode menunjukkan pola teknis yang diharapkan.
-2. Jangan hanya mengandalkan deskripsi teks untuk karakter atau objek yang bentuknya harus konsisten. Sertakan potongan kode yang memperjelas bentuk, proporsi, detail, atau cara menggambarnya.
-3. Gunakan pola fungsi dan helper yang kompatibel dengan renderer PyCairo proyek.
-4. Pisahkan referensi yang dapat digunakan ulang dari arahan yang khusus untuk satu topik.
-5. Jangan membuat file media sebagai keluaran default; skrip Python lengkap boleh menjadi output standar untuk video animasi procedural.
-6. Jangan mengubah naskah voice melalui dokumen atau kode visual. `naskah-voice.md` tetap menjadi sumber kebenaran ucapan.
-7. Semua hasil render dan media disimpan lokal di luar repository.
+3. Jangan hanya mengandalkan deskripsi teks untuk karakter/objek yang bentuknya harus konsisten. Sertakan potongan kode yang memperjelas bentuk, proporsi, detail, atau cara menggambarnya.
+4. Gunakan pola fungsi dan helper yang kompatibel dengan renderer PyCairo proyek.
+5. Pisahkan referensi yang dapat digunakan ulang dari arahan yang khusus untuk satu topik.
+6. Jangan membuat file media sebagai keluaran default; skrip Python lengkap boleh menjadi output standar untuk video animasi procedural.
+7. Jangan mengubah naskah voice melalui dokumen atau kode visual. `naskah-voice.md` tetap sumber kebenaran ucapan.
+8. Semua hasil render dan media disimpan lokal di luar repository.
 
 ## Kapan wajib digunakan
 
-Gunakan skill ini ketika:
-
 - Merancang karakter, objek, properti, latar, atau gaya visual dengan Python Cairo.
 - Membuat dokumen prompt animasi yang akan diberikan kepada Claude Code.
-- Menulis atau memperbarui potongan kode referensi untuk menggambar karakter dan objek.
+- Menulis/memperbarui potongan kode referensi untuk menggambar karakter dan objek.
 - Mengubah referensi visual menjadi skrip Python lengkap atas permintaan pengguna.
 - Memeriksa kompatibilitas kode animasi dengan pola renderer proyek.
 
 ## Pilihan keluaran
 
-Tentukan keluaran berdasarkan jenis video dan permintaan pengguna:
-
 ### 1. Video animasi procedural (default untuk generate video)
 
 Bila video dihasilkan dengan renderer Python (mis. PyCairo/FFmpeg), hasilkan keduanya:
-
-1. **Dokumen referensi Markdown** di `visual/` pada folder topik, berisi desain, aturan konsistensi, potongan kode, dan prompt Claude Code. Gunakan nama yang menjelaskan isi, misalnya `visual/karakter.md`, `visual/objek.md`, `visual/latar.md`, atau `visual/prompt-animasi.md`. Buat hanya dokumen yang dibutuhkan.
-2. **Skrip Python lengkap** yang merender/menghasilkan video, disimpan sebagai teks di repository, mis. `visual/<slug>_render.py`. Skrip ini harus dapat dijalankan ulang dan memakai helper/renderer yang benar-benar tersedia. Jangan menduplikasi helper atau membuat sistem gambar baru bila renderer sudah menyediakan fungsi yang sesuai.
+1. **Dokumen referensi Markdown** di `visual/` pada folder topik, berisi desain, aturan konsistensi, potongan kode, prompt Claude Code. Nama menjelaskan isi, mis. `visual/karakter.md`, `visual/objek.md`, `visual/latar.md`, atau `visual/prompt-animasi.md`. Buat hanya dokumen yang dibutuhkan.
+2. **Skrip Python lengkap** yang merender/menghasilkan video, disimpan sebagai teks di repository, mis. `visual/<slug>_render.py`. Skrip harus dapat dijalankan ulang dan memakai helper/renderer yang benar-benar tersedia. Jangan menduplikasi helper atau membuat sistem gambar baru bila renderer sudah menyediakan fungsi yang sesuai.
 
 ### 2. Referensi visual tanpa rendering
 
-Jika pengguna hanya meminta rancangan karakter, objek, visual, atau prompt untuk Claude Code, atau memakai jalur generate non-Python (mis. generator video AI), buat atau perbarui dokumen Markdown saja. Jangan membuat skrip Python lengkap.
+Jika pengguna hanya meminta rancangan karakter/objek/visual/prompt untuk Claude Code, atau memakai jalur generate non-Python (mis. generator video AI), buat/perbarui dokumen Markdown saja. Jangan buat skrip Python lengkap.
 
 ### 3. Saat membuat skrip atau merender
 
-Jika pengguna meminta skrip atau rendering:
-
 1. Baca seluruh dokumen referensi visual dan arahan video yang relevan.
-2. Periksa helper, konstanta, struktur, serta kontrak renderer yang sudah tersedia.
+2. Periksa helper, konstanta, struktur, kontrak renderer yang sudah tersedia.
 3. Susun kode lengkap dengan mengikuti pola proyek.
 4. Jangan menduplikasi helper atau membuat sistem gambar baru jika renderer sudah menyediakan fungsi yang sesuai.
-5. Lakukan pemeriksaan atau rendering hanya jika environment dan dependensi tersedia serta pengguna meminta tahap tersebut.
+5. Lakukan pemeriksaan/rendering hanya jika environment dan dependensi tersedia serta pengguna meminta tahap tersebut.
 6. Simpan skrip sebagai teks di repository; simpan hasil render/media hanya di luar repository.
 
 ## Skill referensi per video
 
-Setiap video yang dihasilkan menghasilkan satu skill referensi dengan pola `video-<slug>` di `.agents/skills/khusus-repo/` dan entri di `.agents/rules/skill_index/khusus-repo.md`. Skill ini adalah referensi visual untuk konten mendatang, bukan untuk meregenerate video yang sama. Bersama dokumen referensi Markdown dan skrip Python, ini menyelesaikan tiga keluaran generate video: video di luar repository, skrip Python di repository sebagai teks, dan skill referensi per video.
+Setiap video yang dihasilkan menghasilkan satu skill referensi dengan pola `video-<slug>` di `.agents/skills/khusus-repo/` dan entri di `.agents/rules/skill_index/khusus-repo.md`. Skill ini referensi visual untuk konten mendatang, bukan untuk meregenerate video yang sama. Bersama dokumen referensi Markdown dan skrip Python, ini menyelesaikan tiga keluaran generate video: video di luar repository, skrip Python di repository sebagai teks, dan skill referensi per video.
 
 Isi skill tersebut memuat:
-- Konsep visual satu baris, gaya, palet, dan rasio.
+- Konsep visual satu baris, gaya, palet, rasio.
 - Desain karakter/objek/latar dan aturan konsistensi.
 - Daftar adegan/shot beserta prompt dan timing.
 - Jalur skrip Python (`visual/<slug>_render.py`) dan keterangan dependensi.
 - Path video hasil render di luar repository (hanya dilaporkan, tidak disimpan di repo).
 - Batasan dan hal yang tidak boleh diulang tanpa verifikasi.
 
-Nama skill hanya huruf kecil, angka, dan tanda hubung. Daftarkan skill baru di indeks sesuai folder dan salin deskripsi frontmatter utuh. Jangan membuat skill per video bila video tidak dihasilkan atau tidak ada konten visual yang direuse.
+Nama skill hanya huruf kecil, angka, tanda hubung. Daftarkan skill baru di indeks sesuai folder dan salin deskripsi frontmatter utuh. Jangan buat skill per video bila video tidak dihasilkan atau tidak ada konten visual yang direuse.
 
 ## Struktur isi dokumen referensi
 
-Pilih bagian yang relevan. Dokumen referensi karakter, misalnya, dapat memuat:
-
+Pilih bagian relevan. Dokumen referensi karakter, misalnya, dapat memuat:
 1. **Tujuan dan penggunaan** — fungsi karakter serta adegan/topik tempat karakter digunakan.
-2. **Deskripsi visual** — bentuk kepala, wajah, rambut, tubuh, pakaian, warna, proporsi, dan ciri pembeda.
+2. **Deskripsi visual** — bentuk kepala, wajah, rambut, tubuh, pakaian, warna, proporsi, ciri pembeda.
 3. **Aturan konsistensi** — detail yang tidak boleh berubah antaradegan dan variasi yang diperbolehkan.
 4. **Potongan kode Python** — fungsi gambar karakter dan helper khusus yang diperlukan.
-5. **Ekspresi dan pose** — contoh kode atau parameter untuk ekspresi, arah pandang, dan pose.
+5. **Ekspresi dan pose** — contoh kode atau parameter untuk ekspresi, arah pandang, pose.
 6. **Gerakan dasar** — pola fungsi atau parameter animasi yang dapat dipakai ulang.
 7. **Contoh pemakaian** — contoh pemanggilan fungsi di dalam fungsi adegan.
 8. **Prompt untuk Claude Code** — instruksi konkret tentang cara menggunakan referensi dan apa yang harus dihasilkan.
@@ -95,12 +85,11 @@ Jangan menambahkan bagian yang tidak relevan hanya untuk memenuhi daftar.
 ## Standar potongan kode referensi
 
 Potongan kode harus cukup konkret untuk mengurangi penafsiran bebas oleh Claude Code.
-
 - Tampilkan fungsi utuh untuk satu bagian visual yang sedang dijelaskan, bukan pseudocode.
-- Gunakan nama fungsi, parameter, dan pola pemanggilan yang konsisten dengan renderer proyek.
+- Gunakan nama fungsi, parameter, pola pemanggilan konsisten dengan renderer proyek.
 - Jelaskan dependensi yang diperlukan, seperti helper gambar, konstanta warna, ukuran, atau koordinat.
-- Nyatakan sistem koordinat, titik acuan, skala, dan proporsi jika memengaruhi hasil.
-- Jika fungsi membutuhkan helper yang sudah ada, sebutkan nama dan kontrak helper tersebut; jangan menyalin implementasinya tanpa kebutuhan.
+- Nyatakan sistem koordinat, titik acuan, skala, proporsi jika memengaruhi hasil.
+- Jika fungsi membutuhkan helper yang sudah ada, sebutkan nama dan kontrak helper tersebut; jangan salin implementasinya tanpa kebutuhan.
 - Jika contoh hanya ilustrasi dan belum diuji, nyatakan sebagai contoh referensi yang perlu disesuaikan, bukan kode terverifikasi.
 - Hindari placeholder seperti `...` pada potongan kode yang dimaksudkan sebagai implementasi acuan.
 - Jangan membuat fungsi yang saling bertentangan atau memiliki parameter berbeda untuk menggambar subjek yang sama.
@@ -127,12 +116,11 @@ def gambar_orang_botak(c, x, y, skala, warna_kulit, warna_baju):
     circ(c, x + 10 * skala, y - 5 * skala, 3 * skala, HITAM)
 ```
 
-Contoh tersebut hanya menunjukkan tingkat kekonkretan yang diharapkan. Sebelum digunakan, pastikan helper `circ`, `rect`, dan konstanta warna sesuai dengan implementasi renderer yang sebenarnya. Lengkapi detail visual berdasarkan rancangan karakter; jangan menganggap contoh sederhana tersebut sebagai karakter final.
+Contoh tersebut hanya menunjukkan tingkat kekonkretan yang diharapkan. Sebelum digunakan, pastikan helper `circ`, `rect`, dan konstanta warna sesuai dengan implementasi renderer yang sebenarnya. Lengkapi detail visual berdasarkan rancangan karakter; jangan anggap contoh sederhana tersebut sebagai karakter final.
 
 ## Standar prompt untuk Claude Code
 
 Prompt di dokumen Markdown harus mengarahkan Claude Code untuk:
-
 1. Membaca dokumen referensi visual, `arahan-video.md`, dan naskah final yang relevan sebelum menulis kode.
 2. Menggunakan potongan kode sebagai acuan implementasi, bukan sekadar inspirasi yang boleh diabaikan.
 3. Mempertahankan ciri karakter, proporsi, warna, pakaian, dan detail pembeda pada seluruh adegan.
@@ -146,10 +134,9 @@ Jika potongan kode tidak kompatibel dengan renderer aktual, Claude Code harus me
 
 ## Referensi teknis renderer
 
-Renderer menggunakan Python 3, PyCairo (`cairo`), NumPy, dan FFmpeg untuk enkode MP4. Pastikan struktur aktual proyek diperiksa sebelum menggunakan atau menambahkan helper.
+Renderer menggunakan Python 3, PyCairo (`cairo`), NumPy, dan FFmpeg untuk enkode MP4. Pastikan struktur aktual proyek diperiksa sebelum menggunakan/menambah helper.
 
 Pola umum yang dapat dijadikan acuan:
-
 - Ukuran kanvas dan FPS ditentukan oleh kebutuhan produksi.
 - Fungsi gambar dasar seperti `rect`, `circ`, `line`, dan `text` digunakan ulang jika tersedia.
 - Fungsi adegan menerima Cairo context, waktu lokal adegan, dan durasi.
@@ -172,11 +159,11 @@ Jangan menganggap nama, parameter, atau implementasi helper di atas pasti tersed
 
 - Repository hanya menyimpan dokumen teks, prompt, skrip Python, dan skill referensi per video.
 - Skrip Python hasil produksi boleh disimpan di repository sebagai teks (mis. `visual/<slug>_render.py`) agar dapat dirender ulang.
-- Jangan menyimpan atau merender video, animasi, gambar hasil produksi, audio, atau media biner di repository.
+- Jangan menyimpan/merender video, animasi, gambar hasil produksi, audio, atau media biner di repository.
 - Simpan semua hasil generate dan editing secara lokal di luar repository; path video dilaporkan, tidak disimpan di repo.
 - Jangan membuat folder `shorts/` di repository.
-- Jangan mengubah `.kilo2/kilo2.json` tanpa instruksi eksplisit.
-- Jangan melakukan commit tanpa persetujuan eksplisit pengguna.
+- Jangan ubah `.kilo2/kilo2.json` tanpa instruksi eksplisit.
+- Jangan commit tanpa persetujuan eksplisit pengguna.
 
 ## Alur kerja
 
@@ -186,7 +173,7 @@ Jangan menganggap nama, parameter, atau implementasi helper di atas pasti tersed
 2. Baca `arahan-video.md` dan dokumen visual yang sudah ada agar tidak membuat desain yang bertentangan.
 3. Tentukan subjek dan detail visual yang harus konsisten.
 4. Periksa helper renderer yang benar-benar tersedia sebelum menulis potongan kode.
-5. Buat atau perbarui dokumen Markdown yang berisi deskripsi, aturan konsistensi, potongan kode konkret, dan prompt Claude Code; bila video dihasilkan, buat juga skrip Python lengkap dan skill referensi per video.
+5. Buat/perbarui dokumen Markdown yang berisi deskripsi, aturan konsistensi, potongan kode konkret, dan prompt Claude Code; bila video dihasilkan, buat juga skrip Python lengkap dan skill referensi per video.
 6. Periksa keterkaitan nama fungsi, parameter, konstanta, helper, dan contoh pemakaian.
 7. Pastikan dokumen tidak memuat klaim bahwa kode sudah diuji jika belum dijalankan.
 

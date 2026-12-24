@@ -2,7 +2,7 @@ Tanpa api, kompor ini bisa membuat panci panas. Jadi, kompornya nyala… tapi ti
 
 Bagaimana caranya?
 
-Di bawah kaca kompor induksi ada kumparan kawat. Listrik rumah diubah menjadi arus berputar sangat cepat, sekitar dua puluh ribu sampai seratus ribu kali per detik. Arus itu menghasilkan medan magnet yang berubah-ubah.
+Di bawah kaca kompor induksi ada kumparan kawat. Di Indonesia, listrik yang masuk dari rumah biasanya 220 volt, 50 hertz. Di dalam kompor, listrik itu diubah menjadi arus berputar sangat cepat, sekitar dua puluh ribu sampai seratus ribu kali per detik. Arus itu menghasilkan medan magnet yang berubah-ubah.
 
 Medan magnet lolos lewat kaca dan masuk ke dasar panci. Ketika Anda menempatkan panci logam yang magnetik di atasnya, medan magnet memicu arus listrik yang berputar di dalam logam panci. Arus ini terpusat di lapisan luar dasar panci. Karena logam punya hambatan, arus berputar itu berubah menjadi panas. Pemagnetan yang berulang juga ikut menghasilkan panas.
 

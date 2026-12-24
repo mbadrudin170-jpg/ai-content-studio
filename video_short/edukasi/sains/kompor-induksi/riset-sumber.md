@@ -201,5 +201,5 @@ Format target: video pendek/edukasi; durasi belum ditentukan
 ## Berkas Terkait
 
 - `video_short/edukasi/sains/kompor-induksi/riset-sumber.md` — file ini  
-- `video_short/edukasi/sains/kompor-induksi/naskah-voice.md` — sudah dibuat (belum mencakup tegangan listrik)  
+- `video_short/edukasi/sains/kompor-induksi/naskah-voice.md` — sudah dibuat (mencakup tegangan listrik)  
 - `video_short/edukasi/sains/kompor-induksi/arahan-video.md` — belum dibuat
