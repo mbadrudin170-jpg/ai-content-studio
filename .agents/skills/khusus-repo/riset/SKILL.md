@@ -56,6 +56,25 @@ Mengatur pembuatan, pemeriksaan, dan pemeliharaan berkas jawaban riset di folder
 - Setiap `Qxx` di `riset/` harus memiliki pasangan `Qxx` di `pertanyaan/` dengan nama slug yang sama.
 - Penomoran Q01–Q15 mengikuti urutan riset; boleh lebih dari 15 jika topik memerlukan.
 
+## Prinsip membaca sumber dan menemukan materi tambahan
+
+Pertanyaan riset adalah titik masuk pencarian, bukan batas informasi yang boleh ditemukan. Saat membuka artikel, buku, jurnal, arsip, atau sumber lain untuk menjawab pertanyaan, baca dan pahami keseluruhan sumber yang relevan. Jangan hanya mengambil paragraf yang langsung menjawab pertanyaan.
+
+Selama membaca, secara aktif identifikasi informasi lain yang berpotensi menjadi materi konten, misalnya peristiwa tidak biasa, konflik, bahaya, tokoh terkait, kebiasaan masyarakat, kondisi kehidupan, fakta unik, perubahan tak terduga, atau konteks yang membuat cerita lebih mudah dipahami dan menarik bagi audiens.
+
+Simpan temuan tersebut di **file jawaban riset yang sama** dengan pertanyaan yang sedang dikerjakan, bukan di file atau folder terpisah. Letakkan pada bagian tersendiri bernama `## Temuan Potensial Konten`, terpisah dari jawaban langsung. Satu file riset dengan demikian memuat jawaban pertanyaan dan temuan tambahan dari sumber yang dibaca.
+
+Untuk setiap temuan, catat:
+- Judul atau inti temuan.
+- Ringkasan informasi sesuai isi sumber, tanpa menambahkan detail yang tidak disebutkan.
+- Alasan temuan berpotensi menarik atau berguna bagi cerita.
+- Sumber spesifik yang memuat temuan (judul, penerbit/penulis, tanggal bila tersedia, URL, dan bagian/halaman bila tersedia).
+- Status pemeriksaan: terverifikasi, perlu verifikasi silang, belum terkonfirmasi, atau bertentangan.
+
+Temuan potensial bukan otomatis fakta terverifikasi dan bukan otomatis materi video. Verifikasi setiap klaim sebelum menyajikannya sebagai fakta. Jika bukti belum cukup, tandai `[BELUM TERKONFIRMASI]`; jika sumber hanya mendukung dengan batasan, gunakan `[KLAIM CATATAN]`. Jangan memasukkan temuan yang belum diperiksa ke daftar klaim terverifikasi dalam `riset-sumber.md`. Setelah diverifikasi, sinkronkan klaim yang layak ke `riset-sumber.md` sesuai aturan sinkronisasi.
+
+Jangan memaksakan semua temuan ke `kerangka.md` atau `naskah.md`. Temuan hanya menjadi calon materi. Evaluasi relevansi, kekuatan bukti, nilai cerita, dan kesesuaiannya dengan tujuan video sebelum mengusulkan pemakaian. Perubahan pada `naskah.md` tetap memerlukan persetujuan pengguna.
+
 ## Format berkas jawaban (`riset/Qxx-<slug>.answer.md`)
 
 1. `# Jawaban Riset — Qxx <Judul>` — judul utama.
@@ -134,5 +153,5 @@ Setiap klaim dalam jawaban harus ditandai dengan salah satu tag berikut:
 - Mencampur pertanyaan dan jawaban dalam satu berkas.
 - Tidak menandai visual/animasi sebagai `[ILUSTRASI AI]`.
 - Tidak membaca `brief.md`, `daftar-situs-terpercaya.md`, dan `sortir-kata/` sebelum menulis jawaban.
-- Menganggap klaim terverifikasi hanya karena terdengar masuk akal.
+- Menganggap klaim terverifikasi hanya karena terdengar masuk akal.\n- Hanya membaca cuplikan yang menjawab pertanyaan dan melewatkan informasi penting lain dalam sumber.\n- Tidak mencatat temuan potensial konten di file riset yang sedang dikerjakan.\n- Mencampur temuan potensial dengan jawaban langsung sehingga asal dan fungsinya tidak jelas.\n- Memperlakukan semua temuan potensial sebagai fakta terverifikasi atau otomatis memasukkannya ke naskah.
 - Tidak menjelaskan konflik sumber jika ada.
