@@ -1,7 +1,7 @@
 ---
 id: Q07
 title: Apakah Prasasti Pucangan akan dipulangkan ke Indonesia?
-status: pending
+status: verified
 target_section: Bagian upaya repatriasi dan keadaan terbaru
 shorts_candidate: false
 answer_file: riset/Q07-status-repatriasi-prasasti-pucangan.answer.md

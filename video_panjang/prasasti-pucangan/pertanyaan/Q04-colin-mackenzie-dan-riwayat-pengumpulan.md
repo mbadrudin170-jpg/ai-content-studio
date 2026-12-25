@@ -1,7 +1,7 @@
 ---
 id: Q04
 title: Siapa yang membawa Prasasti Pucangan keluar dari Jawa?
-status: pending
+status: verified
 target_section: Bagian sejarah kolonial dan pengumpulan prasasti
 shorts_candidate: false
 answer_file: riset/Q04-colin-mackenzie-dan-riwayat-pengumpulan.answer.md

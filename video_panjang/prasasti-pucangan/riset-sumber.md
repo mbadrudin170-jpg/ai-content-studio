@@ -119,11 +119,11 @@ Sumber pemerintah Indonesia pada 12 November 2024 menyebut Prasasti Pucangan ber
 |---|---|---|---|
 | Q01 | Identitas dan bentuk Prasasti Pucangan | `riset/Q01-identitas-prasasti-pucangan.answer.md` | verified |
 | Q02 | Isi prasasti dan kisah Airlangga | `riset/Q02-isi-prasasti-dan-kisah-airlangga.answer.md` | verified |
-| Q03 | Dua bahasa dan penanggalan 959/963 Śaka | `riset/Q03-dua-bahasa-dan-penanggalan.answer.md` | pending |
-| Q04 | Colin Mackenzie dan atribusi pengumpulan | `riset/Q04-colin-mackenzie-dan-riwayat-pengumpulan.answer.md` | pending |
-| Q05 | Rute pengiriman ke Kolkata | `riset/Q05-rute-pengiriman-ke-kolkata.answer.md` | pending |
+| Q03 | Dua bahasa dan penanggalan 959/963 Śaka | `riset/Q03-dua-bahasa-dan-penanggalan.answer.md` | verified |
+| Q04 | Colin Mackenzie dan atribusi pengumpulan | `riset/Q04-colin-mackenzie-dan-riwayat-pengumpulan.answer.md` | verified |
+| Q05 | Rute pengiriman ke Kolkata | `riset/Q05-rute-pengiriman-ke-kolkata.answer.md` | verified |
 | Q06 | Perbedaan Pucangan dan Sangguran | `riset/Q06-perbedaan-pucangan-dan-sangguran.answer.md` | verified |
-| Q07 | Status repatriasi | `riset/Q07-status-repatriasi-prasasti-pucangan.answer.md` | pending |
+| Q07 | Status repatriasi | `riset/Q07-status-repatriasi-prasasti-pucangan.answer.md` | verified |
 
 ### Sumber akademik tambahan yang dibuka
 

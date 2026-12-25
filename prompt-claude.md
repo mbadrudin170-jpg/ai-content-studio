@@ -1,3 +1,7 @@
+# Instruksi untuk claude
+
+
+
 Buat video animasi 3D untuk TikTok yang cantik dan menarik bagi audiens.
 
 - Durasi harus sesuai audio yang saya berikan dan tidak dipotong.

@@ -1,7 +1,7 @@
 ---
 id: Q05
 title: Bagaimana Prasasti Pucangan sampai ke Kolkata?
-status: pending
+status: verified
 target_section: Bagian perjalanan prasasti dari Jawa ke India
 shorts_candidate: false
 answer_file: riset/Q05-rute-pengiriman-ke-kolkata.answer.md

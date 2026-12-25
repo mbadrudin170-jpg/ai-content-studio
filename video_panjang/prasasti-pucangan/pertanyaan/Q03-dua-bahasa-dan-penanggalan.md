@@ -1,7 +1,7 @@
 ---
 id: Q03
 title: Mengapa ada dua bahasa dan dua angka tahun?
-status: pending
+status: verified
 target_section: Bagian struktur prasasti, bahasa, dan penanggalan
 shorts_candidate: false
 answer_file: riset/Q03-dua-bahasa-dan-penanggalan.answer.md
