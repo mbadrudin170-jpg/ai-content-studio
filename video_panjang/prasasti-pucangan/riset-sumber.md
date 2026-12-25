@@ -124,6 +124,7 @@ Sumber pemerintah Indonesia pada 12 November 2024 menyebut Prasasti Pucangan ber
 | Q05 | Rute pengiriman ke Kolkata | `riset/Q05-rute-pengiriman-ke-kolkata.answer.md` | verified |
 | Q06 | Perbedaan Pucangan dan Sangguran | `riset/Q06-perbedaan-pucangan-dan-sangguran.answer.md` | verified |
 | Q07 | Status repatriasi | `riset/Q07-status-repatriasi-prasasti-pucangan.answer.md` | verified |
+| Q08 | Fungsi sejarah dan legitimasi politik dalam isi prasasti | `riset/Q08-prasasti-sebagai-catatan-sejarah-dan-legitimasi.answer.md` | verified |
 
 ### Sumber akademik tambahan yang dibuka
 
@@ -151,4 +152,17 @@ Sumber pemerintah Indonesia pada 12 November 2024 menyebut Prasasti Pucangan ber
 - Folder model `pola standar/` dan `brief.md` untuk topik ini tidak ditemukan pada branch yang diperiksa. Struktur pertanyaan dan jawaban mengikuti skill khusus repository yang tersedia.
 - Skill domain umum `produksi-konten-video` pada indeks bersama tidak berhasil dibaca karena path yang tercantum mengembalikan 404. Skill khusus repository `pertanyaan`, `riset`, `verifikasi-fakta-dan-sumber`, `produksi-video-konsisten`, dan `video-panjang-produksi` digunakan sebagai acuan yang berhasil dibaca.
 - Edisi alih aksara/terjemahan Kern yang tercantum pada catatan riset sebelumnya belum berhasil dibuka langsung melalui tautan UI. Karena itu, penanggalan dan interpretasi lengkap prasasti masih memerlukan pemeriksaan edisi epigrafis primer.
+
+
+
+## 6. Fungsi politik dan pembacaan kritis isi prasasti
+
+Kajian Tres Sekar Prinanjani, *Prasasti Wukiran* (skripsi, Fakultas Ilmu Pengetahuan Budaya, Universitas Indonesia, 2009), menjelaskan bahwa bagian Sanskerta Prasasti Pucangan berbentuk seloka, memuat silsilah Airlangga dari Pu Sindok, dan berisi pujian yang menyamakan Airlangga dengan para dewa. Kajian tersebut menyebut bagian Jawa Kuno sebagai inti peristiwa yang melatarbelakangi pembuatan prasasti. Dengan demikian, isi prasasti perlu dibaca sebagai sumber sejarah sekaligus dokumen kerajaan yang dapat memuat pengagungan dan legitimasi penguasa.
+
+**Batas interpretasi:** Unsur pujian dan legitimasi tidak otomatis membuktikan bahwa seluruh peristiwa yang dicatat merupakan rekaan. Prasasti tetap menjadi sumber dokumenter penting untuk kronologi dan silsilah Airlangga menurut Bullough dan Carey (IIAS, 2016). Namun, klaim peristiwa, silsilah, pujian, dan simbol politik harus dibedakan dan diuji sesuai jenis buktinya. Riset ini belum membandingkan setiap bait dengan seluruh sumber sezaman yang independen.
+
+**Sumber yang dibuka:**
+- Tres Sekar Prinanjani, *Prasasti Wukiran* (skripsi), Fakultas Ilmu Pengetahuan Budaya, Universitas Indonesia, 2009, bagian pendahuluan. https://lib.ui.ac.id/file?file=digital%2Fold16%2F127257-RB03T365pw-Prasasti+wukiran-Pendahuluan.pdf
+- Nigel Bullough dan Peter Carey, “The Kolkata (Calcutta) Stone and the bicentennial of the British Interregnum in Java, 1811–1816”, IIAS, *The Newsletter* 74, Summer 2016. https://www.iias.asia/the-newsletter/article/kolkata-calcutta-stone-bicentennial-british-interregnum-java-1811-1816
+- Galang Adhi Pradipta, “Alegori Politik ‘Kakawin Arjunawiwāha’: Penokohan Arjuna sebagai Representasi Raja Airlangga”, *Purbawidya*, Vol. 15 No. 1, Juni 2026, hlm. 170–193. https://doi.org/10.55981/purbawidya.2026.15201
 
