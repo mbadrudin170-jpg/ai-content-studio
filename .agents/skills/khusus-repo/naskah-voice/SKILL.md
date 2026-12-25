@@ -13,6 +13,7 @@ metadata:
 Folder `video_panjang/ibnbattuta/` adalah model rujukan wajib untuk naskah voice video panjang. Pola file yang harus diikuti:
 
 - `brief.md` — frontmatter (`topic`, `format`, `stance`, `output_pair`), Standar Istilah & Batas Format, Aturan Wajib untuk Kilo Code;
+- `metadata.md` — metadata publikasi (judul, deskripsi, tag, kategori, playlist, subtitle);
 - `naskah-voice.md` — sumber kebenaran semua ucapan, teks murni tanpa judul/heading/metadata/timestamp/label pembicara/arahan emosi/visual/kamera/musik/efek suara/prompt/catatan produksi/tag audio;
 - `kerangka.md` — Brief (asumsi) dan Struktur bagian dengan tujuan, durasi perkiraan, dan sumber klaim;
 - `riset-sumber.md` — klaim terverifikasi dengan status, bukti, batasan, dan sumber yang dibuka langsung.

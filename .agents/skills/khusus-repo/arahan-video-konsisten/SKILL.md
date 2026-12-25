@@ -16,6 +16,7 @@ Folder `video_panjang/ibnbattuta/` adalah model rujukan wajib untuk konsistensi 
 - `naskah-voice.md` — sumber kebenaran semua ucapan, teks murni tanpa judul/heading/metadata/timestamp/label pembicara/arahan emosi/visual/kamera/musik/efek suara/prompt/catatan produksi/tag audio;
 - `kerangka.md` — Brief (asumsi) dan Struktur bagian dengan tujuan, durasi perkiraan, dan sumber klaim;
 - `riset-sumber.md` — klaim terverifikasi dengan status, bukti, batasan, dan sumber yang dibuka langsung;
+- `metadata.md` — metadata publikasi (judul, deskripsi, tag, kategori, playlist, subtitle);
 - `generate-video/arahan-video.md` — panduan kontinuitas (karakter pada tiga usia, pakaian, lokasi, palet warna, bahasa kamera, visual abstrak, musik, ambience), struktur per adegan (kutipan voice persis, subjek dan aksi, ekspresi/bahasa tubuh, latar dan suasana, pencahayaan/warna, kamera/komposisi, gerakan animasi, transisi, prompt gambar/keyframe, prompt video, batasan), dan pemeriksaan sinkronisasi dengan status `LULUS`/`GAGAL`;
 - `generate-video/arahan-animasi.md` — pelengkap gerak objek, musik latar, ambience, SFX umum, realisasi teknis SFX, sinkronisasi, mixing.
 

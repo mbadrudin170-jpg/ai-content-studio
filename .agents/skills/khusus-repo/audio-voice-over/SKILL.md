@@ -12,6 +12,7 @@ metadata:
 
 Folder `video_panjang/ibnbattuta/` adalah model rujukan wajib untuk struktur file audio video panjang. Pola file yang harus diikuti:
 
+- `metadata.md` — metadata publikasi (judul, deskripsi, tag, kategori, playlist, subtitle);
 - `naskah-voice.md` — sumber narasi, hanya kata-kata yang diucapkan;
 - `naskah-generate-audio/generate-aistudio.md` dan `generate-elevenlabs.md` — file siap-generate TTS per provider, narasi final identik dengan naskah ditambah tag resmi inline bila perlu;
 - `generate-video/arahan-animasi.md` — arahan musik, ambience, SFX umum, realisasi teknis SFX terikat narasi, sinkronisasi, mixing, dan perilaku gerak;

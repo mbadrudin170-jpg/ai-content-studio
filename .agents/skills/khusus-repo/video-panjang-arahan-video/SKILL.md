@@ -16,6 +16,7 @@ Folder `video_panjang/ibnbattuta/generate-video/arahan-video.md` adalah model ru
 - `naskah-voice.md` — sumber kebenaran semua ucapan, gaya percakapan Bahasa Indonesia;
 - `kerangka.md` — pembagian bagian dengan tujuan, durasi perkiraan, dan sumber klaim;
 - `riset-sumber.md` — klaim terverifikasi dengan status, bukti, batasan, dan sumber yang dibuka langsung;
+- `metadata.md` — metadata publikasi (judul, deskripsi, tag, kategori, playlist, subtitle);
 - `generate-video/arahan-video.md` — panduan kontinuitas (karakter pada tiga usia, pakaian, lokasi, palet warna, bahasa kamera, visual abstrak, musik, ambience), struktur per adegan (kutipan voice persis, subjek dan aksi, ekspresi/bahasa tubuh, latar dan suasana, pencahayaan/warna, kamera/komposisi, gerakan animasi, transisi, prompt gambar/keyframe, prompt video, batasan), dan pemeriksaan sinkronisasi dengan status `LULUS`/`GAGAL`;
 - `generate-video/arahan-animasi.md` — pelengkap gerak objek, musik latar, ambience, SFX umum, realisasi teknis SFX, sinkronisasi, mixing.
 

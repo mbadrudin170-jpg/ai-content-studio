@@ -13,6 +13,7 @@ metadata:
 Folder `video_panjang/ibnbattuta/` adalah model rujukan wajib untuk metadata video panjang. File `metadata.md` ada di folder model (kosong, diisi sesuai kebutuhan topik). Pola yang harus diikuti:
 
 - `brief.md` — frontmatter (`topic`, `format`, `stance`, `output_pair`) sebagai dasar judul dan deskripsi;
+- `metadata.md` — metadata publikasi (judul, deskripsi, tag, kategori, playlist, subtitle);
 - `naskah-voice.md` — sumber kebenaran ucapan; judul/deskripsi tidak boleh menambahkan klaim di luar naskah final;
 - `kerangka.md` — struktur bagian sebagai referensi topik dan cakupan metadata;
 - `riset-sumber.md` — klaim terverifikasi sebagai batas klaim yang boleh dimasukkan ke metadata.
@@ -36,3 +37,4 @@ Memastikan setiap konten memiliki file metadata khusus (misal `metadata-publikas
 11. Video panjang: platform publikasi hanya YouTube dan Facebook. Jangan membuat atau menyesuaikan metadata Shorts/TikTok untuk video panjang. Aturan tag TikTok pada nomor 8 berlaku untuk metadata video pendek/Shorts, bukan untuk video panjang.
 12. Facebook: tag dimasukkan langsung ke deskripsi; jangan membuat bagian tag terpisah.
 13. Deskripsi metadata tidak boleh memuat detail produksi (format, bahasa, durasi, dll.); hanya ringkasan isi dan kata kunci.
+14. YouTube: bagian Tag (pemisah koma) diisi sebanyak mungkin namun tetap relevan dengan topik.

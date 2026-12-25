@@ -12,6 +12,7 @@ metadata:
 
 Folder `video_panjang/ibnbattuta/generate-video/arahan-video.md` adalah model rujukan wajib untuk referensi visual video panjang. Pola yang harus diikuti:
 
+- `metadata.md` — metadata publikasi (judul, deskripsi, tag, kategori, playlist, subtitle);
 - Panduan kontinuitas — karakter pada tiga usia, pakaian, lokasi, palet warna, bahasa kamera, visual abstrak, musik, ambience;
 - Struktur per adegan — kutipan voice persis dari naskah, subjek dan aksi, ekspresi/bahasa tubuh, latar dan suasana, pencahayaan/warna, kamera/komposisi, gerakan animasi, transisi, prompt gambar/keyframe, prompt video, batasan;
 - Pemeriksaan sinkronisasi — status `LULUS`/`GAGAL` sebelum generate.

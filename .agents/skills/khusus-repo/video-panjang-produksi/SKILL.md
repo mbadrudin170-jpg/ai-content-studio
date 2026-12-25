@@ -10,12 +10,13 @@ metadata:
 
 ## Model rujukan: video_panjang/ibnbattuta
 
-Folder `video_panjang/ibnbattuta/` adalah model rujukan wajib untuk semua video panjang. Setiap topik video panjang baru harus mengikuti pola dan struktur file yang telah ditetapkan di sana:
+Folder `video_panjang/ibnbattuta/` adalah model rujukan wajib untuk semua video panjang. Setiap topik video panjang (termasuk yang sudah ada, mis. `kertas`, `gajah-mada`) harus mengikuti pola dan struktur file yang telah ditetapkan di sana, agar konsisten dengan `video_panjang/ibnbattuta/`:
 
 - `brief.md` — frontmatter (`topic`, `format`, `stance`, `output_pair`), Standar Istilah & Batas Format, Aturan Wajib untuk Kilo Code (tag klaim `[FAKTA]` / `[KLAIM CATATAN]` / `[BELUM TERKONFIRMASI]`, larangan mengarang detail biografi, penanda `[ILUSTRASI AI]` untuk rekonstruksi);
 - `naskah-voice.md` — sumber kebenaran semua ucapan, teks murni tanpa heading/metadata/timestamp/label pembicara/arahan emosi/visual/kamera/musik/efek suara/tag audio;
 - `kerangka.md` — Brief (asumsi) dengan tujuan/audiens/topik/sudut pembahasan/cakupan/format/asumsi, Struktur bagian (tiap bagian: Tujuan + isi + sumber/klaim), Catatan verifikasi dan batasan, Estimasi durasi parsial;
 - `riset-sumber.md` — Topik dan asumsi, Klaim yang akan digunakan (setiap klaim: status/bukti/batasan/sumber yang dibuka langsung), Klaim yang sengaja TIDAK digunakan, Sumber yang dibuka langsung (tabel), Catatan metode, Status pencarian pertanyaan Q01–Q15;
+- `metadata.md` — metadata publikasi (judul, deskripsi, tag, kategori, playlist, subtitle);
 - `generate-video/arahan-video.md` — Panduan kontinuitas (karakter, pakaian, lokasi, palet warna, bahasa kamera, visual abstrak, musik/ambience), Struktur bagian dan adegan (tiap adegan: kutipan voice persis/subjek dan aksi/ekspresi dan bahasa tubuh/latar dan suasana/pencahayaan dan warna/kamera dan komposisi/gerakan animasi/transisi/prompt gambar/keyframe/prompt video/batasan), Pemeriksaan sinkronisasi dengan status `LULUS`/`GAGAL`;
 - `generate-video/arahan-animasi.md` — pelengkap gerak objek, musik latar, ambience, SFX umum, realisasi teknis SFX, sinkronisasi, mixing;
 - `naskah-generate-audio/generate-aistudio.md` dan `generate-elevenlabs.md` — file siap-generate TTS per provider (kosong di model, diisi sesuai kebutuhan topik);
