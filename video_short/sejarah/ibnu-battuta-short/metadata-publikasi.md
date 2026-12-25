@@ -11,13 +11,18 @@
 
 ### Judul
 
-Ibnu Battuta: 29 Tahun, 44 Negara, Tapi Tidak Bertemu Mansa Musa
+29 Tahun Tidak Pulang Haji: Fakta Perjalanan Ibnu Battuta
 
 ### Deskripsi
 
-Sekitar 700 tahun lalu, seorang pemuda dari keluarga ulama hukum di Tangier berangkat menunaikan ibadah haji. Ia baru kembali sekitar 29 tahun kemudian, setelah menempuh perjalanan yang diperkirakan mencapai 120.000 kilometer dan melintasi wilayah yang kini mencakup sekitar 44 negara. Namun, ia tidak pernah bertemu Mansa Musa. Tokoh yang ditemuinya di Mali adalah Mansa Sulayman, adik Mansa Musa. Cerita ini juga mengajak kita bertanya: seberapa banyak isi catatan _Rihla_ yang benar-benar dialami Ibnu Battuta sendiri?
+Sekitar 700 tahun lalu, seorang pemuda dari keluarga ulama hukum di Tangier berangkat menunaikan ibadah haji. Ia baru kembali sekitar 29 tahun kemudian, setelah menempuh perjalanan yang diperkirakan mencapai 120.000 kilometer dan melintasi wilayah yang kini mencakup sekitar 44 negara. Namun, ia tidak pernah bertemu Mansa Musa—tokoh yang ditemuinya di Mali adalah Mansa Sulayman, adik Mansa Musa. Cerita ini juga mengajak kita bertanya: seberapa banyak isi catatan itu yang benar-benar dialami Ibnu Battuta sendiri?
 
-#IbnuBattuta #Sejarah #Shorts #Perjalanan #Rihla #AbadKe14 #Tangier #Mali #Tiongkok
+#IbnuBattuta #Sejarah #MansaMusa #FaktaSejarah #Shorts
+
+
+### Tag
+
+Ibnu Battuta, Sejarah, Perjalanan, Mansa Musa, Mali, Tangier, Abad Ke-14, Fakta Sejarah, Penjelajah, Shorts
 
 ### Kategori
 
