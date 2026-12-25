@@ -10,7 +10,9 @@ metadata:
 
 ## Model rujukan: video_panjang/ibnbattuta
 
-Folder `video_panjang/ibnbattuta/` adalah model rujukan wajib untuk semua video panjang. Pola file yang harus diikuti:
+Folder `video_panjang/ibnbattuta/` adalah model rujukan WAJIB untuk **semua konten di folder `video_panjang/`** (tidak hanya video panjang, melainkan semua topik di dalamnya, termasuk `kertas`, `gajah-mada`, dan topik yang akan ditambahkan). Setiap file di setiap topik `video_panjang/` harus mengikuti pola, struktur, dan standar file yang ditetapkan di `video_panjang/ibnbattuta/`, agar konsisten sepenuhnya sebagai rujukan tunggal.
+
+Pola file yang harus diikuti di setiap topik `video_panjang/`:
 
 - `brief.md` — frontmatter (`topic`, `format`, `stance`, `output_pair`), Standar Istilah & Batas Format, Aturan Wajib untuk Kilo Code (tag klaim `[FAKTA]` / `[KLAIM CATATAN]` / `[BELUM TERKONFIRMASI]`, penanda `[ILUSTRASI AI]`);
 - `naskah-voice.md` — sumber kebenaran semua ucapan, teks murni tanpa judul/heading/metadata/timestamp/label pembicara/arahan emosi/visual/kamera/musik/efek suara/prompt/catatan produksi/tag audio;
@@ -21,6 +23,8 @@ Folder `video_panjang/ibnbattuta/` adalah model rujukan wajib untuk semua video 
 - `generate-video/arahan-animasi.md` — pelengkap gerak objek, musik latar, ambience, SFX umum, sinkronisasi, mixing;
 - `naskah-generate-audio/generate-aistudio.md` / `generate-elevenlabs.md` — file siap-generate TTS per provider;
 - `pertanyaan/Q01–Q15.md` dan `riset/Q01–Q15.answer.md` — pasangan riset.
+
+Semua topik video panjang harus mengikuti pola dan standar ini, termasuk topik yang sudah ada (mis. `kertas`, `gajah-mada`) yang perlu diperbarui agar konsisten dengan `video_panjang/ibnbattuta/`.
 
 ## Tujuan
 

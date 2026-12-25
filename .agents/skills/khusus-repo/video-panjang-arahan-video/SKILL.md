@@ -10,7 +10,9 @@ metadata:
 
 ## Model rujukan: video_panjang/ibnbattuta
 
-Folder `video_panjang/ibnbattuta/generate-video/arahan-video.md` adalah model rujukan wajib untuk semua arahan video panjang. Pola file yang harus diikuti:
+Folder `video_panjang/ibnbattuta/generate-video/arahan-video.md` adalah model rujukan WAJIB untuk **semua konten di folder `video_panjang/`** (tidak hanya arahan video panjang, melainkan semua topik di dalamnya, termasuk `kertas`, `gajah-mada`, dan topik yang akan ditambahkan). Setiap file di setiap topik `video_panjang/` harus mengikuti pola, struktur, dan standar file yang ditetapkan di `video_panjang/ibnbattuta/`, agar konsisten sepenuhnya sebagai rujukan tunggal.
+
+Pola file yang harus diikuti di setiap topik `video_panjang/`:
 
 - `brief.md` — ejaan tokoh standar (Ibnu Battuta, Rihla, Ibn Juzayy), format YouTube long-form 16:9 + Shorts 9:16, safe zone UI YouTube, tag klaim `[FAKTA]` / `[KLAIM CATATAN]` / `[BELUM TERKONFIRMASI]`, larangan mengarang detail biografi, penanda `[ILUSTRASI AI]` untuk rekonstruksi;
 - `naskah-voice.md` — sumber kebenaran semua ucapan, gaya percakapan Bahasa Indonesia;
@@ -19,6 +21,8 @@ Folder `video_panjang/ibnbattuta/generate-video/arahan-video.md` adalah model ru
 - `metadata.md` — metadata publikasi (judul, deskripsi, tag, kategori, playlist, subtitle);
 - `generate-video/arahan-video.md` — panduan kontinuitas (karakter pada tiga usia, pakaian, lokasi, palet warna, bahasa kamera, visual abstrak, musik, ambience), struktur per adegan (kutipan voice persis, subjek dan aksi, ekspresi/bahasa tubuh, latar dan suasana, pencahayaan/warna, kamera/komposisi, gerakan animasi, transisi, prompt gambar/keyframe, prompt video, batasan), dan pemeriksaan sinkronisasi dengan status `LULUS`/`GAGAL`;
 - `generate-video/arahan-animasi.md` — pelengkap gerak objek, musik latar, ambience, SFX umum, realisasi teknis SFX, sinkronisasi, mixing.
+
+Topik yang sudah ada (`kertas`, `gajah-mada`) yang belum lengkap terhadap pola di atas wajib diperbarui agar konsisten dengan model `video_panjang/ibnbattuta/`.
 
 ## Tujuan
 
