@@ -171,6 +171,7 @@ Jangan menambahkan vokalisasi atau efek suara yang tidak sesuai adegan. Jangan m
 - Jangan mengganti elipsis dengan tanda baca berulang seperti `,,`, `!!!`, atau kombinasi tanda baca dekoratif.
 - Gunakan koma untuk jeda singkat, titik untuk mengakhiri kalimat, tanda tanya untuk intonasi pertanyaan, dan tanda seru hanya untuk penekanan yang sesuai konteks.
 - Atur ritme dengan memecah kalimat terlalu panjang, menyusun ulang kalimat agar alami saat diucapkan, dan memakai paragraf pada batas alur yang wajar.
+- Tulis semua angka sebagai kata (huruf) pada file siap-generate TTS, termasuk tahun, jumlah, dan ukuran, agar pelafalan natural dan sesuai TTS.
 - Terapkan aturan ini untuk semua provider. Jika naskah master memakai elipsis, adaptasikan tanda bacanya di `naskah-tts.md` tanpa mengubah makna.
 
 ## Paragraf, jeda, dan pemakaian tag
