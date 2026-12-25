@@ -18,7 +18,16 @@ Gunakan repository hanya untuk materi teks. Semua audio, gambar, animasi, video 
 
 Folder `pola standar/` adalah model rujukan WAJIB untuk **semua konten di folder `video_panjang/`** (semua topik, termasuk `gajah-mada` dan topik baru). Setiap file di setiap topik `video_panjang/` harus mengikuti pola, struktur, dan standar file yang ditetapkan di `pola standar/`, agar konsisten sepenuhnya sebagai rujukan tunggal.
 
-Pola file yang harus diikuti di setiap topik `video_panjang/`:
+Untuk video short, setiap topik wajib memiliki file berikut agar konsisten:
+
+- `kerangka.md`
+- `riset-sumber.md`
+- `naskah.md`
+- `metadata-publikasi.md`
+- `generate-video/arahan-video.md`
+- `generate-video/arahan-animasi.md`
+- `naskah-generate-audio/generate-aistudio.md`
+- `naskah-generate-audio/generate-elevenlabs.md`Pola file yang harus diikuti di setiap topik `video_panjang/`:
 
 - `brief.md` — frontmatter (`topic`, `format`, `stance`, `output_pair`), Standar Istilah & Batas Format, Aturan Wajib untuk Kilo Code;
 - `metadata.md` — metadata publikasi (judul, deskripsi, tag, kategori, playlist, subtitle);

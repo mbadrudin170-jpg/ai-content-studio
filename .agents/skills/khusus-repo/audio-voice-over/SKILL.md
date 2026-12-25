@@ -79,7 +79,7 @@ Catatan: jangan memakai referensi `tag_voice.md` di root; file itu sudah tidak a
 - `arahan-video.md`: arahan visual; bukan input TTS.
 - `arahan-video.md`: penentu pemicu SFX yang harus tepat mengikuti kata/frasa narator.
 - `arahan-animasi.md`: arahan musik, ambience, SFX umum, realisasi teknis SFX terikat narasi, sinkronisasi, mixing, dan perilaku gerak; bukan input TTS. Untuk SFX terikat narasi, titik pemicu tetap mengikuti `arahan-video.md`.
-- Model rujukan struktur file video panjang: `pola standar/` — `naskah.md` sebagai naskah master, `naskah-tts.md` sebagai adaptasi lisan,  `naskah-generate-audio/` per provider untuk TTS final, `arahan-video.md` untuk arahan visual, dan `arahan-animasi.md` untuk audio pendukung.
+- Model rujukan struktur file video panjang: `pola standar/` — `naskah.md` sebagai naskah master, `naskah-tts.md` sebagai adaptasi lisan, `naskah-generate-audio/` per provider untuk TTS final, `arahan-video.md` untuk arahan visual, dan `arahan-animasi.md` untuk audio pendukung.
 
 ## Aturan penempatan tag
 

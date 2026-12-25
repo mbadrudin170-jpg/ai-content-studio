@@ -26,7 +26,16 @@ Pola file yang harus diikuti di setiap topik `video_panjang/`:
 
 Semua topik video panjang harus mengikuti pola dan standar ini, termasuk topik yang sudah ada (mis. `gajah-mada`) yang perlu diperbarui agar konsisten dengan `pola standar/`.
 
-## Tujuan
+Untuk video short, setiap topik wajib memiliki file berikut agar konsisten:
+
+- `kerangka.md`
+- `riset-sumber.md`
+- `naskah.md`
+- `metadata-publikasi.md`
+- `generate-video/arahan-video.md`
+- `generate-video/arahan-animasi.md`
+- `naskah-generate-audio/generate-aistudio.md`
+- `naskah-generate-audio/generate-elevenlabs.md`## Tujuan
 
 Gerbang kerja agar materi produksi konsisten dengan `AGENTS.md`: urutan empat tahap, pembagian file benar, fakta terverifikasi, kutipan identik, audit keselarasan sebelum generate, media hanya di luar repository. Skill ini tidak menggantikan skill spesifik; ia menuntut skill tersebut dimuat dan diterapkan. Tujuan: hasil generate mudah diprediksi—pengguna tahu tahap apa yang berjalan, apa final, apa diaudit, apa belum boleh digenerate.
 
@@ -53,7 +62,19 @@ Urutan prioritas:
 2. `AGENTS.md`, `README.md`, `MEMORI.md` bila ada, semua `.agents/rules/`, `topik/README.md` bila ada, materi topik relevan.
 3. `.agents/rules/SKILL_INDEX.md` dan seluruh `SKILL.md` relevan. Baca versi repository saat ini, jangan andalkan ingatan.
 4. Model rujukan produksi video panjang: `pola standar/` — `brief.md` (ejaan tokoh, format 16:9 + Shorts 9:16, safe zone UI, tag klaim, larangan mengarang biografi, penanda `[ILUSTRASI AI]`), `naskah.md` (sumber kebenaran ucapan), `kerangka.md` (pembagian bagian + durasi), `riset-sumber.md` (klaim terverifikasi), `arahan-video.md` (panduan kontinuitas + struktur per adegan + pemeriksaan sinkronisasi `LULUS`/`GAGAL`). Semua topik video panjang harus mengikuti pola dan standar ini, termasuk topik yang sudah ada (mis. `gajah-mada`) yang perlu diperbarui agar konsisten dengan `pola standar/`.
-5. `naskah.md` sebagai sumber kebenaran semua kata yang diucapkan.
+
+Untuk video short, setiap topik wajib memiliki file berikut agar konsisten:
+
+- `kerangka.md`
+- `riset-sumber.md`
+- `naskah.md`
+- `metadata-publikasi.md`
+- `generate-video/arahan-video.md`
+- `generate-video/arahan-animasi.md`
+- `naskah-generate-audio/generate-aistudio.md`
+- `naskah-generate-audio/generate-elevenlabs.md`
+  Untuk video short, model rujukan WAJIB adalah `video_short/sejarah/ibnu-battuta-short/`. Setiap topik video short harus mengikuti struktur dan standar file yang ditetapkan di folder tersebut (kerangka.md, riset-sumber.md, naskah.md, metadata-publikasi.md, generate-video/arahan-video.md, generate-video/arahan-animasi.md, naskah-generate-audio/generate-aistudio.md dan generate-elevenlabs.md) agar konsisten sepenuhnya sebagai rujukan tunggal.5. `naskah.md` sebagai sumber kebenaran semua kata yang diucapkan.
+
 6. `riset-sumber.md` dan sumber terverifikasi untuk fakta, angka, tanggal, konteks, batasan.
 7. `arahan-video.md` sumber utama storyboard/visual/pemicu SFX wajib tepat mengikuti kata/frasa narator; `arahan-animasi.md` pelengkap gerak objek, realisasi teknis SFX, musik latar, ambience, SFX umum, sinkronisasi, mixing; `naskah-generate-audio/` file TTS final per provider; catatan kerja/metadata sumber status/produksi.
 8. `arahan-animasi.md` tidak boleh meniru storyboard/prompt/kamera/komposisi/detail visual yang sudah ada di `arahan-video.md`. Jika beda visual, ikuti `arahan-video.md` dan perbaiki dokumen pelengkap. SFX wajib mengikuti kata/frasa narator harus punya pemicu & posisi di `arahan-video.md`; `arahan-animasi.md` hanya realisasi teknis tanpa menggeser pemicu. Musik/ambience/SFX umum dirancang di `arahan-animasi.md`, bukan di file TTS.
