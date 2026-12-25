@@ -1,13 +1,18 @@
 #!/usr/bin/env bash
 #
-# zip-folder.sh - Membuat zip dari folder yang dipakai dan menyimpannya di konten_final.
+# zip-folder.sh - Membuat zip dari file naskah.md dan isi folder generate-video
+#                 dalam folder yang dipilih, lalu menyimpannya di konten_final.
 #
 # Penggunaan:
 #   ./script/zip-folder.sh
 #
 # Script meminta path folder. Path relatif diuji terhadap root repository,
-# misalnya video_short/edukasi/angklung. Hasil disimpan di:
+# misalnya video_panjang/ibnbattuta. Hasil disimpan di:
 #   <root>/konten_final/<nama-folder>.zip
+#
+# File yang dizip:
+#   - Semua file naskah.md dalam folder target
+#   - Semua file dalam subfolder generate-video
 #
 # Jika nama zip sudah ada, script menambahkan timestamp agar tidak menimpa.
 
@@ -29,7 +34,7 @@ if ! command -v zip >/dev/null 2>&1; then
   exit 1
 fi
 
-read -r -p "Masukkan folder yang ingin dikzip (contoh: video_short/edukasi/angklung): " INPUT || exit 1
+read -r -p "Masukkan folder yang ingin dikzip (contoh: video_panjang/ibnbattuta): " INPUT || exit 1
 INPUT="$(trim "$INPUT")"
 
 if [[ -z "$INPUT" ]]; then
@@ -95,10 +100,36 @@ case "$OUTPUT/" in
     ;;
 esac
 
+# Kumpulkan file yang akan dizip: naskah.md dan isi folder generate-video
+FILES_TO_ZIP=()
+
+# Cari semua file naskah.md dalam folder target
+while IFS= read -r -d '' f; do
+  FILES_TO_ZIP+=("$f")
+done < <(find "$TARGET" -name "naskah.md" -type f -print0 2>/dev/null)
+
+# Cari semua file dalam folder generate-video
+GEN_VIDEO_DIR="$TARGET/generate-video"
+if [[ -d "$GEN_VIDEO_DIR" ]]; then
+  while IFS= read -r -d '' f; do
+    FILES_TO_ZIP+=("$f")
+  done < <(find "$GEN_VIDEO_DIR" -type f -print0 2>/dev/null)
+fi
+
+if [[ ${#FILES_TO_ZIP[@]} -eq 0 ]]; then
+  echo "Error: tidak ditemukan file naskah.md atau file di folder generate-video dalam $TARGET" >&2
+  exit 1
+fi
+
 echo "Folder : $TARGET"
 echo "Output : $OUTPUT"
+echo "File yang akan dizip:"
+for f in "${FILES_TO_ZIP[@]}"; do
+  echo "  - ${f#$TARGET/}"
+done
 
-if ! (cd "$(dirname "$TARGET")" && zip -r -q "$OUTPUT" "$NAME"); then
+# Buat zip dengan path relatif terhadap folder target
+if ! (cd "$TARGET" && zip -q "$OUTPUT" "${FILES_TO_ZIP[@]#$TARGET/}"); then
   rm -f "$OUTPUT"
   echo "Error: gagal membuat zip." >&2
   exit 1
