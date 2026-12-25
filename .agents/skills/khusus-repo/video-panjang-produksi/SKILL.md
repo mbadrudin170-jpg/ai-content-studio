@@ -8,6 +8,19 @@ metadata:
 
 # Produksi Video Panjang Animasi AI
 
+## Model rujukan: video_panjang/ibnbattuta
+
+Folder `video_panjang/ibnbattuta/` adalah model rujukan wajib untuk semua video panjang. Setiap topik video panjang baru harus mengikuti pola dan struktur file yang telah ditetapkan di sana:
+
+- `brief.md` — frontmatter (`topic`, `format`, `stance`, `output_pair`), Standar Istilah & Batas Format, Aturan Wajib untuk Kilo Code (tag klaim `[FAKTA]` / `[KLAIM CATATAN]` / `[BELUM TERKONFIRMASI]`, larangan mengarang detail biografi, penanda `[ILUSTRASI AI]` untuk rekonstruksi);
+- `naskah-voice.md` — sumber kebenaran semua ucapan, teks murni tanpa heading/metadata/timestamp/label pembicara/arahan emosi/visual/kamera/musik/efek suara/tag audio;
+- `kerangka.md` — Brief (asumsi) dengan tujuan/audiens/topik/sudut pembahasan/cakupan/format/asumsi, Struktur bagian (tiap bagian: Tujuan + isi + sumber/klaim), Catatan verifikasi dan batasan, Estimasi durasi parsial;
+- `riset-sumber.md` — Topik dan asumsi, Klaim yang akan digunakan (setiap klaim: status/bukti/batasan/sumber yang dibuka langsung), Klaim yang sengaja TIDAK digunakan, Sumber yang dibuka langsung (tabel), Catatan metode, Status pencarian pertanyaan Q01–Q15;
+- `generate-video/arahan-video.md` — Panduan kontinuitas (karakter, pakaian, lokasi, palet warna, bahasa kamera, visual abstrak, musik/ambience), Struktur bagian dan adegan (tiap adegan: kutipan voice persis/subjek dan aksi/ekspresi dan bahasa tubuh/latar dan suasana/pencahayaan dan warna/kamera dan komposisi/gerakan animasi/transisi/prompt gambar/keyframe/prompt video/batasan), Pemeriksaan sinkronisasi dengan status `LULUS`/`GAGAL`;
+- `generate-video/arahan-animasi.md` — pelengkap gerak objek, musik latar, ambience, SFX umum, realisasi teknis SFX, sinkronisasi, mixing;
+- `naskah-generate-audio/generate-aistudio.md` dan `generate-elevenlabs.md` — file siap-generate TTS per provider (kosong di model, diisi sesuai kebutuhan topik);
+- `pertanyaan/Q01–Q15.md` dan `riset/Q01–Q15.answer.md` — pasangan pertanyaan dan jawaban riset.
+
 ## Konteks wajib
 
 Sumber proyek adalah `mbadrudin170-jpg/video_short`, branch `main`. Sebelum tugas proyek, baca `AGENTS.md`, `README.md`, `MEMORI.md` bila ada, skill terkait, command terkait, dan materi topik yang sedang dikerjakan. Jangan mengandalkan ingatan dari sesi sebelumnya.
@@ -26,21 +39,19 @@ Jangan mengasumsikan durasi, rasio, platform, atau gaya visual. Tentukan sesuai 
 
 ### 1. Tetapkan brief
 
-Tentukan tujuan, audiens, topik, sudut pandang, cakupan, format, dan batasan. Jika ada detail yang tidak menentukan, tetapkan asumsi wajar; ajukan hanya satu pertanyaan jika informasi penting belum tersedia.
+Tentukan tujuan, audiens, topik, sudut pandang, cakupan, format, dan batasan. Tulis ke `brief.md` dengan frontmatter dan Standar Istilah & Batas Format sesuai pola `video_panjang/ibnbattuta/brief.md`. Tag setiap klaim dengan `[FAKTA]`, `[KLAIM CATATAN]`, atau `[BELUM TERKONFIRMASI]`. Jangan mengarang detail biografi. Tandai rekonstruksi/ilustrasi sebagai `[ILUSTRASI AI]`.
 
 ### 2. Riset dan verifikasi
 
-Gunakan skill `verifikasi-fakta-dan-sumber`. Pecah topik menjadi klaim yang dapat diperiksa. Utamakan sumber primer, periksa tanggal dan konteks, verifikasi angka, serta catat ketidakpastian. Jangan menulis kesimpulan sebelum bukti memadai.
+Gunakan skill `verifikasi-fakta-dan-sumber`. Pecah topik menjadi klaim yang dapat diperiksa. Utamakan sumber primer, periksa tanggal dan konteks, verifikasi angka, serta catat ketidakpastian. Jangan menulis kesimpulan sebelum bukti memadai. Tulis hasil riset ke `riset-sumber.md` dengan pola klaim terverifikasi (status, bukti, batasan, sumber) dan Klaim yang sengaja TIDAK digunakan.
 
 ### 3. Susun kerangka pembahasan
 
-Buat struktur yang membantu penonton memahami topik dari awal sampai akhir:
-- pembuka yang menjelaskan persoalan atau pertanyaan utama;
-- konteks dan konsep yang perlu diketahui;
-- bagian pembahasan yang berurutan dan saling terhubung;
-- contoh, data, perbandingan, atau ilustrasi yang relevan;
-- batasan, sudut pandang alternatif, atau hal yang belum pasti;
-- rangkuman dan kesimpulan.
+Buat struktur yang membantu penonton memahami topik dari awal sampai akhir. Tulis ke `kerangka.md` dengan pola `video_panjang/ibnbattuta/kerangka.md`:
+- Brief (asumsi): tujuan, audiens, topik, sudut pembahasan, cakupan, format, asumsi yang perlu dikonfirmasi pengguna;
+- Struktur bagian: setiap bagian dengan Tujuan, isi, dan sumber/klaim;
+- Catatan verifikasi dan batasan;
+- Estimasi durasi parsial.
 
 Setiap bagian harus memiliki tujuan dan kontribusi yang jelas. Hindari pengulangan dan subtopik yang tidak mendukung fokus utama.
 
@@ -54,7 +65,7 @@ File `naskah-voice.md` hanya berisi ucapan final. Simpan judul, kerangka, timest
 
 ### 5. Tahap 2 — Pembuatan arahan video
 
-Gunakan skill `video-panjang-arahan-video` setelah naskah final tersedia. Tetapkan panduan karakter, lokasi, gaya, palet, properti, dan aturan kontinuitas. Pecah naskah menjadi bagian, adegan, dan klip yang dapat diproduksi. Variasikan shot, ilustrasi, diagram, demonstrasi, dan visual pendukung agar video panjang tidak monoton. Kutipan voice harus disalin persis dari naskah final.
+Gunakan skill `video-panjang-arahan-video` setelah naskah final tersedia. Tetapkan panduan karakter, lokasi, gaya, palet, properti, dan aturan kontinuitas. Pecah naskah menjadi bagian, adegan, dan klip yang dapat diproduksi. Variasikan shot, ilustrasi, diagram, demonstrasi, dan visual pendukung agar video panjang tidak monoton. Kutipan voice harus disalin persis dari naskah final. Tulis ke `generate-video/arahan-video.md` dengan pola `video_panjang/ibnbattuta/generate-video/arahan-video.md`.
 
 ### 6. Tahap 3 — Analisis keselarasan
 
@@ -74,24 +85,28 @@ Pilih bagian yang memiliki konteks cukup dan dapat dipahami sendiri. Catat titik
 
 ## File proyek
 
-Untuk setiap topik, siapkan:
-- `naskah-voice.md`: teks ucapan final saja.
-- `arahan-video.md`: panduan visual yang tersinkron dengan naskah.
-- `riset-sumber.md`: sumber dan verifikasi klaim bila diperlukan.
-- `kerangka.md`: outline pembahasan bila berguna untuk topik kompleks.
+Untuk setiap topik video panjang, siapkan semua file sesuai pola `video_panjang/ibnbattuta/`:
+- `brief.md`: standar istilah, batas format, aturan wajib Kilo Code;
+- `naskah-voice.md`: teks ucapan final saja;
+- `kerangka.md`: outline pembahasan dengan struktur bagian;
+- `riset-sumber.md`: sumber dan verifikasi klaim bila ada klaim faktual;
+- `generate-video/arahan-video.md`: panduan visual yang tersinkron dengan naskah;
+- `generate-video/arahan-animasi.md`: pelengkap gerak dan audio pendukung;
+- `naskah-generate-audio/generate-aistudio.md` / `generate-elevenlabs.md`: file siap-generate TTS per provider bila diperlukan;
+- `pertanyaan/Q01–Q15.md` dan `riset/Q01–Q15.answer.md`: pasangan riset bila diperlukan.
 
 Jangan buat folder Shorts atau simpan media di repository.
 
 ## Format paket produksi
 
 Sesuaikan keluaran dengan permintaan. Untuk paket lengkap, susun:
-1. Brief dan tujuan.
-2. Hasil riset serta batasan fakta.
-3. Kerangka pembahasan.
-4. Naskah voice panjang.
-5. Panduan kontinuitas karakter dan visual.
-6. Storyboard/daftar adegan.
-7. Prompt gambar dan video per klip.
+1. Brief dan tujuan (`brief.md`).
+2. Hasil riset serta batasan fakta (`riset-sumber.md`).
+3. Kerangka pembahasan (`kerangka.md`).
+4. Naskah voice panjang (`naskah-voice.md`).
+5. Panduan kontinuitas karakter dan visual (`generate-video/arahan-video.md`).
+6. Storyboard/daftar adegan (`generate-video/arahan-video.md`).
+7. Prompt gambar dan video per klip (`generate-video/arahan-video.md`).
 8. Rencana voice, musik, dan efek suara; sertakan file TTS final di `arahan-voice/` bila diperlukan.
 9. Timeline editing dan subtitle.
 10. Checklist final dan rencana clipping Shorts.

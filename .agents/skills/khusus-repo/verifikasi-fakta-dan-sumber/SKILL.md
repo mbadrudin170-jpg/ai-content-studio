@@ -8,6 +8,13 @@ metadata:
 
 # Verifikasi Fakta dan Sumber
 
+## Model rujukan: video_panjang/ibnbattuta
+
+Folder `video_panjang/ibnbattuta/riset-sumber.md` adalah model rujukan wajib untuk verifikasi fakta video panjang. Pola file yang harus diikuti:
+
+- `riset-sumber.md` — Topik dan asumsi (format target, tanggal verifikasi, pandai bicara), Klaim yang akan digunakan (setiap klaim: status/bukti/batasan/sumber yang dibuka langsung), Klaim yang sengaja TIDAK digunakan, Sumber yang dibuka langsung (tabel judul/penerbit/tanggal/tautan/digunakan untuk), Catatan metode, Status pencarian pertanyaan Q01–Q15 (tabel ID/pertanyaan/file jawaban/status/catatan utama);
+- `pertanyaan/Q01–Q15.md` dan `riset/Q01–Q15.answer.md` — pasangan pertanyaan dan jawaban riset.
+
 ## Tujuan
 
 Memastikan setiap informasi faktual yang disampaikan dalam video memiliki dasar bukti yang dapat diperiksa, akurat sesuai konteks, dan tidak menyesatkan pendengar.
@@ -192,6 +199,8 @@ Catatan minimal berisi:
 - Bagian atau data spesifik yang menjadi bukti.
 - Konteks, keterbatasan, atau perbedaan sumber.
 - Tanggal pemeriksaan.
+
+Model rujukan riset sumber video panjang: `video_panjang/ibnbattuta/riset-sumber.md` — klaim dengan status, bukti, batasan, dan sumber yang dibuka langsung; setiap klaim faktual dalam naskah dapat ditelusuri ke catatan riset ini.
 
 Pastikan setiap tautan mengarah ke sumber yang benar dan dapat ditelusuri. Jangan membuat URL berdasarkan tebakan. Jika sumber tidak memiliki tanggal atau tautan publik, jelaskan keterbatasannya.
 

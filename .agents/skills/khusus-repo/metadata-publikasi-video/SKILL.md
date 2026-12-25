@@ -8,6 +8,15 @@ metadata:
 
 # Skill Metadata Publikasi Video
 
+## Model rujukan: video_panjang/ibnbattuta
+
+Folder `video_panjang/ibnbattuta/` adalah model rujukan wajib untuk metadata video panjang. File `metadata.md` ada di folder model (kosong, diisi sesuai kebutuhan topik). Pola yang harus diikuti:
+
+- `brief.md` — frontmatter (`topic`, `format`, `stance`, `output_pair`) sebagai dasar judul dan deskripsi;
+- `naskah-voice.md` — sumber kebenaran ucapan; judul/deskripsi tidak boleh menambahkan klaim di luar naskah final;
+- `kerangka.md` — struktur bagian sebagai referensi topik dan cakupan metadata;
+- `riset-sumber.md` — klaim terverifikasi sebagai batas klaim yang boleh dimasukkan ke metadata.
+
 ## Tujuan
 
 Memastikan setiap konten memiliki file metadata khusus (misal `metadata-publikasi.md`) berisi judul, deskripsi, tag, kategori, playlist, dan catatan subtitle yang siap dipakai untuk publikasi.
@@ -23,3 +32,4 @@ Memastikan setiap konten memiliki file metadata khusus (misal `metadata-publikas
 7. Judul dan thumbnail harus kohéren dengan isi: janji judul/thumbnail harus terpenuhi dalam 20 detik pertama. Jangan menjanjikan topik di judul namun baru membahas di menit kedua, karena penonton merasa tertipu dan meninggalkan video dini.
 8. Tag TikTok: lowercase, tanpa spasi, kata digabung tanpa pemisah (misal #madutahanlama) agar muncul dengan benar, kecuali pengguna secara eksplisit minta pemisah lain (misal `#alat_musik_bambu`). Instruksi eksplisit pengguna prioritas lebih tinggi. Tag relevan, banyak tapi tidak berlebihan.
 9. YouTube: tambahkan hashtag (bukan tag), bedakan dengan `#`.
+10. Semua metadata video panjang mengikuti standar model rujukan `video_panjang/ibnbattuta/` (brief.md, naskah-voice.md, kerangka.md, riset-sumber.md, arahan-video.md); judul, deskripsi, tag, dan kategori tidak boleh menambahkan klaim di luar naskah final.

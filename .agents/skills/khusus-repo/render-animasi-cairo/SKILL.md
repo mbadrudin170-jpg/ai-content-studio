@@ -8,6 +8,14 @@ metadata:
 
 # Referensi Visual dan Rendering Animasi Cairo
 
+## Model rujukan: video_panjang/ibnbattuta
+
+Folder `video_panjang/ibnbattuta/generate-video/arahan-video.md` adalah model rujukan wajib untuk referensi visual video panjang. Pola yang harus diikuti:
+
+- Panduan kontinuitas — karakter pada tiga usia, pakaian, lokasi, palet warna, bahasa kamera, visual abstrak, musik, ambience;
+- Struktur per adegan — kutipan voice persis dari naskah, subjek dan aksi, ekspresi/bahasa tubuh, latar dan suasana, pencahayaan/warna, kamera/komposisi, gerakan animasi, transisi, prompt gambar/keyframe, prompt video, batasan;
+- Pemeriksaan sinkronisasi — status `LULUS`/`GAGAL` sebelum generate.
+
 ## Tujuan
 
 Menjaga karakter, objek, latar, dan gaya animasi tetap sesuai rancangan melalui dokumen Markdown berisi instruksi visual serta skrip Python Cairo yang dapat dijalankan untuk menghasilkan visual.
@@ -154,6 +162,7 @@ Jangan menganggap nama, parameter, atau implementasi helper di atas pasti tersed
 4. Setiap bagian naskah harus memiliki cakupan visual yang sesuai.
 5. Jika naskah berubah, periksa kembali adegan dan referensi yang terdampak.
 6. Karakter, properti, lokasi, dan gaya visual harus konsisten sepanjang video.
+- Model rujukan visual video panjang: `video_panjang/ibnbattuta/arahan-video.md` — panduan kontinuitas karakter pada tiga usia, pakaian, lokasi, palet warna, bahasa kamera, visual abstrak, musik, ambience; struktur per adegan dengan kutipan voice persis dan pemeriksaan sinkronisasi `LULUS`/`GAGAL`.
 
 ## Penyimpanan dan batas repository
 

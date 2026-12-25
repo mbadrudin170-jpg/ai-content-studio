@@ -8,6 +8,19 @@ metadata:
 
 # Generate Video
 
+## Model rujukan: video_panjang/ibnbattuta
+
+Folder `video_panjang/ibnbattuta/` adalah model rujukan wajib untuk generate video panjang. Semua file produksi (`brief.md`, `naskah-voice.md`, `kerangka.md`, `riset-sumber.md`, `arahan-video.md`) harus final dan audit tahap 3 berstatus `LULUS` sebelum generate dimulai. Pola file yang harus diikuti:
+
+- `brief.md` — frontmatter (`topic`, `format`, `stance`, `output_pair`), Standar Istilah & Batas Format, Aturan Wajib untuk Kilo Code;
+- `naskah-voice.md` — sumber kebenaran semua ucapan, teks murni tanpa judul/heading/metadata/timestamp/label pembicara/arahan emosi/visual/kamera/musik/efek suara/prompt/catatan produksi/tag audio;
+- `kerangka.md` — Brief (asumsi) dan Struktur bagian dengan tujuan, durasi perkiraan, dan sumber klaim;
+- `riset-sumber.md` — klaim terverifikasi dengan status, bukti, batasan, dan sumber yang dibuka langsung;
+- `generate-video/arahan-video.md` — panduan kontinuitas, struktur per adegan, pemeriksaan sinkronisasi `LULUS`/`GAGAL`;
+- `generate-video/arahan-animasi.md` — pelengkap gerak objek, musik latar, ambience, SFX umum, sinkronisasi, mixing;
+- `naskah-generate-audio/generate-aistudio.md` / `generate-elevenlabs.md` — file siap-generate TTS per provider;
+- `pertanyaan/Q01–Q15.md` dan `riset/Q01–Q15.answer.md` — pasangan riset.
+
 ## Tujuan
 
 Menjalankan tahap produksi/media: mengubah naskah final, arahan visual/audio, dan daftar tag menjadi berkas voice, aset visual, mix, dan video hasil yang terverifikasi. Skill ini pelaksana generate, bukan penulis naskah/penyusun arahan.
@@ -80,6 +93,7 @@ Sertakan skill yang dipakai, input final yang dipakai, alat/command generate, da
 - `render-animasi-cairo`: implementasi/rendering Cairo bila relevan, termasuk skrip Python lengkap dan skill referensi per video.
 - `produksi-video-konsisten`: gerbang empat tahap dan status `LULUS`.
 - `panduan-pembuatan-skill` dan `skill-index`: bila membuat skill referensi per video baru dan mendaftarkannya ke indeks.
+- Model rujukan generate video panjang: `video_panjang/ibnbattuta/` — semua file produksi (brief.md, naskah-voice.md, kerangka.md, riset-sumber.md, arahan-video.md) harus final dan audit tahap 3 berstatus `LULUS` sebelum generate dimulai.
 
 ## Gotchas
 
