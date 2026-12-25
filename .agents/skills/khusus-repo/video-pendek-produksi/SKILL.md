@@ -96,7 +96,7 @@ Gunakan skill `verifikasi-fakta-dan-sumber`. Pendek masih harus memenuhi standar
 
 ### 4. Susun naskah pendek
 
-Gunakan skill `naskah-voice`. Naskah pendek harus:
+Gunakan skill `naskah`. Naskah pendek harus:
 
 - Buka dengan hook dalam 3-5 detik pertama.
 - Sampaikan satu pesan utama saja.

@@ -43,7 +43,7 @@ Koordinator produksi dan penjamin kualitas: baca konteks repositori + skill rele
 - ada permintaan edit/meninjau file topik yang memuat produksi video;
 - ada permintaan membuat Shorts dari master panjang atau dari topik baru.
 
-Jika tugas hanya membuat/edit skill, gunakan juga `membuat-dan-edit-skill`. Jika fakta, gunakan `verifikasi-fakta-dan-sumber`. Jika naskah voice, gunakan `naskah-voice`. Jika generate setelah audit lulus, gunakan `generate-video`. Jika arahan visual, gunakan skill arahan video sesuai. Skill ini tetap lapisan gerbang di atasnya.
+Jika tugas hanya membuat/edit skill, gunakan juga `membuat-dan-edit-skill`. Jika fakta, gunakan `verifikasi-fakta-dan-sumber`. Jika naskah voice, gunakan `naskah`. Jika generate setelah audit lulus, gunakan `generate-video`. Jika arahan visual, gunakan skill arahan video sesuai. Skill ini tetap lapisan gerbang di atasnya.
 
 ## Sumber dan prioritas
 
@@ -96,7 +96,7 @@ Prioritas isi: naskah untuk ucapan, riset untuk fakta, `arahan-video.md` untuk s
 1. Tentukan tujuan, audiens, sudut pandang, cakupan topik.
 2. Lakukan riset dan verifikasi seluruh klaim faktual menggunakan `verifikasi-fakta-dan-sumber`.
 3. Susun dan tulis `kerangka.md` dengan pembukaan/hook, urutan pembahasan, poin utama, transisi antarbagian, bagian terpenting/klimaks, penutup.
-4. Tulis, periksa, revisi naskah sebagai ucapan alami menggunakan `naskah-voice`.
+4. Tulis, periksa, revisi naskah sebagai ucapan alami menggunakan `naskah`.
 5. Finalkan `naskah.md` setelah alur, akurasi, kelengkapan, gaya tutur disetujui. Tandai status `NASKAH_FINAL` di catatan kerja/metadata produksi di luar file voice.
 6. Jangan mulai membuat `arahan-video.md` sebelum tahap ini selesai.
 

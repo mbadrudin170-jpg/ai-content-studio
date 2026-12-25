@@ -84,7 +84,7 @@ Peta 9 langkah:
 
 ### D. Masukkan ke naskah
 
-Untuk memilih bagian, menulis kalimat, dan memperoleh persetujuan sebelum edit, ikuti **Menambahkan informasi dari pengguna** di `naskah-voice`. Jangan ubah naskah sebelum bukti memadai dan persetujuan diberikan.
+Untuk memilih bagian, menulis kalimat, dan memperoleh persetujuan sebelum edit, ikuti **Menambahkan informasi dari pengguna** di `naskah`. Jangan ubah naskah sebelum bukti memadai dan persetujuan diberikan.
 
 ### E. Perbarui file riset
 
@@ -104,7 +104,7 @@ Setelah persetujuan, perbarui `naskah.md` dan `riset-sumber.md` bersamaan dalam 
 - `kerangka.md` cocok dengan naskah terbaru bila ada perubahan struktur/alur; tidak ada bagian usang atau bagian penting hilang.
 - Perubahan tidak menimbulkan pertentangan dengan bagian naskah lain; gaya dan alur tetap alami.
 
-Jangan ubah `naskah.md` atau `riset-sumber.md` sebelum persetujuan. Lihat **Persetujuan sebelum mengedit** di `naskah-voice`.
+Jangan ubah `naskah.md` atau `riset-sumber.md` sebelum persetujuan. Lihat **Persetujuan sebelum mengedit** di `naskah`.
 
 ## Standar sumber
 
