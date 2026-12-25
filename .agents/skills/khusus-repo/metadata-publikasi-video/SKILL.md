@@ -31,5 +31,8 @@ Memastikan setiap konten memiliki file metadata khusus (misal `metadata-publikas
 6. Jangan menulis ulang naskah pada metadata; gunakan ringkasan dan kata kunci.
 7. Judul dan thumbnail harus kohéren dengan isi: janji judul/thumbnail harus terpenuhi dalam 20 detik pertama. Jangan menjanjikan topik di judul namun baru membahas di menit kedua, karena penonton merasa tertipu dan meninggalkan video dini.
 8. Tag TikTok: lowercase, tanpa spasi, kata digabung tanpa pemisah (misal #madutahanlama) agar muncul dengan benar, kecuali pengguna secara eksplisit minta pemisah lain (misal `#alat_musik_bambu`). Instruksi eksplisit pengguna prioritas lebih tinggi. Tag relevan, banyak tapi tidak berlebihan.
-9. YouTube: tambahkan hashtag (bukan tag), bedakan dengan `#`.
+9. YouTube: tambahkan hashtag (bukan tag), bedakan dengan `#`. Tambahkan juga bagian `Tag` terpisah dengan pemisah koma (tanpa `#`).
 10. Semua metadata video panjang mengikuti standar model rujukan `video_panjang/ibnbattuta/` (brief.md, naskah-voice.md, kerangka.md, riset-sumber.md, arahan-video.md); judul, deskripsi, tag, dan kategori tidak boleh menambahkan klaim di luar naskah final.
+11. Video panjang: platform publikasi hanya YouTube dan Facebook. Jangan membuat atau menyesuaikan metadata Shorts/TikTok untuk video panjang. Aturan tag TikTok pada nomor 8 berlaku untuk metadata video pendek/Shorts, bukan untuk video panjang.
+12. Facebook: tag dimasukkan langsung ke deskripsi; jangan membuat bagian tag terpisah.
+13. Deskripsi metadata tidak boleh memuat detail produksi (format, bahasa, durasi, dll.); hanya ringkasan isi dan kata kunci.
