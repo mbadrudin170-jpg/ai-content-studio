@@ -42,32 +42,44 @@ Naskah sumber: naskah-voice.md
 ## Emosi dan delivery per bagian
 
 ### Paragraf 1 — Hook
+
 Kutipan: "Satu angklung berbunyi sendiri. Tapi akor dan melodi butuh beberapa pemain."
+
 - Emosi: penasaran, sedikit misterius, kontras.
 - Delivery: suara menarik perhatian, mulai dengan intonasi yang mengundang rasa ingin tahu.
 
 ### Paragraf 2 — Penjelasan
+
 Kutipan: "Alat musik itu berasal dari tanah Sunda dan merupakan warisan budaya Indonesia. Terbuat dari bambu, angklung memiliki cara bermain yang unik. Setiap angklung terdiri dari dua atau lebih tabung bambu. Saat digoyang, bagian bawahnya bergetar dan tabung-tabung itu menghasilkan satu nada. Karena itu, beberapa pemain harus bekerja sama agar nada-nada dari berbagai angklung membentuk akor dan melodi yang indah."
+
 - Emosi: informatif, tenang, jelas.
 - Delivery: netral-positif, artikulasi jelas, penekanan pada "satu nada" dan "kerja sama".
 
 ### Paragraf 3 — Budaya
+
 Kutipan: "Namun, angklung bukan sekadar alat musik untuk hiburan. Sejak dahulu, angklung memiliki hubungan erat dengan kehidupan masyarakat, khususnya tradisi pertanian. Di beberapa daerah, angklung dimainkan dalam upacara menanam padi dan merayakan panen. Masyarakat Baduy, yang dianggap sebagai sisa-sisa masyarakat Sunda asli, memainkannya dalam ritual awal penanaman padi. Bagi masyarakat Sunda, tradisi ini juga berkaitan dengan penghormatan kepada Dewi Sri, yang dikenal sebagai Dewi Padi."
+
 - Emosi: hormat, reflektif, hangat.
 - Delivery: lembut, tempo sedikit lebih lambat, penekanan pada "Baduy" dan "Dewi Sri".
 
 ### Paragraf 4 — Perkembangan
+
 Kutipan: "Seiring perkembangan zaman, angklung terus mengalami perubahan. Sekitar tahun 1938, muncul variasi angklung dengan tangga nada diatonis (laras Barat) yang dikenal sebagai angklung padaeng, sehingga alat musik ini bisa memainkan lebih banyak jenis lagu."
+
 - Emosi: antusias, optimis.
 - Delivery: sedikit lebih cepat dan energik, penekanan pada "1938" dan "lebih banyak jenis lagu".
 
 ### Paragraf 5 — UNESCO
+
 Kutipan: "Hingga akhirnya, pada tahun 2010, UNESCO menetapkan angklung sebagai Warisan Budaya Takbenda Kemanusiaan."
+
 - Emosi: bangga, tegas.
 - Delivery: kuat, penekanan pada "2010" dan "UNESCO".
 
 ### Paragraf 6 — Penutup
+
 Kutipan: "Dari sebatang bambu sederhana, lahirlah alat musik yang mengajarkan kita satu hal penting: untuk menghasilkan harmoni, setiap orang harus saling bekerja sama."
+
 - Emosi: hangat, menginspirasi, reflektif.
 - Delivery: lambat, lembut, dengan jeda. Penekanan pada "harmoni" dan "saling bekerja sama".
 

@@ -48,6 +48,7 @@ Prioritas: naskah untuk ucapan; riset untuk fakta; `arahan-video.md` untuk story
 Sebelum menyusun/merevisi `arahan-video.md` dan `arahan-animasi.md`, baca seluruh file di `referensi_github/`: `link_github.md`, `code-py/`, `skills/`. Gunakan sebagai pola/struktur/batasan; jangan salin kode/naskah/keterangan mentah.
 
 Isi tersedia:
+
 - `link_github.md`: tautan `https://github.com/madhavsomani/animation-skills.git`; panduan luar, bukan bukti/sumber fakta.
 - `code-py/animasi_madu.py`: contoh animasi procedural Python/Pillow 1080x1920/24 fps dengan sprite, adegan, timing kata, encoding FFmpeg. Memakai posisi caption y=1700 dan timing per kata; jangan salin posisi/pembagian caption mentah (sesuaikan standar caption: satu baris, maks 4 kata, posisi tidak masuk 40% bawah).
 - `code-py/thumbnail_madu.py`: bantuan thumbnail yang mengimpor `animasi_madu`; referensi, belum divalidasi/dijalankan.
@@ -76,6 +77,7 @@ Bila referensi tidak relevan, catat alasan singkat dan lanjutkan. Jangan pakai `
 ## Pedoman Retensi Penonton (Audience Retention)
 
 Setiap arahan visual harus mempertahankan perhatian penonton dari detik pertama hingga akhir:
+
 1. **Hook 10–30 detik pertama:** mulai dengan visual yang langsung menunjukkan manfaat/hasil utama. Jangan mulai dengan salam panjang, logo, atau pengantar tanpa nilai. Penonton memutuskan bertahan/pergi dalam 10 detik pertama.
 2. **Janji judul/thumbnail terpenuhi di awal:** isi janji muncul dalam 20 detik pertama; jangan tunda ke menit kedua.
 3. **Pattern interrupt:** perubahan visual/audio setiap 30–45 detik (ganti sudut kamera, tambah teks layar, B-roll, ubah pencahayaan) agar otak penonton tetap terjaga.

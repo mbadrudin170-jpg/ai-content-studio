@@ -12,12 +12,12 @@ Topik: video pendek edukasi sains tentang fenomena daun talas (Colocasia esculen
 
 ## Klaim dan status
 
-| Klaim | Status | Bukti |
-|---|---|---|
+| Klaim                                                      | Status        | Bukti                                     |
+| ---------------------------------------------------------- | ------------- | ----------------------------------------- |
 | Daun talas tidak dibasahi air karena sifat superhidrofobik | Terverifikasi | Kumar & Bhardwaj, Scientific Reports 2020 |
-| Sudut kontak statis air ~150° | Terverifikasi | Kumar & Bhardwaj, 2020 |
-| Struktur mikro dua tingkat berbentuk sarang lebah | Terverifikasi | SEM pada artikel di atas |
-| Tetesan air memantul pada kecepatan tumbukan >0,1 m/s | Terverifikasi | Kumar & Bhardwaj, 2020 |
+| Sudut kontak statis air ~150°                              | Terverifikasi | Kumar & Bhardwaj, 2020                    |
+| Struktur mikro dua tingkat berbentuk sarang lebah          | Terverifikasi | SEM pada artikel di atas                  |
+| Tetesan air memantul pada kecepatan tumbukan >0,1 m/s      | Terverifikasi | Kumar & Bhardwaj, 2020                    |
 
 ## Sumber
 
@@ -28,12 +28,12 @@ Topik: video pendek edukasi sains tentang fenomena daun talas (Colocasia esculen
 
 ## Klaim tambahan dan status
 
-| Klaim | Status | Bukti |
-|---|---|---|
+| Klaim                                                                                     | Status        | Bukti                                                   |
+| ----------------------------------------------------------------------------------------- | ------------- | ------------------------------------------------------- |
 | Tetesan air yang menggelinding dapat membawa partikel kotoran, sehingga daun tetap bersih | Terverifikasi | Wikipedia, Lotus effect; PMC review lotus self-cleaning |
-| Daun talas juga disebut superhidrofobik dengan struktur honeycomb | Terverifikasi | Wikipedia, Lotus effect (Barthlott 1997) |
-| Permukaan taro leaf dapat menolak fouling oleh koloid dan bakteri dalam kondisi terendam | Terverifikasi | ACS Langmuir 2011 |
-| Talas (Colocasia esculenta) berasal dari India Selatan dan Asia Tenggara | Terverifikasi | Wikipedia "Taro"; Ahmed et al. 2020 |
+| Daun talas juga disebut superhidrofobik dengan struktur honeycomb                         | Terverifikasi | Wikipedia, Lotus effect (Barthlott 1997)                |
+| Permukaan taro leaf dapat menolak fouling oleh koloid dan bakteri dalam kondisi terendam  | Terverifikasi | ACS Langmuir 2011                                       |
+| Talas (Colocasia esculenta) berasal dari India Selatan dan Asia Tenggara                  | Terverifikasi | Wikipedia "Taro"; Ahmed et al. 2020                     |
 
 ## Sumber tambahan
 

@@ -64,6 +64,7 @@ Sound effects: `[keyboard typing]`, `[echoing]`, `[knocking on door]`, `[bell ri
 ## Menulis tag sendiri (natural language)
 
 Tag tidak terbatas pada daftar tetap; bisa ditulis bebas dalam bahasa alami:
+
 - Kombinasikan emosi & kualitas: `[tense, cautious]`, `[whispering, fearful]`
 - Jelaskan cara: `[like a sports commentator, speeding up]`
 - Jelaskan situasi: `[out of breath after running up the stairs]`
@@ -85,4 +86,4 @@ Tag tidak terbatas pada daftar tetap; bisa ditulis bebas dalam bahasa alami:
 - Audio Tags bekerja via ElevenAPI pada Eleven v4, Eleven v4 Turbo, dan Eleven v3.
 - Tidak ada daftar definitif; tag kreatif apa pun yang masuk akal akan dicoba model.
 - Jika tag terbaca sebagai teks (bukan arahan), periksa format kurung siku dan penempatan.
-path: /home/thefarmercompanyba/video_short/tag/tag_elevenLabs.md
+  path: /home/thefarmercompanyba/video_short/tag/tag_elevenLabs.md

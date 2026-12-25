@@ -19,13 +19,13 @@ Satu pembicara yang menjelaskan langsung kepada pendengar, gaya tutur alami, buk
 
 ## Rencana lima episode
 
-| No | Judul dan hook | Fokus | Klaim | Adegan | Target kata |
-|---|---|---|---|---|---|
-| 1 | 17 Agustus 1945: Tanggal yang Mengubah Segalanya | Pembacaan, isi proklamasi, penanggalan "tahun 05", pengibaran bendera, lagu, dan durasi acara | K1, K2, K3, K4, K5, K10, K16, K17, K18 | 1, 11–16 | 81 |
-| 2 | Sebelum 17 Agustus: Kekalahan Jepang dan Dua Pendapat | Bom atom, pergantian BPUPK menjadi PPKI, tekanan pemuda, kekhawatiran golongan tua | K12, K13 | 2–5 | 80 |
-| 3 | Rengasdengklok dan Penulisan Naskah | Peristiwa 16 Agustus, jaminan waktu, penyusunan naskah di rumah Maeda, ketikan, dan tanda tangan | K6, K7, K8, K9, K10, K11 | 6–9 | 86 |
-| 4 | Setelah Proklamasi: Negara, Berita, dan Pengakuan | Perpindahan tempat dari Lapangan Ikada, pengesahan UUD 1945, penyebaran berita, Revolusi Nasional, pengakuan PBB dan Belanda | K6, K15, K19, K22, K23 | 10, 17–19 | 82 |
-| 5 | Warisan dan Penutup | Hari libur nasional, kehancuran rumah asli, Tugu Proklamasi, dan makna sejarah 17 Agustus | K21, K24, plus penutup interpretatif | 20–22 | 81 |
+| No  | Judul dan hook                                        | Fokus                                                                                                                        | Klaim                                  | Adegan    | Target kata |
+| --- | ----------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------- | -------------------------------------- | --------- | ----------- |
+| 1   | 17 Agustus 1945: Tanggal yang Mengubah Segalanya      | Pembacaan, isi proklamasi, penanggalan "tahun 05", pengibaran bendera, lagu, dan durasi acara                                | K1, K2, K3, K4, K5, K10, K16, K17, K18 | 1, 11–16  | 81          |
+| 2   | Sebelum 17 Agustus: Kekalahan Jepang dan Dua Pendapat | Bom atom, pergantian BPUPK menjadi PPKI, tekanan pemuda, kekhawatiran golongan tua                                           | K12, K13                               | 2–5       | 80          |
+| 3   | Rengasdengklok dan Penulisan Naskah                   | Peristiwa 16 Agustus, jaminan waktu, penyusunan naskah di rumah Maeda, ketikan, dan tanda tangan                             | K6, K7, K8, K9, K10, K11               | 6–9       | 86          |
+| 4   | Setelah Proklamasi: Negara, Berita, dan Pengakuan     | Perpindahan tempat dari Lapangan Ikada, pengesahan UUD 1945, penyebaran berita, Revolusi Nasional, pengakuan PBB dan Belanda | K6, K15, K19, K22, K23                 | 10, 17–19 | 82          |
+| 5   | Warisan dan Penutup                                   | Hari libur nasional, kehancuran rumah asli, Tugu Proklamasi, dan makna sejarah 17 Agustus                                    | K21, K24, plus penutup interpretatif   | 20–22     | 81          |
 
 ## Episode 1 — 17 Agustus 1945: Tanggal yang Mengubah Segalanya
 

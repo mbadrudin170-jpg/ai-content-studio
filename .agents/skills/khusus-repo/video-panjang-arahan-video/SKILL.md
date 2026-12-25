@@ -39,6 +39,7 @@ Mengubah naskah voice final menjadi rencana visual yang dapat diproduksi, konsis
 - Sebelum membuat/mengedit arahan, baca `referensi_github/` sebagai referensi sesuai `arahan-video-konsisten`; jangan menyalin kode/naskah mentah.
 
 Semua arahan video panjang harus:
+
 - Menyalin kutipan voice persis dari `naskah.md` sebagai penanda sinkronisasi.
 - Memuat panduan kontinuitas karakter, lokasi, properti, palet, gaya, dan transisi yang konsisten antar adegan.
 - Memberikan batasan visual untuk setiap adegan (tidak menambahkan klaim atau detail yang tidak didukung naskah/riset).
@@ -48,6 +49,7 @@ Semua arahan video panjang harus:
 ## Perencanaan visual menyeluruh
 
 Sebelum memecah adegan, tentukan:
+
 - konsep visual keseluruhan dan gaya animasi;
 - panduan karakter, ciri fisik, pakaian, dan proporsi;
 - lokasi, lingkungan, properti, serta perubahan latar;
@@ -63,6 +65,7 @@ Buat elemen visual tetap yang dapat dipakai berulang agar generator tidak mengub
 Bagi video menjadi bagian/bab, adegan, lalu shot/klip produksi. Jangan membuat satu shot untuk setiap kalimat secara otomatis. Kelompokkan kalimat jika satu visual dapat menjelaskan beberapa kalimat; pecah bila terjadi perubahan lokasi, aksi, informasi, atau emosi.
 
 Rancang variasi visual sepanjang video:
+
 - shot karakter/pembicara;
 - ilustrasi atau rekonstruksi yang jelas bersifat ilustratif;
 - diagram, grafik, peta, dan visualisasi data;
@@ -85,6 +88,7 @@ Jangan mempertahankan satu framing terlalu lama tanpa alasan. Variasi tidak bole
 ## Elemen per adegan/shot
 
 Tentukan sesuai kebutuhan:
+
 - bagian/bab, nomor adegan, dan fungsi;
 - rentang waktu dan durasi perkiraan;
 - kutipan voice persis dari naskah;

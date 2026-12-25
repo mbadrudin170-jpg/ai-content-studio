@@ -19,30 +19,30 @@ Generate hanya diperbolehkan setelah audit keselarasan berstatus LULUS.
 
 Subtitle adalah teks pembantu, bukan pengganti narasi. Setiap baris maksimal 4 kata; bila perlu dua baris, pisahkan dengan "/". Waktu relatif: "awal" = saat adegan mulai, "frasa X" = saat narasi menyebut frasa itu, "sebelum transisi" = menjelang ganti adegan. Subtitle memakai ejaan modern; dokumen sejarah di layar memakai ejaan asli. Jangan menambahkan fakta di luar naskah.
 
-| Adegan | Teks subtitle | Waktu |
-|---|---|---|
-| 1 | 17 Agustus 1945 | sepanjang pembuka |
-| 11 | Pukul 10.00 pagi | saat acara dimulai |
-| 12 | Soekarno membaca naskah | selama pembacaan awal |
-| 13 | Isi proklamasi | saat isi naskah disebut |
-| 14 | Bukan tahun 2005 | saat penjelasan tahun 05 |
-| 15 | Bendera diibarkan | saat bendera diangkat |
-| 16 | Indonesia Raya / Sekitar satu jam | selama lagu dan penutup adegan |
-| 2 | Hiroshima dan Nagasaki | saat bom atom disebut |
-| 3 | BPUPK jadi PPKI | saat pergantian nama |
-| 4 | Pemuda menekan | saat tekanan pemuda |
-| 5 | Golongan tua khawatir | saat kekhawatiran golongan tua |
-| 6 | Rengasdengklok, 16 Agustus | saat perjalanan dimulai |
-| 7 | Debat panas / Angka 17 | saat debat dan angka 17 |
-| 8 | Jaminan pukul 12.00 / Pulang malam | saat jaminan dan pulang |
-| 9 | Naskah di rumah Maeda | selama penyusunan naskah |
-| 10 | Ikada ke Pegangsaan Timur | saat perpindahan tempat |
-| 17 | UUD 1945 disahkan | saat pengesahan UUD |
-| 18 | Berita menyebar | saat berita menyebar |
-| 19 | Revolusi 1945–1949 / Pengakuan 1949 | saat garis waktu bergerak |
-| 20 | Hari libur nasional | saat kalendar ditandai |
-| 21 | Tugu Proklamasi | saat rumah runtuh dan tugu |
-| 22 | Merdeka / Jangan lupa 17 Agustus | sepanjang penutup |
+| Adegan | Teks subtitle                       | Waktu                          |
+| ------ | ----------------------------------- | ------------------------------ |
+| 1      | 17 Agustus 1945                     | sepanjang pembuka              |
+| 11     | Pukul 10.00 pagi                    | saat acara dimulai             |
+| 12     | Soekarno membaca naskah             | selama pembacaan awal          |
+| 13     | Isi proklamasi                      | saat isi naskah disebut        |
+| 14     | Bukan tahun 2005                    | saat penjelasan tahun 05       |
+| 15     | Bendera diibarkan                   | saat bendera diangkat          |
+| 16     | Indonesia Raya / Sekitar satu jam   | selama lagu dan penutup adegan |
+| 2      | Hiroshima dan Nagasaki              | saat bom atom disebut          |
+| 3      | BPUPK jadi PPKI                     | saat pergantian nama           |
+| 4      | Pemuda menekan                      | saat tekanan pemuda            |
+| 5      | Golongan tua khawatir               | saat kekhawatiran golongan tua |
+| 6      | Rengasdengklok, 16 Agustus          | saat perjalanan dimulai        |
+| 7      | Debat panas / Angka 17              | saat debat dan angka 17        |
+| 8      | Jaminan pukul 12.00 / Pulang malam  | saat jaminan dan pulang        |
+| 9      | Naskah di rumah Maeda               | selama penyusunan naskah       |
+| 10     | Ikada ke Pegangsaan Timur           | saat perpindahan tempat        |
+| 17     | UUD 1945 disahkan                   | saat pengesahan UUD            |
+| 18     | Berita menyebar                     | saat berita menyebar           |
+| 19     | Revolusi 1945–1949 / Pengakuan 1949 | saat garis waktu bergerak      |
+| 20     | Hari libur nasional                 | saat kalendar ditandai         |
+| 21     | Tugu Proklamasi                     | saat rumah runtuh dan tugu     |
+| 22     | Merdeka / Jangan lupa 17 Agustus    | sepanjang penutup              |
 
 ## Episode 1 — 17 Agustus 1945: Tanggal yang Mengubah Segalanya
 

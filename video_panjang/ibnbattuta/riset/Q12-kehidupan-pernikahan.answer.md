@@ -65,6 +65,7 @@ Detail: satu budawi Yunani melahirkan putri yang mati dua bulan setelah sampai I
 ### 7. Jumlah pernikahan [BELUM TERKONFIRMASI — sumber berbeda-beda]
 
 Sumber memberikan angka yang bervariasi:
+
 - Wikipedia: "took four wives" (terkait Maladewa); "had children by them or by concubines" di Damascus, Malabar, Delhi, Bukhara, dan Maladewa.
 - The Conversation: "He married or was married to local women in many of the places he stayed. Among his wives were ordinary people as well as the daughters of the administrative class."
 - Ross Dunn (via UCLA keynote): "at least nine marriages in the course of his travels. In every case he made a social or a political connection to a local."

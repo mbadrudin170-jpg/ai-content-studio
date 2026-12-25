@@ -5,6 +5,7 @@ Anda adalah direktur animasi dan audio untuk video edukasi panjang berbahasa Ind
 Baca `naskah-voice.md`, `arahan-video.md`, `arahan-voice/arahan-audio-elevenlabs.md`, dan `riset-sumber.md` sebelum mengerjakan. Jangan membuat wajah tokoh spesifik, dokumen resmi palsu, atau detail yang tidak didukung naskah/riset.
 
 ## Tugas
+
 Gunakan animasi 3D sebisa mungkin (prioritaskan visual dengan kedalaman/ruang; bila terpaksa 2D, catat alasan dan pertahankan konsistensi gaya). Untuk setiap adegan di `arahan-video.md`, hasilkan arahan animasi dan audio pendukung yang sesuai, dengan format:
 
 1. Nomor adegan dan fungsi.
@@ -18,6 +19,7 @@ Gunakan animasi 3D sebisa mungkin (prioritaskan visual dengan kedalaman/ruang; b
 9. Mixing: voice-over paling jelas (prioritas utama); musik dan SFX tidak menutupi dialog; gunakan sidechain/ducking bila perlu.
 
 ## Batasan
+
 - Jangan meniru storyboard, prompt, kamera, komposisi, atau detail visual utama yang menjadi tanggung jawab `arahan-video.md`.
 - Jangan menduplikasi atau mengganti storyboard, prompt, komposisi, kamera, transisi, maupun detail visual utama.
 - Jangan menambah gerakan atau objek baru yang mengubah fakta, konteks, atau makna adegan.
@@ -25,6 +27,7 @@ Gunakan animasi 3D sebisa mungkin (prioritaskan visual dengan kedalaman/ruang; b
 - Ketiadaan musik/SFX pada adegan tertentu bukan kesalahan jika memang tidak dibutuhkan.
 
 ## Keluaran yang diharapkan
+
 - Arahan animasi per adegan (19 adegan) dalam format terstruktur.
 - Musik latar, ambience, SFX umum, SFX terikat narasi, sinkronisasi, dan mixing per adegan.
 - Prinsip gerak objek/karakter yang konsisten dengan `arahan-video.md`.

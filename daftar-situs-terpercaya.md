@@ -14,10 +14,10 @@ Setiap situs wajib memiliki data berikut yang terverifikasi dari halaman resmi s
 
 ## Daftar Situs
 
-| Nama Situs | Pendiri | Asal Negara | Tanggal Didirikan | Sumber Verifikasi |
-|---|---|---|---|---|
-| Asian Art Museum | Avery Brundage | Amerika Serikat | 1958 | https://about.asianart.org/our-history/ |
-| ECOticias.com (ECOnews) | Jordi Company | Spanyol (Tarragona) | 2004 | https://www.ecoticias.com/en/p/staff/ dan https://www.ecoticias.com/en/p/propiedad/ |
+| Nama Situs              | Pendiri        | Asal Negara         | Tanggal Didirikan | Sumber Verifikasi                                                                   |
+| ----------------------- | -------------- | ------------------- | ----------------- | ----------------------------------------------------------------------------------- |
+| Asian Art Museum        | Avery Brundage | Amerika Serikat     | 1958              | https://about.asianart.org/our-history/                                             |
+| ECOticias.com (ECOnews) | Jordi Company  | Spanyol (Tarragona) | 2004              | https://www.ecoticias.com/en/p/staff/ dan https://www.ecoticias.com/en/p/propiedad/ |
 
 ## Situs dalam Proses Verifikasi
 

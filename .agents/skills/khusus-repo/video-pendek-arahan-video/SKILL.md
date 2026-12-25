@@ -43,6 +43,7 @@ Mengubah naskah voice pendek final menjadi rencana visual yang dapat diproduksi,
 ## Perencanaan visual pendek
 
 Sebelum memecah adegan, tentukan:
+
 - satu pesan visual utama yang menyelaraskan dengan pesan naskah;
 - gaya animasi dan konsistensi visual dengan master (jika ada);
 - panduan karakter, ciri fisik, pakaian, dan proporsi;
@@ -56,6 +57,7 @@ Sebelum memecah adegan, tentukan:
 Bagi video menjadi bagian, adegan, lalu shot/klip produksi. Estimasi durasi dan pacing mengikuti keputusan format dan durasi yang ditetapkan di `video-pendek-produksi`; tidak ada target durasi kaku. Pendek umumnya hanya memiliki satu atau dua bagian utama. Jangan membuat satu shot untuk setiap kalimat secara otomatis. Kelompokkan kalimat jika satu visual dapat menjelaskan beberapa kalimat; pecah bila terjadi perubahan lokasi, aksi, informasi, atau emosi.
 
 Rancang variasi visual yang efektif dalam waktu singkat:
+
 - shot karakter/pembicara;
 - ilustrasi atau rekonstruksi yang jelas bersifat ilustratif;
 - diagram, grafik, peta, dan visualisasi data (jika diperlukan);
@@ -81,6 +83,7 @@ Jangan mempertahankan satu framing terlalu lama tanpa alasan. Variasi tidak bole
 ## Elemen per adegan/shot
 
 Tentukan sesuai kebutuhan:
+
 - nomor adegan dan fungsi;
 - rentang waktu dan durasi perkiraan;
 - kutipan voice persis dari naskah;

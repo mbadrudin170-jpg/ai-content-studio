@@ -185,4 +185,3 @@ saya ingin membuat satu commands untuk mengevaluassi percakapan sesi
 Selesai. Command `/review-sesi` dibuat di `.kilo2/commands/global/review-sesi.md` dan disinkronkan ke `.kilo/commands/review-sesi.md`.
 
 ---
-

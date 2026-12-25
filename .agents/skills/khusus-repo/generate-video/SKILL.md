@@ -58,6 +58,7 @@ Jika prasyarat tidak terpenuhi, jelaskan yang kurang dan hentikan bagian yang be
 ## Kontrak tiga keluaran
 
 Setiap generate video yang menghasilkan media harus menghasilkan:
+
 1. **Video** — file hasil render/sinkron di lokasi lokal di luar repository; laporkan path, durasi, resolusi/fps bila dikenal. Tidak disimpan/di-commit di repository.
 2. **Kode Python** — skrip pembuat/renderer (mis. PyCairo/FFmpeg) disimpan sebagai teks di repository, mis. `<topik>/visual/<slug>_render.py`, agar visual dapat dibuat ulang. Untuk jalur non-Python, catat tidak ada kode Python dan sebutkan alat/command yang dipakai.
 3. **Skill referensi per video** — `video-<slug>` di `.agents/skills/khusus-repo/` plus entri di `.agents/rules/skill_index/khusus-repo.md`, memuat desain visual, prompt, struktur adegan, jalur skrip, dan path video sebagai referensi untuk konten mendatang. Skill ini bukan untuk meregenerate video yang sama.

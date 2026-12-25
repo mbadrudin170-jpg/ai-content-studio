@@ -24,16 +24,16 @@ Ini adalah rombongan pertama yang menyertainya setelah keberangkatan sendirian d
 
 ### 3. Kronologi rombongan dan pendamping berdasarkan lokasi dan periode
 
-| Periode | Rombongan / Pendamping | Peran | Sumber |
-|---------|------------------------|-------|--------|
-| 1325 (Tangier ke Tunis) | Sendirian, lalu dubes Tunis, pedagang dari Tunis | Perjalanan awal | Fordham |
-| 11-11 1325 (Tunis ke Mekkah) | Kafilah haji tahunan; Ia ditunjuk qadi | Pelindung dan pemimpin iman haji | Fordham |
-| 1326 (Damascus ke Medina/Mekkah) | Carama haji dari Damascus | Rombongan haji | Fordham / Wikipedia |
-| 17 Nov 1326 (Mekkah ke Iraq) | Karavan pelanggan haji kembali | Rombongan haji | Fordham |
-| 1332 (Ke Konstantinopel) | Rombongan ketiga istri Ozbek Khan | Menemani rombongan kerajaan | The Conversation |
-| 1341 (Kedutaan ke China) | 15 utas China, rombongan hadiah besar | Besar kedutaan | ORIAS Side Trips |
-| 1341-1344 (Delhi ke Maladewa/Sri Lanka) | Rombongan kedutaan yang hancur karena badai di Calicut | Kedutaan yang Tercetus | ORIAS Side Trips |
-| 1351-1352 (Sahara ke Mali) | Karavan unta dari Sijilmasa | Karavan perdagangan | ORIAS Side Trips / riset-sumber.md |
+| Periode                                 | Rombongan / Pendamping                                 | Peran                            | Sumber                             |
+| --------------------------------------- | ------------------------------------------------------ | -------------------------------- | ---------------------------------- |
+| 1325 (Tangier ke Tunis)                 | Sendirian, lalu dubes Tunis, pedagang dari Tunis       | Perjalanan awal                  | Fordham                            |
+| 11-11 1325 (Tunis ke Mekkah)            | Kafilah haji tahunan; Ia ditunjuk qadi                 | Pelindung dan pemimpin iman haji | Fordham                            |
+| 1326 (Damascus ke Medina/Mekkah)        | Carama haji dari Damascus                              | Rombongan haji                   | Fordham / Wikipedia                |
+| 17 Nov 1326 (Mekkah ke Iraq)            | Karavan pelanggan haji kembali                         | Rombongan haji                   | Fordham                            |
+| 1332 (Ke Konstantinopel)                | Rombongan ketiga istri Ozbek Khan                      | Menemani rombongan kerajaan      | The Conversation                   |
+| 1341 (Kedutaan ke China)                | 15 utas China, rombongan hadiah besar                  | Besar kedutaan                   | ORIAS Side Trips                   |
+| 1341-1344 (Delhi ke Maladewa/Sri Lanka) | Rombongan kedutaan yang hancur karena badai di Calicut | Kedutaan yang Tercetus           | ORIAS Side Trips                   |
+| 1351-1352 (Sahara ke Mali)              | Karavan unta dari Sijilmasa                            | Karavan perdagangan              | ORIAS Side Trips / riset-sumber.md |
 
 ### 4. Tidak ada teman seperjalanan tetap atau bernama [BELUM TERKONFIRMASI]
 

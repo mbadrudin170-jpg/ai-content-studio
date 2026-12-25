@@ -13,10 +13,10 @@ This skill breaks down anti-skip hooks, visual contrast against legacy 3D workfl
 
 ## When to Use
 
-* Analyzing an uploaded short-form video promoting AI, Three.js, Remotion, or code-based animation
-* Mapping comedic cutaways, kinetic subtitles, fake or real code snippets, and render bar overlays
-* Planning a 30 to 45 second hook, contrast, proof, and CTA structure for TikTok, Reels, or Shorts
-* Generating a Python script to extract shot cuts, keyframes, and Markdown/JSON reference reports
+- Analyzing an uploaded short-form video promoting AI, Three.js, Remotion, or code-based animation
+- Mapping comedic cutaways, kinetic subtitles, fake or real code snippets, and render bar overlays
+- Planning a 30 to 45 second hook, contrast, proof, and CTA structure for TikTok, Reels, or Shorts
+- Generating a Python script to extract shot cuts, keyframes, and Markdown/JSON reference reports
 
 ## Steps
 
@@ -28,6 +28,6 @@ This skill breaks down anti-skip hooks, visual contrast against legacy 3D workfl
 
 ## Gotchas
 
-* Avoid overpromising zero-effort or instant results in adapted scripts; keep workflow claims grounded and verifiable.
-* Keep code overlays legible and short so they reinforce the concept without cluttering the 9:16 focal point.
-* Place keyword CTAs in a clean final frame with enough hold time for viewers to read and comment.
+- Avoid overpromising zero-effort or instant results in adapted scripts; keep workflow claims grounded and verifiable.
+- Keep code overlays legible and short so they reinforce the concept without cluttering the 9:16 focal point.
+- Place keyword CTAs in a clean final frame with enough hold time for viewers to read and comment.

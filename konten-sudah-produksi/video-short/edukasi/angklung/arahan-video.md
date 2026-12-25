@@ -33,9 +33,11 @@ Gunakan sebagai awalan atau referensi gaya untuk seluruh prompt gambar:
 ## Storyboard
 
 ### Adegan 1 — Hook: satu angklung vs akor/melodi
+
 **Estimasi:** 0–6 detik
 
 **Kutipan voice:**
+
 > Satu angklung berbunyi sendiri. Tapi akor dan melodi butuh beberapa pemain.
 
 - **Visual:** satu angklung miniatur berdiri di atas alas kayu. Latar belakang berupa diorama rumpun bambu yang sedikit blur. Angklung bergoyang perlahan; tabung bambu bergetar halus. Di akhir adegan, potongan cepat ke beberapa angklung/pemain mini berdiri berdampingan, membayangkan akor dan melodi yang belum tergabung.
@@ -47,9 +49,11 @@ Gunakan sebagai awalan atau referensi gaya untuk seluruh prompt gambar:
 - **Batasan:** jangan menampilkan notasi atau gelombang suara seolah-olah merupakan rekaman akustik yang terukur; jangan menampilkan akor/melodi sebagai notasi, cukup gambarkan keberadaan pemain dan alat.
 
 ### Adegan 2 — Angklung berasal dari tanah Sunda
+
 **Estimasi:** 6–13 detik
 
 **Kutipan voice:**
+
 > Alat musik itu berasal dari tanah Sunda dan merupakan warisan budaya Indonesia.
 
 - **Visual:** kamera memperlihatkan diorama pedesaan Sunda: rumah panggung, rumpun bambu, dan angklung di bagian depan.
@@ -61,9 +65,11 @@ Gunakan sebagai awalan atau referensi gaya untuk seluruh prompt gambar:
 - **Batasan:** gambarkan suasana budaya secara umum; jangan menambahkan nama desa, lokasi spesifik, atau penanda sejarah yang tidak disebutkan.
 
 ### Adegan 3 — Terbuat dari bambu
+
 **Estimasi:** 13–21 detik
 
 **Kutipan voice:**
+
 > Terbuat dari bambu, angklung memiliki cara bermain yang unik. Setiap angklung terdiri dari dua atau lebih tabung bambu.
 
 - **Visual:** close-up rangka dan tabung angklung; beberapa tabung bambu terlihat jelas. Tangan figur miniatur memegang bagian rangka.
@@ -75,9 +81,11 @@ Gunakan sebagai awalan atau referensi gaya untuk seluruh prompt gambar:
 - **Batasan:** bentuk alat harus tetap masuk akal sebagai angklung; jangan menambah senar, lubang tiup, atau bagian alat musik lain.
 
 ### Adegan 4 — Satu angklung, satu nada
+
 **Estimasi:** 21–30 detik
 
 **Kutipan voice:**
+
 > Saat digoyang, bagian bawahnya bergetar dan tabung-tabung itu menghasilkan satu nada.
 
 - **Visual:** tiga angklung dengan ukuran atau susunan tabung berbeda berdiri berjajar. Masing-masing mendapat sorotan secara bergantian.
@@ -89,9 +97,11 @@ Gunakan sebagai awalan atau referensi gaya untuk seluruh prompt gambar:
 - **Batasan:** jangan memberi label nada tertentu atau menampilkan notasi musik spesifik yang tidak disebutkan dalam naskah.
 
 ### Adegan 5 — Kerja sama membentuk akor dan melodi
+
 **Estimasi:** 30–39 detik
 
 **Kutipan voice:**
+
 > Karena itu, beberapa pemain harus bekerja sama agar nada-nada dari berbagai angklung membentuk akor dan melodi yang indah.
 
 - **Visual:** beberapa figur miniatur berdiri berdampingan, masing-masing memegang angklung. Komposisi memperlihatkan mereka sebagai satu kelompok.
@@ -103,9 +113,11 @@ Gunakan sebagai awalan atau referensi gaya untuk seluruh prompt gambar:
 - **Batasan:** jangan membuat satu pemain terlihat memainkan seluruh bagian melodi sendirian; fokus pada kolaborasi kelompok.
 
 ### Adegan 6 — Hubungan dengan tradisi pertanian
+
 **Estimasi:** 39–50 detik
 
 **Kutipan voice:**
+
 > Namun, angklung bukan sekadar alat musik untuk hiburan. Sejak dahulu, angklung memiliki hubungan erat dengan kehidupan masyarakat, khususnya tradisi pertanian. Di beberapa daerah, angklung dimainkan dalam upacara menanam padi dan merayakan panen. Masyarakat Baduy, yang dianggap sebagai sisa-sisa masyarakat Sunda asli, memainkannya dalam ritual awal penanaman padi.
 
 - **Visual:** diorama sawah. Figur petani miniatur menanam padi; di bagian lain kelompok kecil memainkan angklung dalam suasana kebersamaan. Ini ilustrasi umum, bukan rekonstruksi ritual khusus Baduy.
@@ -117,9 +129,11 @@ Gunakan sebagai awalan atau referensi gaya untuk seluruh prompt gambar:
 - **Batasan:** ini ilustrasi hubungan tradisi pertanian, bukan rekonstruksi satu upacara atau lokasi tertentu. Jangan menambahkan kostum ritual spesifik, tanda pengenal khusus Baduy, atau detail upacara yang tidak diketahui.
 
 ### Adegan 7 — Penghormatan kepada Dewi Sri
+
 **Estimasi:** 50–56 detik
 
 **Kutipan voice:**
+
 > Bagi masyarakat Sunda, tradisi ini juga berkaitan dengan penghormatan kepada Dewi Sri, yang dikenal sebagai Dewi Padi.
 
 - **Visual:** hamparan padi keemasan dengan figur simbolis Dewi Sri berupa siluet lembut yang menyatu dengan cahaya dan tanaman padi. Angklung diletakkan di bagian depan.
@@ -131,9 +145,11 @@ Gunakan sebagai awalan atau referensi gaya untuk seluruh prompt gambar:
 - **Batasan:** tampilkan sebagai simbol kepercayaan budaya, bukan sosok historis yang terdokumentasi atau gambaran ritual autentik. Hindari visual yang berlebihan atau tidak hormat.
 
 ### Adegan 8 — Perkembangan angklung diatonis tahun 1938
+
 **Estimasi:** 56–65 detik
 
 **Kutipan voice:**
+
 > Seiring perkembangan zaman, angklung terus mengalami perubahan. Sekitar tahun 1938, muncul variasi angklung dengan tangga nada diatonis (laras Barat) yang dikenal sebagai angklung padaeng, sehingga alat musik ini bisa memainkan lebih banyak jenis lagu.
 
 - **Visual:** transisi dari angklung tradisional ke satu set angklung diatonis yang tersusun rapi. Figur pria miniatur generik tampak dari belakang sedang memperkenalkan instrumen kepada sekelompok pemain.
@@ -146,9 +162,11 @@ Gunakan sebagai awalan atau referensi gaya untuk seluruh prompt gambar:
 - **Batasan:** beri penanda “Ilustrasi sejarah”. Jangan mengarang wajah, pakaian spesifik, tempat kejadian, dialog, atau detail biografi Daeng Soetigna.
 
 ### Adegan 9 — Pengakuan UNESCO dan pesan penutup
+
 **Estimasi:** 65–77 detik
 
 **Kutipan voice:**
+
 > Hingga akhirnya, pada tahun 2010, UNESCO menetapkan angklung sebagai Warisan Budaya Takbenda Kemanusiaan.
 >
 > Dari sebatang bambu sederhana, lahirlah alat musik yang mengajarkan kita satu hal penting: untuk menghasilkan harmoni, setiap orang harus saling bekerja sama.
@@ -164,13 +182,13 @@ Gunakan sebagai awalan atau referensi gaya untuk seluruh prompt gambar:
 
 ## Pemetaan cakupan naskah
 
-| Paragraf naskah | Adegan | Isi visual |
-|---|---:|---|
-| 1 | 1 | Hook: satu angklung berbunyi sendiri vs akor/melodi butuh beberapa pemain |
-| 2 | 2–5 | Asal tanah Sunda, warisan budaya, bahan bambu, tabung, satu nada per angklung, kerja sama membentuk akor/melodi |
-| 3 | 6–7 | Tradisi pertanian, ritual Baduy, dan penghormatan kepada Dewi Sri |
-| 4 | 8 | Perkembangan angklung diatonis pada 1938 |
-| 5–6 | 9 | Pengakuan UNESCO 2010 dan pesan harmoni |
+| Paragraf naskah | Adegan | Isi visual                                                                                                      |
+| --------------- | -----: | --------------------------------------------------------------------------------------------------------------- |
+| 1               |      1 | Hook: satu angklung berbunyi sendiri vs akor/melodi butuh beberapa pemain                                       |
+| 2               |    2–5 | Asal tanah Sunda, warisan budaya, bahan bambu, tabung, satu nada per angklung, kerja sama membentuk akor/melodi |
+| 3               |    6–7 | Tradisi pertanian, ritual Baduy, dan penghormatan kepada Dewi Sri                                               |
+| 4               |      8 | Perkembangan angklung diatonis pada 1938                                                                        |
+| 5–6             |      9 | Pengakuan UNESCO 2010 dan pesan harmoni                                                                         |
 
 ## Catatan produksi
 

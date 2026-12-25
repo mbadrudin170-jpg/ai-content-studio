@@ -1,17 +1,22 @@
 # Arahan Video — Mengapa Air Tidak Membasahi Daun Talas
 
 ## Panduan kontinuitas
+
 - Gaya: ilustrasi/animasi 2.5D/3D ringan, palet hijau daun, biru air, putih; pencahayaan alami.
 - Konsistensi: daun talas besar, hijau, dengan tetesan air membulat; latar kebun/hujan.
 - Suasana setelah hujan: daun tetap bersih dan kering, tetesan menggelinding keluar frame, cahaya cerah (soft golden), udara segar, dedaunan basah di sekitar, nuansa tenang.
 - Tidak ada tokoh spesifik; fokus objek daun dan air.
 
 ## Struktur bagian
+
 ### Bagian 1 — Hook dan fenomena (0–8 dtk)
+
 Tujuan: menarik perhatian dengan tetesan air yang tidak menempel.
 
 #### Adegan 1 — Tetesan membulat
+
 **Kutipan voice:** "Pernah perhatikan... daun talas yang baru saja disiram hujan?"
+
 - Subjek dan aksi: close-up daun talas, tetesan air membulat dan menggelinding.
 - Ekspresi/bahasa tubuh: —
 - Latar dan suasana: kebun, hujan ringan.
@@ -24,7 +29,9 @@ Tujuan: menarik perhatian dengan tetesan air yang tidak menempel.
 - Batasan: ilustrasi, bukan rekaman dokumenter.
 
 #### Adegan 2 — Pertanyaan
+
 **Kutipan voice:** "Airnya tidak menempel. Tetesan-tetesan air justru membulat dan menggelinding seperti mutiara kecil di atas permukaan daun... lalu mengapa air tidak bisa membasahinya?"
+
 - Subjek dan aksi: tetesan menggelinding, kamera sedikit pull back.
 - Latar dan suasana: sama.
 - Pencahayaan/warna: sama.
@@ -36,10 +43,13 @@ Tujuan: menarik perhatian dengan tetesan air yang tidak menempel.
 - Batasan: ilustrasi.
 
 ### Bagian 2 — Asal dan struktur (8–20 dtk)
+
 Tujuan: menjelaskan asal talas dan struktur mikro.
 
 #### Adegan 3 — Asal talas
+
 **Kutipan voice:** "Talas sendiri berasal dari India Selatan dan Asia Tenggara, dan sudah lama dibudidayakan di berbagai wilayah tropis. Tapi, apakah asalnya yang membuat daunnya istimewa?"
+
 - Subjek dan aksi: peta konsep India Selatan–Asia Tenggara, daun talas di tengah.
 - Latar dan suasana: peta sederhana, hijau.
 - Pencahayaan/warna: lembut.
@@ -51,7 +61,9 @@ Tujuan: menjelaskan asal talas dan struktur mikro.
 - Batasan: peta konsep, bukan data geospasial.
 
 #### Adegan 4 — Struktur sarang lebah
+
 **Kutipan voice:** "Permukaan daun talas ternyata memiliki struktur mikro berbentuk sarang lebah, dua tingkat, bukan sekadar halus, berbeda dengan daun teratai yang berstruktur pilar. Bagaimana struktur kecil ini bisa menolak air?"
+
 - Subjek dan aksi: visualisasi mikroskopik honeycomb dua tingkat, kontras dengan pilar teratai.
 - Latar dan suasana: latar gelap mikroskop.
 - Pencahayaan/warna: biru-putih.
@@ -63,7 +75,9 @@ Tujuan: menjelaskan asal talas dan struktur mikro.
 - Batasan: ilustrasi mikroskopik, bukan foto SEM asli.
 
 #### Adegan 5 — Lilin dan kontak
+
 **Kutipan voice:** "Struktur ini bekerja bersama lapisan lilin alami pada daun, sehingga air hampir hanya menyentuh ujung-ujung struktur tersebut. Lalu, apa yang terjadi pada tetesan air?"
+
 - Subjek dan aksi: lapisan lilin, tetesan menyentuh ujung struktur.
 - Latar dan suasana: mikroskopik.
 - Pencahayaan/warna: biru-putih.
@@ -75,10 +89,13 @@ Tujuan: menjelaskan asal talas dan struktur mikro.
 - Batasan: ilustrasi.
 
 ### Bagian 3 — Hasil dan penutup (20–35 dtk)
+
 Tujuan: menyimpulkan sudut kontak, pantulan, dan self-cleaning.
 
 #### Adegan 6 — Sudut kontak
+
 **Kutipan voice:** "Hasilnya? Tetesan air membentuk sudut kontak sekitar 150 derajat... dan pada kecepatan tumbukan tertentu, tetesan itu bahkan memantul!"
+
 - Subjek dan aksi: diagram sudut kontak ~150°, tetesan memantul.
 - Latar dan suasana: latar bersih.
 - Pencahayaan/warna: biru-putih.
@@ -90,7 +107,9 @@ Tujuan: menyimpulkan sudut kontak, pantulan, dan self-cleaning.
 - Batasan: diagram, bukan data asli.
 
 #### Adegan 7 — Self-cleaning
+
 **Kutipan voice:** "Dan ketika tetesan air menggelinding, partikel kotoran ikut terbawa... bukankah ini yang membuat daun talas tetap tampak bersih setelah hujan?"
+
 - Subjek dan aksi: tetesan menggelinding membawa partikel kotoran.
 - Latar dan suasana: daun bersih setelah hujan.
 - Pencahayaan/warna: hijau segar.
@@ -102,7 +121,9 @@ Tujuan: menyimpulkan sudut kontak, pantulan, dan self-cleaning.
 - Batasan: ilustrasi.
 
 #### Adegan 8 — Penutup
+
 **Kutipan voice:** "Jadi, air tidak "ditolak" oleh daun talas, ia hanya tidak menemukan tempat untuk menempel. Dan inilah alasan sederhana... mengapa daun talas tetap tampak bersih setelah hujan."
+
 - Subjek dan aksi: daun talas bersih, tetesan menggelinding keluar frame.
 - Latar dan suasana: kebun cerah.
 - Pencahayaan/warna: hangat.

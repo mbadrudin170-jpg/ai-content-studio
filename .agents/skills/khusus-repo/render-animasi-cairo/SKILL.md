@@ -51,6 +51,7 @@ Menjaga karakter, objek, latar, dan gaya animasi tetap sesuai rancangan melalui 
 ### 1. Video animasi procedural (default untuk generate video)
 
 Bila video dihasilkan dengan renderer Python (mis. PyCairo/FFmpeg), hasilkan keduanya:
+
 1. **Dokumen referensi Markdown** di `visual/` pada folder topik, berisi desain, aturan konsistensi, potongan kode, prompt Claude Code. Nama menjelaskan isi, mis. `visual/karakter.md`, `visual/objek.md`, `visual/latar.md`, atau `visual/prompt-animasi.md`. Buat hanya dokumen yang dibutuhkan.
 2. **Skrip Python lengkap** yang merender/menghasilkan video, disimpan sebagai teks di repository, mis. `visual/<slug>_render.py`. Skrip harus dapat dijalankan ulang dan memakai helper/renderer yang benar-benar tersedia. Jangan menduplikasi helper atau membuat sistem gambar baru bila renderer sudah menyediakan fungsi yang sesuai.
 
@@ -72,6 +73,7 @@ Jika pengguna hanya meminta rancangan karakter/objek/visual/prompt untuk Claude 
 Setiap video yang dihasilkan menghasilkan satu skill referensi dengan pola `video-<slug>` di `.agents/skills/khusus-repo/` dan entri di `.agents/rules/skill_index/khusus-repo.md`. Skill ini referensi visual untuk konten mendatang, bukan untuk meregenerate video yang sama. Bersama dokumen referensi Markdown dan skrip Python, ini menyelesaikan tiga keluaran generate video: video di luar repository, skrip Python di repository sebagai teks, dan skill referensi per video.
 
 Isi skill tersebut memuat:
+
 - Konsep visual satu baris, gaya, palet, rasio.
 - Desain karakter/objek/latar dan aturan konsistensi.
 - Daftar adegan/shot beserta prompt dan timing.
@@ -84,6 +86,7 @@ Nama skill hanya huruf kecil, angka, tanda hubung. Daftarkan skill baru di indek
 ## Struktur isi dokumen referensi
 
 Pilih bagian relevan. Dokumen referensi karakter, misalnya, dapat memuat:
+
 1. **Tujuan dan penggunaan** — fungsi karakter serta adegan/topik tempat karakter digunakan.
 2. **Deskripsi visual** — bentuk kepala, wajah, rambut, tubuh, pakaian, warna, proporsi, ciri pembeda.
 3. **Aturan konsistensi** — detail yang tidak boleh berubah antaradegan dan variasi yang diperbolehkan.
@@ -98,6 +101,7 @@ Jangan menambahkan bagian yang tidak relevan hanya untuk memenuhi daftar.
 ## Standar potongan kode referensi
 
 Potongan kode harus cukup konkret untuk mengurangi penafsiran bebas oleh Claude Code.
+
 - Tampilkan fungsi utuh untuk satu bagian visual yang sedang dijelaskan, bukan pseudocode.
 - Gunakan nama fungsi, parameter, pola pemanggilan konsisten dengan renderer proyek.
 - Jelaskan dependensi yang diperlukan, seperti helper gambar, konstanta warna, ukuran, atau koordinat.
@@ -134,6 +138,7 @@ Contoh tersebut hanya menunjukkan tingkat kekonkretan yang diharapkan. Sebelum d
 ## Standar prompt untuk Claude Code
 
 Prompt di dokumen Markdown harus mengarahkan Claude Code untuk:
+
 1. Membaca dokumen referensi visual, `arahan-video.md`, dan naskah final yang relevan sebelum menulis kode.
 2. Menggunakan potongan kode sebagai acuan implementasi, bukan sekadar inspirasi yang boleh diabaikan.
 3. Mempertahankan ciri karakter, proporsi, warna, pakaian, dan detail pembeda pada seluruh adegan.
@@ -150,6 +155,7 @@ Jika potongan kode tidak kompatibel dengan renderer aktual, Claude Code harus me
 Renderer menggunakan Python 3, PyCairo (`cairo`), NumPy, dan FFmpeg untuk enkode MP4. Pastikan struktur aktual proyek diperiksa sebelum menggunakan/menambah helper.
 
 Pola umum yang dapat dijadikan acuan:
+
 - Ukuran kanvas dan FPS ditentukan oleh kebutuhan produksi.
 - Fungsi gambar dasar seperti `rect`, `circ`, `line`, dan `text` digunakan ulang jika tersedia.
 - Fungsi adegan menerima Cairo context, waktu lokal adegan, dan durasi.
@@ -167,6 +173,7 @@ Jangan menganggap nama, parameter, atau implementasi helper di atas pasti tersed
 4. Setiap bagian naskah harus memiliki cakupan visual yang sesuai.
 5. Jika naskah berubah, periksa kembali adegan dan referensi yang terdampak.
 6. Karakter, properti, lokasi, dan gaya visual harus konsisten sepanjang video.
+
 - Model rujukan visual video panjang: `pola standar/arahan-video.md` — panduan kontinuitas karakter pada tiga usia, pakaian, lokasi, palet warna, bahasa kamera, visual abstrak, musik, ambience; struktur per adegan dengan kutipan voice persis dan pemeriksaan sinkronisasi `LULUS`/`GAGAL`.
 
 ## Penyimpanan dan batas repository

@@ -12,6 +12,7 @@
 - Semua visual yang menggambarkan fakta harus sesuai sumber; rekonstruksi makam Mesir ditandai sebagai ilustrasi, bukan rekaman dokumenter.
 - Semua hasil gambar, animasi, dan render disimpan lokal di luar repository.
 - Subtitle: ikuti standar di `arahan-video-konsisten` (teks singkat dan sinkron, batas baris/kata, kata muncul bersamaan, posisi aman dari 40% bagian bawah, tanpa mengubah isi naskah).
+
 ## Struktur bagian
 
 ### Bagian 1 — Hook dan klaim populer (0–7 detik)

@@ -12,4 +12,3 @@ Background scene harus menarik sebaik mungkin, memakai gradient, dan menyesuaika
 buat penonton betah untuk melihat video nya hingga akhir,
 
 guanakan transisi yang halus dan tidak monoton.
-

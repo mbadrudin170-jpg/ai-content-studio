@@ -1,4 +1,3 @@
-
 Konon, madu yang ditemukan di makam Mesir kuno masih bisa dimakan setelah ribuan tahun. Benarkah?
 
 Madu memang dikenal sangat tahan lama. Rahasianya ada pada kandungan gula yang tinggi dan sedikitnya air yang tersedia bagi mikroba. Kondisi ini membuat banyak mikroorganisme sulit berkembang.

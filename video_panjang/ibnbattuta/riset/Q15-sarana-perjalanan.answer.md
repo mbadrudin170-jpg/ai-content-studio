@@ -8,13 +8,13 @@
 
 ### 1. Sarana transportasi yang disebut [FAKTA]
 
-| Sarana | Digunakan di wilayah/kondisi | Episode | Sumber |
-|--------|---------------------------|---------|--------|
-| Berjalan kaki | Daratan, kota, pegunungan | Selama perjalanan, tidak semua rute | Fordham (berjalan dari Tangier, melalui kota-kota) |
-| Unca | Gurun Sahara, caravan perdagangan | Sijilmasa ke Taghaza (25 hari), Taghaza ke Walata, Walata ke Sungai Niger | ORIAS Klaim 11 |
-| Kuda | Daratan, Maladewa (dibawa seperti raja), perjalanan akhir di Maroko | Maladewa (dibawa dalam duyun atau berkuda), Takadda ke Tawat (dua ekor kuda) | ORIAS Klaim 8; ARAMCO World Part 3 |
-| Duyun | Maladewa (kota Male) | Dibawa dalam duyun seperti raja/ratu | ORIAS Klaim 8 |
-| Kapal | Laut, pelabuhan | Calicut (badawi, tenggelam), India ke China, Taza ke Tangier (qurqura Tunisia), Spanyol ke India (junk India) | ORIAS Klaim 7; ARAMCO World Part 3 |
+| Sarana        | Digunakan di wilayah/kondisi                                        | Episode                                                                                                       | Sumber                                             |
+| ------------- | ------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- | -------------------------------------------------- |
+| Berjalan kaki | Daratan, kota, pegunungan                                           | Selama perjalanan, tidak semua rute                                                                           | Fordham (berjalan dari Tangier, melalui kota-kota) |
+| Unca          | Gurun Sahara, caravan perdagangan                                   | Sijilmasa ke Taghaza (25 hari), Taghaza ke Walata, Walata ke Sungai Niger                                     | ORIAS Klaim 11                                     |
+| Kuda          | Daratan, Maladewa (dibawa seperti raja), perjalanan akhir di Maroko | Maladewa (dibawa dalam duyun atau berkuda), Takadda ke Tawat (dua ekor kuda)                                  | ORIAS Klaim 8; ARAMCO World Part 3                 |
+| Duyun         | Maladewa (kota Male)                                                | Dibawa dalam duyun seperti raja/ratu                                                                          | ORIAS Klaim 8                                      |
+| Kapal         | Laut, pelabuhan                                                     | Calicut (badawi, tenggelam), India ke China, Taza ke Tangier (qurqura Tunisia), Spanyol ke India (junk India) | ORIAS Klaim 7; ARAMCO World Part 3                 |
 
 ### 2. Detail episode per laut [FAKTA]
 

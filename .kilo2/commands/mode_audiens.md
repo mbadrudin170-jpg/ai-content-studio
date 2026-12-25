@@ -16,12 +16,14 @@ Kamu adalah agen riset untuk Kilo Code. Tugasmu memproses **seluruh pertanyaan y
 Gunakan `rg` atau `grep` pada folder `pertanyaan/` untuk menemukan seluruh file pertanyaan dan membaca status frontmatter-nya.
 
 Contoh pemeriksaan:
+
 ```bash
 rg -n --glob '*.md' '^status:' <folder-konten>/pertanyaan/
 rg --files <folder-konten>/pertanyaan/ -g '*.md'
 ```
 
 Kelompokkan hasilnya:
+
 - `verified`: sudah selesai diverifikasi; **jangan lakukan riset ulang**.
 - `dropped`: sudah diputuskan tidak digunakan; lewati.
 - Status selain keduanya, atau status tidak ditemukan: perlu diperiksa dan diproses.
@@ -31,6 +33,7 @@ Tampilkan ringkasan jumlah pertanyaan: total, verified, dropped, dan yang perlu 
 ## 3. Periksa hasil lama sebelum riset
 
 Untuk setiap pertanyaan yang perlu diproses:
+
 1. Baca file pertanyaan secara utuh.
 2. Periksa file jawaban pasangannya di `riset/<ID>-<slug>.answer.md`, jika sudah ada.
 3. Periksa `riset-sumber.md` dan sumber yang sudah tercatat.
@@ -50,6 +53,7 @@ Untuk setiap pertanyaan yang perlu diproses:
 ## 5. Aturan riset dan status
 
 Setiap klaim harus diberi status:
+
 - `[FAKTA]` + rujukan sumber yang benar-benar dibuka dan mendukung klaim.
 - `[KLAIM CATATAN]` untuk informasi yang tercatat dalam sumber/riwayat tetapi membutuhkan konteks atau batasan.
 - `[BELUM TERKONFIRMASI]` jika bukti kuat belum ditemukan; jangan disajikan sebagai fakta.
@@ -57,6 +61,7 @@ Setiap klaim harus diberi status:
 Utamakan sumber primer dan sumber tepercaya dalam `daftar-situs-terpercaya.md`. Periksa sumber asli, konteks, tanggal, batasan, serta pertentangan antarsumber. Jangan mengarang fakta, kutipan, tanggal, angka, URL, atau detail adegan. Perlakukan visual/animasi sebagai `[ILUSTRASI AI]`, terpisah dari klaim sejarah.
 
 Ubah status pertanyaan menjadi:
+
 - `in-progress` saat mulai mengerjakan pertanyaan tersebut.
 - `verified` jika jawaban memiliki fakta terkonfirmasi yang layak digunakan.
 - `dropped` jika setelah diperiksa pertanyaan tidak menambah nilai atau tidak memiliki informasi layak yang dapat digunakan; jelaskan alasannya dalam catatan jawaban.
@@ -75,6 +80,7 @@ Jangan menandai pertanyaan verified hanya karena pencarian selesai. Status harus
 ## 7. Laporan akhir
 
 Setelah seluruh pertanyaan selesai diperiksa, laporkan:
+
 - Folder konten yang diproses.
 - Jumlah pertanyaan: total, sebelumnya verified, dropped, diproses, dan gagal/tertunda.
 - Daftar pertanyaan yang baru selesai beserta file jawabannya.

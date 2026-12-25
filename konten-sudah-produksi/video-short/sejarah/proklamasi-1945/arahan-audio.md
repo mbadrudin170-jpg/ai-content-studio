@@ -4,14 +4,14 @@ Dokumen panduan karakter dan performa narator. BUKAN file siap-tempel TTS. Tidak
 
 ## Karakter dasar suara
 
-| Elemen | Spesifikasi |
-|---|---|
+| Elemen           | Spesifikasi                                                                      |
+| ---------------- | -------------------------------------------------------------------------------- |
 | Usia kesan suara | Dewasa awal hingga pertengahan (35–45 tahun), terdengar matang dan berpengalaman |
-| Warna/timbre | Hangat, jernih, tidak terlalu tebal atau terlalu tipis |
-| Kehangatan | Tinggi, mendekatkan diri pada pendengar |
-| Kejernihan | Tinggi, setiap kata terdengar jelas tanpa bergeser |
-| Kedalaman | Sedang, tidak terlalu rendah (bass) maupun terlalu tinggi |
-| Wibawa | Tinggi, terdengar seperti seseorang yang berwenang tetapi tidak sombong |
+| Warna/timbre     | Hangat, jernih, tidak terlalu tebal atau terlalu tipis                           |
+| Kehangatan       | Tinggi, mendekatkan diri pada pendengar                                          |
+| Kejernihan       | Tinggi, setiap kata terdengar jelas tanpa bergeser                               |
+| Kedalaman        | Sedang, tidak terlalu rendah (bass) maupun terlalu tinggi                        |
+| Wibawa           | Tinggi, terdengar seperti seseorang yang berwenang tetapi tidak sombong          |
 
 ## Bahasa, pelafalan, dan aksen
 
@@ -41,13 +41,13 @@ Dokumen panduan karakter dan performa narator. BUKAN file siap-tempel TTS. Tidak
 
 ## Emosi dan delivery per bagian/paragraf
 
-| Bagian naskah | Emosi | Delivery | Keterangan |
-|---|---|---|---|
-| Episode 1 — Pembukaan dan perayaan | Hangat, menghargai | Sedang; nada naik ringan pada "17 Agustus 1945" dan "pukul sepuluh pagi"; penekanan pada "kemerdekaan Indonesia" | Membuka dengan ajakan menghargai |
-| Episode 2 — Latar dan dua pendapat | Serius, tegang; lalu kontras semangat vs khawatir | Sedang–lambat untuk bom dan PPKI; penekanan pada "6 Agustus" (Hiroshima), "9 Agustus 1945" (Nagasaki), dan "7 Agustus 1945" (pergantian BPUPK→PPKI); cepat pada bagian pemuda, lambat pada golongan tua | Menyelaraskan nada dengan situasi tegang |
-| Episode 3 — Rengasdengklok dan penulisan naskah | Emosional, dramatis, lalu terkonsentrasi | Cepat pada debat, lambat pada mediasi dan proses menulis | Nada naik pada "debat yang panas"; nada tenang untuk penulisan |
-| Episode 4 — Negara, berita, dan pengakuan | Informatif, serius, historis | Sedang; lebih lambat pada tanggal dan istilah de jure/de facto | Nada menjelaskan dampak dan pengakuan |
-| Episode 5 — Warisan dan penutup | Menghargai, sunyi, harapan | Lambat pada monumen dan refleksi; naik ringan pada ajakan akhir | Penutup dengan ajakan menghargai |
+| Bagian naskah                                   | Emosi                                             | Delivery                                                                                                                                                                                                | Keterangan                                                     |
+| ----------------------------------------------- | ------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------- |
+| Episode 1 — Pembukaan dan perayaan              | Hangat, menghargai                                | Sedang; nada naik ringan pada "17 Agustus 1945" dan "pukul sepuluh pagi"; penekanan pada "kemerdekaan Indonesia"                                                                                        | Membuka dengan ajakan menghargai                               |
+| Episode 2 — Latar dan dua pendapat              | Serius, tegang; lalu kontras semangat vs khawatir | Sedang–lambat untuk bom dan PPKI; penekanan pada "6 Agustus" (Hiroshima), "9 Agustus 1945" (Nagasaki), dan "7 Agustus 1945" (pergantian BPUPK→PPKI); cepat pada bagian pemuda, lambat pada golongan tua | Menyelaraskan nada dengan situasi tegang                       |
+| Episode 3 — Rengasdengklok dan penulisan naskah | Emosional, dramatis, lalu terkonsentrasi          | Cepat pada debat, lambat pada mediasi dan proses menulis                                                                                                                                                | Nada naik pada "debat yang panas"; nada tenang untuk penulisan |
+| Episode 4 — Negara, berita, dan pengakuan       | Informatif, serius, historis                      | Sedang; lebih lambat pada tanggal dan istilah de jure/de facto                                                                                                                                          | Nada menjelaskan dampak dan pengakuan                          |
+| Episode 5 — Warisan dan penutup                 | Menghargai, sunyi, harapan                        | Lambat pada monumen dan refleksi; naik ringan pada ajakan akhir                                                                                                                                         | Penutup dengan ajakan menghargai                               |
 
 ## Konsistensi karakter suara dari awal sampai akhir
 

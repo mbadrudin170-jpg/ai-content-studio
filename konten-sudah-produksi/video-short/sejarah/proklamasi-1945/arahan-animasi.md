@@ -5,6 +5,7 @@ Anda adalah direktur animasi dan audio untuk lima video pendek/Shorts berdurasi 
 Baca `naskah-voice.md`, `arahan-video.md`, dan `riset-sumber.md` sebelum mengerjakan. Jangan membuat wajah tokoh spesifik, dokumen resmi palsu, atau detail yang tidak didukung naskah/riset.
 
 ## Tugas
+
 Gunakan animasi 3D sebisa mungkin (prioritaskan visual dengan kedalaman/ruang; bila terpaksa 2D, catat alasan dan pertahankan konsistensi gaya). Untuk setiap adegan di `arahan-video.md`, hasilkan arahan animasi dan audio pendukung yang sesuai, dengan format:
 
 1. Nomor adegan dan fungsi.
@@ -26,6 +27,7 @@ Gunakan animasi 3D sebisa mungkin (prioritaskan visual dengan kedalaman/ruang; b
 - Subtitle tanpa background, kontras tinggi; bila latar ramai, gunakan drop shadow tipis atau gelang transparan, bukan menambah lapisan visual yang ramai.
 
 ## Batasan
+
 - Atribut pakaian karakter: gunakan hanya yang disebut naskah/riset atau sumber pendukung. Untuk adegan pembacaan, setelan jas putih; pembaca memakai peci hitam, teman tanpa peci. Jangan menambahkan detail seragam atau aksesori lain yang tidak didukung sumber.
 - Jangan meniru storyboard, prompt, kamera, komposisi, atau detail visual utama yang menjadi tanggung jawab `arahan-video.md`.
 - Jangan menduplikasi atau mengganti storyboard, prompt, komposisi, kamera, transisi, maupun detail visual utama.
@@ -34,6 +36,7 @@ Gunakan animasi 3D sebisa mungkin (prioritaskan visual dengan kedalaman/ruang; b
 - Tidak ada dialog tambahan atau narasi baru di luar `naskah-voice.md`.
 
 ## Keluaran yang diharapkan
+
 - Arahan animasi per adegan dalam format terstruktur.
 - Musik latar, ambience, SFX umum, sinkronisasi, dan mixing per adegan.
 - Prinsip gerak objek/karakter yang konsisten dengan `arahan-video.md`.

@@ -3,5 +3,6 @@
 Status: draft, belum disetujui pengguna.
 
 ## Karakter dasar suara
+
 - Hangat, jernih, informatif, tempo sedang.
 - Formalitas sedang; sesuai topik edukasi.

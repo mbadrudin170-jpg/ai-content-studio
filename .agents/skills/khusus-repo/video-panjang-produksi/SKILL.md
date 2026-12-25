@@ -53,6 +53,7 @@ Gunakan skill `verifikasi-fakta-dan-sumber`. Pecah topik menjadi klaim yang dapa
 ### 3. Susun kerangka pembahasan
 
 Buat struktur yang membantu penonton memahami topik dari awal sampai akhir. Tulis ke `kerangka.md` dengan pola `pola standar/kerangka.md`:
+
 - Brief (asumsi): tujuan, audiens, topik, sudut pembahasan, cakupan, format, asumsi yang perlu dikonfirmasi pengguna;
 - Struktur bagian: setiap bagian dengan Tujuan, isi, dan sumber/klaim;
 - Catatan verifikasi dan batasan;
@@ -91,6 +92,7 @@ Pilih bagian yang memiliki konteks cukup dan dapat dipahami sendiri. Catat titik
 ## File proyek
 
 Untuk setiap topik video panjang, siapkan semua file sesuai pola `pola standar/`:
+
 - `brief.md`: standar istilah, batas format, aturan wajib Kilo Code;
 - `naskah.md`: teks ucapan final saja;
 - `kerangka.md`: outline pembahasan dengan struktur bagian;
@@ -105,6 +107,7 @@ Jangan buat folder Shorts atau simpan media di repository.
 ## Format paket produksi
 
 Sesuaikan keluaran dengan permintaan. Untuk paket lengkap, susun:
+
 1. Brief dan tujuan (`brief.md`).
 2. Hasil riset serta batasan fakta (`riset-sumber.md`).
 3. Kerangka pembahasan (`kerangka.md`).

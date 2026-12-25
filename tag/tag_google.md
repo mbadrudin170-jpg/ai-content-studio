@@ -10,18 +10,20 @@ Panduan tag dan cara penggunaan untuk model TTS Gemini (Gemini 3.8 Flash TTS / F
 
 ## Style field vs inline tags
 
-| Lingkup | Lokasi | Contoh |
-|---|---|---|
-| Turn-level (berkelanjutan sepanjang turn) | `speech_metadata.style` | `"angry tone"`, `"speaking rapidly"`, `"out of breath"`, `"whispers"`, `"sarcastic"` |
-| Point-in-time (terjadi pada kata tertentu) | Inline di `text` (`<...>`) | `"<cough> Thank you all for coming tonight! <throat-clearing> As I was saying..."` |
+| Lingkup                                    | Lokasi                     | Contoh                                                                               |
+| ------------------------------------------ | -------------------------- | ------------------------------------------------------------------------------------ |
+| Turn-level (berkelanjutan sepanjang turn)  | `speech_metadata.style`    | `"angry tone"`, `"speaking rapidly"`, `"out of breath"`, `"whispers"`, `"sarcastic"` |
+| Point-in-time (terjadi pada kata tertentu) | Inline di `text` (`<...>`) | `"<cough> Thank you all for coming tonight! <throat-clearing> As I was saying..."`   |
 
 Aturan:
+
 - **Turn-level (`speech_metadata.style`)**: emosi, prosodi, tempo keseluruhan, gaya bicara. Gunakan untuk persona stabil; `style` hanya untuk penyesuaian per turn.
 - **Point-in-time (inline)**: burst vokal non-ucapan, napas, jeda. Gunakan `<...>` untuk kualitas audio terbaik. Gunakan vokalisasi manusia, bukan efek suara non-vokal.
 
 ## Pengaturan tempo dan jeda (pacing/pauses)
 
 Tiga level kontrol ritme dan keheningan:
+
 1. **Tanda baca dan elipsis**: koma, dash (`--`), elipsis (`...`) untuk keraguan natural.
 2. **Inline pause tags**: `<short pause>` atau `<long pause>` di titik jeda. Contoh: `"Hold on, let me think... <short pause> Alright, I've got it."`
 3. **Turn-level pace**: `"style": "speaking rapidly"` atau `"style": "speaking slowly"` untuk laju bicara seluruh turn.
@@ -38,26 +40,26 @@ Kapitalisasi kata dalam transkrip, bersama tanda baca dan inline tags, untuk men
 
 Letakkan vokalisasi manusia non-ucapan inline dalam `<...>` pada titik terjadinya. Gunakan vokalisasi manusia, bukan efek suara non-vokal (misalnya tepuk tangan). Tag vokal yang direkomendasikan (artinya):
 
-| Tag | Arti singkat | Tag | Arti singkat |
-|---|---|---|---|
-| `<argh>` | seru kesal/sakit | `<breath>` | tarik napas ringan |
-| `<heavy breath>` | napas berat | `<exhales>` | menghembuskan napas |
-| `<cackle>` | tawa cekikikan | `<cheer>` | sorak semangat |
-| `<chuckle>` / `<chuckles>` | senyum tawa kecil | `<cough>` | batuk |
-| `<cry>` | menangis | `<gasp>` | terkejut/terengah |
-| `<giggle>` | cekikikan | `<groan>` | erangan |
-| `<growl>` | mendengus/gertak | `<grunt>` | desahan pendek |
-| `<grr>` | geraman | `<hiss>` | mendesis |
-| `<laugh>` / `<laughter>` | tawa | `<moan>` | rintihan |
-| `<pant>` | terengah-engah | `<pff>` / `<phew>` | lega/desah |
-| `<scream>` | teriak | `<shout>` | berseru |
-| `<shriek>` | jeritan | `<sigh>` / `<sighs>` | menghela napas |
-| `<sneeze>` | bersin | `<snicker>` | tawa sinis |
-| `<snort>` | mendengus | `<sob>` | isak |
-| `<throat-clearing>` | bersihkan tenggorokan | `<tsk>` | cecak/desah |
-| `<whimper>` | merintih | `<whispers>` / `<whispering>` | berbisik |
-| `<yawn>` | menguap | `<short pause>` | jeda singkat |
-| `<long pause>` | jeda panjang |   |   |
+| Tag                        | Arti singkat          | Tag                           | Arti singkat        |
+| -------------------------- | --------------------- | ----------------------------- | ------------------- |
+| `<argh>`                   | seru kesal/sakit      | `<breath>`                    | tarik napas ringan  |
+| `<heavy breath>`           | napas berat           | `<exhales>`                   | menghembuskan napas |
+| `<cackle>`                 | tawa cekikikan        | `<cheer>`                     | sorak semangat      |
+| `<chuckle>` / `<chuckles>` | senyum tawa kecil     | `<cough>`                     | batuk               |
+| `<cry>`                    | menangis              | `<gasp>`                      | terkejut/terengah   |
+| `<giggle>`                 | cekikikan             | `<groan>`                     | erangan             |
+| `<growl>`                  | mendengus/gertak      | `<grunt>`                     | desahan pendek      |
+| `<grr>`                    | geraman               | `<hiss>`                      | mendesis            |
+| `<laugh>` / `<laughter>`   | tawa                  | `<moan>`                      | rintihan            |
+| `<pant>`                   | terengah-engah        | `<pff>` / `<phew>`            | lega/desah          |
+| `<scream>`                 | teriak                | `<shout>`                     | berseru             |
+| `<shriek>`                 | jeritan               | `<sigh>` / `<sighs>`          | menghela napas      |
+| `<sneeze>`                 | bersin                | `<snicker>`                   | tawa sinis          |
+| `<snort>`                  | mendengus             | `<sob>`                       | isak                |
+| `<throat-clearing>`        | bersihkan tenggorokan | `<tsk>`                       | cecak/desah         |
+| `<whimper>`                | merintih              | `<whispers>` / `<whispering>` | berbisik            |
+| `<yawn>`                   | menguap               | `<short pause>`               | jeda singkat        |
+| `<long pause>`             | jeda panjang          |                               |                     |
 
 Catatan: Jika transkrip bukan bahasa Inggris, tetap gunakan inline tags dalam bahasa Inggris untuk hasil terbaik.
 
@@ -97,17 +99,22 @@ Dalam dialog multi-speaker, bungkus reaksi pendengar dengan tanda pipa `|reactio
 
 ```json
 {
-  "contents": [{
-    "role": "user",
-    "parts": [{
-      "text": "Wait... <short pause> did you hear that? <gasp> Someone's at the door.",
-      "speechMetadata": {"style": "whispered, nervous"}
-    }]
-  }],
+  "contents": [
+    {
+      "role": "user",
+      "parts": [
+        {
+          "text": "Wait... <short pause> did you hear that? <gasp> Someone's at the door.",
+          "speechMetadata": { "style": "whispered, nervous" }
+        }
+      ]
+    }
+  ],
   "generationConfig": {
     "responseModalities": ["AUDIO"],
-    "speechConfig": {"voiceConfig": {"voice": "Kore"}}
+    "speechConfig": { "voiceConfig": { "voice": "Kore" } }
   }
 }
 ```
+
 path: /home/thefarmercompanyba/video_short/tag/tag_google.md

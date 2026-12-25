@@ -9,6 +9,7 @@ Menemukan dan menyeleksi ide konten baru sesuai format video yang dipilih penggu
 Sebelum melakukan pencarian, tanyakan kepada pengguna melalui tool `question`:
 
 **Konten untuk format video yang mana?**
+
 1. Video panjang
 2. Video pendek (Shorts)
 
@@ -26,6 +27,7 @@ Gunakan alur pencarian pada bagian "Cari Topik Video Panjang" di command ini seb
 6. Sajikan shortlist kandidat terbaik. Jangan memulai produksi atau membuat folder/video panjang atau video short sebelum pengguna memilih.
 
 Untuk setiap kandidat, tampilkan:
+
 - Judul sementara dan kategori (Trending/Evergreen).
 - Sudut pembahasan dan pertanyaan utama video.
 - Mengapa topik menarik bagi orang awam.
@@ -39,6 +41,7 @@ Untuk setiap kandidat, tampilkan:
 Setelah pengguna memilih Shorts, tanyakan sumber kontennya sebelum melakukan pencarian:
 
 **Shorts ingin dibuat dari mana?**
+
 1. Dari topik/video panjang — mencari bagian yang cocok untuk dijadikan klip dari materi master.
 2. Dari topik baru — mencari ide konten Shorts mandiri yang tidak harus berasal dari video panjang.
 

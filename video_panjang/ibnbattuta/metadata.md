@@ -15,7 +15,7 @@ Ibnu Battuta: Hakim Tangier yang Melintasi 44 Negara dalam 29 Tahun
 
 ### Deskripsi
 
-Seorang qadi muda dari Tangier berangkat untuk haji pada 1325 dan pulang 29 tahun kemudian setelah melintasi sekitar 75 ribu batu melalui sekitar 44 negara modern. Cerita tentang perjalanan, hukum, dan keandalan catatan perjalanan *Rihla* yang ditulis bersama Ibn Juzayy di Fez.
+Seorang qadi muda dari Tangier berangkat untuk haji pada 1325 dan pulang 29 tahun kemudian setelah melintasi sekitar 75 ribu batu melalui sekitar 44 negara modern. Cerita tentang perjalanan, hukum, dan keandalan catatan perjalanan _Rihla_ yang ditulis bersama Ibn Juzayy di Fez.
 
 #IbnuBattuta #Sejarah #Perjalanan #Pendidikan #Rihla #AbadKe14 #Tangier #Delhi #Mali #Tiongkok
 
@@ -39,7 +39,7 @@ Ibnu Battuta: Hakim Tangier yang Melintasi 44 Negara dalam 29 Tahun
 
 ### Deskripsi
 
-Seorang qadi muda dari Tangier berangkat untuk haji pada 1325 dan pulang 29 tahun kemudian setelah melintasi sekitar 75 ribu batu melalui sekitar 44 negara modern. Cerita tentang perjalanan, hukum, dan keandalan catatan perjalanan *Rihla* yang ditulis bersama Ibn Juzayy di Fez.
+Seorang qadi muda dari Tangier berangkat untuk haji pada 1325 dan pulang 29 tahun kemudian setelah melintasi sekitar 75 ribu batu melalui sekitar 44 negara modern. Cerita tentang perjalanan, hukum, dan keandalan catatan perjalanan _Rihla_ yang ditulis bersama Ibn Juzayy di Fez.
 
 #ibnubattuta #sejarah #perjalanan #rihla #abadke14 #tangier #delhi #mali #tiongkok #pendidikan
 

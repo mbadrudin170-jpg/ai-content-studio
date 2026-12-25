@@ -48,6 +48,7 @@ Jika tugas hanya membuat/edit skill, gunakan juga `membuat-dan-edit-skill`. Jika
 ## Sumber dan prioritas
 
 Urutan prioritas:
+
 1. Permintaan pengguna + brief disepakati: tujuan, audiens, sudut pandang, cakupan, bahasa, jumlah pembicara, durasi, format, batasan.
 2. `AGENTS.md`, `README.md`, `MEMORI.md` bila ada, semua `.agents/rules/`, `topik/README.md` bila ada, materi topik relevan.
 3. `.agents/rules/SKILL_INDEX.md` dan seluruh `SKILL.md` relevan. Baca versi repository saat ini, jangan andalkan ingatan.
@@ -100,6 +101,7 @@ Prioritas isi: naskah untuk ucapan, riset untuk fakta, `arahan-video.md` untuk s
 6. Jangan mulai membuat `arahan-video.md` sebelum tahap ini selesai.
 
 Aturan naskah:
+
 - File ini hanya berisi teks ucapan final. Gunakan paragraf dan tanda baca untuk ritme/kenyamanan pembacaan, bukan hanya tata bahasa artikel; jangan menambahkan judul/heading/metadata/timestamp/label pembicara/arahan emosi/visual/kamera/musik/efek suara/prompt/catatan produksi/catatan riset/tag audio.
 - File TTS final di `naskah-generate-audio/` berisi narasi final sama dengan naskah voice ditambah tag resmi inline bila diperlukan; tidak ada heading/metadata/instruksi pemilihan suara/JSON/contoh/arahan visual/musik/editing. Tag audio hanya di file itu dan hanya dari folder `tag/`; tag tidak dimasukkan ke naskah voice. Bila satu topik punya beberapa file provider, semuanya diturunkan dari naskah dan satu arahan universal yang sama; perbedaan hanya sintaks/format/mekanisme.
 - Jangan memasukkan catatan riset/sumber/penjelasan internal ke naskah voice.
@@ -118,6 +120,7 @@ Aturan naskah:
 6. Jika file TTS final diperlukan, siapkan file di `naskah-generate-audio/` sesuai provider setelah membaca seluruh file daftar tag di folder `tag/`. Isi hanya narasi final yang cocok dengan naskah + tag resmi inline bila diperlukan; tidak ada pemilih model suara/heading/metadata/instruksi/JSON/contoh. Tag hanya untuk bagian yang dipengaruhi dan tidak dimasukkan ke naskah voice. Bila ada lebih dari satu provider, semua file memakai satu arahan universal yang sama; perbedaan hanya sintaks/format/mekanisme.
 
 Aturan arahan video:
+
 - Untuk setiap bagian/adegan relevan: nomor dan urutan, fungsi adegan, estimasi durasi, kutipan voice persis, subjek dan aksi, ekspresi dan bahasa tubuh, perubahan emosi, lokasi/latar/properti/suasana/waktu/pencahayaan, komposisi dan ukuran shot, sudut, gerakan kamera, kondisi awal, urutan gerak, kondisi akhir animasi, transisi, kesinambungan dengan adegan lain, prompt generator dan batasan/negative prompt bila didukung.
 - Jika SFX wajib muncul tepat pada kata/frasa narator, cantumkan pemicu verbatim dan posisi relatifnya pada kutipan voice, karakter suara, durasi/jeda, serta hubungan dengan aksi. `arahan-animasi.md` boleh merinci aset/fade/level/mixing tetapi wajib mengikuti titik pemicu. Tulisan SFX di layar, gerakan tambahan, getaran kamera, efek visual lain bersifat opsional; jangan anggap wajib hanya karena SFX diwajibkan.
 - Satu klip sebaiknya satu aksi utama. Jangan membuat satu shot untuk setiap kalimat otomatis; kelompokkan kalimat bila satu visual dapat menjelaskan beberapa kalimat, dan pecah bila terjadi perubahan lokasi/aksi/informasi/emosi.
@@ -133,24 +136,25 @@ Audit terpisah terhadap kedua file sebelum generate. Pemeriksaan mandiri saat me
 
 Periksa minimal:
 
-| Aspek | Kriteria lulus |
-|---|---|
-| Kutipan | Setiap kutipan di `arahan-video.md` identik dengan teks pada `naskah.md`, termasuk ejaan dan tanda baca. Normalisasi spasi boleh hanya untuk pencarian; kutipan asli tetap disimpan. |
-| Audio adegan | `arahan-animasi.md` memuat musik, ambience, SFX umum, realisasi teknis SFX terikat narasi, sinkronisasi, mixing; pemicu SFX yang harus tepat mengikuti ucapan ditetapkan di `arahan-video.md` dan tidak digeser saat implementasi. |
-| Cakupan | Seluruh bagian naskah tercakup secara visual. Tidak ada narasi terlewat dan tidak ada narasi tambahan yang hanya ada di arahan. |
-| Makna dan urutan | Makna, urutan, konteks adegan sesuai ucapan. Perubahan urutan tidak mengubah logika atau menghilangkan transisi. |
-| Timing dan durasi | Estimasi memberi ruang wajar untuk narasi, jeda, aksi. Tidak ada pemaksaan durasi/kecepatan, pengisian waktu, atau visual terlalu cepat/slow tanpa alasan. |
-| Fakta visual | Visual tidak bertentangan dengan fakta atau menggambarkan detail yang tidak diketahui sebagai fakta. Rekonstruksi/ilustrasi terlabel; grafik memakai data terverifikasi. |
-| Kontinuitas | Karakter, lokasi, properti, gaya, palet, pencahayaan, kamera, transisi konsisten. Tidak ada pergeseran identitas tanpa alasan. |
-| Kesesuaian kerangka | `kerangka.md` merepresentasikan struktur naskah terbaru: tidak ada bagian usang, tidak ada bagian penting hilang, perubahan urutan/struktur tercermin. Perubahan ejaan/tanda baca tanpa perubahan struktur tidak menuntut pembaruan kerangka. |
-| Sinkronisasi SFX terikat narasi | Setiap SFX wajib tepat mengikuti ucapan memiliki pemicu kata/frasa eksplisit di `arahan-video.md`; realisasi di `arahan-animasi.md` tidak menggeser pemicu. Elemen teks/animasi pendukung tetap opsional. |
-| Kesiapan produksi | Prompt sesuai kemampuan generator; satu aksi utama per klip; variasi visual sesuai durasi; tidak ada detail yang tidak dapat diproduksi. |
+| Aspek                           | Kriteria lulus                                                                                                                                                                                                                                |
+| ------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Kutipan                         | Setiap kutipan di `arahan-video.md` identik dengan teks pada `naskah.md`, termasuk ejaan dan tanda baca. Normalisasi spasi boleh hanya untuk pencarian; kutipan asli tetap disimpan.                                                          |
+| Audio adegan                    | `arahan-animasi.md` memuat musik, ambience, SFX umum, realisasi teknis SFX terikat narasi, sinkronisasi, mixing; pemicu SFX yang harus tepat mengikuti ucapan ditetapkan di `arahan-video.md` dan tidak digeser saat implementasi.            |
+| Cakupan                         | Seluruh bagian naskah tercakup secara visual. Tidak ada narasi terlewat dan tidak ada narasi tambahan yang hanya ada di arahan.                                                                                                               |
+| Makna dan urutan                | Makna, urutan, konteks adegan sesuai ucapan. Perubahan urutan tidak mengubah logika atau menghilangkan transisi.                                                                                                                              |
+| Timing dan durasi               | Estimasi memberi ruang wajar untuk narasi, jeda, aksi. Tidak ada pemaksaan durasi/kecepatan, pengisian waktu, atau visual terlalu cepat/slow tanpa alasan.                                                                                    |
+| Fakta visual                    | Visual tidak bertentangan dengan fakta atau menggambarkan detail yang tidak diketahui sebagai fakta. Rekonstruksi/ilustrasi terlabel; grafik memakai data terverifikasi.                                                                      |
+| Kontinuitas                     | Karakter, lokasi, properti, gaya, palet, pencahayaan, kamera, transisi konsisten. Tidak ada pergeseran identitas tanpa alasan.                                                                                                                |
+| Kesesuaian kerangka             | `kerangka.md` merepresentasikan struktur naskah terbaru: tidak ada bagian usang, tidak ada bagian penting hilang, perubahan urutan/struktur tercermin. Perubahan ejaan/tanda baca tanpa perubahan struktur tidak menuntut pembaruan kerangka. |
+| Sinkronisasi SFX terikat narasi | Setiap SFX wajib tepat mengikuti ucapan memiliki pemicu kata/frasa eksplisit di `arahan-video.md`; realisasi di `arahan-animasi.md` tidak menggeser pemicu. Elemen teks/animasi pendukung tetap opsional.                                     |
+| Kesiapan produksi               | Prompt sesuai kemampuan generator; satu aksi utama per klip; variasi visual sesuai durasi; tidak ada detail yang tidak dapat diproduksi.                                                                                                      |
 
 Keluaran `LULUS` atau `GAGAL` beserta daftar temuan spesifik: lokasi file/adegan, masalah, dampak, perbaikan yang diperlukan. Jika `GAGAL`, perbaiki file yang menjadi sumber masalah, lalu ulangi audit. Jangan lanjut ke generate sebelum seluruh pemeriksaan wajib lulus. Jangan tandai `LULUS` hanya karena self-check atau keinginan menyelesaikan tugas.
 
 ### 4. Tahap 4 — Generate dan editing
 
 Hanya setelah tahap 3 berstatus `LULUS` dan hanya untuk cakupan yang diminta:
+
 1. Generate voice dari `naskah.md` final menggunakan file TTS final di `naskah-generate-audio/` yang sesuai. Periksa pengucapan TTS, tag, pembicara, kecepatan, jeda, kenyamanan didengar.
 2. Gunakan `arahan-animasi.md` sebagai panduan produksi/editing musik latar, ambience, SFX. Terapkan titik mulai, durasi, transisi, fade, sinkronisasi sesuai aksi visual dan narasi. Atur mixing agar voice-over tetap paling jelas dan musik/SFX tidak menutupi dialog.
 3. Generate visual dari `arahan-video.md` final. Jika menggunakan renderer/kode, periksa dependensi, helper, koordinat, waktu, kontrak renderer yang benar-benar ada. Jalankan pemeriksaan/render hanya jika alat dan dependensi tersedia.
@@ -177,16 +181,16 @@ Video panjang tetap prioritas utama proyek, tapi Shorts mandiri diperbolehkan. U
 
 ## Format keluaran sesuai permintaan
 
-| Permintaan | Keluaran yang diharapkan | Batas |
-|---|---|---|
-| Membuat naskah | Tahap 1 selesai, `naskah.md` final dan status `NASKAH_FINAL` di catatan kerja | Jangan membuat arahan visual selama naskah masih direvisi |
-| Membuat arahan video | Naskah final sudah ada; `arahan-video.md` final dan status `ARAHAN_FINAL` | Jangan generate sebelum audit `LULUS` |
-| Meminta paket lengkap | Tahap 1, tahap 2, dan audit tahap 3 sesuai permintaan | Generate hanya bila diminta dan audit lulus |
-| Meminta generate video | Audit `LULUS` lebih dulu, lalu generate voice/visual, sinkron, edit, dan laporkan tiga keluaran: video di luar repo, kode Python di repo, skill referensi per video | Jika tidak lulus, hentikan dan jelaskan gerbangnya |
-| Merevisi | Identifikasi file yang berubah; terapkan kaskade; audit ulang bila perlu | Jangan menulis ulang bagian yang tidak terdampak |
-| Memeriksa/audisi | Hasil `LULUS`/`GAGAL` dengan temuan spesifik | Jangan mengedit diam-diam bila hanya diminta memeriksa |
-| Membuat Shorts | Clipping dari master atau naskah pendek mandiri; materi teks di folder topik | Tidak ada folder `shorts/`; media di luar repo |
-| Membuat/edit skill | Ikuti `membuat-dan-edit-skill` dan perbarui `SKILL_INDEX.md` | Skill baru tanpa index dianggap tidak lengkap |
+| Permintaan             | Keluaran yang diharapkan                                                                                                                                            | Batas                                                     |
+| ---------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------- |
+| Membuat naskah         | Tahap 1 selesai, `naskah.md` final dan status `NASKAH_FINAL` di catatan kerja                                                                                       | Jangan membuat arahan visual selama naskah masih direvisi |
+| Membuat arahan video   | Naskah final sudah ada; `arahan-video.md` final dan status `ARAHAN_FINAL`                                                                                           | Jangan generate sebelum audit `LULUS`                     |
+| Meminta paket lengkap  | Tahap 1, tahap 2, dan audit tahap 3 sesuai permintaan                                                                                                               | Generate hanya bila diminta dan audit lulus               |
+| Meminta generate video | Audit `LULUS` lebih dulu, lalu generate voice/visual, sinkron, edit, dan laporkan tiga keluaran: video di luar repo, kode Python di repo, skill referensi per video | Jika tidak lulus, hentikan dan jelaskan gerbangnya        |
+| Merevisi               | Identifikasi file yang berubah; terapkan kaskade; audit ulang bila perlu                                                                                            | Jangan menulis ulang bagian yang tidak terdampak          |
+| Memeriksa/audisi       | Hasil `LULUS`/`GAGAL` dengan temuan spesifik                                                                                                                        | Jangan mengedit diam-diam bila hanya diminta memeriksa    |
+| Membuat Shorts         | Clipping dari master atau naskah pendek mandiri; materi teks di folder topik                                                                                        | Tidak ada folder `shorts/`; media di luar repo            |
+| Membuat/edit skill     | Ikuti `membuat-dan-edit-skill` dan perbarui `SKILL_INDEX.md`                                                                                                        | Skill baru tanpa index dianggap tidak lengkap             |
 
 ## Pemeriksaan akhir sebelum melaporkan selesai
 

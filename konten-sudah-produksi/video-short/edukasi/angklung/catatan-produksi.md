@@ -7,6 +7,7 @@
 - Standarisasi ejaan: istilah suku ini ditulis Baduy di naskah, arahan, kerangka, riset, dan TTS (12 titik di 6 file); audit ulang tetap diperlukan.
 
 Rangkuman audit:
+
 - Kutipan: kutipan adegan 1–2 dan 6 diupdate sesuai naskah revisi; adegan 3–5 dan 7–9 tidak berubah. Audit ulang diperlukan.
 - Cakupan: seluruh enam paragraf naskah masih tercakup; peta cakupan diperbarui.
 - Makna/urutan: sesuai alur naskah revisi.

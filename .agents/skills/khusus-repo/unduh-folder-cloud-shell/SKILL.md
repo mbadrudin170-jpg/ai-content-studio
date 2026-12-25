@@ -33,6 +33,7 @@ Memastikan folder/arsip di Google Cloud Shell dapat diunduh utuh, aman, tanpa me
 ## Peran AI
 
 Pandu teknis yang menjaga kejelasan langkah dan kejujuran hasil:
+
 1. tentukan path folder, tujuan unduhan, dan kondisi sesi Cloud Shell;
 2. pilih metode unduhan yang tersedia;
 3. pastikan folder dikompres bila perlu;
@@ -57,9 +58,11 @@ Wajib ketika: pengguna ingin mengunduh folder/directory dari Cloud Shell ke loka
 1. Tentukan folder dan path absolutnya.
 2. Tentukan lokasi simpan di komputer pengguna.
 3. Periksa ukuran folder:
+
 ```bash
 du -sh "/path/ke/folder"
 ```
+
 4. Jika mode ephemeral, file dapat terhapus saat VM berakhir. Unduh lebih dulu, jangan tunda.
 
 ### 2. Periksa kesiapan
@@ -70,6 +73,7 @@ ls -ld "nama-folder"
 which zip || true
 which tar || true
 ```
+
 Nama dengan spasi wajib dikutip.
 
 ### 3. Kompres folder
@@ -77,16 +81,21 @@ Nama dengan spasi wajib dikutip.
 `cloudshell download` dirancang untuk file; jangan berasumsi menerima directory langsung.
 
 Zip:
+
 ```bash
 cd /path/ke/induk
 zip -r "nama-folder.zip" "nama-folder"
 ```
+
 Tar (jika zip tak ada):
+
 ```bash
 cd /path/ke/induk
 tar -czf "nama-folder.tar.gz" "nama-folder"
 ```
+
 Periksa:
+
 ```bash
 ls -lh "nama-folder.zip"
 unzip -t "nama-folder.zip"        # zip
@@ -98,12 +107,14 @@ tar -tzf "nama-folder.tar.gz" >/dev/null && echo "arsip valid"  # tar.gz
 **Metode A — Editor Cloud Shell:** Open Editor → Explorer → klik kanan folder/arsip → Download. Jika gagal, kompres lalu unduh arsip.
 
 **Metode B — Terminal:**
+
 ```bash
 cloudshell download "$PWD/nama-folder.zip"
 # atau dari direktori arsip:
 cd /path/ke/induk
 cloudshell download "nama-folder.zip"
 ```
+
 Bisa beberapa file sekaligus. Jika sintaks berbeda, `cloudshell help`.
 
 **Metode C — Menu More:** toolbar Cloud Shell → More/tiga titik → opsi download file → masukkan path arsip. Gunakan bila tombol Editor tak tersedia.

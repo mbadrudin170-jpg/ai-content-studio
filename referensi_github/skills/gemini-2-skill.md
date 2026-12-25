@@ -13,10 +13,10 @@ This skill standardizes how to extract hook contrast, escalating obstacles, turn
 
 ## When to Use
 
-* Analyzing an uploaded narrative short-form video (15 to 180 seconds) as a reference
-* Extracting a hook, struggle, turning-point discovery, transformation, and callback payoff structure
-* Generating a Python pipeline for metadata, shot/cut detection, keyframe extraction, and Markdown/JSON reporting
-* Auditing story framing, credibility, and captions before adapting a format for Reels, Shorts, or TikTok
+- Analyzing an uploaded narrative short-form video (15 to 180 seconds) as a reference
+- Extracting a hook, struggle, turning-point discovery, transformation, and callback payoff structure
+- Generating a Python pipeline for metadata, shot/cut detection, keyframe extraction, and Markdown/JSON reporting
+- Auditing story framing, credibility, and captions before adapting a format for Reels, Shorts, or TikTok
 
 ## Steps
 
@@ -28,6 +28,6 @@ This skill standardizes how to extract hook contrast, escalating obstacles, turn
 
 ## Gotchas
 
-* Do not treat unverified inspirational stories or fables as documented facts without framing or disclaimers.
-* Keep narration sentences punchy and visual-first so 9:16 viewers stay engaged past the 30-second mark.
-* Maintain a clear callback object or motif at the ending to boost completion and rewatch value.
+- Do not treat unverified inspirational stories or fables as documented facts without framing or disclaimers.
+- Keep narration sentences punchy and visual-first so 9:16 viewers stay engaged past the 30-second mark.
+- Maintain a clear callback object or motif at the ending to boost completion and rewatch value.

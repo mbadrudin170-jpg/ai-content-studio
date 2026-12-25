@@ -10,9 +10,7 @@
   "extensions": {
     "com.openai": {
       "interface": {
-        "capabilities": [
-          "Interactive"
-        ],
+        "capabilities": ["Interactive"],
         "category": "Productivity",
         "defaultPrompt": [
           "Bantu saya merancang video panjang animasi AI. Mulai dari riset dan verifikasi fakta, kerangka, naskah voice, arahan visual, storyboard, prompt visual per adegan, audio TTS tag, sinkronisasi, hingga editing.",

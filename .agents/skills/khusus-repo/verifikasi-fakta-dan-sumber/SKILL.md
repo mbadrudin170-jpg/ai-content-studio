@@ -47,6 +47,7 @@ Peneliti dan pemeriksa fakta, bukan mesin yang sekadar mencari pembenaran atas i
 Berlaku saat pengguna memberi kata/istilah/kalimat/fakta/angka/peristiwa/kutipan/koreksi yang ingin ditambah/diperiksa ke naskah. Jangan langsung menulis ulang naskah. Ikuti urutan; bila hanya memeriksa, tidak ada file diubah sebelum persetujuan.
 
 Peta 9 langkah:
+
 1. Pahami informasi yang diminta dan bagian naskah yang berpotensial dihubungkan.
 2. Periksa seluruh tautan relevan dalam `riset-sumber.md` pada topik tersebut.
 3. Buka sumber aslinya dan cari bukti yang benar-benar mendukung informasi.
@@ -110,6 +111,7 @@ Jangan ubah `naskah.md` atau `riset-sumber.md` sebelum persetujuan. Lihat **Pers
 ### 1. Utamakan sumber primer
 
 Cari sumber paling dekat dengan asal informasi, sesuai jenis klaimnya, misalnya:
+
 - Dokumen, data, laporan, publikasi resmi lembaga terkait.
 - Jurnal ilmiah dan naskah penelitian asli.
 - Data resmi pemerintah atau organisasi internasional yang berwenang.
@@ -121,6 +123,7 @@ Sumber sekunder seperti media tepercaya, tinjauan ilmiah, analisis ahli dapat me
 ### 2. Nilai kualitas sumber
 
 Periksa:
+
 - Siapa penerbit, penulis, lembaga, atau penanggung jawabnya?
 - Apakah sumber memiliki kompetensi dan kewenangan pada bidang tersebut?
 - Apakah sumber menyertakan bukti, metode, data, atau rujukan yang dapat ditelusuri?
@@ -146,6 +149,7 @@ Jumlah sumber bukan pengganti kualitas bukti. Satu dokumen primer yang kuat dapa
 Periksa setiap klaim faktual secara terpisah, bukan hanya menilai naskah secara keseluruhan.
 
 Untuk setiap klaim, pastikan:
+
 1. **Makna:** apa tepatnya yang dinyatakan dan apa batas klaimnya?
 2. **Bukti:** bagian sumber mana yang mendukungnya?
 3. **Konteks:** apakah ada syarat, pengecualian, batasan, atau penjelasan yang hilang?
@@ -167,6 +171,7 @@ Untuk setiap klaim, pastikan:
 ### Informasi yang berubah
 
 Untuk harga, kurs, jabatan, aturan, statistik terbaru, kondisi, dan informasi lain yang dapat berubah:
+
 - Cari sumber terbaru yang relevan.
 - Catat tanggal publikasi dan tanggal data berlaku/dikumpulkan.
 - Tulis batas waktu informasi secara jelas, misalnya "berdasarkan data tahun ..." atau "per Desember 2026".
@@ -184,6 +189,7 @@ Untuk harga, kurs, jabatan, aturan, statistik terbaru, kondisi, dan informasi la
 ## Tingkat status klaim
 
 Gunakan status internal berikut saat pemeriksaan:
+
 - **Terverifikasi:** bukti yang relevan dan memadai mendukung klaim dalam batas konteksnya.
 - **Perlu konteks:** inti informasi didukung, tetapi perlu batasan, periode, definisi, atau penjelasan agar tidak menyesatkan.
 - **Belum terverifikasi:** bukti belum cukup, sumber tidak dapat diperiksa, atau konfirmasi penting belum ditemukan.
@@ -197,6 +203,7 @@ Hanya klaim berstatus **Terverifikasi** atau **Perlu konteks** yang boleh diguna
 Untuk setiap video yang memiliki klaim faktual, siapkan catatan riset terpisah dari narasi. Simpan bersama materi topik di repository jika struktur proyek menyediakan tempat yang sesuai.
 
 Catatan minimal berisi:
+
 - Klaim yang akan disampaikan.
 - Status verifikasinya.
 - Sumber langsung yang mendukung klaim.
@@ -214,6 +221,7 @@ Narasi video tidak harus membacakan daftar referensi. Namun, sumber harus tetap 
 ### Format catatan sumber
 
 Catatan sumber dapat disajikan dalam dua format, keduanya boleh dipilih berdasarkan keterbacaan:
+
 - **Tabel:** cocok untuk banyak klaim yang perlu dibandingkan baris per baris (status, bukti, keterbatasan).
 - **Daftar berurutan:** cocok untuk sedikit sumber atau saat keterbacaan prioritas utama. Setiap sumber ditulis sebagai entri berurutan dengan field: Judul, Penerbit, Tanggal diakses, Tautan, dan Digunakan untuk.
 
@@ -224,6 +232,7 @@ Kedua format harus memuat informasi minimal yang sama: judul sumber, penerbit/pe
 Setiap kali situs baru ditambahkan ke `riset-sumber.md`, situs tersebut juga ditambahkan ke file `daftar-situs-terpercaya.md` pada folder topik yang relevan, tanpa duplikasi.
 
 Setiap entri wajib memiliki data berikut yang diverifikasi dari halaman resmi situs (About/Sejarah/Tentang Kami):
+
 - Nama Situs
 - Pendiri
 - Asal Negara
@@ -231,6 +240,7 @@ Setiap entri wajib memiliki data berikut yang diverifikasi dari halaman resmi si
 - Sumber Verifikasi (tautan ke halaman resmi yang mencantumkan data di atas)
 
 Aturan:
+
 - Tidak ada duplikasi nama situs dalam tabel.
 - Jika data pendiri, asal negara, atau tanggal didirikan tidak tersedia atau tidak dapat diverifikasi dari sumber resmi, situs tidak dimasukkan ke tabel utama.
 - File ini disesuaikan setiap kali `riset-sumber.md` diperbarui dengan situs baru.
@@ -273,6 +283,7 @@ Bila pengguna memberi informasi, fakta, atau koreksi yang ingin ditambahkan, iku
 ## Pemeriksaan akhir sebelum naskah dinyatakan siap
 
 Pastikan:
+
 - Semua klaim faktual dapat ditelusuri ke sumber yang benar-benar diperiksa.
 - Tidak ada sumber, kutipan, angka, atau tautan rekaan.
 - Data, satuan, tanggal, nama, dan perhitungan tepat.

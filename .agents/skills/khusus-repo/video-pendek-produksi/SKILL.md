@@ -57,6 +57,7 @@ Durasi Shorts harus mengikuti kebutuhan materi, bukan target durasi yang kaku.
 7. Jangan menghilangkan fakta penting hanya untuk memenuhi batas durasi.
 
 Ketentuan tambahan:
+
 - Durasi di bawah 3 menit bukan target wajib.
 - Jangan memperpanjang naskah hanya untuk mencapai durasi tertentu.
 - Jangan memendekkan naskah dengan menghilangkan konteks atau informasi penting.
@@ -68,6 +69,7 @@ Ketentuan tambahan:
 ### Standar pengambilan keputusan
 
 Sebelum naskah final, tentukan format konten:
+
 1. Pahami keseluruhan materi.
 2. Tentukan pesan utama.
 3. Evaluasi apakah materi cocok untuk satu Shorts, serial Shorts, atau video panjang.
@@ -95,6 +97,7 @@ Gunakan skill `verifikasi-fakta-dan-sumber`. Pendek masih harus memenuhi standar
 ### 4. Susun naskah pendek
 
 Gunakan skill `naskah-voice`. Naskah pendek harus:
+
 - Buka dengan hook dalam 3-5 detik pertama.
 - Sampaikan satu pesan utama saja.
 - Hindari pengantar panjang, pengulangan, dan pengisi durasi.
@@ -115,6 +118,7 @@ Hasilkan voice dan visual sesuai arahan final. Potong dari master bila menggunak
 ## File proyek
 
 Untuk setiap topik pendek, siapkan:
+
 - `naskah.md`: teks ucapan final saja.
 - `arahan-video.md`: panduan visual yang tersinkron dengan naskah.
 - `riset-sumber.md`: sumber dan verifikasi klaim bila diperlukan.

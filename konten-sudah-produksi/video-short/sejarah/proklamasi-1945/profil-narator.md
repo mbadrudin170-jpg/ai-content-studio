@@ -4,21 +4,22 @@ Status: rekomendasi final untuk lima episode Shorts 45 detik; pemilihan model da
 
 ## Identitas suara narator
 
-| Elemen | Spesifikasi |
-|---|---|
-| Jenis suara | Dewasa awal hingga pertengahan, laki-laki, satu pembicara |
-| Identitas narator | Suara penutur sejarah yang hormat dan wibawa, tidak terlalu formal |
-| Bahasa | Indonesia |
-| Pelafalan | Baku, ejaan jelas, tidak ada dialek daerah yang mencolok |
-| Aksen | Jakarta/Indonesia umum, neutral |
-| Provider | ElevenLabs (file di `arahan-voice/arahan-audio-elevenlabs.md`); model dan Voice ID belum ditentukan |
-| Model | Belum ditentukan |
-| Voice ID / Voice Name | Belum ditentukan |
-| Status persetujuan | Belum disetujui pengguna |
+| Elemen                | Spesifikasi                                                                                         |
+| --------------------- | --------------------------------------------------------------------------------------------------- |
+| Jenis suara           | Dewasa awal hingga pertengahan, laki-laki, satu pembicara                                           |
+| Identitas narator     | Suara penutur sejarah yang hormat dan wibawa, tidak terlalu formal                                  |
+| Bahasa                | Indonesia                                                                                           |
+| Pelafalan             | Baku, ejaan jelas, tidak ada dialek daerah yang mencolok                                            |
+| Aksen                 | Jakarta/Indonesia umum, neutral                                                                     |
+| Provider              | ElevenLabs (file di `arahan-voice/arahan-audio-elevenlabs.md`); model dan Voice ID belum ditentukan |
+| Model                 | Belum ditentukan                                                                                    |
+| Voice ID / Voice Name | Belum ditentukan                                                                                    |
+| Status persetujuan    | Belum disetujui pengguna                                                                            |
 
 ## Rekomendasi karakter suara
 
 Berdasarkan topik sejarah yang dihargai dan audiens umum, disarankan suara narator dengan:
+
 - Usia kesan suara: 35–45 tahun
 - Timbre: hangat, jernih, tidak terlalu tebal atau tipis
 - Kedalaman: sedang
