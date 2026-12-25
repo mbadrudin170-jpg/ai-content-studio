@@ -117,7 +117,7 @@ Model arahan universal untuk setiap bagian naskah:
 | Vokalisasi       | Apakah ada, jenisnya, dan posisinya                                             |
 | Keberlanjutan    | Efek yang berlanjut sampai perubahan berikutnya dan kapan harus diulang         |
 
-Contoh: naskah "Ah, ternyata begitu. Saya tidak menyangka!" berarti "Ah," diucapkan terkejut atau sesuai konteks; setelah itu nada berubah menjadi kesal; "ternyata begitu. Saya tidak menyangka!" disampaikan kesal; urutan terkejut → kesal; perubahan tepat setelah "Ah..."; tanpa emosi tambahan.
+Contoh: naskah "Ah, ternyata begitu. Saya tidak menyangka!" berarti "Ah," diucapkan terkejut atau sesuai konteks; setelah itu nada berubah menjadi kesal; "ternyata begitu. Saya tidak menyangka!" disampaikan kesal; urutan terkejut → kesal; perubahan tepat setelah "Ah,"; tanpa emosi tambahan.
 
 Arahan universal adalah artefak perencanaan/audit, bukan isi `naskah.md` atau `naskah-tts.md`; keduanya tidak memuat tag atau instruksi TTS.
 
