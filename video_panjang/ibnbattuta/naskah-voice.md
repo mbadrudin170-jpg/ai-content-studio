@@ -1,6 +1,6 @@
-Kira-kira tujuh ratus lima puluh tahun yang lalu, seorang hakim muda dari Tangier, di Maroko, meninggalkan rumahnya untuk haji.
+Kira-kira tujuh ratus lima puluh tahun yang lalu, seorang hukum muda dari Tangier, di Maroko, meninggalkan rumahnya untuk haji.
 
-Ia tidak pulang sekitar dua puluh sembilan tahun kemudian.
+Ia tidak pulang sampai kira-kira dua puluh sembilan tahun kemudian.
 
 Saat kembali ke tanah airnya, ia telah melintasi sekitar 75 ribu batu — kira-kira 120 ribu kilometer — melalui wilayah yang kini menyelimuti sekitar empat puluh empat negara.
 
@@ -8,7 +8,7 @@ Dan karena satu sultan ingin mendengar ceritanya, kita masih bisa membaca catata
 
 Tapi ada satu pertanyaan yang patut kita tanyakan: berapa banyak dalam catatan itu yang dialaminya secara pribadi?
 
-Ibn Battuta lahir di Tangier pada 24 Februari 1304. Keluarganya berpendidikan agama, dan sejak muda ia dilatih dalam hukum Islam. Dalam bahasa Arab, seorang hakim seperti itu disebut qadi.
+Ibnu Battuta lahir di Tangier pada 24 Februari 1304. Keluarganya berpendidikan agama, dan sejak muda ia dilatih dalam hukum Islam. Dalam bahasa Arab, seorang hakim seperti itu disebut qadi.
 
 1325, usia sekitar dua puluh tahun, ia berangkat dari Tangier menuju Mekkah untuk haji. Itu haji pertamanya; haji itu baru selesai pada 1326. Setelah itu, ia tidak lagi berhenti.
 
@@ -20,7 +20,7 @@ Untuk gambaran: keluarga Hindu rata-rata di sini hidup dengan sekitar lima dinar
 
 Tapi bekerja untuk Tughluq berbahaya. Sultannya dikenal keras dan tidak menentu, dan setiap hari ratusan orang dibawa ke dewan istana untuk dipidana atau ditukik.
 
-Tiba-tiba, nama Ibn Battuta masuk dalam daftar teman seorang tokoh Sufi yang dibunuh oleh sultan. Ia lari, bersembunyi di gua sekitar lima bulan, lalu dipanggil kembali ke istana — dan diterima dengan hangat.
+Tiba-tiba, nama Ibnu Battuta masuk dalam daftar teman seorang tokoh Sufi yang dibunuh oleh sultan. Ia lari, bersembunyi di gua sekitar lima bulan, lalu dipanggil kembali ke istana — dan diterima dengan hangat.
 
 Sultan kemudian memberinya tugas yang menarik: menjadi besar kedutaan ke kerajaan Mongol di Tiongkok, menyertai lima belas utas China dan membawa hadiah ke Kaisar Mongol.
 
@@ -28,7 +28,7 @@ Sultan kemudian memberinya tugas yang menarik: menjadi besar kedutaan ke kerajaa
 
 Kapal yang membawa barang-barang dan budaknya berlayar ke China tanpa dia.
 
-Ibn Battuta hilang hampir semua harta, tinggal hanya celana, dan merasa sangat malu — tapi ia masih hidup.
+Ibnu Battuta hilang hampir semua harta, tinggal hanya celana, dan merasa sangat malu — tapi ia masih hidup.
 
 Ia ke Kepulauan Maladewa. Pemerintah setempat mencari qadi yang mengerti bahasa Arab dan hukum agama. Mereka mencoba memaksa ia tinggal, dengan mengirim perhiasan emas dan budak, bahkan menyulitkan ia untuk keluar dengan kapal.
 
@@ -66,24 +66,24 @@ Ia meninggalkan Takadda pada 11 September 1353, bersama karavan besar yang memba
 
 Pulang — kali ini untuk selamanya.
 
-Sultan memerintahkan Ibn Battuta menceritakan perjalanannya. Sultan sewa seorang penulis muda bernama Ibn Juzayy, yang pernah Ibn Battuta temui di Granada tiga tahun sebelumnya.
+Sultan memerintahkan Ibnu Battuta menceritakan perjalanannya. Sultan sewa seorang penulis muda bernama Ibnu Juzayy, yang pernah Ibnu Battuta temui di Granada tiga tahun sebelumnya.
 
 Di Fez, keduanya menyusun cerita itu menjadi rihla — kata dalam bahasa Arab yang berarti perjalanan, dan juga jenis tulisan perjalanan yang menggambarkan tempat serta memberi komentar tentang Islam dan umat Islam.
 
-Ibn Juzayy menambahkan puisi sesekali. Untuk mengisi kekurangan deskripsi, ia meminjam kata-kata tentang Mekkah, Madinah, dan Damaskus dari Ibn Jubayr, seorang penjelajah abad ke-12.
+Ibnu Juzayy menambahkan puisi sesekali. Untuk mengisi kekurangan deskripsi, ia meminjam kata-kata tentang Mekkah, Madinah, dan Damaskus dari Ibnu Jubayr, seorang penjelajah abad ke-12.
 
-Akibatnya, sulit untuk menentukan bagian mana dalam catatan itu yang benar-benar merupakan pengalaman pribadi Ibn Battuta.
+Akibatnya, sulit untuk menentukan bagian mana dalam catatan itu yang benar-benar merupakan pengalaman pribadi Ibnu Battuta.
 
 Reputasinya campuran. Seorang biograf pada zamannya memanggilnya hanyalah pendusta, tetapi yang lain mempertahankan ia.
 
 Buku itu sedikit berpengaruh di dunia Muslim pada saat itu. Disalin tangan, dan baru mendapat perhatian luas setelah para sejarawan Eropa menemukan salinan Arab dan menerjemahkannya ke bahasa Prancis, Jerman, dan Inggris pada abad ke-19.
 
-Ingat: Ibn Battuta tidak pernah bertemu Mansa Musa. Mansa Musa wafat sekitar 1332, sedangkan Ibn Battuta tiba Mali pada 1352. Yang ditemuinya adalah Mansa Sulayman.
+Ingat: Ibnu Battuta tidak pernah bertemu Mansa Musa. Mansa Musa wafat sekitar 1332, sedangkan Ibnu Battuta tiba di Mali pada 1352. Yang ditemuinya adalah Mansa Sulayman.
 
-Ibn Battuta wafat pada 1368 atau 1369 di Maroko. Makam yang dikatakan miliknya di Tangier tidak dapat dikonfirmasi. Beberapa sumber menyebut tahun wafat 1377.
+Ibnu Battuta wafat pada 1368 atau 1369 di Maroko. Makam yang dikatakan miliknya di Tangier tidak dapat dikonfirmasi. Beberapa sumber menyebut tahun wafat 1377.
 
 Catatannya adalah jendela ke dunia Islam abad ke-14: hukum, perdagangan, kota, pangan, dan hubungan gender. Tapi bukan catatan netral. Ia pilih-pilih, bersifat sastra, dan dicampur dengan denger-denger. Jadi baca dengan hati-hati.
 
-Bandara Tangier dinamai atas namanya. Ada crater di bulan atas namanya. Ada museum di Tangier. Dan Maroko menetapkan 1996 hingga 1997 sebagai Tahun Ibn Battuta.
+Bandara Tangier dinamai atas namanya. Ada crater di bulan atas namanya. Ada museum di Tangier. Dan Maroko menetapkan 1996 hingga 1997 sebagai Tahun Ibnu Battuta.
 
 Hal yang lebih mengagumkan dari jarak yang ditempuhnya: ada orang yang mau menulis apa yang dilihatnya, dan ada para penjaga yang menjaga catatan itu sampai sekarang.
