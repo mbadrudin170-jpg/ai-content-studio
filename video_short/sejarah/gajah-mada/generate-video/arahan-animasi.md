@@ -1,52 +1,109 @@
 # Arahan Animasi — Gajah Mada dan Sumpah Palapa (Shorts)
 
-Format layar: vertikal 9:16 (Shorts/Reels/TikTok). Satu pembicara, Bahasa Indonesia.
+## Tujuan dan batas dokumen
+
+Dokumen ini mengatur musik latar, ambience, efek suara (SFX), sinkronisasi, dan mixing untuk video Shorts Gajah Mada.
+
+Arahan ini melengkapi \`arahan-video.md\`. Jangan mengulang prompt visual, komposisi, storyboard, atau gerakan kamera di sini. Audio narasi final adalah jalur utama; seluruh elemen audio lain harus mendukung dan tidak boleh menutupi ucapan.
+
+Format: vertikal 9:16, satu narator, Bahasa Indonesia.
 
 ## Musik latar
 
-Genre: instrumental tradisional Nusantara modern (gamelan gabung elektronik ringan), nada historically inspiratif tanpa mencoba mereplikasi Musik Jawa abad 14 secara eksak.
+**Arah musik:** instrumental bernuansa Nusantara modern, memadukan warna bunyi gamelan secara ringan dengan tekstur ambient/electronic yang halus. Musik adalah interpretasi modern untuk dokumenter sejarah; jangan mengklaim sebagai rekonstruksi musik Jawa abad ke-14.
 
-- Suasana: penuh misteri, gagah, sedikit dramatis, tidak terlalu ringan.
-- Tempo: sedang, sekitar 70–80 BPM, konsisten seantero video.
-- Intensitas: rendah di pembuka dan penutup, sedang di tengah (bagian ekspansi dan Perang Bubat).
-- Bagian mulai: bersamaan dengan kalimat pertama naskah (hook).
-- Bagian berhenti: 2 detik sebelum kalimat akhir ("memisahkan fakta, tradisi, dan mitos").
-- Perubahan intensitas: naik sedikit pada kalimat "Perang Bubat terjadi" dan turun pada kalimat "Akhir hidup Gajah Mada masih misteri".
-- Transisi antarbagian: halus, tanpa jeda tiba-tiba, crossfade 0,5 detik antara bagian.
+- Suasana utama: historis, reflektif, penuh rasa ingin tahu, dan sedikit misterius.
+- Tempo awal yang disarankan: sekitar 70–80 BPM. Tempo boleh disesuaikan agar tidak terasa monoton atau mengganggu narasi.
+- Instrumen/tekstur: perkusi bernuansa gamelan yang halus, gong lembut, pad ambient, dan tekstur elektronik minimal. Hindari susunan yang terlalu megah atau seperti trailer perang.
+- Gunakan satu tema musik yang konsisten dari awal sampai akhir. Variasi dilakukan lewat intensitas, lapisan instrumen, dan kepadatan, bukan pergantian genre mendadak.
+- Musik mulai pada awal video atau sedikit sebelum narasi pertama; jangan membuat jeda kosong yang tidak disengaja.
+- Musik tetap berjalan di bawah narasi dengan volume yang diturunkan otomatis/manual saat voice-over berbicara.
+- Musik tidak boleh berhenti sebelum kalimat terakhir selesai.
+- Pada bagian akhir, mulai turunkan intensitas sejak kalimat "Yang bisa kita pegang". Musik tetap terdengar sangat pelan selama ucapan penutup, lalu fade-out setelah suara narator selesai.
+- Sisakan tail musik sekitar 1–2 detik setelah akhir voice-over, kemudian hilangkan dengan fade-out halus. Sesuaikan dengan hasil editing; jangan memotong musik dua detik sebelum kalimat terakhir.
+
+## Perubahan intensitas musik
+
+| Bagian narasi | Arahan musik |
+|---|---|
+| Hook dan pengenalan | Mulai lembut, membangun rasa ingin tahu tanpa hentakan besar. |
+| Mahapatih dan Pararaton | Sedikit lebih terbuka dan informatif; tetap tenang. |
+| Sumpah dan peta wilayah | Naik perlahan untuk memberi rasa skala, bukan menjadi musik kemenangan. |
+| Kampanye dan ekspansi | Intensitas sedang, ritme sedikit lebih terasa, tetap di bawah voice-over. |
+| Perang Bubat | Jika adegan sudah lolos pemeriksaan sumber, gunakan nada lebih tegang secara terkendali. Jangan memakai musik perang/trailer atau dramatisasi berlebihan. |
+| Akhir hidup dan wajah | Turunkan intensitas; beri ruang untuk nuansa ragu dan reflektif. |
+| Penutup | Kembali sederhana dan tenang; biarkan kalimat terakhir menjadi fokus utama. |
+
+Perubahan intensitas mengikuti audio final dan durasi adegan aktual, bukan perkiraan waktu tetap.
 
 ## Ambience
 
-Tidak diperlukan ambience lingkungan (angin, hujan, hutan, dll.) karena video ini berbasis ilustrasi/rekonstruksi statis dan gerak animasi terpadu, bukan adegan langsung di lokasi. Jika generator menambahkan ambience default, matikan atau tingkatkan ke minimum agar tidak menutupi narasi.
+Ambience bukan kewajiban. Gunakan hanya bila membantu memberi ruang pada visual dan tidak membuat ilustrasi terasa seperti rekaman lokasi nyata.
 
-## Efek suara (SFX) umum
+- Default: tanpa ambience kontinu.
+- Bila diperlukan, gunakan ambience sangat halus dan singkat, misalnya udara terbuka atau angin ringan pada lanskap.
+- Jangan menambahkan ambience hutan, hujan, keramaian istana, atau kerumunan jika tidak tampak/tersirat dalam adegan.
+- Jangan membiarkan generator menambahkan ambience default yang tidak diminta. Matikan atau turunkan hingga tidak mengganggu.
+- Hindari ambience yang membuat rekonstruksi AI terdengar seperti dokumentasi suara asli dari abad ke-14.
 
-SFX berikut dipasang pada aksi visual, bukan terikat pada kata narator tertentu:
+## Efek suara (SFX)
 
-- Bunyi keraton/Majapahit yang sangat ringan (kecrekan gong lontanan jauh) pada kalimat "Gajah Mada adalah Mahapatih".
-- Bunyi kertas kuno/parchment yang digulung pada kalimat "tercatat dalam kitab Pararaton".
-- Bunyi kuda berlari/lautan ringan pada kalimat "memimpin kampanye ke Sumatra, Bintan, Singapura, Malaya, Bali, Lombok, Kalimantan".
-- Bunyi pedang/perisai bertabrakan sekali, sangat ringan, pada kalimat "terjadi pertempuran di Bubat".
-- Bunyi damai/tenaga yang melambat pada kalimat penutup.
+SFX hanya digunakan untuk memperjelas aksi visual. Setiap SFX harus memiliki alasan, titik masuk, durasi, dan tingkat suara yang jelas. Tidak semua scene membutuhkan SFX.
 
-Semua SFX di atas adalah pelengkap visual, bukan pemicu terikat narasi. Jika ada SFX yang harus tepat mengikuti kata narator, taruh pemicunya di `arahan-video.md`; file ini hanya menjelaskan realisasi teknisnya.
+| Pemicu visual/narasi | SFX yang disarankan | Batas penggunaan |
+|---|---|---|
+| Tampilan keraton atau jabatan Mahapatih | Satu aksen gong lembut atau resonansi logam jauh | Jangan membuat suasana upacara yang terlalu megah. |
+| Manuskrip Pararaton dibuka | Gesekan lembaran/kertas yang sangat halus | Gunakan hanya jika gerakan membuka naskah benar-benar terlihat. |
+| Peta dan kampanye maritim | Aksen perkusi rendah atau transisi whoosh yang sangat halus | Jangan gunakan suara kuda; visual yang direncanakan adalah kampanye maritim. |
+| Perang Bubat, jika scene sudah lolos gerbang sumber | Satu aksen perkusi rendah atau bunyi logam yang tertahan | Hindari tabrakan senjata berulang, jeritan, atau suara kekerasan grafis. Jangan gunakan SFX untuk membuat kisah sastra terasa seperti rekaman faktual. |
+| Penutup | Nada resonansi lembut atau tidak menggunakan SFX | Hindari efek abstrak seperti "bunyi damai/tenaga melambat". |
+
+Aturan umum:
+- SFX harus singkat, tidak berulang tanpa alasan, dan tidak lebih menonjol daripada voice-over.
+- Jangan menambahkan SFX yang menyiratkan aksi di luar visual atau naskah.
+- Jangan menggunakan efek suara senjata, kapal, atau keramaian yang terlalu spesifik bila referensinya tidak tersedia.
+- Jika suatu efek perlu sinkron pada frame tertentu, tentukan titik masuknya berdasarkan video hasil render dan catat timecode di timeline editing.
 
 ## Sinkronisasi
 
-- Musik latar dimulai bersamaan dengan ucapan pertama dan berhenti 2 detik sebelum kalimat akhir.
-- SFX umum diletakkan pada momen visual terkait (lihat daftar di atas), tidak harus menempel pada kata tertentu.
-- Jeda musik saat Perang Bubat: kurangi intensitas musik 1–2 detik sebelum bunyi pedang, lalu naikkan kembali setelahnya.
-- Fade-out musik: dimulai pada kalimat "Yang bisa kita pegang" hingga hilang sepenuhnya 2 detik setelah kalimat terakhir.
+1. Letakkan voice-over final sebagai track utama terlebih dahulu.
+2. Susun visual mengikuti jeda, tekanan, dan perubahan gagasan dalam voice-over.
+3. Tambahkan musik setelah level narasi stabil; gunakan ducking agar musik otomatis turun ketika narator berbicara.
+4. Letakkan SFX hanya pada aksi visual yang benar-benar terlihat. Jangan mengikat efek pada kata tertentu jika visual tidak menunjukkan aksi yang sesuai.
+5. Jangan menetapkan timecode sebelum audio dan susunan visual final tersedia. Catat timecode aktual saat editing.
+6. Pada pertanyaan "Tapi seberapa jauh sumpah itu benar-benar terbukti?", kurangi kepadatan musik sejenak agar pertanyaan terdengar jelas.
+7. Pada bagian Perang Bubat, jangan membangun klimaks audio yang lebih tegas daripada tingkat kepastian sumber sejarahnya.
+8. Pada bagian akhir, turunkan musik sejak "Yang bisa kita pegang", pertahankan di bawah kalimat terakhir, lalu fade-out setelah voice-over selesai dengan tail sekitar 1–2 detik.
 
 ## Mixing
 
-- Narasi (voice-over): prioritas tertinggi, selalu jelas dan di depan.
-- Musik latar: -18 dB hingga -20 dB di bawah narasi, tidak boleh menutupi ucapan.
-- SFX umum: -22 dB hingga -24 dB, hanya sebagai aksen pendek, tidak berlanjut berulang.
-- Ambience: tidak digunakan atau -30 dB jika ada.
-- Narasi harus tetap dominan sepanjang video; elemen audio pendukung hanya sebagai pelengkap suasana.
+Urutan prioritas: voice-over, musik, SFX, lalu ambience.
+
+- **Voice-over:** paling jelas dan paling depan. Pertahankan level stabil; hindari clipping, distorsi, atau perubahan volume mendadak.
+- **Musik:** mulai sebagai acuan sekitar 18–20 dB di bawah rata-rata level voice-over. Turunkan lagi bila ada konsonan atau kata yang sulit dipahami. Angka ini titik awal, bukan angka wajib.
+- **SFX:** mulai sekitar 22–26 dB di bawah rata-rata level voice-over. Sesuaikan durasi dan frekuensi agar tidak menutupi ucapan.
+- **Ambience:** jika digunakan, letakkan jauh di bawah narasi dan musik; default-nya dimatikan.
+- Gunakan ducking/automation untuk menjaga voice-over tetap dominan, terutama pada bagian dengan musik yang lebih padat.
+- Periksa hasil memakai speaker ponsel dan headphone. Pastikan narasi masih jelas pada volume pemutaran normal.
+- Jangan menaikkan musik hanya untuk membuat video terasa dramatis. Kejelasan informasi lebih penting daripada intensitas.
+
+## Pemeriksaan audio sebelum ekspor
+
+- [ ] Voice-over final menjadi track utama dan tidak terpotong.
+- [ ] Musik dimulai dengan halus dan tidak menutupi kata pertama.
+- [ ] Musik tidak berhenti sebelum kalimat terakhir selesai.
+- [ ] Fade-out dimulai pada penutup dan selesai setelah voice-over, dengan tail yang wajar.
+- [ ] Perubahan intensitas sesuai alur, bukan mendadak atau berlebihan.
+- [ ] Tidak ada SFX yang tidak memiliki pemicu visual.
+- [ ] Tidak ada suara kuda pada bagian kampanye maritim.
+- [ ] Adegan Perang Bubat tidak diberi dramatisasi audio yang melampaui konteks sumber.
+- [ ] Tidak ada ambience default yang tidak diperlukan.
+- [ ] Voice-over terdengar jelas pada speaker ponsel dan headphone.
+- [ ] Tidak ada clipping, distorsi, desis yang mengganggu, atau lonjakan volume.
+- [ ] Seluruh audio final disimpan secara lokal di luar repository.
 
 ## Catatan
 
-- File ini adalah pelengkap `arahan-video.md` dan tidak mengulang prompt visual, kamera, atau komposisi yang sudah ada di sana.
-- Tidak ada rekonstruksi visual yang mencoba menggambarkan wajah asli Gajah Mada; semua gambar tokoh diberi penanda `[ILUSTRASI AI]`.
-- Semua hasil audio disimpan secara lokal di luar repository.
+- File ini hanya mengatur musik, ambience, SFX, sinkronisasi, dan mixing.
+- Arahan visual, prompt, storyboard, dan kontinuitas karakter berada di \`arahan-video.md\`.
+- Kutipan dan timing harus dicocokkan dengan audio hasil generate, bukan hanya dengan naskah tertulis.
