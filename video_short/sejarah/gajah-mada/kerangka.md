@@ -2,62 +2,82 @@
 
 ## Tujuan
 
-Memperkenalkan Gajah Mada sebagai Mahapatih Majapahit dan Sumpah Palapa sebagai sumpah penyatuan Nusantara, dalam satu pesan utama yang cepat difahami.
+Memperkenalkan Gajah Mada, isi Sumpah Palapa, serta batas bukti sejarah mengenai ekspansi Majapahit dan Perang Bubat. Konten harus menarik bagi audiens umum tanpa menyederhanakan perbedaan sumber menjadi satu cerita yang dianggap pasti.
 
 ## Audiens
 
-Pendengar umum, tidak perlu latar belakang sejarah.
+Pendengar umum yang tidak memerlukan latar belakang sejarah.
 
 ## Sumber
 
-Turunan clipping dari `video_panjang/gajah-mada/naskah-voice.md` (master video panjang). Semua klaim diambil dari naskah master yang sudah diverifikasi.
+- \`naskah.md\`: narasi final Shorts.
+- \`riset-sumber.md\`: status klaim, perbedaan sumber, dan batas penafsiran.
+- \`video_panjang/gajah-mada/naskah-voice.md\`: sumber materi master, bukan otoritas tunggal apabila riset Shorts menemukan perbedaan.
+- \`video_panjang/gajah-mada/riset-sumber.md\`: pembanding riset master. Periksa ulang klaim yang berubah karena riset Shorts lebih rinci.
 
 ## Pesan utama
 
-Gajah Mada bersumpah untuk menyatukan Nusantara sebelum menikmati kesenangan pribadi — Sumpah Palapa adalah simbol persatuan Nusantara, meski catatan historis tentangnya bercampur fakta, tradisi, dan interpretasi.
+Gajah Mada adalah Mahapatih penting Majapahit. Sumpah Palapa dan Perang Bubat dikenal melalui teks-teks sejarah dan sastra yang memiliki perbedaan isi serta sudut pandang. Kisahnya perlu dibaca dengan membedakan teks sumber, tafsir peneliti, dan tradisi yang berkembang kemudian.
 
 ## Format
 
-Video pendek (Shorts/Reels/TikTok), satu pembicara, Bahasa Indonesia, gaya percakapan, durasi mengikuti kebutuhan materi (target sekitar 1–1,5 menit).
+Video Shorts/Reels/TikTok, satu narator, Bahasa Indonesia, gaya percakapan dokumenter. Durasi mengikuti kebutuhan narasi dan audio final; jangan memaksakan target waktu.
 
-## Struktur bagian
+## Struktur pembahasan
 
-### Pembuka (hook, 3–5 detik pertama)
+### 1. Hook dan identitas
 
-Tujuan: menarik perhatian dengan sumpah yang ikonik.
-- Hook: sebelum menikmati kesenangan, seorang patih bersumpah: seluruh Nusantara harus takluk.
-- Nama: Gajah Mada, Mahapatih Majapahit.
+- Perkenalkan Gajah Mada sebagai Mahapatih Majapahit.
+- Ajukan pertanyaan: apa yang benar-benar tertulis dalam Sumpah Palapa dan seberapa jauh kisahnya dapat dibuktikan?
 
-### Siapa Gajah Mada? (konteks singkat)
+### 2. Sumpah Palapa dan kronologi
 
-Tujuan: menjabarkan identitas dan jabatan.
-- Lahir circa 1290, wafat circa 1364.
-- Mahapatih (perdana menteri) Kerajaan Majapahit.
-- Karier dari Bhayangkara hingga Patih Amangkubhumi.
+- Sumpah tercatat dalam Pararaton.
+- Tahun pengucapan memiliki rekonstruksi berbeda, antara lain 1334 dan 1336.
+- Makna \`amukti palapa\` diperdebatkan; jangan menetapkan satu terjemahan sebagai arti mutlak.
 
-### Sumpah Palapa (inti)
+### 3. Sepuluh nama wilayah
 
-Tujuan: menjelaskan isi dan makna sumpah.
-- Ucapkan pada 1336 saat diangkat Mahapatih, tercatat di Pararaton.
-- Isi: jika sudah takluk Nusantara, barulah menikmati kesenangan.
-- Wilayah dalam sumpah: Lombok, Seram, Kalimantan, Sumatra, Malaya, Bali, Sunda, Palembang, Singapura.
+- Gurun, Seran, Tanjungpura, Haru, Pahang, Dompo, Bali, Sunda, Palembang, dan Tumasik.
+- Bedakan nama dalam teks dengan identifikasi geografis modern.
+- Tandai lokasi yang masih diperdebatkan; Gurun tidak boleh dipetakan sebagai satu lokasi pasti.
 
-### Ekspansi dan batas sumpah
+### 4. Ekspansi dan cakupan pengaruh
 
-Tujuan: menunjukkan realisasi dan keterbatasan sumpah.
-- Kampanye penyatuan 1336–1357 dibantu Laksamana Nala.
-- Madura dan Kerajaan Sunda tidak takluk — sumpah hampir terpenuhi, tidak sepenuhnya.
-- Perang Bubat 1357, Gajah Mada dinonaktifkan.
+- Jelaskan bahwa Majapahit memperluas pengaruh melalui ekspedisi dan hubungan politik.
+- Hindari klaim bahwa semua tempat yang disebut berada di bawah administrasi langsung yang seragam.
+- Nagarakretagama Pupuh 42 menyebut Sunda dan Madura dalam ungkapan mengenai kesetiaan tanah Jawa, tetapi bagian itu tidak cukup untuk membuktikan bentuk kontrol politik di setiap wilayah.
 
-### Akhir hidup dan warisan (penutup)
+### 5. Peristiwa Pasunda-Bubat
 
-Tujuan: rangkum inti dan batasan bukti.
-- Akhir hidup masih misteri (wafat 1364, pertapaan Madakaripura, atau moksa).
-- Wajah populer adalah imajinasi Mohammad Yamin (1940-an), bukan potret nyata.
-- Gajah Mada adalah simbol persatuan Nusantara; sejarah harus dibaca dengan hati-hati, memisahkan fakta, tradisi, dan mitos.
+- Pararaton menyebut peristiwa Pasunda-Bubat.
+- Carita Parahyangan juga memuat kisah konflik Sunda dan Majapahit.
+- Kidung Sunda memberi narasi lebih panjang dengan rincian dan penekanan berbeda.
+- Nagarakretagama tidak menceritakan Bubat secara langsung.
+- Dialog, motif, dan detail tindakan harus diberi atribusi pada sumber yang menceritakannya.
 
-## Catatan
+### 6. Akhir jabatan dan akhir hidup
 
-- Naskah final: `naskah.md` (satu blok teks, tanpa baris kosong, tanpa elipsis, sesuai aturan video pendek).
-- Status: naskah siap untuk arahan video dan generate.
-- Semua klaim dapat ditelusuri ke `riset-sumber.md` dan naskah master `video_panjang/gajah-mada/`.
+- Pararaton menyebut Gajah Mada kemudian \`mukti palapa\`; sebagian peneliti menafsirkannya sebagai akhir masa jabatan.
+- Jangan mengarang prosesi pemecatan.
+- Keterangan wafat 1364 dinisbatkan pada Nagarakretagama dalam literatur sekunder.
+- Pertapaan Madakaripura tetap disebut sebagai tradisi, bukan fakta pasti.
+
+### 7. Wajah dan penutup
+
+- Penggambaran populer wajah Gajah Mada adalah interpretasi modern, bukan potret autentik.
+- Tutup dengan pesan membedakan isi naskah, tafsir peneliti, dan tradisi.
+
+## Arahan editorial
+
+- Gunakan kata "menurut Pararaton", "dalam Kidung Sunda", atau "Nagarakretagama menyebut" saat klaim bergantung pada sumber tertentu.
+- Jangan menggunakan angka 21 tahun sebagai fakta pasti tanpa menyebut asumsi kronologi.
+- Jangan menyebut Sunda dan Madura pasti tidak takluk atau pasti dikuasai langsung.
+- Jangan menyajikan seluruh kisah Bubat dari satu teks sebagai fakta tanpa atribusi.
+- Naskah final harus nyaman didengar, bukan terdengar seperti artikel atau tabel yang dibacakan.
+- Semua kutipan storyboard harus sama dengan kalimat naskah final.
+- Semua visual tokoh Gajah Mada bersifat ilustratif, bukan potret autentik.
+
+## Status
+
+Naskah dan kerangka telah diselaraskan dengan riset tanggal 26 Desember 2026. Arahan visual perlu mengikuti versi naskah ini sebelum audio dan storyboard final dibuat.
