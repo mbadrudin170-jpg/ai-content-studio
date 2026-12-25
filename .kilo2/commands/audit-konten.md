@@ -1,8 +1,8 @@
 ---
-description: Audit sinkronisasi seluruh dokumen dalam satu folder konten dari riset hingga arahan audio sebelum generate.
+description: Audit kesiapan seluruh dokumen dalam satu folder konten dari riset hingga arahan audio sebelum generate.
 ---
 
-# Perintah: Sinkronisasi Konten
+# Perintah: Audit Konten
 
 ## Tujuan
 
@@ -10,9 +10,9 @@ Melakukan audit menyeluruh terhadap seluruh dokumen dalam satu folder konten aga
 
 Contoh pemanggilan:
 
-- `/sinkronisasi angklung`
-- `/sinkronisasi video_short/edukasi/angklung`
-- `/sinkronisasi video_panjang/sejarah-batik`
+- `/audit-konten angklung`
+- `/audit-konten video_short/edukasi/angklung`
+- `/audit-konten video_panjang/sejarah-batik`
 
 Perintah ini adalah audit dan diskusi kesiapan, bukan perintah untuk langsung mengubah dokumen atau men-generate media.
 
@@ -210,7 +210,7 @@ Tujuannya menentukan bagaimana narator membawakan konten, bukan mengubah kata-ka
 
 1. Baca `arahan-audio.md` jika tersedia. Perlakukan dokumen ini sebagai panduan karakter dan performa narator, bukan sebagai file siap-tempel TTS. Jika file tidak ada, jangan membuatnya otomatis; siapkan rancangan untuk didiskusikan.
 2. Baca `profil-narator.md` jika tersedia untuk mengetahui jenis/identitas suara, provider, model, Voice ID/Voice Name, bahasa, aksen, dan status persetujuan. Jangan mengarang identitas suara atau menganggap rekomendasi sudah disetujui.
-3. Baca keseluruhan naskah dan petakan perubahan suasana serta kebutuhan penyampaian berdasarkan makna setiap bagian.
+3. Baca keseluruhan naskah dan petak perubahan suasana serta kebutuhan penyampaian berdasarkan makna setiap bagian.
 4. Diskusikan setidaknya:
    - karakter dasar suara: usia kesan suara, warna/timbre, kehangatan, kejernihan, kedalaman, dan wibawa;
    - jenis suara dan identitas narator yang dipilih, bila sudah ada keputusan;
@@ -258,5 +258,3 @@ Akhiri dengan salah satu kesimpulan yang sesuai:
 - **Dokumen sinkron, arahan audio menunggu persetujuan:** seluruh tahap pemeriksaan dokumen lulus, tetapi arahan audio belum disetujui.
 - **Belum siap generate:** sebut file/provider atau persetujuan yang masih belum tersedia.
 - **Siap masuk tahap generate:** hanya jika semua audit lulus, seluruh file TTS yang diperlukan tersedia dan sesuai, serta arahan audio telah disetujui. Perintah ini sendiri tidak menjalankan generate.
-
-setiap konten wajib mempunyai file metadatanya.
