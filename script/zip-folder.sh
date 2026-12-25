@@ -13,6 +13,7 @@
 # File yang dizip:
 #   - Semua file naskah.md dalam folder target
 #   - Semua file dalam subfolder generate-video
+#   - prompt-claude.md dari root repository ( bila ada )
 #
 # Jika nama zip sudah ada, script menambahkan timestamp agar tidak menimpa.
 
@@ -116,6 +117,11 @@ if [[ -d "$GEN_VIDEO_DIR" ]]; then
   done < <(find "$GEN_VIDEO_DIR" -type f -print0 2>/dev/null)
 fi
 
+# Sertakan prompt-claude.md dari root repository bila ada
+if [[ -f "$REPO_ROOT/prompt-claude.md" ]]; then
+  FILES_TO_ZIP+=("$REPO_ROOT/prompt-claude.md")
+fi
+
 if [[ ${#FILES_TO_ZIP[@]} -eq 0 ]]; then
   echo "Error: tidak ditemukan file naskah.md atau file di folder generate-video dalam $TARGET" >&2
   exit 1
@@ -125,14 +131,40 @@ echo "Folder : $TARGET"
 echo "Output : $OUTPUT"
 echo "File yang akan dizip:"
 for f in "${FILES_TO_ZIP[@]}"; do
-  echo "  - ${f#$TARGET/}"
+  if [[ "$f" == "$TARGET/"* ]]; then
+    echo "  - ${f#$TARGET/}"
+  else
+    echo "  - $(realpath --relative-to="$TARGET" "$f")"
+  fi
+done
+
+# Buat argumen zip dengan path relatif terhadap folder target
+ZIP_ARGS=()
+for f in "${FILES_TO_ZIP[@]}"; do
+  if [[ "$f" == "$TARGET/"* ]]; then
+    ZIP_ARGS+=("${f#$TARGET/}")
+  else
+    ZIP_ARGS+=("$(realpath --relative-to="$TARGET" "$f")")
+  fi
 done
 
 # Buat zip dengan path relatif terhadap folder target
-if ! (cd "$TARGET" && zip -q "$OUTPUT" "${FILES_TO_ZIP[@]#$TARGET/}"); then
+if ! (cd "$TARGET" && zip -q "$OUTPUT" "${ZIP_ARGS[@]}"); then
   rm -f "$OUTPUT"
   echo "Error: gagal membuat zip." >&2
   exit 1
 fi
 
 echo "Selesai: $OUTPUT"
+
+# Unduh otomatis ke lokal melalui Cloud Shell bila perintah tersedia
+if command -v cloudshell >/dev/null 2>&1; then
+  echo "Mengunduh $OUTPUT ke komputer Anda..."
+  if cloudshell download "$OUTPUT"; then
+    echo "Unduhan selesai."
+  else
+    echo "Peringatan: perintah cloudshell download gagal. Unduh manual dari $OUTPUT." >&2
+  fi
+else
+  echo "Catatan: perintah 'cloudshell' tidak tersedia. Unduh manual zip di: $OUTPUT"
+fi
