@@ -85,12 +85,20 @@ Isi berkas:
 4. `## Kesimpulan` — ringkasan temuan utama dan batas kepastian.
 5. `## Sinkronisasi ke riset-sumber.md` — daftar klaim yang diperbarui, klaim yang tidak ditambahkan, dan perubahan pada `daftar-situs-terpercaya.md` jika ada.
 
+## Prinsip hasil riset
+
+Saat AI membaca sumber untuk menjawab pertanyaan, sumber harus dibaca dan dipahami secara menyeluruh. Pertanyaan menjadi arah awal pencarian, bukan batas informasi yang boleh ditemukan. AI juga harus mengidentifikasi fakta, peristiwa, tokoh, konflik, bahaya, kebiasaan, kondisi kehidupan, dan konteks lain yang berpotensi menarik untuk konten.
+
+Jawaban langsung dan temuan tambahan harus disimpan di **file jawaban riset yang sama**. Temuan tambahan ditempatkan pada bagian `## Temuan Potensial Konten`, terpisah dari `## Hasil Verifikasi`. Jangan membuat file atau folder baru hanya untuk menampung temuan tersebut.
+
+Setiap temuan harus memiliki sumber spesifik dan status pemeriksaan. Temuan potensial bukan otomatis fakta terverifikasi atau materi yang pasti masuk video. Klaim yang belum cukup bukti harus ditandai sesuai statusnya dan tidak boleh disinkronkan sebagai klaim terverifikasi ke `riset-sumber.md`. Pemilihan materi dilakukan kemudian berdasarkan relevansi dan kekuatan bukti; jangan otomatis mengubah `kerangka.md` atau `naskah.md`.
+
 ## Aturan inti
 
 1. Setiap pertanyaan harus memiliki pasangan jawaban; jangan buat pertanyaan tanpa jawaban yang terverifikasi.
 2. Pertanyaan harus ditulis dalam bahasa audiens, bukan jargon akademik.
 3. Target verifikasi harus spesifik dan dapat diperiksa (bukan "cari info tentang X" tetapi "temukan tanggal, sumber, dan batas kepastian X").
-4. Jawaban harus menandai setiap klaim dengan tag yang tepat: `[FAKTA]` (terverifikasi), `[KLAIM CATATAN]` (catatan/interpretasi), `[BELUM TERKONFIRMASI]` (belum terverifikasi), `[ILUSTRASI AI]` (visual/animasi).
+4. Jawaban langsung dan temuan potensial harus dipisahkan dalam dua bagian di file riset yang sama; setiap klaim diberi tag yang tepat: `[FAKTA]` (terverifikasi), `[KLAIM CATATAN]` (catatan/interpretasi), `[BELUM TERKONFIRMASI]` (belum terverifikasi), `[ILUSTRASI AI]` (visual/animasi).
 5. Jawaban harus menyebut sumber yang dibuka secara spesifik (judul, penerbit, tanggal, URL).
 6. Sinkronisasi ke `riset-sumber.md` wajib dilakukan setelah jawaban selesai; jangan biarkan jawaban tanpa sinkronisasi.
 7. Injeksi klaim ke `naskah.md` hanya setelah `kerangka.md` siap dan dengan persetujuan pengguna.
@@ -116,7 +124,7 @@ Isi berkas:
 - Frontmatter lengkap: `id`, `title`, `status`, `target_section`, `shorts_candidate`, `answer_file`.
 - Status konsisten antara pertanyaan dan jawaban.
 - Tag klaim konsisten: `[FAKTA]`, `[KLAIM CATATAN]`, `[BELUM TERKONFIRMASI]`, `[ILUSTRASI AI]`.
-- Setiap klaim di jawaban dapat ditelusuri ke sumber yang dibuka.
+- Setiap klaim di jawaban dan temuan potensial dapat ditelusuri ke sumber yang dibuka.\n- Sumber dibaca secara menyeluruh, bukan hanya bagian yang menjawab pertanyaan.\n- Temuan potensial berada di file riset pasangan, terpisah dari jawaban langsung.
 - Sinkronisasi ke `riset-sumber.md` dilakukan untuk setiap jawaban.
 - Tidak ada klaim yang melampaui bukti.
 - Pertanyaan ditulis dalam bahasa audiens.
