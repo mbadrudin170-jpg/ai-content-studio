@@ -5,7 +5,7 @@
 - **Format:** Video panjang YouTube
 - **Topik:** Prasasti Pucangan / Calcutta Stone / Kolkata Stone
 - **Folder:** `video_panjang/prasasti-pucangan/`
-- **Status:** Riset awal — belum siap ditulis sebagai naskah final
+- **Status:** Naskah final — `naskah-voice.md` sudah ditulis berdasarkan riset terverifikasi
 - **Sudut cerita:** Sebuah prasasti dari Jawa Timur yang merekam riwayat Raja Airlangga kini berada di Kolkata, India. Perjalanan prasasti keluar dari Jawa masih menyisakan bagian yang belum dapat dipastikan.
 - **Pertanyaan utama:** Bagaimana prasasti yang sangat penting untuk memahami sejarah Airlangga bisa berada di India, dan apa yang sebenarnya kita ketahui tentang pemindahannya?
 
@@ -80,9 +80,9 @@ Hook ini masih berupa konsep; finalisasi setelah struktur fakta dan visual diper
 
 ## Kriteria Siap Masuk Penulisan Naskah
 
-- [ ] Kronologi Airlangga diverifikasi dari sumber epigrafi/akademik.
-- [ ] Isi kedua bagian bahasa prasasti dibedakan dengan benar.
-- [ ] Sejarah pengumpulan oleh Mackenzie dan pemindahan ke India dijelaskan dengan tingkat kepastian yang tepat.
-- [ ] Riwayat Pucangan tidak tertukar dengan Sangguran.
-- [ ] Status repatriasi terbaru diperiksa.
-- [ ] Setiap klaim penting memiliki sumber yang dapat ditelusuri.
+- [x] Kronologi Airlangga diverifikasi dari sumber epigrafi/akademik.
+- [x] Isi kedua bagian bahasa prasasti dibedakan dengan benar.
+- [x] Sejarah pengumpulan oleh Mackenzie dan pemindahan ke India dijelaskan dengan tingkat kepastian yang tepat.
+- [x] Riwayat Pucangan tidak tertukar dengan Sangguran.
+- [x] Status repatriasi terbaru diperiksa.
+- [x] Setiap klaim penting memiliki sumber yang dapat ditelusuri.
