@@ -29,6 +29,11 @@ Jika ada perbedaan, ikuti naskah final. Jangan menambahkan tokoh, tempat, perist
 
 - Gunakan rekonstruksi ilustratif, bukan klaim bahwa gambar merupakan dokumentasi asli atau potret autentik abad ke-14.
 - Gambarkan Tangier, perjalanan haji, jalur lintas wilayah, dan Mali melalui lingkungan serta objek yang sesuai konteks sejarah secara umum.
+- Variasikan lanskap sesuai wilayah. Jangan menjadikan gurun sebagai latar untuk seluruh perjalanan Ibnu Battuta.
+- Tangier harus terasa sebagai kota pesisir Afrika Utara dengan kawasan permukiman dan pelabuhan, bukan kota yang berada di tengah gurun.
+- Untuk perjalanan lintas Afrika Utara, gunakan variasi lanskap yang masuk akal seperti jalan berbatu, kawasan kering, pegunungan, oasis, permukiman, dan jalur perdagangan. Gurun Sahara dapat digunakan sebagai salah satu visual perjalanan, bukan gambaran semua wilayah yang dilalui.
+- Untuk Mali, utamakan lingkungan Sahel dan kawasan Sungai Niger, permukiman, serta arsitektur tanah liat yang sesuai secara umum. Jangan menggambarkan seluruh Mali sebagai hamparan pasir Sahara.
+- Jangan menyusun lanskap tersebut sebagai rute geografis yang pasti jika urutan atau lokasi spesifiknya tidak didukung sumber.
 - Jangan menampilkan detail kostum, bangunan, kendaraan, atau teknologi modern yang bertentangan dengan latar abad ke-14.
 - Jangan membuat Ibnu Battuta bertemu Mansa Musa. Naskah secara tegas menyatakan mereka tidak pernah bertemu.
 - Saat menyebut Mansa Musa, tampilkan sebagai konteks terpisah, misalnya peta, siluet, atau ilustrasi simbolis. Jangan membuat adegan pertemuan atau interaksi dengannya.
@@ -47,7 +52,8 @@ Susun scene berdasarkan urutan audio final. Pembagian berikut adalah panduan vis
 Narasi: seorang pemuda dari keluarga ulama hukum di Tangier, Maroko, berangkat menunaikan ibadah haji.
 
 Arahan visual:
-- Buka dengan establishing shot kota Tangier dan kawasan pesisir Afrika Utara.
+- Buka dengan establishing shot kota Tangier sebagai kota pesisir Afrika Utara, dengan kawasan permukiman, gerbang kota, atau pelabuhan.
+- Jangan membuka video dengan hamparan gurun; Tangier bukan latar gurun.
 - Perlihatkan seorang pengembara muda bersiap meninggalkan rumah atau kota.
 - Gunakan detail perjalanan sederhana: tas, bekal, jalan, gerbang kota, atau rombongan pengembara.
 - Jangan menggambarkan ritual atau detail kehidupan pribadi yang tidak disebutkan naskah.
@@ -57,7 +63,9 @@ Arahan visual:
 Narasi: ia baru pulang sekitar 29 tahun kemudian setelah menempuh sekitar 75.000 mil atau 120.000 kilometer, melalui wilayah yang kini mencakup sekitar 44 negara.
 
 Arahan visual:
-- Tampilkan perjalanan lintas lanskap melalui transisi peta dan beberapa lingkungan yang berbeda.
+- Tampilkan perjalanan lintas lanskap melalui transisi peta dan beberapa lingkungan yang berbeda, misalnya kota, jalan berbatu, kawasan kering, pegunungan, oasis, gurun, pesisir, dan wilayah subur.
+- Gurun Sahara boleh menjadi salah satu adegan perjalanan untuk memberi variasi dan skala, tetapi jangan mendominasi seluruh montage.
+- Gunakan karavan unta hanya jika sesuai dengan konteks visual perjalanan dan jangan mengklaimnya sebagai adegan spesifik yang tercatat.
 - Peta dapat memperlihatkan garis perjalanan secara ilustratif. Jangan membuat rute rinci yang tidak tersedia dalam sumber.
 - Angka 29 tahun dan 120.000 kilometer dapat menjadi grafis singkat yang bersih dan mudah dibaca.
 - Jika menampilkan sekitar 44 negara, jelaskan secara visual bahwa itu adalah wilayah negara modern yang dilalui, bukan daftar negara abad ke-14.
@@ -81,7 +89,8 @@ Arahan visual:
 - Buat perbedaan visual yang jelas antara informasi tentang Mansa Musa dan kedatangan Ibnu Battuta di Mali.
 - Gunakan peta Mali atau grafis waktu sederhana untuk membantu menjelaskan jarak waktu antara kedua peristiwa.
 - Jangan membuat satu adegan yang memperlihatkan Ibnu Battuta dan Mansa Musa bersama.
-- Ketika menyebut Mansa Sulayman, tampilkan konteks istana atau penguasa Mali secara ilustratif.
+- Ketika menyebut Mansa Sulayman, tampilkan konteks istana atau penguasa Mali secara ilustratif, dengan lingkungan Sahel atau kawasan Sungai Niger sebagai pilihan latar.
+- Hindari menjadikan latar Mali sebagai gurun pasir luas; tampilkan permukiman dan lingkungan yang lebih beragam.
 - Jangan menambahkan dialog, gestur, atau peristiwa pertemuan yang tidak disebutkan naskah.
 
 ### 5. Penutup — catatan yang dilestarikan
