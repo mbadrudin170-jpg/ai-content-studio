@@ -2,6 +2,7 @@
 
 Scope: 14 Shorts in `video/` (all 1080x1920, 30 fps). I looked frame by frame at the talking and emotional-peak moments, every frame at 30 fps, with the faces cropped and enlarged.
 Tools: `study/tools/chars/`
+
 - `grab.py` / `g.sh`: per-frame montages
 - `sheet.py` + `expressions.json`: the expression crop sheet
 - `track.py`: template tracker. It was unreliable on faces that change shape (match confidence about 0.5), so the motion numbers below were counted by eye from the frame montages.
@@ -10,15 +11,15 @@ Tools: `study/tools/chars/`
 
 Outputs in `study/chars/`:
 
-| file | what |
-|---|---|
-| `expressions_sheet.jpg` | 37 key expressions, labelled with video id and time |
-| `mouth_strip_boss_talk.jpg` | 54 consecutive frames (0m6G8pDtzNs 31.50-33.30): the full lip-sync of one line |
-| `mouth_strip_captain_yell.jpg` | 36 frames of a yell (Mz72MuPgnGY 14.60-15.80) |
-| `anger_purple_steam_frames.jpg` | purple flood + steam build-up, frame by frame (7xS87iActkU 16.90-17.90) |
-| `laugh_burst_frames.jpg` | stern face turning into a burst of laughter (VS1Z_Q-Klt8 5.90-6.60) |
-| `blink_masked_expression_switch.jpg` | grin to deadpan, hidden behind a blink (QlDPMzGmYac 6.10-6.50) |
-| `head_pop_on_stressed_word.jpg` | anticipation dip, pop and settle on "No, YOU go check" (GM9UKnZ6JFw 20.40-21.00) |
+| file                                 | what                                                                             |
+| ------------------------------------ | -------------------------------------------------------------------------------- |
+| `expressions_sheet.jpg`              | 37 key expressions, labelled with video id and time                              |
+| `mouth_strip_boss_talk.jpg`          | 54 consecutive frames (0m6G8pDtzNs 31.50-33.30): the full lip-sync of one line   |
+| `mouth_strip_captain_yell.jpg`       | 36 frames of a yell (Mz72MuPgnGY 14.60-15.80)                                    |
+| `anger_purple_steam_frames.jpg`      | purple flood + steam build-up, frame by frame (7xS87iActkU 16.90-17.90)          |
+| `laugh_burst_frames.jpg`             | stern face turning into a burst of laughter (VS1Z_Q-Klt8 5.90-6.60)              |
+| `blink_masked_expression_switch.jpg` | grin to deadpan, hidden behind a blink (QlDPMzGmYac 6.10-6.50)                   |
+| `head_pop_on_stressed_word.jpg`      | anticipation dip, pop and settle on "No, YOU go check" (GM9UKnZ6JFw 20.40-21.00) |
 
 Note: every video has one narrator (`speaker_0`). There are no separate character voice tracks. Characters "speak" by lip-syncing the narrator.
 
@@ -46,7 +47,7 @@ Note: every video has one narrator (`speaker_0`). There are no separate characte
    - tears;
    - heads tilted 15–25° and leaning toward each other;
    - rhythmic bob.
-   The target of the mockery is in frame or cut in right after, and holds a stern or unmoved face.
+     The target of the mockery is in frame or cut in right after, and holds a stern or unmoved face.
 10. **Design:** a big near-white ball head (about 33–37 % of the figure's height), a capsule or sack body, dark stick limbs, an outline of about 2.5–3 % HW, and no nose. Features sit in the lower 60 % of the head. One to three characters per shot, framed waist-up to face-only for acting beats.
 
 ---
@@ -55,15 +56,15 @@ Note: every video has one narrator (`speaker_0`). There are no separate characte
 
 ### 1a. Shape inventory (boss line, 54 consecutive frames, `mouth_strip_boss_talk.jpg`)
 
-| code | look | used for | approx. width % HW |
-|---|---|---|---|
-| G | closed teeth **grid** (rounded box, 3–4 vertical tooth lines) | M/B/P and the rest pose inside a grin | 22–25 |
-| S | thin **slit**: top-teeth band + dark line under it, lips nearly closed | consonants T/D/S/N, "st" | 28–32 |
-| E | **wide open**: top-teeth band, dark mouth, tongue | E/I/"ee"/"en", and most vowels inside a grin | 30–35 |
-| A | **open D**, deeper drop, big tongue | A/"ask", loud vowels | 28–32, height about 60 % of width |
-| O | **round/oval**, tongue at the bottom, no teeth | O/U/W ("how", "new", "role") | 18–22 |
-| o | small round | "you", short unstressed vowels | 12–15 |
-| (rest) | small line / smile / frown | not speaking | 8–14 |
+| code   | look                                                                   | used for                                     | approx. width % HW                |
+| ------ | ---------------------------------------------------------------------- | -------------------------------------------- | --------------------------------- |
+| G      | closed teeth **grid** (rounded box, 3–4 vertical tooth lines)          | M/B/P and the rest pose inside a grin        | 22–25                             |
+| S      | thin **slit**: top-teeth band + dark line under it, lips nearly closed | consonants T/D/S/N, "st"                     | 28–32                             |
+| E      | **wide open**: top-teeth band, dark mouth, tongue                      | E/I/"ee"/"en", and most vowels inside a grin | 30–35                             |
+| A      | **open D**, deeper drop, big tongue                                    | A/"ask", loud vowels                         | 28–32, height about 60 % of width |
+| O      | **round/oval**, tongue at the bottom, no teeth                         | O/U/W ("how", "new", "role")                 | 18–22                             |
+| o      | small round                                                            | "you", short unstressed vowels               | 12–15                             |
+| (rest) | small line / smile / frown                                             | not speaking                                 | 8–14                              |
 
 Timeline of the line (31.30 + frame/30), as runs of shape × frame count:
 `G×4 g×3 A×2 S×3 G×1 O×2 o×2 E×1 o×2 E×4 G×1 E×2 O×1 E×5 S×1 E×1 O×2 E×1 S×1 E×2 O×2 G×1 E×1 O×4 E×7 S×1 G×2`
@@ -115,6 +116,7 @@ The captain's yell (Mz72 14.6–15.8) uses the same set with the shapes pushed b
 ## 3. Emotions (seen on screen, with crops in `expressions_sheet.jpg`)
 
 Expression types seen:
+
 - beaming grin (1)
 - laugh-talk (2)
 - proud grin (3)
@@ -155,16 +157,16 @@ Expression types seen:
 
 ### Colour and effects (with timings)
 
-| effect | how | timing |
-|---|---|---|
-| **Purple rage** | A liquid fill rises from the chin with a wavy top edge and small bubble circles. The fill covers the whole face; the features stay black on top of it. | Starts 7xS 17.13 (on "face", 17.06), full at 17.37: **8 frames**. Holds for the rest of the shot (about 2 s), then carries into the next shot. |
-| **Steam** | White cloud puffs come out of both sides of the head, at hat level. Each puff grows, drifts outward and up, and fades; new puffs appear in a loop. | Starts 4 frames after the fill completes (17.43, about 10 fr after the fill began). Loop of about 10–12 frames. |
-| **Pale shock** | The eyes become hollow grey rings, the face looks washed out (lower contrast), and a sweat drop appears. | Instant cut-in. Held 15–20 fr, then a blink switches to deadpan. |
-| **Sweat drop** | Light-blue teardrop at the temple, with a white highlight. | Pops on in 1 frame. Sometimes slides down 2–4 % HW over 10 fr. |
-| **Tears of laughter** | Light-blue bead streams fall from the closed eye corners while laughing. | Continuous while the laugh lasts (VS1Z 6.6–7.4). |
-| **Blush** | Soft pink oval patches under the eyes. Used on laughing, embarrassed and yelling faces (the captain has them). | Appears together with the expression change. |
-| **Emanata** | Short tick strokes around the head on a burst (GM9 20.77 head pop). Squiggles also appear on the comic beats. | 2–4 frames. |
-| **Comic props** | A fly buzzing around the deadpan face (QlDP 6.50–6.70). | Arrives 6–8 fr after the expression lands. |
+| effect                | how                                                                                                                                                    | timing                                                                                                                                         |
+| --------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Purple rage**       | A liquid fill rises from the chin with a wavy top edge and small bubble circles. The fill covers the whole face; the features stay black on top of it. | Starts 7xS 17.13 (on "face", 17.06), full at 17.37: **8 frames**. Holds for the rest of the shot (about 2 s), then carries into the next shot. |
+| **Steam**             | White cloud puffs come out of both sides of the head, at hat level. Each puff grows, drifts outward and up, and fades; new puffs appear in a loop.     | Starts 4 frames after the fill completes (17.43, about 10 fr after the fill began). Loop of about 10–12 frames.                                |
+| **Pale shock**        | The eyes become hollow grey rings, the face looks washed out (lower contrast), and a sweat drop appears.                                               | Instant cut-in. Held 15–20 fr, then a blink switches to deadpan.                                                                               |
+| **Sweat drop**        | Light-blue teardrop at the temple, with a white highlight.                                                                                             | Pops on in 1 frame. Sometimes slides down 2–4 % HW over 10 fr.                                                                                 |
+| **Tears of laughter** | Light-blue bead streams fall from the closed eye corners while laughing.                                                                               | Continuous while the laugh lasts (VS1Z 6.6–7.4).                                                                                               |
+| **Blush**             | Soft pink oval patches under the eyes. Used on laughing, embarrassed and yelling faces (the captain has them).                                         | Appears together with the expression change.                                                                                                   |
+| **Emanata**           | Short tick strokes around the head on a burst (GM9 20.77 head pop). Squiggles also appear on the comic beats.                                          | 2–4 frames.                                                                                                                                    |
+| **Comic props**       | A fly buzzing around the deadpan face (QlDP 6.50–6.70).                                                                                                | Arrives 6–8 fr after the expression lands.                                                                                                     |
 
 Hold times: peak emotions hold about **0.7–2 s** (20–60 fr), which in practice means the whole shot. The transition into a new expression is **0–4 frames**. There is never a slow morph: the face pops, or blinks into the new face.
 
@@ -242,17 +244,17 @@ Hold times: peak emotions hold about **0.7–2 s** (20–60 fr), which in practi
 
 Sources: `charparts.ts` (`EXPR`, `eyesTex`, `browsTex`, `mouthTex`) and `rig.tsx` (`viseme`, `blinkAt`, `idle`, `talk`, `computePose`), compared against `out/still.png`.
 
-| area | engine now | Ricks |
-|---|---|---|
-| lip-sync | `viseme(f,s)` is a **random hash every 3 frames** (M/A/E/O), not tied to the audio | phoneme-matched, 6–7 shapes, mean hold 2.2 fr, opens 1–2 fr early |
-| talking mouth size | `openD` A = 0.036 half-width, about **14 % HW**; O about 8 % HW | open shapes **28–35 % HW** with teeth band + tongue |
-| mouth shapes | M/A/E/O (4) | G (grid), S (slit), E, A, O, o, + rest (7) |
-| blinks | periodic every 78–142 fr, 3 fr closed, plus random doubles | rare, 2 fr closed (+1 half), used to switch expressions |
-| idle | continuous sines: breath 3.3 s, torso sway 6.4 s, head 4.7 s, arms lag, random glance every 70 fr | essentially held poses; motion only on accents |
-| talk body | right-arm gestures re-targeted every 16 fr with backOut easing, head bob 0.03 sin | gesture only on stressed words (anticipation, pop, hold, settle), head jitter on yells |
-| expressions | 16 (neutral … shock) | about 37 distinct looks, including colour floods, tears, steam, ring eyes, `> <`, gap teeth |
-| effects | sweat drop only; accessory blush at 14 % alpha | purple/red flood, steam, tears, pale, strong blush, emanata, sweat |
-| expression change | crossfade over `fade` = 6 frames | blink-masked pop, 0–4 fr |
+| area               | engine now                                                                                        | Ricks                                                                                       |
+| ------------------ | ------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
+| lip-sync           | `viseme(f,s)` is a **random hash every 3 frames** (M/A/E/O), not tied to the audio                | phoneme-matched, 6–7 shapes, mean hold 2.2 fr, opens 1–2 fr early                           |
+| talking mouth size | `openD` A = 0.036 half-width, about **14 % HW**; O about 8 % HW                                   | open shapes **28–35 % HW** with teeth band + tongue                                         |
+| mouth shapes       | M/A/E/O (4)                                                                                       | G (grid), S (slit), E, A, O, o, + rest (7)                                                  |
+| blinks             | periodic every 78–142 fr, 3 fr closed, plus random doubles                                        | rare, 2 fr closed (+1 half), used to switch expressions                                     |
+| idle               | continuous sines: breath 3.3 s, torso sway 6.4 s, head 4.7 s, arms lag, random glance every 70 fr | essentially held poses; motion only on accents                                              |
+| talk body          | right-arm gestures re-targeted every 16 fr with backOut easing, head bob 0.03 sin                 | gesture only on stressed words (anticipation, pop, hold, settle), head jitter on yells      |
+| expressions        | 16 (neutral … shock)                                                                              | about 37 distinct looks, including colour floods, tears, steam, ring eyes, `> <`, gap teeth |
+| effects            | sweat drop only; accessory blush at 14 % alpha                                                    | purple/red flood, steam, tears, pale, strong blush, emanata, sweat                          |
+| expression change  | crossfade over `fade` = 6 frames                                                                  | blink-masked pop, 0–4 fr                                                                    |
 
 Looking at `still.png`: lidded eyes, smirk and slab brows are close to RC's deadpan. But the mouth is a small smirk stroke that never opens, so lines read as "mouth not moving". That matches the rejection note about the businessman's mouth.
 

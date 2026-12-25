@@ -4,15 +4,15 @@ Contoh lengkap yang sudah teruji: `examples/episode1.json`. Salin lalu ubah. Gun
 
 ## Bagian atas
 
-| Kunci | Isi |
-|---|---|
-| `seri`, `episode` | judul seri dan nomor part |
-| `tempat` | teks pembuka, misal `"KOMPLEK MELATI • 17.05"` |
-| `judul_tips` | judul kartu tips, misal `"BERTAHAN DARI BANJIR"` |
-| `pov` | `nama`, `kulit`, `jaket`, `garis` (warna lengan), `suara` |
-| `pemain` | daftar tokoh, kuncinya id pendek |
-| `adegan` | daftar adegan berurutan |
-| `pilihan` | WAJIB `A` dan `B`, masing-masing `{"teks": ...}`; opsional `tanya`, `suara_tanya` |
+| Kunci             | Isi                                                                               |
+| ----------------- | --------------------------------------------------------------------------------- |
+| `seri`, `episode` | judul seri dan nomor part                                                         |
+| `tempat`          | teks pembuka, misal `"KOMPLEK MELATI • 17.05"`                                    |
+| `judul_tips`      | judul kartu tips, misal `"BERTAHAN DARI BANJIR"`                                  |
+| `pov`             | `nama`, `kulit`, `jaket`, `garis` (warna lengan), `suara`                         |
+| `pemain`          | daftar tokoh, kuncinya id pendek                                                  |
+| `adegan`          | daftar adegan berurutan                                                           |
+| `pilihan`         | WAJIB `A` dan `B`, masing-masing `{"teks": ...}`; opsional `tanya`, `suara_tanya` |
 
 ## Identitas visual karakter
 
@@ -30,14 +30,14 @@ Karena model karakter 3D dibangun oleh `engine.js`, kualitas karakter ditingkatk
 
 Titik per lokasi:
 
-| lokasi | titik |
-|---|---|
-| `rumah` | pintu, jendela, lemari, sofa, tengah, belakang |
-| `jalan` | awal, tengah, jauh, kiri, kanan, depan_rumah |
-| `toko` | pintu, kasir, rak, tengah, gudang |
-| `halaman` | pintu, tengah, tangga, mobil, pagar |
-| `atap` | pintu, tengah, tepi, tangki, heli |
-| `mobil` | setir (sopir), samping (kursi tengah), depan (jalan), belakang |
+| lokasi    | titik                                                          |
+| --------- | -------------------------------------------------------------- |
+| `rumah`   | pintu, jendela, lemari, sofa, tengah, belakang                 |
+| `jalan`   | awal, tengah, jauh, kiri, kanan, depan_rumah                   |
+| `toko`    | pintu, kasir, rak, tengah, gudang                              |
+| `halaman` | pintu, tengah, tangga, mobil, pagar                            |
+| `atap`    | pintu, tengah, tepi, tangki, heli                              |
+| `mobil`   | setir (sopir), samping (kursi tengah), depan (jalan), belakang |
 
 Satu adegan sebaiknya memiliki satu tujuan visual yang jelas: memperkenalkan ancaman, memperlihatkan reaksi, melakukan tindakan, atau mengubah keadaan. Gunakan 2-3 tokoh yang terlihat per adegan bila memungkinkan. Jangan menempatkan semua tokoh di titik yang sama kecuali adegan memang membutuhkan kerumunan.
 
@@ -45,20 +45,20 @@ Lingkungan dan objek yang tampak berasal dari set lokasi bawaan `engine.js`. Unt
 
 ## Beat (satu dialog atau satu kejadian)
 
-| Kunci | Isi |
-|---|---|
-| `who`, `say` | pembicara (`kamu` = POV) dan dialognya, maksimal 90 huruf |
-| `emosi` | biasa, panik, takut, teriak, bisik |
-| `kamera`, `lihat` | pindahkan POV / arahkan pandangan. Tanpa `lihat`, kamera menatap pembicara |
-| `gerak` | `{id: titik}` tokoh berlari ke titik itu |
-| `aksi` | `{id: aksi}`. Tokoh: diam, dorong, jongkok, duduk, nangis, tunjuk, panik, pukul, lambai, luka. `kamu` (tangan POV): diam, dorong, tunjuk, angkat, pukul, jongkok. Aksi tokoh bertahan sampai diganti atau tokoh bergerak |
-| `tips` | ` ["judul", "penjelasan"]` kartu tips |
-| `efek` | gedor, jebol, kaca, langkah, geram, sirine, helikopter, mesin, ledakan, gemuruh, detak, air, api |
-| `ubah` | `{id: "luka"}` menandai tokoh terluka, `{id: "normal"}` reset status luka |
-| `objek` | `{"lemari": "pintu"}` (rumah) atau `{"rak": "pintu"}` (toko) |
-| `label` | `{titik: "ATAP"}` penanda melayang untuk benda pilihan |
-| `keluar` | `[id]` tokoh hilang dari adegan |
-| `jeda`, `lama` | jeda setelah dialog / durasi minimal (detik) |
+| Kunci             | Isi                                                                                                                                                                                                                      |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `who`, `say`      | pembicara (`kamu` = POV) dan dialognya, maksimal 90 huruf                                                                                                                                                                |
+| `emosi`           | biasa, panik, takut, teriak, bisik                                                                                                                                                                                       |
+| `kamera`, `lihat` | pindahkan POV / arahkan pandangan. Tanpa `lihat`, kamera menatap pembicara                                                                                                                                               |
+| `gerak`           | `{id: titik}` tokoh berlari ke titik itu                                                                                                                                                                                 |
+| `aksi`            | `{id: aksi}`. Tokoh: diam, dorong, jongkok, duduk, nangis, tunjuk, panik, pukul, lambai, luka. `kamu` (tangan POV): diam, dorong, tunjuk, angkat, pukul, jongkok. Aksi tokoh bertahan sampai diganti atau tokoh bergerak |
+| `tips`            | ` ["judul", "penjelasan"]` kartu tips                                                                                                                                                                                    |
+| `efek`            | gedor, jebol, kaca, langkah, geram, sirine, helikopter, mesin, ledakan, gemuruh, detak, air, api                                                                                                                         |
+| `ubah`            | `{id: "luka"}` menandai tokoh terluka, `{id: "normal"}` reset status luka                                                                                                                                                |
+| `objek`           | `{"lemari": "pintu"}` (rumah) atau `{"rak": "pintu"}` (toko)                                                                                                                                                             |
+| `label`           | `{titik: "ATAP"}` penanda melayang untuk benda pilihan                                                                                                                                                                   |
+| `keluar`          | `[id]` tokoh hilang dari adegan                                                                                                                                                                                          |
+| `jeda`, `lama`    | jeda setelah dialog / durasi minimal (detik)                                                                                                                                                                             |
 
 ## Aturan cerita untuk visual
 

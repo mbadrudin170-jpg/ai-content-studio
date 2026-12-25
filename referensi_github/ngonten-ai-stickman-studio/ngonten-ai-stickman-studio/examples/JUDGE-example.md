@@ -3,12 +3,14 @@
 **Score: 7.9 / 10.** For calibration: v41 scored 8.0 and v45 scored 7.7.
 
 v46 removes the worst v45 tells:
+
 - The barrels no longer rain from the ceiling or hang in mid-air.
 - The black hair blob at 47.55 s is gone.
 - The tally glyphs are gone.
 - The explosion boom is now in sync with the blast.
 
 It is still not above v41. Three things stop it:
+
 - **A claimed fix is not in this file.** The rope2 glow gap at 53.5 s is still there.
 - **The vault walk-in still looks merged.** The villager's head still pokes out of the priest's hat.
 - **The rest of the v45 list is untouched:** the glow bar sits off the rope, the landing is stiff, the canopy floats, there are sticks on the roof, the bell model looks doubled, and the explosion has no fireball.
@@ -16,7 +18,9 @@ It is still not above v41. Three things stop it:
 The sound mix is on spec: -14.0 LUFS integrated, -1.3 dBTP true peak, LRA 2.0.
 
 ## Method
+
 Same method as v45:
+
 - **Contact sheets:** 4 fps over the whole film.
 - **Strips:** 6-30 fps strips of 36.4-41.6, 37.0-38.0 (30 fps), 39.0-40.6, 23.0-25.3, 25.1-27.3, 42.4-44.0, 47.2-48.2, 52.6-56.3 and 61.9-67.1 s.
 - **Gap check:** a 30 fps crop of 53.3-54.3 s.
@@ -25,19 +29,20 @@ Same method as v45:
 - **Audio:** EBU R128 loudness, 50 ms mix vs. voice-stem windows, and a 120 Hz low-pass level track.
 
 ## Verified fixes
-| Fix | Status |
-|---|---|
-| Vault fills by time-lapse | **Done.** Jump cuts at 39.17, 39.57 and 40.33 s. No barrel drops or floats. |
-| Tally glyphs removed | **Done.** "90 TONS" is still painted on the wall in English. |
-| Arms of the fallen ringer flop onto the floor | **Partly.** The arm no longer reads as an antenna. It still sticks up bent at the chest (26.8 s), and the body still lands as a rigid board. |
-| Rope lighting unified | **Mostly.** The rope reads warm orange-red in the lit room (8.6 s, 25.2 s) and dark maroon in the storm room (54 s). That is acceptable as a lighting difference. |
-| Grip at chest height | **Partly.** In the x-ray frames the rope wraps at the chest (25.45 s). In normal frames the hand is still a nub beside the cheek, half hidden by the head (8.6 s, 54.0 s). |
-| Hard cut at 47.6 s | **Done.** No stray blob. A whip-push blur remains at 47.95 s; that is acceptable. |
-| Hard cut at 64.15 s | **Done.** The new angle still shows outside sky and landscape at the left edge, but now it reads as the door opening. Minor. |
-| Explosion boom at 42.88 s | **Done.** The low-frequency peak is -15 dBFS at 42.95 s, on the white glow. |
-| Louder zaps | **Slightly.** At 25.55 s the zap is about -20 dBFS against the voice's -34 (about +3 dB on v45). The 54.9 s zap is still around -19 to -24, under "through". |
-| New strike sound at 56.38 s | **Weak.** At 56.4-56.45 s the mix is -14/-12 against the voice's -15/-13. The crack is barely above the narration. |
-| Rope2 glow emerges straight away | **NOT in this render.** See problem 1. |
+
+| Fix                                           | Status                                                                                                                                                                     |
+| --------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Vault fills by time-lapse                     | **Done.** Jump cuts at 39.17, 39.57 and 40.33 s. No barrel drops or floats.                                                                                                |
+| Tally glyphs removed                          | **Done.** "90 TONS" is still painted on the wall in English.                                                                                                               |
+| Arms of the fallen ringer flop onto the floor | **Partly.** The arm no longer reads as an antenna. It still sticks up bent at the chest (26.8 s), and the body still lands as a rigid board.                               |
+| Rope lighting unified                         | **Mostly.** The rope reads warm orange-red in the lit room (8.6 s, 25.2 s) and dark maroon in the storm room (54 s). That is acceptable as a lighting difference.          |
+| Grip at chest height                          | **Partly.** In the x-ray frames the rope wraps at the chest (25.45 s). In normal frames the hand is still a nub beside the cheek, half hidden by the head (8.6 s, 54.0 s). |
+| Hard cut at 47.6 s                            | **Done.** No stray blob. A whip-push blur remains at 47.95 s; that is acceptable.                                                                                          |
+| Hard cut at 64.15 s                           | **Done.** The new angle still shows outside sky and landscape at the left edge, but now it reads as the door opening. Minor.                                               |
+| Explosion boom at 42.88 s                     | **Done.** The low-frequency peak is -15 dBFS at 42.95 s, on the white glow.                                                                                                |
+| Louder zaps                                   | **Slightly.** At 25.55 s the zap is about -20 dBFS against the voice's -34 (about +3 dB on v45). The 54.9 s zap is still around -19 to -24, under "through".               |
+| New strike sound at 56.38 s                   | **Weak.** At 56.4-56.45 s the mix is -14/-12 against the voice's -15/-13. The crack is barely above the narration.                                                         |
+| Rope2 glow emerges straight away              | **NOT in this render.** See problem 1.                                                                                                                                     |
 
 ## Remaining problems (ranked)
 
@@ -110,7 +115,9 @@ Same method as v45:
     - **The barn ending (64.15-64.7 s):** the priest is wedged against a giant door panel.
 
 ## Solid
+
 These hold up well:
+
 - The cross raise.
 - The priest's yell close-up.
 - The steeple fire.

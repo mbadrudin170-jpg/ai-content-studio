@@ -6,22 +6,23 @@ setelah film selesai (simpan tokoh baru ke registry). Komunikasi dengan user tet
 
 ## Isi
 
-| Path | Fungsi |
-|---|---|
-| `cast/cast.json` | **Registry / character bible.** Per tokoh: `look` dan `shape` persis seperti di engine, nama tampil, peran, sifat, `signature` (prop, tangan prop, duduk/berdiri, gaya tawa, seed, ekspresi default, ekspresi yang boleh, yang **tidak pernah**), kostum, catatan, film asal, dan `requires` (fitur engine yang dibutuhkan). Juga `series` (kelompok tokoh + world kit). |
-| `engine-patches/fitur-kampung.patch` | Fitur engine yang dibutuhkan tokoh kampung: topi `peci`, prop `korek`, dan seragam dua warna (blus + rok, `pants` pada outfit `dress`). Hanya fitur, tanpa tokoh. Dibuat dari engine asli Stickman Studio. |
-| `assets/kits/kampung/` | World kit warung kampung (Warkop Bu Sri, bangku, jalan, motor, tiang listrik). |
-| `assets/fonts/Baloo2.ttf` | Font label model sheet. |
-| `scripts/cast_apply.py` | Memasang tokoh dari registry ke proyek. Patch fitur dipasang bila belum ada, lalu `Who`, `LOOKS` dan `SHAPES` ditambah. Tokoh yang sudah ada dibandingkan: **DRIFT** bila berbeda, `--fix` untuk mengembalikan. |
-| `scripts/cast_export.mts` | Kebalikannya: menyimpan tokoh dari proyek ke registry (tokoh baru, atau versi tokoh yang sengaja diubah). |
-| `scripts/continuity.mts` | Pemeriksa kontinuitas satu film, frame demi frame, langsung dari staging (tanpa render). |
-| `scripts/model_sheet.sh` + `scripts/castsheet/` | Model sheet: 12 pose per tokoh (depan, 3/4, samping, belakang, senang, tertawa, marah, sedih, kaget, cemas, menunjuk, prop), dirender dengan engine proyek itu sendiri, kamera terkunci sehingga tinggi antar tokoh bisa dibandingkan. |
+| Path                                            | Fungsi                                                                                                                                                                                                                                                                                                                                                                   |
+| ----------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `cast/cast.json`                                | **Registry / character bible.** Per tokoh: `look` dan `shape` persis seperti di engine, nama tampil, peran, sifat, `signature` (prop, tangan prop, duduk/berdiri, gaya tawa, seed, ekspresi default, ekspresi yang boleh, yang **tidak pernah**), kostum, catatan, film asal, dan `requires` (fitur engine yang dibutuhkan). Juga `series` (kelompok tokoh + world kit). |
+| `engine-patches/fitur-kampung.patch`            | Fitur engine yang dibutuhkan tokoh kampung: topi `peci`, prop `korek`, dan seragam dua warna (blus + rok, `pants` pada outfit `dress`). Hanya fitur, tanpa tokoh. Dibuat dari engine asli Stickman Studio.                                                                                                                                                               |
+| `assets/kits/kampung/`                          | World kit warung kampung (Warkop Bu Sri, bangku, jalan, motor, tiang listrik).                                                                                                                                                                                                                                                                                           |
+| `assets/fonts/Baloo2.ttf`                       | Font label model sheet.                                                                                                                                                                                                                                                                                                                                                  |
+| `scripts/cast_apply.py`                         | Memasang tokoh dari registry ke proyek. Patch fitur dipasang bila belum ada, lalu `Who`, `LOOKS` dan `SHAPES` ditambah. Tokoh yang sudah ada dibandingkan: **DRIFT** bila berbeda, `--fix` untuk mengembalikan.                                                                                                                                                          |
+| `scripts/cast_export.mts`                       | Kebalikannya: menyimpan tokoh dari proyek ke registry (tokoh baru, atau versi tokoh yang sengaja diubah).                                                                                                                                                                                                                                                                |
+| `scripts/continuity.mts`                        | Pemeriksa kontinuitas satu film, frame demi frame, langsung dari staging (tanpa render).                                                                                                                                                                                                                                                                                 |
+| `scripts/model_sheet.sh` + `scripts/castsheet/` | Model sheet: 12 pose per tokoh (depan, 3/4, samping, belakang, senang, tertawa, marah, sedih, kaget, cemas, menunjuk, prop), dirender dengan engine proyek itu sendiri, kamera terkunci sehingga tinggi antar tokoh bisa dibandingkan.                                                                                                                                   |
 
 Di bawah, `$KK` = folder modul ini (`~/.claude/skills/ngonten-ai-stickman-studio/konsistensi-karakter`), `$P` = folder proyek film (yang berisi `src/engine`).
 
 ## Alur kerja (sisipkan ke langkah Stickman Studio)
 
 ### A. Sebelum menulis shot list (setelah naskah disetujui, langkah 0 → 0c)
+
 1. Baca `cast/cast.json`. Kalau cerita memakai tokoh yang sudah ada (atau user minta "tokoh yang sama", "episode
    lanjutan", "Pak Joko lagi"), **pakai tokoh registry, jangan menggambar ulang**. Tokoh baru hanya untuk peran
    yang memang belum ada.
@@ -47,42 +48,48 @@ Di bawah, `$KK` = folder modul ini (`~/.claude/skills/ngonten-ai-stickman-studio
    Butuh sekitar 1 menit per tokoh. Label merah "(dilarang)" menandai ekspresi yang tidak boleh dipakai tokoh itu.
 
 ### B. Sebelum setiap render (bersama gates di langkah 3–4)
+
 ```bash
 cd $P && VIDEO=<id> npx tsx --tsconfig src/videos/<id>/tsconfig.json $KK/scripts/continuity.mts
 ```
+
 Harus `CONTINUITY: PASS`. Arti temuan:
 
-| Jenis | Level | Arti | Perbaikan biasa |
-|---|---|---|---|
-| `DRIFT` | FAIL | look/shape tokoh di proyek ≠ registry | `cast_apply.py $P <who> --fix`, atau simpan ke registry bila disengaja |
-| `DUP` | FAIL | tokoh yang sama dua kali dalam satu frame | hapus `push` ganda di stage.ts |
-| `PROPHAND` | FAIL | prop pindah tangan di tengah film | samakan `propHand` di semua beat |
-| `TELEPORT` | FAIL | tokoh lompat > 0,35 m antar frame dalam satu take | jalankan perpindahan dengan `lerp3` + `sm()` (≥ 1 detik), atau pindahkan tepat di cut |
-| `OFFCHAR` | FAIL | ekspresi yang ada di `expr_never` tokoh itu | ganti dengan ekspresi dari `expr_allowed` |
-| `POP` | warn | tokoh muncul/hilang di tengah take | aman bila di luar layar; cek frame-nya |
-| `SIT` | warn | duduk ↔ berdiri dalam satu take | blend lewat `act` 'stand'/'sit', atau letakkan di cut |
-| `FLICKER` | warn | ekspresi berganti lagi < 6 frame | tahan tiap ekspresi ≥ 6 frame |
-| `SIGPROP` | warn | prop di tangan yang berbeda dari character bible | pakai `signature.propHand` |
-| `UNREG` | warn | tokoh belum ada di registry | simpan ke registry setelah disetujui (langkah D) |
+| Jenis      | Level | Arti                                              | Perbaikan biasa                                                                       |
+| ---------- | ----- | ------------------------------------------------- | ------------------------------------------------------------------------------------- |
+| `DRIFT`    | FAIL  | look/shape tokoh di proyek ≠ registry             | `cast_apply.py $P <who> --fix`, atau simpan ke registry bila disengaja                |
+| `DUP`      | FAIL  | tokoh yang sama dua kali dalam satu frame         | hapus `push` ganda di stage.ts                                                        |
+| `PROPHAND` | FAIL  | prop pindah tangan di tengah film                 | samakan `propHand` di semua beat                                                      |
+| `TELEPORT` | FAIL  | tokoh lompat > 0,35 m antar frame dalam satu take | jalankan perpindahan dengan `lerp3` + `sm()` (≥ 1 detik), atau pindahkan tepat di cut |
+| `OFFCHAR`  | FAIL  | ekspresi yang ada di `expr_never` tokoh itu       | ganti dengan ekspresi dari `expr_allowed`                                             |
+| `POP`      | warn  | tokoh muncul/hilang di tengah take                | aman bila di luar layar; cek frame-nya                                                |
+| `SIT`      | warn  | duduk ↔ berdiri dalam satu take                   | blend lewat `act` 'stand'/'sit', atau letakkan di cut                                 |
+| `FLICKER`  | warn  | ekspresi berganti lagi < 6 frame                  | tahan tiap ekspresi ≥ 6 frame                                                         |
+| `SIGPROP`  | warn  | prop di tangan yang berbeda dari character bible  | pakai `signature.propHand`                                                            |
+| `UNREG`    | warn  | tokoh belum ada di registry                       | simpan ke registry setelah disetujui (langkah D)                                      |
 
 Temuan yang memang benar boleh dikecualikan: `--waive POP:ojek1,POP:ojek2` (tulis alasannya di laporan judge).
 Cut kamera dibaca dari take kamera (`camAt(t).shot`), jadi perpindahan tepat di hard cut tidak dihitung teleport.
 
 ### C. Saat menilai (langkah 4–5)
+
 Tambahkan ke daftar judge: wajah, warna, kostum dan proporsi tiap tokoh dibandingkan dengan model sheet
 (`build/castsheet/ALL.png`). Satu tokoh yang terlihat beda dari episode sebelumnya adalah kesalahan, sama beratnya
 dengan prop pindah tangan.
 
 ### D. Setelah film disetujui: simpan tokoh baru
+
 ```bash
 cd $P && npx tsx $KK/scripts/cast_export.mts <who> [...] --film <id>
 ```
+
 Lalu lengkapi field yang kosong di `cast/cast.json` (nama tampil, peran, sifat, signature, `requires`). Bila tokoh baru
 butuh fitur engine baru (topi, prop, kostum), buat patch fitur seperti `fitur-kampung.patch` (diff terhadap engine
 asli, fitur saja, tanpa tokoh) dan tambahkan penandanya ke `features` di registry. Mengubah tokoh lama hanya bila
 user memintanya; mengekspor ulang akan mencetak `DRIFT` lama → baru agar perubahannya terlihat.
 
 ## Aturan konsistensi (dipegang di setiap film)
+
 - **Satu tokoh, satu definisi.** Warna, rambut, topi, kostum, kacamata, kumis, skala tubuh dan bentuk wajah hanya
   berasal dari registry. Tidak ada "versi mirip" yang digambar ulang.
 - **Seed tetap.** Seed menentukan kedip dan gerak idle. Seed yang sama membuat tokoh terasa sama.
@@ -95,6 +102,7 @@ user memintanya; mengekspor ulang akan mencetak `DRIFT` lama → baru agar perub
   varian (`rani_olahraga`) dengan wajah, shape dan seed yang sama, jangan menimpa `rani`.
 
 ## Tokoh di registry (serial `kampung-warung`, dari Short "Oksigen Hilang 5 Detik")
+
 - **Pak Joko** (`pakjoko`): peci hitam, rompi oranye bata, kumis tipis. Pengejek yang sok tahu; duduk di kiri bangku.
 - **Pak Darto** (`pakdarto`): kacamata, kemeja hijau tosca, dasi kuning. Gampang terbahak; gelas kopi di tangan kanan.
 - **Pak Ujang** (`pakujang`): kakek, peci putih, rompi biru. Menunjuk sambil tertawa.

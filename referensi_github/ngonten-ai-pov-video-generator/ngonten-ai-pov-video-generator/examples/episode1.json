@@ -71,10 +71,7 @@
     {
       "lokasi": "jalan",
       "suasana": "sore",
-      "bahaya": [
-        "banjir",
-        "hujan"
-      ],
+      "bahaya": ["banjir", "hujan"],
       "kamera": "awal",
       "lihat": "tengah",
       "pemain": {
@@ -90,10 +87,7 @@
           "who": "darto",
           "say": "BIMA! AIR DARI HULU NAIK CEPAT!",
           "emosi": "teriak",
-          "efek": [
-            "sirine",
-            "air"
-          ],
+          "efek": ["sirine", "air"],
           "gerak": {
             "darto": "kiri"
           },
@@ -112,9 +106,7 @@
           "aksi": {
             "darto": "tunjuk"
           },
-          "efek": [
-            "air"
-          ]
+          "efek": ["air"]
         },
         {
           "who": "nisa",
@@ -125,19 +117,14 @@
           },
           "kamera": "tengah",
           "lihat": "nisa",
-          "efek": [
-            "langkah"
-          ]
+          "efek": ["langkah"]
         }
       ]
     },
     {
       "lokasi": "rumah",
       "suasana": "sore",
-      "bahaya": [
-        "banjir",
-        "hujan"
-      ],
+      "bahaya": ["banjir", "hujan"],
       "kamera": "tengah",
       "lihat": "pintu",
       "pemain": {
@@ -151,9 +138,7 @@
           "say": "Air sudah masuk ruang depan!",
           "emosi": "panik",
           "lihat": "pintu",
-          "efek": [
-            "air"
-          ]
+          "efek": ["air"]
         },
         {
           "who": "darto",
@@ -189,10 +174,7 @@
           "who": "ratna",
           "say": "Obatnya penting, tapi air makin tinggi!",
           "emosi": "panik",
-          "efek": [
-            "gemuruh",
-            "air"
-          ]
+          "efek": ["gemuruh", "air"]
         },
         {
           "who": "darto",
@@ -220,10 +202,7 @@
     {
       "lokasi": "halaman",
       "suasana": "mendung",
-      "bahaya": [
-        "banjir",
-        "hujan"
-      ],
+      "bahaya": ["banjir", "hujan"],
       "kamera": "tengah",
       "lihat": "mobil",
       "pemain": {
@@ -237,9 +216,7 @@
           "say": "Pickup bisa dipakai, tapi jalannya tergenang!",
           "emosi": "panik",
           "lihat": "mobil",
-          "efek": [
-            "air"
-          ]
+          "efek": ["air"]
         },
         {
           "who": "darto",
@@ -265,9 +242,7 @@
           "say": "Kalau kita berhenti, air bisa mengepung!",
           "emosi": "panik",
           "lihat": "ratna",
-          "efek": [
-            "gemuruh"
-          ]
+          "efek": ["gemuruh"]
         },
         {
           "who": "kamu",

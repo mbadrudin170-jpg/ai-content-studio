@@ -3,6 +3,7 @@
 **Scope.** 167 full-res frames (every 5 s, all 14 Shorts, 1080x1920) plus 4 fps thumbnails for the curves. Detail crops were checked at 100 %.
 
 **Outputs.** Everything is in `study/world/`:
+
 - `ref_sheet_4x4.jpg`: 16 frames covering day, night, interior and VFX.
 - `palette_sheet.png` and `palettes.json`: 8 k-means colours per video.
 - `hsv_curves.png`: per-second V, S, warm share, cool share and hue for Railroads, StormOil, Jar, GraveBell and Crash.
@@ -15,10 +16,10 @@
 
 **Correction to STYLE-BIBLE.** "Real 3D with real materials" is only half true. Rick runs **two render families**, and the toon-ink family is the one behind the biggest hits:
 
-| Family | Shorts | Look |
-|---|---|---|
+| Family                                              | Shorts                                                                                                | Look                                                                                                                                                                  |
+| --------------------------------------------------- | ----------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **A: ink-outlined toon 3D** ("illustrated diorama") | Jar 35.7M, StormOil 17M, Office 19M, Pachinko 16M, GraveBell 14M, Burglar, Cashier, PinkCell (hybrid) | Cel-shaded sets with thin dark **same-hue ink lines**, hand-drawn line detail (bricks, shingles, planks), soft painterly gradients, rich saturated sky/ambient colour |
-| **B: stylized game-engine** | Railroads 31.7M, Crash, Cart, Coaster, MineSalt | Real-time PBR-lite with soft sun shadows, AO, alpha-card foliage and bloom. **No outlines on sets.** Textures are stylized (clay rocks, painted canyon strata) |
+| **B: stylized game-engine**                         | Railroads 31.7M, Crash, Cart, Coaster, MineSalt                                                       | Real-time PBR-lite with soft sun shadows, AO, alpha-card foliage and bloom. **No outlines on sets.** Textures are stylized (clay rocks, painted canyon strata)        |
 
 In **both** families the characters are identical flat 2D cut-outs with a heavy outline. So the "premium" feel does not come from PBR. It comes from **grade + light + density**.
 
@@ -29,6 +30,7 @@ Our v1 Blender frames (grey overcast, neutral-grey shadows, pure-white sky, spar
 ## 1. Rendering style
 
 ### Sets, family A (copy this one; the Three.js toon engine is already close)
+
 - **Shading.**
   - Toon with **2 bands plus a soft gradient**, not hard 3-step posterisation.
   - The terminator is soft-ish: about 10–15 % of the ramp width.
@@ -45,12 +47,14 @@ Our v1 Blender frames (grey overcast, neutral-grey shadows, pure-white sky, spar
   - No photo textures.
 
 ### Sets, family B
+
 - Stylized PBR with soft shadow maps and visible AO in creases (rocks, ballast, under props).
 - Foliage is alpha cards with lit/back-lit colour variation (crop c3).
 - No set outlines.
 - Detail is geometric: hundreds of rocks, planks, rails.
 
 ### Characters (both families)
+
 - **Outline.**
   - Heavy **10–14 px** near-black brown, `#231a1c`.
   - Inner lines (mouth, clothes seams) 4–6 px.
@@ -67,6 +71,7 @@ Our v1 Blender frames (grey overcast, neutral-grey shadows, pure-white sky, spar
 - **No rim light** on characters as a rule. Their separation comes from the outline plus a value contrast (white head on a mid or dark ground).
 
 ### Three.js spec (sets, family A)
+
 - **Material.** Custom toon `ShaderMaterial`, or `MeshToonMaterial` with an `onBeforeCompile` patch:
   - `NdotL` goes through a smoothstep ramp: `shadow→mid` at 0.35±0.06, `mid→lit` at 0.72±0.05.
   - Ramp colours are **multiplied tints**, not grey:
@@ -101,30 +106,33 @@ Our v1 Blender frames (grey overcast, neutral-grey shadows, pure-white sky, spar
 ## 2. Colour
 
 ### Global measured stats
+
 All 167 frames, with the caption band masked:
 
-| Metric | Mean | Median | Range by video |
-|---|---|---|---|
-| CIE L* | 46.7 | 46.8 | 25 (IdeaZone) to 57 (Burglar/PinkCell) |
-| L* std (contrast) | 20.6 | 21.0 | 18–23 |
-| HSV saturation | 0.47 | 0.46 | 0.30 (Crash) to 0.63 (StormOil) |
-| HSV value | 0.59 | 0.62 | 0.31–0.71 |
-| L* 1st pct (black level) | 8.5 | 7.1 | 2.3–13.3 |
-| L* 99th pct (white level) | 91.6 | 94.9 | 85.6–96.4 |
-| Clipped highlights (V>0.98) | 4.8 % | 2.3 % | up to 10 % (Burglar/StormOil) |
-| Warm share (sat>0.2) | 36 % | 29 % | 13 % Office to 90 % MineSalt |
-| Cool share | 33 % | 27 % | 1 % MineSalt to 56 % StormOil |
+| Metric                      | Mean  | Median | Range by video                         |
+| --------------------------- | ----- | ------ | -------------------------------------- |
+| CIE L*                      | 46.7  | 46.8   | 25 (IdeaZone) to 57 (Burglar/PinkCell) |
+| L* std (contrast)           | 20.6  | 21.0   | 18–23                                  |
+| HSV saturation              | 0.47  | 0.46   | 0.30 (Crash) to 0.63 (StormOil)        |
+| HSV value                   | 0.59  | 0.62   | 0.31–0.71                              |
+| L* 1st pct (black level)    | 8.5   | 7.1    | 2.3–13.3                               |
+| L* 99th pct (white level)   | 91.6  | 94.9   | 85.6–96.4                              |
+| Clipped highlights (V>0.98) | 4.8 % | 2.3 %  | up to 10 % (Burglar/StormOil)          |
+| Warm share (sat>0.2)        | 36 %  | 29 %   | 13 % Office to 90 % MineSalt           |
+| Cool share                  | 33 %  | 27 %   | 1 % MineSalt to 56 % StormOil          |
 
 ### Tint by tone
+
 Median across all frames (from `tint.py`):
 
-| Tone | Lab a / b | RGB |
-|---|---|---|
-| Shadows (L*<18) | a +9.2, b −3.6 | **(35,25,36)**, plum-violet. **Blacks are never neutral.** |
-| Midtones (L* 40–60) | a +11.5, b +3.9 | (126,110,114), slightly rosy-warm |
-| Highlights (L*>85) | a +0.4, b +5.5 | **(240,230,221)**, warm cream. Pure white is rare and saved for glows. |
+| Tone                | Lab a / b       | RGB                                                                    |
+| ------------------- | --------------- | ---------------------------------------------------------------------- |
+| Shadows (L*<18)     | a +9.2, b −3.6  | **(35,25,36)**, plum-violet. **Blacks are never neutral.**             |
+| Midtones (L* 40–60) | a +11.5, b +3.9 | (126,110,114), slightly rosy-warm                                      |
+| Highlights (L*>85)  | a +0.4, b +5.5  | **(240,230,221)**, warm cream. Pure white is rare and saved for glows. |
 
 ### Palette signature (palette sheet)
+
 - Every video's darkest cluster sits in **#1f1428–#2a1b3d** (plum navy).
 - The cool workhorse is **saturated ultramarine**: `#3348c7`, `#4449c2`, `#2234b9`, `#352f8a`. Not cyan, not grey-blue.
 - The warm workhorse is **burnt orange / amber**: `#e28245`, `#d69b4c`, `#b67b3d`, `#cb5335`.
@@ -139,6 +147,7 @@ Median across all frames (from `tint.py`):
   - **office**: `#0c228c` carpet + `#e8e7e5` walls + `#85b27f` tile.
 
 ### Colour and story beat (`hsv_curves.png`)
+
 - **Warm and cool alternate in blocks of 3–10 s.** Warm share and cool share are almost perfectly anti-correlated: the scene flips, it does not drift.
   - StormOil: 0–25 s cool day sea, 25–30 s warm deck, 30–42 s cool storm, 42–52 s warm galley, 52 s+ cool night payoff.
   - Railroads: warm canyon, blue sky cutaways, warm, then a purple sunset payoff.
@@ -152,6 +161,7 @@ Median across all frames (from `tint.py`):
 - "Problem" and "mockery" beats get a tonal change of scene (night, interior, dusk), not a desaturation.
 
 ### Grade spec (final colour pass in linear space, before tonemapping)
+
 - **Tonemap.** ACES filmic (`THREE.ACESFilmicToneMapping`), exposure 1.0–1.1. AgX also works but desaturates too much.
 - **Lift / gamma / gain** (as a LUT or a small shader):
   - lift `+(0.030, 0.012, 0.035)`, which gives plum blacks: target p1 ≈ RGB (30–40, 22–28, 34–42);
@@ -164,11 +174,11 @@ Median across all frames (from `tint.py`):
   - Highlights clip on ≤3 % of the frame, and only on emissives or sun.
 - **Per-time-of-day overrides:**
 
-| Time of day | Shift / saturation | Shadow tint | Practicals and light |
-|---|---|---|---|
-| Night | Hue shift −10° toward ultramarine on everything below L 50, sat ×1.1 | `(0.10, 0.12, 0.35)` | Warm, saturated `#ffb35c` |
-| Golden | Gain `(1.08, 0.97, 0.85)`, sat 1.2 | `#2a1b3d` | Sun disc white-yellow with bloom |
-| Neon | Gain `(1.0, 0.95, 1.08)` | Deep indigo `#18152b` | Emissives `#ff3fa0 #ffd23f #6cf` |
+| Time of day | Shift / saturation                                                   | Shadow tint           | Practicals and light             |
+| ----------- | -------------------------------------------------------------------- | --------------------- | -------------------------------- |
+| Night       | Hue shift −10° toward ultramarine on everything below L 50, sat ×1.1 | `(0.10, 0.12, 0.35)`  | Warm, saturated `#ffb35c`        |
+| Golden      | Gain `(1.08, 0.97, 0.85)`, sat 1.2                                   | `#2a1b3d`             | Sun disc white-yellow with bloom |
+| Neon        | Gain `(1.0, 0.95, 1.08)`                                             | Deep indigo `#18152b` | Emissives `#ff3fa0 #ffd23f #6cf` |
 
 ---
 
@@ -201,6 +211,7 @@ Median across all frames (from `tint.py`):
 - **Practical lights.** Every interior and night scene has 2–6 visible practicals (bulbs, lanterns, lit windows, lamp posts, neon). They are both composition points and light sources.
 
 ### Three.js spec
+
 - **Sun.**
   - `DirectionalLight`, intensity 3.0, colour `#ffe2b8` (golden: `#ffb873`), elevation 25°, azimuth 120–150° from camera (3/4 back).
   - Shadow map 4096, PCFSoft, radius 4, bias −0.0005, normalBias 0.02.
@@ -255,13 +266,14 @@ Median across all frames (from `tint.py`):
   - Not on every shot.
 
 ### Spec
-| Effect | Close-up / OTS | Wide / day | Night / interior |
-|---|---|---|---|
-| DOF (BokehPass / DepthOfFieldEffect) | Focus on the character plane; focal length/aperture tuned so bokeh max is ≈ 20 px at 1080 w; foreground blur on | Off | As close-up |
-| Vignette (darkness / offset) | — | 0.25 / 0.35 | 0.45 / 0.30 |
-| Grain | 0.012 (anti-banding only) | 0.012 | 0.012 |
-| Motion blur (velocity buffer or 8-sub-frame accumulation in Remotion) | Shutter 180° on camera moves; whips at 360° | Same | Same |
-| Flares | Lens-flare sprite on sun in golden-hour shots only, intensity 0.6 | Same | Same |
+
+| Effect                                                                | Close-up / OTS                                                                                                  | Wide / day  | Night / interior |
+| --------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- | ----------- | ---------------- |
+| DOF (BokehPass / DepthOfFieldEffect)                                  | Focus on the character plane; focal length/aperture tuned so bokeh max is ≈ 20 px at 1080 w; foreground blur on | Off         | As close-up      |
+| Vignette (darkness / offset)                                          | —                                                                                                               | 0.25 / 0.35 | 0.45 / 0.30      |
+| Grain                                                                 | 0.012 (anti-banding only)                                                                                       | 0.012       | 0.012            |
+| Motion blur (velocity buffer or 8-sub-frame accumulation in Remotion) | Shutter 180° on camera moves; whips at 360°                                                                     | Same        | Same             |
+| Flares                                                                | Lens-flare sprite on sun in golden-hour shots only, intensity 0.6                                               | Same        | Same             |
 
 ---
 
@@ -297,6 +309,7 @@ Median across all frames (from `tint.py`):
   5. **Value contrast.** The brightest highlight in the frame sits on the object.
 
 ### Spec
+
 - The key object gets `emissiveIntensity` 0.3–0.6 in its own hue plus bloom, a 10 % saturation boost (masked by object ID), and a rim or specular boost.
 - Everything else gets an object-ID "focus" mask:
   - other objects get **−8 % saturation and −5 % value**;
@@ -308,23 +321,25 @@ Median across all frames (from `tint.py`):
 
 ## 6. VFX payoffs
 
-| Short | Payoff | Style | Duration |
-|---|---|---|---|
-| Coaster 61–63 s | Explosion → mushroom cloud | Toon-PBR volumetric: **white flash (1 frame block) → orange fireball → brown-red cap + white shock ring + dust skirt** | Flash 0.25 s, fireball 0.5 s, mushroom holds 1.5 s until the cut |
-| Jar 45–48 s, 61–64 s | Tower collapse / earthquake | Pink-cream billowing smoke column (soft spheres), flying debris chunks, birds; crack with **glowing lava-gold line** through ground strata | 3 s collapse; crack 2.5 s |
-| StormOil 40–60 s | Giant wave | Stylized ultramarine wave with **white drawn foam lines** (toon), rain streaks, searchlight beams, bloom | Builds over 10 s, hero wave 3–4 s |
-| Railroads 55–62 s | Rail kinks sideways, train | Rails glow orange-hot where bent; black smoke column (soft volumetric) | 3–5 s |
-| Cart 50–60 s | 82 rockets | Gold rods in a radial fan, white-hot ignition flare, then white-smoke contrails across the blue sky | Ignition 1 s, fan 2 s, contrails 3 s |
-| Crash 30 s | Tornado / debris | Grey swirl with a blue sky hole, flying debris | ~2 s |
-| Mine 0 s, 55 s | Gold | Gold glow cone and sparkles, a gold vein glows | 1–2 s |
+| Short                | Payoff                      | Style                                                                                                                                      | Duration                                                         |
+| -------------------- | --------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------- |
+| Coaster 61–63 s      | Explosion → mushroom cloud  | Toon-PBR volumetric: **white flash (1 frame block) → orange fireball → brown-red cap + white shock ring + dust skirt**                     | Flash 0.25 s, fireball 0.5 s, mushroom holds 1.5 s until the cut |
+| Jar 45–48 s, 61–64 s | Tower collapse / earthquake | Pink-cream billowing smoke column (soft spheres), flying debris chunks, birds; crack with **glowing lava-gold line** through ground strata | 3 s collapse; crack 2.5 s                                        |
+| StormOil 40–60 s     | Giant wave                  | Stylized ultramarine wave with **white drawn foam lines** (toon), rain streaks, searchlight beams, bloom                                   | Builds over 10 s, hero wave 3–4 s                                |
+| Railroads 55–62 s    | Rail kinks sideways, train  | Rails glow orange-hot where bent; black smoke column (soft volumetric)                                                                     | 3–5 s                                                            |
+| Cart 50–60 s         | 82 rockets                  | Gold rods in a radial fan, white-hot ignition flare, then white-smoke contrails across the blue sky                                        | Ignition 1 s, fan 2 s, contrails 3 s                             |
+| Crash 30 s           | Tornado / debris            | Grey swirl with a blue sky hole, flying debris                                                                                             | ~2 s                                                             |
+| Mine 0 s, 55 s       | Gold                        | Gold glow cone and sparkles, a gold vein glows                                                                                             | 1–2 s                                                            |
 
 ### Style rules
+
 - VFX are **saturated and bright** (white-hot core, warm mid, dark smoke edge).
 - Every VFX payoff is **brighter than the surrounding shots** (V +0.1 to +0.3).
 - Smoke is soft spheres with toon shading, not realistic. Sparks and debris are chunky.
 - The flash peak always clips white for 2–6 frames.
 
 ### Spec
+
 - Explosion = an additive **flash sphere** (emissive 10, scale-up over 6 frames, fade over 8) plus a **fireball of instanced toon spheres** (emissive orange `#ff8a2a` → `#c2401a`, rise 2 m/s) plus **smoke spheres** (`#5a3a3a` → `#8a6a6a`, alpha 0.9, slow expansion) plus a shock-ring torus (white, opacity 0.6 → 0 over 0.6 s).
 - Bloom intensity ramps to 2.0 during the flash.
 - Camera shake: amplitude 0.04 → 0, over 0.5 s.
@@ -382,7 +397,9 @@ Median across all frames (from `tint.py`):
 14. **Characters.** Unlit planes × per-shot light tint (35 %), receive shadows at 0.45, contact blob 0.55, outline 10–14 px `#231a1c`.
 
 ### Acceptance check per frame
+
 Run `tools/world/measure.py` on our renders:
+
 - mean S 0.42–0.62;
 - L* std 18–23;
 - p1 L* 4–12;

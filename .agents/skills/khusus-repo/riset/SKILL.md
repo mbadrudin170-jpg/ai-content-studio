@@ -65,6 +65,7 @@ Selama membaca, secara aktif identifikasi informasi lain yang berpotensi menjadi
 Simpan temuan tersebut di **file jawaban riset yang sama** dengan pertanyaan yang sedang dikerjakan, bukan di file atau folder terpisah. Letakkan pada bagian tersendiri bernama `## Temuan Potensial Konten`, terpisah dari jawaban langsung. Satu file riset dengan demikian memuat jawaban pertanyaan dan temuan tambahan dari sumber yang dibaca.
 
 Untuk setiap temuan, catat:
+
 - Judul atau inti temuan.
 - Ringkasan informasi sesuai isi sumber, tanpa menambahkan detail yang tidak disebutkan.
 - Alasan temuan berpotensi menarik atau berguna bagi cerita.

@@ -1,12 +1,14 @@
 # Ricks Clips: story report (measured, 26 Nov 2026)
 
 **Sources.**
+
 - `study/data/*.txt` and `*.words.json`: the 14 transcripts with ElevenLabs word timings.
 - `study/data/*.wav` and `*.loud.txt`: exact durations and loudness.
 - `study/sheets/*.jpg`: contact sheets at 2 frames per second. I looked at the sheets for Jar (all 3), Railroad (all 3), Storm Oil (all 3), Roller Coaster (all 3), Grave Bell (1), Steel Balls (both), Cart (1 and 3), Mine Salting (2), Tree (2), Gambling Window (1) and Pink Cell (1).
 - The channel's full Shorts list (titles and view counts), pulled with yt-dlp. The story-format era has 33 titles.
 
 **How to read the numbers.**
+
 - All times are in seconds.
 - "%" means percent of the time from the first word to the last word.
 - "Quoted lines" counts the lines inside quotation marks in the transcript. Unquoted character lines are counted separately.
@@ -22,6 +24,7 @@ Three measured habits do it, and the Percy Shaw Short broke all three.
 ### 1. The object is named by what it's made of, never by its nickname
 
 Every hook gives the object as plain material plus shape, in words a 10-year-old can picture:
+
 - "a **bronze ball** in a **dragon's mouth**"
 - "**gaps** into a **railroad**"
 - "**cooking oil** into the **sea**"
@@ -33,18 +36,19 @@ Every hook gives the object as plain material plus shape, in words a 10-year-old
 
 The jargon name comes late, only after the viewer has seen the thing work, and always with an on-screen label:
 
-| Jargon name | When it is said | On-screen label |
-|---|---|---|
-| "storm oil" | 45.8 s, 70 % in | "STORM OIL" tin in the galley |
-| "target fixation" | 44.4 s, 75 % in | Green highway sign "TARGET FIXATION" |
-| "hypnagogia" | 27 s | "HYPNAGOGIA" title over the face |
-| "salting" | 9.1 s | Said only after 6 s of the gold being shot into the rock |
+| Jargon name       | When it is said | On-screen label                                          |
+| ----------------- | --------------- | -------------------------------------------------------- |
+| "storm oil"       | 45.8 s, 70 % in | "STORM OIL" tin in the galley                            |
+| "target fixation" | 44.4 s, 75 % in | Green highway sign "TARGET FIXATION"                     |
+| "hypnagogia"      | 27 s            | "HYPNAGOGIA" title over the face                         |
+| "salting"         | 9.1 s           | Said only after 6 s of the gold being shot into the rock |
 
 "Cat's eyes" is a metaphor name. It makes the viewer picture an animal, not glass beads in a rubber cushion in an iron housing set into the road.
 
 ### 2. The anatomy comes in seconds 3–13, the mechanism at the end
 
 The two biggest Shorts (Jar 35 M, Railroad 31 M) both use an early "You see," at 7.3 s and 3.4 s. It does not explain anything yet. It describes what the thing physically is and why it matters:
+
 - Jar: "eight dragons coiled around a giant bronze jar, each holding a ball over a frog's open mouth." The camera makes a slow orbit around the jar for 6 s, from 7.5 to 13.3, on exactly those words.
 - Grave Bell: at 3.2 s, "graves came with a little bell on top, tied by a string to the body's finger." On screen is a cross-section through the soil: coffin, string running up, bell on a post, 4.5–9.5 s.
 - Railroad: at 3.4 s, the stakes (a race across a canyon), then 14–15 s a macro shot of a "finger-wide gap."
@@ -54,6 +58,7 @@ So by second 13 the viewer can draw the object. The why (pendulum, thermal expan
 ### 3. Every noun is a shot
 
 The caption word and the picture match almost frame for frame:
+
 - Jar: "dragon's" → macro of the dragon's mouth with the ball (1.0 s); "frog's open mouth" → close-up of the frog (12–13 s).
 - Storm Oil: "poured" → the pot tilts (0 s); "the sea" → oil hits the water (1–2 s); "pirate" → pirate ship (2.5 s).
 - Pink Cell: "one pint of red into a gallon of white" → overhead shot of red pouring into a white bucket on a scale, with the recipe card "P-618 … 1 PINT RED + 1 GALLON WHITE · EXACTLY!" (3–7 s).
@@ -61,6 +66,7 @@ The caption word and the picture match almost frame for frame:
 Muted, the visuals tell the same sentence.
 
 **Context without slowing down.**
+
 - Context is never a separate "background" block. It comes as one clause of stakes ("whoever finishes first gets the whole country's business", "the emperor had the biggest army in the world") at 4–13 % of runtime.
 - The costume and the props do the rest: a cook's hat plus a pot of yellow oil, a scientist plus paint cans, a sheriff plus his cruiser.
 - Signs in the world carry the setting: "FIRST LINE IN GETS IT ALL!", "OPENING TOMORROW", "PRIZE HALL", "MAY 1880" calendar, "39 FT" stencilled on a sleeper, "DON'T HIT THIS TREE" arrow.
@@ -69,24 +75,25 @@ Muted, the visuals tell the same sentence.
 
 ## 1. Hooks (all 14)
 
-| Short (views) | First sentence | Words | Hook ends at (s) | Type | On screen during the hook |
-|---|---|---|---|---|---|
-| Jar (35 M) | He put a bronze ball in a dragon's mouth and told the emperor, "If this ever falls out, run." | 19 | 5.08 | Strange action + quoted warning | Inventor's hand on the dragon head (0 s), macro of the ball in the jaw (1.0–1.5), throne room, emperor |
-| Railroad (31 M) | He sawed gaps into a railroad every 39 feet. | 9 | 3.22 | Strange action | Hero sawing the rail, sparks, a train in the background (0–1.5), "every 39" over a walk down the rails |
-| Japan job (19 M) | It's impossible to get fired in Japan, but companies found something way worse. | 13 | 4.28 | Paradox | (sheet not viewed) |
-| Storm Oil (17 M) | He poured cooking oil into the sea, with a pirate ship so close behind them he could hear the pirates laughing. | 21 | 5.50 | Strange action + threat | Cook tilts a copper pot of bright yellow oil (0), oil splashes into the sea (1–2), pirate ship (2.5–5.5) |
-| Brain Zone (16 M) | If you fall asleep holding two steel balls, you might wake up a genius. | 14 | 3.76 | Conditional promise | Man in a spotlight, chair, two plates on the floor, balls glinting (0–3.5) |
-| Gambling Window (16 M) | Gambling is illegal in Japan, yet there's a gambling hall on almost every street. | 14 | 4.28 | Paradox | Gamblers at a back-alley crate, then a neon street with a sign on every block |
-| Grave Bell (14 M) | They buried a man alive with a bell tied to his finger. | 12 | 2.98 | Strange action | Grinning man in the coffin, string from his finger to a bell (0–2.5) |
-| Roller Coaster (13 M) | He bent the roller coaster's loop out of shape. | 9 | 2.28 | Strange action | Hero swings a sledgehammer (0), wide silhouette of a squashed loop (1.5–2.0) |
-| Tree (12 M) | If you plant a tree beside an empty road, cars will steer right into it. | 15 | 4.06 | Conditional promise | (sheet 1 not viewed) |
-| Pink Cell (11 M) | They painted the jail cell pink, and not just any pink. | 11 | 3.20 | Strange action | Guard with a roller paints a magenta stripe on a grey cell wall, then the recipe card |
-| Lottery (10 M) | He scanned a customer's lottery ticket, saw it had won a million dollars, and said, "Sorry, man, not a winner." | 20 | 5.60 | Strange action + quote | (not viewed) |
-| Furniture (10 M) | A man snuck into a family's house every night and moved every single thing one inch to the left. | 19 | 5.28 | Strange action | (not viewed) |
-| Cart (10 M) | He drilled 82 holes into the wood because down the hill, an army is marching straight for his fort. | 19 | 5.60 | Strange action + threat | Hand drill into a board (0–1.5), the army marching (2.5–5) |
-| Mine Salting (7 M) | He loaded the shotgun with gold and fired it into the walls of a mine. | 15 | 3.62 | Strange action | (sheet 1 not viewed) |
+| Short (views)          | First sentence                                                                                                  | Words | Hook ends at (s) | Type                            | On screen during the hook                                                                                |
+| ---------------------- | --------------------------------------------------------------------------------------------------------------- | ----- | ---------------- | ------------------------------- | -------------------------------------------------------------------------------------------------------- |
+| Jar (35 M)             | He put a bronze ball in a dragon's mouth and told the emperor, "If this ever falls out, run."                   | 19    | 5.08             | Strange action + quoted warning | Inventor's hand on the dragon head (0 s), macro of the ball in the jaw (1.0–1.5), throne room, emperor   |
+| Railroad (31 M)        | He sawed gaps into a railroad every 39 feet.                                                                    | 9     | 3.22             | Strange action                  | Hero sawing the rail, sparks, a train in the background (0–1.5), "every 39" over a walk down the rails   |
+| Japan job (19 M)       | It's impossible to get fired in Japan, but companies found something way worse.                                 | 13    | 4.28             | Paradox                         | (sheet not viewed)                                                                                       |
+| Storm Oil (17 M)       | He poured cooking oil into the sea, with a pirate ship so close behind them he could hear the pirates laughing. | 21    | 5.50             | Strange action + threat         | Cook tilts a copper pot of bright yellow oil (0), oil splashes into the sea (1–2), pirate ship (2.5–5.5) |
+| Brain Zone (16 M)      | If you fall asleep holding two steel balls, you might wake up a genius.                                         | 14    | 3.76             | Conditional promise             | Man in a spotlight, chair, two plates on the floor, balls glinting (0–3.5)                               |
+| Gambling Window (16 M) | Gambling is illegal in Japan, yet there's a gambling hall on almost every street.                               | 14    | 4.28             | Paradox                         | Gamblers at a back-alley crate, then a neon street with a sign on every block                            |
+| Grave Bell (14 M)      | They buried a man alive with a bell tied to his finger.                                                         | 12    | 2.98             | Strange action                  | Grinning man in the coffin, string from his finger to a bell (0–2.5)                                     |
+| Roller Coaster (13 M)  | He bent the roller coaster's loop out of shape.                                                                 | 9     | 2.28             | Strange action                  | Hero swings a sledgehammer (0), wide silhouette of a squashed loop (1.5–2.0)                             |
+| Tree (12 M)            | If you plant a tree beside an empty road, cars will steer right into it.                                        | 15    | 4.06             | Conditional promise             | (sheet 1 not viewed)                                                                                     |
+| Pink Cell (11 M)       | They painted the jail cell pink, and not just any pink.                                                         | 11    | 3.20             | Strange action                  | Guard with a roller paints a magenta stripe on a grey cell wall, then the recipe card                    |
+| Lottery (10 M)         | He scanned a customer's lottery ticket, saw it had won a million dollars, and said, "Sorry, man, not a winner." | 20    | 5.60             | Strange action + quote          | (not viewed)                                                                                             |
+| Furniture (10 M)       | A man snuck into a family's house every night and moved every single thing one inch to the left.                | 19    | 5.28             | Strange action                  | (not viewed)                                                                                             |
+| Cart (10 M)            | He drilled 82 holes into the wood because down the hill, an army is marching straight for his fort.             | 19    | 5.60             | Strange action + threat         | Hand drill into a board (0–1.5), the army marching (2.5–5)                                               |
+| Mine Salting (7 M)     | He loaded the shotgun with gold and fired it into the walls of a mine.                                          | 15    | 3.62             | Strange action                  | (sheet 1 not viewed)                                                                                     |
 
 **Measured.**
+
 - Hooks run 9–21 words, mean 15.0.
 - They end at 2.28–5.60 s, mean 4.3 s.
 - 10 of 14 open with "He / They / A man" plus a past-tense physical verb on a concrete object.
@@ -104,18 +111,18 @@ Muted, the visuals tell the same sentence.
 
 35.7 M views, 64.8 s, 235 words, 3.63 words/s.
 
-| Beat | Time (s) | % | Line or event | On screen |
-|---|---|---|---|---|
-| Hook | 0.1–5.1 | 8 | Ball in the dragon's mouth: "If this ever falls out, run." | Hero at the jar, macro of the ball in the jaw |
-| Mockery 1 | 5.3–7.1 | 3 | "The whole court burst out laughing." | Emperor and guards laughing |
-| Context ("You see,") | 7.3–13.3 | 9 | Eight dragons, a ball each, frogs below | 6 s orbit around the jar, close-up of the frog's mouth |
-| Stakes / antagonist | 13.4–17.6 | 6 | "biggest army in the world… not about to run from a jar" | Balcony over a huge army |
-| False failure | 17.8–24.0 | 10 | A ball falls, nothing happens, "not even a ripple in the emperor's wine"; mockery 2: "laughed even harder" | Ball lands in the frog; macro of the wine cup |
-| Exile | 24.2–32.7 | 13 | "world's most expensive toy", thrown out, drags the jar up a hill | City gate, sunset hill, cart |
-| Escalation (rule of three) | 32.9–36.9 | 6 | "a ball dropped, then another, then all eight at once" | Night, balls dropping one after another |
-| Warning ignored + mockery 3 | 37.1–45.7 | 13 | "Hey, it's the toy guy. Did your frogs get hungry again?" | Behind the portcullis, guard on the wall |
-| Result / karma | 45.9–48.4 | 4 | "The palace was a pile of rubble." | Dust cloud over the city |
-| Mechanism | 48.6–64.8 | 25 | Pendulum, rod, jaw, ball; one ball = far away, all eight = right underneath | Top-down cutaway inside the jar (8 rods around the pendulum), the pendulum swinging into a rod, the jaw snapping open, a mountain far away, cross-section of the ground with a glowing fault crack |
+| Beat                        | Time (s)  | %   | Line or event                                                                                              | On screen                                                                                                                                                                                          |
+| --------------------------- | --------- | --- | ---------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Hook                        | 0.1–5.1   | 8   | Ball in the dragon's mouth: "If this ever falls out, run."                                                 | Hero at the jar, macro of the ball in the jaw                                                                                                                                                      |
+| Mockery 1                   | 5.3–7.1   | 3   | "The whole court burst out laughing."                                                                      | Emperor and guards laughing                                                                                                                                                                        |
+| Context ("You see,")        | 7.3–13.3  | 9   | Eight dragons, a ball each, frogs below                                                                    | 6 s orbit around the jar, close-up of the frog's mouth                                                                                                                                             |
+| Stakes / antagonist         | 13.4–17.6 | 6   | "biggest army in the world… not about to run from a jar"                                                   | Balcony over a huge army                                                                                                                                                                           |
+| False failure               | 17.8–24.0 | 10  | A ball falls, nothing happens, "not even a ripple in the emperor's wine"; mockery 2: "laughed even harder" | Ball lands in the frog; macro of the wine cup                                                                                                                                                      |
+| Exile                       | 24.2–32.7 | 13  | "world's most expensive toy", thrown out, drags the jar up a hill                                          | City gate, sunset hill, cart                                                                                                                                                                       |
+| Escalation (rule of three)  | 32.9–36.9 | 6   | "a ball dropped, then another, then all eight at once"                                                     | Night, balls dropping one after another                                                                                                                                                            |
+| Warning ignored + mockery 3 | 37.1–45.7 | 13  | "Hey, it's the toy guy. Did your frogs get hungry again?"                                                  | Behind the portcullis, guard on the wall                                                                                                                                                           |
+| Result / karma              | 45.9–48.4 | 4   | "The palace was a pile of rubble."                                                                         | Dust cloud over the city                                                                                                                                                                           |
+| Mechanism                   | 48.6–64.8 | 25  | Pendulum, rod, jaw, ball; one ball = far away, all eight = right underneath                                | Top-down cutaway inside the jar (8 rods around the pendulum), the pendulum swinging into a rod, the jaw snapping open, a mountain far away, cross-section of the ground with a glowing fault crack |
 
 - The laughter rises in three steps: "burst out laughing" → "laughed even harder" → "laughed him all the way back up the hill".
 - Ending: the last line is the reveal itself. 0.07 s of tail.
@@ -124,17 +131,18 @@ Muted, the visuals tell the same sentence.
 
 31.7 M views, 64.9 s, 215 words, 3.31 words/s.
 
-| Beat | Time (s) | % | Line or event | On screen |
-|---|---|---|---|---|
-| Hook | 0.1–3.2 | 5 | "sawed gaps… every 39 feet" | Sawing the rail, train lamp behind |
-| Stakes ("You see,") | 3.4–11.5 | 13 | Race across a bottomless canyon; winner gets the whole country | Trestle over a blue void, banner "FIRST LINE IN GETS IT ALL!" |
-| Mockery 1 | 11.7–21.5 | 15 | Boss sees the "finger-wide gap", face goes purple: "You're wrecking my railroad!" | Macro of the gap, boss turns purple with steam |
-| The others look right | 21.7–35.8 | 22 | Rival finishes first; quiet trains vs clickety-clack; newspaper headline | Rival's smooth rails, sparks; newspaper "THE CLICKETY CLACK LINE!" |
-| Turn | 36.0–47.7 | 18 | Summer: gaps shrink; May a coin, July a sheet of paper; mockery 2: "See? Even your gaps know you were wrong." | Calendar "MAY 1880" and thermometer; rails change colour purple → pink → yellow; a coin and then paper in the gap |
-| Mechanism (shown, never said) | 47.9–59.3 | 18 | Perfect rails "groaning… pushing against each other"; his gaps close, "rail touching rail" | Rival rails glow pink and orange and bow |
-| Karma | 59.4–64.9 | 8 | "kicks sideways like a snake, right as a train rolls onto it" | Rails snake, train falls, fireball |
+| Beat                          | Time (s)  | %   | Line or event                                                                                                 | On screen                                                                                                         |
+| ----------------------------- | --------- | --- | ------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------- |
+| Hook                          | 0.1–3.2   | 5   | "sawed gaps… every 39 feet"                                                                                   | Sawing the rail, train lamp behind                                                                                |
+| Stakes ("You see,")           | 3.4–11.5  | 13  | Race across a bottomless canyon; winner gets the whole country                                                | Trestle over a blue void, banner "FIRST LINE IN GETS IT ALL!"                                                     |
+| Mockery 1                     | 11.7–21.5 | 15  | Boss sees the "finger-wide gap", face goes purple: "You're wrecking my railroad!"                             | Macro of the gap, boss turns purple with steam                                                                    |
+| The others look right         | 21.7–35.8 | 22  | Rival finishes first; quiet trains vs clickety-clack; newspaper headline                                      | Rival's smooth rails, sparks; newspaper "THE CLICKETY CLACK LINE!"                                                |
+| Turn                          | 36.0–47.7 | 18  | Summer: gaps shrink; May a coin, July a sheet of paper; mockery 2: "See? Even your gaps know you were wrong." | Calendar "MAY 1880" and thermometer; rails change colour purple → pink → yellow; a coin and then paper in the gap |
+| Mechanism (shown, never said) | 47.9–59.3 | 18  | Perfect rails "groaning… pushing against each other"; his gaps close, "rail touching rail"                    | Rival rails glow pink and orange and bow                                                                          |
+| Karma                         | 59.4–64.9 | 8   | "kicks sideways like a snake, right as a train rolls onto it"                                                 | Rails snake, train falls, fireball                                                                                |
 
 **Key finding.** The channel's #2 Short **never explains thermal expansion in words.**
+
 - The explanation is a gauge: coin, then paper, then touching.
 - Heat is colour-coded on the rails (cool purple → hot yellow).
 - The viewer sees the mechanism instead of being told it.
@@ -143,64 +151,65 @@ Muted, the visuals tell the same sentence.
 
 17.1 M views, 64.5 s, 247 words, 3.83 words/s.
 
-| Beat | Time (s) | % | Content |
-|---|---|---|---|
-| Hook | 0.1–5.5 | 8 | Oil into the sea, pirates laughing |
-| Mockery and quotes | 5.6–18.5 | 20 | "We're about to get boarded, and you're making soup?" / "Steer into the storm." / "Trust the oil." |
-| Stakes | 18.6–26.6 | 12 | Grappling hook; pirate line "Why waste a cannonball when the storm will do it for free?" |
-| Escalation | 26.9–42.7 | 24 | Waves taller than the mast; "still pouring… always on the side the wind is coming from"; a giant wave rises |
-| Reveal ("You see,") | 42.9–47.1 | 6 | "Sailors really carried oil just for this. They called it storm oil." Shown with a labelled tin |
-| Analogy | 47.3–55.9 | 13 | "Ever blown on a bowl of soup?" Filmed as its own scene: the cook blows on a bowl, top-down macro of the oily spots staying smooth |
-| Payoff / karma | 56.0–64.5 | 13 | Glowing yellow oil slick behind the ship; the wave lifts them and drops onto the pirates |
+| Beat                | Time (s)  | %   | Content                                                                                                                            |
+| ------------------- | --------- | --- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| Hook                | 0.1–5.5   | 8   | Oil into the sea, pirates laughing                                                                                                 |
+| Mockery and quotes  | 5.6–18.5  | 20  | "We're about to get boarded, and you're making soup?" / "Steer into the storm." / "Trust the oil."                                 |
+| Stakes              | 18.6–26.6 | 12  | Grappling hook; pirate line "Why waste a cannonball when the storm will do it for free?"                                           |
+| Escalation          | 26.9–42.7 | 24  | Waves taller than the mast; "still pouring… always on the side the wind is coming from"; a giant wave rises                        |
+| Reveal ("You see,") | 42.9–47.1 | 6   | "Sailors really carried oil just for this. They called it storm oil." Shown with a labelled tin                                    |
+| Analogy             | 47.3–55.9 | 13  | "Ever blown on a bowl of soup?" Filmed as its own scene: the cook blows on a bowl, top-down macro of the oily spots staying smooth |
+| Payoff / karma      | 56.0–64.5 | 13  | Glowing yellow oil slick behind the ship; the wave lifts them and drops onto the pirates                                           |
 
 ### D. What the Grave Bell Really Meant
 
 14.1 M views, 59.4 s, 220 words, 3.70 words/s.
 
-| Beat | Time (s) | % | Content |
-|---|---|---|---|
-| Hook | 0.1–3.0 | 5 | Buried alive with a bell |
-| Anatomy ("You see,") | 3.2–9.9 | 11 | Soil cross-section: coffin, string, bell on a post, a row of such graves |
-| Inciting event | 10.1–15.2 | 8 | Bell rings at 2 a.m.; "probably the wind" |
-| Comic chorus | 15.4–26.9 | 19 | "You go check." / "No, you go check." / doctor: "Body's twitch. He's dead. I signed the paper myself." |
-| Turn | 27.1–36.8 | 16 | Wife in the dark with a shovel; "Three short, one long… Wait, practiced?" |
-| Reveal | 37.0–45.9 | 15 | He faked his death to dodge debts |
-| Twist | 46.0–53.8 | 13 | She just listens: fast, then slow, then every few minutes, until it stops |
-| Karma ("You see,") | 54.0–59.4 | 9 | "every debt got buried right along with him, and the house was all hers" |
+| Beat                 | Time (s)  | %   | Content                                                                                                |
+| -------------------- | --------- | --- | ------------------------------------------------------------------------------------------------------ |
+| Hook                 | 0.1–3.0   | 5   | Buried alive with a bell                                                                               |
+| Anatomy ("You see,") | 3.2–9.9   | 11  | Soil cross-section: coffin, string, bell on a post, a row of such graves                               |
+| Inciting event       | 10.1–15.2 | 8   | Bell rings at 2 a.m.; "probably the wind"                                                              |
+| Comic chorus         | 15.4–26.9 | 19  | "You go check." / "No, you go check." / doctor: "Body's twitch. He's dead. I signed the paper myself." |
+| Turn                 | 27.1–36.8 | 16  | Wife in the dark with a shovel; "Three short, one long… Wait, practiced?"                              |
+| Reveal               | 37.0–45.9 | 15  | He faked his death to dodge debts                                                                      |
+| Twist                | 46.0–53.8 | 13  | She just listens: fast, then slow, then every few minutes, until it stops                              |
+| Karma ("You see,")   | 54.0–59.4 | 9   | "every debt got buried right along with him, and the house was all hers"                               |
 
 ### E. This Shape Saved Roller Coasters
 
 13.8 M views, 63.0 s, 237 words, 3.76 words/s.
 
-| Beat | Time (s) | % | Content |
-|---|---|---|---|
-| Hook | 0.06–2.3 | 4 | Sledgehammer, squashed loop in silhouette |
-| Context ("You see,") | 2.4–6.8 | 7 | First upside-down ride; "cost him everything" (empty wallet prop) |
-| Rival | 6.9–9.5 | 4 | Copies it "bolt for bolt" (blueprint on a blackboard) |
-| Problem | 9.7–13.7 | 6 | Test dummy "crushed like a soda can"; banner "OPENING TOMORROW" |
-| Hero fix | 13.8–20.9 | 11 | Hammers the bottom into a "long, lazy curve"; "Does he know what he's doing? Not really." |
-| Sabotage | 21.0–28.2 | 11 | Rival squeezes the loop tall and skinny; three loop shapes shown in contrast |
-| Showdown setup | 28.4–40.9 | 20 | Grand opening; rival rides in front; "But it's too late." |
-| Mechanism ("You see,") | 41.1–57.6 | 26 | Car-on-a-hairpin analogy filmed as its own scene (yellow warning sign, car at 5 vs at 60, it flips); the hairpin part of the loop glows orange |
-| Karma | 57.7–63.0 | 8 | He floats over; the rival's cart becomes a mushroom cloud |
+| Beat                   | Time (s)  | %   | Content                                                                                                                                        |
+| ---------------------- | --------- | --- | ---------------------------------------------------------------------------------------------------------------------------------------------- |
+| Hook                   | 0.06–2.3  | 4   | Sledgehammer, squashed loop in silhouette                                                                                                      |
+| Context ("You see,")   | 2.4–6.8   | 7   | First upside-down ride; "cost him everything" (empty wallet prop)                                                                              |
+| Rival                  | 6.9–9.5   | 4   | Copies it "bolt for bolt" (blueprint on a blackboard)                                                                                          |
+| Problem                | 9.7–13.7  | 6   | Test dummy "crushed like a soda can"; banner "OPENING TOMORROW"                                                                                |
+| Hero fix               | 13.8–20.9 | 11  | Hammers the bottom into a "long, lazy curve"; "Does he know what he's doing? Not really."                                                      |
+| Sabotage               | 21.0–28.2 | 11  | Rival squeezes the loop tall and skinny; three loop shapes shown in contrast                                                                   |
+| Showdown setup         | 28.4–40.9 | 20  | Grand opening; rival rides in front; "But it's too late."                                                                                      |
+| Mechanism ("You see,") | 41.1–57.6 | 26  | Car-on-a-hairpin analogy filmed as its own scene (yellow warning sign, car at 5 vs at 60, it flips); the hairpin part of the loop glows orange |
+| Karma                  | 57.7–63.0 | 8   | He floats over; the rival's cart becomes a mushroom cloud                                                                                      |
 
 ### F. The Instinct That Makes You Crash (the tree)
 
 12.2 M views, 59.2 s, 217 words, 3.67 words/s.
 
-| Beat | Time (s) | % | Content |
-|---|---|---|---|
-| Hook | 0.1–4.1 | 7 | Plant a tree, cars steer into it |
-| Context ("You see,") | 4.2–11.7 | 13 | Dead-straight road, one tree, "somebody hits it every week" |
-| Escalation 1 | 11.9–17.0 | 9 | Flashing arrow nailed on; "Yet the crashes double." |
-| Comic side character | 17.1–21.7 | 8 | Tow-truck guy with a lawn chair |
-| Authority test | 21.8–28.5 | 11 | Sheriff at 15 mph (speed sign "15") hits it |
-| Escalation 2 | 28.7–41.9 | 22 | Chops the tree down, then hits the stump |
-| Mechanism | 42.1–59.2 | 29 | "Well, it's called target fixation" (road sign), lighthouse image, driver point-of-view at night; ends "even when it's just a stump" (callback) |
+| Beat                 | Time (s)  | %   | Content                                                                                                                                         |
+| -------------------- | --------- | --- | ----------------------------------------------------------------------------------------------------------------------------------------------- |
+| Hook                 | 0.1–4.1   | 7   | Plant a tree, cars steer into it                                                                                                                |
+| Context ("You see,") | 4.2–11.7  | 13  | Dead-straight road, one tree, "somebody hits it every week"                                                                                     |
+| Escalation 1         | 11.9–17.0 | 9   | Flashing arrow nailed on; "Yet the crashes double."                                                                                             |
+| Comic side character | 17.1–21.7 | 8   | Tow-truck guy with a lawn chair                                                                                                                 |
+| Authority test       | 21.8–28.5 | 11  | Sheriff at 15 mph (speed sign "15") hits it                                                                                                     |
+| Escalation 2         | 28.7–41.9 | 22  | Chops the tree down, then hits the stump                                                                                                        |
+| Mechanism            | 42.1–59.2 | 29  | "Well, it's called target fixation" (road sign), lighthouse image, driver point-of-view at night; ends "even when it's just a stump" (callback) |
 
 ### G. Short beat maps for two more
 
 **Japan job (19 M).**
+
 - Hook 0–4.3.
 - Second-person immersion 4.5–19.7, which includes three quoted lines.
 - Decline, told as a three-step list, 19.9–33.0.
@@ -210,6 +219,7 @@ Muted, the visuals tell the same sentence.
 - The last line loops back to the hook ("nobody can do nothing forever" → "impossible to get fired").
 
 **Brain Zone (16 M, 38.8 s).**
+
 - Hook 0–3.8.
 - Procedure ("You see, first…") 3.9–11.7.
 - "Now, here's the weird part" plus the X-ray mechanism 11.8–18.8. On screen: a see-through blue body, glowing brain and nerve line, the balls crashing.
@@ -219,15 +229,16 @@ Muted, the visuals tell the same sentence.
 
 ### Averaged structure across the 6 in-depth Shorts
 
-| Beat | Share of runtime |
-|---|---|
-| Hook | 4–8 % |
-| Context / stakes | 7–13 % (by 13 s at the latest) |
-| Mockery and escalation | 45–60 % |
-| Mechanism / explanation | 18–29 % (median about 25 %), starting at 65–75 % |
-| Karma payoff | inside the last 8–13 %; often the explanation and the karma share the last sentence |
+| Beat                    | Share of runtime                                                                    |
+| ----------------------- | ----------------------------------------------------------------------------------- |
+| Hook                    | 4–8 %                                                                               |
+| Context / stakes        | 7–13 % (by 13 s at the latest)                                                      |
+| Mockery and escalation  | 45–60 %                                                                             |
+| Mechanism / explanation | 18–29 % (median about 25 %), starting at 65–75 %                                    |
+| Karma payoff            | inside the last 8–13 %; often the explanation and the karma share the last sentence |
 
 **Correction to v6kit 02_STORY_FORMULA.** That file calls "You see," the turn. Measured, "You see," appears in 13 of 14 Shorts. It has two separate jobs:
+
 1. **Early context** (5–15 % in): Jar 7.3 s, Railroad 3.4, Grave Bell 3.2, Roller Coaster 2.4, Tree 4.2, Brain Zone 3.9, Mine Salting 9.1. The top 2 Shorts use only this early one.
 2. **Late reveal** (65–91 % in): Storm Oil 42.9, Japan 49.2, Gambling 30.3, Pink 52.7, Lottery 43.7, Furniture 51.0, Grave Bell (second) 54.0, Roller Coaster (second) 41.1.
 
@@ -237,20 +248,21 @@ The Cart Short has none.
 
 ## 3. How the object or mechanism is introduced and explained
 
-| Short | First shown | Object visible (estimated from sheets) | Explanation visuals | Everyday analogy | Seconds of explanation |
-|---|---|---|---|---|---|
-| Jar | 0.0 s (macro at 1.0) | about 45 % of frames, 7 separate sequences | Top-down cutaway inside the jar, macro of the jaw snapping, distant mountain, ground cross-section with a glowing crack | "slightest nudge" | 16.2 |
-| Railroad | 0.0 | over 60 % (rails and gaps) | Heat colour-coding on the rails, coin and paper gauge, thermometer and calendar | coin, sheet of paper, "like a snake" | about 11 (never stated in words) |
-| Storm Oil | 0.0 | pot and oil in about 30 %, slick shown 52–56 s | Galley analogy scene, top-down soup bowl, glowing slick trail | "Ever blown on a bowl of soup?" | 13.0 (8.6 of it the analogy) |
-| Roller Coaster | 0.0 (silhouette at 1.5) | over 60 % | Shape contrast (circle / teardrop / skinny), glowing hairpin segment, separate car-on-a-hairpin scene | "a car can creep around a hairpin turn at five, but take it at 60 and it flips" | 16.5 |
-| Grave Bell | 1.0 | about 30 % | Soil cross-section (ant-farm style) in the first 10 s | none needed | 6.7 (anatomy) |
-| Brain Zone | 0.5 | about 60 % | See-through X-ray body, sleep-depth ocean diagram with labels, corkboard | "the worst nap ever" | 15.7 |
-| Tree | 0.0 | about 50 % | Speed sign "15", "TARGET FIXATION" highway sign, driver point-of-view | "sticks out like a lighthouse" | 17.1 |
-| Cart | 0.0 | about 55 % | Macro of drilled holes and tubes, fuse splitting into 82, rotating exploded view of the gunpowder tube on the arrow | "grating cheese", "human umbrella" | 9.1 |
-| Mine Salting | 0.0 | about 40 % | Macro of the gold pan, magnifying glass on flat flakes | "like a firecracker", "as thick as your arm" | in-story, about 7 |
-| Pink Cell | 0.0 | about 50 % | Recipe card, swatch "P-618", stopwatch close-up | "Barbie" | 12.5 |
+| Short          | First shown             | Object visible (estimated from sheets)         | Explanation visuals                                                                                                     | Everyday analogy                                                                | Seconds of explanation           |
+| -------------- | ----------------------- | ---------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------- | -------------------------------- |
+| Jar            | 0.0 s (macro at 1.0)    | about 45 % of frames, 7 separate sequences     | Top-down cutaway inside the jar, macro of the jaw snapping, distant mountain, ground cross-section with a glowing crack | "slightest nudge"                                                               | 16.2                             |
+| Railroad       | 0.0                     | over 60 % (rails and gaps)                     | Heat colour-coding on the rails, coin and paper gauge, thermometer and calendar                                         | coin, sheet of paper, "like a snake"                                            | about 11 (never stated in words) |
+| Storm Oil      | 0.0                     | pot and oil in about 30 %, slick shown 52–56 s | Galley analogy scene, top-down soup bowl, glowing slick trail                                                           | "Ever blown on a bowl of soup?"                                                 | 13.0 (8.6 of it the analogy)     |
+| Roller Coaster | 0.0 (silhouette at 1.5) | over 60 %                                      | Shape contrast (circle / teardrop / skinny), glowing hairpin segment, separate car-on-a-hairpin scene                   | "a car can creep around a hairpin turn at five, but take it at 60 and it flips" | 16.5                             |
+| Grave Bell     | 1.0                     | about 30 %                                     | Soil cross-section (ant-farm style) in the first 10 s                                                                   | none needed                                                                     | 6.7 (anatomy)                    |
+| Brain Zone     | 0.5                     | about 60 %                                     | See-through X-ray body, sleep-depth ocean diagram with labels, corkboard                                                | "the worst nap ever"                                                            | 15.7                             |
+| Tree           | 0.0                     | about 50 %                                     | Speed sign "15", "TARGET FIXATION" highway sign, driver point-of-view                                                   | "sticks out like a lighthouse"                                                  | 17.1                             |
+| Cart           | 0.0                     | about 55 %                                     | Macro of drilled holes and tubes, fuse splitting into 82, rotating exploded view of the gunpowder tube on the arrow     | "grating cheese", "human umbrella"                                              | 9.1                              |
+| Mine Salting   | 0.0                     | about 40 %                                     | Macro of the gold pan, magnifying glass on flat flakes                                                                  | "like a firecracker", "as thick as your arm"                                    | in-story, about 7                |
+| Pink Cell      | 0.0                     | about 50 %                                     | Recipe card, swatch "P-618", stopwatch close-up                                                                         | "Barbie"                                                                        | 12.5                             |
 
 **Patterns.**
+
 1. **The object is on screen at 0.0–1.0 s in 14/14**, in the hero's hands or being acted on. It is never introduced by a title card.
 2. **It is shown again at every escalation** (Jar: 7 separate sequences). The viewer re-learns it every 8–10 s.
 3. **The explanation uses one invented visual device:** cutaway, cross-section, X-ray, colour-coded heat or danger, or a labelled sign. Rick does not draw arrows or annotations. The "diagram" is a camera move inside a real 3D object.
@@ -282,24 +294,25 @@ The Cart Short has none.
 
 ## 5. Numbers and rules of three
 
-| Short | Exact numbers | Rule of three |
-|---|---|---|
-| Jar | eight dragons; one / another / all eight; one ball vs all eight | laughed → laughed harder → laughed him up the hill; ball → another → all eight |
-| Railroad | 39 feet; two companies; May, July | coin → sheet of paper → rail touching rail |
-| Japan | 6:00; three years; Friday; Monday | coworkers stare / emails stop / someone's photos on your desk; chair pushed in / desk cleared / nobody will tell you |
-| Storm Oil | 50 yards | three quoted lines (soup / storm / oil) |
-| Brain Zone | two steel balls; two plates | hands go limp / balls smash / noise jolts you awake |
-| Gambling | thousands of machines; a single yen | cookies, chocolate, shampoo… or tokens (3 + the odd one) |
-| Grave Bell | 2:00; three short, one long; half the town | grab the shovel / dig him up / skip town; fast → slow → once every few minutes |
-| Roller Coaster | five vs 60 | circle → lazy curve → tall skinny loop |
-| Tree | every week; 15 mph | arrow → sheriff → stump |
-| Pink Cell | 1 pint / 1 gallon; 15 min (said 5 times); 300 lb; 2 seconds; 20 | 15 sitting → 20 pacing → ripping the bench out |
-| Lottery | a million; two hours; five then 10 minutes; two officers | boat, mansion, new set of friends |
-| Furniture | one inch (3 times); 3:00 a.m.; a month; half price (2 times); one key | couch → fridge → bed against the wall |
-| Cart | 82 (3 times); one rope; one drop | drilling → tubes → rope |
-| Mine Salting | 10 years; 100 bucks; 10 feet | "insane" → "completely insane" |
+| Short          | Exact numbers                                                         | Rule of three                                                                                                        |
+| -------------- | --------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------- |
+| Jar            | eight dragons; one / another / all eight; one ball vs all eight       | laughed → laughed harder → laughed him up the hill; ball → another → all eight                                       |
+| Railroad       | 39 feet; two companies; May, July                                     | coin → sheet of paper → rail touching rail                                                                           |
+| Japan          | 6:00; three years; Friday; Monday                                     | coworkers stare / emails stop / someone's photos on your desk; chair pushed in / desk cleared / nobody will tell you |
+| Storm Oil      | 50 yards                                                              | three quoted lines (soup / storm / oil)                                                                              |
+| Brain Zone     | two steel balls; two plates                                           | hands go limp / balls smash / noise jolts you awake                                                                  |
+| Gambling       | thousands of machines; a single yen                                   | cookies, chocolate, shampoo… or tokens (3 + the odd one)                                                             |
+| Grave Bell     | 2:00; three short, one long; half the town                            | grab the shovel / dig him up / skip town; fast → slow → once every few minutes                                       |
+| Roller Coaster | five vs 60                                                            | circle → lazy curve → tall skinny loop                                                                               |
+| Tree           | every week; 15 mph                                                    | arrow → sheriff → stump                                                                                              |
+| Pink Cell      | 1 pint / 1 gallon; 15 min (said 5 times); 300 lb; 2 seconds; 20       | 15 sitting → 20 pacing → ripping the bench out                                                                       |
+| Lottery        | a million; two hours; five then 10 minutes; two officers              | boat, mansion, new set of friends                                                                                    |
+| Furniture      | one inch (3 times); 3:00 a.m.; a month; half price (2 times); one key | couch → fridge → bed against the wall                                                                                |
+| Cart           | 82 (3 times); one rope; one drop                                      | drilling → tubes → rope                                                                                              |
+| Mine Salting   | 10 years; 100 bucks; 10 feet                                          | "insane" → "completely insane"                                                                                       |
 
 **Rules.**
+
 - Numbers are small and physical: feet, minutes, yards, an inch.
 - The key number comes back 2–5 times (82, 15, eight, one inch).
 - No percentages and no dates.
@@ -312,6 +325,7 @@ The Cart Short has none.
 **Tail after the last word** (exact, from the audio): 0.05–0.30 s, median 0.11 s. The video cuts on the final word or the explosion.
 
 **Last-line callback to the hook:**
+
 - Strong in 9/14:
   - Railroad: "railroad"
   - Storm Oil: "pirate"
@@ -325,6 +339,7 @@ The Cart Short has none.
 - None in Jar, Pink, Furniture, Cart and Coaster.
 
 **What the final line is doing:**
+
 - Karma, 7/14: the rival or mockers pay. Railroad, Storm Oil, Roller Coaster, Jar, Cart, Lottery (the cashier caught), Grave Bell (the husband).
 - Reveal of a cynical system, 5/14: Japan, Gambling, Pink, Furniture, Lottery.
 - Mechanism plus scale, 2/14: Jar, Tree.
@@ -336,10 +351,12 @@ The Cart Short has none.
 ## 7. Topic selection
 
 **Channel story era (33 titles) by views.**
+
 - **Top:** Jar 35 M, Railroad 31 M, Japan job 19 M, Storm Oil 17 M, Brain Zone 16 M, Gambling Window 16 M, Grave Bell 14 M, Roller Coaster 13 M, Tree crash 12 M, Pink 11 M.
 - **Bottom:** Slot Machines 157 K, Painkillers 333 K, Every Memory Has a Price 608 K, Astronaut toilet 722 K, Bank tunnel 1.0 M, "This Tree Hates You" 1.0 M, Samurai Flying Thunder 1.6 M, Knight loophole 1.7 M.
 
 **What the top 5 share.**
+
 1. **A physical gadget or action that looks idiotic out of context.** A ball in a dragon's mouth, sawing gaps in rails, oil on a stormy sea, sleeping with steel balls, being paid to do nothing.
 2. **It is secretly smart and real.** Seismoscope (Zhang Heng, 132 AD), thermal expansion gaps, "pouring oil on troubled waters", Edison's nap, oidashi-beya ("expulsion rooms").
 3. **A powerful group laughs at one person:** an emperor, a boss, a captain.
@@ -348,6 +365,7 @@ The Cart Short has none.
 6. **Old-world or exotic setting:** an emperor, pirates, canyon railroads, Japan.
 
 **What the bottom ones share.**
+
 - The mechanism is invisible or abstract: painkillers (receptors), slot machines (probability), memory.
 - Or it is a modern topic with no "looks stupid" moment (astronaut toilet).
 - Or the title gives away the gag.
@@ -357,6 +375,7 @@ The Cart Short has none.
 **Within the 14**, the lowest is Mine Salting (7.3 M). It has a protagonist problem: the salter is a con man, the buyer's expert is right, and then the fool strikes real gold. No clear "laughed-at hero is vindicated". The Cart (9.9 M) has no "You see," and no stated why; the mechanism is only shown.
 
 **Winning title patterns:**
+
 - "The [Object] That [Did Something to a Big Group]"
 - "Why [Perfect/Expected Thing] Don't Work"
 - "Why [Group] Carried [Object]"
@@ -422,24 +441,24 @@ The Cart Short has none.
 
 **Percy Shaw cat's eyes scored this way:**
 
-| Criterion | Score |
-|---|---|
-| 1 Plain-words object | 0 |
-| 2 Looks stupid | 1 |
+| Criterion              | Score                                 |
+| ---------------------- | ------------------------------------- |
+| 1 Plain-words object   | 0                                     |
+| 2 Looks stupid         | 1                                     |
 | 3 Visible in one frame | 0 (a small stud in the road at night) |
-| 4 Sound-off test | 0 |
-| 5 Mockers with power | 1 |
-| 6 Visible stakes | 1 |
-| 7 Three-step gauge | 1 |
-| 8 Small exact number | 1 |
-| 9 Everyday mechanism | 1 |
-| 10 One-scene analogy | 1 |
-| 11 Cutaway-able | 2 |
-| 12 Karma ending | 1 |
-| 13 Real and checkable | 2 |
-| 14 Exotic setting | 0 |
-| 15 Not done | 2 |
-| **Total** | **14** |
+| 4 Sound-off test       | 0                                     |
+| 5 Mockers with power   | 1                                     |
+| 6 Visible stakes       | 1                                     |
+| 7 Three-step gauge     | 1                                     |
+| 8 Small exact number   | 1                                     |
+| 9 Everyday mechanism   | 1                                     |
+| 10 One-scene analogy   | 1                                     |
+| 11 Cutaway-able        | 2                                     |
+| 12 Karma ending        | 1                                     |
+| 13 Real and checkable  | 2                                     |
+| 14 Exotic setting      | 0                                     |
+| 15 Not done            | 2                                     |
+| **Total**              | **14**                                |
 
 That would have failed the gate.
 
@@ -599,7 +618,7 @@ None of the 10 below appears in the channel's 150 listed Short titles (checked 2
   - The Tremont House (Lake and Dearborn) was raised in 1861 by Ely, Smith and Pullman while business went on.
   - Figures are reported as about 500 men and 5,000 jackscrews, and about 6 feet. Figures vary.
   - Pullman's first job was the Matteson House in 1859.
-  - Sources: [Raising of Chicago, Wikipedia](https://en.wikipedia.com/wiki/Raising_of_Chicago); [Tremont House, Wikipedia](https://en.wikipedia.com/wiki/Tremont_House_(Chicago)); [WTTW](https://interactive.wttw.com/node/107).
+  - Sources: [Raising of Chicago, Wikipedia](https://en.wikipedia.com/wiki/Raising_of_Chicago); [Tremont House, Wikipedia](<https://en.wikipedia.com/wiki/Tremont_House_(Chicago)>); [WTTW](https://interactive.wttw.com/node/107).
 
 ### 10. The golden ball inside the skyscraper (score 20/30, weakest: the mockery is dramatised)
 
@@ -623,7 +642,7 @@ None of the 10 below appears in the channel's 150 listed Short titles (checked 2
 1. **The explanation comes after the climax, so energy drops.**
    - Jar: the palace is rubble at 45.9 s, then 16.2 s of mechanism (48.6–64.8 s, 25 % of runtime). Tree: 17 s after the last crash (42.1–59.2 s). Roller Coaster: 16.5 s (41.1–57.6 s) holds the cart mid-ride while a car-on-a-hairpin analogy plays.
    - The viewer already has the payoff and is asked to sit through a lecture.
-   - **Upgrade:** do it the Railroad way (his #2 Short, 31 M), where the mechanism *is* the escalation (coin → paper → touching, with heat colours). Each step of the climax shows one step of the mechanism. Keep a spoken explanation under 8 s and end on an image, not a lecture.
+   - **Upgrade:** do it the Railroad way (his #2 Short, 31 M), where the mechanism _is_ the escalation (coin → paper → touching, with heat colours). Each step of the climax shows one step of the mechanism. Keep a spoken explanation under 8 s and end on an image, not a lecture.
 
 2. **The facts are bent, so the comments are a credibility risk.**
    - Jar (48.6–64.8 s): "All eight meant the biggest earthquake… was right underneath them."
@@ -671,13 +690,14 @@ None of the 10 below appears in the channel's 150 listed Short titles (checked 2
    - **Upgrade:** write the last line and the first line together, so the last line flows into the first ("…and the stump was still there." → "If you plant a tree beside an empty road…"). Loops drive rewatches, the metric Shorts reward most.
 
 8. **The context depends on the viewer already knowing the world.**
-   - Rick never says what a seismoscope is *for* until 58 s, and Gambling never explains pachinko.
+   - Rick never says what a seismoscope is _for_ until 58 s, and Gambling never explains pachinko.
    - It works for him because of the material-plus-shape naming rule, but it's fragile. Our cat's-eye Short showed what happens when the object is unfamiliar.
    - **Upgrade:** a 1-second "purpose shot" inside the first 8 s. One frame where the object is used as intended, with the stakes visible. For cat's eyes that would have been a car at night on a pitch-black, foggy road, with the studs lighting up in the headlights as a path.
 
 ## Notes and corrections to the existing docs
 
 **STYLE-BIBLE.md**
+
 - **Pace:** "150–170 wpm" → measured **about 220 wpm** (3.31–4.09 words/s).
 - **"Many endings loop back":** only 2 seamless loops; 9/14 echo a hook word.
 - **"You see," + stakes:** right for the top 2, but say "anatomy + stakes" and note the second, late "You see," used as the reveal.
@@ -685,6 +705,7 @@ None of the 10 below appears in the channel's 150 listed Short titles (checked 2
 - **"Mockery in quoted short lines":** 5/14 have no quoted lines; the mockery can be narrated.
 
 **02_STORY_FORMULA.md**
+
 - **"He was right all along — the turn ('You see, …')":** "You see," is mostly early context. The turn is carried by "Then / But / Until one night".
 - **Pauses "≈ 0.4 s":** the measured maximum is 0.36 s.
 - **Missing rules to add:**

@@ -1,4 +1,5 @@
 # Lightning rod: script v2 notes
+
 - **Length:** 242 words, about 65 s at Rick's 3.7 words a second.
 - **Rule check (STORY-REPORT checklist):**
   - Hook names the object by material and shape: iron rod, barn.

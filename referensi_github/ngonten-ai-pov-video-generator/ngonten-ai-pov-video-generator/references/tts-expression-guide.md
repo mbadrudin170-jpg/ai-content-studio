@@ -64,15 +64,15 @@ PAK_DARTO: [shouts] Cepat naik ke atap sekarang!
 
 Gunakan ini sebagai panduan, bukan kamus tag wajib:
 
-| Emosi/aksi beat | Google Gemini 3.8 | ElevenLabs |
-|---|---|---|
-| takut / gugup | Style: `nervous, trembling`; bila perlu `<gasp>` | `[afraid]` atau `[nervous]`, bila cocok dengan model |
-| panik | Style: `panicked, speaking rapidly` | `[panicked]` atau `[anxious]` |
-| teriak | Style: `shouting urgently` | `[shouts]` |
-| bisik | Style: `whispered` | `[whispers]` |
-| terkejut | `<gasp>` di titik reaksi | `[gasp]` atau `[startled]` |
-| sedih / menangis | Style: `sad, voice breaking`; `<sob>` bila perlu | `[sad]`, `[crying]`, `[sobs]` |
-| jeda | `<short pause>` / `<long pause>` | gunakan tanda baca atau jeda sesuai fitur/model; jangan mengasumsikan tag Google berlaku |
+| Emosi/aksi beat  | Google Gemini 3.8                                | ElevenLabs                                                                               |
+| ---------------- | ------------------------------------------------ | ---------------------------------------------------------------------------------------- |
+| takut / gugup    | Style: `nervous, trembling`; bila perlu `<gasp>` | `[afraid]` atau `[nervous]`, bila cocok dengan model                                     |
+| panik            | Style: `panicked, speaking rapidly`              | `[panicked]` atau `[anxious]`                                                            |
+| teriak           | Style: `shouting urgently`                       | `[shouts]`                                                                               |
+| bisik            | Style: `whispered`                               | `[whispers]`                                                                             |
+| terkejut         | `<gasp>` di titik reaksi                         | `[gasp]` atau `[startled]`                                                               |
+| sedih / menangis | Style: `sad, voice breaking`; `<sob>` bila perlu | `[sad]`, `[crying]`, `[sobs]`                                                            |
+| jeda             | `<short pause>` / `<long pause>`                 | gunakan tanda baca atau jeda sesuai fitur/model; jangan mengasumsikan tag Google berlaku |
 
 Periksa daftar tag dan perilaku model yang benar-benar tersedia pada versi yang dipakai. Jika sebuah tag tidak dikenali, ganti dengan arahan Style/deskripsi natural-language yang didukung model, bukan menciptakan tag baru.
 

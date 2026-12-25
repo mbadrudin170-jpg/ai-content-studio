@@ -25,16 +25,19 @@ Pakai bahasa Indonesia santai dan singkat.
 Ajukan satu pertanyaan singkat: **"Mau pilih tema yang mana?"** Jangan tampilkan Top 10 ide sebelum tema dipilih. Jika user sudah menyebut tema secara jelas, lewati pertanyaan tema dan lanjutkan ke Top 10 ide untuk tema itu. Jika user sudah memberikan ide atau naskah spesifik, lewati tahap yang sudah terjawab.
 
 ### 1. Top 10 ide (setelah tema dipilih)
+
 Setelah user memilih tema, buat **tepat 10 ide cerita** yang berbeda dan relevan dengan tema tersebut. Jangan hanya mengganti judul dari premis yang sama. Setiap ide memuat: judul seri, premis/kejadian utama, siapa POV-nya, tokoh pendukung, ancaman atau kendala realistis, satu kalimat hook pembuka, serta inti dilema/cliffhanger episode 1. Buat ringkas agar mudah dibandingkan, lalu minta user memilih satu nomor. Jangan menulis naskah lengkap sebelum user memilih ide.
 
 Pastikan kesepuluh ide bervariasi dari sisi lokasi, skala bahaya, hubungan antar tokoh, dan jenis keputusan. Gunakan hanya ancaman yang masuk akal dan dapat digambarkan dengan lokasi, aksi, efek, serta properti yang didukung Core System. Bila tema yang dipilih terlalu luas, tetap berikan 10 ide yang memiliki premis spesifik.
 
 ### 2. Naskah
+
 Tampilkan naskah per episode sebagai tabel: adegan, siapa, dialog, aksi. Target 55-65 detik (20-26 dialog).
 
 **Sebelum menyiapkan narasi/naskah TTS eksternal, tanyakan platformnya jika belum disebut:** "Narasinya mau disiapkan untuk Google AI Studio (Gemini TTS) atau ElevenLabs? Format expression tag-nya berbeda, jadi saya akan sesuaikan." Jangan menebak atau mencampur format. Jika platform/model sudah disebut pengguna, langsung gunakan pilihan itu. Ikuti `references/tts-expression-guide.md` untuk sintaks, contoh, dan pemeriksaan.
 
 Aturan cerita:
+
 - Detik pertama langsung genting (teriakan atau kejadian), bukan perkenalan. Hook harus konkret, mudah dipahami tanpa konteks, dan menimbulkan pertanyaan yang ingin segera dijawab.
 - Dalam 0-3 detik, tampilkan ancaman atau keputusan mendesak; jangan membuka dengan logo, penjelasan dunia, atau sapaan.
 - Bangun eskalasi bertahap: setiap beberapa beat harus menambah ancaman, informasi, konsekuensi, atau membalik dugaan penonton. Hindari beat yang mengulang informasi sama.
@@ -49,6 +52,7 @@ Aturan cerita:
 - Untuk pemeriksaan sebelum menyerahkan naskah, gunakan rubrik hook dan cliffhanger di `references/story-visual-guide.md`.
 
 ### 3. Video
+
 Tulis `episode.json` mengikuti `references/format.md` (baca dulu), lalu:
 
 ```bash
@@ -102,7 +106,6 @@ Lokasi yang tersedia: rumah, jalan, warung/toko, halaman belakang, atap, dalam m
 ## Batas perubahan dan kompatibilitas
 
 Saat memperbaiki skill, utamakan instruksi cerita, panduan desain aset, dokumentasi format, dan validasi input. Jangan mengubah output renderer, timing, komposisi frame, kamera, animasi, shader/material, audio mixing, atau cara pembuatan MP4. Validasi boleh menolak JSON yang salah struktur/tipe atau berpotensi membuat proses gagal, tetapi tidak boleh mengisi nilai otomatis atau menulis ulang JSON.
-
 
 ## Identitas brand
 

@@ -3,12 +3,14 @@
 What we measured: all 14 Rick Shorts at mix level, and 7 of them split into voice and music+SFX with demucs htdemucs:
 0m6G8pDtzNs, 7xS87iActkU, GM9UKnZ6JFw, HxqtHI62otM, Mz72MuPgnGY, PL-Yro2meY4 and QlDPMzGmYac.
 Our rejected mix (`catseyes/renders/v1_preview_share.mp4`) was measured two ways:
+
 1. The same demucs split as Rick's, so the numbers compare directly.
 2. True stems, re-rendered from `assemble.py` with the exact same gains and sidechain.
 
 Demucs notes: the GPU (MPS) run fails ("Output channels > 65536 not supported"), even with `PYTORCH_ENABLE_MPS_FALLBACK=1`. It works on CPU at about 3 minutes per Short. The other 7 Ricks were left unsplit to save time.
 
 How accurate demucs is, checked on our mix where we know the true stems:
+
 - It reads the voice about 1.6 dB too high.
 - Where the bed is music only, it reads the bed 2–3 dB too low.
 - Where the bed is noisy (rain, cars), it reads the bed up to 10 dB too low.
@@ -16,6 +18,7 @@ How accurate demucs is, checked on our mix where we know the true stems:
 So Rick's real bed-under-voice gap is probably about 17–20 dB, not the measured 20.5 dB. A cross-check that does not use demucs agrees: in every split Short, Rick's mix integrated loudness equals the voice-only loudness within 0.2 dB. That is only possible if the bed sits at least about 15 dB under the voice.
 
 Files:
+
 - Scripts in `study/tools/sound/`:
   - `run_demucs.sh`: the separation run.
   - `our_stems.py`: re-renders our true stems.
@@ -39,11 +42,13 @@ Units: LUFS is loudness (−14 LUFS is the platform target). "Momentary" loudnes
 ## Headline
 
 **Rick's mix is simply "a loud, steady, compressed voice with everything else about 20 dB below it."**
+
 - Voice: −14.1 to −14.4 LUFS (−15.8 in PL-Yro).
 - Music and SFX bed: −29 to −34.5 LUFS integrated, sitting about 35 LUFS momentary under speech.
 - No word in any of the 7 split Shorts is covered. At most 1 word per Short has the bed louder than the voice.
 
 **Ours is the opposite: the bed is louder than the voice.**
+
 - True stems before the final `loudnorm`: voice −19.7 LUFS, bed −16.7 LUFS.
 - In the final file that becomes about −17.9 for the voice and −14.9 for the bed.
 - 70 of our 202 words (35%) have the music+SFX bed louder than the voice.
@@ -57,18 +62,18 @@ The music is not the problem. Our score sits at −35.6 LUFS, which is fine. **T
 
 Rick figures are for the 7 split Shorts.
 
-| metric | Rick (range, mean) | Ours, demucs | Ours, true stems |
-|---|---|---|---|
-| Mix integrated | −14.0…−15.6 over all 14 (mean −14.27) | −14.7 | — |
-| Voice integrated | −14.1…−15.8 (mean −14.4) | −16.3 | −17.9 (final) |
-| Bed (music+SFX) integrated | −28.9…−34.5 (mean −31.4) | −16.7 | −14.9 (final) |
-| Voice momentary during speech, p10–p90 | about −17 to −12 (5.0 dB spread) | −24 to −13 (11 dB) | −27.6 to −16.5 (11 dB) |
-| Bed momentary during speech, median | −34.1 to −36.7 | −36.7 | −26.6 (final) |
-| **Bed under voice during speech, median** | **19.0–22.3 dB (mean 20.5; probably about 18 in reality)** | 17.0 | **6.2** |
-| Bed under voice, p10 (the worst 10% of moments) | 14.8 dB | −5.6 (bed 5.6 dB **over**) | −9.6 (bed 9.6 dB **over**) |
-| Words with bed ≥ voice | 0–1 per Short | 37 | 70 |
-| Bed short-term spread (p90−p10) | 4.6–12.9 dB | 23.8 | 16.7 |
-| Mix short-term spread (p90−p10) | 2.0 dB mean (all 14) | 3.8 | — |
+| metric                                          | Rick (range, mean)                                         | Ours, demucs               | Ours, true stems           |
+| ----------------------------------------------- | ---------------------------------------------------------- | -------------------------- | -------------------------- |
+| Mix integrated                                  | −14.0…−15.6 over all 14 (mean −14.27)                      | −14.7                      | —                          |
+| Voice integrated                                | −14.1…−15.8 (mean −14.4)                                   | −16.3                      | −17.9 (final)              |
+| Bed (music+SFX) integrated                      | −28.9…−34.5 (mean −31.4)                                   | −16.7                      | −14.9 (final)              |
+| Voice momentary during speech, p10–p90          | about −17 to −12 (5.0 dB spread)                           | −24 to −13 (11 dB)         | −27.6 to −16.5 (11 dB)     |
+| Bed momentary during speech, median             | −34.1 to −36.7                                             | −36.7                      | −26.6 (final)              |
+| **Bed under voice during speech, median**       | **19.0–22.3 dB (mean 20.5; probably about 18 in reality)** | 17.0                       | **6.2**                    |
+| Bed under voice, p10 (the worst 10% of moments) | 14.8 dB                                                    | −5.6 (bed 5.6 dB **over**) | −9.6 (bed 9.6 dB **over**) |
+| Words with bed ≥ voice                          | 0–1 per Short                                              | 37                         | 70                         |
+| Bed short-term spread (p90−p10)                 | 4.6–12.9 dB                                                | 23.8                       | 16.7                       |
+| Mix short-term spread (p90−p10)                 | 2.0 dB mean (all 14)                                       | 3.8                        | —                          |
 
 - **Ducking.** Rick has essentially no gaps to duck into: 0–1 pauses of 0.3 s or more per Short. Gap-vs-speech bed level is −4.4 to +4.3 dB, so there is no systematic ducking. **The bed is a constant pad about 20 dB down and never moves.**
 - **Ours does duck, but in the wrong direction.** In our 19 pauses the bed jumps up (gap median −24.3 vs −28.4 under speech). That is because we parked SFX in the gaps, and they spill into the next words.
@@ -112,20 +117,20 @@ Rick figures are for the 7 split Shorts.
 
 ## 4. Voice
 
-| | Rick (7 split) | Ours (v2.mp3) |
-|---|---|---|
-| Spectral centroid | 771–1251 Hz (mean 951) | **676 Hz** (dull) |
-| 2–5 kHz vs 250 Hz–2 kHz | −14.0 dB | −16.3 dB |
-| 10–16 kHz air vs body | −17 to −22 dB | **−23.6 dB** |
-| < 80 Hz vs body | −5 to −9 dB (not high-passed) | −14.5 dB |
-| Crest factor in words | 14.0–15.0 dB | 18.3 dB |
-| 10 ms RMS spread in words (p95−p10) | 17–22 dB | 32 dB |
-| Momentary spread during speech | about 5 dB | 11 dB |
-| Pace | **199–245 wpm, mean 221 (all 14)** | 181 wpm |
-| Pauses ≥ 0.3 s | **0–1 per Short (mean 0.36)** | **19** (about 0.4 s each) |
-| Median inter-word gap | 60 ms | 80 ms |
-| F0 median / spread | about 200 Hz, 4.9–5.6 semitones | 131 Hz, 4.0 semitones |
-| Stereo (side vs mid) | voice −34 to −36 dB (dead centre, mono) | mono |
+|                                     | Rick (7 split)                          | Ours (v2.mp3)             |
+| ----------------------------------- | --------------------------------------- | ------------------------- |
+| Spectral centroid                   | 771–1251 Hz (mean 951)                  | **676 Hz** (dull)         |
+| 2–5 kHz vs 250 Hz–2 kHz             | −14.0 dB                                | −16.3 dB                  |
+| 10–16 kHz air vs body               | −17 to −22 dB                           | **−23.6 dB**              |
+| < 80 Hz vs body                     | −5 to −9 dB (not high-passed)           | −14.5 dB                  |
+| Crest factor in words               | 14.0–15.0 dB                            | 18.3 dB                   |
+| 10 ms RMS spread in words (p95−p10) | 17–22 dB                                | 32 dB                     |
+| Momentary spread during speech      | about 5 dB                              | 11 dB                     |
+| Pace                                | **199–245 wpm, mean 221 (all 14)**      | 181 wpm                   |
+| Pauses ≥ 0.3 s                      | **0–1 per Short (mean 0.36)**           | **19** (about 0.4 s each) |
+| Median inter-word gap               | 60 ms                                   | 80 ms                     |
+| F0 median / spread                  | about 200 Hz, 4.9–5.6 semitones         | 131 Hz, 4.0 semitones     |
+| Stereo (side vs mid)                | voice −34 to −36 dB (dead centre, mono) | mono                      |
 
 - **Processing.**
   - Heavy leveling: about 5 dB momentary spread, crest about 14 dB. That suggests a compressor plus limiter, or a very consistent TTS.
@@ -142,10 +147,12 @@ Rick figures are for the 7 split Shorts.
 ## 5. Loudness shape
 
 `sound/loudness_curves.png` has two panels:
+
 - **Top:** short-term loudness every 0.5 s for Rick 0m6G8, TRUkQ1 and i4hYq vs ours.
 - **Bottom:** voice vs bed stems for Rick 0m6G8 vs ours.
 
 What the curves show:
+
 - **Rick sits on a flat line**: short-term standard deviation 0.5–1.1 dB, p90−p10 2.0 dB, LRA 1.8.
 - **Ours swings** (σ 1.5, p90−p10 3.8). After about 30 s it sags to −17 to −19 LUFS short-term.
   - The cause: single-pass `loudnorm` in dynamic mode turned the **whole** mix down whenever the SFX spiked (30–60 s). So the voice itself drops 3–5 dB in the second half.
@@ -173,16 +180,16 @@ python3 mix_recipe.py vo.mp3 music.mp3 cues.json out.wav [--stems DIR]
 
 Each cue in `cues.json` is `{"file", "t", "cls": "hit|foley|amb|stinger"}`. **Every level is set from measured loudness, never a blind dB offset.**
 
-| Stem | Target |
-|---|---|
-| Voice | **−14 LUFS integrated**, momentary p10–p90 within about 5 dB |
-| Music | **18 LU under the voice** (−32 LUFS integrated), constant |
-| SFX "hit" (whoosh, impact, pop on a word) | peak momentary **voice −10** (about −24 LUFS M) |
-| SFX "foley" under speech (cars, laughs, meows, engines) | peak **voice −14** |
-| SFX "stinger" (only in a gap ≥ 0.4 s or after the last word) | peak **voice −6** |
-| Ambience (rain, wind, crowd, siren) | peak **voice −24** (≤ −38 LUFS M under speech, never above −30), HPF 150 Hz, LPF 7 kHz, 0.6 s fade-in, **max 4–5 s**, then fade out |
-| Hard rule | nothing in the bed may come within 6 dB of the voice while a word is sounding |
-| Master | −14 LUFS integrated, true peak ≤ −1.5 dBTP, LRA ≤ 3 |
+| Stem                                                         | Target                                                                                                                              |
+| ------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| Voice                                                        | **−14 LUFS integrated**, momentary p10–p90 within about 5 dB                                                                        |
+| Music                                                        | **18 LU under the voice** (−32 LUFS integrated), constant                                                                           |
+| SFX "hit" (whoosh, impact, pop on a word)                    | peak momentary **voice −10** (about −24 LUFS M)                                                                                     |
+| SFX "foley" under speech (cars, laughs, meows, engines)      | peak **voice −14**                                                                                                                  |
+| SFX "stinger" (only in a gap ≥ 0.4 s or after the last word) | peak **voice −6**                                                                                                                   |
+| Ambience (rain, wind, crowd, siren)                          | peak **voice −24** (≤ −38 LUFS M under speech, never above −30), HPF 150 Hz, LPF 7 kHz, 0.6 s fade-in, **max 4–5 s**, then fade out |
+| Hard rule                                                    | nothing in the bed may come within 6 dB of the voice while a word is sounding                                                       |
+| Master                                                       | −14 LUFS integrated, true peak ≤ −1.5 dBTP, LRA ≤ 3                                                                                 |
 
 The filter chains:
 
@@ -216,21 +223,22 @@ atrim=0:<last_word_end+0.15>        # Rick-style hard end; no fade longer than 0
 
 **Verified.** The recipe was run on our exact catseyes VO, score and 52 cues and measured with the same tools. Ours v1 vs the recipe:
 
-| | Ours v1 | Recipe | Rick |
-|---|---|---|---|
-| Voice | −17.9 | −14.0 LUFS | |
-| Bed under voice, median | 6.2 | 20.2 dB | 19–22 |
-| Words covered (bed ≥ voice) | 70 | 0 | |
-| Words within 3 dB | 84 | 1 | |
-| Voice momentary p10–p90 | 11 dB | −17.3/−12.0 | −17/−12 |
-| SFX vs voice, median | +2.8 | −12.2 dB | −13.9 |
-| LRA | — | 2.1 | 1.8 |
-| True peak | — | −1.3 dBTP | |
-| Voice centroid | 676 | 957 Hz | 951 |
+|                             | Ours v1 | Recipe      | Rick    |
+| --------------------------- | ------- | ----------- | ------- |
+| Voice                       | −17.9   | −14.0 LUFS  |         |
+| Bed under voice, median     | 6.2     | 20.2 dB     | 19–22   |
+| Words covered (bed ≥ voice) | 70      | 0           |         |
+| Words within 3 dB           | 84      | 1           |         |
+| Voice momentary p10–p90     | 11 dB   | −17.3/−12.0 | −17/−12 |
+| SFX vs voice, median        | +2.8    | −12.2 dB    | −13.9   |
+| LRA                         | —       | 2.1         | 1.8     |
+| True peak                   | —       | −1.3 dBTP   |         |
+| Voice centroid              | 676     | 957 Hz      | 951     |
 
 The recipe matches or beats every Rick number.
 
 Edit-side rules (not mixing):
+
 - Tighten the VO to Rick's pace: 210–230 wpm and inter-word gaps of 60 ms or less. Keep exactly one deliberate 0.35–0.5 s pause before the punchline (see section 9).
 - Re-time the captions after any VO edit.
 
@@ -277,6 +285,7 @@ Edit-side rules (not mixing):
    - QlD 61.9 s: "hits the bottom of that perfect circle".
 
    **Upgrade:** keep Rick's 220 wpm everywhere except one 0.35–0.5 s beat before the payoff, with a stinger in that gap, then the hard loop cut.
+
 3. **Thin world sound.** Mz72 has 1.9 SFX per minute and 7xS has 8.3, with none in long stretches (7xS 2.8–23.8 s: 21 s with no SFX; Hxq 56–64 s).
    **Upgrade:** 12–18 SFX per minute under the rules above, so every visual action has a sound, but always 10+ dB under the voice.
 4. **No ambience or place.** Rick never uses room tone, rain or crowd.

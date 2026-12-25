@@ -1,6 +1,7 @@
 # Two Bombs — "He survived an atomic bomb, then took the train to the next one"
 
 Facts (checked; every date/number on screen must match these):
+
 - Tsutomu Yamaguchi, 29, ship designer (draftsman/engineer) for Mitsubishi, home city Nagasaki.
 - Three-month work trip to Hiroshima; 6 August 1945 was his last day.
 - 8:15 a.m., 6 Aug: walking to the shipyard, ~3 km from the bomb. Saw a B-29 and two small parachutes.
@@ -10,6 +11,7 @@ Facts (checked; every date/number on screen must match these):
 - Officially recognized by Japan as a survivor of both bombings in 2009. Died 2010, aged 93.
 
 ## a
+
 VO: He survived an atomic bomb. Then he got on a train, straight to the next one.
 VO: His name is Tsutomu Yamaguchi. He designs ships in Nagasaki, and his company sent him to Hiroshima for three months.
 VO: August 6th, 1945, is his last day. Tomorrow, he goes home.

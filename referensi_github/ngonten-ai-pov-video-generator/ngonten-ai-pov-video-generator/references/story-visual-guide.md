@@ -1,6 +1,5 @@
 # Panduan Hook, Cliffhanger, dan Konsistensi Visual
 
-
 ## Alur pemilihan tema dan ide
 
 Saat skill diaktifkan untuk proyek baru, tawarkan empat kategori tema terlebih dahulu: **bencana alam, kecelakaan, kegagalan infrastruktur, dan penyelamatan realistis**. Tunggu pilihan pengguna. Setelah tema dipilih, hasilkan tepat **Top 10 ide** yang benar-benar berbeda; jangan langsung menulis naskah. Setiap ide harus memiliki premis spesifik, POV, tokoh pendukung, ancaman realistis, hook pembuka, dan dilema cliffhanger episode pertama. Minta pengguna memilih satu ide sebelum masuk ke tahap naskah.
@@ -16,9 +15,11 @@ Cerita hanya menggunakan bencana alam, kecelakaan, kegagalan infrastruktur, dan 
 ## 1. Hook cerita
 
 ### Sasaran
+
 Dalam 0-3 detik pertama, penonton harus memahami bahwa sesuatu yang berbahaya sedang terjadi dan ingin tahu apa yang akan dilakukan POV.
 
 ### Pola hook yang dapat dipakai
+
 - **Bahaya sudah dekat:** ancaman muncul di frame atau terdengar sangat dekat.
 - **Konsekuensi langsung:** tokoh memperingatkan akibat yang akan terjadi sekarang.
 - **Kontradiksi:** sesuatu yang terlihat aman ternyata tidak aman.
@@ -28,6 +29,7 @@ Dalam 0-3 detik pertama, penonton harus memahami bahwa sesuatu yang berbahaya se
 Pilih satu pola utama. Jangan membuka dengan latar belakang panjang atau menjelaskan bencana sebelum ancamannya terasa.
 
 ### Pemeriksaan hook
+
 1. Apakah kalimat/aksi pertama bisa dipahami tanpa mengetahui episode sebelumnya?
 2. Apakah ada ancaman, risiko, atau pertanyaan spesifik?
 3. Apakah ancaman itu bisa dibayangkan secara visual dan diwujudkan dengan aset/efek yang tersedia?
@@ -41,7 +43,9 @@ Jika jawaban 1-3 tidak, tulis ulang pembuka.
 Gunakan rantai sebab-akibat: **ancaman → respons → komplikasi → pengungkapan → dilema → cliffhanger**. Setiap adegan harus mengubah keadaan cerita. Jika satu adegan dapat dihapus tanpa mengubah risiko atau keputusan, padatkan atau gabungkan.
 
 ### Micro-cliffhanger
+
 Akhiri beat/adegan dengan perubahan kecil yang memancing beat berikutnya, misalnya:
+
 - suara berasal dari sisi lain pintu;
 - seseorang mengenali sosok yang seharusnya sudah pergi;
 - alat/kendaraan yang diandalkan tidak berfungsi;
@@ -51,7 +55,9 @@ Akhiri beat/adegan dengan perubahan kecil yang memancing beat berikutnya, misaln
 Micro-cliffhanger bukan kewajiban setiap beat. Gunakan saat perpindahan adegan atau saat tensi berisiko turun.
 
 ### Cliffhanger akhir episode
+
 Cliffhanger akhir harus memenuhi seluruh kriteria:
+
 - **Konkret:** penonton tahu apa yang sedang dipertaruhkan.
 - **Belum selesai:** hasil keputusan/ancaman belum diperlihatkan.
 - **Personal:** ada tokoh, hubungan, atau keselamatan yang dipertaruhkan.
@@ -61,7 +67,9 @@ Cliffhanger akhir harus memenuhi seluruh kriteria:
 Hindari cliffhanger generik seperti "apa yang terjadi selanjutnya?" atau ancaman yang tiba-tiba muncul tanpa petunjuk. Tanam petunjuk sebelum reveal sehingga twist terasa mengejutkan tetapi masuk akal.
 
 ### Desain pilihan A/B
+
 Untuk setiap opsi, tulis secara internal:
+
 - tindakan yang dipilih;
 - keuntungan jangka pendek;
 - risiko/kerugian;
@@ -70,6 +78,7 @@ Untuk setiap opsi, tulis secara internal:
 Pastikan A dan B sama-sama dapat dipertahankan oleh penonton. Jangan menyamarkan pilihan yang sama dengan kata berbeda. Jangan menjadikan satu opsi jelas paling aman kecuali cerita memang sengaja menguji nilai moral dan konsekuensinya tetap seimbang.
 
 ### Pacing 55-65 detik
+
 - **0-3 dtk:** hook langsung.
 - **3-15 dtk:** konteks minimum dan tujuan langsung.
 - **15-40 dtk:** eskalasi, komplikasi, dan satu pengungkapan penting.
@@ -82,21 +91,22 @@ Ini panduan ritme, bukan timestamp kaku. Utamakan sebab-akibat dan keterbacaan. 
 
 Sebelum membuat episode 1, tetapkan satu baris identitas untuk setiap tokoh:
 
-| Elemen | Aturan kontinuitas |
-|---|---|
-| ID | unik, stabil, tidak diganti antar-episode |
-| Nama | ejaan dan panggilan konsisten |
-| Kulit | satu nilai HEX tetap |
+| Elemen             | Aturan kontinuitas                                               |
+| ------------------ | ---------------------------------------------------------------- |
+| ID                 | unik, stabil, tidak diganti antar-episode                        |
+| Nama               | ejaan dan panggilan konsisten                                    |
+| Kulit              | satu nilai HEX tetap                                             |
 | Baju/celana/sepatu | warna tetap kecuali perubahan memang terjadi dan didukung sistem |
-| Rambut | warna dan `gaya_rambut` tetap |
-| Topi/aksesori | tetap; jangan muncul-hilang tanpa alasan |
-| Tinggi | tetap untuk menjaga proporsi usia |
-| Suara | `nada`, `kecepatan`, `ai_studio`, dan `gaya` tetap |
-| Warna teks | berbeda dan mudah dibaca untuk tiap tokoh |
+| Rambut             | warna dan `gaya_rambut` tetap                                    |
+| Topi/aksesori      | tetap; jangan muncul-hilang tanpa alasan                         |
+| Tinggi             | tetap untuk menjaga proporsi usia                                |
+| Suara              | `nada`, `kecepatan`, `ai_studio`, dan `gaya` tetap               |
+| Warna teks         | berbeda dan mudah dibaca untuk tiap tokoh                        |
 
 Salin objek `pov` dan `pemain` persis dari episode sebelumnya untuk episode lanjutan. Jangan mengubah warna untuk sekadar variasi visual. Perubahan status cerita (misalnya luka) gunakan mekanisme `ubah` yang sudah ada, bukan properti buatan.
 
 ### Desain yang mudah dibedakan
+
 - Buat siluet tokoh berbeda lewat rambut/topi yang tersedia.
 - Pilih warna baju dan warna teks yang kontras dengan lingkungan serta tidak tertukar dengan tokoh lain.
 - Gunakan aksesori yang didukung (`topi`, `kacamata`, `kumis`) secukupnya sebagai penanda visual.
@@ -119,6 +129,7 @@ Renderer memakai set lokasi bawaan. Untuk menjaga Core System, peningkatan kuali
 ## 5. Pemeriksaan pra-produksi
 
 Sebelum menyetujui naskah:
+
 - [ ] Hook langsung dan dapat dipahami tanpa konteks.
 - [ ] Tiap adegan mengubah situasi atau menambah informasi.
 - [ ] Tidak ada dialog yang hanya mengulang informasi.
@@ -128,6 +139,7 @@ Sebelum menyetujui naskah:
 - [ ] Tips keselamatan relevan dengan aksi dan tidak menghambat momentum.
 
 Sebelum render:
+
 - [ ] `--cek` lulus tanpa error.
 - [ ] ID dan atribut karakter sama dengan episode sebelumnya.
 - [ ] Semua lokasi/titik/objek memang tersedia.
