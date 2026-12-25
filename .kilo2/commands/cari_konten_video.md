@@ -87,8 +87,6 @@ Untuk Shorts mandiri yang dipilih, gunakan skill `video-pendek-naskah`, `video-p
 
 ---
 
-# Perintah: Cari Topik Video Panjang (digabungkan)
-
 # Perintah: Cari Topik Video Panjang
 
 ## Tujuan
