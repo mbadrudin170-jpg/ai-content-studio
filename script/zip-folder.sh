@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 #
 # zip-folder.sh - Membuat zip dari file naskah.md, isi folder generate-video,
-#                 dan prompt-claude.md (root repo), lalu menyimpannya di konten_final.
+#                 dan prompt-claude.md (root repo), lalu menyimpannya di konten-sudah-produksi.
 #                 Setelah zip selesai, otomatis diunduh via Cloud Shell bila tersedia.
 #
 # Penggunaan:
@@ -9,7 +9,7 @@
 #
 # Script meminta path folder. Path relatif diuji terhadap root repository,
 # misalnya video_panjang/ibnbattuta. Hasil disimpan di:
-#   <root>/konten_final/<nama-folder>.zip
+#   <root>/konten-sudah-produksi/<path-relatif-ke-folder>/<nama-folder>.zip
 #
 # File yang dizip:
 #   - Semua file naskah.md dalam folder target
@@ -22,7 +22,7 @@ set -euo pipefail
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 REPO_ROOT="$(cd "${SCRIPT_DIR}/.." && pwd)"
-OUTPUT_DIR="${REPO_ROOT}/konten_final"
+PRODUKSI_DIR="${REPO_ROOT}/konten-sudah-produksi"
 
 trim() {
   local s="$1"
@@ -80,16 +80,20 @@ if [[ -z "$NAME" || "$NAME" == "." || "$NAME" == ".." ]]; then
   exit 1
 fi
 
-mkdir -p "$OUTPUT_DIR"
+mkdir -p "$PRODUKSI_DIR"
 
-BASE_OUTPUT="${OUTPUT_DIR}/${NAME}.zip"
+REL_PATH="${TARGET#$REPO_ROOT/}"
+DEST_DIR="${PRODUKSI_DIR}/${REL_PATH}"
+mkdir -p "$DEST_DIR"
+
+BASE_OUTPUT="${DEST_DIR}/${NAME}.zip"
 OUTPUT="$BASE_OUTPUT"
 if [[ -e "$OUTPUT" ]]; then
   STAMP="$(date +%Y%m%d-%H%M%S)"
-  OUTPUT="${OUTPUT_DIR}/${NAME}-${STAMP}.zip"
+  OUTPUT="${DEST_DIR}/${NAME}-${STAMP}.zip"
   N=2
   while [[ -e "$OUTPUT" ]]; do
-    OUTPUT="${OUTPUT_DIR}/${NAME}-${STAMP}-${N}.zip"
+    OUTPUT="${DEST_DIR}/${NAME}-${STAMP}-${N}.zip"
     N=$((N + 1))
   done
 fi
@@ -157,6 +161,12 @@ if ! (cd "$TARGET" && zip -q "$OUTPUT" "${ZIP_ARGS[@]}"); then
 fi
 
 echo "Selesai: $OUTPUT"
+
+# Pindahkan folder sumber ke konten-sudah-produksi dengan path struktur sama
+if [[ -d "$TARGET" ]]; then
+  mv "$TARGET" "$DEST_DIR/"
+  echo "Folder dipindah: $DEST_DIR/$NAME"
+fi
 
 # Unduh otomatis ke lokal melalui Cloud Shell bila perintah tersedia
 if command -v cloudshell >/dev/null 2>&1; then
