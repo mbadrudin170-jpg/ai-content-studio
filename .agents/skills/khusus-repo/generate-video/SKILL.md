@@ -42,7 +42,7 @@ Menjalankan tahap produksi/media: mengubah naskah final, arahan visual/audio, da
 - Ada alat generate (TTS, generator visual/video, renderer, editor) yang perlu dipakai/diverifikasi.
 - Ada permintaan clipping Shorts dari master, regenerasi segmen, atau reparasi output.
 
-Jangan gunakan untuk: menulis/merevisi naskah voice (`naskah-voice`); menyusun storyboard/arahan visual (`arahan-animasi`/`video-pendek-arahan-video`); menyiapkan/memperbaiki file TTS final dan tag (`audio-voice-over`); riset/fakta (`verifikasi-fakta-dan-sumber`); membuat/edit skill (`membuat-dan-edit-skill`).
+Jangan gunakan untuk: menulis/merevisi naskah voice (`naskah-voice`); menyusun storyboard/arahan visual (`arahan-animasi`); menyiapkan/memperbaiki file TTS final dan tag (`audio-voice-over`); riset/fakta (`verifikasi-fakta-dan-sumber`); membuat/edit skill (`membuat-dan-edit-skill`).
 
 ## Prasyarat dan gerbang
 
@@ -91,7 +91,7 @@ Sertakan skill yang dipakai, input final yang dipakai, alat/command generate, da
 ## Integrasi dan urutan skill
 
 - `naskah-voice`: sumber kata ucapan final.
-- `arahan-animasi` / `video-pendek-arahan-video`: sumber shot, prompt, timing, kontinuitas.
+- `arahan-animasi`: sumber shot, prompt, timing, kontinuitas.
 - `audio-voice-over`: file TTS final di `naskah-generate-audio/` per provider (narasi + tag resmi) dan dokumentasi tag di `tag/`.
 - `verifikasi-fakta-dan-sumber`: batas klaim dan konteks faktual.
 - `render-animasi-cairo`: implementasi/rendering Cairo bila relevan, termasuk skrip Python lengkap dan skill referensi per video.

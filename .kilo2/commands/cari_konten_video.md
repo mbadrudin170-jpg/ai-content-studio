@@ -67,7 +67,7 @@ Jangan memilih sumber sendiri atau memulai pencarian sebelum pengguna menjawab. 
 5. Sajikan kandidat dengan judul sementara, kategori, hook atau pertanyaan utama, satu pesan inti, gambaran alur singkat, potensi visual, estimasi durasi yang wajar, serta sumber awal yang telah diperiksa.
 6. Jangan menulis naskah final atau membuat file produksi sebelum pengguna memilih kandidat.
 
-Untuk Shorts mandiri yang dipilih, gunakan skill `video-pendek-naskah`, `video-pendek-arahan-video`, dan `video-pendek-produksi` sesuai tahap pekerjaan. Tetap simpan materi teks di folder `video panjang` atau `video short` sesuai format yang dipilih; jangan membuat folder `topik/` atau `shorts/` dan jangan menyimpan media hasil produksi di repository.
+Untuk Shorts mandiri yang dipilih, gunakan skill `video-pendek-naskah`, `arahan-animasi`, dan `video-pendek-produksi` sesuai tahap pekerjaan. Tetap simpan materi teks di folder `video panjang` atau `video short` sesuai format yang dipilih; jangan membuat folder `topik/` atau `shorts/` dan jangan menyimpan media hasil produksi di repository.
 
 ## Standar pencarian dan penilaian
 

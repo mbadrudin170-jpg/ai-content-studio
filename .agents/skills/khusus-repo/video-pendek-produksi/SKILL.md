@@ -105,7 +105,7 @@ Gunakan skill `naskah-voice`. Naskah pendek harus:
 
 ### 5. Susun arahan visual pendek
 
-Gunakan skill `video-pendek-arahan-video`. Pendek membutuhkan variasi shot terbatas dan pacing cepat. Satu aksi utama per klip, transisi langsung, dan visual yang mendukung hook tanpa mengganggu.
+Gunakan skill `arahan-animasi`. Pendek membutuhkan variasi shot terbatas dan pacing cepat. Satu aksi utama per klip, transisi langsung, dan visual yang mendukung hook tanpa mengganggu.
 
 ### 6. Analisis keselarasan
 
