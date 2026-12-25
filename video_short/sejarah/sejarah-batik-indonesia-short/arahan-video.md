@@ -11,7 +11,7 @@
 - Satu pesan visual utama: batik bukan sekadar corak indah, melainkan warisan budaya takbenda dengan perjalanan panjang dari rumah, keraton, pesisir, hingga pengakuan UNESCO.
 - Semua visual yang menggambarkan fakta historis harus sesuai sumber; rekonstruksi sejarah ditandai sebagai ilustrasi, bukan rekaman dokumenter.
 - Semua hasil gambar, animasi, dan render disimpan lokal di luar repository.
-- Subtitle: ikuti standar di `arahan-video-konsisten` (teks singkat dan sinkron, batas baris/kata, kata muncul bersamaan, posisi aman dari 40% bagian bawah, tanpa mengubah isi naskah).
+- Subtitle: ikuti standar di `arahan-video` (teks singkat dan sinkron, batas baris/kata, kata muncul bersamaan, posisi aman dari 40% bagian bawah, tanpa mengubah isi naskah).
 
 ## Struktur bagian
 

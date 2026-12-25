@@ -36,7 +36,7 @@ Mengubah naskah voice final menjadi rencana visual yang dapat diproduksi, konsis
 - Kutipan narasi harus disalin persis sebagai penanda sinkronisasi.
 - Jangan menambahkan, mengubah, memparafrasekan, atau meringkas narasi.
 - Jika voice berubah, sinkronkan kutipan dan timing terdampak. Jika visual berubah, jangan mengubah voice.
-- Sebelum membuat/mengedit arahan, baca `referensi_github/` sebagai referensi sesuai `arahan-video-konsisten`; jangan menyalin kode/naskah mentah.
+- Sebelum membuat/mengedit arahan, baca `referensi_github/` sebagai referensi sesuai `arahan-video`; jangan menyalin kode/naskah mentah.
 
 Semua arahan video panjang harus:
 

@@ -1,5 +1,5 @@
 ---
-name: arahan-video-konsisten
+name: arahan-video
 description: Gunakan saat menyusun, memeriksa, atau merevisi arahan video dan animasi agar storyboard, visual, gerak, audio pendukung, sinkronisasi, dan timing konsisten dengan naskah final serta riset.
 metadata:
   scope: khusus-repo

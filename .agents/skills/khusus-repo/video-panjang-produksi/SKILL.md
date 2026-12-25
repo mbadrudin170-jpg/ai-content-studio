@@ -71,7 +71,7 @@ File `naskah.md` hanya berisi ucapan final. Simpan judul, kerangka, timestamp, a
 
 ### 5. Tahap 2 — Pembuatan arahan video
 
-Gunakan skill `video-panjang-arahan-video` setelah naskah final tersedia. Tetapkan panduan karakter, lokasi, gaya, palet, properti, dan aturan kontinuitas. Pecah naskah menjadi bagian, adegan, dan klip yang dapat diproduksi. Variasikan shot, ilustrasi, diagram, demonstrasi, dan visual pendukung agar video panjang tidak monoton. Kutipan voice harus disalin persis dari naskah final. Tulis ke `generate-video/arahan-video.md` dengan pola `pola standar/generate-video/arahan-video.md`.
+Gunakan skill `arahan-animasi` setelah naskah final tersedia. Tetapkan panduan karakter, lokasi, gaya, palet, properti, dan aturan kontinuitas. Pecah naskah menjadi bagian, adegan, dan klip yang dapat diproduksi. Variasikan shot, ilustrasi, diagram, demonstrasi, dan visual pendukung agar video panjang tidak monoton. Kutipan voice harus disalin persis dari naskah final. Tulis ke `generate-video/arahan-video.md` dengan pola `pola standar/generate-video/arahan-video.md`.
 
 ### 6. Tahap 3 — Analisis keselarasan
 

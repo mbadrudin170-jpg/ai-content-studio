@@ -38,7 +38,7 @@ Mengubah naskah voice pendek final menjadi rencana visual yang dapat diproduksi,
 - Kutipan narasi harus disalin persis sebagai penanda sinkronisasi.
 - Jangan menambahkan, mengubah, memparafrasekan, atau meringkas narasi.
 - Jika pendek diambil dari video panjang master, gunakan arahan visual master sebagai dasar dan sesuaikan hanya segmen yang dipotong, tanpa mengubah identitas karakter atau gaya visual master.
-- Sebelum membuat/mengedit arahan, baca `referensi_github/` sebagai referensi sesuai `arahan-video-konsisten`; jangan menyalin kode/naskah mentah.
+- Sebelum membuat/mengedit arahan, baca `referensi_github/` sebagai referensi sesuai `arahan-video`; jangan menyalin kode/naskah mentah.
 
 ## Perencanaan visual pendek
 

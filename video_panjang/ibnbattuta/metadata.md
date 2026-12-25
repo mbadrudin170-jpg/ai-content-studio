@@ -45,5 +45,5 @@ Seorang qadi muda dari Tangier berangkat untuk haji pada 1325 dan pulang 29 tahu
 
 ## Subtitle / Caption
 
-- Ikuti standar `arahan-video-konsisten`: teks singkat dan sinkron, batas baris/kata, kata muncul bersamaan, posisi aman dari 40% bagian bawah, tanpa mengubah isi naskah.
+- Ikuti standar `arahan-video`: teks singkat dan sinkron, batas baris/kata, kata muncul bersamaan, posisi aman dari 40% bagian bawah, tanpa mengubah isi naskah.
 - Bahasa: Indonesia

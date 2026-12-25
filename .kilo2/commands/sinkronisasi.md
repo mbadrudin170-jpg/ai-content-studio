@@ -37,10 +37,10 @@ Sebelum audit:
    - `.agents/skills/khusus-repo/verifikasi-fakta-dan-sumber/SKILL.md` — audit Tahap 1 dan setiap klaim faktual.
    - `.agents/skills/khusus-repo/naskah-voice/SKILL.md` — audit kualitas naskah, tanda baca, ritme, dan kelayakan TTS.
    - `.agents/skills/khusus-repo/audio-voice-over/SKILL.md` — audit file `arahan-voice/`, tag provider, dan kesamaan narasi.
-   - `.agents/skills/khusus-repo/arahan-video-konsisten/SKILL.md` — aturan keselarasan arahan visual dan animasi.
+   - `.agents/skills/khusus-repo/arahan-video/SKILL.md` — aturan keselarasan arahan visual dan animasi.
    - `.agents/skills/khusus-repo/video-panjang-produksi/SKILL.md` — bila konten video panjang; alur empat tahap, master, dan klipping Shorts.
    - `.agents/skills/khusus-repo/video-pendek-produksi/SKILL.md` — bila konten video pendek; satu pesan utama, hook, dan hubungan dengan master.
-   - `.agents/skills/khusus-repo/video-panjang-arahan-video/SKILL.md` atau `.agents/skills/khusus-repo/video-pendek-arahan-video/SKILL.md` — sesuai jenis konten, untuk audit tahap 5 dan 6.
+   - `.agents/skills/khusus-repo/arahan-animasi/SKILL.md` atau `.agents/skills/khusus-repo/video-pendek-arahan-video/SKILL.md` — sesuai jenis konten, untuk audit tahap 5 dan 6.
    - `.agents/skills/khusus-repo/render-animasi-cairo/SKILL.md` — hanya jika arahan animasi menggunakan atau merujuk Cairo/renderer Python.
 3. Bila topik memuat video panjang dan pendek, baca kedua skill produksi dan kedua skill arahan yang relevan; jangan hanya memuat satu jenis. Baca seluruh referensi wajib yang disebutkan oleh skill yang terpicu. Jangan mengandalkan ingatan, ringkasan lama, judul tautan, atau cuplikan pencarian.
 4. Jika skill wajib atau referensi wajib tidak dapat dibaca setelah mencoba cara alternatif, catat keterbatasannya dan jangan menyatakan tahap yang bergantung padanya lulus.
