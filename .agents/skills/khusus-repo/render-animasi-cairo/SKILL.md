@@ -14,7 +14,7 @@ Folder `pola standar/generate-video/arahan-video.md` adalah model rujukan WAJIB 
 
 Pola yang harus diikuti di setiap topik `video_panjang/`:
 
-- `metadata.md` — metadata publikasi (judul, deskripsi, tag, kategori, playlist, subtitle);
+- `metadata.md` — metadata publikasi (judul, deskripsi, tag, kategori, playlist, caption);
 - Panduan kontinuitas — karakter pada tiga usia, pakaian, lokasi, palet warna, bahasa kamera, visual abstrak, musik, ambience;
 - Struktur per adegan — kutipan voice persis dari naskah, subjek dan aksi, ekspresi/bahasa tubuh, latar dan suasana, pencahayaan/warna, kamera/komposisi, gerakan animasi, transisi, prompt gambar/keyframe, prompt video, batasan;
 - Pemeriksaan sinkronisasi — status `LULUS`/`GAGAL` sebelum generate.

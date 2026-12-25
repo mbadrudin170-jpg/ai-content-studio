@@ -16,7 +16,7 @@ Folder `pola standar/` adalah model rujukan WAJIB untuk generate **semua konten 
 - `naskah.md` — sumber kebenaran semua ucapan, teks murni tanpa judul/heading/metadata/timestamp/label pembicara/arahan emosi/visual/kamera/musik/efek suara/prompt/catatan produksi/tag audio;
 - `kerangka.md` — Brief (asumsi) dan Struktur bagian dengan tujuan, durasi perkiraan, dan sumber klaim;
 - `riset-sumber.md` — klaim terverifikasi dengan status, bukti, batasan, dan sumber yang dibuka langsung;
-- `metadata.md` — metadata publikasi (judul, deskripsi, tag, kategori, playlist, subtitle);
+- `metadata.md` — metadata publikasi (judul, deskripsi, tag, kategori, playlist, caption);
 - `generate-video/arahan-video.md` — panduan kontinuitas, struktur per adegan, pemeriksaan sinkronisasi `LULUS`/`GAGAL`;
 - `generate-video/arahan-animasi.md` — pelengkap gerak objek, musik latar, ambience, SFX umum, sinkronisasi, mixing;
 - `naskah-generate-audio/generate-aistudio.md` / `generate-elevenlabs.md` — file siap-generate TTS per provider;
@@ -72,7 +72,7 @@ Ketiga keluaran wajib dilaporkan bersama hasil pemeriksaan. Jika satu keluaran t
 3. **Generate voice.** Salin kata-kata dari naskah tanpa mengubah isi; tempel tag resmi inline hanya di file TTS final dan hanya dari provider yang dipakai. Gunakan model suara/voice sesuai brief; jangan campur tag ElevenLabs/Gemini tanpa pemisahan. Semua file provider pada topik memakai naskah dan arahan universal yang sama; perbedaan hanya sintaks/format/mekanisme. Periksa pengucapan, jeda, panjang segmen.
 4. **Generate visual.** Jalankan prompt/shot sesuai arahan; jaga konsistensi karakter, lokasi, properti, palet, gaya. Untuk animasi Cairo, ikuti `render-animasi-cairo` dan renderer proyek; jangan membuat renderer/helper baru bila yang ada sesuai. Simpan aset di luar repository.
 5. **Generate audio pendukung.** Musik, efek suara, vokalisasi hanya bila perlu dan sesuai adegan; pastikan tidak menutupi dialog. Catat kebutuhan lisensi/sumber bila relevan; jangan mengarang status lisensi.
-6. **Assemble dan sinkronkan.** Susun segmen menurut urutan naskah/storyboard; segarkan voice dengan visual/gerakan; atur level, jeda, transisi, penurunan volume musik sesuai arahan. Buat master panjang; untuk Shorts, potong dari master dengan konteks cukup dan sesuaikan rasio/framing/subtitle bila perlu.
+6. **Assemble dan sinkronkan.** Susun segmen menurut urutan naskah/storyboard; segarkan voice dengan visual/gerakan; atur level, jeda, transisi, penurunan volume musik sesuai arahan. Buat master panjang; untuk Shorts, potong dari master dengan konteks cukup dan sesuaikan rasio/framing/caption bila perlu.
 7. **Verifikasi output.** Periksa keberadaan berkas, durasi, resolusi/fps, audio tersinkron, tidak ada potongan/tumpang tindih, kata ucapan sesuai naskah, tag sesuai model, fakta visual sesuai riset, kontinuitas. Untuk tiga keluaran: video ada di luar repo, skrip Python ada di repo sebagai teks, skill referensi per video terdaftar di indeks. Putar/uji playing bila dimungkinkan. Laporkan path, durasi, resolusi, hasil pemeriksaan secara nyata.
 8. **Laporkan batas.** Sebut alat/command, output yang dibuat, dan hal yang tidak dapat diverifikasi. Jika alat gagal/output tidak ada, hentikan dan jangan klaim berhasil.
 

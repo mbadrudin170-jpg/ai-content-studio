@@ -18,7 +18,7 @@ Pola file yang harus diikuti di setiap topik `video_panjang/`:
 - `naskah.md` — sumber kebenaran semua ucapan, teks murni tanpa judul/heading/metadata/timestamp/label pembicara/arahan emosi/visual/kamera/musik/efek suara/prompt/catatan produksi/tag audio;
 - `kerangka.md` — Brief (asumsi) dan Struktur bagian dengan tujuan, durasi perkiraan, dan sumber klaim;
 - `riset-sumber.md` — klaim terverifikasi dengan status, bukti, batasan, dan sumber yang dibuka langsung;
-- `metadata.md` — metadata publikasi (judul, deskripsi, tag, kategori, playlist, subtitle);
+- `metadata.md` — metadata publikasi (judul, deskripsi, tag, kategori, playlist, caption);
 - `generate-video/arahan-video.md` — panduan kontinuitas (karakter pada tiga usia, pakaian, lokasi, palet warna, bahasa kamera, visual abstrak, musik, ambience), struktur per adegan (kutipan voice persis, subjek dan aksi, ekspresi/bahasa tubuh, latar dan suasana, pencahayaan/warna, kamera/komposisi, gerakan animasi, transisi, prompt gambar/keyframe, prompt video, batasan), dan pemeriksaan sinkronisasi dengan status `LULUS`/`GAGAL`;
 - `generate-video/arahan-animasi.md` — pelengkap gerak objek, musik latar, ambience, SFX umum, realisasi teknis SFX, sinkronisasi, mixing.
 
@@ -71,7 +71,7 @@ Bila referensi tidak relevan, catat alasan singkat dan lanjutkan. Jangan pakai `
 9. Prinsip di `arahan-animasi.md` panduan fleksibel, bukan kunci mutlak; penyesuaian gerakan/timing/detail diperbolehkan selama selaras dengan `arahan-video.md` dan tidak merusak konsistensi visual.
 10. `arahan-animasi.md` disusun sebagai prompt untuk Claude AI: instruksi langsung, terstruktur, dapat dijalankan; prioritaskan animasi 3D (kedalaman/ruang), bila 2D catat alasan. Setiap prompt Claude wajib menyertakan format/ukuran layar (vertikal/horizontal). Keluaran yang diharapkan: (a) video animasi per adegan, (b) kode Python (procedural/FFmpeg) untuk render/generate, (c) skill/panduan yang dapat digunakan ulang.
 11. `arahan-video.md` juga disusun sebagai prompt untuk AI: instruksi langsung, terstruktur, dapat dijalankan.
-12. Subtitle/caption: teks singkat menarik (highlight kata kunci) sinkron dengan narasi, font bersih, kontras tinggi, ukuran tidak terlalu besar, tanpa mengubah isi naskah. Maks 1–2 baris. Untuk video vertikal pendek, satu caption satu baris maks 4 kata; kalimat panjang dipecah caption berurutan, kata dalam satu caption muncul bersamaan. Data timing per kata boleh dipakai untuk memicu gerakan, tapi tampilan caption digabung per baris. Posisi tidak masuk 40% bawah frame: minimal 40% dari tepi bawah (sekitar 40–60% dari tinggi frame dari atas), aman dari tombol/UI platform, konsisten.
+12. Caption/caption: teks singkat menarik (highlight kata kunci) sinkron dengan narasi, font bersih, kontras tinggi, ukuran tidak terlalu besar, tanpa mengubah isi naskah. Maks 1–2 baris. Untuk video vertikal pendek, satu caption satu baris maks 4 kata; kalimat panjang dipecah caption berurutan, kata dalam satu caption muncul bersamaan. Data timing per kata boleh dipakai untuk memicu gerakan, tapi tampilan caption digabung per baris. Posisi tidak masuk 40% bawah frame: minimal 40% dari tepi bawah (sekitar 40–60% dari tinggi frame dari atas), aman dari tombol/UI platform, konsisten.
 13. Setiap konten wajib memiliki file metadata khusus (mis. `metadata.md`) berisi judul, deskripsi, tag, kategori untuk publikasi.
 
 ## Pedoman Retensi Penonton (Audience Retention)

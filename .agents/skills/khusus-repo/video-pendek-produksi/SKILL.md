@@ -30,7 +30,7 @@ Untuk video short, setiap topik wajib memiliki file berikut agar konsisten:
 - `naskah-generate-audio/generate-elevenlabs.md`Pola file yang harus diikuti di setiap topik `video_panjang/`:
 
 - `brief.md` — frontmatter (`topic`, `format`, `stance`, `output_pair`), Standar Istilah & Batas Format, Aturan Wajib untuk Kilo Code;
-- `metadata.md` — metadata publikasi (judul, deskripsi, tag, kategori, playlist, subtitle);
+- `metadata.md` — metadata publikasi (judul, deskripsi, tag, kategori, playlist, caption);
 - `naskah.md` — sumber kebenaran semua ucapan, teks murni tanpa judul/heading/metadata/timestamp/label pembicara/arahan emosi/visual/kamera/musik/efek suara/prompt/catatan produksi/tag audio;
 - `kerangka.md` — Brief (asumsi) dan Struktur bagian dengan tujuan, durasi perkiraan, dan sumber klaim;
 - `riset-sumber.md` — klaim terverifikasi dengan status, bukti, batasan, dan sumber yang dibuka langsung;
@@ -122,7 +122,7 @@ Audit naskah dan arahan pendek sebelum generate. Periksa kecocokan kutipan, caku
 
 ### 7. Generate dan editing
 
-Hasilkan voice dan visual sesuai arahan final. Potong dari master bila menggunakan clipping, sesuaikan rasio, framing, subtitle, dan pembuka secara lokal. Simpan semua media di luar repository.
+Hasilkan voice dan visual sesuai arahan final. Potong dari master bila menggunakan clipping, sesuaikan rasio, framing, caption, dan pembuka secara lokal. Simpan semua media di luar repository.
 
 ## File proyek
 

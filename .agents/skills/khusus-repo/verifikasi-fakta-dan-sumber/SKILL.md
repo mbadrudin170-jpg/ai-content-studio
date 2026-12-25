@@ -14,7 +14,7 @@ Folder `pola standar/riset-sumber.md` adalah model rujukan WAJIB untuk verifikas
 
 Pola file yang harus diikuti di setiap topik `video_panjang/`:
 
-- `metadata.md` — metadata publikasi (judul, deskripsi, tag, kategori, playlist, subtitle) yang tidak boleh menambahkan klaim di luar naskah final;
+- `metadata.md` — metadata publikasi (judul, deskripsi, tag, kategori, playlist, caption) yang tidak boleh menambahkan klaim di luar naskah final;
 - `riset-sumber.md` — Topik dan asumsi (format target, tanggal verifikasi, pandai bicara), Klaim yang akan digunakan (setiap klaim: status/bukti/batasan/sumber yang dibuka langsung), Klaim yang sengaja TIDAK digunakan, Sumber yang dibuka langsung (tabel judul/penerbit/tanggal/tautan/digunakan untuk), Catatan metode, Status pencarian pertanyaan Q01–Q15 (tabel ID/pertanyaan/file jawaban/status/catatan utama);
 - `pertanyaan/Q01–Q15.md` dan `riset/Q01–Q15.answer.md` — pasangan pertanyaan dan jawaban riset.
 

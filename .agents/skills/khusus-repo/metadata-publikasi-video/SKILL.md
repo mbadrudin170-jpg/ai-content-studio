@@ -1,6 +1,6 @@
 ---
 name: metadata-publikasi-video
-description: Gunakan saat menyusun, memeriksa, atau merevisi metadata publikasi video (judul, deskripsi, tag, kategori, playlist, subtitle) agar konsisten dan siap unggah.
+description: Gunakan saat menyusun, memeriksa, atau merevisi metadata publikasi video (judul, deskripsi, tag, kategori, playlist, caption) agar konsisten dan siap unggah.
 metadata:
   scope: khusus-repo
   category: video-production
@@ -15,7 +15,7 @@ Folder `pola standar/` adalah model rujukan WAJIB untuk metadata **semua konten 
 Pola file yang harus diikuti di setiap topik `video_panjang/`:
 
 - `brief.md` — frontmatter (`topic`, `format`, `stance`, `output_pair`) sebagai dasar judul dan deskripsi;
-- `metadata.md` — metadata publikasi (judul, deskripsi, tag, kategori, playlist, subtitle);
+- `metadata.md` — metadata publikasi (judul, deskripsi, tag, kategori, playlist, caption);
 - `naskah.md` — sumber kebenaran ucapan; judul/deskripsi tidak boleh menambahkan klaim di luar naskah final;
 - `kerangka.md` — struktur bagian sebagai referensi topik dan cakupan metadata;
 - `riset-sumber.md` — klaim terverifikasi sebagai batas klaim yang boleh dimasukkan ke metadata.
@@ -24,7 +24,7 @@ Topik yang sudah ada (`gajah-mada`) yang belum lengkap terhadap pola di atas waj
 
 ## Tujuan
 
-Memastikan setiap konten memiliki file metadata khusus (misal `metadata.md`) berisi judul, deskripsi, tag, kategori, playlist, dan catatan subtitle yang siap dipakai untuk publikasi.
+Memastikan setiap konten memiliki file metadata khusus (misal `metadata.md`) berisi judul, deskripsi, tag, kategori, playlist, dan catatan caption yang siap dipakai untuk publikasi.
 
 ## Aturan
 
@@ -32,7 +32,7 @@ Memastikan setiap konten memiliki file metadata khusus (misal `metadata.md`) ber
 2. Isi minimal: judul, deskripsi, tag, kategori.
 3. Pilih kategori dari daftar resmi YouTube yang paling relevan: Berita & Politik, Blog & Orang, Cara & Gaya, Film & Animasi, Game, Hewan & Peliharaan, Hiburan, Komedi, Mobil & Kendaraan, Musik, Nonprofit & Aktivisme, Olahraga, Pendidikan, Perjalanan & Acara.
 4. Tambahkan playlist bila konten masuk seri/topik tertentu.
-5. Subtitle/caption: ikuti standar `arahan-video` (teks singkat dan sinkron, batas baris/kata, kata muncul bersamaan, posisi aman dari 40% bagian bawah, tanpa mengubah isi naskah).
+5. Caption/caption: ikuti standar `arahan-video` (teks singkat dan sinkron, batas baris/kata, kata muncul bersamaan, posisi aman dari 40% bagian bawah, tanpa mengubah isi naskah).
 6. Jangan menulis ulang naskah pada metadata; gunakan ringkasan dan kata kunci.
 7. Judul dan thumbnail harus kohéren dengan isi: janji judul/thumbnail harus terpenuhi dalam 20 detik pertama. Jangan menjanjikan topik di judul namun baru membahas di menit kedua, karena penonton merasa tertipu dan meninggalkan video dini.
 8. Tag TikTok: lowercase, tanpa spasi, kata digabung tanpa pemisah (misal #madutahanlama) agar muncul dengan benar, kecuali pengguna secara eksplisit minta pemisah lain (misal `#alat_musik_bambu`). Instruksi eksplisit pengguna prioritas lebih tinggi. Tag relevan, banyak tapi tidak berlebihan.

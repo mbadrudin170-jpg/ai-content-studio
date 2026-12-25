@@ -18,7 +18,7 @@ Pola file yang harus diikuti di setiap topik `video_panjang/`:
 - `naskah.md` — sumber kebenaran semua ucapan, teks murni tanpa heading/metadata/timestamp/label pembicara/arahan emosi/visual/kamera/musik/efek suara/tag audio;
 - `kerangka.md` — Brief (asumsi) dengan tujuan/audiens/topik/sudut pembahasan/cakupan/format/asumsi, Struktur bagian (tiap bagian: Tujuan + isi + sumber/klaim), Catatan verifikasi dan batasan, Estimasi durasi parsial;
 - `riset-sumber.md` — Topik dan asumsi, Klaim yang akan digunakan (setiap klaim: status/bukti/batasan/sumber yang dibuka langsung), Klaim yang sengaja TIDAK digunakan, Sumber yang dibuka langsung (tabel), Catatan metode, Status pencarian pertanyaan Q01–Q15;
-- `metadata.md` — metadata publikasi (judul, deskripsi, tag, kategori, playlist, subtitle);
+- `metadata.md` — metadata publikasi (judul, deskripsi, tag, kategori, playlist, caption);
 - `generate-video/arahan-video.md` — Panduan kontinuitas (karakter, pakaian, lokasi, palet warna, bahasa kamera, visual abstrak, musik/ambience), Struktur bagian dan adegan (tiap adegan: kutipan voice persis/subjek dan aksi/ekspresi dan bahasa tubuh/latar dan suasana/pencahayaan dan warna/kamera dan komposisi/gerakan animasi/transisi/prompt gambar/keyframe/prompt video/batasan), Pemeriksaan sinkronisasi dengan status `LULUS`/`GAGAL`;
 - `generate-video/arahan-animasi.md` — pelengkap gerak objek, musik latar, ambience, SFX umum, realisasi teknis SFX, sinkronisasi, mixing;
 - `naskah-generate-audio/generate-aistudio.md` dan `generate-elevenlabs.md` — file siap-generate TTS per provider (kosong di model, diisi sesuai kebutuhan topik);
@@ -87,7 +87,7 @@ Generate voice dan aset visual sesuai kemampuan alat. Gabungkan berdasarkan urut
 
 ### 9. Clipping Shorts setelah master selesai
 
-Pilih bagian yang memiliki konteks cukup dan dapat dipahami sendiri. Catat titik masuk/keluar secara lokal, potong dari master, lalu sesuaikan rasio, subtitle, framing, dan pembuka bila diperlukan. Jangan mengulang generate seluruh voice atau animasi. Generate ulang hanya segmen yang memang perlu.
+Pilih bagian yang memiliki konteks cukup dan dapat dipahami sendiri. Catat titik masuk/keluar secara lokal, potong dari master, lalu sesuaikan rasio, caption, framing, dan pembuka bila diperlukan. Jangan mengulang generate seluruh voice atau animasi. Generate ulang hanya segmen yang memang perlu.
 
 ## File proyek
 
@@ -116,7 +116,7 @@ Sesuaikan keluaran dengan permintaan. Untuk paket lengkap, susun:
 6. Storyboard/daftar adegan (`generate-video/arahan-video.md`).
 7. Prompt gambar dan video per klip (`generate-video/arahan-video.md`).
 8. Rencana voice, musik, dan efek suara; sertakan file TTS final di `naskah-generate-audio/` bila diperlukan.
-9. Timeline editing dan subtitle.
+9. Timeline editing dan caption.
 10. Checklist final dan rencana clipping Shorts.
 
 Jangan memaksakan semua bagian bila pengguna hanya meminta satu tahap.

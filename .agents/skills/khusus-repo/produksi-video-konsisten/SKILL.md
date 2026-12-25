@@ -18,7 +18,7 @@ Pola file yang harus diikuti di setiap topik `video_panjang/`:
 - `naskah.md` — sumber kebenaran semua ucapan, teks murni tanpa judul/heading/metadata/timestamp/label pembicara/arahan emosi/visual/kamera/musik/efek suara/prompt/catatan produksi/tag audio;
 - `kerangka.md` — Brief (asumsi) dan Struktur bagian dengan tujuan, durasi perkiraan, dan sumber klaim;
 - `riset-sumber.md` — klaim terverifikasi dengan status, bukti, batasan, dan sumber yang dibuka langsung;
-- `metadata.md` — metadata publikasi (judul, deskripsi, tag, kategori, playlist, subtitle);
+- `metadata.md` — metadata publikasi (judul, deskripsi, tag, kategori, playlist, caption);
 - `generate-video/arahan-video.md` — panduan kontinuitas, struktur per adegan, pemeriksaan sinkronisasi `LULUS`/`GAGAL`;
 - `generate-video/arahan-animasi.md` — pelengkap gerak objek, musik latar, ambience, SFX umum, sinkronisasi, mixing;
 - `naskah-generate-audio/generate-aistudio.md` / `generate-elevenlabs.md` — file siap-generate TTS per provider;
@@ -195,7 +195,7 @@ Hanya setelah tahap 3 berstatus `LULUS` dan hanya untuk cakupan yang diminta:
 
 ## Jalur Shorts
 
-1. **Dari video panjang master:** pilih segmen konteks cukup dan dapat dipahami sendiri. Catat titik masuk/keluar secara lokal, potong dari master, lalu sesuaikan rasio, subtitle, framing, pembuka bila perlu. Pertahankan konteks dan makna asli; jangan mengarang timestamp. Jangan ulang generate seluruh voice atau animasi master.
+1. **Dari video panjang master:** pilih segmen konteks cukup dan dapat dipahami sendiri. Catat titik masuk/keluar secara lokal, potong dari master, lalu sesuaikan rasio, caption, framing, pembuka bila perlu. Pertahankan konteks dan makna asli; jangan mengarang timestamp. Jangan ulang generate seluruh voice atau animasi master.
 2. **Produksi mandiri dari topik baru:** gunakan alur video pendek dan tetap lakukan riset+verifikasi fakta. Tetapkan satu pesan utama, buka dengan hook, sampaikan inti cepat, akhiri dengan kesimpulan atau CTA singkat bila sesuai. Simpan materi teks di dalam folder topiknya, bukan folder `shorts/`.
 
 Video panjang tetap prioritas utama proyek, tapi Shorts mandiri diperbolehkan. Untuk keduanya, verifikasi klaim faktual dan simpan media hasil produksi secara lokal di luar repository.

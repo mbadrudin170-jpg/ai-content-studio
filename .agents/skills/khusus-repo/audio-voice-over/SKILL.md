@@ -14,7 +14,7 @@ Folder `pola standar/` adalah model rujukan WAJIB untuk struktur file audio **se
 
 Pola file yang harus diikuti di setiap topik `video_panjang/`:
 
-- `metadata.md` — metadata publikasi (judul, deskripsi, tag, kategori, playlist, subtitle);
+- `metadata.md` — metadata publikasi (judul, deskripsi, tag, kategori, playlist, caption);
 - `naskah.md` — naskah master/faktual, sumber kebenaran isi, alur, dan fakta;
 - `naskah-tts.md` — adaptasi lisan dari naskah master untuk kelancaran pengucapan;
 - `naskah-generate-audio/generate-aistudio.md` dan `generate-elevenlabs.md` — file siap-generate TTS per provider, narasi final identik dengan `naskah-tts.md` ditambah tag resmi inline bila perlu;
