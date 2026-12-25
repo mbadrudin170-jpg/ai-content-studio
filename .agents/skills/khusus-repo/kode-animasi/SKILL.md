@@ -43,7 +43,8 @@ Ilustrasi pola murni (bukan API proyek):
 
 ```ts
 const frame = (detik: number, fps: number) => Math.round(detik * fps);
-const clamp = (nilai: number, min: number, max: number) => Math.min(max, Math.max(min, nilai));
+const clamp = (nilai: number, min: number, max: number) =>
+  Math.min(max, Math.max(min, nilai));
 const smooth = (x: number) => x * x * (3 - 2 * x);
 ```
 

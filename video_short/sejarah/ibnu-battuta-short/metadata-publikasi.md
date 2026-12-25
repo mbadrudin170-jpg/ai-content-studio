@@ -11,14 +11,13 @@
 
 ### Judul
 
-29 Tahun Tidak Pulang Haji: Fakta Perjalanan Ibnu Battuta
+Berangkat Haji, Baru Pulang 29 Tahun Kemudian!
 
 ### Deskripsi
 
 Sekitar 700 tahun lalu, seorang pemuda dari keluarga ulama hukum di Tangier berangkat menunaikan ibadah haji. Ia baru kembali sekitar 29 tahun kemudian, setelah menempuh perjalanan yang diperkirakan mencapai 120.000 kilometer dan melintasi wilayah yang kini mencakup sekitar 44 negara. Namun, ia tidak pernah bertemu Mansa Musa—tokoh yang ditemuinya di Mali adalah Mansa Sulayman, adik Mansa Musa. Cerita ini juga mengajak kita bertanya: seberapa banyak isi catatan itu yang benar-benar dialami Ibnu Battuta sendiri?
 
 #IbnuBattuta #Sejarah #MansaMusa #FaktaSejarah #Shorts
-
 
 ### Tag
 

@@ -2139,19 +2139,17 @@ export type MoveRec = {
   warn: string[];
 };
 export const MOVES: MoveRec[] = TK.flatMap((t) =>
-  t.ks
-    .slice(1)
-    .map((k) => ({
-      take: t.name,
-      j: k.i,
-      mode: k.mode,
-      shot: k.shot,
-      ts: k.ts,
-      arr: k.arr,
-      te: k.te,
-      word: k.s.word,
-      warn: k.warn,
-    }))
+  t.ks.slice(1).map((k) => ({
+    take: t.name,
+    j: k.i,
+    mode: k.mode,
+    shot: k.shot,
+    ts: k.ts,
+    arr: k.arr,
+    te: k.te,
+    word: k.s.word,
+    warn: k.warn,
+  }))
 );
 export const KEY_WARN = TK.flatMap((t) =>
   t.ks.flatMap((k) => k.warn.map((m) => ({ take: t.name, j: k.i, msg: m })))
