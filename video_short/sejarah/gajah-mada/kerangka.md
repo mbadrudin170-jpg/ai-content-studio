@@ -25,7 +25,7 @@ Video pendek (Shorts/Reels/TikTok), satu pembicara, Bahasa Indonesia, gaya perca
 ### Pembuka (hook, 3–5 detik pertama)
 
 Tujuan: menarik perhatian dengan sumpah yang ikonik.
-- Hook: seorang patih bersumpah, sebelum menikmati kesenangan, seluruh Nusantara harus takluk.
+- Hook: sebelum menikmati kesenangan, seorang patih bersumpah: seluruh Nusantara harus takluk.
 - Nama: Gajah Mada, Mahapatih Majapahit.
 
 ### Siapa Gajah Mada? (konteks singkat)
