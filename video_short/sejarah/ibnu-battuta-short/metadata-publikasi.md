@@ -2,7 +2,7 @@
 
 ## Dasar Referensi
 
-- `naskah-voice.md` — sumber kebenaran ucapan; tidak ada klaim di luar naskah final
+- `naskah.md` — sumber kebenaran ucapan; tidak ada klaim di luar naskah final
 - `kerangka.md` — struktur bagian dan cakupan
 - `riset-sumber.md` — klaim terverifikasi sebagai batas klaim metadata
 - `video_panjang/ibnbattuta/metadata.md` — metadata video panjang master sebagai referensi
@@ -15,7 +15,7 @@ Ibnu Battuta: 29 Tahun, 44 Negara, Tapi Tidak Bertemu Mansa Musa
 
 ### Deskripsi
 
-Seorang hakim muda dari Tangier berangkat haji pada 1325 dan pulang 29 tahun kemudian setelah melintasi sekitar 44 negara. Tapi ada satu twist: ia tidak pernah bertemu Mansa Musa. Cerita singkat dari catatan perjalanan _Rihla_.
+Sekitar 700 tahun lalu, seorang pemuda dari keluarga ulama hukum di Tangier berangkat menunaikan ibadah haji. Ia baru kembali sekitar 29 tahun kemudian, setelah menempuh perjalanan yang diperkirakan mencapai 120.000 kilometer dan melintasi wilayah yang kini mencakup sekitar 44 negara. Namun, ia tidak pernah bertemu Mansa Musa. Tokoh yang ditemuinya di Mali adalah Mansa Sulayman, adik Mansa Musa. Cerita ini juga mengajak kita bertanya: seberapa banyak isi catatan _Rihla_ yang benar-benar dialami Ibnu Battuta sendiri?
 
 #IbnuBattuta #Sejarah #Shorts #Perjalanan #Rihla #AbadKe14 #Tangier #Mali #Tiongkok
 
