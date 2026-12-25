@@ -1,0 +1,47 @@
+[
+ {
+  "file": "train.mp3",
+  "t": 1.7,
+  "cls": "foley",
+  "under": 16
+ },
+ {
+  "file": "morning_amb.mp3",
+  "t": 13.8,
+  "cls": "amb"
+ },
+ {
+  "file": "plane_drone_short.wav",
+  "t": 17.8,
+  "cls": "foley",
+  "under": 16
+ },
+ {
+  "file": "blast_rumble_soft.wav",
+  "t": 24.79,
+  "cls": "foley",
+  "under": 13
+ },
+ {
+  "file": "fire_wind.mp3",
+  "t": 28.4,
+  "cls": "amb"
+ },
+ {
+  "file": "train.mp3",
+  "t": 32.3,
+  "cls": "foley",
+  "under": 18
+ },
+ {
+  "file": "office_tone_soft.wav",
+  "t": 35.0,
+  "cls": "amb"
+ },
+ {
+  "file": "blast_rumble2_soft.wav",
+  "t": 47.26,
+  "cls": "foley",
+  "under": 13
+ }
+]
