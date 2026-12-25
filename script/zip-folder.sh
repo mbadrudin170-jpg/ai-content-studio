@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 #
-# zip-folder.sh - Membuat zip dari file naskah.md dan isi folder generate-video
-#                 dalam folder yang dipilih, lalu menyimpannya di konten_final.
+# zip-folder.sh - Membuat zip dari file naskah.md, isi folder generate-video,
+#                 dan prompt-claude.md (root repo), lalu menyimpannya di konten_final.
+#                 Setelah zip selesai, otomatis diunduh via Cloud Shell bila tersedia.
 #
 # Penggunaan:
 #   ./script/zip-folder.sh
