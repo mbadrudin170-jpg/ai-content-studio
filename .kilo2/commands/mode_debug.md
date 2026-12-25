@@ -1,1 +1,0 @@
-/home/mbadrudin170/video_short/docs/.kilo2/commands/code/mode_debug.md
