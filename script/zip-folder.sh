@@ -83,17 +83,18 @@ fi
 mkdir -p "$PRODUKSI_DIR"
 
 REL_PATH="${TARGET#$REPO_ROOT/}"
+DEST_PARENT="${PRODUKSI_DIR}/${REL_PATH%/*}"
 DEST_DIR="${PRODUKSI_DIR}/${REL_PATH}"
-mkdir -p "$DEST_DIR"
+mkdir -p "$DEST_PARENT"
 
-BASE_OUTPUT="${DEST_DIR}/${NAME}.zip"
+BASE_OUTPUT="${DEST_PARENT}/${NAME}.zip"
 OUTPUT="$BASE_OUTPUT"
 if [[ -e "$OUTPUT" ]]; then
   STAMP="$(date +%Y%m%d-%H%M%S)"
-  OUTPUT="${DEST_DIR}/${NAME}-${STAMP}.zip"
+  OUTPUT="${DEST_PARENT}/${NAME}-${STAMP}.zip"
   N=2
   while [[ -e "$OUTPUT" ]]; do
-    OUTPUT="${DEST_DIR}/${NAME}-${STAMP}-${N}.zip"
+    OUTPUT="${DEST_PARENT}/${NAME}-${STAMP}-${N}.zip"
     N=$((N + 1))
   done
 fi
@@ -164,8 +165,8 @@ echo "Selesai: $OUTPUT"
 
 # Pindahkan folder sumber ke konten-sudah-produksi dengan path struktur sama
 if [[ -d "$TARGET" ]]; then
-  mv "$TARGET" "$DEST_DIR/"
-  echo "Folder dipindah: $DEST_DIR/$NAME"
+  mv "$TARGET" "$DEST_PARENT/"
+  echo "Folder dipindah: $DEST_DIR"
 fi
 
 # Unduh otomatis ke lokal melalui Cloud Shell bila perintah tersedia
