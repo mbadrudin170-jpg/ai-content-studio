@@ -109,3 +109,46 @@ Sumber pemerintah Indonesia pada 12 November 2024 menyebut Prasasti Pucangan ber
 - “Prasasti sudah kembali ke Indonesia.”
 - “Semua isi prasasti merupakan catatan objektif tanpa unsur legitimasi politik.”
 
+---
+
+## Pembaruan Riset dan Status Pertanyaan — 26 Desember 2026
+
+### Pertanyaan dan jawaban riset
+
+| ID | Pertanyaan | Berkas jawaban | Status |
+|---|---|---|---|
+| Q01 | Identitas dan bentuk Prasasti Pucangan | `riset/Q01-identitas-prasasti-pucangan.answer.md` | verified |
+| Q02 | Isi prasasti dan kisah Airlangga | `riset/Q02-isi-prasasti-dan-kisah-airlangga.answer.md` | verified |
+| Q03 | Dua bahasa dan penanggalan 959/963 Śaka | `riset/Q03-dua-bahasa-dan-penanggalan.answer.md` | pending |
+| Q04 | Colin Mackenzie dan atribusi pengumpulan | `riset/Q04-colin-mackenzie-dan-riwayat-pengumpulan.answer.md` | pending |
+| Q05 | Rute pengiriman ke Kolkata | `riset/Q05-rute-pengiriman-ke-kolkata.answer.md` | pending |
+| Q06 | Perbedaan Pucangan dan Sangguran | `riset/Q06-perbedaan-pucangan-dan-sangguran.answer.md` | verified |
+| Q07 | Status repatriasi | `riset/Q07-status-repatriasi-prasasti-pucangan.answer.md` | pending |
+
+### Sumber akademik tambahan yang dibuka
+
+- Annisa, “Penggunaan Kronogram di Indonesia, Vietnam, dan Kamboja Abad VII–XIV M: Pendekatan Arkeologis dan Epigrafis”, skripsi Fakultas Ilmu Pengetahuan Budaya, Universitas Indonesia, 2011, bagian 2.1.1.4, hlm. 24–28. https://lib.ui.ac.id/file?file=digital%2Fold26%2F20289795-T29228-Penggunaan+kronogram-full+text.pdf#page=44
+  - Digunakan untuk deskripsi fisik, dua bahasa, dua sisi tulisan, jumlah baris/kalimat, dan pembahasan kronogram Sanskerta.
+  - Penelitian ini mencatat angka 959 Śaka pada bait 29 dan 30. Jangan menyamakannya tanpa penjelasan dengan tanggal 963 Śaka yang disebut IIAS sebagai tanggal piagam Pucangan.
+
+### Klarifikasi atribusi pengumpulan dan pengiriman
+
+- Bullough dan Carey (IIAS, 2016) menyebut Colin Mackenzie mengumpulkan Pucangan dan Sangguran pada awal 1812. Mereka menjelaskan Raffles menugaskan Mackenzie untuk mencari contoh tulisan kuno.
+- Balai Media Kebudayaan Kementerian Kebudayaan (12 November 2024) menyebut Raffles menemukan Pucangan dan mengirimkannya kepada Lord Minto. Pernyataan ini berbeda dari uraian IIAS.
+- IIAS secara khusus mengaitkan pengiriman Sangguran ke Kolkata pada April 1813 menggunakan *Matilda* sebagai hadiah dari Raffles kepada Lord Minto. Untuk Pucangan, tanggal, kapal, dan detail pengiriman tidak diketahui secara pasti.
+- Sampai dokumen arsip atau bukti primer lain ditemukan, atribusi Raffles sebagai penemu/pengirim Pucangan kepada Lord Minto harus ditandai sebagai keterangan yang bertentangan, bukan fakta final.
+
+### Pembaruan status repatriasi
+
+- Balai Media Kebudayaan Kementerian Kebudayaan, 12 November 2024, melaporkan permintaan resmi Indonesia disampaikan pada 8 November 2024.
+- Tirto, 7 Juni 2026, melaporkan keterangan Menteri Luar Negeri tentang perlunya pengaturan dengan pihak pemerintah kota Kolkata; artikel tersebut juga mengutip keterangan KBRI bahwa proses telah berlangsung sejak 2018.
+- ANTARA, 23 Juli 2026, melaporkan bahwa Indonesia telah bersurat dan masih mengupayakan pemulangan.
+- ANTARA, 10 Desember 2026, melaporkan bahwa pemerintah masih mengupayakan pemulangan Pucangan yang tersimpan di museum di India.
+- Belum ditemukan dalam sumber yang dibuka dokumen resmi India yang mengonfirmasi persetujuan final, tanggal serah terima, atau jadwal kepulangan. Batas pemeriksaan terbaru: 26 Desember 2026.
+
+### Batas riset
+
+- Folder model `pola standar/` dan `brief.md` untuk topik ini tidak ditemukan pada branch yang diperiksa. Struktur pertanyaan dan jawaban mengikuti skill khusus repository yang tersedia.
+- Skill domain umum `produksi-konten-video` pada indeks bersama tidak berhasil dibaca karena path yang tercantum mengembalikan 404. Skill khusus repository `pertanyaan`, `riset`, `verifikasi-fakta-dan-sumber`, `produksi-video-konsisten`, dan `video-panjang-produksi` digunakan sebagai acuan yang berhasil dibaca.
+- Edisi alih aksara/terjemahan Kern yang tercantum pada catatan riset sebelumnya belum berhasil dibuka langsung melalui tautan UI. Karena itu, penanggalan dan interpretasi lengkap prasasti masih memerlukan pemeriksaan edisi epigrafis primer.
+
