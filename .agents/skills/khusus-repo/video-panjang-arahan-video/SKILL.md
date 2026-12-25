@@ -22,6 +22,23 @@ Mengubah naskah voice final menjadi rencana visual yang dapat diproduksi, konsis
 - Jika voice berubah, sinkronkan kutipan dan timing terdampak. Jika visual berubah, jangan mengubah voice.
 - Sebelum membuat/mengedit arahan, baca `referensi_github/` sebagai referensi sesuai `arahan-video-konsisten`; jangan menyalin kode/naskah mentah.
 
+## Model Referensi: video_panjang/ibnbattuta
+
+Folder `video_panjang/ibnbattuta/` adalah model rujukan untuk semua arahan video panjang. Semua topik video panjang baru harus mengikuti pola dan standar yang telah ditetapkan di sana:
+
+- `brief.md` — ejaan tokoh standar (Ibnu Battuta, Rihla, Ibn Juzayy), format YouTube long-form 16:9 + Shorts 9:16, safe zone UI YouTube, tag klaim `[FAKTA]` / `[KLAIM CATATAN]` / `[BELUM TERKONFIRMASI]`, larangan mengarang detail biografi, penanda `[ILUSTRASI AI]` untuk rekonstruksi.
+- `naskah-voice.md` — sumber kebenaran semua ucapan, gaya percakapan Bahasa Indonesia.
+- `kerangka.md` — pembagian bagian dengan tujuan, durasi perkiraan, dan sumber klaim.
+- `riset-sumber.md` — klaim terverifikasi dengan status, bukti, batasan, dan sumber yang dibuka langsung.
+- `arahan-video.md` — panduan kontinuitas (karakter pada tiga usia, pakaian, lokasi, palet warna, bahasa kamera, visual abstrak, musik, ambience), struktur per adegan (kutipan voice persis, subjek dan aksi, ekspresi/bahasa tubuh, latar dan suasana, pencahayaan/warna, kamera/komposisi, gerakan animasi, transisi, prompt gambar/keyframe, prompt video, batasan), dan pemeriksaan sinkronisasi dengan status `LULUS`/`GAGAL`.
+
+Semua arahan video panjang harus:
+- Menyalin kutipan voice persis dari `naskah-voice.md` sebagai penanda sinkronisasi.
+- Memuat panduan kontinuitas karakter, lokasi, properti, palet, gaya, dan transisi yang konsisten antar adegan.
+- Memberikan batasan visual untuk setiap adegan (tidak menambahkan klaim atau detail yang tidak didukung naskah/riset).
+- Menandai rekonstruksi/ilustrasi sebagai `[ILUSTRASI AI]`, bukan rekaman dokumenter asli.
+- Melalui audit keselarasan tahap 3 dengan status `LULUS` sebelum generate.
+
 ## Perencanaan visual menyeluruh
 
 Sebelum memecah adegan, tentukan:

@@ -4,25 +4,30 @@ Repository ini mengelola materi teks untuk produksi animasi AI dengan **video pa
 
 ## Struktur folder konten
 
-Materi video panjang disimpan di `video_panjang/`, sedangkan Shorts mandiri disimpan di `video_short/`. Setiap topik memiliki folder sendiri dengan nama huruf kecil dan tanda hubung.
+Materi video panjang disimpan di `video_panjang/`, sedangkan Shorts mandiri disimpan di `video_short/`. Konten Shorts yang sudah selesai dan diarsipkan ada di `konten-sudah-produksi/video-short/`. Setiap topik memiliki folder sendiri dengan nama huruf kecil dan tanda hubung; bukan semua topik memakai file yang sama. Untuk Shorts, topik dapat berada langsung di `video_short/` atau di bawah kategori seperti `edukasi/` dan `sejarah/`.
 
 ```text
 video_panjang/
 └── kertas/
-    ├── naskah-voice.md
-    ├── arahan-video.md
     ├── kerangka.md
+    ├── naskah-voice.md
     └── riset-sumber.md  # bila diperlukan
 
 video_short/
 └── cara-kerja-layar-hp/
+    ├── kerangka.md
+    ├── metadata-publikasi.md
     ├── naskah-voice.md
-    └── riset-sumber.md  # bila diperlukan
+    └── riset-sumber.md
 ```
 
+- `kerangka.md`: kerangka cerita/brief dan status produksi sebelum naskah final; berguna untuk topik kompleks.
 - `naskah-voice.md`: hanya teks ucapan final untuk generator suara.
-- `arahan-video.md`: arahan visual per adegan/shot, dikaitkan dengan kutipan voice yang identik.
-- `arahan-voice/`: folder file TTS final per provider, satu file per provider (mis. `arahan-audio-google-ai-studio.md`, `arahan-audio-elevenlabs.md`). File ini berisi narasi final yang sama dengan `naskah-voice.md` ditambah tag TTS resmi inline bila diperlukan. Tidak boleh ada heading, judul, metadata, nama provider/model, instruksi pemilihan suara, penjelasan teknis, JSON, contoh, atau arahan visual/musik/editing; file langsung siap ditempel ke generator. Tag ditempel inline sebelum ucapan.
+- `arahan-video.md`: arahan visual per adegan/shot, dikaitkan dengan kutipan voice yang identik; dibuat setelah naskah final dan tidak semua topik memilikinya.
+- `arahan-animasi.md` (bila dipakai): pelengkap gerakan, musik latar, ambience, SFX, sinkronisasi, dan mixing; tidak menyalin storyboard atau prompt visual dari `arahan-video.md`.
+- `arahan-audio.md` (bila dipakai): arahan suara dan delivery per bagian; bukan file TTS final. File siap-generate tetap di `arahan-voice/`.
+- `arahan-voice/` (bila sudah dibuat): folder file TTS final per provider, satu file per provider (mis. `arahan-audio-google.md`, `arahan-audio-elevenlabs.md`). File ini berisi narasi final yang sama dengan `naskah-voice.md` ditambah tag TTS resmi inline bila diperlukan. Tidak boleh ada heading, judul, metadata, nama provider/model, instruksi pemilihan suara, penjelasan teknis, JSON, contoh, atau arahan visual/musik/editing; file langsung siap ditempel ke generator. Tag ditempel inline sebelum ucapan.
+- `metadata-publikasi.md` (bila ada): metadata publikasi seperti judul, deskripsi, tag, kategori, playlist, subtitle, dan durasi perkiraan untuk topik yang siap dipublikasikan.
 - `riset-sumber.md`: catatan verifikasi, data, referensi, dan sumber; digunakan bila diperlukan.
 
 ## Alur produksi empat tahap
@@ -48,13 +53,14 @@ Durasi video mengikuti kebutuhan topik dan kedalaman pembahasan. Tidak ada batas
 ## Penyimpanan
 
 GitHub hanya menyimpan materi teks dan dokumentasi produksi. Simpan secara lokal di luar repository:
+
 - audio hasil generate;
 - gambar, keyframe, dan animasi;
 - video panjang hasil render;
 - video Shorts hasil clipping;
 - seluruh media dan hasil editing lainnya.
 
-Jangan membuat folder `shorts/`. Materi teks Shorts mandiri disimpan di dalam folder masing-masing pada `video_short/`. Jangan mengunggah media besar ke repository.
+Jangan membuat folder `shorts/`. Materi teks Shorts mandiri disimpan di dalam folder masing-masing pada `video_short/`; konten yang sudah selesai dan diarsipkan ada di `konten-sudah-produksi/video-short/`. Jangan mengunggah media besar ke repository.
 
 ## Standar konten
 
@@ -65,4 +71,4 @@ Jangan membuat folder `shorts/`. Materi teks Shorts mandiri disimpan di dalam fo
 - Klaim faktual wajib diverifikasi dan dapat ditelusuri ke sumber.
 - Gaya visual dan kontinuitas harus direncanakan untuk keseluruhan video.
 
-Baca `AGENTS.md` sebelum membuat materi. Skill Kilo Code berada di `.agents/skills/` (melalui submodule `docs/`), sedangkan command berada di `.kilo2/commands/`.
+Baca `AGENTS.md` sebelum membuat materi. Skill Kilo Code berada di `.agents/skills/`; skill global dan code sebagian melalui submodule `docs/`, sedangkan skill khusus repo ada di `.agents/skills/khusus-repo/`. Command berada di `.kilo2/commands/`.

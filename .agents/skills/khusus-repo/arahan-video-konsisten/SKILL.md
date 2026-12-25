@@ -10,7 +10,7 @@ metadata:
 
 ## Tujuan
 
-Memastikan file `arahan-video` adalah peta visual yang benar-benar mengikuti naskah final dan riset, bukan daftar ide visual bebas. Berlaku untuk topik apa pun; contoh memakai `sejarah-batik-indonesia`.
+Memastikan file `arahan-video` adalah peta visual yang benar-benar mengikuti naskah final dan riset, bukan daftar ide visual bebas. Berlaku untuk topik apa pun; model rujukan adalah `video_panjang/ibnbattuta/arahan-video.md`; contoh memakai `sejarah-batik-indonesia`.
 
 ## Kapan dipakai
 
@@ -19,10 +19,11 @@ Saat membuat/merevisi `arahan-video.md`; merevisi naskah final; merevisi arahan 
 ## Sumber dan prioritas
 
 1. Naskah final (mis. `naskah-voice.md`) — sumber kebenaran ucapan.
-2. `riset-sumber.md` dan sumber terverifikasi — fakta, tanggal, angka, konteks, batasan.
-3. `arahan-video.md` — arahan visual.
-4. File TTS final di `arahan-voice/` dan dokumen tag di `tag/` — bila perlu sinkronisasi suara.
-5. `AGENTS.md`, `README.md`, skill/command terkait.
+2. Model rujukan konsistensi: `video_panjang/ibnbattuta/` — `brief.md` (ejaan tokoh, format 16:9 + Shorts 9:16, safe zone UI, tag klaim `[FAKTA]` / `[KLAIM CATATAN]` / `[BELUM TERKONFIRMASI]`, penanda `[ILUSTRASI AI]`), `naskah-voice.md`, `kerangka.md`, `riset-sumber.md`, `arahan-video.md` (panduan kontinuitas, struktur per adegan, pemeriksaan sinkronisasi).
+3. `riset-sumber.md` dan sumber terverifikasi — fakta, tanggal, angka, konteks, batasan.
+4. `arahan-video.md` — arahan visual.
+5. File TTS final di `arahan-voice/` dan dokumen tag di `tag/` — bila perlu sinkronisasi suara.
+6. `AGENTS.md`, `README.md`, skill/command terkait.
 
 Prioritas: naskah untuk ucapan; riset untuk fakta; `arahan-video.md` untuk storyboard/visual/pemicu SFX wajib tepat mengikuti kata/frasa narator; `arahan-animasi.md` untuk prinsip gerak, realisasi teknis audio, musik latar, ambience, SFX umum, mixing per adegan. File TTS di `arahan-voice/` hanya narasi+tag TTS. SFX yang wajib muncul pada titik ucapan tertentu ditentukan pemicu dan posisinya di `arahan-video.md`; `arahan-animasi.md` boleh menjelaskan realisasi/mixing, tapi tidak boleh mengubah pemicu. Jika arahan menambah narasi/tokoh/lokasi/angka/aksi/detail faktual yang tidak ada di naskah/riset → temuan ketidakkonsistenan.
 
