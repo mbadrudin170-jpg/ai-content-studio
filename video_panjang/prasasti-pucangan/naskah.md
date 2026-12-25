@@ -1,4 +1,4 @@
-Seorang batu dari Jawa Timur. Simpan di sebuah museum di Kolkata, India. Usianya hampir seribu tahun. Dan yang membuatnya istimewa, batu ini menyimpan salah satu catatan terpenting tentang kehidupan Raja Airlangga.
+Sebuah batu dari Jawa Timur. Simpan di sebuah museum di Kolkata, India. Usianya hampir seribu tahun. Dan yang membuatnya istimewa, batu ini menyimpan salah satu catatan terpenting tentang kehidupan Raja Airlangga.
 
 Tapi bagaimana sebuah prasasti dari Jawa bisa meninggalkan tanah air, dan berakhir ribuan kilometer jauhnya di India?
 
