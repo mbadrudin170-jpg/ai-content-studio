@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 #
-# zip-folder.sh - Membuat zip dari file naskah.md, isi folder generate-video,
+# zip-folder.sh - Membuat zip dari file naskah.md dan kerangka.md, isi folder generate-video,
 #                 dan prompt-claude.md (root repo), lalu menyimpannya di konten-sudah-produksi.
 #                 Setelah zip selesai, otomatis diunduh via Cloud Shell bila tersedia.
 #
@@ -12,7 +12,7 @@
 #   <root>/konten-sudah-produksi/<path-relatif-ke-folder>/<nama-folder>.zip
 #
 # File yang dizip:
-#   - Semua file naskah.md dalam folder target
+#   - Semua file naskah.md dan kerangka.md dalam folder target
 #   - Semua file dalam subfolder generate-video
 #   - prompt-claude.md dari root repository ( bila ada )
 #
@@ -115,6 +115,11 @@ while IFS= read -r -d '' f; do
   FILES_TO_ZIP+=("$f")
 done < <(find "$TARGET" -name "naskah.md" -type f -print0 2>/dev/null)
 
+# Cari semua file kerangka.md dalam folder target
+while IFS= read -r -d '' f; do
+  FILES_TO_ZIP+=("$f")
+done < <(find "$TARGET" -name "kerangka.md" -type f -print0 2>/dev/null)
+
 # Cari semua file dalam folder generate-video
 GEN_VIDEO_DIR="$TARGET/generate-video"
 if [[ -d "$GEN_VIDEO_DIR" ]]; then
@@ -129,7 +134,7 @@ if [[ -f "$REPO_ROOT/prompt-claude.md" ]]; then
 fi
 
 if [[ ${#FILES_TO_ZIP[@]} -eq 0 ]]; then
-  echo "Error: tidak ditemukan file naskah.md atau file di folder generate-video dalam $TARGET" >&2
+  echo "Error: tidak ditemukan file naskah.md, kerangka.md, atau file di folder generate-video dalam $TARGET" >&2
   exit 1
 fi
 
