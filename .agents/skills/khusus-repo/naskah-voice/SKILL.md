@@ -8,9 +8,9 @@ metadata:
 
 # Skill Naskah Voice
 
-## Model rujukan: video_panjang/ibnbattuta
+## Pola standar wajib
 
-Folder `video_panjang/ibnbattuta/` adalah model rujukan WAJIB untuk **semua konten di folder `video_panjang/`** (tidak hanya naskah voice/video panjang, melainkan semua topik di dalamnya, termasuk `gajah-mada`, dan topik yang akan ditambahkan). Setiap file di setiap topik `video_panjang/` harus mengikuti pola, struktur, dan standar file yang ditetapkan di `video_panjang/ibnbattuta/`, agar konsisten sepenuhnya sebagai rujukan tunggal.
+Folder `pola standar/` adalah model rujukan WAJIB untuk **semua konten di folder `video_panjang/`** (tidak hanya naskah voice/video panjang, melainkan semua topik di dalamnya, termasuk `gajah-mada`, dan topik yang akan ditambahkan). Setiap file di setiap topik `video_panjang/` harus mengikuti pola, struktur, dan standar file yang ditetapkan di `pola standar/`, agar konsisten sepenuhnya sebagai rujukan tunggal.
 
 Pola file yang harus diikuti di setiap topik `video_panjang/`:
 
@@ -24,7 +24,7 @@ Pola file yang harus diikuti di setiap topik `video_panjang/`:
 - `naskah-generate-audio/generate-aistudio.md` / `generate-elevenlabs.md` — file siap-generate TTS per provider (jika diperlukan);
 - `pertanyaan/Q01–Q15.md` dan `riset/Q01–Q15.answer.md` — pasangan pertanyaan dan jawaban riset (jika diperlukan).
 
-Topik yang sudah ada (`gajah-mada`) yang belum lengkap terhadap pola di atas wajib diperbarui agar konsisten dengan model `video_panjang/ibnbattuta/`.
+Topik yang sudah ada (`gajah-mada`) yang belum lengkap terhadap pola di atas wajib diperbarui agar konsisten dengan model `pola standar/`.
 
 ## Tujuan
 Menghasilkan naskah voice utuh, akurat, runtut, terdengar seperti seseorang berbicara langsung ke pendengar. Berlaku untuk video panjang (pembahasan bertahap) dan pendek (satu pesan utama + hook cepat). Naskah ditulis untuk didengar, bukan dibaca: dirancang berdasarkan bagaimana kalimat terdengar diucapkan, bukan tampilannya. Termasuk peracikan final dan pemeriksaan ritme suara berdasarkan teks.
@@ -81,7 +81,7 @@ Jika pengguna hanya meminta informasi ditambah/diperiksa, jangan langsung ubah f
 - Ikuti alur empat tahap di `AGENTS.md`: finalkan naskah sebelum arahan video. Jika naskah direvisi setelah arahan tersedia, batalkan status audit lulus, perbarui bagian visual terdampak, audit ulang sebelum generate.
 - Peracikan final termasuk dalam skill ini; jangan pakai skill terpisah untuk hal sama.
 - Ikuti `AGENTS.md` dan struktur topik. Default Bahasa Indonesia, satu pembicara, audiens umum, gaya tutur alami, kecuali pengguna menentukan lain. Jika banyak karakter, identitas pembicara jelas di arahan visual/dokumen produksi, bukan di file naskah voice.
-- Model rujukan naskah voice video panjang: `video_panjang/ibnbattuta/naskah.md` — satu pembicara, Bahasa Indonesia, gaya percakapan, hanya teks ucapan tanpa judul/heading/metadata/timestamp/label pembicara/arahan emosi/visual/kamera/musik/efek suara/prompt/catatan produksi/tag audio; struktur pembuka–pengembangan–penutup proporsional.
+- Model rujukan naskah voice video panjang: `pola standar/naskah.md` — satu pembicara, Bahasa Indonesia, gaya percakapan, hanya teks ucapan tanpa judul/heading/metadata/timestamp/label pembicara/arahan emosi/visual/kamera/musik/efek suara/prompt/catatan produksi/tag audio; struktur pembuka–pengembangan–penutup proporsional.
 
 ## Prinsip dasar
 

@@ -8,9 +8,9 @@ metadata:
 
 # Verifikasi Fakta dan Sumber
 
-## Model rujukan: video_panjang/ibnbattuta
+## Pola standar wajib
 
-Folder `video_panjang/ibnbattuta/riset-sumber.md` adalah model rujukan WAJIB untuk verifikasi fakta **semua konten di folder `video_panjang/`** (tidak hanya video panjang, melainkan semua topik di dalamnya, termasuk `gajah-mada`, dan topik yang akan ditambahkan). Setiap file di setiap topik `video_panjang/` harus mengikuti pola, struktur, dan standar file yang ditetapkan di `video_panjang/ibnbattuta/`, agar konsisten sepenuhnya sebagai rujukan tunggal.
+Folder `pola standar/riset-sumber.md` adalah model rujukan WAJIB untuk verifikasi fakta **semua konten di folder `video_panjang/`** (tidak hanya video panjang, melainkan semua topik di dalamnya, termasuk `gajah-mada`, dan topik yang akan ditambahkan). Setiap file di setiap topik `video_panjang/` harus mengikuti pola, struktur, dan standar file yang ditetapkan di `pola standar/`, agar konsisten sepenuhnya sebagai rujukan tunggal.
 
 Pola file yang harus diikuti di setiap topik `video_panjang/`:
 
@@ -18,7 +18,7 @@ Pola file yang harus diikuti di setiap topik `video_panjang/`:
 - `riset-sumber.md` — Topik dan asumsi (format target, tanggal verifikasi, pandai bicara), Klaim yang akan digunakan (setiap klaim: status/bukti/batasan/sumber yang dibuka langsung), Klaim yang sengaja TIDAK digunakan, Sumber yang dibuka langsung (tabel judul/penerbit/tanggal/tautan/digunakan untuk), Catatan metode, Status pencarian pertanyaan Q01–Q15 (tabel ID/pertanyaan/file jawaban/status/catatan utama);
 - `pertanyaan/Q01–Q15.md` dan `riset/Q01–Q15.answer.md` — pasangan pertanyaan dan jawaban riset.
 
-Topik yang sudah ada (`gajah-mada`) yang belum lengkap terhadap pola di atas wajib diperbarui agar konsisten dengan model `video_panjang/ibnbattuta/`.
+Topik yang sudah ada (`gajah-mada`) yang belum lengkap terhadap pola di atas wajib diperbarui agar konsisten dengan model `pola standar/`.
 
 ## Tujuan
 
@@ -205,7 +205,7 @@ Catatan minimal berisi:
 - Konteks, keterbatasan, atau perbedaan sumber.
 - Tanggal pemeriksaan.
 
-Model rujukan riset sumber video panjang: `video_panjang/ibnbattuta/riset-sumber.md` — klaim dengan status, bukti, batasan, dan sumber yang dibuka langsung; setiap klaim faktual dalam naskah dapat ditelusuri ke catatan riset ini.
+Model rujukan riset sumber video panjang: `pola standar/riset-sumber.md` — klaim dengan status, bukti, batasan, dan sumber yang dibuka langsung; setiap klaim faktual dalam naskah dapat ditelusuri ke catatan riset ini.
 
 Pastikan setiap tautan mengarah ke sumber yang benar dan dapat ditelusuri. Jangan membuat URL berdasarkan tebakan. Jika sumber tidak memiliki tanggal atau tautan publik, jelaskan keterbatasannya.
 

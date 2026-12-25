@@ -8,9 +8,9 @@ metadata:
 
 # Produksi Video Panjang Animasi AI
 
-## Model rujukan: video_panjang/ibnbattuta
+## Pola standar wajib
 
-Folder `video_panjang/ibnbattuta/` adalah model rujukan WAJIB untuk **semua konten di folder `video_panjang/`** (tidak hanya video panjang, melainkan semua topik di dalamnya, termasuk `gajah-mada`, dan topik yang akan ditambahkan). Setiap file di setiap topik `video_panjang/` harus mengikuti pola, struktur, dan standar file yang ditetapkan di `video_panjang/ibnbattuta/`, agar konsisten sepenuhnya sebagai rujukan tunggal.
+Folder `pola standar/` adalah model rujukan WAJIB untuk **semua konten di folder `video_panjang/`** (tidak hanya video panjang, melainkan semua topik di dalamnya, termasuk `gajah-mada`, dan topik yang akan ditambahkan). Setiap file di setiap topik `video_panjang/` harus mengikuti pola, struktur, dan standar file yang ditetapkan di `pola standar/`, agar konsisten sepenuhnya sebagai rujukan tunggal.
 
 Pola file yang harus diikuti di setiap topik `video_panjang/`:
 
@@ -24,7 +24,7 @@ Pola file yang harus diikuti di setiap topik `video_panjang/`:
 - `naskah-generate-audio/generate-aistudio.md` dan `generate-elevenlabs.md` — file siap-generate TTS per provider (kosong di model, diisi sesuai kebutuhan topik);
 - `pertanyaan/Q01–Q15.md` dan `riset/Q01–Q15.answer.md` — pasangan pertanyaan dan jawaban riset.
 
-Topik yang sudah ada (`gajah-mada`) yang belum lengkap terhadap pola di atas wajib diperbarui agar konsisten dengan model `video_panjang/ibnbattuta/`.
+Topik yang sudah ada (`gajah-mada`) yang belum lengkap terhadap pola di atas wajib diperbarui agar konsisten dengan model `pola standar/`.
 
 ## Konteks wajib
 
@@ -44,7 +44,7 @@ Jangan mengasumsikan durasi, rasio, platform, atau gaya visual. Tentukan sesuai 
 
 ### 1. Tetapkan brief
 
-Tentukan tujuan, audiens, topik, sudut pandang, cakupan, format, dan batasan. Tulis ke `brief.md` dengan frontmatter dan Standar Istilah & Batas Format sesuai pola `video_panjang/ibnbattuta/brief.md`. Tag setiap klaim dengan `[FAKTA]`, `[KLAIM CATATAN]`, atau `[BELUM TERKONFIRMASI]`. Jangan mengarang detail biografi. Tandai rekonstruksi/ilustrasi sebagai `[ILUSTRASI AI]`.
+Tentukan tujuan, audiens, topik, sudut pandang, cakupan, format, dan batasan. Tulis ke `brief.md` dengan frontmatter dan Standar Istilah & Batas Format sesuai pola `pola standar/brief.md`. Tag setiap klaim dengan `[FAKTA]`, `[KLAIM CATATAN]`, atau `[BELUM TERKONFIRMASI]`. Jangan mengarang detail biografi. Tandai rekonstruksi/ilustrasi sebagai `[ILUSTRASI AI]`.
 
 ### 2. Riset dan verifikasi
 
@@ -52,7 +52,7 @@ Gunakan skill `verifikasi-fakta-dan-sumber`. Pecah topik menjadi klaim yang dapa
 
 ### 3. Susun kerangka pembahasan
 
-Buat struktur yang membantu penonton memahami topik dari awal sampai akhir. Tulis ke `kerangka.md` dengan pola `video_panjang/ibnbattuta/kerangka.md`:
+Buat struktur yang membantu penonton memahami topik dari awal sampai akhir. Tulis ke `kerangka.md` dengan pola `pola standar/kerangka.md`:
 - Brief (asumsi): tujuan, audiens, topik, sudut pembahasan, cakupan, format, asumsi yang perlu dikonfirmasi pengguna;
 - Struktur bagian: setiap bagian dengan Tujuan, isi, dan sumber/klaim;
 - Catatan verifikasi dan batasan;
@@ -70,7 +70,7 @@ File `naskah.md` hanya berisi ucapan final. Simpan judul, kerangka, timestamp, a
 
 ### 5. Tahap 2 — Pembuatan arahan video
 
-Gunakan skill `video-panjang-arahan-video` setelah naskah final tersedia. Tetapkan panduan karakter, lokasi, gaya, palet, properti, dan aturan kontinuitas. Pecah naskah menjadi bagian, adegan, dan klip yang dapat diproduksi. Variasikan shot, ilustrasi, diagram, demonstrasi, dan visual pendukung agar video panjang tidak monoton. Kutipan voice harus disalin persis dari naskah final. Tulis ke `generate-video/arahan-video.md` dengan pola `video_panjang/ibnbattuta/generate-video/arahan-video.md`.
+Gunakan skill `video-panjang-arahan-video` setelah naskah final tersedia. Tetapkan panduan karakter, lokasi, gaya, palet, properti, dan aturan kontinuitas. Pecah naskah menjadi bagian, adegan, dan klip yang dapat diproduksi. Variasikan shot, ilustrasi, diagram, demonstrasi, dan visual pendukung agar video panjang tidak monoton. Kutipan voice harus disalin persis dari naskah final. Tulis ke `generate-video/arahan-video.md` dengan pola `pola standar/generate-video/arahan-video.md`.
 
 ### 6. Tahap 3 — Analisis keselarasan
 
@@ -90,7 +90,7 @@ Pilih bagian yang memiliki konteks cukup dan dapat dipahami sendiri. Catat titik
 
 ## File proyek
 
-Untuk setiap topik video panjang, siapkan semua file sesuai pola `video_panjang/ibnbattuta/`:
+Untuk setiap topik video panjang, siapkan semua file sesuai pola `pola standar/`:
 - `brief.md`: standar istilah, batas format, aturan wajib Kilo Code;
 - `naskah.md`: teks ucapan final saja;
 - `kerangka.md`: outline pembahasan dengan struktur bagian;

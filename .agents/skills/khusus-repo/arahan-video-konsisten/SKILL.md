@@ -8,9 +8,9 @@ metadata:
 
 # Skill Konsistensi Arahan Video
 
-## Model rujukan: video_panjang/ibnbattuta
+## Pola standar wajib
 
-Folder `video_panjang/ibnbattuta/` adalah model rujukan WAJIB untuk konsistensi **semua konten di folder `video_panjang/`** (tidak hanya arahan video panjang, melainkan semua topik di dalamnya, termasuk `gajah-mada`, dan topik yang akan ditambahkan). Setiap file di setiap topik `video_panjang/` harus mengikuti pola, struktur, dan standar file yang ditetapkan di `video_panjang/ibnbattuta/`, agar konsisten sepenuhnya sebagai rujukan tunggal.
+Folder `pola standar/` adalah model rujukan WAJIB untuk konsistensi **semua konten di folder `video_panjang/`** (tidak hanya arahan video panjang, melainkan semua topik di dalamnya, termasuk `gajah-mada`, dan topik yang akan ditambahkan). Setiap file di setiap topik `video_panjang/` harus mengikuti pola, struktur, dan standar file yang ditetapkan di `pola standar/`, agar konsisten sepenuhnya sebagai rujukan tunggal.
 
 Pola file yang harus diikuti di setiap topik `video_panjang/`:
 
@@ -22,11 +22,11 @@ Pola file yang harus diikuti di setiap topik `video_panjang/`:
 - `generate-video/arahan-video.md` — panduan kontinuitas (karakter pada tiga usia, pakaian, lokasi, palet warna, bahasa kamera, visual abstrak, musik, ambience), struktur per adegan (kutipan voice persis, subjek dan aksi, ekspresi/bahasa tubuh, latar dan suasana, pencahayaan/warna, kamera/komposisi, gerakan animasi, transisi, prompt gambar/keyframe, prompt video, batasan), dan pemeriksaan sinkronisasi dengan status `LULUS`/`GAGAL`;
 - `generate-video/arahan-animasi.md` — pelengkap gerak objek, musik latar, ambience, SFX umum, realisasi teknis SFX, sinkronisasi, mixing.
 
-Topik yang sudah ada (`gajah-mada`) yang belum lengkap terhadap pola di atas wajib diperbarui agar konsisten dengan model `video_panjang/ibnbattuta/`.
+Topik yang sudah ada (`gajah-mada`) yang belum lengkap terhadap pola di atas wajib diperbarui agar konsisten dengan model `pola standar/`.
 
 ## Tujuan
 
-Memastikan file `arahan-video` adalah peta visual yang benar-benar mengikuti naskah final dan riset, bukan daftar ide visual bebas. Berlaku untuk topik apa pun; model rujukan adalah `video_panjang/ibnbattuta/arahan-video.md`; contoh memakai `sejarah-batik-indonesia`.
+Memastikan file `arahan-video` adalah peta visual yang benar-benar mengikuti naskah final dan riset, bukan daftar ide visual bebas. Berlaku untuk topik apa pun; model rujukan adalah `pola standar/arahan-video.md`; contoh memakai `sejarah-batik-indonesia`.
 
 ## Kapan dipakai
 
@@ -35,7 +35,7 @@ Saat membuat/merevisi `arahan-video.md`; merevisi naskah final; merevisi arahan 
 ## Sumber dan prioritas
 
 1. Naskah final (mis. `naskah.md`) — sumber kebenaran ucapan.
-2. Model rujukan konsistensi: `video_panjang/ibnbattuta/` — `brief.md` (ejaan tokoh, format 16:9 + Shorts 9:16, safe zone UI, tag klaim `[FAKTA]` / `[KLAIM CATATAN]` / `[BELUM TERKONFIRMASI]`, penanda `[ILUSTRASI AI]`), `naskah.md`, `kerangka.md`, `riset-sumber.md`, `arahan-video.md` (panduan kontinuitas, struktur per adegan, pemeriksaan sinkronisasi).
+2. Model rujukan konsistensi: `pola standar/` — `brief.md` (ejaan tokoh, format 16:9 + Shorts 9:16, safe zone UI, tag klaim `[FAKTA]` / `[KLAIM CATATAN]` / `[BELUM TERKONFIRMASI]`, penanda `[ILUSTRASI AI]`), `naskah.md`, `kerangka.md`, `riset-sumber.md`, `arahan-video.md` (panduan kontinuitas, struktur per adegan, pemeriksaan sinkronisasi).
 3. `riset-sumber.md` dan sumber terverifikasi — fakta, tanggal, angka, konteks, batasan.
 4. `arahan-video.md` — arahan visual.
 5. File TTS final di `naskah-generate-audio/` dan dokumen tag di `tag/` — bila perlu sinkronisasi suara.

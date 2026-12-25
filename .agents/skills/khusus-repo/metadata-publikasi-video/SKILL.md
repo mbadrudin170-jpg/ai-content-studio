@@ -8,9 +8,9 @@ metadata:
 
 # Skill Metadata Publikasi Video
 
-## Model rujukan: video_panjang/ibnbattuta
+## Pola standar wajib
 
-Folder `video_panjang/ibnbattuta/` adalah model rujukan WAJIB untuk metadata **semua konten di folder `video_panjang/`** (tidak hanya video panjang, melainkan semua topik di dalamnya, termasuk `gajah-mada`, dan topik yang akan ditambahkan). Setiap file di setiap topik `video_panjang/` harus mengikuti pola, struktur, dan standar file yang ditetapkan di `video_panjang/ibnbattuta/`, agar konsisten sepenuhnya sebagai rujukan tunggal.
+Folder `pola standar/` adalah model rujukan WAJIB untuk metadata **semua konten di folder `video_panjang/`** (tidak hanya video panjang, melainkan semua topik di dalamnya, termasuk `gajah-mada`, dan topik yang akan ditambahkan). Setiap file di setiap topik `video_panjang/` harus mengikuti pola, struktur, dan standar file yang ditetapkan di `pola standar/`, agar konsisten sepenuhnya sebagai rujukan tunggal.
 
 Pola file yang harus diikuti di setiap topik `video_panjang/`:
 
@@ -20,7 +20,7 @@ Pola file yang harus diikuti di setiap topik `video_panjang/`:
 - `kerangka.md` — struktur bagian sebagai referensi topik dan cakupan metadata;
 - `riset-sumber.md` — klaim terverifikasi sebagai batas klaim yang boleh dimasukkan ke metadata.
 
-Topik yang sudah ada (`gajah-mada`) yang belum lengkap terhadap pola di atas wajib diperbarui agar konsisten dengan model `video_panjang/ibnbattuta/`.
+Topik yang sudah ada (`gajah-mada`) yang belum lengkap terhadap pola di atas wajib diperbarui agar konsisten dengan model `pola standar/`.
 
 ## Tujuan
 
@@ -37,7 +37,7 @@ Memastikan setiap konten memiliki file metadata khusus (misal `metadata.md`) ber
 7. Judul dan thumbnail harus kohéren dengan isi: janji judul/thumbnail harus terpenuhi dalam 20 detik pertama. Jangan menjanjikan topik di judul namun baru membahas di menit kedua, karena penonton merasa tertipu dan meninggalkan video dini.
 8. Tag TikTok: lowercase, tanpa spasi, kata digabung tanpa pemisah (misal #madutahanlama) agar muncul dengan benar, kecuali pengguna secara eksplisit minta pemisah lain (misal `#alat_musik_bambu`). Instruksi eksplisit pengguna prioritas lebih tinggi. Tag relevan, banyak tapi tidak berlebihan.
 9. YouTube: tambahkan hashtag (bukan tag), bedakan dengan `#`. Tambahkan juga bagian `Tag` terpisah dengan pemisah koma (tanpa `#`).
-10. Semua metadata video panjang mengikuti standar model rujukan `video_panjang/ibnbattuta/` (brief.md, naskah.md, kerangka.md, riset-sumber.md, arahan-video.md); judul, deskripsi, tag, dan kategori tidak boleh menambahkan klaim di luar naskah final.
+10. Semua metadata video panjang mengikuti standar model rujukan `pola standar/` (brief.md, naskah.md, kerangka.md, riset-sumber.md, arahan-video.md); judul, deskripsi, tag, dan kategori tidak boleh menambahkan klaim di luar naskah final.
 11. Video panjang: platform publikasi hanya YouTube dan Facebook. Jangan membuat atau menyesuaikan metadata Shorts/TikTok untuk video panjang. Aturan tag TikTok pada nomor 8 berlaku untuk metadata video pendek/Shorts, bukan untuk video panjang.
 12. Facebook: tag dimasukkan langsung ke deskripsi; jangan membuat bagian tag terpisah.
 13. Deskripsi metadata tidak boleh memuat detail produksi (format, bahasa, durasi, dll.); hanya ringkasan isi dan kata kunci.

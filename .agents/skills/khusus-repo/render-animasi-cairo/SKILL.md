@@ -8,9 +8,9 @@ metadata:
 
 # Referensi Visual dan Rendering Animasi Cairo
 
-## Model rujukan: video_panjang/ibnbattuta
+## Pola standar wajib
 
-Folder `video_panjang/ibnbattuta/generate-video/arahan-video.md` adalah model rujukan WAJIB untuk referensi visual **semua konten di folder `video_panjang/`** (tidak hanya video panjang, melainkan semua topik di dalamnya, termasuk `gajah-mada`, dan topik yang akan ditambahkan). Setiap file di setiap topik `video_panjang/` harus mengikuti pola, struktur, dan standar file yang ditetapkan di `video_panjang/ibnbattuta/`, agar konsisten sepenuhnya sebagai rujukan tunggal.
+Folder `pola standar/generate-video/arahan-video.md` adalah model rujukan WAJIB untuk referensi visual **semua konten di folder `video_panjang/`** (tidak hanya video panjang, melainkan semua topik di dalamnya, termasuk `gajah-mada`, dan topik yang akan ditambahkan). Setiap file di setiap topik `video_panjang/` harus mengikuti pola, struktur, dan standar file yang ditetapkan di `pola standar/`, agar konsisten sepenuhnya sebagai rujukan tunggal.
 
 Pola yang harus diikuti di setiap topik `video_panjang/`:
 
@@ -19,7 +19,7 @@ Pola yang harus diikuti di setiap topik `video_panjang/`:
 - Struktur per adegan — kutipan voice persis dari naskah, subjek dan aksi, ekspresi/bahasa tubuh, latar dan suasana, pencahayaan/warna, kamera/komposisi, gerakan animasi, transisi, prompt gambar/keyframe, prompt video, batasan;
 - Pemeriksaan sinkronisasi — status `LULUS`/`GAGAL` sebelum generate.
 
-Topik yang sudah ada (`gajah-mada`) yang belum lengkap terhadap pola di atas wajib diperbarui agar konsisten dengan model `video_panjang/ibnbattuta/`.
+Topik yang sudah ada (`gajah-mada`) yang belum lengkap terhadap pola di atas wajib diperbarui agar konsisten dengan model `pola standar/`.
 
 ## Tujuan
 
@@ -167,7 +167,7 @@ Jangan menganggap nama, parameter, atau implementasi helper di atas pasti tersed
 4. Setiap bagian naskah harus memiliki cakupan visual yang sesuai.
 5. Jika naskah berubah, periksa kembali adegan dan referensi yang terdampak.
 6. Karakter, properti, lokasi, dan gaya visual harus konsisten sepanjang video.
-- Model rujukan visual video panjang: `video_panjang/ibnbattuta/arahan-video.md` — panduan kontinuitas karakter pada tiga usia, pakaian, lokasi, palet warna, bahasa kamera, visual abstrak, musik, ambience; struktur per adegan dengan kutipan voice persis dan pemeriksaan sinkronisasi `LULUS`/`GAGAL`.
+- Model rujukan visual video panjang: `pola standar/arahan-video.md` — panduan kontinuitas karakter pada tiga usia, pakaian, lokasi, palet warna, bahasa kamera, visual abstrak, musik, ambience; struktur per adegan dengan kutipan voice persis dan pemeriksaan sinkronisasi `LULUS`/`GAGAL`.
 
 ## Penyimpanan dan batas repository
 

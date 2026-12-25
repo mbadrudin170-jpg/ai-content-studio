@@ -8,9 +8,9 @@ metadata:
 
 # Generate Video
 
-## Model rujukan: video_panjang/ibnbattuta
+## Pola standar wajib
 
-Folder `video_panjang/ibnbattuta/` adalah model rujukan WAJIB untuk generate **semua konten di folder `video_panjang/`** (tidak hanya video panjang, melainkan semua topik di dalamnya, termasuk `gajah-mada`, dan topik yang akan ditambahkan). Semua file produksi (`brief.md`, `naskah.md`, `kerangka.md`, `riset-sumber.md`, `arahan-video.md`) harus final dan audit tahap 3 berstatus `LULUS` sebelum generate dimulai. Pola file yang harus diikuti di setiap topik `video_panjang/`:
+Folder `pola standar/` adalah model rujukan WAJIB untuk generate **semua konten di folder `video_panjang/`** (tidak hanya video panjang, melainkan semua topik di dalamnya, termasuk `gajah-mada`, dan topik yang akan ditambahkan). Semua file produksi (`brief.md`, `naskah.md`, `kerangka.md`, `riset-sumber.md`, `arahan-video.md`) harus final dan audit tahap 3 berstatus `LULUS` sebelum generate dimulai. Pola file yang harus diikuti di setiap topik `video_panjang/`:
 
 - `brief.md` — frontmatter (`topic`, `format`, `stance`, `output_pair`), Standar Istilah & Batas Format, Aturan Wajib untuk Kilo Code;
 - `naskah.md` — sumber kebenaran semua ucapan, teks murni tanpa judul/heading/metadata/timestamp/label pembicara/arahan emosi/visual/kamera/musik/efek suara/prompt/catatan produksi/tag audio;
@@ -22,7 +22,7 @@ Folder `video_panjang/ibnbattuta/` adalah model rujukan WAJIB untuk generate **s
 - `naskah-generate-audio/generate-aistudio.md` / `generate-elevenlabs.md` — file siap-generate TTS per provider;
 - `pertanyaan/Q01–Q15.md` dan `riset/Q01–Q15.answer.md` — pasangan riset.
 
-Topik yang sudah ada (`gajah-mada`) yang belum lengkap terhadap pola di atas wajib diperbarui agar konsisten dengan model `video_panjang/ibnbattuta/`.
+Topik yang sudah ada (`gajah-mada`) yang belum lengkap terhadap pola di atas wajib diperbarui agar konsisten dengan model `pola standar/`.
 
 ## Tujuan
 
@@ -96,7 +96,7 @@ Sertakan skill yang dipakai, input final yang dipakai, alat/command generate, da
 - `render-animasi-cairo`: implementasi/rendering Cairo bila relevan, termasuk skrip Python lengkap dan skill referensi per video.
 - `produksi-video-konsisten`: gerbang empat tahap dan status `LULUS`.
 - `panduan-pembuatan-skill` dan `skill-index`: bila membuat skill referensi per video baru dan mendaftarkannya ke indeks.
-- Model rujukan generate video panjang: `video_panjang/ibnbattuta/` — semua file produksi (brief.md, naskah.md, kerangka.md, riset-sumber.md, arahan-video.md) harus final dan audit tahap 3 berstatus `LULUS` sebelum generate dimulai.
+- Model rujukan generate video panjang: `pola standar/` — semua file produksi (brief.md, naskah.md, kerangka.md, riset-sumber.md, arahan-video.md) harus final dan audit tahap 3 berstatus `LULUS` sebelum generate dimulai.
 
 ## Gotchas
 
