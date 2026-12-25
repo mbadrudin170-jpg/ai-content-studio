@@ -10,7 +10,7 @@ metadata:
 
 ## Pola standar wajib
 
-Folder `pola standar/` adalah model rujukan WAJIB untuk generate **semua konten di folder `video_panjang/`** (tidak hanya video panjang, melainkan semua topik di dalamnya, termasuk `gajah-mada`, dan topik yang akan ditambahkan). Semua file produksi (`brief.md`, `naskah.md`, `kerangka.md`, `riset-sumber.md`, `arahan-video.md`) harus final dan audit tahap 3 berstatus `LULUS` sebelum generate dimulai. Pola file yang harus diikuti di setiap topik `video_panjang/`:
+Folder `pola standar/` adalah model rujukan WAJIB untuk generate **semua konten di folder `video_panjang/`** (semua topik, termasuk `gajah-mada` dan topik baru). Semua file produksi (`brief.md`, `naskah.md`, `kerangka.md`, `riset-sumber.md`, `arahan-video.md`) harus final dan audit tahap 3 berstatus `LULUS` sebelum generate dimulai. Pola file yang harus diikuti di setiap topik `video_panjang/`:
 
 - `brief.md` — frontmatter (`topic`, `format`, `stance`, `output_pair`), Standar Istilah & Batas Format, Aturan Wajib untuk Kilo Code;
 - `naskah.md` — sumber kebenaran semua ucapan, teks murni tanpa judul/heading/metadata/timestamp/label pembicara/arahan emosi/visual/kamera/musik/efek suara/prompt/catatan produksi/tag audio;
