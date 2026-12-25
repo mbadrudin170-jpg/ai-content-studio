@@ -1,1 +1,1 @@
-/home/mbadrudin170/video_short/docs/.agents/rules/pemuatan_skill.md
+/home/mbadrudin170/ai-content-studio/docs/.agents/rules/pemuatan_skill.md

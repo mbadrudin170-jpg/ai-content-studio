@@ -1,1 +1,1 @@
-/home/mbadrudin170/video_short/docs/.kilo2/commands/global/tambah_pengetahuan.md
+/home/mbadrudin170/ai-content-studio/docs/.kilo2/commands/global/tambah_pengetahuan.md

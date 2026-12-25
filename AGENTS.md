@@ -1,1 +1,1 @@
-/home/mbadrudin170/video_short/docs/AGENTS.md
+/home/mbadrudin170/ai-content-studio/docs/AGENTS.md

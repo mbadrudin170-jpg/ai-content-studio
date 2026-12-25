@@ -1,1 +1,1 @@
-/home/mbadrudin170/video_short/docs/.kilo2/commands/global/mulai_sesi.md
+/home/mbadrudin170/ai-content-studio/docs/.kilo2/commands/global/mulai_sesi.md
