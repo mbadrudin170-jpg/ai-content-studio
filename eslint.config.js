@@ -1,1 +1,0 @@
-/home/mbadrudin170/video_short/docs/code/react_expo/eslint.config.js
