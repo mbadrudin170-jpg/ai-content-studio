@@ -10,7 +10,7 @@ metadata:
 
 ## Model rujukan: video_panjang/ibnbattuta
 
-Folder `video_panjang/ibnbattuta/riset-sumber.md` adalah model rujukan WAJIB untuk verifikasi fakta **semua konten di folder `video_panjang/`** (tidak hanya video panjang, melainkan semua topik di dalamnya, termasuk `kertas`, `gajah-mada`, dan topik yang akan ditambahkan). Setiap file di setiap topik `video_panjang/` harus mengikuti pola, struktur, dan standar file yang ditetapkan di `video_panjang/ibnbattuta/`, agar konsisten sepenuhnya sebagai rujukan tunggal.
+Folder `video_panjang/ibnbattuta/riset-sumber.md` adalah model rujukan WAJIB untuk verifikasi fakta **semua konten di folder `video_panjang/`** (tidak hanya video panjang, melainkan semua topik di dalamnya, termasuk `gajah-mada`, dan topik yang akan ditambahkan). Setiap file di setiap topik `video_panjang/` harus mengikuti pola, struktur, dan standar file yang ditetapkan di `video_panjang/ibnbattuta/`, agar konsisten sepenuhnya sebagai rujukan tunggal.
 
 Pola file yang harus diikuti di setiap topik `video_panjang/`:
 
@@ -18,7 +18,7 @@ Pola file yang harus diikuti di setiap topik `video_panjang/`:
 - `riset-sumber.md` — Topik dan asumsi (format target, tanggal verifikasi, pandai bicara), Klaim yang akan digunakan (setiap klaim: status/bukti/batasan/sumber yang dibuka langsung), Klaim yang sengaja TIDAK digunakan, Sumber yang dibuka langsung (tabel judul/penerbit/tanggal/tautan/digunakan untuk), Catatan metode, Status pencarian pertanyaan Q01–Q15 (tabel ID/pertanyaan/file jawaban/status/catatan utama);
 - `pertanyaan/Q01–Q15.md` dan `riset/Q01–Q15.answer.md` — pasangan pertanyaan dan jawaban riset.
 
-Topik yang sudah ada (`kertas`, `gajah-mada`) yang belum lengkap terhadap pola di atas wajib diperbarui agar konsisten dengan model `video_panjang/ibnbattuta/`.
+Topik yang sudah ada (`gajah-mada`) yang belum lengkap terhadap pola di atas wajib diperbarui agar konsisten dengan model `video_panjang/ibnbattuta/`.
 
 ## Tujuan
 
@@ -92,7 +92,7 @@ Untuk memilih bagian, menulis kalimat, dan memperoleh persetujuan sebelum edit, 
 3. Catat sekurang-kurangnya: judul sumber; penulis/penerbit; tanggal publikasi jika tersedia; tanggal pemeriksaan; URL asli; informasi/klaim yang didukung; bagian bukti dan konteksnya; batasan atau pertentangan jika ada.
 4. Pertahankan format dan struktur file riset yang sudah dipakai; hindari sumber duplikat; jangan hapus catatan lama tanpa alasan dan pemeriksaan.
 
-Setelah persetujuan, perbarui `naskah-voice.md` dan `riset-sumber.md` bersamaan dalam satu perubahan; jangan hanya salah satu. Jika perubahan naskah mengubah urutan pembahasan, menambah/menghapus bagian, atau mengubah alur, perbarui `kerangka.md` agar sesuai naskah terbaru. Jika hanya perbaikan ejaan/tanda baca tanpa perubahan struktur/alur, `kerangka.md` tidak perlu diubah. Jangan sampai `kerangka.md` berisi bagian yang tidak ada di naskah atau melewatkan bagian penting.
+Setelah persetujuan, perbarui `naskah.md` dan `riset-sumber.md` bersamaan dalam satu perubahan; jangan hanya salah satu. Jika perubahan naskah mengubah urutan pembahasan, menambah/menghapus bagian, atau mengubah alur, perbarui `kerangka.md` agar sesuai naskah terbaru. Jika hanya perbaikan ejaan/tanda baca tanpa perubahan struktur/alur, `kerangka.md` tidak perlu diubah. Jangan sampai `kerangka.md` berisi bagian yang tidak ada di naskah atau melewatkan bagian penting.
 
 ### Pemeriksaan konsistensi
 
@@ -103,7 +103,7 @@ Setelah persetujuan, perbarui `naskah-voice.md` dan `riset-sumber.md` bersamaan 
 - `kerangka.md` cocok dengan naskah terbaru bila ada perubahan struktur/alur; tidak ada bagian usang atau bagian penting hilang.
 - Perubahan tidak menimbulkan pertentangan dengan bagian naskah lain; gaya dan alur tetap alami.
 
-Jangan ubah `naskah-voice.md` atau `riset-sumber.md` sebelum persetujuan. Lihat **Persetujuan sebelum mengedit** di `naskah-voice`.
+Jangan ubah `naskah.md` atau `riset-sumber.md` sebelum persetujuan. Lihat **Persetujuan sebelum mengedit** di `naskah-voice`.
 
 ## Standar sumber
 

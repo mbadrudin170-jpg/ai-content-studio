@@ -10,12 +10,12 @@ metadata:
 
 ## Model rujukan: video_panjang/ibnbattuta
 
-Folder `video_panjang/ibnbattuta/` adalah model rujukan WAJIB untuk **semua konten di folder `video_panjang/`** (tidak hanya video panjang, melainkan semua topik di dalamnya, termasuk `kertas`, `gajah-mada`, dan topik yang akan ditambahkan). Setiap file di setiap topik `video_panjang/` harus mengikuti pola, struktur, dan standar file yang ditetapkan di `video_panjang/ibnbattuta/`, agar konsisten sepenuhnya sebagai rujukan tunggal.
+Folder `video_panjang/ibnbattuta/` adalah model rujukan WAJIB untuk **semua konten di folder `video_panjang/`** (tidak hanya video panjang, melainkan semua topik di dalamnya, termasuk `gajah-mada`, dan topik yang akan ditambahkan). Setiap file di setiap topik `video_panjang/` harus mengikuti pola, struktur, dan standar file yang ditetapkan di `video_panjang/ibnbattuta/`, agar konsisten sepenuhnya sebagai rujukan tunggal.
 
 Pola file yang harus diikuti di setiap topik `video_panjang/`:
 
 - `brief.md` — frontmatter (`topic`, `format`, `stance`, `output_pair`), Standar Istilah & Batas Format, Aturan Wajib untuk Kilo Code (tag klaim `[FAKTA]` / `[KLAIM CATATAN]` / `[BELUM TERKONFIRMASI]`, larangan mengarang detail biografi, penanda `[ILUSTRASI AI]` untuk rekonstruksi);
-- `naskah-voice.md` — sumber kebenaran semua ucapan, teks murni tanpa heading/metadata/timestamp/label pembicara/arahan emosi/visual/kamera/musik/efek suara/tag audio;
+- `naskah.md` — sumber kebenaran semua ucapan, teks murni tanpa heading/metadata/timestamp/label pembicara/arahan emosi/visual/kamera/musik/efek suara/tag audio;
 - `kerangka.md` — Brief (asumsi) dengan tujuan/audiens/topik/sudut pembahasan/cakupan/format/asumsi, Struktur bagian (tiap bagian: Tujuan + isi + sumber/klaim), Catatan verifikasi dan batasan, Estimasi durasi parsial;
 - `riset-sumber.md` — Topik dan asumsi, Klaim yang akan digunakan (setiap klaim: status/bukti/batasan/sumber yang dibuka langsung), Klaim yang sengaja TIDAK digunakan, Sumber yang dibuka langsung (tabel), Catatan metode, Status pencarian pertanyaan Q01–Q15;
 - `metadata.md` — metadata publikasi (judul, deskripsi, tag, kategori, playlist, subtitle);
@@ -24,7 +24,7 @@ Pola file yang harus diikuti di setiap topik `video_panjang/`:
 - `naskah-generate-audio/generate-aistudio.md` dan `generate-elevenlabs.md` — file siap-generate TTS per provider (kosong di model, diisi sesuai kebutuhan topik);
 - `pertanyaan/Q01–Q15.md` dan `riset/Q01–Q15.answer.md` — pasangan pertanyaan dan jawaban riset.
 
-Topik yang sudah ada (`kertas`, `gajah-mada`) yang belum lengkap terhadap pola di atas wajib diperbarui agar konsisten dengan model `video_panjang/ibnbattuta/`.
+Topik yang sudah ada (`gajah-mada`) yang belum lengkap terhadap pola di atas wajib diperbarui agar konsisten dengan model `video_panjang/ibnbattuta/`.
 
 ## Konteks wajib
 
@@ -64,9 +64,9 @@ Setiap bagian harus memiliki tujuan dan kontribusi yang jelas. Hindari pengulang
 
 Gunakan masukan pengguna sebagai bahan untuk memahami gagasan, bukan teks yang harus disalin. Kembangkan dan susun gagasan menjadi narasi utuh; pertahankan maksudnya, perbaiki urutan dan penjelasan, serta tambahkan konteks atau contoh hanya jika relevan dan terverifikasi. Hormati permintaan eksplisit untuk mempertahankan kata-kata tertentu.
 
-Gunakan skill `naskah-voice`. Riset dan verifikasi klaim, susun kerangka, tulis, revisi, lalu periksa alur, konteks, pengulangan, transisi, istilah, angka, pengucapan TTS, dan kenyamanan saat didengar. Finalkan `naskah-voice.md` sebelum membuat arahan visual. Jangan bolak-balik memperbarui dua file selama naskah masih dalam proses revisi.
+Gunakan skill `naskah-voice`. Riset dan verifikasi klaim, susun kerangka, tulis, revisi, lalu periksa alur, konteks, pengulangan, transisi, istilah, angka, pengucapan TTS, dan kenyamanan saat didengar. Finalkan `naskah.md` sebelum membuat arahan visual. Jangan bolak-balik memperbarui dua file selama naskah masih dalam proses revisi.
 
-File `naskah-voice.md` hanya berisi ucapan final. Simpan judul, kerangka, timestamp, arahan suara, dan catatan produksi di luar file tersebut. Jika ada dialog multi-karakter atau kebutuhan TTS, siapkan file siap-generate di `arahan-voice/` sesuai provider menggunakan skill `audio-voice-over`. File itu hanya berisi narasi final yang sama dengan naskah ditambah tag resmi inline bila perlu; tidak ada heading, metadata, instruksi pemilihan suara, JSON, contoh, atau arahan visual/musik/editing. Jangan masukkan label pembicara, instruksi pemilihan suara, atau tag audio ke `naskah-voice.md`.
+File `naskah.md` hanya berisi ucapan final. Simpan judul, kerangka, timestamp, arahan suara, dan catatan produksi di luar file tersebut. Jika ada dialog multi-karakter atau kebutuhan TTS, siapkan file siap-generate di `naskah-generate-audio/` sesuai provider menggunakan skill `audio-voice-over`. File itu hanya berisi narasi final yang sama dengan naskah ditambah tag resmi inline bila perlu; tidak ada heading, metadata, instruksi pemilihan suara, JSON, contoh, atau arahan visual/musik/editing. Jangan masukkan label pembicara, instruksi pemilihan suara, atau tag audio ke `naskah.md`.
 
 ### 5. Tahap 2 — Pembuatan arahan video
 
@@ -92,7 +92,7 @@ Pilih bagian yang memiliki konteks cukup dan dapat dipahami sendiri. Catat titik
 
 Untuk setiap topik video panjang, siapkan semua file sesuai pola `video_panjang/ibnbattuta/`:
 - `brief.md`: standar istilah, batas format, aturan wajib Kilo Code;
-- `naskah-voice.md`: teks ucapan final saja;
+- `naskah.md`: teks ucapan final saja;
 - `kerangka.md`: outline pembahasan dengan struktur bagian;
 - `riset-sumber.md`: sumber dan verifikasi klaim bila ada klaim faktual;
 - `generate-video/arahan-video.md`: panduan visual yang tersinkron dengan naskah;
@@ -108,11 +108,11 @@ Sesuaikan keluaran dengan permintaan. Untuk paket lengkap, susun:
 1. Brief dan tujuan (`brief.md`).
 2. Hasil riset serta batasan fakta (`riset-sumber.md`).
 3. Kerangka pembahasan (`kerangka.md`).
-4. Naskah voice panjang (`naskah-voice.md`).
+4. Naskah voice panjang (`naskah.md`).
 5. Panduan kontinuitas karakter dan visual (`generate-video/arahan-video.md`).
 6. Storyboard/daftar adegan (`generate-video/arahan-video.md`).
 7. Prompt gambar dan video per klip (`generate-video/arahan-video.md`).
-8. Rencana voice, musik, dan efek suara; sertakan file TTS final di `arahan-voice/` bila diperlukan.
+8. Rencana voice, musik, dan efek suara; sertakan file TTS final di `naskah-generate-audio/` bila diperlukan.
 9. Timeline editing dan subtitle.
 10. Checklist final dan rencana clipping Shorts.
 

@@ -10,19 +10,19 @@ metadata:
 
 ## Model rujukan: video_panjang/ibnbattuta
 
-Folder `video_panjang/ibnbattuta/` adalah model rujukan WAJIB untuk konsistensi **semua konten di folder `video_panjang/`** (tidak hanya arahan video panjang, melainkan semua topik di dalamnya, termasuk `kertas`, `gajah-mada`, dan topik yang akan ditambahkan). Setiap file di setiap topik `video_panjang/` harus mengikuti pola, struktur, dan standar file yang ditetapkan di `video_panjang/ibnbattuta/`, agar konsisten sepenuhnya sebagai rujukan tunggal.
+Folder `video_panjang/ibnbattuta/` adalah model rujukan WAJIB untuk konsistensi **semua konten di folder `video_panjang/`** (tidak hanya arahan video panjang, melainkan semua topik di dalamnya, termasuk `gajah-mada`, dan topik yang akan ditambahkan). Setiap file di setiap topik `video_panjang/` harus mengikuti pola, struktur, dan standar file yang ditetapkan di `video_panjang/ibnbattuta/`, agar konsisten sepenuhnya sebagai rujukan tunggal.
 
 Pola file yang harus diikuti di setiap topik `video_panjang/`:
 
 - `brief.md` — frontmatter (`topic`, `format`, `stance`, `output_pair`), Standar Istilah & Batas Format, Aturan Wajib untuk Kilo Code (tag klaim `[FAKTA]` / `[KLAIM CATATAN]` / `[BELUM TERKONFIRMASI]`, penanda `[ILUSTRASI AI]`);
-- `naskah-voice.md` — sumber kebenaran semua ucapan, teks murni tanpa judul/heading/metadata/timestamp/label pembicara/arahan emosi/visual/kamera/musik/efek suara/prompt/catatan produksi/tag audio;
+- `naskah.md` — sumber kebenaran semua ucapan, teks murni tanpa judul/heading/metadata/timestamp/label pembicara/arahan emosi/visual/kamera/musik/efek suara/prompt/catatan produksi/tag audio;
 - `kerangka.md` — Brief (asumsi) dan Struktur bagian dengan tujuan, durasi perkiraan, dan sumber klaim;
 - `riset-sumber.md` — klaim terverifikasi dengan status, bukti, batasan, dan sumber yang dibuka langsung;
 - `metadata.md` — metadata publikasi (judul, deskripsi, tag, kategori, playlist, subtitle);
 - `generate-video/arahan-video.md` — panduan kontinuitas (karakter pada tiga usia, pakaian, lokasi, palet warna, bahasa kamera, visual abstrak, musik, ambience), struktur per adegan (kutipan voice persis, subjek dan aksi, ekspresi/bahasa tubuh, latar dan suasana, pencahayaan/warna, kamera/komposisi, gerakan animasi, transisi, prompt gambar/keyframe, prompt video, batasan), dan pemeriksaan sinkronisasi dengan status `LULUS`/`GAGAL`;
 - `generate-video/arahan-animasi.md` — pelengkap gerak objek, musik latar, ambience, SFX umum, realisasi teknis SFX, sinkronisasi, mixing.
 
-Topik yang sudah ada (`kertas`, `gajah-mada`) yang belum lengkap terhadap pola di atas wajib diperbarui agar konsisten dengan model `video_panjang/ibnbattuta/`.
+Topik yang sudah ada (`gajah-mada`) yang belum lengkap terhadap pola di atas wajib diperbarui agar konsisten dengan model `video_panjang/ibnbattuta/`.
 
 ## Tujuan
 
@@ -34,14 +34,14 @@ Saat membuat/merevisi `arahan-video.md`; merevisi naskah final; merevisi arahan 
 
 ## Sumber dan prioritas
 
-1. Naskah final (mis. `naskah-voice.md`) — sumber kebenaran ucapan.
-2. Model rujukan konsistensi: `video_panjang/ibnbattuta/` — `brief.md` (ejaan tokoh, format 16:9 + Shorts 9:16, safe zone UI, tag klaim `[FAKTA]` / `[KLAIM CATATAN]` / `[BELUM TERKONFIRMASI]`, penanda `[ILUSTRASI AI]`), `naskah-voice.md`, `kerangka.md`, `riset-sumber.md`, `arahan-video.md` (panduan kontinuitas, struktur per adegan, pemeriksaan sinkronisasi).
+1. Naskah final (mis. `naskah.md`) — sumber kebenaran ucapan.
+2. Model rujukan konsistensi: `video_panjang/ibnbattuta/` — `brief.md` (ejaan tokoh, format 16:9 + Shorts 9:16, safe zone UI, tag klaim `[FAKTA]` / `[KLAIM CATATAN]` / `[BELUM TERKONFIRMASI]`, penanda `[ILUSTRASI AI]`), `naskah.md`, `kerangka.md`, `riset-sumber.md`, `arahan-video.md` (panduan kontinuitas, struktur per adegan, pemeriksaan sinkronisasi).
 3. `riset-sumber.md` dan sumber terverifikasi — fakta, tanggal, angka, konteks, batasan.
 4. `arahan-video.md` — arahan visual.
-5. File TTS final di `arahan-voice/` dan dokumen tag di `tag/` — bila perlu sinkronisasi suara.
+5. File TTS final di `naskah-generate-audio/` dan dokumen tag di `tag/` — bila perlu sinkronisasi suara.
 6. `AGENTS.md`, `README.md`, skill/command terkait.
 
-Prioritas: naskah untuk ucapan; riset untuk fakta; `arahan-video.md` untuk storyboard/visual/pemicu SFX wajib tepat mengikuti kata/frasa narator; `arahan-animasi.md` untuk prinsip gerak, realisasi teknis audio, musik latar, ambience, SFX umum, mixing per adegan. File TTS di `arahan-voice/` hanya narasi+tag TTS. SFX yang wajib muncul pada titik ucapan tertentu ditentukan pemicu dan posisinya di `arahan-video.md`; `arahan-animasi.md` boleh menjelaskan realisasi/mixing, tapi tidak boleh mengubah pemicu. Jika arahan menambah narasi/tokoh/lokasi/angka/aksi/detail faktual yang tidak ada di naskah/riset → temuan ketidakkonsistenan.
+Prioritas: naskah untuk ucapan; riset untuk fakta; `arahan-video.md` untuk storyboard/visual/pemicu SFX wajib tepat mengikuti kata/frasa narator; `arahan-animasi.md` untuk prinsip gerak, realisasi teknis audio, musik latar, ambience, SFX umum, mixing per adegan. File TTS di `naskah-generate-audio/` hanya narasi+tag TTS. SFX yang wajib muncul pada titik ucapan tertentu ditentukan pemicu dan posisinya di `arahan-video.md`; `arahan-animasi.md` boleh menjelaskan realisasi/mixing, tapi tidak boleh mengubah pemicu. Jika arahan menambah narasi/tokoh/lokasi/angka/aksi/detail faktual yang tidak ada di naskah/riset → temuan ketidakkonsistenan.
 
 ## Referensi `referensi_github`
 
@@ -71,7 +71,7 @@ Bila referensi tidak relevan, catat alasan singkat dan lanjutkan. Jangan pakai `
 10. `arahan-animasi.md` disusun sebagai prompt untuk Claude AI: instruksi langsung, terstruktur, dapat dijalankan; prioritaskan animasi 3D (kedalaman/ruang), bila 2D catat alasan. Setiap prompt Claude wajib menyertakan format/ukuran layar (vertikal/horizontal). Keluaran yang diharapkan: (a) video animasi per adegan, (b) kode Python (procedural/FFmpeg) untuk render/generate, (c) skill/panduan yang dapat digunakan ulang.
 11. `arahan-video.md` juga disusun sebagai prompt untuk AI: instruksi langsung, terstruktur, dapat dijalankan.
 12. Subtitle/caption: teks singkat menarik (highlight kata kunci) sinkron dengan narasi, font bersih, kontras tinggi, ukuran tidak terlalu besar, tanpa mengubah isi naskah. Maks 1–2 baris. Untuk video vertikal pendek, satu caption satu baris maks 4 kata; kalimat panjang dipecah caption berurutan, kata dalam satu caption muncul bersamaan. Data timing per kata boleh dipakai untuk memicu gerakan, tapi tampilan caption digabung per baris. Posisi tidak masuk 40% bawah frame: minimal 40% dari tepi bawah (sekitar 40–60% dari tinggi frame dari atas), aman dari tombol/UI platform, konsisten.
-13. Setiap konten wajib memiliki file metadata khusus (mis. `metadata-publikasi.md`) berisi judul, deskripsi, tag, kategori untuk publikasi.
+13. Setiap konten wajib memiliki file metadata khusus (mis. `metadata.md`) berisi judul, deskripsi, tag, kategori untuk publikasi.
 
 ## Pedoman Retensi Penonton (Audience Retention)
 

@@ -10,13 +10,13 @@ metadata:
 
 ## Model rujukan: video_panjang/ibnbattuta
 
-Folder `video_panjang/ibnbattuta/` adalah model rujukan WAJIB untuk **semua konten di folder `video_panjang/`** (tidak hanya naskah voice/video panjang, melainkan semua topik di dalamnya, termasuk `kertas`, `gajah-mada`, dan topik yang akan ditambahkan). Setiap file di setiap topik `video_panjang/` harus mengikuti pola, struktur, dan standar file yang ditetapkan di `video_panjang/ibnbattuta/`, agar konsisten sepenuhnya sebagai rujukan tunggal.
+Folder `video_panjang/ibnbattuta/` adalah model rujukan WAJIB untuk **semua konten di folder `video_panjang/`** (tidak hanya naskah voice/video panjang, melainkan semua topik di dalamnya, termasuk `gajah-mada`, dan topik yang akan ditambahkan). Setiap file di setiap topik `video_panjang/` harus mengikuti pola, struktur, dan standar file yang ditetapkan di `video_panjang/ibnbattuta/`, agar konsisten sepenuhnya sebagai rujukan tunggal.
 
 Pola file yang harus diikuti di setiap topik `video_panjang/`:
 
 - `brief.md` — frontmatter (`topic`, `format`, `stance`, `output_pair`), Standar Istilah & Batas Format, Aturan Wajib untuk Kilo Code;
 - `metadata.md` — metadata publikasi (judul, deskripsi, tag, kategori, playlist, subtitle);
-- `naskah-voice.md` — sumber kebenaran semua ucapan, teks murni tanpa judul/heading/metadata/timestamp/label pembicara/arahan emosi/visual/kamera/musik/efek suara/prompt/catatan produksi/tag audio;
+- `naskah.md` — sumber kebenaran semua ucapan, teks murni tanpa judul/heading/metadata/timestamp/label pembicara/arahan emosi/visual/kamera/musik/efek suara/prompt/catatan produksi/tag audio;
 - `kerangka.md` — Brief (asumsi) dan Struktur bagian dengan tujuan, durasi perkiraan, dan sumber klaim;
 - `riset-sumber.md` — klaim terverifikasi dengan status, bukti, batasan, dan sumber yang dibuka langsung;
 - `generate-video/arahan-video.md` — panduan kontinuitas dan struktur per adegan (jika ada arahan visual);
@@ -24,7 +24,7 @@ Pola file yang harus diikuti di setiap topik `video_panjang/`:
 - `naskah-generate-audio/generate-aistudio.md` / `generate-elevenlabs.md` — file siap-generate TTS per provider (jika diperlukan);
 - `pertanyaan/Q01–Q15.md` dan `riset/Q01–Q15.answer.md` — pasangan pertanyaan dan jawaban riset (jika diperlukan).
 
-Topik yang sudah ada (`kertas`, `gajah-mada`) yang belum lengkap terhadap pola di atas wajib diperbarui agar konsisten dengan model `video_panjang/ibnbattuta/`.
+Topik yang sudah ada (`gajah-mada`) yang belum lengkap terhadap pola di atas wajib diperbarui agar konsisten dengan model `video_panjang/ibnbattuta/`.
 
 ## Tujuan
 Menghasilkan naskah voice utuh, akurat, runtut, terdengar seperti seseorang berbicara langsung ke pendengar. Berlaku untuk video panjang (pembahasan bertahap) dan pendek (satu pesan utama + hook cepat). Naskah ditulis untuk didengar, bukan dibaca: dirancang berdasarkan bagaimana kalimat terdengar diucapkan, bukan tampilannya. Termasuk peracikan final dan pemeriksaan ritme suara berdasarkan teks.
@@ -39,7 +39,7 @@ Penulis narasi sekaligus pendengar. Jangan sekadar transfer catatan atau parafra
 - ada ide/catatan/potongan kalimat/dialog mentah untuk dijadikan narasi;
 - naskah kaku/berulang/sulit diucapkan/seperti artikel;
 - perlu periksa durasi/ritme/transisi/istilah/angka/ketertarikan;
-- perlu siapkan `naskah-voice.md` final sebelum arahan video;
+- perlu siapkan `naskah.md` final sebelum arahan video;
 - pengguna memberi informasi/kata/istilah/fakta/angka/kutipan/koreksi untuk ditambah/diperiksa.
 
 ## Menambahkan informasi dari pengguna
@@ -58,11 +58,11 @@ Berlaku saat pengguna memberi kata/istilah/kalimat/fakta/angka/peristiwa/kutipan
 1. Tulis kalimat menyatu dengan alur, gaya tutur, panjang sehat. Pertahankan makna, jangan melampaui bukti.
 2. Tambah transisi bila perlu; hindari pengulangan informasi yang sudah ada.
 3. Jangan ubah bagian lain yang tidak berkaitan. Jika informasi baru bertentangan dengan naskah lama, jelaskan pertentangan sebelum mengubah kesimpulan.
-4. Simpan usulan sebagai teks ucapan, bukan catatan produksi; `naskah-voice.md` tetap hanya kata-kata yang diucapkan.
+4. Simpan usulan sebagai teks ucapan, bukan catatan produksi; `naskah.md` tetap hanya kata-kata yang diucapkan.
 
 ### Persetujuan sebelum mengedit
 
-Jika pengguna hanya meminta informasi ditambah/diperiksa, jangan langsung ubah file. Sampaikan dulu: informasi yang diminta; hasil pemeriksaan tautan riset tersedia; sumber baru yang ditemukan; bukti pendukung; usulan kalimat; bagian naskah yang akan diubah; perubahan file riset. Tunggu persetujuan. Setelah disetujui, perbarui `naskah-voice.md` dan `riset-sumber.md` bersamaan dalam satu perubahan; jangan hanya salah satu. Jika struktur/alur naskah berubah, perbarui `kerangka.md`; bila hanya perbaikan ejaan/tanda baca tanpa perubahan struktur/alur, `kerangka.md` tidak perlu diubah. Jangan ubah arahan video/arahan voice/file produksi lain kecuali terdampak dan disepakati. Jangan commit/push kecuali diminta eksplisit. Jika naskah berubah setelah arahan dibuat, batalkan status audit lulus, perbarui bagian visual terdampak, audit ulang sebelum generate.
+Jika pengguna hanya meminta informasi ditambah/diperiksa, jangan langsung ubah file. Sampaikan dulu: informasi yang diminta; hasil pemeriksaan tautan riset tersedia; sumber baru yang ditemukan; bukti pendukung; usulan kalimat; bagian naskah yang akan diubah; perubahan file riset. Tunggu persetujuan. Setelah disetujui, perbarui `naskah.md` dan `riset-sumber.md` bersamaan dalam satu perubahan; jangan hanya salah satu. Jika struktur/alur naskah berubah, perbarui `kerangka.md`; bila hanya perbaikan ejaan/tanda baca tanpa perubahan struktur/alur, `kerangka.md` tidak perlu diubah. Jangan ubah arahan video/arahan voice/file produksi lain kecuali terdampak dan disepakati. Jangan commit/push kecuali diminta eksplisit. Jika naskah berubah setelah arahan dibuat, batalkan status audit lulus, perbarui bagian visual terdampak, audit ulang sebelum generate.
 
 ### Pemeriksaan konsistensi
 
@@ -70,18 +70,18 @@ Jika pengguna hanya meminta informasi ditambah/diperiksa, jangan langsung ubah f
 - Tidak ada klaim melampaui bukti; bila bertentangan dengan naskah lama, jelaskan sebelum ubah kesimpulan.
 - File riset mencatat semua sumber (lama+baru).
 - Perubahan tidak menimbulkan pertentangan dengan bagian naskah lain; gaya/alur tetap alami.
-- `naskah-voice.md` dan `arahan-voice/` tidak tercampur catatan riset/sumber/metadata/arahan produksi.
+- `naskah.md` dan `naskah-generate-audio/` tidak tercampur catatan riset/sumber/metadata/arahan produksi.
 
 ## Sumber dan ketergantungan
 
 - Klaim faktual: wajib `verifikasi-fakta-dan-sumber` sebelum finalisasi.
 - Penambahan info dari pengguna & gerbang persetujuan di **Menambahkan informasi dari pengguna**.
 - Jika naskah berubah struktur/alur, periksa/perbarui `kerangka.md`; jangan biarkan usang/melewatkan bagian penting. Hanya perbaikan ejaan/tanda baca tanpa perubahan struktur/alur tidak memerlukan perubahan kerangka.
-- Satu topik dapat punya beberapa file `arahan-voice/` per provider; semua memakai naskah & arahan universal sama; jangan menyusun independen. Ikuti `audio-voice-over`.
+- Satu topik dapat punya beberapa file `naskah-generate-audio/` per provider; semua memakai naskah & arahan universal sama; jangan menyusun independen. Ikuti `audio-voice-over`.
 - Ikuti alur empat tahap di `AGENTS.md`: finalkan naskah sebelum arahan video. Jika naskah direvisi setelah arahan tersedia, batalkan status audit lulus, perbarui bagian visual terdampak, audit ulang sebelum generate.
 - Peracikan final termasuk dalam skill ini; jangan pakai skill terpisah untuk hal sama.
 - Ikuti `AGENTS.md` dan struktur topik. Default Bahasa Indonesia, satu pembicara, audiens umum, gaya tutur alami, kecuali pengguna menentukan lain. Jika banyak karakter, identitas pembicara jelas di arahan visual/dokumen produksi, bukan di file naskah voice.
-- Model rujukan naskah voice video panjang: `video_panjang/ibnbattuta/naskah-voice.md` — satu pembicara, Bahasa Indonesia, gaya percakapan, hanya teks ucapan tanpa judul/heading/metadata/timestamp/label pembicara/arahan emosi/visual/kamera/musik/efek suara/prompt/catatan produksi/tag audio; struktur pembuka–pengembangan–penutup proporsional.
+- Model rujukan naskah voice video panjang: `video_panjang/ibnbattuta/naskah.md` — satu pembicara, Bahasa Indonesia, gaya percakapan, hanya teks ucapan tanpa judul/heading/metadata/timestamp/label pembicara/arahan emosi/visual/kamera/musik/efek suara/prompt/catatan produksi/tag audio; struktur pembuka–pengembangan–penutup proporsional.
 
 ## Prinsip dasar
 
@@ -110,7 +110,7 @@ Tanda baca berfungsi sebagai arahan pembacaan: jeda, intonasi, penekanan, arah p
 
 **Contoh perbedaan penulisan:** gaya artikel vs voice-over. Contoh B (voice) lebih sesuai karena variasi kalimat, jeda, penekanan, tapi jangan salin pola B mekanis; setiap naskah ritme sesuai isi. Contoh C (rasa penasaran) dan D (ubah ritme) menunjukkan susunan kalimat juga disesuaikan agar nyaman didengar, bukan hanya tanda baca.
 
-**Kesalahan yang harus dicegah:** terlalu utamakan tata bahasa formal; menganggap tanda baca harus sewajarnya; menambah tanda baca acak; semua kalimat dramatis; pola sama berulang; mengorbankan akurasi; memasukkan arahan audio ke file naskah (file tetap hanya kata-kata yang diucapkan; jika perlu tag suara, taruh di file siap-generate `arahan-voice/` sesuai provider, hanya narasi final + tag resmi inline).
+**Kesalahan yang harus dicegah:** terlalu utamakan tata bahasa formal; menganggap tanda baca harus sewajarnya; menambah tanda baca acak; semua kalimat dramatis; pola sama berulang; mengorbankan akurasi; memasukkan arahan audio ke file naskah (file tetap hanya kata-kata yang diucapkan; jika perlu tag suara, taruh di file siap-generate `naskah-generate-audio/` sesuai provider, hanya narasi final + tag resmi inline).
 
 **Penerapan panjang/pendek:** standar berlaku keduanya. Panjang: pertahankan variasi ritme; jangan semua pembahasan terdengar laporan/ceramah; gunakan pertanyaan/kontras/jeda/penekanan; ruang penjelasan; jangan semua dramatis; sesuaikan ritme dengan suasana. Elipsis boleh digunakan jika diperlukan untuk membangun jeda atau rasa penasaran. Pendek: hook kuat dan alami; penyampaian padat langsung; jeda untuk hook/info penting; hindari pembukaan panjang; satu pesan utama; jangan memaksakan semua durasi terisi suara. Gunakan koma, titik, tanda tanya, tanda seru, atau tanda pisah untuk mengatur ritme. **Jangan gunakan elipsis dalam bentuk apa pun. Jangan gunakan baris kosong untuk memisahkan kalimat atau gagasan; seluruh naskah harus berupa satu blok teks berkesinambungan tanpa baris kosong.** Jika pendek dari naskah master panjang, patuhi aturan pemotongan naskah master; jangan ubah kata-kata naskah master hanya demi menyesuaikan tanda baca, kecuali aturan proyek mengizinkan revisi.
 
@@ -128,7 +128,7 @@ Tanda baca berfungsi sebagai arahan pembacaan: jeda, intonasi, penekanan, arah p
 
 **Akurasi dan kejelasan:** jangan tambah klaim tidak didukung sumber; bedakan fakta/opini/interpretasi/hipotesis/prediksi; jelaskan periode/konteks angka/data; jangan sederhanakan hingga makna salah; jika bukti belum cukup, hapus klaim atau nyatakan ketidakpastian; analogi alat bantu, bukan pengganti fakta.
 
-**File voice:** `naskah-voice.md` hanya kata-kata yang diucapkan: tanpa judul/heading/metadata/timestamp/label adegan; tanpa label pembicara; tanpa arahan emosi/tempo/jeda dalam kurung atau visual; tanpa sumber/komentar penulis/musik/efek suara/catatan editing; tanpa tag audio. Sebelum menandai `NASKAH_FINAL`, periksa file tidak memuat tag ekspresi/tempo/jeda dalam kurung. Bila perlu tag suara, tempelkan di file siap-generate di `arahan-voice/` sesuai provider; file tersebut hanya narasi final + tag resmi inline. Gunakan paragraf dan tanda baca untuk ritme/kenyamanan pembacaan, bukan tata bahasa artikel. Simpan kerangka/timestamp/catatan produksi di dokumen terpisah.
+**File voice:** `naskah.md` hanya kata-kata yang diucapkan: tanpa judul/heading/metadata/timestamp/label adegan; tanpa label pembicara; tanpa arahan emosi/tempo/jeda dalam kurung atau visual; tanpa sumber/komentar penulis/musik/efek suara/catatan editing; tanpa tag audio. Sebelum menandai `NASKAH_FINAL`, periksa file tidak memuat tag ekspresi/tempo/jeda dalam kurung. Bila perlu tag suara, tempelkan di file siap-generate di `naskah-generate-audio/` sesuai provider; file tersebut hanya narasi final + tag resmi inline. Gunakan paragraf dan tanda baca untuk ritme/kenyamanan pembacaan, bukan tata bahasa artikel. Simpan kerangka/timestamp/catatan produksi di dokumen terpisah.
 
 ## Naskah video pendek
 
@@ -146,9 +146,9 @@ Tanda baca berfungsi sebagai arahan pembacaan: jeda, intonasi, penekanan, arah p
 
 **Durasi dan ritme:** tentukan panjang dari satu pesan utama dan kebutuhan visual, bukan target waktu paksa. Durasi di bawah 3 menit bukan target wajib; jangan perpanjang naskah hanya capai durasi tertentu. Atur ritme dengan variasi kalimat, contoh, jeda; beri ruang visual dan jeda. Jika materi melebihi 3 menit, pertimbangkan serial Shorts atau video panjang sesuai `video-pendek-produksi`.
 
-**Format naskah tanpa baris kosong:** seluruh teks naskah video pendek harus ditulis sebagai satu blok teks berkesinambungan. Jangan menyisipkan baris kosong di antara kalimat, gagasan, atau bagian narasi. Jangan memecah naskah menjadi paragraf terpisah hanya untuk merapikan tampilan. Perpindahan gagasan diatur melalui susunan kalimat dan tanda baca, bukan baris kosong. Setiap kalimat tetap harus mudah dipahami dan nyaman diucapkan; format satu blok bukan alasan untuk membuat kalimat terlalu panjang atau menggabungkan gagasan yang tidak berkaitan. Ketentuan ini berlaku untuk isi `naskah-voice.md` video pendek, bukan untuk dokumen skill, kerangka, riset, atau catatan produksi.
+**Format naskah tanpa baris kosong:** seluruh teks naskah video pendek harus ditulis sebagai satu blok teks berkesinambungan. Jangan menyisipkan baris kosong di antara kalimat, gagasan, atau bagian narasi. Jangan memecah naskah menjadi paragraf terpisah hanya untuk merapikan tampilan. Perpindahan gagasan diatur melalui susunan kalimat dan tanda baca, bukan baris kosong. Setiap kalimat tetap harus mudah dipahami dan nyaman diucapkan; format satu blok bukan alasan untuk membuat kalimat terlalu panjang atau menggabungkan gagasan yang tidak berkaitan. Ketentuan ini berlaku untuk isi `naskah.md` video pendek, bukan untuk dokumen skill, kerangka, riset, atau catatan produksi.
 
-**File voice:** prinsip sama seperti panjang: hanya teks ucapan, tanpa metadata/label/arahan/visual/sumber/catatan editing/tag audio. Simpan kerangka/timestamp/catatan produksi terpisah. Jika perlu tag suara, taruh di file siap-generate di `arahan-voice/` sesuai provider; file tersebut hanya narasi final + tag resmi inline. Untuk video pendek, isi file harus satu blok teks tanpa baris kosong dan tanpa elipsis.
+**File voice:** prinsip sama seperti panjang: hanya teks ucapan, tanpa metadata/label/arahan/visual/sumber/catatan editing/tag audio. Simpan kerangka/timestamp/catatan produksi terpisah. Jika perlu tag suara, taruh di file siap-generate di `naskah-generate-audio/` sesuai provider; file tersebut hanya narasi final + tag resmi inline. Untuk video pendek, isi file harus satu blok teks tanpa baris kosong dan tanpa elipsis.
 
 ## Peracikan final
 
@@ -164,7 +164,7 @@ Berlaku untuk naskah panjang dan pendek, serta bahan mentah/dialog yang perlu di
 
 **Penyesuaian durasi:** sesuaikan panjang ucapan dengan waktu tersedia, termasuk perkiraan kecepatan bicara, jeda, dan perubahan emosi. Jangan memenuhi seluruh durasi dengan suara; beri ruang aksi/ekspresi/momen visual. Jika terlalu panjang, padatkan tanpa hilangkan inti. Jangan percepat secara tidak wajar agar seluruh teks masuk durasi.
 
-**Format hasil:** jika pengguna memberi bahan mentah, tampilkan hasil ucapan yang sudah diracik. Jika memberi naskah lengkap, tampilkan naskah hasil perbaikan secara utuh sesuai cakupan. Untuk kerja, boleh sertakan catatan terpisah: ucapan final, emosi, tempo, jeda, penekanan, catatan pengucapan. Namun `naskah-voice.md` final hanya teks ucapan; catatan seperti itu tidak boleh masuk ke file tersebut. Kontrol audio ditempatkan di `arahan-voice/` pada file sesuai tool. Jangan tambah penjelasan panjang untuk perubahan sederhana.
+**Format hasil:** jika pengguna memberi bahan mentah, tampilkan hasil ucapan yang sudah diracik. Jika memberi naskah lengkap, tampilkan naskah hasil perbaikan secara utuh sesuai cakupan. Untuk kerja, boleh sertakan catatan terpisah: ucapan final, emosi, tempo, jeda, penekanan, catatan pengucapan. Namun `naskah.md` final hanya teks ucapan; catatan seperti itu tidak boleh masuk ke file tersebut. Kontrol audio ditempatkan di `naskah-generate-audio/` pada file sesuai tool. Jangan tambah penjelasan panjang untuk perubahan sederhana.
 
 **Aturan penting:** jangan ubah maksud demi kalimat terdengar indah; jangan buat ucapan terlalu puitis jika konteks percakapan biasa; jangan gunakan ungkapan dramatis berlebihan; jangan buat setiap kalimat seperti slogan; jangan ulang informasi hanya perpanjang durasi; jangan anggap kalimat benar tata bahasa otomatis nyaman didengar; jangan ubah karakter pembicara tanpa alasan; utamakan kejelasan dan kenyamanan pendengar daripada keindahan tulisan.
 
@@ -189,14 +189,14 @@ Naskah harus mudah diikuti tanpa melihat layar, cakupan cukup, tidak mengulang, 
 
 ## Batas repository
 
-- `naskah-voice.md` teks produksi; simpan di folder topik sesuai struktur repository.
+- `naskah.md` teks produksi; simpan di folder topik sesuai struktur repository.
 - Kerangka/timestamp/catatan revisi/status `NASKAH_FINAL` disimpan di luar file voice.
 - Audio/gambar/animasi/video disimpan lokal di luar repository.
 - Jangan menaruh media biner di repository dan jangan membuat folder `shorts/`.
 
 ## Gotchas
 
-- Menaruh judul/heading/metadata/timestamp/label pembicara/arahan emosi/visual/musik/efek suara/prompt/catatan produksi/tag audio di `naskah-voice.md`.
+- Menaruh judul/heading/metadata/timestamp/label pembicara/arahan emosi/visual/musik/efek suara/prompt/catatan produksi/tag audio di `naskah.md`.
 - Memakai tanda baca berlebihan/acak sehingga pembacaan terasa tersendat, atau sebaliknya hanya tata bahasa formal sehingga naskah terasa artikel yang harus dibaca.
 - Membuat semua kalimat dramatis dengan elipsis/seru/tanya, sehingga narasi kehilangan ketenangan, kredibilitas, ritme alami. **Khusus video pendek, elipsis tidak boleh digunakan sama sekali.**
 - Menggunakan elipsis dalam naskah video pendek sehingga menghasilkan jeda panjang dan mengganggu kesinambungan narasi.

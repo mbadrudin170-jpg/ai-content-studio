@@ -1,6 +1,6 @@
 ---
 name: audio-voice-over
-description: Wajib dibaca saat menyusun, memeriksa, atau merevisi file siap-generate di `arahan-voice/` untuk voice-over video panjang/pendek; file berisi narasi final dan tag TTS resmi inline saja, narasi harus identik dengan `naskah-voice.md`, semua penyedia memakai arahan universal yang sama dengan adaptasi sintaks masing-masing, dan dokumentasi tag tetap di `tag/`.
+description: Wajib dibaca saat menyusun, memeriksa, atau merevisi file siap-generate di `naskah-generate-audio/` untuk voice-over video panjang/pendek; file berisi narasi final dan tag TTS resmi inline saja, narasi harus identik dengan `naskah.md`, semua penyedia memakai arahan universal yang sama dengan adaptasi sintaks masing-masing, dan dokumentasi tag tetap di `tag/`.
 metadata:
   scope: khusus-repo
   category: audio-production
@@ -10,23 +10,23 @@ metadata:
 
 ## Model rujukan: video_panjang/ibnbattuta
 
-Folder `video_panjang/ibnbattuta/` adalah model rujukan WAJIB untuk struktur file audio **semua konten di folder `video_panjang/`** (tidak hanya video panjang, melainkan semua topik di dalamnya, termasuk `kertas`, `gajah-mada`, dan topik yang akan ditambahkan). Setiap file di setiap topik `video_panjang/` harus mengikuti pola, struktur, dan standar file yang ditetapkan di `video_panjang/ibnbattuta/`, agar konsisten sepenuhnya sebagai rujukan tunggal.
+Folder `video_panjang/ibnbattuta/` adalah model rujukan WAJIB untuk struktur file audio **semua konten di folder `video_panjang/`** (tidak hanya video panjang, melainkan semua topik di dalamnya, termasuk `gajah-mada`, dan topik yang akan ditambahkan). Setiap file di setiap topik `video_panjang/` harus mengikuti pola, struktur, dan standar file yang ditetapkan di `video_panjang/ibnbattuta/`, agar konsisten sepenuhnya sebagai rujukan tunggal.
 
 Pola file yang harus diikuti di setiap topik `video_panjang/`:
 
 - `metadata.md` — metadata publikasi (judul, deskripsi, tag, kategori, playlist, subtitle);
-- `naskah-voice.md` — sumber narasi, hanya kata-kata yang diucapkan;
+- `naskah.md` — sumber narasi, hanya kata-kata yang diucapkan;
 - `naskah-generate-audio/generate-aistudio.md` dan `generate-elevenlabs.md` — file siap-generate TTS per provider, narasi final identik dengan naskah ditambah tag resmi inline bila perlu;
 - `generate-video/arahan-animasi.md` — arahan musik, ambience, SFX umum, realisasi teknis SFX terikat narasi, sinkronisasi, mixing, dan perilaku gerak;
 - `generate-video/arahan-video.md` — arahan visual dan pemicu SFX yang wajib tepat mengikuti kata/frasa narator.
 
-Topik yang sudah ada (`kertas`, `gajah-mada`) yang belum lengkap terhadap pola di atas wajib diperbarui agar konsisten dengan model `video_panjang/ibnbattuta/`.
+Topik yang sudah ada (`gajah-mada`) yang belum lengkap terhadap pola di atas wajib diperbarui agar konsisten dengan model `video_panjang/ibnbattuta/`.
 
 ## Tujuan
 
-File di dalam `arahan-voice/` adalah **naskah final yang langsung diberikan kepada generator TTS**, bukan dokumen panduan kerja. Seluruh isi file harus dapat disalin dan dibuka langsung di generator tanpa membersihkan heading, metadata, atau instruksi. File tersebut hanya boleh berisi kata-kata narasi yang diucapkan dan tag TTS resmi yang didukung provider, bila memang diperlukan.
+File di dalam `naskah-generate-audio/` adalah **naskah final yang langsung diberikan kepada generator TTS**, bukan dokumen panduan kerja. Seluruh isi file harus dapat disalin dan dibuka langsung di generator tanpa membersihkan heading, metadata, atau instruksi. File tersebut hanya boleh berisi kata-kata narasi yang diucapkan dan tag TTS resmi yang didukung provider, bila memang diperlukan.
 
-`naskah-voice.md` adalah sumber utama narasi dan hanya berisi kata-kata yang diucapkan. File provider tidak boleh mengubah, meringkas, menambah, atau menghilangkan narasi. Folder `tag/` hanya dokumen referensi tag resmi; dokumentasi itu tidak boleh disalin ke file siap-generate.
+`naskah.md` adalah sumber utama narasi dan hanya berisi kata-kata yang diucapkan. File provider tidak boleh mengubah, meringkas, menambah, atau menghilangkan narasi. Folder `tag/` hanya dokumen referensi tag resmi; dokumentasi itu tidak boleh disalin ke file siap-generate.
 
 ## Peran AI
 
@@ -36,23 +36,23 @@ Bertindak sebagai penghubung antara naskah final, dokumentasi tag resmi provider
 
 Wajib dibaca dan diterapkan ketika:
 
-- menyusun, memindahkan, atau memeriksa file di `arahan-voice/` untuk video panjang/pendek dan provider tertentu;
-- memeriksa apakah narasi file cocok dengan `naskah-voice.md`;
+- menyusun, memindahkan, atau memeriksa file di `naskah-generate-audio/` untuk video panjang/pendek dan provider tertentu;
+- memeriksa apakah narasi file cocok dengan `naskah.md`;
 - memeriksa atau merevisi tag TTS ekspresi, vokalisasi, delivery, pacing, karakter, atau efek suara;
 - memastikan file siap-generate hanya berisi narasi dan tag resmi inline;
 - memastikan tidak ada heading, metadata, instruksi pemilihan suara, atau catatan teknis di file tersebut;
-- membuat atau membandingkan lebih dari satu file `arahan-voice/` untuk penyedia berbeda dan memastikan semuanya memakai arahan universal yang sama;
+- membuat atau membandingkan lebih dari satu file `naskah-generate-audio/` untuk penyedia berbeda dan memastikan semuanya memakai arahan universal yang sama;
 - menentukan tag atau mekanisme untuk provider tertentu setelah membaca dokumentasi resminya;
 - memeriksa sinkronisasi performa voice-over dengan narasi dan aksi visual.
 
 ## Sumber dan batas file
 
-- `naskah-voice.md`: sumber kebenaran kata-kata yang diucapkan. Hanya teks ucapan final; tanpa tag TTS, arahan suara, label pembicara, timestamp, heading, metadata, atau catatan produksi.
-- `arahan-voice/arahan-audio-<provider>.md`: file TTS final siap tempel. Berisi seluruh narasi yang sama dengan `naskah-voice.md` ditambah tag TTS resmi inline bila diperlukan. Tidak boleh mengubah, meringkas, menambah, atau menghilangkan kata-kata narasi. Tidak boleh ada heading, judul, nama provider/model, instruksi pemilihan suara, penjelasan teknis, metadata, timestamp, nomor segmen, label pembicara, tabel/daftar tag, contoh penggunaan, JSON/konfigurasi generator, arahan visual, musik, ambience, SFX adegan, atau editing. File ini harus langsung bisa ditempel ke generator.
+- `naskah.md`: sumber kebenaran kata-kata yang diucapkan. Hanya teks ucapan final; tanpa tag TTS, arahan suara, label pembicara, timestamp, heading, metadata, atau catatan produksi.
+- `naskah-generate-audio/generate-<provider>.md`: file TTS final siap tempel. Berisi seluruh narasi yang sama dengan `naskah.md` ditambah tag TTS resmi inline bila diperlukan. Tidak boleh mengubah, meringkas, menambah, atau menghilangkan kata-kata narasi. Tidak boleh ada heading, judul, nama provider/model, instruksi pemilihan suara, penjelasan teknis, metadata, timestamp, nomor segmen, label pembicara, tabel/daftar tag, contoh penggunaan, JSON/konfigurasi generator, arahan visual, musik, ambience, SFX adegan, atau editing. File ini harus langsung bisa ditempel ke generator.
 - `tag/`: dokumentasi referensi tag resmi masing-masing provider. Dokumentasi tag tidak boleh disalin ke file siap-generate. Jangan mencampur tag antarprovider.
 - `arahan-video.md`: sumber storyboard dan arahan visual, bukan input TTS. Jika SFX harus muncul tepat pada kata/frasa tertentu yang diucapkan narator, pemicu dan posisi presisinya wajib dicatat di sini sebagai bagian sinkronisasi adegan.
 - `arahan-animasi.md`: sumber arahan musik latar, ambience, SFX umum, realisasi teknis SFX terikat narasi, sinkronisasi audio adegan, dan mixing. Untuk SFX yang terikat pada ucapan, dokumen ini mengikuti pemicu di `arahan-video.md` dan tidak boleh menggesernya. Skill ini tidak mengatur produksi audio adegan secara rinci; semua arahan tersebut bukan bagian file TTS.
-- `tag/tag_elevenLabs.md` dan `tag/tag_google.md`: baca seluruh isi keduanya pada sesi kerja saat ini sebelum menyusun, memeriksa, atau mengubah file di `arahan-voice/`. Bila ada penyedia lain, baca juga dokumentasi tag resminya. Jangan mengandalkan ingatan, ringkasan, atau daftar tag dari percakapan sebelumnya.
+- `tag/tag_elevenLabs.md` dan `tag/tag_google.md`: baca seluruh isi keduanya pada sesi kerja saat ini sebelum menyusun, memeriksa, atau mengubah file di `naskah-generate-audio/`. Bila ada penyedia lain, baca juga dokumentasi tag resminya. Jangan mengandalkan ingatan, ringkasan, atau daftar tag dari percakapan sebelumnya.
 - Bila satu topik memiliki beberapa file provider, semuanya harus diturunkan dari naskah dan satu arahan universal yang sama; perbedaan hanya sintaks, format tag, dan mekanisme pengaturan.
 - Simpan audio hasil generate dan seluruh media di luar repository.
 
@@ -60,7 +60,7 @@ Catatan: jangan memakai referensi `tag_voice.md` di root; file itu sudah tidak a
 
 ## Format file siap-generate
 
-- Simpan satu file per provider/situs di `<topik>/arahan-voice/` dengan nama `arahan-audio-<provider>.md`, mis. `arahan-audio-google-ai-studio.md` atau `arahan-audio-elevenlabs.md`.
+- Simpan satu file per provider/situs di `<topik>/naskah-generate-audio/` dengan nama `generate-<provider>.md`, mis. `generate-google-ai-studio.md` atau `generate-elevenlabs.md`.
 - Bila topik memiliki beberapa provider, semua file memakai naskah dan arahan universal yang sama; perbedaan hanya sintaks, format tag, dan mekanisme pengaturan.
 - Isi file adalah teks biasa: paragraf narasi, opsional tag inline. Jangan gunakan heading, blok kode, JSON, tabel, daftar tag, atau contoh.
 - Jangan memasukkan judul, nama provider/model, instruksi pemilihan suara, gaya/voice, parameter, timestamp, nomor segmen, label pembicara, atau catatan produksi.
@@ -70,13 +70,13 @@ Catatan: jangan memakai referensi `tag_voice.md` di root; file itu sudah tidak a
 
 ## Pembagian tanggung jawab
 
-- `naskah-voice.md`: sumber narasi; hanya kata-kata yang diucapkan; tanpa tag atau instruksi.
-- `arahan-voice/arahan-audio-<provider>.md`: narasi final identik dengan naskah + tag resmi inline bila perlu; siap tempel ke provider tersebut.
+- `naskah.md`: sumber narasi; hanya kata-kata yang diucapkan; tanpa tag atau instruksi.
+- `naskah-generate-audio/generate-<provider>.md`: narasi final identik dengan naskah + tag resmi inline bila perlu; siap tempel ke provider tersebut.
 - `tag/`: dokumentasi referensi tag resmi; bukan input generate.
 - `arahan-video.md`: arahan visual; bukan input TTS.
 - `arahan-video.md`: penentu pemicu SFX yang harus tepat mengikuti kata/frasa narator.
 - `arahan-animasi.md`: arahan musik, ambience, SFX umum, realisasi teknis SFX terikat narasi, sinkronisasi, mixing, dan perilaku gerak; bukan input TTS. Untuk SFX terikat narasi, titik pemicu tetap mengikuti `arahan-video.md`.
-- Model rujukan struktur file video panjang: `video_panjang/ibnbattuta/` — `naskah-voice.md` sebagai sumber narasi, `arahan-voice/` per provider untuk TTS final, `arahan-video.md` untuk arahan visual, dan `arahan-animasi.md` untuk audio pendukung.
+- Model rujukan struktur file video panjang: `video_panjang/ibnbattuta/` — `naskah.md` sebagai sumber narasi, `naskah-generate-audio/` per provider untuk TTS final, `arahan-video.md` untuk arahan visual, dan `arahan-animasi.md` untuk audio pendukung.
 
 ## Aturan penempatan tag
 
@@ -116,7 +116,7 @@ Model arahan universal untuk setiap bagian naskah:
 
 Contoh: naskah "Ah... ternyata begitu. Saya tidak menyangka!" berarti "Ah..." diucapkan terkejut atau sesuai konteks; setelah itu nada berubah menjadi kesal; "ternyata begitu. Saya tidak menyangka!" disampaikan kesal; urutan terkejut → kesal; perubahan tepat setelah "Ah..."; tanpa emosi tambahan.
 
-Arahan universal adalah artefak perencanaan/audit, bukan isi `naskah-voice.md`. Naskah tetap hanya kata-kata yang diucapkan; universal dan tag tidak boleh masuk ke file itu.
+Arahan universal adalah artefak perencanaan/audit, bukan isi `naskah.md`. Naskah tetap hanya kata-kata yang diucapkan; universal dan tag tidak boleh masuk ke file itu.
 
 ### ElevenLabs
 
@@ -143,9 +143,9 @@ Arahan universal adalah artefak perencanaan/audit, bukan isi `naskah-voice.md`. 
 
 ### Sinkronisasi dengan naskah master
 
-- `naskah-voice.md` satu-satunya sumber kata-kata yang diucapkan.
+- `naskah.md` satu-satunya sumber kata-kata yang diucapkan.
 - File provider tidak boleh mengubah, menambah, mengurangi, atau mengurutkan ulang kata-kata naskah.
-- Tag/instruksi TTS boleh ditambahkan sebelum bagian ucapan yang dipengaruhi; tag tidak boleh masuk ke `naskah-voice.md`.
+- Tag/instruksi TTS boleh ditambahkan sebelum bagian ucapan yang dipengaruhi; tag tidak boleh masuk ke `naskah.md`.
 - Pertahankan urutan ucapan, lokasi perubahan emosi, jeda, dan penekanan.
 - Jika naskah berubah, turunkan ulang semua file provider dari naskah baru dan arahan universal yang sama; jangan memperbarui satu file saja.
 - Periksa juga `kerangka.md` bila naskah berubah struktur/alur; perbarui kerangka agar sesuai naskah terbaru.
@@ -170,8 +170,8 @@ Jangan menambahkan vokalisasi atau efek suara yang tidak sesuai adegan. Jangan m
 
 ## Prosedur penyusunan dan audit
 
-1. Tentukan provider target dan model TTS; baca seluruh dokumentasi tag resmi provider (`tag_elevenLabs.md`, `tag_google.md`, atau dokumentasi penyedia lain). Pilih file yang ada di `arahan-voice/` dengan nama `arahan-audio-<provider>.md`; jangan membuat file provider baru hanya untuk variasi.
-2. Baca `naskah-voice.md` final secara lengkap.
+1. Tentukan provider target dan model TTS; baca seluruh dokumentasi tag resmi provider (`tag_elevenLabs.md`, `tag_google.md`, atau dokumentasi penyedia lain). Pilih file yang ada di `naskah-generate-audio/` dengan nama `generate-<provider>.md`; jangan membuat file provider baru hanya untuk variasi.
+2. Baca `naskah.md` final secara lengkap.
 3. Susun atau verifikasi satu arahan universal: urutan ekspresi, lokasi perubahan, emosi/intensitas, penekanan, tempo/karakter, jeda, vokalisasi, dan keberlanjutan.
 4. Petakan setiap paragraf naskah ke file provider. Pastikan urutan, jumlah paragraf, dan kata-kata sama.
 5. Terapkan arahan universal ke setiap elemen dengan tag/mekanisme yang benar-benar didukung; tempatkan pada bagian ucapan yang tepat; sesuaikan sintaks per provider.
@@ -183,7 +183,7 @@ Jangan menambahkan vokalisasi atau efek suara yang tidak sesuai adegan. Jangan m
 
 ## Pemeriksaan mutu
 
-- Narasi file identik dengan `naskah-voice.md`: kata, urutan, dan tanda baca sama; tag tidak dihitung sebagai narasi.
+- Narasi file identik dengan `naskah.md`: kata, urutan, dan tanda baca sama; tag tidak dihitung sebagai narasi.
 - Tidak ada heading, judul, metadata, nama provider/model, instruksi pemilihan suara, penjelasan teknis, timestamp, nomor segmen, label pembicara, tabel/daftar tag, contoh, JSON/konfigurasi, arahan visual, musik, atau editing.
 - Semua tag berasal dari dokumentasi resmi provider yang sesuai dan ditempel inline pada bagian yang dipengaruhi.
 - Format tag benar untuk provider (`[...]` untuk ElevenLabs, `<...>` untuk Gemini); tidak ada campuran format atau tag antarprovider.
@@ -205,14 +205,14 @@ Jangan menambahkan vokalisasi atau efek suara yang tidak sesuai adegan. Jangan m
 
 ## Batas repository
 
-- `arahan-voice/` dan `naskah-voice.md` adalah teks produksi; simpan di folder topik sesuai struktur repository.
+- `naskah-generate-audio/` dan `naskah.md` adalah teks produksi; simpan di folder topik sesuai struktur repository.
 - Audio hasil generate, musik, efek suara, dan video disimpan lokal di luar repository.
 - Jangan menaruh media biner di repository dan jangan membuat folder `shorts/`.
 
 ## Gotchas
 
-- Menaruh heading, judul, metadata, nama provider/model, instruksi pemilihan suara, penjelasan teknis, timestamp, nomor segmen, label pembicara, tabel/daftar tag, contoh, JSON/konfigurasi, arahan visual, musik, atau editing di file `arahan-voice/`.
-- Menaruh tag TTS di `naskah-voice.md`.
+- Menaruh heading, judul, metadata, nama provider/model, instruksi pemilihan suara, penjelasan teknis, timestamp, nomor segmen, label pembicara, tabel/daftar tag, contoh, JSON/konfigurasi, arahan visual, musik, atau editing di file `naskah-generate-audio/`.
+- Menaruh tag TTS di `naskah.md`.
 - Membuat tag baru, menerjemahkan tag, atau mengubah ejaan/kurung tag.
 - Memakai tag dari provider yang tidak dipakai atau mencampur ElevenLabs/Gemini tanpa pemisahan.
 - Menganggap `<short pause>` atau tag `<...>` otomatis tersedia di semua provider; memakai `[...]` di Gemini atau `<...>` di ElevenLabs.

@@ -10,10 +10,10 @@ metadata:
 
 ## Model rujukan: video_panjang/ibnbattuta
 
-Folder `video_panjang/ibnbattuta/` adalah model rujukan WAJIB untuk generate **semua konten di folder `video_panjang/`** (tidak hanya video panjang, melainkan semua topik di dalamnya, termasuk `kertas`, `gajah-mada`, dan topik yang akan ditambahkan). Semua file produksi (`brief.md`, `naskah-voice.md`, `kerangka.md`, `riset-sumber.md`, `arahan-video.md`) harus final dan audit tahap 3 berstatus `LULUS` sebelum generate dimulai. Pola file yang harus diikuti di setiap topik `video_panjang/`:
+Folder `video_panjang/ibnbattuta/` adalah model rujukan WAJIB untuk generate **semua konten di folder `video_panjang/`** (tidak hanya video panjang, melainkan semua topik di dalamnya, termasuk `gajah-mada`, dan topik yang akan ditambahkan). Semua file produksi (`brief.md`, `naskah.md`, `kerangka.md`, `riset-sumber.md`, `arahan-video.md`) harus final dan audit tahap 3 berstatus `LULUS` sebelum generate dimulai. Pola file yang harus diikuti di setiap topik `video_panjang/`:
 
 - `brief.md` — frontmatter (`topic`, `format`, `stance`, `output_pair`), Standar Istilah & Batas Format, Aturan Wajib untuk Kilo Code;
-- `naskah-voice.md` — sumber kebenaran semua ucapan, teks murni tanpa judul/heading/metadata/timestamp/label pembicara/arahan emosi/visual/kamera/musik/efek suara/prompt/catatan produksi/tag audio;
+- `naskah.md` — sumber kebenaran semua ucapan, teks murni tanpa judul/heading/metadata/timestamp/label pembicara/arahan emosi/visual/kamera/musik/efek suara/prompt/catatan produksi/tag audio;
 - `kerangka.md` — Brief (asumsi) dan Struktur bagian dengan tujuan, durasi perkiraan, dan sumber klaim;
 - `riset-sumber.md` — klaim terverifikasi dengan status, bukti, batasan, dan sumber yang dibuka langsung;
 - `metadata.md` — metadata publikasi (judul, deskripsi, tag, kategori, playlist, subtitle);
@@ -22,7 +22,7 @@ Folder `video_panjang/ibnbattuta/` adalah model rujukan WAJIB untuk generate **s
 - `naskah-generate-audio/generate-aistudio.md` / `generate-elevenlabs.md` — file siap-generate TTS per provider;
 - `pertanyaan/Q01–Q15.md` dan `riset/Q01–Q15.answer.md` — pasangan riset.
 
-Topik yang sudah ada (`kertas`, `gajah-mada`) yang belum lengkap terhadap pola di atas wajib diperbarui agar konsisten dengan model `video_panjang/ibnbattuta/`.
+Topik yang sudah ada (`gajah-mada`) yang belum lengkap terhadap pola di atas wajib diperbarui agar konsisten dengan model `video_panjang/ibnbattuta/`.
 
 ## Tujuan
 
@@ -47,10 +47,10 @@ Jangan gunakan untuk: menulis/merevisi naskah voice (`naskah-voice`); menyusun s
 ## Prasyarat dan gerbang
 
 1. Brief jelas: panjang/pendek, master/clipping, durasi, rasio, audiens, bahasa, jumlah pembicara, batasan.
-2. `naskah-voice.md` final (`NASKAH_FINAL`) dan `arahan-video.md` final (`ARAHAN_FINAL`) ada dan utuh.
+2. `naskah.md` final (`NASKAH_FINAL`) dan `arahan-video.md` final (`ARAHAN_FINAL`) ada dan utuh.
 3. Analisis keselarasan tahap 3 berstatus `LULUS` dengan temuan/bukti. Jika `GAGAL`/belum ada, hentikan dan perbaiki dulu; jangan generate.
 4. Alat dan jalur output lokal di luar repository tersedia; tentukan alat per kebutuhan dan bahwa output dapat diverifikasi.
-5. Kontinuitas properti visual dan daftar tag model tersedia. Untuk audio, baca seluruh `tag/tag_elevenLabs.md` dan `tag/tag_google.md` sesuai model. Bila ada lebih dari satu file `arahan-voice/` pada topik, semua file harus memakai naskah dan satu arahan universal yang sama; perbedaan hanya sintaks/format/mekanisme.
+5. Kontinuitas properti visual dan daftar tag model tersedia. Untuk audio, baca seluruh `tag/tag_elevenLabs.md` dan `tag/tag_google.md` sesuai model. Bila ada lebih dari satu file `naskah-generate-audio/` pada topik, semua file harus memakai naskah dan satu arahan universal yang sama; perbedaan hanya sintaks/format/mekanisme.
 6. Jika clipping dari master: master dan konteks segmen tersedia; generate ulang hanya segmen yang perlu.
 
 Jika prasyarat tidak terpenuhi, jelaskan yang kurang dan hentikan bagian yang bergantung padanya. Jangan klaim generate dimulai/selesai hanya karena prompt/skrip ditulis.
@@ -66,7 +66,7 @@ Ketiga keluaran wajib dilaporkan bersama hasil pemeriksaan. Jika satu keluaran t
 
 ## Alur kerja
 
-1. **Baca sumber.** Baca naskah final, arahan video, `kerangka.md` bila ada, dan file TTS final di `arahan-voice/` lengkap. Petakan bagian/adegan/klip ke teks ucapan, prompt visual, tag audio, timing, transisi. Pastikan tidak ada narasi di arahan yang tidak ada di naskah dan `kerangka.md` merepresentasikan struktur naskah terbaru tanpa bagian usang/hilang.
+1. **Baca sumber.** Baca naskah final, arahan video, `kerangka.md` bila ada, dan file TTS final di `naskah-generate-audio/` lengkap. Petakan bagian/adegan/klip ke teks ucapan, prompt visual, tag audio, timing, transisi. Pastikan tidak ada narasi di arahan yang tidak ada di naskah dan `kerangka.md` merepresentasikan struktur naskah terbaru tanpa bagian usang/hilang.
 2. **Rencana generate.** Tentukan urutan/ketergantungan: voice dasar timing; visual mengikuti shot; musik/efek setelah bentuk adegan jelas; assembly terakhir. Pisahkan pekerjaan independen agar paralel bila alat mendukung. Tetapkan satu aksi utama per klip, hindari generate berlebih.
 3. **Generate voice.** Salin kata-kata dari naskah tanpa mengubah isi; tempel tag resmi inline hanya di file TTS final dan hanya dari provider yang dipakai. Gunakan model suara/voice sesuai brief; jangan campur tag ElevenLabs/Gemini tanpa pemisahan. Semua file provider pada topik memakai naskah dan arahan universal yang sama; perbedaan hanya sintaks/format/mekanisme. Periksa pengucapan, jeda, panjang segmen.
 4. **Generate visual.** Jalankan prompt/shot sesuai arahan; jaga konsistensi karakter, lokasi, properti, palet, gaya. Untuk animasi Cairo, ikuti `render-animasi-cairo` dan renderer proyek; jangan membuat renderer/helper baru bila yang ada sesuai. Simpan aset di luar repository.
@@ -91,12 +91,12 @@ Sertakan skill yang dipakai, input final yang dipakai, alat/command generate, da
 
 - `naskah-voice`: sumber kata ucapan final.
 - `video-panjang-arahan-video` / `video-pendek-arahan-video`: sumber shot, prompt, timing, kontinuitas.
-- `audio-voice-over`: file TTS final di `arahan-voice/` per provider (narasi + tag resmi) dan dokumentasi tag di `tag/`.
+- `audio-voice-over`: file TTS final di `naskah-generate-audio/` per provider (narasi + tag resmi) dan dokumentasi tag di `tag/`.
 - `verifikasi-fakta-dan-sumber`: batas klaim dan konteks faktual.
 - `render-animasi-cairo`: implementasi/rendering Cairo bila relevan, termasuk skrip Python lengkap dan skill referensi per video.
 - `produksi-video-konsisten`: gerbang empat tahap dan status `LULUS`.
 - `panduan-pembuatan-skill` dan `skill-index`: bila membuat skill referensi per video baru dan mendaftarkannya ke indeks.
-- Model rujukan generate video panjang: `video_panjang/ibnbattuta/` — semua file produksi (brief.md, naskah-voice.md, kerangka.md, riset-sumber.md, arahan-video.md) harus final dan audit tahap 3 berstatus `LULUS` sebelum generate dimulai.
+- Model rujukan generate video panjang: `video_panjang/ibnbattuta/` — semua file produksi (brief.md, naskah.md, kerangka.md, riset-sumber.md, arahan-video.md) harus final dan audit tahap 3 berstatus `LULUS` sebelum generate dimulai.
 
 ## Gotchas
 

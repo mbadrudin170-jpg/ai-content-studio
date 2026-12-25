@@ -8,13 +8,13 @@ metadata:
 
 ## Model rujukan: video_panjang/ibnbattuta
 
-Folder `video_panjang/ibnbattuta/` adalah model rujukan WAJIB untuk **semua konten di folder `video_panjang/`** (tidak hanya video pendek, melainkan semua topik di dalamnya, termasuk `kertas`, `gajah-mada`, dan topik yang akan ditambahkan). Setiap file di setiap topik `video_panjang/` harus mengikuti pola, struktur, dan standar file yang ditetapkan di `video_panjang/ibnbattuta/`, agar konsisten sepenuhnya sebagai rujukan tunggal.
+Folder `video_panjang/ibnbattuta/` adalah model rujukan WAJIB untuk **semua konten di folder `video_panjang/`** (tidak hanya video pendek, melainkan semua topik di dalamnya, termasuk `gajah-mada`, dan topik yang akan ditambahkan). Setiap file di setiap topik `video_panjang/` harus mengikuti pola, struktur, dan standar file yang ditetapkan di `video_panjang/ibnbattuta/`, agar konsisten sepenuhnya sebagai rujukan tunggal.
 
 Pola file yang harus diikuti di setiap topik `video_panjang/`:
 
 - `brief.md` — frontmatter (`topic`, `format`, `stance`, `output_pair`), Standar Istilah & Batas Format, Aturan Wajib untuk Kilo Code;
 - `metadata.md` — metadata publikasi (judul, deskripsi, tag, kategori, playlist, subtitle);
-- `naskah-voice.md` — sumber kebenaran semua ucapan, teks murni tanpa judul/heading/metadata/timestamp/label pembicara/arahan emosi/visual/kamera/musik/efek suara/prompt/catatan produksi/tag audio;
+- `naskah.md` — sumber kebenaran semua ucapan, teks murni tanpa judul/heading/metadata/timestamp/label pembicara/arahan emosi/visual/kamera/musik/efek suara/prompt/catatan produksi/tag audio;
 - `kerangka.md` — Brief (asumsi) dan Struktur bagian dengan tujuan, durasi perkiraan, dan sumber klaim;
 - `riset-sumber.md` — klaim terverifikasi dengan status, bukti, batasan, dan sumber yang dibuka langsung;
 - `generate-video/arahan-video.md` — panduan kontinuitas, struktur per adegan, pemeriksaan sinkronisasi `LULUS`/`GAGAL` (jika ada arahan visual);
@@ -22,7 +22,7 @@ Pola file yang harus diikuti di setiap topik `video_panjang/`:
 - `naskah-generate-audio/generate-aistudio.md` / `generate-elevenlabs.md` — file siap-generate TTS per provider (jika diperlukan);
 - `pertanyaan/Q01–Q15.md` dan `riset/Q01–Q15.answer.md` — pasangan pertanyaan dan jawaban riset (jika diperlukan).
 
-Topik yang sudah ada (`kertas`, `gajah-mada`) yang belum lengkap terhadap pola di atas wajib diperbarui agar konsisten dengan model `video_panjang/ibnbattuta/`.
+Topik yang sudah ada (`gajah-mada`) yang belum lengkap terhadap pola di atas wajib diperbarui agar konsisten dengan model `video_panjang/ibnbattuta/`.
 
 # Skill Arahan Visual Video Pendek
 
@@ -32,8 +32,8 @@ Mengubah naskah voice pendek final menjadi rencana visual yang dapat diproduksi,
 
 ## Ketergantungan naskah
 
-- Mulai tahap arahan video hanya setelah `naskah-voice.md` selesai direvisi dan ditandai `NASKAH_FINAL`.
-- Baca `naskah-voice.md` secara lengkap sebelum membuat arahan.
+- Mulai tahap arahan video hanya setelah `naskah.md` selesai direvisi dan ditandai `NASKAH_FINAL`.
+- Baca `naskah.md` secara lengkap sebelum membuat arahan.
 - File voice adalah sumber kebenaran semua kata yang diucapkan.
 - Kutipan narasi harus disalin persis sebagai penanda sinkronisasi.
 - Jangan menambahkan, mengubah, memparafrasekan, atau meringkas narasi.
@@ -135,7 +135,7 @@ Gunakan struktur yang memudahkan produksi dan pencarian:
 Tujuan bagian dan rentang waktu.
 
 #### Adegan 1 — [Fungsi adegan]
-**Kutipan voice:** "Teks persis dari naskah-voice.md."
+**Kutipan voice:** "Teks persis dari naskah.md."
 
 - Subjek dan aksi:
 - Ekspresi/bahasa tubuh:

@@ -10,19 +10,19 @@ metadata:
 
 ## Model rujukan: video_panjang/ibnbattuta
 
-Folder `video_panjang/ibnbattuta/generate-video/arahan-video.md` adalah model rujukan WAJIB untuk **semua konten di folder `video_panjang/`** (tidak hanya arahan video panjang, melainkan semua topik di dalamnya, termasuk `kertas`, `gajah-mada`, dan topik yang akan ditambahkan). Setiap file di setiap topik `video_panjang/` harus mengikuti pola, struktur, dan standar file yang ditetapkan di `video_panjang/ibnbattuta/`, agar konsisten sepenuhnya sebagai rujukan tunggal.
+Folder `video_panjang/ibnbattuta/generate-video/arahan-video.md` adalah model rujukan WAJIB untuk **semua konten di folder `video_panjang/`** (tidak hanya arahan video panjang, melainkan semua topik di dalamnya, termasuk `gajah-mada`, dan topik yang akan ditambahkan). Setiap file di setiap topik `video_panjang/` harus mengikuti pola, struktur, dan standar file yang ditetapkan di `video_panjang/ibnbattuta/`, agar konsisten sepenuhnya sebagai rujukan tunggal.
 
 Pola file yang harus diikuti di setiap topik `video_panjang/`:
 
 - `brief.md` — ejaan tokoh standar (Ibnu Battuta, Rihla, Ibn Juzayy), format YouTube long-form 16:9 + Shorts 9:16, safe zone UI YouTube, tag klaim `[FAKTA]` / `[KLAIM CATATAN]` / `[BELUM TERKONFIRMASI]`, larangan mengarang detail biografi, penanda `[ILUSTRASI AI]` untuk rekonstruksi;
-- `naskah-voice.md` — sumber kebenaran semua ucapan, gaya percakapan Bahasa Indonesia;
+- `naskah.md` — sumber kebenaran semua ucapan, gaya percakapan Bahasa Indonesia;
 - `kerangka.md` — pembagian bagian dengan tujuan, durasi perkiraan, dan sumber klaim;
 - `riset-sumber.md` — klaim terverifikasi dengan status, bukti, batasan, dan sumber yang dibuka langsung;
 - `metadata.md` — metadata publikasi (judul, deskripsi, tag, kategori, playlist, subtitle);
 - `generate-video/arahan-video.md` — panduan kontinuitas (karakter pada tiga usia, pakaian, lokasi, palet warna, bahasa kamera, visual abstrak, musik, ambience), struktur per adegan (kutipan voice persis, subjek dan aksi, ekspresi/bahasa tubuh, latar dan suasana, pencahayaan/warna, kamera/komposisi, gerakan animasi, transisi, prompt gambar/keyframe, prompt video, batasan), dan pemeriksaan sinkronisasi dengan status `LULUS`/`GAGAL`;
 - `generate-video/arahan-animasi.md` — pelengkap gerak objek, musik latar, ambience, SFX umum, realisasi teknis SFX, sinkronisasi, mixing.
 
-Topik yang sudah ada (`kertas`, `gajah-mada`) yang belum lengkap terhadap pola di atas wajib diperbarui agar konsisten dengan model `video_panjang/ibnbattuta/`.
+Topik yang sudah ada (`gajah-mada`) yang belum lengkap terhadap pola di atas wajib diperbarui agar konsisten dengan model `video_panjang/ibnbattuta/`.
 
 ## Tujuan
 
@@ -30,8 +30,8 @@ Mengubah naskah voice final menjadi rencana visual yang dapat diproduksi, konsis
 
 ## Ketergantungan naskah
 
-- Mulai tahap arahan video hanya setelah `naskah-voice.md` selesai direvisi dan ditandai `NASKAH_FINAL`.
-- Baca `naskah-voice.md` secara lengkap sebelum membuat arahan.
+- Mulai tahap arahan video hanya setelah `naskah.md` selesai direvisi dan ditandai `NASKAH_FINAL`.
+- Baca `naskah.md` secara lengkap sebelum membuat arahan.
 - File voice adalah sumber kebenaran semua kata yang diucapkan.
 - Kutipan narasi harus disalin persis sebagai penanda sinkronisasi.
 - Jangan menambahkan, mengubah, memparafrasekan, atau meringkas narasi.
@@ -39,7 +39,7 @@ Mengubah naskah voice final menjadi rencana visual yang dapat diproduksi, konsis
 - Sebelum membuat/mengedit arahan, baca `referensi_github/` sebagai referensi sesuai `arahan-video-konsisten`; jangan menyalin kode/naskah mentah.
 
 Semua arahan video panjang harus:
-- Menyalin kutipan voice persis dari `naskah-voice.md` sebagai penanda sinkronisasi.
+- Menyalin kutipan voice persis dari `naskah.md` sebagai penanda sinkronisasi.
 - Memuat panduan kontinuitas karakter, lokasi, properti, palet, gaya, dan transisi yang konsisten antar adegan.
 - Memberikan batasan visual untuk setiap adegan (tidak menambahkan klaim atau detail yang tidak didukung naskah/riset).
 - Menandai rekonstruksi/ilustrasi sebagai `[ILUSTRASI AI]`, bukan rekaman dokumenter asli.
@@ -139,7 +139,7 @@ Gunakan struktur yang memudahkan produksi dan pencarian:
 Tujuan bagian dan rentang waktu.
 
 #### Adegan 1 — [Fungsi adegan]
-**Kutipan voice:** "Teks persis dari naskah-voice.md."
+**Kutipan voice:** "Teks persis dari naskah.md."
 
 - Subjek dan aksi:
 - Ekspresi/bahasa tubuh:

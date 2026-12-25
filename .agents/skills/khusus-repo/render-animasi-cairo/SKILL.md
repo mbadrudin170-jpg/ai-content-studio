@@ -10,7 +10,7 @@ metadata:
 
 ## Model rujukan: video_panjang/ibnbattuta
 
-Folder `video_panjang/ibnbattuta/generate-video/arahan-video.md` adalah model rujukan WAJIB untuk referensi visual **semua konten di folder `video_panjang/`** (tidak hanya video panjang, melainkan semua topik di dalamnya, termasuk `kertas`, `gajah-mada`, dan topik yang akan ditambahkan). Setiap file di setiap topik `video_panjang/` harus mengikuti pola, struktur, dan standar file yang ditetapkan di `video_panjang/ibnbattuta/`, agar konsisten sepenuhnya sebagai rujukan tunggal.
+Folder `video_panjang/ibnbattuta/generate-video/arahan-video.md` adalah model rujukan WAJIB untuk referensi visual **semua konten di folder `video_panjang/`** (tidak hanya video panjang, melainkan semua topik di dalamnya, termasuk `gajah-mada`, dan topik yang akan ditambahkan). Setiap file di setiap topik `video_panjang/` harus mengikuti pola, struktur, dan standar file yang ditetapkan di `video_panjang/ibnbattuta/`, agar konsisten sepenuhnya sebagai rujukan tunggal.
 
 Pola yang harus diikuti di setiap topik `video_panjang/`:
 
@@ -19,7 +19,7 @@ Pola yang harus diikuti di setiap topik `video_panjang/`:
 - Struktur per adegan — kutipan voice persis dari naskah, subjek dan aksi, ekspresi/bahasa tubuh, latar dan suasana, pencahayaan/warna, kamera/komposisi, gerakan animasi, transisi, prompt gambar/keyframe, prompt video, batasan;
 - Pemeriksaan sinkronisasi — status `LULUS`/`GAGAL` sebelum generate.
 
-Topik yang sudah ada (`kertas`, `gajah-mada`) yang belum lengkap terhadap pola di atas wajib diperbarui agar konsisten dengan model `video_panjang/ibnbattuta/`.
+Topik yang sudah ada (`gajah-mada`) yang belum lengkap terhadap pola di atas wajib diperbarui agar konsisten dengan model `video_panjang/ibnbattuta/`.
 
 ## Tujuan
 
@@ -35,7 +35,7 @@ Menjaga karakter, objek, latar, dan gaya animasi tetap sesuai rancangan melalui 
 4. Gunakan pola fungsi dan helper yang kompatibel dengan renderer PyCairo proyek.
 5. Pisahkan referensi yang dapat digunakan ulang dari arahan yang khusus untuk satu topik.
 6. Jangan membuat file media sebagai keluaran default; skrip Python lengkap boleh menjadi output standar untuk video animasi procedural.
-7. Jangan mengubah naskah voice melalui dokumen atau kode visual. `naskah-voice.md` tetap sumber kebenaran ucapan.
+7. Jangan mengubah naskah voice melalui dokumen atau kode visual. `naskah.md` tetap sumber kebenaran ucapan.
 8. Semua hasil render dan media disimpan lokal di luar repository.
 
 ## Kapan wajib digunakan
@@ -161,7 +161,7 @@ Jangan menganggap nama, parameter, atau implementasi helper di atas pasti tersed
 
 ## Sinkronisasi visual dan naskah
 
-1. `naskah-voice.md` adalah sumber kebenaran semua kata yang diucapkan.
+1. `naskah.md` adalah sumber kebenaran semua kata yang diucapkan.
 2. Kutipan narasi di `arahan-video.md` harus identik dengan naskah final.
 3. Kode visual tidak boleh menambahkan dialog, narasi, atau teks seolah-olah diucapkan.
 4. Setiap bagian naskah harus memiliki cakupan visual yang sesuai.
