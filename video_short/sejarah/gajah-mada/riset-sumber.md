@@ -66,7 +66,7 @@ Kutipan Pararaton yang menjadi dasar daftar wilayah tidak memberikan tanggal Mas
 
 ## 3. Makna amukti palapa
 
-Kajian Dwi Susanto, Deivy Nur Setyowati, dan Ayu Firmansih (Suluk, Vol. 2 No. 1, Maret 2020) membahas beberapa penafsiran istilah \`amukti palapa\`. Dengan merujuk Kamus Jawa Kuna Indonesia karya P.J. Zoetmulder, artikel itu mencatat rentang makna kata \`palapa\`, antara lain kesenangan, ketenangan, keuntungan/kegunaan, dan rehat. Makna frasa secara keseluruhan masih dibahas oleh peneliti.
+Kajian Dwi Susanto, Deivy Nur Setyowati, dan Ayu Firmaningsih (Suluk, Vol. 2 No. 1, Maret 2020) membahas beberapa penafsiran istilah \`amukti palapa\`. Dengan merujuk Kamus Jawa Kuna Indonesia karya P.J. Zoetmulder, artikel itu mencatat rentang makna kata \`palapa\`, antara lain kesenangan, ketenangan, keuntungan/kegunaan, dan rehat. Makna frasa secara keseluruhan masih dibahas oleh peneliti.
 
 **Keputusan naskah:** gunakan "sering ditafsirkan sebagai menikmati kesenangan atau beristirahat" dan tambahkan bahwa maknanya diperdebatkan. Hindari menyebut "puasa", "pantangan", atau "buah palapa" sebagai arti pasti tanpa menjelaskan bahwa itu adalah tafsir tertentu.
 
