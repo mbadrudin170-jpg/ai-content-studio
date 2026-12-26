@@ -229,6 +229,8 @@ Setiap revisi bermakna pada materi suatu konten harus memiliki jejak pembelajara
 4. Ketika konten berikutnya memberi bukti baru, periksa kembali pelajaran lama. Pertahankan riwayat; koreksi atau tandai pelajaran yang tidak berlaku lagi dengan alasan yang jelas.
 5. Sintesis lintas konten secara berkala atau ketika pola berulang terlihat. Naikkan hanya pelajaran yang berulang, tervalidasi, dan berlaku umum ke skill terkait. Hindari menambah aturan skill untuk satu kasus yang belum terbukti.
 6. Jangan membuat `catatan-revisi.md` kosong hanya untuk memenuhi prosedur. Buat file ketika revisi bermakna pertama terjadi, lalu pertahankan sebagai riwayat yang terus digunakan.
+7. Sebelum produksi konten baru, baca `.agents/knowledge/revisi/indeks.md` bila tersedia dan rangkuman sesuai jenis konten. Terapkan prinsip tervalidasi; perlakukan temuan sementara sebagai hipotesis yang perlu diuji. Buka catatan sumber untuk memahami konteks.
+8. Gunakan `/rangkum-revisi` untuk menyintesis catatan lintas konten dan memperbarui rangkuman. Jangan menyalin seluruh riwayat ke skill atau mengubah rangkuman tanpa memeriksa sumber aslinya.
 
 
 1. Sebelum mengubah materi, periksa file catatan di folder konten tersebut. Jika belum ada, buat `catatan-revisi.md` di folder itu.
