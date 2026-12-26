@@ -1,35 +1,19 @@
 # Arahan Animasi — Prasasti Pucangan (Shorts)
 
-Status: DIISI
+Status: [Isi status: DIISI / KOSONG / DRAFT]
 
 ## Gerak
 
-- Shot pembuka: efek zoom perlahan pada prasasti batu di dalam museum, kamera mundur sedikit untuk menunjukkan konteks vitrin.
-- Detik 3–5: pergerakan panah animasi dari peta Jawa menuju India pada layar, transisi cepat (cut) ke close-up batu prasasti.
-- Detik 5–9: kamera meluncur pada bangunan Indian Museum Kolkata dari luar ke dalam, cut ke prasasti dalam vitrin.
-- Detik 9–13: close-up tulisan prasasti, efek highlight perlahan pada karakter Sanskerta dan Jawa Kuno saat nama bahasa disebutkan.
-- Detik 13–17: ilustrasi silsilah keluarga Airlangga muncul berurutan sesuai generasi, dramatisasi ringan Airlangga muda di hutan kemudian dinobatkan raja, peta Jawa digabungkan secara perlahan.
-- Detik 17–21: ilustrasi Kolonel Mackenzie di Jawa Timur 1812, animasi batu prasasti diangkat dari tanah, timeline 1811–1816 muncul secara bertahap.
-- Detik 21–25: potongan persidangan bilateral, bendera Indonesia dan India berlayap lembut, teks tanggal muncul satu per satu.
-- Detik 25–30: shot penutup prasasti di museum dengan fade-out, teks penutup muncul, panggilan ke video panjang dengan transisi fade.
+[Isi daftar shot per rentang waktu (detik) dengan deskripsi gerak kamera, transisi, dan elemen animasi yang muncul. Setiap shot sebutkan rentang detik, objek utama, jenis gerak (zoom, pan, cut, fade), dan elemen visual yang ditampilkan.]
 
 ## Musik dan ambience
 
-- Musik latar: instrumental dokumenter sejarah, nada rendah dan tenang, tanpa vokal, tempo moderat, konsisten dari awal hingga akhir.
-- Ambience museum: derau latar museum yang ringan (jekakan langkah jarak jauh, suara manusia redup) pada scene museum, dihilangkan pada scene ilustrasi.
-- Volume musik: di bawah voice-over, tidak menutupi narasi.
+[Isi pilihan musik latar (genre, nada, tempo, vokal/tanpa vokal) dan ambience (suara latar scene) beserta aturan volume relatif terhadap voice-over.]
 
 ## SFX
 
-- Bunyi kaca vitrin dibuka/ditutup pada detik pembuka dan penutup (ringan, sekali saja).
-- Bunyi kertas digulung atau peta dibuka pada transisi peta (detik 3–5).
-- Bunyi batu diletakkan atau dikencangkan pada close-up prasasti (detik 5–9).
-- Tidak ada SFX dramatik atau non-vokal yang bersaing dengan voice-over.
+[Isi daftar efek suara yang digunakan, titik waktu (detik) kemunculannya, dan catatan intensitas/sekali atau berulang. Sebutkan juga larangan SFX yang bersaing dengan voice-over.]
 
 ## Sinkronisasi dan mixing
 
-- Voice-over adalah lapisan audio utama, volume paling keras.
-- Musik latar diubah ke volume rendah selama voice-over berbicara, naik sedikit pada jeda visual.
-- SFX diletakkan pada titik yang ditentukan di `arahan-video.md`, tidak bergeser dari pemicu kata/frasa narator.
-- Mixing akhir: suara jernih, tanpa tumpang tindih antara musik, ambience, dan SFX.
-- Semua audio disimpan lokal di luar repository; repository hanya menyimpan arahan teks.
+[Isi aturan sinkronisasi antara voice-over, musik, ambience, dan SFX, termasuk prioritas volume, titik pemicu, dan standar mixing akhir. Catat lokasi penyimpanan audio (di luar repository).]

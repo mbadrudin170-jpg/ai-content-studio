@@ -2,48 +2,47 @@
 
 ## Judul
 
-- **YouTube Shorts:** Prasasti Pucangan: Batu Jawa di Kolkata, Masih Belum Pulang
-- **TikTok/Reels:** Batu dari Jawa yang berada di India — Prasasti Pucangan
+- **YouTube Shorts:** [Isi judul YouTube Shorts]
+- **TikTok/Reels:** [Isi judul TikTok/Reels]
 
 ## Deskripsi
 
-Sebuah batu dari Jawa Timur usianya hampir seribu tahun sekarang disimpan di museum Kolkata, India. Prasasti Pucangan menyimpan catatan terpenting tentang Raja Airlangga. Bagaimana batu ini bisa meninggalkan Jawa, dan apakah akan pulang? Video pendek ini diambil dari video panjang Prasasti Pucangan.
+[Isi deskripsi siap unggah untuk video.]
 
 ## Hashtag
 
-- YouTube: #PrasastiPucangan #SejarahJawa #Airlangga #KolkataStone #WarisanBudaya
-- TikTok: #prasastipucangan #sejarahjawa #airlangga #kolkatastone #warisanbudaya #sejarahindonesia #faktasejarah
-- Reels: #PrasastiPucangan #SejarahJawa #Airlangga #KolkataStone #WarisanBudaya
+- YouTube: [Isi hashtag YouTube]
+- TikTok: [Isi hashtag TikTok]
+- Reels: [Isi hashtag Reels]
 
 ## Tag
 
-Prasasti Pucangan, Sejarah Jawa, Airlangga, Kolkata Stone, Calcutta Stone, Warisan Budaya, Sejarah Indonesia, Indian Museum Kolkata, Repatriasi, Kolonel Mackenzie
+[Isi daftar tag YouTube (kolom Tag), dipisah dari hashtag deskripsi]
 
 ## Kategori
 
-- Pendidikan / Sejarah
+[Isi kategori platform]
 
 ## Playlist
 
-- Sejarah Nusantara
-- Warisan Budaya Indonesia
+[Isi daftar playlist target]
 
 ## Caption
 
-Sebuah batu dari Jawa yang sekarang di India. Prasasti Pucangan menyimpan kisah Raja Airlangga, dan upaya pemulangannya masih berlangsung. Lihat video panjang untuk cerita lengkap.
+[Isi caption siap unggah]
 
 ## Durasi perkiraan
 
-Kurang dari 60 detik (menyesuaikan kecepatan voice-over dan jeda visual)
+[Isi durasi perkiraan]
 
 ## Platform target
 
-YouTube Shorts, TikTok, Instagram Reels
+[Isi platform target]
 
 ## Bahasa
 
-Bahasa Indonesia
+[Isi bahasa konten]
 
 ## Sumber naskah
 
-`video_panjang/prasasti-pucangan/naskah.md` (kalimat diekstrakan secara utuh)
+[Isi path sumber naskah]
