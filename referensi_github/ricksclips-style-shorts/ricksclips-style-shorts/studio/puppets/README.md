@@ -10,16 +10,16 @@ node make.mjs ../example_forge/acting/forge_acting.ts --out <folder>   # an acti
    options: --only <regex of file names>   --no-png (data only)   --jobs N   --keep (keep the .svg)
 ```
 
-| File | What it is |
-|---|---|
-| `engine.ts` | the drawing engine: ink line, paint, the cylinder that wraps clothes around the body, shine |
-| `figure.ts` | one figure from a pose: head, face, body, limbs, hands; `SKULL` is the uneven head outline |
-| `cast.ts` | the characters (`TODOS`): colours, hats, hair, clothes, props. Add yours here by copying one |
-| `poses.ts` | base poses and the pose type (angles of body, head, arms, legs; turn of the body; face) |
-| `keys.ts` | `ev(keys, frame)`: keyframes with easing, so acting is written as a few timed poses |
-| `out.ts` | `sale(...)`: writes the drawings and the data file of a sheet |
-| `cards.ts` | the standing-card sheet |
-| `make.mjs` | the command: bundles a sheet, runs it, rasterises the result |
+| File        | What it is                                                                                   |
+| ----------- | -------------------------------------------------------------------------------------------- |
+| `engine.ts` | the drawing engine: ink line, paint, the cylinder that wraps clothes around the body, shine  |
+| `figure.ts` | one figure from a pose: head, face, body, limbs, hands; `SKULL` is the uneven head outline   |
+| `cast.ts`   | the characters (`TODOS`): colours, hats, hair, clothes, props. Add yours here by copying one |
+| `poses.ts`  | base poses and the pose type (angles of body, head, arms, legs; turn of the body; face)      |
+| `keys.ts`   | `ev(keys, frame)`: keyframes with easing, so acting is written as a few timed poses          |
+| `out.ts`    | `sale(...)`: writes the drawings and the data file of a sheet                                |
+| `cards.ts`  | the standing-card sheet                                                                      |
+| `make.mjs`  | the command: bundles a sheet, runs it, rasterises the result                                 |
 
 A card's `.json` says where things are in the picture (pixels per unit, ground line, centre, boxes of feet and hands); the world
 uses it to stand the card on the floor at the right size (1 unit = 2.68 mm: the blacksmith is 1.75 m).

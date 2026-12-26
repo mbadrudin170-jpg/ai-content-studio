@@ -14,6 +14,7 @@
 Prasasti Pucangan dikenal pula sebagai Calcutta Stone atau Kolkata Stone karena sekarang berada di Indian Museum, Kolkata, India. Kajian Nigel Bullough dan Peter Carey yang diterbitkan dalam The Newsletter 74 (Summer 2016), International Institute for Asian Studies (IIAS), menyebut prasasti ini sebagai sumber dokumenter utama untuk riwayat pemerintahan Airlangga. Kajian itu menyatakan prasasti memberikan kronologi pencapaian Airlangga dan silsilah hingga empat generasi.
 
 **Sumber utama:**
+
 - Bullough, Nigel & Peter Carey, “The Kolkata (Calcutta) Stone and the bicentennial of the British Interregnum in Java, 1811–1816”, IIAS, 2016.
 - https://www.iias.asia/the-newsletter/article/kolkata-calcutta-stone-bicentennial-british-interregnum-java-1811-1816
 
@@ -24,10 +25,12 @@ Menurut IIAS, prasasti ditulis dalam dua bahasa: Sanskerta dan Jawa Kuno. Bagian
 IIAS merangkum narasi prasasti: kerajaan pendahulu Airlangga, Dharmawangsa, mengalami kehancuran pada 1016; Airlangga yang saat itu berusia sekitar 16 tahun menyingkir ke hutan untuk menjalani tapa berat; kemudian ia dinobatkan sebagai raja dan menjalani perjuangan sekitar tujuh tahun untuk menyatukan kembali Jawa.
 
 **Sumber:**
+
 - IIAS 2016: https://www.iias.asia/the-newsletter/article/kolkata-calcutta-stone-bicentennial-british-interregnum-java-1811-1816
 - Lampiran alih aksara dan terjemahan Prasasti Pucangan, Universitas Indonesia: https://lib.ui.ac.id/file?file=digital%2Fold16%2F127258-RB03V118p-Prasasti+Pucangan-Lampiran.pdf
 
 **Catatan kehati-hatian:**
+
 - Usia Airlangga sekitar 16 tahun dan periode perjuangan tujuh tahun mengikuti ringkasan IIAS atas isi prasasti; cari edisi transliterasi/terjemahan untuk memeriksa redaksi lengkap sebelum mengutip.
 - Jangan menyebut narasi prasasti sebagai laporan netral modern. Prasasti kerajaan juga berfungsi sebagai pujian dan legitimasi kekuasaan.
 
@@ -38,10 +41,12 @@ Kajian IIAS menyatakan kedua prasasti batu Jawa yang dibahas—Pucangan dan Sang
 Untuk Pucangan, penulis menyebut kemungkinan Mackenzie menemukannya dalam perjalanan ke kawasan Mojokerto/Jombang pada Maret 1812 dan membawanya ke Surabaya melalui Kali Mas. Namun, penulis secara tegas menyatakan rincian penemuan dan pengiriman ke Kolkata masih belum diketahui. Ada kemungkinan prasasti ikut dalam barang-barang yang dibawa Mackenzie kembali ke India pada Juli 1813 dengan kapal Matilda, tetapi itu bukan kepastian.
 
 **Sumber utama:**
+
 - IIAS 2016, bagian “Proposed restitution of the ‘Kolkata Stone’”: https://www.iias.asia/the-newsletter/article/kolkata-calcutta-stone-bicentennial-british-interregnum-java-1811-1816
 - PDF artikel: https://www.iias.asia/sites/iias/files/nwl_article/2019-05/IIAS_NL74_0405.pdf
 
 **Peringatan penting:**
+
 - Jangan mengatakan Raffles sendiri menemukan prasasti. Kajian akademik IIAS mengidentifikasi Colin Mackenzie sebagai pengumpulnya.
 - Jangan memastikan tanggal tiba di Kolkata.
 - Jangan meminjam detail pengiriman Sangguran/Minto Stone untuk menjelaskan Pucangan. IIAS memberikan riwayat pengiriman Sangguran yang lebih jelas, tetapi menyatakan riwayat Pucangan tidak jelas.
@@ -51,6 +56,7 @@ Untuk Pucangan, penulis menyebut kemungkinan Mackenzie menemukannya dalam perjal
 Sumber pemerintah Indonesia pada 12 November 2024 menyebut Prasasti Pucangan berada di Indian Museum, Kolkata. Laporan media dan pemerintah pada 2026 juga masih menyebut prasasti berada di museum di Kolkata/India.
 
 **Sumber:**
+
 - Balai Media Kebudayaan, Kementerian Kebudayaan, 12 November 2024: https://balaimedia.kemenbud.go.id/en/pena/indonesia-dorong-repatriasi-prasasti-pucangan-dari-india-upaya-pulihkan-identitas-sejarah-dan-warisan-budaya---dpbt0086/
 - ANTARA, 10 Desember 2026: https://www.antaranews.com/berita/5913655/pemerintah-upayakan-pemulangan-prasasti-penting-dari-luar-negeri
 
@@ -65,18 +71,18 @@ Sumber pemerintah Indonesia pada 12 November 2024 menyebut Prasasti Pucangan ber
 
 ## Kronologi Kerja Sementara
 
-| Waktu | Peristiwa | Tingkat kepastian |
-|---|---|---|
-| 1016 M | Kehancuran kerajaan Dharmawangsa menurut ringkasan prasasti | Didukung kajian IIAS |
-| Sekitar 1019–1049 M | Masa pemerintahan Airlangga menurut IIAS | Perkiraan rentang masa pemerintahan |
-| Śaka 959 / 1037 M | Bagian Sanskerta Prasasti Pucangan menurut lampiran UI | Perlu cek edisi akademik lengkap |
-| 6 November 1041 M | Tanggal Śaka 963 pada bagian Jawa Kuno menurut IIAS | Didukung kajian IIAS |
-| Awal 1812 | Colin Mackenzie mengumpulkan prasasti di Jawa Timur | Didukung kajian IIAS |
-| Maret 1812 | Dugaan Mackenzie menemukan Pucangan di sekitar Mojokerto/Jombang | Kemungkinan, bukan kepastian |
-| Juli 1813 | Kemungkinan prasasti ikut dibawa Mackenzie kembali ke India | Kemungkinan, bukan kepastian |
-| 8 November 2024 | Permintaan resmi repatriasi dibahas | Didukung sumber pemerintah |
-| 7 Juni 2026 | Pembicaraan diplomatik dan kendala kewenangan Kolkata diberitakan | Didukung laporan media |
-| 10 Desember 2026 | Upaya repatriasi masih berlangsung | Didukung ANTARA |
+| Waktu               | Peristiwa                                                         | Tingkat kepastian                   |
+| ------------------- | ----------------------------------------------------------------- | ----------------------------------- |
+| 1016 M              | Kehancuran kerajaan Dharmawangsa menurut ringkasan prasasti       | Didukung kajian IIAS                |
+| Sekitar 1019–1049 M | Masa pemerintahan Airlangga menurut IIAS                          | Perkiraan rentang masa pemerintahan |
+| Śaka 959 / 1037 M   | Bagian Sanskerta Prasasti Pucangan menurut lampiran UI            | Perlu cek edisi akademik lengkap    |
+| 6 November 1041 M   | Tanggal Śaka 963 pada bagian Jawa Kuno menurut IIAS               | Didukung kajian IIAS                |
+| Awal 1812           | Colin Mackenzie mengumpulkan prasasti di Jawa Timur               | Didukung kajian IIAS                |
+| Maret 1812          | Dugaan Mackenzie menemukan Pucangan di sekitar Mojokerto/Jombang  | Kemungkinan, bukan kepastian        |
+| Juli 1813           | Kemungkinan prasasti ikut dibawa Mackenzie kembali ke India       | Kemungkinan, bukan kepastian        |
+| 8 November 2024     | Permintaan resmi repatriasi dibahas                               | Didukung sumber pemerintah          |
+| 7 Juni 2026         | Pembicaraan diplomatik dan kendala kewenangan Kolkata diberitakan | Didukung laporan media              |
+| 10 Desember 2026    | Upaya repatriasi masih berlangsung                                | Didukung ANTARA                     |
 
 ## Sumber yang Harus Diprioritaskan
 
@@ -115,15 +121,15 @@ Sumber pemerintah Indonesia pada 12 November 2024 menyebut Prasasti Pucangan ber
 
 ### Pertanyaan dan jawaban riset
 
-| ID | Pertanyaan | Berkas jawaban | Status |
-|---|---|---|---|
-| Q01 | Identitas dan bentuk Prasasti Pucangan | `riset/Q01-identitas-prasasti-pucangan.answer.md` | verified |
-| Q02 | Isi prasasti dan kisah Airlangga | `riset/Q02-isi-prasasti-dan-kisah-airlangga.answer.md` | verified |
-| Q03 | Dua bahasa dan penanggalan 959/963 Śaka | `riset/Q03-dua-bahasa-dan-penanggalan.answer.md` | verified |
-| Q04 | Colin Mackenzie dan atribusi pengumpulan | `riset/Q04-colin-mackenzie-dan-riwayat-pengumpulan.answer.md` | verified |
-| Q05 | Rute pengiriman ke Kolkata | `riset/Q05-rute-pengiriman-ke-kolkata.answer.md` | verified |
-| Q06 | Perbedaan Pucangan dan Sangguran | `riset/Q06-perbedaan-pucangan-dan-sangguran.answer.md` | verified |
-| Q07 | Status repatriasi | `riset/Q07-status-repatriasi-prasasti-pucangan.answer.md` | verified |
+| ID  | Pertanyaan                                               | Berkas jawaban                                                        | Status   |
+| --- | -------------------------------------------------------- | --------------------------------------------------------------------- | -------- |
+| Q01 | Identitas dan bentuk Prasasti Pucangan                   | `riset/Q01-identitas-prasasti-pucangan.answer.md`                     | verified |
+| Q02 | Isi prasasti dan kisah Airlangga                         | `riset/Q02-isi-prasasti-dan-kisah-airlangga.answer.md`                | verified |
+| Q03 | Dua bahasa dan penanggalan 959/963 Śaka                  | `riset/Q03-dua-bahasa-dan-penanggalan.answer.md`                      | verified |
+| Q04 | Colin Mackenzie dan atribusi pengumpulan                 | `riset/Q04-colin-mackenzie-dan-riwayat-pengumpulan.answer.md`         | verified |
+| Q05 | Rute pengiriman ke Kolkata                               | `riset/Q05-rute-pengiriman-ke-kolkata.answer.md`                      | verified |
+| Q06 | Perbedaan Pucangan dan Sangguran                         | `riset/Q06-perbedaan-pucangan-dan-sangguran.answer.md`                | verified |
+| Q07 | Status repatriasi                                        | `riset/Q07-status-repatriasi-prasasti-pucangan.answer.md`             | verified |
 | Q08 | Fungsi sejarah dan legitimasi politik dalam isi prasasti | `riset/Q08-prasasti-sebagai-catatan-sejarah-dan-legitimasi.answer.md` | verified |
 
 ### Sumber akademik tambahan yang dibuka
@@ -136,7 +142,7 @@ Sumber pemerintah Indonesia pada 12 November 2024 menyebut Prasasti Pucangan ber
 
 - Bullough dan Carey (IIAS, 2016) menyebut Colin Mackenzie mengumpulkan Pucangan dan Sangguran pada awal 1812. Mereka menjelaskan Raffles menugaskan Mackenzie untuk mencari contoh tulisan kuno.
 - Balai Media Kebudayaan Kementerian Kebudayaan (12 November 2024) menyebut Raffles menemukan Pucangan dan mengirimkannya kepada Lord Minto. Pernyataan ini berbeda dari uraian IIAS.
-- IIAS secara khusus mengaitkan pengiriman Sangguran ke Kolkata pada April 1813 menggunakan *Matilda* sebagai hadiah dari Raffles kepada Lord Minto. Untuk Pucangan, tanggal, kapal, dan detail pengiriman tidak diketahui secara pasti.
+- IIAS secara khusus mengaitkan pengiriman Sangguran ke Kolkata pada April 1813 menggunakan _Matilda_ sebagai hadiah dari Raffles kepada Lord Minto. Untuk Pucangan, tanggal, kapal, dan detail pengiriman tidak diketahui secara pasti.
 - Sampai dokumen arsip atau bukti primer lain ditemukan, atribusi Raffles sebagai penemu/pengirim Pucangan kepada Lord Minto harus ditandai sebagai keterangan yang bertentangan, bukan fakta final.
 
 ### Pembaruan status repatriasi
@@ -153,16 +159,14 @@ Sumber pemerintah Indonesia pada 12 November 2024 menyebut Prasasti Pucangan ber
 - Skill domain umum `produksi-konten-video` pada indeks bersama tidak berhasil dibaca karena path yang tercantum mengembalikan 404. Skill khusus repository `pertanyaan`, `riset`, `verifikasi-fakta-dan-sumber`, `produksi-video-konsisten`, dan `video-panjang-produksi` digunakan sebagai acuan yang berhasil dibaca.
 - Edisi alih aksara/terjemahan Kern yang tercantum pada catatan riset sebelumnya belum berhasil dibuka langsung melalui tautan UI. Karena itu, penanggalan dan interpretasi lengkap prasasti masih memerlukan pemeriksaan edisi epigrafis primer.
 
-
-
 ## 6. Fungsi politik dan pembacaan kritis isi prasasti
 
-Kajian Tres Sekar Prinanjani, *Prasasti Wukiran* (skripsi, Fakultas Ilmu Pengetahuan Budaya, Universitas Indonesia, 2009), menjelaskan bahwa bagian Sanskerta Prasasti Pucangan berbentuk seloka, memuat silsilah Airlangga dari Pu Sindok, dan berisi pujian yang menyamakan Airlangga dengan para dewa. Kajian tersebut menyebut bagian Jawa Kuno sebagai inti peristiwa yang melatarbelakangi pembuatan prasasti. Dengan demikian, isi prasasti perlu dibaca sebagai sumber sejarah sekaligus dokumen kerajaan yang dapat memuat pengagungan dan legitimasi penguasa.
+Kajian Tres Sekar Prinanjani, _Prasasti Wukiran_ (skripsi, Fakultas Ilmu Pengetahuan Budaya, Universitas Indonesia, 2009), menjelaskan bahwa bagian Sanskerta Prasasti Pucangan berbentuk seloka, memuat silsilah Airlangga dari Pu Sindok, dan berisi pujian yang menyamakan Airlangga dengan para dewa. Kajian tersebut menyebut bagian Jawa Kuno sebagai inti peristiwa yang melatarbelakangi pembuatan prasasti. Dengan demikian, isi prasasti perlu dibaca sebagai sumber sejarah sekaligus dokumen kerajaan yang dapat memuat pengagungan dan legitimasi penguasa.
 
 **Batas interpretasi:** Unsur pujian dan legitimasi tidak otomatis membuktikan bahwa seluruh peristiwa yang dicatat merupakan rekaan. Prasasti tetap menjadi sumber dokumenter penting untuk kronologi dan silsilah Airlangga menurut Bullough dan Carey (IIAS, 2016). Namun, klaim peristiwa, silsilah, pujian, dan simbol politik harus dibedakan dan diuji sesuai jenis buktinya. Riset ini belum membandingkan setiap bait dengan seluruh sumber sezaman yang independen.
 
 **Sumber yang dibuka:**
-- Tres Sekar Prinanjani, *Prasasti Wukiran* (skripsi), Fakultas Ilmu Pengetahuan Budaya, Universitas Indonesia, 2009, bagian pendahuluan. https://lib.ui.ac.id/file?file=digital%2Fold16%2F127257-RB03T365pw-Prasasti+wukiran-Pendahuluan.pdf
-- Nigel Bullough dan Peter Carey, “The Kolkata (Calcutta) Stone and the bicentennial of the British Interregnum in Java, 1811–1816”, IIAS, *The Newsletter* 74, Summer 2016. https://www.iias.asia/the-newsletter/article/kolkata-calcutta-stone-bicentennial-british-interregnum-java-1811-1816
-- Galang Adhi Pradipta, “Alegori Politik ‘Kakawin Arjunawiwāha’: Penokohan Arjuna sebagai Representasi Raja Airlangga”, *Purbawidya*, Vol. 15 No. 1, Juni 2026, hlm. 170–193. https://doi.org/10.55981/purbawidya.2026.15201
 
+- Tres Sekar Prinanjani, _Prasasti Wukiran_ (skripsi), Fakultas Ilmu Pengetahuan Budaya, Universitas Indonesia, 2009, bagian pendahuluan. https://lib.ui.ac.id/file?file=digital%2Fold16%2F127257-RB03T365pw-Prasasti+wukiran-Pendahuluan.pdf
+- Nigel Bullough dan Peter Carey, “The Kolkata (Calcutta) Stone and the bicentennial of the British Interregnum in Java, 1811–1816”, IIAS, _The Newsletter_ 74, Summer 2016. https://www.iias.asia/the-newsletter/article/kolkata-calcutta-stone-bicentennial-british-interregnum-java-1811-1816
+- Galang Adhi Pradipta, “Alegori Politik ‘Kakawin Arjunawiwāha’: Penokohan Arjuna sebagai Representasi Raja Airlangga”, _Purbawidya_, Vol. 15 No. 1, Juni 2026, hlm. 170–193. https://doi.org/10.55981/purbawidya.2026.15201

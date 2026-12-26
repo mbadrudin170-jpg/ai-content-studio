@@ -5,14 +5,14 @@
 
 ## Sumber yang dibuka
 
-1. Nigel Bullough dan Peter Carey, “The Kolkata (Calcutta) Stone and the bicentennial of the British Interregnum in Java, 1811–1816”, *The Newsletter* 74, International Institute for Asian Studies (IIAS), Summer 2016. https://www.iias.asia/the-newsletter/article/kolkata-calcutta-stone-bicentennial-british-interregnum-java-1811-1816
+1. Nigel Bullough dan Peter Carey, “The Kolkata (Calcutta) Stone and the bicentennial of the British Interregnum in Java, 1811–1816”, _The Newsletter_ 74, International Institute for Asian Studies (IIAS), Summer 2016. https://www.iias.asia/the-newsletter/article/kolkata-calcutta-stone-bicentennial-british-interregnum-java-1811-1816
 2. Annisa, “Penggunaan Kronogram di Indonesia, Vietnam, dan Kamboja Abad VII–XIV M: Pendekatan Arkeologis dan Epigrafis”, skripsi, Fakultas Ilmu Pengetahuan Budaya, Universitas Indonesia, 2011, bagian 2.1.1.4, hlm. 24–25. https://lib.ui.ac.id/file?file=digital%2Fold26%2F20289795-T29228-Penggunaan+kronogram-full+text.pdf#page=44
 
 ## Hasil Verifikasi
 
 ### Identitas dan nama
 
-[FAKTA] Prasasti Pucangan juga dikenal sebagai *Calcutta Stone* atau *Kolkata Stone*. Nama tersebut merujuk pada tempat penyimpanannya sekarang, yaitu Indian Museum di Kolkata, India. Sumber IIAS juga menyebutnya sebagai *Kolkata Stone*.
+[FAKTA] Prasasti Pucangan juga dikenal sebagai _Calcutta Stone_ atau _Kolkata Stone_. Nama tersebut merujuk pada tempat penyimpanannya sekarang, yaitu Indian Museum di Kolkata, India. Sumber IIAS juga menyebutnya sebagai _Kolkata Stone_.
 
 ### Bentuk dan bahan
 
@@ -24,7 +24,7 @@
 
 ## Temuan Potensial Konten
 
-- Sebutan *Airlangga Stone* juga muncul dalam sumber pemerintah Indonesia. Ini bisa membantu memperkenalkan hubungan prasasti dengan Raja Airlangga, tetapi jangan menyebutnya sebagai satu-satunya nama resmi.
+- Sebutan _Airlangga Stone_ juga muncul dalam sumber pemerintah Indonesia. Ini bisa membantu memperkenalkan hubungan prasasti dengan Raja Airlangga, tetapi jangan menyebutnya sebagai satu-satunya nama resmi.
 - Perbedaan antara tempat asal prasasti dan tempat penyimpanannya dapat menjadi pertanyaan pembuka: mengapa peninggalan sejarah Jawa berada di sebuah museum di Kolkata?
 
 ## Kesimpulan
@@ -35,6 +35,6 @@
 
 ## Sinkronisasi ke riset-sumber.md
 
-- Tambahkan nama lain *Calcutta Stone*, *Kolkata Stone*, dan *Airlangga Stone* dengan konteks bahwa nama-nama tersebut digunakan dalam sumber yang berbeda.
+- Tambahkan nama lain _Calcutta Stone_, _Kolkata Stone_, dan _Airlangga Stone_ dengan konteks bahwa nama-nama tersebut digunakan dalam sumber yang berbeda.
 - Tambahkan deskripsi fisik dari skripsi UI (2011) dengan batasan bahwa pengukuran museum belum diperiksa.
 - Jangan menyamakan lokasi penyimpanan sekarang dengan lokasi penemuan atau asal prasasti.

@@ -4,26 +4,26 @@ Folder ini adalah pusat peta dan keputusan penggunaan referensi animasi. Sumber 
 
 ## Sumber referensi
 
-| Referensi | Lokasi sumber | Peran |
-|---|---|---|
-| Blender Agent Skills | `../referensi_github/blender-agent-skills/blender-skills-main` | Spesialis teknis Blender: modeling, rigging, wajah 3D, animasi, kamera, shading, rendering, QA. |
-| Ricks Clips Style Shorts | `../referensi_github/ricksclips-style-shorts/ricksclips-style-shorts` | Tolok ukur visual karakter 2D di dunia 3D, prompt produksi, pengukuran, dan quality gate. |
+| Referensi                  | Lokasi sumber                                                               | Peran                                                                                                              |
+| -------------------------- | --------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------ |
+| Blender Agent Skills       | `../referensi_github/blender-agent-skills/blender-skills-main`              | Spesialis teknis Blender: modeling, rigging, wajah 3D, animasi, kamera, shading, rendering, QA.                    |
+| Ricks Clips Style Shorts   | `../referensi_github/ricksclips-style-shorts/ricksclips-style-shorts`       | Tolok ukur visual karakter 2D di dunia 3D, prompt produksi, pengukuran, dan quality gate.                          |
 | Ngonten AI Stickman Studio | `../referensi_github/ngonten-ai-stickman-studio/ngonten-ai-stickman-studio` | Calon fondasi engine produksi: karakter, acting, lip-sync, dunia 3D, kamera, konsistensi karakter, dan judge loop. |
-| Oraurus-Yann | `../referensi_github/oraurus-yann/oraurus-yann` | Referensi desain karakter/wajah dan pipeline toon berbasis JSON; bukan engine utama yang otomatis digabung. |
+| Oraurus-Yann               | `../referensi_github/oraurus-yann/oraurus-yann`                             | Referensi desain karakter/wajah dan pipeline toon berbasis JSON; bukan engine utama yang otomatis digabung.        |
 
 Symlink yang dipertahankan: `blender-agent-skills`, `ricksclips-style-shorts`, `ngonten-ai-stickman-studio`, dan `oraurus-yann`.
 
 ## Pilih sumber sesuai kebutuhan
 
-| Kebutuhan | Sumber utama |
-|---|---|
-| Membuat Short dengan karakter dan acting ekspresif | Stickman Studio |
-| Menjaga identitas karakter lintas adegan/episode | Modul konsistensi-karakter Stickman Studio |
-| Mengukur kualitas visual, gerak, cahaya, dan kamera | Ricks Clips |
-| Memperbaiki rig atau membuat karakter mesh 3D | Blender Agent Skills |
-| Membuat ekspresi/deformasi wajah pada mesh 3D | Blender Facial Shape Keys, setelah mesh wajah tersedia |
+| Kebutuhan                                                                | Sumber utama                                                    |
+| ------------------------------------------------------------------------ | --------------------------------------------------------------- |
+| Membuat Short dengan karakter dan acting ekspresif                       | Stickman Studio                                                 |
+| Menjaga identitas karakter lintas adegan/episode                         | Modul konsistensi-karakter Stickman Studio                      |
+| Mengukur kualitas visual, gerak, cahaya, dan kamera                      | Ricks Clips                                                     |
+| Memperbaiki rig atau membuat karakter mesh 3D                            | Blender Agent Skills                                            |
+| Membuat ekspresi/deformasi wajah pada mesh 3D                            | Blender Facial Shape Keys, setelah mesh wajah tersedia          |
 | Mencari variasi desain mata, alis, hidung, mulut, rambut, dan ciri wajah | Oraurus-Yann sebagai referensi desain; perhatikan batas lisensi |
-| Membuat video POV bencana khusus | Bukan jalur utama integrasi ini |
+| Membuat video POV bencana khusus                                         | Bukan jalur utama integrasi ini                                 |
 
 ## Prinsip penggabungan
 

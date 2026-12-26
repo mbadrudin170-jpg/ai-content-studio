@@ -5,7 +5,7 @@
 
 ## Sumber yang dibuka
 
-1. Nigel Bullough dan Peter Carey, “The Kolkata (Calcutta) Stone and the bicentennial of the British Interregnum in Java, 1811–1816”, *The Newsletter* 74, International Institute for Asian Studies (IIAS), Summer 2016. https://www.iias.asia/the-newsletter/article/kolkata-calcutta-stone-bicentennial-british-interregnum-java-1811-1816
+1. Nigel Bullough dan Peter Carey, “The Kolkata (Calcutta) Stone and the bicentennial of the British Interregnum in Java, 1811–1816”, _The Newsletter_ 74, International Institute for Asian Studies (IIAS), Summer 2016. https://www.iias.asia/the-newsletter/article/kolkata-calcutta-stone-bicentennial-british-interregnum-java-1811-1816
 
 ## Hasil Verifikasi
 
@@ -19,7 +19,7 @@
 
 ### Dugaan waktu dan kapal
 
-[BELUM TERKONFIRMASI] Artikel IIAS menyebut prasasti mungkin termasuk barang yang dibawa Mackenzie saat kembali ke India pada Juli 1813 dengan kapal *Matilda*. Penulis secara eksplisit menyatakan detail pengiriman ke Kolkata belum diketahui.
+[BELUM TERKONFIRMASI] Artikel IIAS menyebut prasasti mungkin termasuk barang yang dibawa Mackenzie saat kembali ke India pada Juli 1813 dengan kapal _Matilda_. Penulis secara eksplisit menyatakan detail pengiriman ke Kolkata belum diketahui.
 
 [FAKTA] Rute Pucangan tidak boleh disamakan dengan catatan pengiriman Sangguran. Artikel IIAS memiliki keterangan lebih spesifik tentang Sangguran, sedangkan detail Pucangan masih tidak jelas.
 
@@ -31,10 +31,10 @@
 ## Kesimpulan
 
 [FAKTA] Pucangan akhirnya berada di Kolkata dan termasuk prasasti Jawa yang dikirim ke India pada masa pemerintahan Raffles.  
-[BELUM TERKONFIRMASI] Penemuan di kawasan Mojokerto/Jombang pada Maret 1812, pengangkutan melalui Kali Mas, serta kemungkinan ikut kapal *Matilda* pada Juli 1813 adalah hipotesis yang dicatat IIAS, bukan rute yang telah dibuktikan.
+[BELUM TERKONFIRMASI] Penemuan di kawasan Mojokerto/Jombang pada Maret 1812, pengangkutan melalui Kali Mas, serta kemungkinan ikut kapal _Matilda_ pada Juli 1813 adalah hipotesis yang dicatat IIAS, bukan rute yang telah dibuktikan.
 
 ## Sinkronisasi ke riset-sumber.md
 
-- Tambahkan hipotesis Mojokerto/Jombang, Kali Mas, dan *Matilda* dengan label belum terkonfirmasi.
+- Tambahkan hipotesis Mojokerto/Jombang, Kali Mas, dan _Matilda_ dengan label belum terkonfirmasi.
 - Tegaskan bahwa tanggal dan sarana pengiriman Pucangan belum diketahui.
 - Jangan mengubah dugaan itu menjadi kronologi pasti pada kerangka atau naskah.

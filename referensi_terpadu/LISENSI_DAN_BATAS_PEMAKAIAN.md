@@ -2,12 +2,12 @@
 
 Catatan ini berdasarkan file lisensi yang ditemukan pada snapshot referensi di repository. Periksa ulang repository sumber sebelum menyalin kode, memakai aset, mempublikasikan, atau mendistribusikan hasil.
 
-| Referensi | Temuan | Batas penggunaan |
-|---|---|---|
-| Blender Agent Skills | File `LICENSE` menyatakan MIT. | Penggunaan/adaptasi mengikuti MIT dan wajib mempertahankan copyright serta teks lisensi untuk salinan/substantial portions. Lisensi dependency dan aset pihak ketiga diperiksa terpisah. |
-| Ricks Clips Style Shorts | File `LICENSE` menyatakan MIT; ada juga `CREDITS.md`. | Kode/dokumentasi mengikuti MIT dengan pemberitahuan yang diwajibkan. Periksa lisensi model, tekstur, font, dan aset pihak ketiga secara terpisah. |
-| Ngonten AI Stickman Studio | Pada snapshot yang diperiksa tidak ditemukan file `LICENSE` atau `LISENSI.md`. | Jangan menganggap source code dan aset bebas disalin atau didistribusikan. Periksa repository asli atau minta izin sebelum menyalin, mengemas, atau menerbitkan. |
-| Oraurus-Yann | `LISENSI.md` mengizinkan penggunaan gratis untuk membuat video, tetapi melarang penjualan, penyewaan, relicensing, atau penggabungan skill/salinannya ke produk/paket berbayar. | Pertahankan sebagai referensi terpisah. Jangan salin kode/aset ke paket berbayar. Untuk penggunaan di luar izin tertulis, minta konfirmasi pemilik. |
+| Referensi                  | Temuan                                                                                                                                                                          | Batas penggunaan                                                                                                                                                                         |
+| -------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Blender Agent Skills       | File `LICENSE` menyatakan MIT.                                                                                                                                                  | Penggunaan/adaptasi mengikuti MIT dan wajib mempertahankan copyright serta teks lisensi untuk salinan/substantial portions. Lisensi dependency dan aset pihak ketiga diperiksa terpisah. |
+| Ricks Clips Style Shorts   | File `LICENSE` menyatakan MIT; ada juga `CREDITS.md`.                                                                                                                           | Kode/dokumentasi mengikuti MIT dengan pemberitahuan yang diwajibkan. Periksa lisensi model, tekstur, font, dan aset pihak ketiga secara terpisah.                                        |
+| Ngonten AI Stickman Studio | Pada snapshot yang diperiksa tidak ditemukan file `LICENSE` atau `LISENSI.md`.                                                                                                  | Jangan menganggap source code dan aset bebas disalin atau didistribusikan. Periksa repository asli atau minta izin sebelum menyalin, mengemas, atau menerbitkan.                         |
+| Oraurus-Yann               | `LISENSI.md` mengizinkan penggunaan gratis untuk membuat video, tetapi melarang penjualan, penyewaan, relicensing, atau penggabungan skill/salinannya ke produk/paket berbayar. | Pertahankan sebagai referensi terpisah. Jangan salin kode/aset ke paket berbayar. Untuk penggunaan di luar izin tertulis, minta konfirmasi pemilik.                                      |
 
 ## Ketentuan umum
 

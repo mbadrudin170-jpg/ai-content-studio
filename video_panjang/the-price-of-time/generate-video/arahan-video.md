@@ -13,6 +13,7 @@ Catatan: generate hanya diperbolehkan setelah audit keselarasan tahap 3 berstatu
 ### Karakter
 
 **Damar (ayah)**
+
 - Usia: muda dewasa di awal, menjadi lanjut usia di akhir (tambahan usia tidak menghentikan penuaan)
 - Ciri fisik: rambut dan janggut perlahan mengabur seiring waktu, tubuh menjadi lebih lesu
 - Pakaian: pakaian kerja yang sederhana, konsisten sepanjang video
@@ -20,6 +21,7 @@ Catatan: generate hanya diperbolehkan setelah audit keselarasan tahap 3 berstatu
 - Bahasa tubuh: sering menunda, telinga/jatuh pandangan ke layar pekerjaan, di akhir duduk dengan tenang di samping Naya
 
 **Naya (putri)**
+
 - Usia: anak kecil di awal, remaja pertengahan, dewasa di akhir
 - Ciri fisik: rambut panjang, pakaian anak yang nyaman di awal, pakaian dewasa yang sederhana di akhir
 - Pakaian: konsisten dengan usia yang bertambah
@@ -27,6 +29,7 @@ Catatan: generate hanya diperbolehkan setelah audit keselarasan tahap 3 berstatu
 - Bahasa tubuh: menampilkan peta bintang dengan antusias, melipat patahan hati-hati, memegang tangan Damar di akhir
 
 **Petugas Bank Waktu**
+
 - Pakaian: seragam profesional, netral
 - Ekspresi: tenang, profesional, tidak berafik
 - Peran: menjelaskan aturan transaksi, tidak berusaha membujuk
@@ -577,13 +580,13 @@ Rentang waktu: malam hujan meteor.
 
 ## Pemeriksaan sinkronisasi
 
-| Aspek | Status | Temuan |
-|-------|--------|--------|
-| Kutipan voice identik dengan naskah.md | Perlu verifikasi | Setiap kutipan di atas harus dicocokkan karakter per karakter dengan `naskah.md` |
-| Seluruh bagian naskah tercakup visually | Belum diverifikasi | 7 bagian, 24 adegan perlu divalidasi cakupannya |
-| Tidak ada narasi tambahan di arahan | Belum diverifikasi | Semua adegan hanya menggunakan kutipan dari naskah |
-| Timing memberi ruang untuk ucapan dan jeda | Belum diverifikasi | Estimasi durasi per adegan belum ditetapkan |
-| Kontinuitas karakter, lokasi, properti | Belum diverifikasi | Peta bintang, usia karakter, palet warna perlu cross-check |
-| Status audit tahap 3 | GAGAL (belum dilakukan) | Audit keselarasan antara `naskah.md` dan `arahan-video.md` belum dilakukan |
+| Aspek                                      | Status                  | Temuan                                                                           |
+| ------------------------------------------ | ----------------------- | -------------------------------------------------------------------------------- |
+| Kutipan voice identik dengan naskah.md     | Perlu verifikasi        | Setiap kutipan di atas harus dicocokkan karakter per karakter dengan `naskah.md` |
+| Seluruh bagian naskah tercakup visually    | Belum diverifikasi      | 7 bagian, 24 adegan perlu divalidasi cakupannya                                  |
+| Tidak ada narasi tambahan di arahan        | Belum diverifikasi      | Semua adegan hanya menggunakan kutipan dari naskah                               |
+| Timing memberi ruang untuk ucapan dan jeda | Belum diverifikasi      | Estimasi durasi per adegan belum ditetapkan                                      |
+| Kontinuitas karakter, lokasi, properti     | Belum diverifikasi      | Peta bintang, usia karakter, palet warna perlu cross-check                       |
+| Status audit tahap 3                       | GAGAL (belum dilakukan) | Audit keselarasan antara `naskah.md` dan `arahan-video.md` belum dilakukan       |
 
 **Status akhir:** `GAGAL` — audit tahap 3 belum dilakukan. Generate dilarang sebelum audit berstatus `LULUS`.

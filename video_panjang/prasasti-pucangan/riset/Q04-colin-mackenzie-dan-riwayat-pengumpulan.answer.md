@@ -5,7 +5,7 @@
 
 ## Sumber yang dibuka
 
-1. Nigel Bullough dan Peter Carey, “The Kolkata (Calcutta) Stone and the bicentennial of the British Interregnum in Java, 1811–1816”, *The Newsletter* 74, International Institute for Asian Studies (IIAS), Summer 2016. https://www.iias.asia/the-newsletter/article/kolkata-calcutta-stone-bicentennial-british-interregnum-java-1811-1816
+1. Nigel Bullough dan Peter Carey, “The Kolkata (Calcutta) Stone and the bicentennial of the British Interregnum in Java, 1811–1816”, _The Newsletter_ 74, International Institute for Asian Studies (IIAS), Summer 2016. https://www.iias.asia/the-newsletter/article/kolkata-calcutta-stone-bicentennial-british-interregnum-java-1811-1816
 2. “Indonesia Dorong Repatriasi Prasasti Pucangan dari India, Upaya Pulihkan Identitas Sejarah dan Warisan Budaya”, Balai Media Kebudayaan, Kementerian Kebudayaan, 12 November 2024. https://balaimedia.kemenbud.go.id/pena/indonesia-dorong-repatriasi-prasasti-pucangan-dari-india-upaya-pulihkan-identitas-sejarah-dan-warisan-budaya---dpbt0086/
 
 ## Hasil Verifikasi

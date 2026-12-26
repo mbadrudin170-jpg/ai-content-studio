@@ -5,7 +5,7 @@
 
 ## Sumber yang dibuka
 
-1. Nigel Bullough dan Peter Carey, “The Kolkata (Calcutta) Stone and the bicentennial of the British Interregnum in Java, 1811–1816”, *The Newsletter* 74, International Institute for Asian Studies (IIAS), Summer 2016. https://www.iias.asia/the-newsletter/article/kolkata-calcutta-stone-bicentennial-british-interregnum-java-1811-1816
+1. Nigel Bullough dan Peter Carey, “The Kolkata (Calcutta) Stone and the bicentennial of the British Interregnum in Java, 1811–1816”, _The Newsletter_ 74, International Institute for Asian Studies (IIAS), Summer 2016. https://www.iias.asia/the-newsletter/article/kolkata-calcutta-stone-bicentennial-british-interregnum-java-1811-1816
 2. Annisa, “Penggunaan Kronogram di Indonesia, Vietnam, dan Kamboja Abad VII–XIV M: Pendekatan Arkeologis dan Epigrafis”, skripsi, Fakultas Ilmu Pengetahuan Budaya, Universitas Indonesia, 2011, bagian 2.1.1.4, hlm. 24–28. https://lib.ui.ac.id/file?file=digital%2Fold26%2F20289795-T29228-Penggunaan+kronogram-full+text.pdf#page=44
 
 ## Hasil Verifikasi

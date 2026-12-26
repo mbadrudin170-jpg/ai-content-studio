@@ -23,38 +23,75 @@ export const VEL = 3.2;
 export const ACERCA_M = 20;
 /** cabeceo y balance: ×1,7 sobre lo que dan las olas (con el oleaje de fondo tranquilo, la ola sola apenas mueve la balandra) */
 export const BALANCEO = 1.7;
-const N = 1948, T5 = 1016, T8 = 1857;
+const N = 1948,
+  T5 = 1016,
+  T8 = 1857;
 const wrap = (F: number) => ((F % N) + N) % N;
-const sm = (x: number) => { const t = Math.min(1, Math.max(0, x)); return t * t * (3 - 2 * t); };
+const sm = (x: number) => {
+  const t = Math.min(1, Math.max(0, x));
+  return t * t * (3 - 2 * t);
+};
 
 /** ¿el agua fluye en F? (T1-T4 y T8 sí; T5-T7 no) */
-export const fluye = (F: number) => { const f = wrap(F); return f < T5 || f >= T8; };
+export const fluye = (F: number) => {
+  const f = wrap(F);
+  return f < T5 || f >= T8;
+};
 /** desplazamiento del agua en x (m) en el fotograma F (con decimales): T1-T4 baja desde 0; T5-T7 vale 0; T8 llega a 0 en f1948 = f0 (bucle sin salto) */
-export const deriva = (F: number): number => { const f = wrap(F); if (f < T5) return (-VEL * f) / 30; if (f < T8) return 0; return (VEL * (N - f)) / 30; };
+export const deriva = (F: number): number => {
+  const f = wrap(F);
+  if (f < T5) return (-VEL * f) / 30;
+  if (f < T8) return 0;
+  return (VEL * (N - f)) / 30;
+};
 /** velocidad del agua en el mundo (m/s) */
 export const flujo = (F: number): P2 => (fluye(F) ? [-VEL, 0] : [0, 0]);
 /** acercamiento del navío (m): arranca y acaba suave y se queda fijo desde f1015 */
-export const acerca = (F: number): number => { const f = wrap(F); if (f >= T5) return ACERCA_M; const u = f / (T5 - 1); return ACERCA_M * (0.85 * u + 0.15 * sm(u)); };
+export const acerca = (F: number): number => {
+  const f = wrap(F);
+  if (f >= T5) return ACERCA_M;
+  const u = f / (T5 - 1);
+  return ACERCA_M * (0.85 * u + 0.15 * sm(u));
+};
 
 export type Pose = { pos: [number, number, number]; ry: number };
 /** dirección de la proa de una pose en el plano (x, z): three rota +x local con ry a (cos ry, −sin ry) */
 export const proa = (ry: number): P2 => [Math.cos(ry), -Math.sin(ry)];
 /** velocidad del casco respecto al agua a lo largo de su proa (m/s), en una pose por fotograma */
 export const velCasco = (pose: (F: number) => Pose, F: number): number => {
-  const a = pose(F - 1).pos, b = pose(F + 1).pos, w = flujo(F), h = proa(pose(F).ry);
-  const vx = ((b[0] - a[0]) * 30) / 2 - w[0], vz = ((b[2] - a[2]) * 30) / 2 - w[1];
+  const a = pose(F - 1).pos,
+    b = pose(F + 1).pos,
+    w = flujo(F),
+    h = proa(pose(F).ry);
+  const vx = ((b[0] - a[0]) * 30) / 2 - w[0],
+    vz = ((b[2] - a[2]) * 30) / 2 - w[1];
   return vx * h[0] + vz * h[1];
 };
 /** velocidad con la que se pinta la estela en las tomas con el agua fluyendo. El navío no va paralelo (está de costado para enseñar las portas):
  *  se le pinta la marcha de la persecución a lo largo de su proa, así se lee que nos sigue */
-export const velPersecucion = (F: number, pose: (F: number) => Pose) => (fluye(F) ? VEL : Math.max(0, velCasco(pose, F)));
+export const velPersecucion = (F: number, pose: (F: number) => Pose) =>
+  fluye(F) ? VEL : Math.max(0, velCasco(pose, F));
 
 export type Estela = { c: P2; dir: P2; L: number; B: number; vel: number };
 /** entrada de Mar.estelas para un casco de eslora L y manga B en una pose, a vel m/s respecto al agua */
-export const estela = (p: Pose, L: number, B: number, vel: number): Estela => ({ c: [p.pos[0], p.pos[2]], dir: proa(p.ry), L, B, vel });
+export const estela = (p: Pose, L: number, B: number, vel: number): Estela => ({
+  c: [p.pos[0], p.pos[2]],
+  dir: proa(p.ry),
+  L,
+  B,
+  vel,
+});
 
 /** BANDAZOS de los cascos (cañonazos: canonazo.ts los registra en `montar`): casco, fotograma y amplitud (rad de balance) */
-export const GOLPES: { casco: "nav" | "bal"; f: number; A: number }[] = [];
+export const GOLPES: { casco: 'nav' | 'bal'; f: number; A: number }[] = [];
 /** balance extra del casco en F por los bandazos: sube en ~7 f y se amortigua en ~2 s (lo suman mundo.pon, matBalandra y matNavio) */
-export const sacudida = (casco: "nav" | "bal", F: number) => { let r = 0;
-  for (const g of GOLPES) { if (g.casco !== casco) continue; const t = (F - g.f) / 30; if (t > 0 && t < 4) r += g.A * Math.sin((2 * Math.PI * t) / 1.0) * Math.exp(-t / 0.7); } return r; };
+export const sacudida = (casco: 'nav' | 'bal', F: number) => {
+  let r = 0;
+  for (const g of GOLPES) {
+    if (g.casco !== casco) continue;
+    const t = (F - g.f) / 30;
+    if (t > 0 && t < 4)
+      r += g.A * Math.sin((2 * Math.PI * t) / 1.0) * Math.exp(-t / 0.7);
+  }
+  return r;
+};

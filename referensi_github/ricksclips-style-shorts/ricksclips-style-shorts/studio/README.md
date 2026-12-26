@@ -11,6 +11,7 @@ python studio.py blank        # a neutral stage with the same light, to look at 
 ```
 
 ## What you need
+
 - **Blender 5.x** (free: https://www.blender.org/download/). Made and tested on 5.2 LTS. Found through the `BLENDER` environment
   variable, the PATH, or the usual install folders on Windows, macOS and Linux.
 - **Node 18+** (draws the puppets) and **Python 3.9+ with `numpy` and `opencv-python`** (measures the cards).
@@ -21,15 +22,15 @@ python studio.py blank        # a neutral stage with the same light, to look at 
 
 ## The pieces (each folder has its own README with the functions and their parameters)
 
-| Folder | What it builds | Entry |
-|---|---|---|
-| `puppets/` | The cast: ink-ring heads, bean bodies with painted clothes, ink-stick limbs, ball hands. Cards as PNG + a data file | `node puppets/make.mjs <sheet.ts> --out <folder>` |
-| `world/` | Painted materials, flagstones, timber walls, thatch, forge, trees, sky, **the light**; models repainted to match; falling leaves | functions of `painted.py`, `models.py`, `forge_kit.py`, `leaves.py` |
-| `fx/` | Fire that loops, embers, sparks, a bar that glows red, steam, water | functions of `fire.py`, `fx_forge.py` |
-| `cards/` | The card material (the drawing takes the light of the place) and the double shadow + contact under the feet | `mat_tarjeta`, `sombra_doble`, `contacto_pies` |
-| `render/` | The render recipe: device, samples, denoise | `render_recipe.ajustar(...)` |
-| `example_forge/` | The worked example: the forge yard and its first shot, with the written direction, the acting data and the approved camera | `python studio.py forge` |
-| `blank_stage/` | Plain floor and backdrop with the same light | `python studio.py blank` |
+| Folder           | What it builds                                                                                                                   | Entry                                                               |
+| ---------------- | -------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------- |
+| `puppets/`       | The cast: ink-ring heads, bean bodies with painted clothes, ink-stick limbs, ball hands. Cards as PNG + a data file              | `node puppets/make.mjs <sheet.ts> --out <folder>`                   |
+| `world/`         | Painted materials, flagstones, timber walls, thatch, forge, trees, sky, **the light**; models repainted to match; falling leaves | functions of `painted.py`, `models.py`, `forge_kit.py`, `leaves.py` |
+| `fx/`            | Fire that loops, embers, sparks, a bar that glows red, steam, water                                                              | functions of `fire.py`, `fx_forge.py`                               |
+| `cards/`         | The card material (the drawing takes the light of the place) and the double shadow + contact under the feet                      | `mat_tarjeta`, `sombra_doble`, `contacto_pies`                      |
+| `render/`        | The render recipe: device, samples, denoise                                                                                      | `render_recipe.ajustar(...)`                                        |
+| `example_forge/` | The worked example: the forge yard and its first shot, with the written direction, the acting data and the approved camera       | `python studio.py forge`                                            |
+| `blank_stage/`   | Plain floor and backdrop with the same light                                                                                     | `python studio.py blank`                                            |
 
 Code names are in Spanish (it is the studio's working code, unchanged so that it rebuilds the same picture): `sol` = sun,
 `cielo` = sky, `suelo` = ground, `tarjeta` = card, `sombra` = shadow, `herrero` = blacksmith, `cura` = priest, `rico` = rich man,
@@ -37,15 +38,15 @@ Code names are in Spanish (it is the studio's working code, unchanged so that it
 
 ## How the chain goes (what `studio.py forge` runs)
 
-| Step | What happens | Where it lands in the work folder |
-|---|---|---|
-| `models` | downloads the 10 models | `models/` |
-| `cards` | draws the standing cards and the 133 acting frames of the three puppets (two layers each: body, hands) | `cards/` |
-| `kit` | Blender repaints the models in the style of the world | `kit_models.blend` |
-| `world` | Blender builds the forge yard by code and lights it | `forge_world.blend` |
-| `prep` | measures the cards (feet, hands, heads) so they stand, hold and cast shadows correctly | `shot_boxes_*.json`, `shot_heads_*.json` |
-| `shot` | puts puppets, bar, fire, sparks and the approved camera in the world | `forge_shot.blend` |
-| `render` | renders the frames you ask for | `out/f_####.png` |
+| Step     | What happens                                                                                           | Where it lands in the work folder        |
+| -------- | ------------------------------------------------------------------------------------------------------ | ---------------------------------------- |
+| `models` | downloads the 10 models                                                                                | `models/`                                |
+| `cards`  | draws the standing cards and the 133 acting frames of the three puppets (two layers each: body, hands) | `cards/`                                 |
+| `kit`    | Blender repaints the models in the style of the world                                                  | `kit_models.blend`                       |
+| `world`  | Blender builds the forge yard by code and lights it                                                    | `forge_world.blend`                      |
+| `prep`   | measures the cards (feet, hands, heads) so they stand, hold and cast shadows correctly                 | `shot_boxes_*.json`, `shot_heads_*.json` |
+| `shot`   | puts puppets, bar, fire, sparks and the approved camera in the world                                   | `forge_shot.blend`                       |
+| `render` | renders the frames you ask for                                                                         | `out/f_####.png`                         |
 
 Measured from an empty folder, on the processor only: 9 minutes for the three test stills (models 9 s, cards 3 min, kit and world 40 s,
 measuring 1.5 min, shot 12 s, render 3 min). With a graphics card the render step drops to under half a minute.
@@ -54,6 +55,7 @@ Each step is skipped when its result already exists; `--from <step>` redoes from
 Every scene script takes `key=value` numbers after the command (for example `sol=4.0 cielo=0.55`), so a fix is one number, not a rewrite.
 
 ## Making your own short with it
+
 1. Characters: add them to `puppets/cast.ts`, look at them on the blank stage.
 2. World: copy `example_forge/world_forge.py`, keep the functions, change what is built. Models go through `world/models.py`.
 3. Light: `painted.luz_suave(...)`. Check the ground with `checks/ground_colour.py`.

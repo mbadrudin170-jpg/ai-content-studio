@@ -11,18 +11,18 @@
 
 ## Pemilihan skill Blender
 
-| Masalah | Skill Blender yang dipertimbangkan |
-|---|---|
-| Memahami runner dan memilih tool | `blender-core` |
-| Membuat bentuk organik | `blender-sculpting` |
-| Rigging, skinning, dan deformasi sendi | `blender-character-rigging` |
-| Ekspresi/viseme pada mesh wajah | `blender-facial-shapekeys` |
-| Keyframe, retarget, bake, dan loop | `blender-animation` |
-| Framing dan safe area kamera | `blender-camera-framing` |
-| Toon shading dan outline | `blender-stylized-npr` |
-| Pencahayaan dan material visual | `blender-lighting-lookdev`, `blender-pbr-materials` |
-| Render dan finishing | `blender-rendering`, `blender-compositing` |
-| Pemeriksaan aset | `blender-asset-qa` |
+| Masalah                                | Skill Blender yang dipertimbangkan                  |
+| -------------------------------------- | --------------------------------------------------- |
+| Memahami runner dan memilih tool       | `blender-core`                                      |
+| Membuat bentuk organik                 | `blender-sculpting`                                 |
+| Rigging, skinning, dan deformasi sendi | `blender-character-rigging`                         |
+| Ekspresi/viseme pada mesh wajah        | `blender-facial-shapekeys`                          |
+| Keyframe, retarget, bake, dan loop     | `blender-animation`                                 |
+| Framing dan safe area kamera           | `blender-camera-framing`                            |
+| Toon shading dan outline               | `blender-stylized-npr`                              |
+| Pencahayaan dan material visual        | `blender-lighting-lookdev`, `blender-pbr-materials` |
+| Render dan finishing                   | `blender-rendering`, `blender-compositing`          |
+| Pemeriksaan aset                       | `blender-asset-qa`                                  |
 
 Mulai dari satu spesialis yang sesuai. Muat spesialis tambahan ketika tahap pekerjaan benar-benar membutuhkannya. Jangan memuat semua skill sekaligus secara default.
 

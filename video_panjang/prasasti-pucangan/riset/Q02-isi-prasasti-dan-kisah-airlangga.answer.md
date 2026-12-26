@@ -5,7 +5,7 @@
 
 ## Sumber yang dibuka
 
-1. Nigel Bullough dan Peter Carey, “The Kolkata (Calcutta) Stone and the bicentennial of the British Interregnum in Java, 1811–1816”, *The Newsletter* 74, International Institute for Asian Studies (IIAS), Summer 2016. https://www.iias.asia/the-newsletter/article/kolkata-calcutta-stone-bicentennial-british-interregnum-java-1811-1816
+1. Nigel Bullough dan Peter Carey, “The Kolkata (Calcutta) Stone and the bicentennial of the British Interregnum in Java, 1811–1816”, _The Newsletter_ 74, International Institute for Asian Studies (IIAS), Summer 2016. https://www.iias.asia/the-newsletter/article/kolkata-calcutta-stone-bicentennial-british-interregnum-java-1811-1816
 
 ## Hasil Verifikasi
 

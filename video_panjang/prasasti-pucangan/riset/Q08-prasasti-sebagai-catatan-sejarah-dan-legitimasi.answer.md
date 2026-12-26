@@ -5,11 +5,11 @@
 
 ## Sumber yang dibuka
 
-1. Tres Sekar Prinanjani, *Prasasti Wukiran* (skripsi), Fakultas Ilmu Pengetahuan Budaya, Universitas Indonesia, 2009, bagian pendahuluan yang membahas fungsi bahasa Sanskerta dan Jawa Kuno pada Prasasti Pucangan.  
+1. Tres Sekar Prinanjani, _Prasasti Wukiran_ (skripsi), Fakultas Ilmu Pengetahuan Budaya, Universitas Indonesia, 2009, bagian pendahuluan yang membahas fungsi bahasa Sanskerta dan Jawa Kuno pada Prasasti Pucangan.  
    https://lib.ui.ac.id/file?file=digital%2Fold16%2F127257-RB03T365pw-Prasasti+wukiran-Pendahuluan.pdf
-2. Nigel Bullough dan Peter Carey, “The Kolkata (Calcutta) Stone and the bicentennial of the British Interregnum in Java, 1811–1816”, *The Newsletter* 74, International Institute for Asian Studies (IIAS), Summer 2016.  
+2. Nigel Bullough dan Peter Carey, “The Kolkata (Calcutta) Stone and the bicentennial of the British Interregnum in Java, 1811–1816”, _The Newsletter_ 74, International Institute for Asian Studies (IIAS), Summer 2016.  
    https://www.iias.asia/the-newsletter/article/kolkata-calcutta-stone-bicentennial-british-interregnum-java-1811-1816
-3. Galang Adhi Pradipta, “Alegori Politik ‘Kakawin Arjunawiwāha’: Penokohan Arjuna sebagai Representasi Raja Airlangga”, *Purbawidya*, Vol. 15 No. 1, Juni 2026, hlm. 170–193, DOI: https://doi.org/10.55981/purbawidya.2026.15201
+3. Galang Adhi Pradipta, “Alegori Politik ‘Kakawin Arjunawiwāha’: Penokohan Arjuna sebagai Representasi Raja Airlangga”, _Purbawidya_, Vol. 15 No. 1, Juni 2026, hlm. 170–193, DOI: https://doi.org/10.55981/purbawidya.2026.15201
 
 ## Hasil Verifikasi
 
@@ -23,7 +23,7 @@
 
 [KLAIM CATATAN] Kajian UI tersebut menghubungkan silsilah dan pujian dalam bagian Sanskerta dengan legitimasi kedudukan Airlangga. Artinya, prasasti kerajaan dapat menjadi sumber sejarah sekaligus sarana untuk menampilkan alasan mengapa seorang raja dianggap layak memerintah.
 
-[KLAIM CATATAN] Artikel akademik Galang Adhi Pradipta (Purbawidya, 2026) membahas legitimasi politik Airlangga melalui pembacaan hubungan antara narasi sastra *Kakawin Arjunawiwāha* dan riwayat Airlangga yang terekam dalam prasasti. Kajian tersebut mendukung perlunya membaca teks sezaman dalam konteks simbolik dan politiknya. Namun, objek utama analisis artikelnya adalah *Kakawin Arjunawiwāha*, bukan keseluruhan teks Prasasti Pucangan; karena itu artikel ini hanya menjadi konteks interpretatif tambahan, bukan bukti tunggal untuk fungsi setiap bagian prasasti.
+[KLAIM CATATAN] Artikel akademik Galang Adhi Pradipta (Purbawidya, 2026) membahas legitimasi politik Airlangga melalui pembacaan hubungan antara narasi sastra _Kakawin Arjunawiwāha_ dan riwayat Airlangga yang terekam dalam prasasti. Kajian tersebut mendukung perlunya membaca teks sezaman dalam konteks simbolik dan politiknya. Namun, objek utama analisis artikelnya adalah _Kakawin Arjunawiwāha_, bukan keseluruhan teks Prasasti Pucangan; karena itu artikel ini hanya menjadi konteks interpretatif tambahan, bukan bukti tunggal untuk fungsi setiap bagian prasasti.
 
 ### Apakah berarti kisahnya tidak benar?
 

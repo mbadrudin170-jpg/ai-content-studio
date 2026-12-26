@@ -17,6 +17,7 @@ Permintaan konten
 → review dan perbaikan.
 
 Peran sumber:
+
 - Stickman Studio: calon fondasi engine dan sistem karakter/acting.
 - Ricks Clips: tolok ukur visual dan metode quality control.
 - Blender Agent Skills: spesialis teknis Blender sesuai kebutuhan.
@@ -65,6 +66,7 @@ Skill Blender tidak otomatis kompatibel dengan renderer Three.js/Remotion. Gunak
 ### Quality Control
 
 Gabungkan dua jenis pemeriksaan:
+
 1. **Otomatis:** registry/continuity, prop hand, teleport, duplikasi, collision, framing, loop, timing, file/output.
 2. **Visual dan audio:** model sheet, frame strip, side-by-side, sound-off test, sinkronisasi kata, keterbacaan aksi, level suara, dan review hasil pada resolusi target.
 
@@ -72,17 +74,17 @@ Setiap hasil harus melaporkan PASS/FAIL beserta bukti atau temuan spesifik. Angk
 
 ## Kontrak data antarlapisan
 
-| Data | Sumber kebenaran | Aturan |
-|---|---|---|
-| Ucapan | naskah final | Engine visual tidak boleh menambahkan atau mengubah narasi. |
-| Audio | voice final | Timing kata berasal dari audio yang benar-benar digunakan. |
-| Timing kata | hasil alignment voice | FPS, format, dan konvensi frame harus eksplisit. |
-| Identitas karakter | character bible/registry | Satu definisi karakter dipakai lintas shot dan episode. |
-| Arahan shot | arahan-video | Kutipan voice identik, aksi, ekspresi, kamera, komposisi, dan kontinuitas. |
-| Gerak/audio pendukung | arahan-animasi | Tidak menduplikasi storyboard; pemicu SFX terikat ucapan mengikuti arahan-video. |
-| Implementasi | source code engine terpilih | Ikuti struktur dan API aktual engine; contoh referensi bukan API proyek. |
-| Pemeriksaan | gate/checker dan judge | Hasil disertai bukti, temuan, dan status. |
-| Media final | penyimpanan lokal di luar repository | Jangan simpan media hasil render ke repository. |
+| Data                  | Sumber kebenaran                     | Aturan                                                                           |
+| --------------------- | ------------------------------------ | -------------------------------------------------------------------------------- |
+| Ucapan                | naskah final                         | Engine visual tidak boleh menambahkan atau mengubah narasi.                      |
+| Audio                 | voice final                          | Timing kata berasal dari audio yang benar-benar digunakan.                       |
+| Timing kata           | hasil alignment voice                | FPS, format, dan konvensi frame harus eksplisit.                                 |
+| Identitas karakter    | character bible/registry             | Satu definisi karakter dipakai lintas shot dan episode.                          |
+| Arahan shot           | arahan-video                         | Kutipan voice identik, aksi, ekspresi, kamera, komposisi, dan kontinuitas.       |
+| Gerak/audio pendukung | arahan-animasi                       | Tidak menduplikasi storyboard; pemicu SFX terikat ucapan mengikuti arahan-video. |
+| Implementasi          | source code engine terpilih          | Ikuti struktur dan API aktual engine; contoh referensi bukan API proyek.         |
+| Pemeriksaan           | gate/checker dan judge               | Hasil disertai bukti, temuan, dan status.                                        |
+| Media final           | penyimpanan lokal di luar repository | Jangan simpan media hasil render ke repository.                                  |
 
 ## Prototipe wajib
 

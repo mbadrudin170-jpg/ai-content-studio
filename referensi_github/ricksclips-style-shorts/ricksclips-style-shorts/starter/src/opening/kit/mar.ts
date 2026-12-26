@@ -4,17 +4,37 @@
 //   const mar = new Mar(root);  cada fotograma:  mar.pon(t, cam, { sol, solCol, ...COLMAR.atardecer })
 //   mar.altura(x, z, t) = la misma ola que pinta el sombreador (para que floten barcos y barriles)
 //   mar.espuma = [{ a: [x, z], b: [x, z], r, k }]  (cápsulas: casco = segmento proa-popa con r = media manga; barril = a = b)
-import * as THREE from "three";
+import * as THREE from 'three';
 
 export type Ola = { ang: number; largo: number; alto: number; fase?: number };
 /** olas largas (mueven la malla y los barcos): de mar de fondo tranquilo */
 export const OLAS: Ola[] = [
-  { ang: 0.35, largo: 23, alto: 0.2, fase: 0 }, { ang: -0.5, largo: 13.5, alto: 0.12, fase: 1.7 }, { ang: 1.2, largo: 8.2, alto: 0.07, fase: 4.1 }, { ang: -1.4, largo: 5.1, alto: 0.04, fase: 2.4 },
+  { ang: 0.35, largo: 23, alto: 0.2, fase: 0 },
+  { ang: -0.5, largo: 13.5, alto: 0.12, fase: 1.7 },
+  { ang: 1.2, largo: 8.2, alto: 0.07, fase: 4.1 },
+  { ang: -1.4, largo: 5.1, alto: 0.04, fase: 2.4 },
 ];
-export type ColMar = { cerca: string; lejos: string; cresta: string; cielo: string; horizonte: string; espuma: string; trazo: number; brilloSol: number; niebla: string; nieblaD: [number, number];
-  /** (6-dic) sol bajo: el mar hacia el sol se calienta (menos turquesa de día) y aparece el camino dorado pintado; 0 = nada */ calido?: number };
-export type Espuma = { a: [number, number]; b: [number, number]; r: number; k?: number };
-const MAXE = 8, MAXK = 4;
+export type ColMar = {
+  cerca: string;
+  lejos: string;
+  cresta: string;
+  cielo: string;
+  horizonte: string;
+  espuma: string;
+  trazo: number;
+  brilloSol: number;
+  niebla: string;
+  nieblaD: [number, number];
+  /** (6-dic) sol bajo: el mar hacia el sol se calienta (menos turquesa de día) y aparece el camino dorado pintado; 0 = nada */ calido?: number;
+};
+export type Espuma = {
+  a: [number, number];
+  b: [number, number];
+  r: number;
+  k?: number;
+};
+const MAXE = 8,
+  MAXK = 4;
 
 const VERT = /* glsl */ `
 uniform float uT; uniform vec4 uOla[4]; uniform vec2 uCam, uDer;
@@ -145,53 +165,172 @@ void main(){
 const lin = (h: string) => new THREE.Color(h);
 
 export class Mar {
-  mesh: THREE.Mesh; mat: THREE.ShaderMaterial; espuma: Espuma[] = [];
+  mesh: THREE.Mesh;
+  mat: THREE.ShaderMaterial;
+  espuma: Espuma[] = [];
   /** (7-dic) agua que fluye: desplazamiento del agua (m, [x, z]) en el tiempo t; las olas, la espuma y los trazos van con ella (movimiento relativo) */
   deriva: ((t: number) => [number, number]) | null = null;
   /** estelas de los cascos (piratas/marcha.ts estela): c centro, dir proa, L eslora, B manga, vel m/s respecto al agua */
-  estelas: { c: [number, number]; dir: [number, number]; L: number; B: number; vel: number }[] = [];
+  estelas: {
+    c: [number, number];
+    dir: [number, number];
+    L: number;
+    B: number;
+    vel: number;
+  }[] = [];
   /** cabeceo y balance: ×balanceo sobre lo que dan las olas */
   balanceo = 1;
-  constructor(parent: THREE.Object3D, private olas: Ola[] = OLAS, o: { anillos?: number; lados?: number; radio?: number } = {}) {
+  constructor(
+    parent: THREE.Object3D,
+    private olas: Ola[] = OLAS,
+    o: { anillos?: number; lados?: number; radio?: number } = {}
+  ) {
     // malla radial centrada en la cámara: densa cerca (anillos de ~0,25 m) y abierta hasta el horizonte
-    const A = o.anillos ?? 260, S = o.lados ?? 256, R = o.radio ?? 3000, pos: number[] = [], idx: number[] = [];
-    const rr = (i: number) => (i === 0 ? 0 : 0.25 * (Math.pow(R / 0.25, i / A)));
-    for (let i = 0; i <= A; i++) for (let j = 0; j < S; j++) { const a = (j / S) * Math.PI * 2, r = rr(i); pos.push(Math.cos(a) * r, 0, Math.sin(a) * r); }
-    for (let i = 0; i < A; i++) for (let j = 0; j < S; j++) { const a = i * S + j, b = i * S + ((j + 1) % S), c = (i + 1) * S + j, d = (i + 1) * S + ((j + 1) % S); idx.push(a, c, b, b, c, d); }
-    const geo = new THREE.BufferGeometry(); geo.setAttribute("position", new THREE.Float32BufferAttribute(pos, 3)); geo.setIndex(idx);
+    const A = o.anillos ?? 260,
+      S = o.lados ?? 256,
+      R = o.radio ?? 3000,
+      pos: number[] = [],
+      idx: number[] = [];
+    const rr = (i: number) => (i === 0 ? 0 : 0.25 * Math.pow(R / 0.25, i / A));
+    for (let i = 0; i <= A; i++)
+      for (let j = 0; j < S; j++) {
+        const a = (j / S) * Math.PI * 2,
+          r = rr(i);
+        pos.push(Math.cos(a) * r, 0, Math.sin(a) * r);
+      }
+    for (let i = 0; i < A; i++)
+      for (let j = 0; j < S; j++) {
+        const a = i * S + j,
+          b = i * S + ((j + 1) % S),
+          c = (i + 1) * S + j,
+          d = (i + 1) * S + ((j + 1) % S);
+        idx.push(a, c, b, b, c, d);
+      }
+    const geo = new THREE.BufferGeometry();
+    geo.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3));
+    geo.setIndex(idx);
     const U: Record<string, THREE.IUniform> = {
-      uT: { value: 0 }, uCam: { value: new THREE.Vector2() }, uOla: { value: olas.slice(0, 4).map((w) => new THREE.Vector4(w.ang, w.largo, w.alto, w.fase ?? 0)) },
-      uSol: { value: new THREE.Vector3(0, 1, 0) }, uSolCol: { value: new THREE.Color(1, 1, 1) }, uCerca: { value: new THREE.Color() }, uLejos: { value: new THREE.Color() }, uCresta: { value: new THREE.Color() },
-      uCielo: { value: new THREE.Color() }, uHor: { value: new THREE.Color() }, uEsp: { value: new THREE.Color() }, uNiebla: { value: new THREE.Color() }, uTrazo: { value: 1 }, uBrillo: { value: 1 }, uCal: { value: 0 }, uND: { value: new THREE.Vector2(200, 2000) },
-      uE: { value: Array.from({ length: MAXE }, () => new THREE.Vector4()) }, uEk: { value: new Array(MAXE).fill(0) }, uNE: { value: 0 },
-      uDer: { value: new THREE.Vector2() }, uK: { value: Array.from({ length: MAXK }, () => new THREE.Vector4()) }, uKd: { value: Array.from({ length: MAXK }, () => new THREE.Vector4()) }, uNK: { value: 0 },
+      uT: { value: 0 },
+      uCam: { value: new THREE.Vector2() },
+      uOla: {
+        value: olas
+          .slice(0, 4)
+          .map((w) => new THREE.Vector4(w.ang, w.largo, w.alto, w.fase ?? 0)),
+      },
+      uSol: { value: new THREE.Vector3(0, 1, 0) },
+      uSolCol: { value: new THREE.Color(1, 1, 1) },
+      uCerca: { value: new THREE.Color() },
+      uLejos: { value: new THREE.Color() },
+      uCresta: { value: new THREE.Color() },
+      uCielo: { value: new THREE.Color() },
+      uHor: { value: new THREE.Color() },
+      uEsp: { value: new THREE.Color() },
+      uNiebla: { value: new THREE.Color() },
+      uTrazo: { value: 1 },
+      uBrillo: { value: 1 },
+      uCal: { value: 0 },
+      uND: { value: new THREE.Vector2(200, 2000) },
+      uE: { value: Array.from({ length: MAXE }, () => new THREE.Vector4()) },
+      uEk: { value: new Array(MAXE).fill(0) },
+      uNE: { value: 0 },
+      uDer: { value: new THREE.Vector2() },
+      uK: { value: Array.from({ length: MAXK }, () => new THREE.Vector4()) },
+      uKd: { value: Array.from({ length: MAXK }, () => new THREE.Vector4()) },
+      uNK: { value: 0 },
     };
-    this.mat = new THREE.ShaderMaterial({ uniforms: U, vertexShader: VERT, fragmentShader: FRAG, side: THREE.DoubleSide });
-    this.mesh = new THREE.Mesh(geo, this.mat); this.mesh.frustumCulled = false; this.mesh.receiveShadow = false; this.mesh.renderOrder = -1;
+    this.mat = new THREE.ShaderMaterial({
+      uniforms: U,
+      vertexShader: VERT,
+      fragmentShader: FRAG,
+      side: THREE.DoubleSide,
+    });
+    this.mesh = new THREE.Mesh(geo, this.mat);
+    this.mesh.frustumCulled = false;
+    this.mesh.receiveShadow = false;
+    this.mesh.renderOrder = -1;
     parent.add(this.mesh);
   }
   /** la ola en (x, z) en el tiempo t (s): la misma suma que el sombreador */
   altura(x: number, z: number, t: number) {
-    const dr = this.deriva ? this.deriva(t) : [0, 0]; x -= dr[0]; z -= dr[1];
-    let h = 0; for (const o of this.olas.slice(0, 4)) { const k = (Math.PI * 2) / o.largo; h += o.alto * Math.sin(k * (Math.cos(o.ang) * x + Math.sin(o.ang) * z) - Math.sqrt(9.8 * k) * t + (o.fase ?? 0)); } return h;
+    const dr = this.deriva ? this.deriva(t) : [0, 0];
+    x -= dr[0];
+    z -= dr[1];
+    let h = 0;
+    for (const o of this.olas.slice(0, 4)) {
+      const k = (Math.PI * 2) / o.largo;
+      h +=
+        o.alto *
+        Math.sin(
+          k * (Math.cos(o.ang) * x + Math.sin(o.ang) * z) -
+            Math.sqrt(9.8 * k) * t +
+            (o.fase ?? 0)
+        );
+    }
+    return h;
   }
   /** cabeceo y balance de un casco de eslora L y manga B centrado en (x, z) con rumbo ry: { y, rx, rz } */
   flotar(x: number, z: number, ry: number, L: number, B: number, t: number) {
-    const c = Math.cos(ry), s = Math.sin(ry), h = (dx: number, dz: number) => this.altura(x + c * dx + s * dz, z - s * dx + c * dz, t);
-    const proa = h(L / 2, 0), popa = h(-L / 2, 0), er = h(0, B / 2), ba = h(0, -B / 2);
-    return { y: (proa + popa + er + ba) / 4, rz: this.balanceo * Math.atan2(proa - popa, L), rx: -this.balanceo * Math.atan2(er - ba, B) };
+    const c = Math.cos(ry),
+      s = Math.sin(ry),
+      h = (dx: number, dz: number) =>
+        this.altura(x + c * dx + s * dz, z - s * dx + c * dz, t);
+    const proa = h(L / 2, 0),
+      popa = h(-L / 2, 0),
+      er = h(0, B / 2),
+      ba = h(0, -B / 2);
+    return {
+      y: (proa + popa + er + ba) / 4,
+      rz: this.balanceo * Math.atan2(proa - popa, L),
+      rx: -this.balanceo * Math.atan2(er - ba, B),
+    };
   }
-  pon(t: number, cam: THREE.Camera, o: ColMar & { sol: THREE.Vector3; solCol: THREE.Color | string }) {
-    const U = this.mat.uniforms; U.uT.value = t;
-    U.uCam.value.set(Math.round(cam.position.x / 4) * 4, Math.round(cam.position.z / 4) * 4);
-    U.uSol.value.copy(o.sol).normalize(); (U.uSolCol.value as THREE.Color).set(o.solCol as THREE.Color);
-    (U.uCerca.value as THREE.Color).copy(lin(o.cerca)); (U.uLejos.value as THREE.Color).copy(lin(o.lejos)); (U.uCresta.value as THREE.Color).copy(lin(o.cresta));
-    (U.uCielo.value as THREE.Color).copy(lin(o.cielo)); (U.uHor.value as THREE.Color).copy(lin(o.horizonte)); (U.uEsp.value as THREE.Color).copy(lin(o.espuma)); (U.uNiebla.value as THREE.Color).copy(lin(o.niebla));
-    U.uTrazo.value = o.trazo; U.uBrillo.value = o.brilloSol; U.uCal.value = o.calido ?? 0; U.uND.value.set(...o.nieblaD);
-    const dr = this.deriva ? this.deriva(t) : [0, 0]; U.uDer.value.set(dr[0], dr[1]);
-    const K = this.estelas.slice(0, MAXK); U.uNK.value = K.length;
-    K.forEach((k, i) => { (U.uK.value as THREE.Vector4[])[i].set(k.c[0], k.c[1], k.dir[0], k.dir[1]); (U.uKd.value as THREE.Vector4[])[i].set(k.L / 2, k.B / 2, k.vel, Math.max(6, k.L * 1.6)); });
-    const E = this.espuma.slice(0, MAXE); U.uNE.value = E.length;
-    E.forEach((e, i) => { (U.uE.value as THREE.Vector4[])[i].set(e.a[0], e.a[1], e.b[0], e.b[1]); (U.uEk.value as number[])[i] = e.r; });
+  pon(
+    t: number,
+    cam: THREE.Camera,
+    o: ColMar & { sol: THREE.Vector3; solCol: THREE.Color | string }
+  ) {
+    const U = this.mat.uniforms;
+    U.uT.value = t;
+    U.uCam.value.set(
+      Math.round(cam.position.x / 4) * 4,
+      Math.round(cam.position.z / 4) * 4
+    );
+    U.uSol.value.copy(o.sol).normalize();
+    (U.uSolCol.value as THREE.Color).set(o.solCol as THREE.Color);
+    (U.uCerca.value as THREE.Color).copy(lin(o.cerca));
+    (U.uLejos.value as THREE.Color).copy(lin(o.lejos));
+    (U.uCresta.value as THREE.Color).copy(lin(o.cresta));
+    (U.uCielo.value as THREE.Color).copy(lin(o.cielo));
+    (U.uHor.value as THREE.Color).copy(lin(o.horizonte));
+    (U.uEsp.value as THREE.Color).copy(lin(o.espuma));
+    (U.uNiebla.value as THREE.Color).copy(lin(o.niebla));
+    U.uTrazo.value = o.trazo;
+    U.uBrillo.value = o.brilloSol;
+    U.uCal.value = o.calido ?? 0;
+    U.uND.value.set(...o.nieblaD);
+    const dr = this.deriva ? this.deriva(t) : [0, 0];
+    U.uDer.value.set(dr[0], dr[1]);
+    const K = this.estelas.slice(0, MAXK);
+    U.uNK.value = K.length;
+    K.forEach((k, i) => {
+      (U.uK.value as THREE.Vector4[])[i].set(
+        k.c[0],
+        k.c[1],
+        k.dir[0],
+        k.dir[1]
+      );
+      (U.uKd.value as THREE.Vector4[])[i].set(
+        k.L / 2,
+        k.B / 2,
+        k.vel,
+        Math.max(6, k.L * 1.6)
+      );
+    });
+    const E = this.espuma.slice(0, MAXE);
+    U.uNE.value = E.length;
+    E.forEach((e, i) => {
+      (U.uE.value as THREE.Vector4[])[i].set(e.a[0], e.a[1], e.b[0], e.b[1]);
+      (U.uEk.value as number[])[i] = e.r;
+    });
   }
 }
