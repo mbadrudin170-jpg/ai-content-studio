@@ -19,7 +19,7 @@ Format: vertikal 9:16, satu narator, Bahasa Indonesia.
 - Musik mulai pada awal video atau sedikit sebelum narasi pertama; jangan membuat jeda kosong yang tidak disengaja.
 - Musik tetap berjalan di bawah narasi dengan volume yang diturunkan otomatis/manual saat voice-over berbicara.
 - Musik tidak boleh berhenti sebelum kalimat terakhir selesai.
-- Pada bagian akhir, mulai turunkan intensitas sejak kalimat "Yang bisa kita pegang". Musik tetap terdengar sangat pelan selama ucapan penutup, lalu fade-out setelah suara narator selesai.
+- Pada bagian akhir, mulai turunkan intensitas sejak kalimat "Gajah Mada adalah tokoh penting dalam sejarah Majapahit". Musik tetap sangat pelan selama penutup, lalu fade-out setelah seluruh voice-over selesai.
 - Sisakan tail musik sekitar 1–2 detik setelah akhir voice-over, kemudian hilangkan dengan fade-out halus. Sesuaikan dengan hasil editing; jangan memotong musik dua detik sebelum kalimat terakhir.
 
 ## Perubahan intensitas musik
@@ -28,9 +28,9 @@ Format: vertikal 9:16, satu narator, Bahasa Indonesia.
 |---|---|
 | Hook dan pengenalan | Mulai lembut, membangun rasa ingin tahu tanpa hentakan besar. |
 | Mahapatih dan Pararaton | Sedikit lebih terbuka dan informatif; tetap tenang. |
-| Sumpah dan peta wilayah | Naik perlahan untuk memberi rasa skala, bukan menjadi musik kemenangan. |
+| Sumpah dan daftar wilayah | Naik perlahan untuk memberi rasa skala, bukan menjadi musik kemenangan. |
 | Kampanye dan ekspansi | Intensitas sedang, ritme sedikit lebih terasa, tetap di bawah voice-over. |
-| Perang Bubat | Jika adegan sudah lolos pemeriksaan sumber, gunakan nada lebih tegang secara terkendali. Jangan memakai musik perang/trailer atau dramatisasi berlebihan. |
+| Pasunda-Bubat | Pertahankan suasana reflektif dan terkendali. Gunakan transisi lembut antar-sumber teks; jangan memakai musik perang/trailer atau dramatisasi berlebihan. |
 | Akhir hidup dan wajah | Turunkan intensitas; beri ruang untuk nuansa ragu dan reflektif. |
 | Penutup | Kembali sederhana dan tenang; biarkan kalimat terakhir menjadi fokus utama. |
 
@@ -55,7 +55,7 @@ SFX hanya digunakan untuk memperjelas aksi visual. Setiap SFX harus memiliki ala
 | Tampilan keraton atau jabatan Mahapatih | Satu aksen gong lembut atau resonansi logam jauh | Jangan membuat suasana upacara yang terlalu megah. |
 | Manuskrip Pararaton dibuka | Gesekan lembaran/kertas yang sangat halus | Gunakan hanya jika gerakan membuka naskah benar-benar terlihat. |
 | Peta dan kampanye maritim | Aksen perkusi rendah atau transisi whoosh yang sangat halus | Jangan gunakan suara kuda; visual yang direncanakan adalah kampanye maritim. |
-| Perang Bubat, jika scene sudah lolos gerbang sumber | Satu aksen perkusi rendah atau bunyi logam yang tertahan | Hindari tabrakan senjata berulang, jeritan, atau suara kekerasan grafis. Jangan gunakan SFX untuk membuat kisah sastra terasa seperti rekaman faktual. |
+| Perbandingan sumber Pasunda-Bubat | Gesekan lembaran manuskrip atau transisi suara halus saat berpindah antar-teks | Jangan gunakan bunyi pedang, jeritan, suara pembantaian, atau SFX yang membuat kisah sastra terasa seperti rekaman pertempuran. |
 | Penutup | Nada resonansi lembut atau tidak menggunakan SFX | Hindari efek abstrak seperti "bunyi damai/tenaga melambat". |
 
 Aturan umum:
@@ -71,9 +71,9 @@ Aturan umum:
 3. Tambahkan musik setelah level narasi stabil; gunakan ducking agar musik otomatis turun ketika narator berbicara.
 4. Letakkan SFX hanya pada aksi visual yang benar-benar terlihat. Jangan mengikat efek pada kata tertentu jika visual tidak menunjukkan aksi yang sesuai.
 5. Jangan menetapkan timecode sebelum audio dan susunan visual final tersedia. Catat timecode aktual saat editing.
-6. Pada pertanyaan "Tapi seberapa jauh sumpah itu benar-benar terbukti?", kurangi kepadatan musik sejenak agar pertanyaan terdengar jelas.
+6. Pada pertanyaan "Tetapi, apa sebenarnya yang tertulis dalam sumpah itu, dan seberapa jauh kita bisa membuktikan kisahnya?", kurangi kepadatan musik sejenak agar pertanyaan terdengar jelas.
 7. Pada bagian Perang Bubat, jangan membangun klimaks audio yang lebih tegas daripada tingkat kepastian sumber sejarahnya.
-8. Pada bagian akhir, turunkan musik sejak "Yang bisa kita pegang", pertahankan di bawah kalimat terakhir, lalu fade-out setelah voice-over selesai dengan tail sekitar 1–2 detik.
+8. Pada bagian akhir, turunkan musik sejak "Gajah Mada adalah tokoh penting dalam sejarah Majapahit", pertahankan di bawah seluruh kalimat penutup, lalu fade-out setelah voice-over selesai dengan tail sekitar 1–2 detik.
 
 ## Mixing
 
