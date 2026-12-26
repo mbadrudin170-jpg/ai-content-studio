@@ -1,7 +1,7 @@
 ---
 name: video-pendek-produksi
 description: >-
-  Gunakan saat merancang, menulis, merevisi, atau mengevaluasi YouTube Shorts mandiri dari topik baru, termasuk berita dan peristiwa faktual. Skill ini mengatur satu pesan utama, hook 0–3 detik, kepadatan informasi, alur yang membayar rasa penasaran, dan payoff penutup; satu peristiwa boleh menjadi beberapa Shorts hanya jika tiap sudut berbeda dan berdiri sendiri. Shorts mandiri adalah jalur produksi aktif, bukan turunan wajib dari video panjang. Gunakan clipping dari materi lama hanya bila pengguna memintanya secara khusus; verifikasi fakta dan penulisan naskah tetap mengikuti skill masing-masing.
+  Gunakan saat merancang, menulis, merevisi, atau mengevaluasi YouTube Shorts mandiri dari topik baru, termasuk berita dan peristiwa faktual. Skill ini mengatur satu pesan utama, hook 0–3 detik, kepadatan informasi, alur yang membayar rasa penasaran, payoff, serta cara membangun alasan penonton menyukai dan mengikuti channel serta pemicu komentar yang relevan. Gunakan saat memilih sudut, menyusun naskah, merencanakan respons penonton, mengaudit kualitas, atau mengevaluasi performa; strategi Like, Subscribe, dan komentar harus tumbuh dari nilai konten dan konsistensi channel, bukan CTA paksa atau umpan interaksi. Shorts mandiri adalah jalur produksi aktif, bukan turunan wajib dari video panjang; clipping dari materi lama hanya dilakukan bila pengguna memintanya secara khusus. Verifikasi fakta dan penulisan naskah tetap mengikuti skill masing-masing.
 metadata:
   scope: khusus-repo
   category: video-production
@@ -21,7 +21,7 @@ Folder `pola standar/` dan struktur di `video_panjang/` adalah standar kompatibi
 
 Untuk video pendek, setiap topik wajib memiliki file berikut agar konsisten:
 
-- `task.md` — peta task produksi T00–T18.
+- `task.md` — peta task produksi T00–T19.
 - `kerangka.md`
 - `riset-sumber.md`
 - `naskah.md`
@@ -68,6 +68,18 @@ Sebelum naskah dinyatakan final:
 - Jika hook hanya terdengar dramatis tetapi tidak menyampaikan informasi atau pertanyaan yang jelas, tulis ulang.
 - Jangan memindahkan fakta ke awal jika hasilnya membuat makna menyesatkan; tambahkan konteks singkat yang wajib agar tetap akurat.
 
+## Strategi Respons Penonton Tanpa CTA Paksa
+
+Rencanakan respons penonton sebagai bagian dari nilai cerita, bukan sebagai kalimat permintaan yang ditempelkan ke akhir video. Gunakan task T19 pada `task.md` untuk mencatat strategi berikut:
+
+- **Like:** berikan satu hal yang layak diapresiasi—wawasan baru, penjelasan yang membuat sesuatu lebih jelas, pengalaman yang terasa dekat, atau emosi yang muncul secara jujur. Jangan meminta like berulang kali.
+- **Subscribe:** buat alasan untuk mengikuti channel melalui identitas dan janji konten yang konsisten. Penonton perlu tahu jenis nilai yang akan mereka dapatkan lagi; jangan menjanjikan seri atau jadwal yang belum dapat dipenuhi.
+- **Komentar:** pilih pertanyaan yang benar-benar terkait dengan isi dan membuka ruang pendapat/pengalaman. Pertanyaan dapat diletakkan di komentar tersemat bila lebih baik daripada mengganggu alur narasi. Jika tidak ada pertanyaan yang bermakna, jangan memaksakannya.
+- **Penempatan CTA:** default-nya tidak ada permintaan lisan untuk like, subscribe, atau komentar. Jaga narasi tetap mengalir dan akhiri dengan payoff. CTA hanya digunakan bila relevan dan terasa alami.
+- **Larangan:** jangan memakai engagement bait, kontroversi palsu, pertanyaan generik yang tidak terkait isi, iming-iming hadiah untuk interaksi, atau instruksi komentar satu kata demi menaikkan angka.
+
+Strategi ini adalah hipotesis editorial, bukan jaminan peningkatan metrik. Nilai hasilnya setelah publikasi melalui data yang tersedia pada T18.
+
 ## Fleksibilitas Durasi dan Pembagian Konten Shorts
 
 Durasi Shorts wajib tetap di bawah batas platform: kurang dari 2,5 menit pada platform batas 2,5 menit, atau kurang dari 3 menit pada platform batas 3 menit. Batas itu wajib dan tidak boleh dilewati; isi dan pacing mengikuti kebutuhan materi, bukan target durasi yang dipaksakan.
@@ -109,6 +121,7 @@ Gunakan data performa setelah tersedia untuk mendiagnosis naskah, bukan untuk me
 
 - **Viewed vs swiped away (memilih menonton vs menggeser):** gunakan untuk menilai seberapa efektif pembuka membuat orang berhenti menggulir dan mulai menonton. Persentase ini bukan bukti tunggal bahwa topik menarik atau tidak menarik.
 - **Audience retention (retensi audiens):** gunakan grafik untuk melihat bagian yang membuat penonton bertahan, mengulang, atau meninggalkan video. Data dapat belum tersedia segera setelah publikasi; tunggu pemrosesan YouTube sebelum menarik kesimpulan.
+- **Respons penonton:** tinjau likes, komentar, dan subscriber yang diperoleh dari video bila metrik tersebut tersedia. Hubungkan temuan dengan nilai konten, janji channel, serta diskusi yang disiapkan di T19; pertimbangkan umur video, jumlah penayangan, dan konteks traffic.
 - Jika banyak penonton menggeser, periksa terlebih dahulu kekuatan, kejelasan, dan relevansi hook pada detik awal.
 - Jika grafik turun tajam setelah pembuka, periksa apakah isi terlambat membayar rasa penasaran, bertele-tele, mengulang informasi, atau berpindah topik.
 - Jika ada lonjakan atau bagian yang diputar ulang, periksa fakta, adegan, atau penyampaian pada bagian tersebut untuk menemukan pola yang dapat dipakai lagi.
@@ -164,15 +177,19 @@ Gunakan skill `naskah`. Terapkan standar hook 0–3 detik dan retensi audiens di
 - Menghindari pengantar panjang, pengulangan, dan pengisi durasi.
 - Mengakhiri dengan payoff yang sesuai.
 
-### 5. Susun arahan visual pendek
+### 5. Rancang respons penonton
+
+Setelah naskah final, selesaikan T19 menggunakan `.agents/skills/video-production/manajemen-task-konten/SKILL.md`. Catat alasan Like, alasan Subscribe yang sesuai janji channel, dan pertanyaan komentar yang relevan atau alasan tidak menggunakannya. Jangan memasukkan CTA lisan secara otomatis.
+
+### 6. Susun arahan visual pendek
 
 Gunakan skill `arahan-animasi`. Pendek membutuhkan variasi shot terbatas dan pacing cepat. Satu aksi utama per klip, transisi langsung, dan visual yang mendukung hook tanpa mengganggu. Visual pembuka harus memperkuat informasi atau konflik pada hook, bukan sekadar dekorasi.
 
-### 6. Analisis keselarasan
+### 7. Analisis keselarasan
 
 Audit naskah dan arahan pendek sebelum generate. Periksa kecocokan klaim dengan riset, kekuatan hook 0–3 detik, ketepatan fakta utama, apakah rasa penasaran dibayar, kepadatan setiap kalimat, payoff, cakupan narasi, fakta visual, dan konsistensi gaya. Catat `LULUS` atau `GAGAL`.
 
-### 7. Generate dan editing
+### 8. Generate dan editing
 
 Hasilkan voice dan visual sesuai arahan final. Potong dari master bila menggunakan clipping, sesuaikan rasio, framing, caption, dan pembuka secara lokal. Pastikan visual dan caption mendukung hook sejak frame awal. Simpan semua media di luar repository.
 
@@ -193,11 +210,11 @@ Jangan buat folder generik `shorts/` atau simpan media di repository. Materi tek
 
 Setiap topik Shorts wajib memiliki `task.md` di folder topiknya. Sebelum memulai materi baru, panggil `/siapkan-task-konten`; untuk pekerjaan yang sudah berjalan, baca dan lanjutkan task yang tersedia. Muat `.agents/skills/video-production/manajemen-task-konten/SKILL.md` untuk arti setiap task, status, bukti, dependensi, dan aturan pembukaan ulang setelah revisi.
 
-Urutan task mengikuti riset → kerangka → naskah → konsep/TTS dan arahan visual → audit pra-generate → generate audio dan pemeriksaan audio → generate visual → subtitle → editing → pemeriksaan akhir → metadata → publikasi → evaluasi. Persiapan audio dan visual dapat berjalan setelah naskah final, tetapi generate tetap menunggu audit LULUS.
+Urutan task mengikuti riset → kerangka → naskah → strategi respons penonton T19 → konsep/TTS dan arahan visual → audit pra-generate → generate audio dan pemeriksaan audio → generate visual → subtitle → editing → pemeriksaan akhir → metadata → publikasi → evaluasi. Persiapan audio dan visual dapat berjalan setelah naskah final, tetapi generate tetap menunggu audit LULUS.
 
 Untuk subtitle, naskah master adalah sumber kebenaran isi dan teks TTS adalah teks yang direncanakan untuk diucapkan. Kata serta timing subtitle akhir harus dicocokkan dengan audio final yang benar-benar disetujui. Dengarkan audio penuh; jangan menyalin naskah atau teks TTS secara otomatis bila hasil suara berbeda. Simpan file subtitle produksi di luar repository bersama aset media.
 
-Task yang sudah SELESAI harus dibuka kembali sebagai PERLU AUDIT bila artefak sumber yang memengaruhinya berubah.
+Task yang sudah SELESAI harus dibuka kembali sebagai PERLU AUDIT bila artefak sumber yang memengaruhinya berubah. T19 juga harus ditinjau ulang bila pesan utama, isi final, atau janji channel berubah.
 
 ## Pemeriksaan mutu
 
@@ -209,10 +226,14 @@ Task yang sudah SELESAI harus dibuka kembali sebagai PERLU AUDIT bila artefak su
 - Setiap kalimat menambah nilai; hapus kalimat yang tidak memberi informasi atau dampak cerita.
 - Isi segera mengembangkan dan membayar rasa penasaran setelah hook.
 - Penutup memberi payoff yang memuaskan.
+- Ada nilai/insight/emosi yang layak diapresiasi tanpa meminta like berulang kali.
+- Alasan Subscribe sesuai janji dan konsistensi channel, bukan janji konten yang belum pasti.
+- Pemicu komentar relevan dan bermakna, atau dicatat tidak diperlukan; pertanyaan dapat ditempatkan di komentar tersemat.
+- Tidak ada CTA lisan paksa, engagement bait, kontroversi palsu, atau pertanyaan generik yang mengganggu cerita.
 - Durasi wajib di bawah batas 2,5/3 menit platform; isi tidak dipaksa mengisi waktu.
 - Data viewed vs swiped away dan grafik retensi digunakan setelah tersedia, dengan mempertimbangkan konteks dan keterbatasannya.
 - Visual dan voice tersinkron, satu aksi utama per klip.
 - Klaim faktual dapat ditelusuri ke sumber.
-- task.md tersedia dan status/bukti task sesuai kondisi produksi.
+- task.md tersedia dan status/bukti task sesuai kondisi produksi, termasuk T19.
 - Subtitle diperiksa terhadap audio final, bukan sekadar disalin dari naskah.
 - Tidak ada media hasil generate yang masuk repository.

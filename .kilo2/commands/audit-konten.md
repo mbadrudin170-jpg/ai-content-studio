@@ -14,7 +14,7 @@ Contoh pemanggilan:
 - `/audit-konten video_panjang/sejarah-batik`
 - `/audit-konten video_short/edukasi/angklung`
 
-Perintah ini adalah **audit dan diskusi kesiapan**, bukan perintah produksi. Perintah hanya boleh membuat lima kerangka file awal yang secara khusus diizinkan pada Bagian 4. Perubahan tambahan yang diperbolehkan hanya memperbarui status, bukti, dan catatan pada baris T01–T18 di `task.md` yang sudah ada, berdasarkan hasil audit aktual. Jangan mengedit atau mengisi materi produksi lain, dan jangan men-generate audio, gambar, animasi, atau video. Jika `task.md` belum ada, laporkan dan minta pengguna menjalankan `/siapkan-task-konten`; jangan membuatnya dari command audit.
+Perintah ini adalah **audit dan diskusi kesiapan**, bukan perintah produksi. Perintah hanya boleh membuat lima kerangka file awal yang secara khusus diizinkan pada Bagian 4. Perubahan tambahan yang diperbolehkan hanya memperbarui status, bukti, dan catatan pada baris T01–T19 di `task.md` yang sudah ada, berdasarkan hasil audit aktual. Jangan mengedit atau mengisi materi produksi lain, dan jangan men-generate audio, gambar, animasi, atau video. Jika `task.md` belum ada, laporkan dan minta pengguna menjalankan `/siapkan-task-konten`; jangan membuatnya dari command audit.
 
 YouTube Shorts adalah format produksi aktif dan jalur default untuk topik baru. Shorts dibuat mandiri; clipping dari materi video panjang lama hanya dilakukan bila pengguna secara khusus memintanya. Folder `video_panjang/` merupakan arsip/legacy untuk audit atau pemeliharaan atas permintaan eksplisit, bukan master atau prasyarat produksi Shorts.
 
@@ -49,7 +49,7 @@ Sebelum membuat atau memeriksa file:
    - `.agents/skills/khusus-repo/video-pendek-produksi/SKILL.md` untuk `video_short/` sebagai jalur aktif.
    - `.agents/skills/khusus-repo/video-panjang-produksi/SKILL.md` hanya untuk audit/pemeliharaan folder legacy `video_panjang/` yang diminta secara eksplisit.
    - Jika audit memang mencakup materi legacy video panjang dan Shorts clipping yang diminta pengguna, muat kedua skill. Jangan menganggap hubungan master-clipping tanpa bukti.
-   - `.agents/skills/video-production/manajemen-task-konten/SKILL.md` — arti task T00–T18, status, dependensi, dan sinkronisasi progres.
+   - `.agents/skills/video-production/manajemen-task-konten/SKILL.md` — arti task T00–T19, status, dependensi, dan sinkronisasi progres.
 4. Baca seluruh referensi wajib yang disebutkan oleh skill yang terpicu. Contohnya, baca dokumentasi tag provider yang relevan di `tag/`, katalog `referensi-voice.md` sebelum mengusulkan voice, dan `referensi_github/` jika diwajibkan skill arahan visual.
 5. Gunakan `.agents/skills/khusus-repo/render-animasi-cairo/SKILL.md` hanya jika materi menggunakan atau merujuk Cairo/renderer Python.
 6. Jangan mengandalkan ingatan, ringkasan percakapan, label `FINAL`/`LULUS`, atau audit sebelumnya sebagai pengganti pemeriksaan aktual.
@@ -118,7 +118,7 @@ Jika dokumen tidak tersedia, bedakan antara file yang benar-benar wajib, kondisi
 
 Jika `task.md` tersedia, baca seluruh file dan sinkronkan hanya status, bukti, serta catatan untuk task yang benar-benar diperiksa. Jangan mengubah brief, keputusan, catatan lama, atau definisi task.
 
-Pemetaan: riset → T02; brief/sudut → T01; kerangka → T03; naskah → T04; konsep audio/voice → T05; teks TTS → T06; arahan video → T07; arahan animasi → T08; hasil audit → T09; metadata → T16.
+Pemetaan: brief/sudut → T01; riset → T02; kerangka → T03; naskah → T04; strategi respons penonton → T19; konsep audio/voice → T05; teks TTS → T06; arahan video → T07; arahan animasi → T08; hasil audit → T09; metadata → T16.
 
 - Audit LULUS dengan bukti → SELESAI.
 - Audit GAGAL → GAGAL dan catat temuan.
@@ -200,9 +200,19 @@ Periksa baris demi baris: typo, kata terduplikasi/tertinggal, ejaan, imbuhan, ka
 
 Periksa fungsi titik, koma, titik dua, titik koma, tanda tanya, tanda seru, tanda petik, tanda kurung, tanda hubung, tanda pisah, dan elipsis sesuai standar jenis konten. Pastikan pemenggalan membantu napas, jeda, intonasi, penekanan, serta pelafalan TTS. Periksa angka, singkatan, simbol, dan istilah asing yang berisiko salah diucapkan.
 
+**E. Respons penonton (Like, Subscribe, Komentar)**
+
+Periksa strategi T19 di `task.md` dan kesesuaiannya dengan naskah serta isi video:
+1. **Like:** ada nilai nyata yang layak diapresiasi—wawasan, penjelasan, pengalaman yang relevan, atau emosi yang jujur. Jangan menganggap permintaan like sebagai pengganti nilai konten.
+2. **Subscribe:** alasan mengikuti channel jelas dan sesuai identitas/janji konten yang realistis serta dapat dijaga. Jangan memeriksa berdasarkan janji seri atau jadwal yang tidak pernah dipastikan.
+3. **Komentar:** pertanyaan diskusi berasal dari isi video dan membuka pendapat/pengalaman yang bermakna. Pertanyaan tersemat boleh digunakan bila lebih baik daripada memotong narasi; ketiadaan pertanyaan harus memiliki alasan, bukan otomatis dianggap gagal.
+4. **Integrasi:** secara default naskah tidak meminta like, subscribe, atau komentar secara lisan. Payoff tetap menjadi penutup utama. CTA hanya layak jika sangat relevan dan tidak terasa memaksa.
+5. Tolak engagement bait, kontroversi palsu, pertanyaan generik, iming-iming hadiah untuk interaksi, dan instruksi komentar satu kata.
+6. Jangan menjanjikan peningkatan like, subscriber, atau komentar. T19 adalah rancangan editorial yang dievaluasi setelah publikasi melalui data yang tersedia.
+
 **Pelaporan temuan naskah:** untuk setiap masalah, cantumkan lokasi, kutipan asli, kategori, tingkat keparahan, alasan, dampak, usulan perbaikan, dan status `WAJIB` atau `OPSIONAL`.
 
-**Kriteria `LULUS`:** seluruh klaim inti didukung, narasi mengalir dan menarik saat didengar, tidak ada typo/ejaan yang masih dapat diperbaiki, serta tanda baca dan struktur suara tidak menimbulkan salah makna atau pembacaan. Jika masalah mendasar ditemukan, beri `GAGAL`, tampilkan temuan, dan hentikan tahap berikutnya. Jangan mengedit naskah secara diam-diam.
+**Kriteria `LULUS`:** seluruh klaim inti didukung, narasi mengalir dan menarik saat didengar, tidak ada typo/ejaan yang masih dapat diperbaiki, tanda baca dan struktur suara tidak menimbulkan salah makna, serta T19 selaras dengan nilai cerita dan janji channel tanpa CTA paksa. Jika masalah mendasar ditemukan, beri `GAGAL`, tampilkan temuan, dan hentikan tahap berikutnya. Jangan mengedit naskah secara diam-diam.
 
 ### Tahap 3 — Kerangka: `kerangka.md`
 
@@ -313,6 +323,7 @@ Mulai laporan dengan identitas target: path folder, jenis konten, jalur produksi
 | Task      | task.md                     | ...    | Status task disinkronkan dengan temuan audit |
 | 1         | Riset dan sumber            | ...    | ...                                          |
 | 2         | Naskah master               | ...    | ...                                          |
+| Respons   | Strategi Like/Subscribe/komentar (T19) | ... | Nilai konten, janji channel, pertanyaan diskusi |
 | 3         | Kerangka                    | ...    | ...                                          |
 | 4         | TTS dan delivery provider   | ...    | ...                                          |
 | 5         | Arahan video                | ...    | ...                                          |
