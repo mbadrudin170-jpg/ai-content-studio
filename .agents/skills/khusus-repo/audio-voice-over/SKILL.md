@@ -1,7 +1,7 @@
 ---
 name: audio-voice-over
 description: >-
-  Wajib dibaca saat menyusun, memeriksa, atau merevisi berkas TTS untuk video panjang maupun pendek. Skill ini menjaga kesetiaan narasi terhadap `naskah-tts.md` dan mengarahkan pemilihan style/delivery berdasarkan situasi, konteks, serta perkembangan emosi cerita agar suara tidak monoton. Arahan style disusun secara kontekstual untuk keseluruhan narasi atau bagian yang memang membutuhkan perubahan suasana, bukan template wajib per kalimat maupun pembagian segmen tetap. Untuk Google AI Studio/Gemini, gunakan instruksi style yang sesuai dengan situasi teks yang sedang digenerate dan jelaskan perubahan delivery secara alami tanpa pemenggalan mekanis. Provider lain mengikuti mekanisme resmi masing-masing. Skill ini juga mengatur konsistensi karakter suara, tag resmi provider, dokumentasi, serta audit hasil generate.
+  Wajib dibaca saat menyusun, memeriksa, atau merevisi berkas TTS untuk video panjang maupun pendek. Skill ini menjaga kesetiaan narasi terhadap `naskah-tts.md` dan mengarahkan pemilihan style/delivery berdasarkan situasi, konteks, serta perkembangan emosi cerita agar suara tidak monoton. Arahan style disusun secara kontekstual untuk keseluruhan narasi atau bagian yang memang membutuhkan perubahan suasana, bukan template wajib per kalimat maupun pembagian segmen tetap. Untuk Google AI Studio/Gemini, gunakan instruksi style yang sesuai dengan situasi teks yang sedang digenerate dan jelaskan perubahan delivery secara alami tanpa pemenggalan mekanis. Provider lain mengikuti mekanisme resmi masing-masing. Skill ini juga mengatur pemilihan gender dan karakter suara narator berdasarkan kebutuhan cerita, konsistensi identitas kanal, tag resmi provider, dokumentasi, serta audit hasil generate.
 metadata:
   scope: khusus-repo
   category: audio-production
@@ -189,6 +189,31 @@ Jangan menambahkan vokalisasi atau efek suara yang tidak sesuai adegan. Jangan m
 - Bila memerlukan jeda lebih panjang, gunakan tag jeda resmi provider (`<long pause>` untuk Gemini, `[long pause]` untuk ElevenLabs) bila didukung model/antarmuka yang digunakan.
 - Atur ritme dengan tanda baca dan susunan kalimat yang alami. Hindari elipsis/titik tiga sesuai standar penulisan TTS pada skill ini.
 
+## Menentukan suara narator
+
+Pemilihan suara narator dilakukan setelah naskah dan karakter penyampaiannya dipahami. Jangan otomatis memilih perempuan atau laki-laki berdasarkan genre, topik sejarah, atau anggapan bahwa satu gender selalu lebih cocok untuk jenis konten tertentu.
+
+Pertimbangkan secara berurutan:
+
+1. **Peran narator:** tentukan apakah narator berperan sebagai pencerita yang dekat dengan pendengar, pengamat dokumenter, penyampai informasi, atau suara dramatik.
+2. **Karakter cerita:** identifikasi suasana dominan, tingkat keintiman, bobot informasi, intensitas konflik, dan perjalanan emosi dari pembukaan hingga penutup.
+3. **Karakter suara nyata:** nilai kejernihan artikulasi Bahasa Indonesia, warna/timbre, pitch, kestabilan, kemampuan membawakan emosi, fleksibilitas tempo, dan kenyamanan didengar. Gender hanya salah satu karakteristik suara, bukan penentu tunggal.
+4. **Kecocokan dengan style:** perkirakan apakah kandidat mampu membawakan arahan delivery yang dibutuhkan secara alami tanpa terdengar dibuat-buat atau monoton.
+5. **Konsistensi kanal:** jika kanal sudah memiliki suara utama, prioritaskan kesinambungan identitas tersebut. Gunakan suara berbeda bila sudut pandang, karakter pembicara, atau kebutuhan cerita memang membenarkannya.
+
+Jangan memakai stereotip sebagai keputusan final. Suara perempuan tidak otomatis lebih hangat atau emosional, dan suara laki-laki tidak otomatis lebih berwibawa atau epik. Nilai kemampuan dan hasil audio kandidat yang benar-benar tersedia.
+
+### Prosedur rekomendasi dan pengujian
+
+- Baca naskah lengkap dan pahami audiens, tujuan, genre, sudut pandang, suasana, serta perubahan emosi.
+- Berikan satu rekomendasi utama: suara perempuan atau laki-laki, disertai alasan yang merujuk pada kebutuhan narasi dan karakter suara yang dicari.
+- Sebutkan karakter vokal yang lebih penting daripada label gender, misalnya rendah dan tenang, jernih dan akrab, matang dan tegas, atau lembut tetapi tetap artikulatif.
+- Tawarkan alternatif gender hanya bila ada alasan naratif yang masuk akal atau hasil kandidat belum dapat dipastikan dari deskripsi.
+- Jika pilihan belum jelas, buat dua sampel pendek dari kutipan naskah yang sama menggunakan kandidat perempuan dan laki-laki. Samakan teks, bahasa, style, tempo, dan pengaturan lain sejauh kontrol provider memungkinkan agar perbandingan adil.
+- Dengarkan kedua sampel pada perangkat dan volume yang lazim digunakan audiens. Bandingkan kejelasan, kealamian, artikulasi, ekspresi, kecocokan suasana, kestabilan, serta kenyamanan didengar.
+- Pilih berdasarkan hasil dengar, bukan asumsi. Catat pilihan suara utama untuk menjaga konsistensi produksi berikutnya.
+
+Rekomendasi gender dan karakter suara adalah keputusan pemilihan voice, bukan bagian dari `Style instructions`, teks narasi, atau tag TTS. Jangan menaruh instruksi memilih gender di kolom teks yang dibacakan. Pada Google AI Studio/Gemini, pilih voice melalui kontrol pemilihan suara yang tersedia; jangan mencoba mengubah identitas gender atau karakter permanen voice melalui style. Pada provider lain, ikuti kontrol resmi pemilihan voice masing-masing.
 ## Prosedur penyusunan dan audit
 
 1. Tentukan provider target dan model TTS; baca seluruh dokumentasi resmi provider yang relevan, termasuk `tag_elevenLabs.md`, `tag_google.md`, atau dokumentasi penyedia lain.
@@ -208,6 +233,7 @@ Jangan menambahkan vokalisasi atau efek suara yang tidak sesuai adegan. Jangan m
 - Narasi file provider identik dengan `naskah-tts.md`: kata, urutan, dan tanda baca sama; tag tidak dihitung sebagai narasi.
 - Tidak ada heading, judul, metadata, nama provider/model, instruksi pemilihan suara, penjelasan teknis, timestamp, nomor segmen yang tidak diperlukan, label pembicara, tabel/daftar tag, contoh, JSON/konfigurasi, arahan visual, musik, atau editing di kolom teks yang dibacakan.
 - Arahan style/delivery sesuai situasi, konteks, tujuan narasi, dan perkembangan cerita; tidak diterapkan sebagai template wajib per kalimat atau pembagian segmen tetap.
+- Rekomendasi gender dan karakter suara narator memiliki alasan yang terkait dengan naskah; jika belum pasti, kandidat dibandingkan melalui sampel setara dan keputusan didasarkan pada hasil dengar.
 - Semua tag vokalisasi berasal dari dokumentasi resmi provider yang sesuai dan hanya digunakan ketika memang diperlukan.
 - Format tag benar untuk provider (`[...]` untuk ElevenLabs, `<...>` untuk Gemini); tidak ada campuran format atau tag antarprovider.
 - Semua file provider pada satu topik menyampaikan maksud performa yang sama; perbedaan hanya sintaks, format, atau mekanisme yang diwajibkan provider.
@@ -242,6 +268,7 @@ Jangan menambahkan vokalisasi atau efek suara yang tidak sesuai adegan. Jangan m
 - Memakai tag dari provider yang tidak dipakai atau mencampur ElevenLabs/Gemini tanpa pemisahan.
 - Menganggap `<short pause>` atau tag `<...>` otomatis tersedia di semua provider; memakai `[...]` di Gemini atau `<...>` di ElevenLabs.
 - Menggunakan satu delivery datar untuk seluruh narasi ketika situasi cerita sebenarnya berubah.
+- Memilih gender narator hanya berdasarkan genre atau stereotip, menganggap satu gender selalu lebih cocok, atau memutuskan tanpa membandingkan sampel ketika kecocokan belum jelas.
 - Memaksakan perubahan style, label per kalimat, atau pembagian segmen tetap tanpa kebutuhan naratif.
 - Menambah vokalisasi atau tag hanya agar dialog terdengar dramatis.
 - Memasukkan musik, ambience, atau SFX eksternal ke dalam file TTS. SFX eksternal yang terikat tepat pada ucapan harus ditandai di `arahan-video.md` dan direalisasikan melalui `arahan-animasi.md`; SFX umum, musik, dan ambience dikelola di `arahan-animasi.md`.
