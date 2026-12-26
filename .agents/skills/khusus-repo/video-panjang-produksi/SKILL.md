@@ -86,9 +86,9 @@ Hanya setelah analisis lulus, generate voice dan visual, sinkronkan, lalu edit m
 
 Generate voice dan aset visual sesuai kemampuan alat. Gabungkan berdasarkan urutan naskah dan storyboard. Periksa sinkronisasi, kontinuitas, kualitas suara, ritme, dan kelengkapan isi. Jangan mengklaim media telah dirender jika tidak ada alat yang benar-benar menghasilkan berkas.
 
-### 9. Clipping Shorts setelah master selesai
+### 9. Clipping Shorts dari materi legacy — hanya bila diminta
 
-Pilih bagian yang memiliki konteks cukup dan dapat dipahami sendiri. Catat titik masuk/keluar secara lokal, potong dari master, lalu sesuaikan rasio, caption, framing, dan pembuka bila diperlukan. Jangan mengulang generate seluruh voice atau animasi. Generate ulang hanya segmen yang memang perlu.
+Jalankan bagian ini hanya bila pengguna secara khusus meminta mengambil Shorts dari video panjang yang sudah tersedia atau yang sedang dibuat atas permintaan eksplisit. Pilih bagian yang memiliki konteks cukup dan dapat dipahami sendiri. Catat titik masuk/keluar berdasarkan media atau catatan editing yang benar-benar tersedia, potong secara lokal, lalu sesuaikan rasio, caption, framing, dan pembuka bila diperlukan. Jangan mengarang timestamp atau mengulang generate seluruh voice/animasi. Shorts mandiri dari topik baru tetap mengikuti skill `video-pendek-produksi`, bukan prosedur clipping ini.
 
 ## File proyek
 
