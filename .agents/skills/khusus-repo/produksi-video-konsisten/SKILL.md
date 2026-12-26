@@ -83,7 +83,7 @@ Untuk video short, setiap topik wajib memiliki file berikut agar konsisten:
 7. `arahan-video.md` sumber utama storyboard/visual/pemicu SFX wajib tepat mengikuti kata/frasa narator; `arahan-animasi.md` pelengkap gerak objek, realisasi teknis SFX, musik latar, ambience, SFX umum, sinkronisasi, mixing; `naskah-generate-audio/` file TTS final per provider; catatan kerja/metadata sumber status/produksi.
 8. `arahan-animasi.md` tidak boleh meniru storyboard/prompt/kamera/komposisi/detail visual yang sudah ada di `arahan-video.md`. Jika beda visual, ikuti `arahan-video.md` dan perbaiki dokumen pelengkap. SFX wajib mengikuti kata/frasa narator harus punya pemicu & posisi di `arahan-video.md`; `arahan-animasi.md` hanya realisasi teknis tanpa menggeser pemicu. Musik/ambience/SFX umum dirancang di `arahan-animasi.md`, bukan di file TTS.
 
-Prioritas isi: naskah untuk ucapan, riset untuk fakta, `arahan-video.md` untuk storyboard/visual, `arahan-animasi.md` untuk gerak+audio pendukung adegan, `naskah-generate-audio/` untuk narasi TTS+tag provider, catatan kerja untuk status. Jika dua sumber bertentangan, jangan pilih diam-diam: hentikan, sebutkan pertentangan, minta keputusan bila memengaruhi hasil.
+Prioritas isi: naskah untuk ucapan, riset untuk fakta, `arahan-video.md` untuk storyboard/visual, `arahan-animasi.md` untuk gerak+audio pendukung adegan, `naskah-generate-audio/` untuk file TTS final per provider (`generate-aistudio.md` dengan `Style instructions:` + `Text:`, `generate-elevenlabs.md` dengan narasi + tag resmi), catatan kerja untuk status. Jika dua sumber bertentangan, jangan pilih diam-diam: hentikan, sebutkan pertentangan, minta keputusan bila memengaruhi hasil.
 
 ## Prinsip inti
 

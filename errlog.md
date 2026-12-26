@@ -1,4 +1,3 @@
 - 2026-12-26
-  - Salahnya: di file generate audio tidak menulis instruction style
-  - Harusnya: harus nya buatkan
-
+  - Salahnya: kenapa chat gpt mencari file naskah-tts.md
+  - Harusnya: harus nya cari folder naskah-generate-audio

@@ -41,7 +41,7 @@ Saat membuat/merevisi `arahan-video.md`; merevisi naskah final; merevisi arahan 
 5. File TTS final di `naskah-generate-audio/` dan dokumen tag di `tag/` — bila perlu sinkronisasi suara.
 6. `AGENTS.md`, `README.md`, skill/command terkait.
 
-Prioritas: naskah untuk ucapan; riset untuk fakta; `arahan-video.md` untuk storyboard/visual/pemicu SFX wajib tepat mengikuti kata/frasa narator; `arahan-animasi.md` untuk prinsip gerak, realisasi teknis audio, musik latar, ambience, SFX umum, mixing per adegan. File TTS di `naskah-generate-audio/` hanya narasi+tag TTS. SFX yang wajib muncul pada titik ucapan tertentu ditentukan pemicu dan posisinya di `arahan-video.md`; `arahan-animasi.md` boleh menjelaskan realisasi/mixing, tapi tidak boleh mengubah pemicu. Jika arahan menambah narasi/tokoh/lokasi/angka/aksi/detail faktual yang tidak ada di naskah/riset → temuan ketidakkonsistenan.
+Prioritas: naskah untuk ucapan; riset untuk fakta; `arahan-video.md` untuk storyboard/visual/pemicu SFX wajib tepat mengikuti kata/frasa narator; `arahan-animasi.md` untuk prinsip gerak, realisasi teknis audio, musik latar, ambience, SFX umum, mixing per adegan. File TTS di `naskah-generate-audio/` mengikuti format provider: `generate-aistudio.md` memakai `Style instructions:` + `Text:`, `generate-elevenlabs.md` memakai narasi + tag resmi inline. SFX yang wajib muncul pada titik ucapan tertentu ditentukan pemicu dan posisinya di `arahan-video.md`; `arahan-animasi.md` boleh menjelaskan realisasi/mixing, tapi tidak boleh mengubah pemicu. Jika arahan menambah narasi/tokoh/lokasi/angka/aksi/detail faktual yang tidak ada di naskah/riset → temuan ketidakkonsistenan.
 
 ## Referensi `referensi_github`
 

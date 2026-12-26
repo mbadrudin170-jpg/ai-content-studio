@@ -92,7 +92,7 @@ Sertakan skill yang dipakai, input final yang dipakai, alat/command generate, da
 
 - `naskah`: sumber kata ucapan final.
 - `arahan-animasi`: sumber shot, prompt, timing, kontinuitas.
-- `audio-voice-over`: file TTS final di `naskah-generate-audio/` per provider (narasi + tag resmi) dan dokumentasi tag di `tag/`.
+- `audio-voice-over`: file TTS final di `naskah-generate-audio/` per provider (`generate-aistudio.md` memakai `Style instructions:` + `Text:`; `generate-elevenlabs.md` memakai narasi + tag resmi) dan dokumentasi tag di `tag/`.
 - `verifikasi-fakta-dan-sumber`: batas klaim dan konteks faktual.
 - `render-animasi-cairo`: implementasi/rendering Cairo bila relevan, termasuk skrip Python lengkap dan skill referensi per video.
 - `produksi-video-konsisten`: gerbang empat tahap dan status `LULUS`.

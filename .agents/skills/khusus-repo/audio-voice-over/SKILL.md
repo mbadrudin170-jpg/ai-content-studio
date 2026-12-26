@@ -181,7 +181,7 @@ Jangan menambahkan vokalisasi atau efek suara yang tidak sesuai adegan. Jangan m
 - Dilarang menggunakan elipsis/titik tiga (`...` atau `…`) di `naskah-generate-audio/generate-aistudio.md` maupun file `naskah-generate-audio/`.
 - Jangan mengganti elipsis dengan tanda baca berulang seperti `,,`, `!!!`, atau kombinasi tanda baca dekoratif.
 - Gunakan koma untuk jeda singkat, titik untuk mengakhiri kalimat, tanda tanya untuk intonasi pertanyaan, dan tanda seru hanya untuk penekanan yang sesuai konteks.
-- Atur ritme dengan memecah kalimat terlalu panjang dan menyusun ulang kalimat agar alami saat diucapkan. `naskah.md` memakai paragraf pada batas alur yang wajar; file `naskah-generate-audio/` tidak memakai paragraf dan tetap satu blok.
+- Atur ritme dengan memecah kalimat terlalu panjang dan menyusun ulang kalimat agar alami saat diucapkan. `naskah.md` memakai paragraf pada batas alur yang wajar; bagian `Text:` dan file ElevenLabs tidak memakai paragraf dan tetap satu blok, sedangkan `generate-aistudio.md` memakai dua bagian berlabel.
 - Pilih perkiraan durasi berdasarkan kecepatan bicara realistis, bukan asumsi cepat. Untuk naskah Bahasa Indonesia, gunakan kisaran ± 130–140 kata/menit untuk perkiraan awal dan verifikasi setelah generate; naskah 125 kata kira-kira 50–60 detik pada kecepatan itu.
 - Tulis semua angka sebagai kata (huruf) pada file siap-generate TTS, termasuk tahun, jumlah, dan ukuran, agar pelafalan natural dan sesuai TTS. Pengecualian: untuk Google AI Studio, angka boleh tetap dalam bentuk digit karena model sudah menangani pelafalan angka dengan baik; cukup pastikan angka ditulis jelas dan tidak ambigu.
 
@@ -191,7 +191,7 @@ Jangan menambahkan vokalisasi atau efek suara yang tidak sesuai adegan. Jangan m
 
 - Style/delivery harus mengikuti situasi dan tujuan narasi secara menyeluruh. Berikan arahan baru hanya ketika perubahan suasana atau maksud penyampaian memang diperlukan, bukan karena setiap kalimat atau bagian harus diberi label.
 - Tag vokalisasi sesaat tetap selektif: gunakan hanya saat karakter benar-benar perlu tertawa, menghela napas, batuk, atau melakukan vokalisasi lain.
-- File `naskah-generate-audio/` tidak memakai paragraf baru atau baris kosong; jeda diatur oleh tanda baca dan tag jeda resmi provider bila diperlukan. Jangan menambah paragraf sekunder hanya untuk membuat jeda lebih lama.
+- Bagian `Text:` dan file ElevenLabs tidak memakai paragraf baru atau baris kosong; jeda diatur oleh tanda baca dan tag jeda resmi provider bila diperlukan. `generate-aistudio.md` memakai dua bagian berlabel. Jangan menambah paragraf sekunder hanya untuk membuat jeda lebih lama.
 - Bila memerlukan jeda lebih panjang, gunakan tag jeda resmi provider (`<long pause>` untuk Gemini, `[long pause]` untuk ElevenLabs) bila didukung model/antarmuka yang digunakan.
 - Atur ritme dengan tanda baca dan susunan kalimat yang alami. Hindari elipsis/titik tiga sesuai standar penulisan TTS pada skill ini.
 
