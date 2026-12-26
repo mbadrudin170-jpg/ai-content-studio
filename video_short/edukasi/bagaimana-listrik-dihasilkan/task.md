@@ -24,28 +24,28 @@
 
 Status hanya boleh menjadi **SELESAI** setelah hasil tugas diperiksa dan bukti penyelesaiannya dicatat. Keberadaan file saja tidak membuktikan tugas selesai.
 
-| ID    | Task                               | Status                 | Artefak atau bukti                                                                               |
-| ----- | ---------------------------------- | ---------------------- | ------------------------------------------------------------------------------------------------ |
-| `T00` | Persiapan folder dan task.md       | **SELESAI**            | task.md                                                                                          |
-| `T01` | Brief, audiens, dan sudut cerita   | **PERLU AUDIT**        | task.md; kerangka.md                                                                             |
-| `T02` | Riset dan verifikasi fakta         | **BELUM DIMULAI**      | riset-sumber.md — `gudang-riset.md` tersedia, tetapi `riset-sumber.md` standar belum ditemukan.  |
-| `T03` | Kerangka cerita                    | **PERLU AUDIT**        | kerangka.md                                                                                      |
-| `T04` | Naskah master                      | **PERLU AUDIT**        | naskah.md                                                                                        |
-| `T05` | Konsep audio dan keputusan voice   | **PERLU AUDIT**        | konsep-audio.md                                                                                  |
-| `T06` | Naskah TTS per provider            | **PERLU AUDIT**        | naskah-generate-audio/ — Kedua file provider tersedia; isi dan kesetiaannya tetap perlu diaudit. |
-| `T07` | Arahan visual per adegan           | **PERLU AUDIT**        | generate-video/arahan-video.md — Folder arahan ada; periksa `arahan-video.md`.                   |
-| `T08` | Arahan animasi dan audio pendukung | **PERLU AUDIT**        | generate-video/arahan-animasi.md — Folder arahan ada; periksa `arahan-animasi.md`.               |
-| `T09` | Audit kesiapan sebelum generate    | **BELUM DIMULAI**      | /audit-konten                                                                                    |
-| `T10` | Generate audio voice-over          | **BELUM DIVERIFIKASI** | aset audio lokal                                                                                 |
-| `T11` | Pemeriksaan hasil audio            | **BELUM DIVERIFIKASI** | audio final lokal                                                                                |
-| `T12` | Generate visual dan animasi        | **BELUM DIVERIFIKASI** | aset visual lokal                                                                                |
-| `T13` | Subtitle dan caption tersinkron    | **BELUM DIVERIFIKASI** | subtitle.srt lokal; caption video                                                                |
-| `T14` | Editing dan perakitan video        | **BELUM DIVERIFIKASI** | proyek editing lokal                                                                             |
-| `T15` | Pemeriksaan akhir video            | **BELUM DIMULAI**      | video final lokal                                                                                |
-| `T16` | Metadata publikasi                 | **PERLU AUDIT**        | metadata-publikasi.md                                                                            |
-| `T17` | Publikasi dan pencatatan           | **BELUM DIMULAI**      | URL publikasi; tanggal unggah                                                                    |
-| `T18` | Evaluasi performa dan pembelajaran | **BELUM DIMULAI**      | data analitik; catatan-revisi.md                                                                 |
-| `T19` | Strategi respons penonton (Like, Subscribe, Komentar) | **BELUM DIMULAI** | task.md — Strategi Respons Penonton |
+| ID    | Task                                                  | Status                 | Artefak atau bukti                                                                               |
+| ----- | ----------------------------------------------------- | ---------------------- | ------------------------------------------------------------------------------------------------ |
+| `T00` | Persiapan folder dan task.md                          | **SELESAI**            | task.md                                                                                          |
+| `T01` | Brief, audiens, dan sudut cerita                      | **PERLU AUDIT**        | task.md; kerangka.md                                                                             |
+| `T02` | Riset dan verifikasi fakta                            | **BELUM DIMULAI**      | riset-sumber.md — `gudang-riset.md` tersedia, tetapi `riset-sumber.md` standar belum ditemukan.  |
+| `T03` | Kerangka cerita                                       | **PERLU AUDIT**        | kerangka.md                                                                                      |
+| `T04` | Naskah master                                         | **PERLU AUDIT**        | naskah.md                                                                                        |
+| `T05` | Konsep audio dan keputusan voice                      | **PERLU AUDIT**        | konsep-audio.md                                                                                  |
+| `T06` | Naskah TTS per provider                               | **PERLU AUDIT**        | naskah-generate-audio/ — Kedua file provider tersedia; isi dan kesetiaannya tetap perlu diaudit. |
+| `T07` | Arahan visual per adegan                              | **PERLU AUDIT**        | generate-video/arahan-video.md — Folder arahan ada; periksa `arahan-video.md`.                   |
+| `T08` | Arahan animasi dan audio pendukung                    | **PERLU AUDIT**        | generate-video/arahan-animasi.md — Folder arahan ada; periksa `arahan-animasi.md`.               |
+| `T09` | Audit kesiapan sebelum generate                       | **BELUM DIMULAI**      | /audit-konten                                                                                    |
+| `T10` | Generate audio voice-over                             | **BELUM DIVERIFIKASI** | aset audio lokal                                                                                 |
+| `T11` | Pemeriksaan hasil audio                               | **BELUM DIVERIFIKASI** | audio final lokal                                                                                |
+| `T12` | Generate visual dan animasi                           | **BELUM DIVERIFIKASI** | aset visual lokal                                                                                |
+| `T13` | Subtitle dan caption tersinkron                       | **BELUM DIVERIFIKASI** | subtitle.srt lokal; caption video                                                                |
+| `T14` | Editing dan perakitan video                           | **BELUM DIVERIFIKASI** | proyek editing lokal                                                                             |
+| `T15` | Pemeriksaan akhir video                               | **BELUM DIMULAI**      | video final lokal                                                                                |
+| `T16` | Metadata publikasi                                    | **PERLU AUDIT**        | metadata-publikasi.md                                                                            |
+| `T17` | Publikasi dan pencatatan                              | **BELUM DIMULAI**      | URL publikasi; tanggal unggah                                                                    |
+| `T18` | Evaluasi performa dan pembelajaran                    | **BELUM DIMULAI**      | data analitik; catatan-revisi.md                                                                 |
+| `T19` | Strategi respons penonton (Like, Subscribe, Komentar) | **BELUM DIMULAI**      | task.md — Strategi Respons Penonton                                                              |
 
 ## Strategi Respons Penonton (T19)
 
@@ -56,6 +56,7 @@ Lengkapi setelah T04 (naskah master) final dan sebelum T09 (audit pra-generate).
 - **Pemicu komentar:** [pertanyaan diskusi yang relevan / TIDAK DIPERLUKAN + alasan]
 - **Penempatan:** [tertanam alami dalam cerita / komentar tersemat / CTA ringan bila benar-benar perlu]
 - **Batasan:** tidak memakai CTA paksa, engagement bait, kontroversi palsu, pertanyaan generik, atau iming-iming hadiah untuk interaksi.
+
 ## Aturan Status
 
 - **BELUM DIMULAI:** pekerjaan belum dimulai atau artefak wajib belum tersedia.

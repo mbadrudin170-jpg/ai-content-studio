@@ -203,6 +203,7 @@ Periksa fungsi titik, koma, titik dua, titik koma, tanda tanya, tanda seru, tand
 **E. Respons penonton (Like, Subscribe, Komentar)**
 
 Periksa strategi T19 di `task.md` dan kesesuaiannya dengan naskah serta isi video:
+
 1. **Like:** ada nilai nyata yang layak diapresiasi—wawasan, penjelasan, pengalaman yang relevan, atau emosi yang jujur. Jangan menganggap permintaan like sebagai pengganti nilai konten.
 2. **Subscribe:** alasan mengikuti channel jelas dan sesuai identitas/janji konten yang realistis serta dapat dijaga. Jangan memeriksa berdasarkan janji seri atau jadwal yang tidak pernah dipastikan.
 3. **Komentar:** pertanyaan diskusi berasal dari isi video dan membuka pendapat/pengalaman yang bermakna. Pertanyaan tersemat boleh digunakan bila lebih baik daripada memotong narasi; ketiadaan pertanyaan harus memiliki alasan, bukan otomatis dianggap gagal.
@@ -317,19 +318,19 @@ Mulai laporan dengan identitas target: path folder, jenis konten, jalur produksi
 
 ### 10.1 Ringkasan status
 
-| Tahap     | Artefak/area                | Status | Temuan utama                                 |
-| --------- | --------------------------- | ------ | -------------------------------------------- |
-| Persiapan | Struktur lima file awal     | ...    | File baru, file lama, dan hasil verifikasi   |
-| Task      | task.md                     | ...    | Status task disinkronkan dengan temuan audit |
-| 1         | Riset dan sumber            | ...    | ...                                          |
-| 2         | Naskah master               | ...    | ...                                          |
-| Respons   | Strategi Like/Subscribe/komentar (T19) | ... | Nilai konten, janji channel, pertanyaan diskusi |
-| 3         | Kerangka                    | ...    | ...                                          |
-| 4         | TTS dan delivery provider   | ...    | ...                                          |
-| 5         | Arahan video                | ...    | ...                                          |
-| 6         | Arahan animasi/audio adegan | ...    | ...                                          |
-| 7         | Metadata publikasi          | ...    | ...                                          |
-| Akhir     | Konsep/arahan audio         | ...    | ...                                          |
+| Tahap     | Artefak/area                           | Status | Temuan utama                                    |
+| --------- | -------------------------------------- | ------ | ----------------------------------------------- |
+| Persiapan | Struktur lima file awal                | ...    | File baru, file lama, dan hasil verifikasi      |
+| Task      | task.md                                | ...    | Status task disinkronkan dengan temuan audit    |
+| 1         | Riset dan sumber                       | ...    | ...                                             |
+| 2         | Naskah master                          | ...    | ...                                             |
+| Respons   | Strategi Like/Subscribe/komentar (T19) | ...    | Nilai konten, janji channel, pertanyaan diskusi |
+| 3         | Kerangka                               | ...    | ...                                             |
+| 4         | TTS dan delivery provider              | ...    | ...                                             |
+| 5         | Arahan video                           | ...    | ...                                             |
+| 6         | Arahan animasi/audio adegan            | ...    | ...                                             |
+| 7         | Metadata publikasi                     | ...    | ...                                             |
+| Akhir     | Konsep/arahan audio                    | ...    | ...                                             |
 
 ### 10.2 Detail temuan
 

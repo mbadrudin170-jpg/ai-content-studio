@@ -80,11 +80,11 @@ Jangan mengklaim telah memeriksa aset lokal yang tidak dapat diakses. Catat kete
 3. T02 memverifikasi fakta; T03 menyusun kerangka; T04 memfinalkan naskah.
 4. Setelah T04 final, selesaikan T19: rancang alasan Like, alasan Subscribe yang realistis, dan pemicu komentar yang relevan tanpa CTA paksa.
 5. T05–T08 menyiapkan konsep/TTS dan arahan visual.
-5. T16 menyiapkan draft metadata sebelum T09 karena audit memeriksa metadata; konfirmasi ulang setelah video final.
-6. T09 menjalankan audit. T10 dan T12 tidak boleh dimulai sebelum audit wajib LULUS.
-7. T10 menghasilkan audio; T11 memeriksa audio penuh.
-8. T12 menghasilkan visual; T13 membuat subtitle dari audio final yang disetujui; T14 merakit video.
-9. T15 memeriksa video; T17 publikasi; T18 evaluasi setelah data tersedia.
+6. T16 menyiapkan draft metadata sebelum T09 karena audit memeriksa metadata; konfirmasi ulang setelah video final.
+7. T09 menjalankan audit. T10 dan T12 tidak boleh dimulai sebelum audit wajib LULUS.
+8. T10 menghasilkan audio; T11 memeriksa audio penuh.
+9. T12 menghasilkan visual; T13 membuat subtitle dari audio final yang disetujui; T14 merakit video.
+10. T15 memeriksa video; T17 publikasi; T18 evaluasi setelah data tersedia.
 
 Subtitle tidak boleh disalin langsung dari naskah master atau teks TTS tanpa mendengarkan audio final. Detailnya diatur skill manajemen task.
 
