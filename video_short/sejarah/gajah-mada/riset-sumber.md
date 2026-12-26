@@ -118,22 +118,30 @@ Penggambaran populer wajah Gajah Mada yang dikaitkan dengan Mohammad Yamin merup
 
 ## 8. Klaim yang dipakai dalam naskah Shorts
 
-| Klaim | Status | Keputusan editorial |
-|---|---|---|
-| Gajah Mada adalah Mahapatih Majapahit | Didukung tradisi historiografi Majapahit | Pertahankan. |
-| Sumpah Palapa tercatat dalam Pararaton | Didukung teks | Pertahankan dengan atribusi. |
-| Daftar sepuluh nama wilayah | Didukung transkripsi Pararaton | Pertahankan nama historis; jangan diganti nama modern. |
-| Tahun sumpah 1334 atau 1336 | Rekonstruksi modern berbeda | Jangan menyebut satu tahun sebagai kepastian. |
-| Makna amukti palapa | Diperdebatkan | Sajikan sebagai beberapa penafsiran. |
-| Penaklukan berlangsung tepat 21 tahun | Bergantung pada kronologi yang dipilih | Hapus dari naskah ringkas. |
-| Seluruh Nusantara dikuasai langsung Majapahit | Terlalu menyederhanakan bentuk hubungan politik | Jangan digunakan. |
-| Sunda dan Madura pasti tidak takluk | Tidak dapat disimpulkan secara mutlak dari satu teks | Jangan digunakan. |
-| Bubat terjadi pada 1357 menurut tradisi teks | Dicatat dalam Pararaton dan teks lain | Pertahankan dengan atribusi. |
-| Semua detail Kidung Sunda adalah fakta yang disaksikan langsung | Tidak dapat dibuktikan | Jangan digunakan. |
-| Gajah Mada diberhentikan melalui prosesi tertentu | Detail tidak tercatat cukup rinci | Jangan divisualisasikan secara literal. |
-| Wafat 1364 | Keterangan yang dinisbatkan pada Nagarakretagama dalam literatur sekunder | Pertahankan dengan atribusi. |
-| Pertapaan Madakaripura | Tradisi | Sebut sebagai tradisi. |
-| Wajah populer adalah potret asli | Tidak didukung bukti | Tolak; tampilkan sebagai interpretasi modern. |
+Naskah Shorts terbaru berfokus pada karier awal Gajah Mada, Sumpah Palapa, reaksi pejabat istana menurut Pararaton, dan batas penafsiran daftar wilayah.
+
+| Klaim | Status | Bukti dan batasan | Keputusan editorial |
+|---|---|---|---|
+| Pemberontakan Ra Kuti pada 1319 menduduki ibu kota Majapahit dan menyebabkan Jayanagara mengungsi ke Badander. | Perlu konteks | Dikisahkan dalam tradisi Pararaton dan diringkas dalam *Sejarah Nasional Indonesia*. | Pertahankan dengan atribusi pada Pararaton. |
+| Jayanagara dikawal 15 anggota Bhayangkara yang dipimpin Gajah Mada. | Perlu konteks | Artikel arkeologi Titi Surti Nastiti mengutip Pararaton dan rujukan Brandes, Kriswanto, serta Sumadio untuk jumlah 15 pengawal. | Pertahankan dengan atribusi sumber; jangan menambah detail aksi yang tidak tercatat. |
+| Gajah Mada kembali ke Majapahit, mencari dukungan pihak yang setia kepada raja, dan membantu menumpas pemberontakan Kuti. | Perlu konteks | Uraian dalam *Sejarah Nasional Indonesia* mengikuti kisah Pararaton; bukan kesaksian sezaman yang terpisah. | Boleh digunakan sebagai ringkasan kisah Pararaton. |
+| Setelah peristiwa tersebut, Gajah Mada diangkat sebagai Patih Kahuripan, lalu Patih Daha pada 1321. | Perlu konteks | *Sejarah Nasional Indonesia* menyebut urutan jabatan tersebut; artikel Dwi Susanto dkk. juga mengutip Pararaton tentang perpindahan ke Kahuripan. | Pertahankan dengan atribusi pada catatan Pararaton yang diterbitkan ulang/dibahas dalam sumber sekunder. |
+| Lokasi Badander dapat dipastikan sebagai Bedander di Jombang. | Belum terverifikasi | Titi Surti Nastiti membahas kemungkinan hubungan toponim Badander dengan Maḍaṇḍēr serta kandidat Bedander/Dander di Jombang, tetapi menyatakan identifikasi desa dalam Pararaton masih memerlukan pembuktian. | Jangan menyatakan Badander pasti sama dengan Bedander; gunakan "pernah diusulkan, tetapi belum terbukti". |
+| Sumpah Palapa tercatat dalam Pararaton. | Terverifikasi sebagai isi teks | Didukung transkripsi dan kajian terhadap Pararaton. | Pertahankan dengan atribusi pada Pararaton. |
+| Tahun pengucapan sumpah adalah 1334 atau 1336. | Perlu konteks | Literatur modern memakai rekonstruksi kronologi berbeda; Pararaton tidak memberikan tanggal Masehi yang dapat langsung dipastikan. | Sebut sebagai perbedaan rekonstruksi, bukan tanggal pasti. |
+| Makna `amukti palapa` adalah satu arti yang pasti. | Bertentangan/diperdebatkan | Kajian istilah merangkum sejumlah penafsiran, termasuk kesenangan dan rehat. | Nyatakan ada beberapa tafsir. |
+| Para pejabat istana mengejek atau meragukan sumpah Gajah Mada. | Perlu konteks | Kutipan Pararaton bagian VIII yang diterjemahkan Hardjowadojo (1965) dibahas Dwi Susanto dkk. (2020, hlm. 48); nama dan tindakan yang disebut meliputi Kembar, Banak, Jabung Terewes, dan Lembu Peteng. Ini satu tradisi tekstual, bukan bukti independen tentang percakapan literal. | Pertahankan dengan frasa "Pararaton menggambarkan" atau "menurut kisah Pararaton"; jangan menampilkan sebagai rekaman langsung. |
+| Pararaton memuat sepuluh nama wilayah dalam sumpah. | Terverifikasi sebagai isi teks | Daftar: Gurun, Seran, Tanjungpura, Haru, Pahang, Dompo, Bali, Sunda, Palembang, dan Tumasik. | Pertahankan sesuai transkripsi; jangan ganti dengan nama modern. |
+| Sepuluh nama tersebut membuktikan seluruh wilayah diperintah langsung oleh Majapahit. | Tidak didukung | Daftar dalam sumpah bukan peta administratif dengan batas dan derajat kendali yang terukur. | Jangan membuat klaim pemerintahan langsung yang seragam. |
+| Pemetaan Gurun dan beberapa toponim lain ke lokasi modern sudah pasti. | Belum terverifikasi | Literatur menyajikan kemungkinan identifikasi berbeda; khusus Gurun masih diperdebatkan. | Nyatakan ketidakpastian dan jangan menggambar peta taklukan berdasarkan perkiraan. |
+
+### Materi yang tidak dimasukkan ke Shorts ini
+
+- Rincian Perang Bubat dan perbedaan sumbernya: lebih tepat dikembangkan menjadi Shorts tersendiri.
+- Akhir jabatan, keterangan wafat 1364, dan tradisi Madakaripura: lebih tepat untuk konten lanjutan tentang akhir kehidupan Gajah Mada.
+- Kontroversi wajah Gajah Mada: jadikan topik terpisah tentang sejarah penggambaran tokoh.
+- Kampanye militer 1339–1357 dan klaim "21 tahun": jangan dimasukkan tanpa verifikasi kronologi dan sumber primer/akademik yang lebih kuat.
+- Hipotesis keturunan Kertanagara, agama pribadi, dan asal-usul masa kecil: bukan fakta mapan dan tidak diperlukan untuk pesan Shorts ini.
 
 ## 9. Daftar sumber
 
@@ -146,10 +154,16 @@ Penggambaran populer wajah Gajah Mada yang dikaitkan dengan Mohammad Yamin merup
 7. **Muhamad Alnoza.** 2026. "Perspektif terhadap Sunda pada Teks-Teks Majapahit-Bali (Abad ke-14–17 M)." *Jumantara: Jurnal Manuskrip Nusantara*, Vol. 17 No. 1, hlm. 77–91. https://doi.org/10.37014/jumantara.v17i1.5648
 8. **Mpu Prapanca.** *Nagarakretagama/Desawarnana*, terutama Pupuh 42 bait 2 untuk penyebutan Sunda dan Madura. Teks digital pembanding: https://goingtotehran.com/wp-content/uploads/2018/12/kitab-negarakertagama.pdf
 9. **I Wayan Ardika.** 1987. *Bronze Artifacts and the Rise of Complex Society in Bali*. Tesis, Australian National University. Pembahasan Gurun pada prasasti Blanjong digunakan hanya sebagai contoh bahwa identifikasi nama Gurun pernah diperdebatkan dalam konteks berbeda, bukan bukti langsung pemetaan wilayah dalam Sumpah Palapa. https://openresearch-repository.anu.edu.au/server/api/core/bitstreams/1b4a5e8c-b32e-43a5-aef3-3b67c9c31c14/content
+10. **Departemen Pendidikan dan Kebudayaan.** 1981. *Sejarah Nasional Indonesia Jilid I untuk SMA*. Jakarta: Departemen Pendidikan dan Kebudayaan, hlm. 134–136. Bagian tentang pemberontakan Kuti, pelarian Jayanagara ke Badander, peran Gajah Mada, dan urutan jabatan Patih Kahuripan serta Patih Daha. Salinan digital: https://repositori.kemendikdasmen.go.id/24847/1/SEJARAH%20NASIONAL%20INDONESIA%20JILID%201%20_UNTUK%20SMA.pdf
+11. **Titi Surti Nastiti.** 2013. "Prasasti Kusambyan: Identifikasi Lokasi Maḍaṇḍěr dan Kusambyan." *AMERTA: Jurnal Penelitian dan Pengembangan Arkeologi*, Vol. 31 No. 1, hlm. 69–80. Bagian hlm. 76 membahas Badaṇḍěr, pengawalan Jayanagara oleh 15 bhayangkari di bawah Gajah Mada, dan ketidakpastian identifikasi lokasi Badander dengan Bedander/Dander di Jombang. https://ejournal.brin.go.id/amerta/article/download/3222/2224/10020
+12. **Dwi Susanto, Deivy Nur Setyowati, dan Ayu Firmaningsih.** 2020. "Sejarah Peristiwa Sumpah Palapa dalam Kitab Pararaton." *Suluk: Jurnal Bahasa, Sastra, dan Budaya*, Vol. 2 No. 1, hlm. 44–51. Bagian hlm. 47–48 mengutip Pararaton bagian VIII mengenai amukti palapa setelah peristiwa Ra Kuti, pengangkatan ke Kahuripan, dan reaksi Kembar, Banak, Jabung Terewes, serta Lembu Peteng terhadap Sumpah Palapa. https://download.garuda.kemdikbud.go.id/article.php?article=2070043&title=Sejarah+Peristiwa+Sumpah+Palapa+dalam+Kitab+Pararaton&val=16959
 
 ## 10. Batasan riset dan tindak lanjut
 
+- Kisah Ra Kuti, pelarian Jayanagara, dan kenaikan jabatan Gajah Mada disampaikan sebagai isi Pararaton sebagaimana diringkas dalam literatur sekunder, bukan sebagai kesaksian langsung yang terpisah.
+- Jumlah 15 anggota Bhayangkara dan pimpinan Gajah Mada dirujuk oleh artikel arkeologi Titi Surti Nastiti (2013), yang juga menunjukkan bahwa lokasi Badander belum dapat dipastikan sebagai Bedander atau Dander di Jombang.
+- Reaksi pejabat istana terhadap Sumpah Palapa berasal dari kutipan Pararaton bagian VIII dalam terjemahan Hardjowadojo (1965) yang dibahas Dwi Susanto dkk. (2020). Jangan menambahkan dialog, gestur, atau motif pribadi yang tidak dicantumkan teks.
 - Identifikasi setiap toponim belum dipastikan melalui kajian epigrafi/geografi khusus untuk konteks Sumpah Palapa. Peta Shorts harus memakai label perkiraan dan menyebut ketidakpastian.
-- Perbandingan teks Bubat di sini bertumpu pada kajian Wawan Hernawan (2011), Sarip Hidayat (2012), dan abstrak artikel Alnoza (2026). Untuk klaim rinci per baris, edisi kritis tiap naskah perlu diperiksa langsung.
-- Asal-usul, tahun lahir, gambaran wajah, dan detail pribadi Gajah Mada tetap memerlukan pemeriksaan sumber tersendiri. Jangan menambahkan detail tersebut dari sumber populer tanpa evaluasi.
+- Materi Bubat, akhir hidup, dan kontroversi wajah sengaja tidak dimasukkan ke versi Shorts ini agar satu video memiliki fokus yang jelas; riset terkait tetap dipertahankan sebagai bahan konten terpisah.
+- Kampanye militer rinci dan klaim "21 tahun" tidak dipakai sampai kronologi serta sumbernya diperiksa lebih kuat.
 - Jika ada perubahan naskah, perbarui status klaim dan kutipan storyboard sebelum generate.
