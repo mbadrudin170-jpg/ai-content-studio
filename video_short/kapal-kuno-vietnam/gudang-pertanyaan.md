@@ -9,5 +9,5 @@
 
 - Pertanyaan asli: "itu kapal tipe apa"
 - Tanggal dicatat: 2026-12-26
-- Status: Menunggu riset
+- Status: Sudah diriset
 - ID riset: R-002

@@ -34,8 +34,48 @@ Kapal kuno Dong Son di Bac Ninh baru ditemukan karena seluruh struktur kapal ter
 4. DTI News (Dan Tri): "Ancient boats found in Bac Ninh offer clues to early river trade," 20 Okt 2026. Jenis: sekunder (laporan berita). Mendukung: F-002. URL: https://dtinews.dantri.com.vn/culture-and-sport/ancient-boats-found-in-bac-ninh-offer-clues-to-early-river-trade-20261020102920080.htm
 5. Vietnam.vn (citing Báo Tiền Phong): "Unexpected discovery of an ancient boat nearly 2,000 years old in Bac Ninh," 20 Okt 2026. Jenis: sekunder (agregasi berita). Mendukung: F-003. URL: https://vietnam.vn/en/phat-hien-bat-ngo-ve-thuyen-co-gan-2-000-tuoi-o-bac-ninh
 
+## R-002 — Tipe kapal kuno Dong Son Bac Ninh
+
+- ID pertanyaan: Q-002
+- Pertanyaan yang dijawab: "itu kapal tipe apa"
+- Tanggal riset: 2026-12-26
+- Status riset: Sebagian terverifikasi (ada perbedaan klasifikasi antar ahli)
+
+### Jawaban ringkas
+
+Kapal kuno Bac Ninh diklasifikasikan berbeda-beda oleh para ahli. Klasifikasi yang paling sering disebutkan adalah **katamaran / kapal tongkat ganda (double-hulled / twin-hulled boat)**: dua badan kapal (hull) yang terpisah berjarak sekitar 2,3 meter, masing-masing berfungsi sebagai pontoon (pelampung) yang menyokong seluruh struktur di atasnya. Struktur atas (superstructure) telah hilang sepenuhnya, kemungkinan karena dibongkar. Kapal terbuat sepenuhnya dari kayu tanpa besi. Namun, Dr. Ha Van Can (VASS) hanya mengklasifikasikannya sementara sebagai "dugout with extended plank sides" (perahukan dengan sisi papan yang diperpanjang), dan ada pendapat bahwa usianya abad 11–14 M (dinasti Ly–Tran), yang bertentangan dengan hasil dating C14 abad 2–3 M.
+
+### Temuan dan bukti
+
+| ID | Klaim/temuan | Status | Bukti dan batasan |
+|---|---|---|---|
+| F-001 | Kapal adalah katamaran / double-hulled boat, dua hull terpisah berfungsi sebagai pontoon | Sebagian terverifikasi | VietnamPlus / Vietnam.vn (citing Kemenbudpar 05 Des 2025): "type of catamaran... two remaining hull sections... functioning as two pontoons supporting the entire superstructure." Jerusalem Post (11 Mei 2025): "twin-hulled boat designed to carry goods," two intact blocks 2.3 m apart. Tuoi Tre (24 Des 2026): tidak menyebutkat kata "catamaran" secara eksplisit, hanya dua hull Dong Son. |
+| F-002 | Dr. Ha Van Can (VASS) mengklasifikasikan sementara sebagai "dugout with extended plank sides" | Terverifikasi (klasifikasi sementara) | VietnamPlus (24 Des 2026): "He said the vessel had been tentatively classified as a 'dugout with extended plank sides'." |
+| F-003 | Nguyen Viet (Center for Southeast Asian Prehistory): "pontoon-style vessels" | Terverifikasi | VietnamPlus (24 Des 2026): Nguyen Viet said the boats were, in fact, pontoon-style vessels. |
+| F-004 | Prof. Dun He (Wuhan University of Technology): "rare double-hulled craft" | Terverifikasi | VietnamPlus (24 Des 2026): Professor Dun He suggested that the find was a rare double-hulled craft. |
+| F-005 | Superstructure hilang sepenuhnya, mungkin karena dibongkar | Terverifikasi | Vietnam.vn (Kemenbudpar, 05 Des 2025): "The superstructure has been completely lost (possibly due to dismantling)." Jerusalem Post: "The upper structure of the ancient boats was lost, possibly due to being disassembled." |
+| F-006 | Terbuat sepenuhnya dari kayu, tanpa besi pada struktur dan pengait | Terverifikasi | Vietnam.vn (Kemenbudpar, 05 Des 2025): "built entirely of wood, without the use of iron in its structural and connecting parts." |
+| F-007 | Setiap hull >16 m panjang, terpisah 2,3 m, 6 kompartemen, 7–8 lapis papan | Terverifikasi | VietnamPlus (24 Des 2026): each more than 16m long. Jerusalem Post: two intact blocks 2.3 m apart, six compartments, 7–8 layers of planks. |
+| F-008 | Pendapat usia abad 11–14 M (Ly–Tran), tidak setelah abad 15 M — bertentangan dengan C14 abad 2–3 M | Diperdebatkan | Jerusalem Post (11 Mei 2025): "opinions that the boat dates from the 11th century to the 14th century... cannot be later than the 15th century." VietnamPlus: C14 by ANU and University of Tokyo placed hulls in 2nd–3rd centuries AD. |
+
+### Perbedaan atau kekosongan bukti
+
+- Ada perbedaan klasifikasi antara ahli: "dugout with extended plank sides" (VASS, sementara) vs "pontoon-style vessels" (Nguyen Viet) vs "catamaran/double-hulled" (banyak sumber). Tidak ada satu klasifikasi yang mendapat konsensi penuh.
+- Hasil dating C14 (abad 2–3 M) bertentangan dengan pendapat beberapa ahli mengenai teknik pembuatan yang menunjukkan abad 11–14 M. Perbedaan ini belum direkonsiliasi dalam sumber yang dibaca.
+- Superstructure sudah hilang, sehingga rekonstruasi bentuk asli kapal tidak dapat dilakukan dengan pasti.
+- Fungsi pasti kapal (penumpang, barang, upacara) belum ditetapkan dengan pasti.
+
+### Sumber
+
+1. VietnamPlus (VNA): "New archaeological findings highlight unique value of Bac Ninh's ancient boats," 24 Des 2026. Jenis: sekunder (berita agensi negara berdasarkan konferensi arkeologi 22 Des 2026). Mendukung: F-001, F-002, F-003, F-004, F-007. URL: https://en.vietnamplus.vn/new-archaeological-findings-highlight-unique-value-of-bac-ninhs-ancient-boats-post357799.vnp
+2. Vietnam.vn (citing Bộ Văn hóa, Thể thao và Du lịch / Kemenbudpar): "Preserving and promoting the value of ancient boats discovered in Bac Ninh," 05 Des 2025. Jenis: sekunder (agregasi dokumen resmi Kemenbudpar). Mendukung: F-001, F-005, F-006, F-007. URL: https://vietnam.vn/en/bao-ve-va-phat-huy-gia-tri-thuyen-co-phat-hien-tai-bac-ninh
+3. Vietnam.vn (citing Báo Tiền Phong): "Unexpected discovery of an ancient boat nearly 2,000 years old in Bac Ninh," 20 Okt 2026. Jenis: sekunder. Mendukung: F-001. URL: https://vietnam.vn/en/phat-hien-bat-ngo-ve-thuyen-co-gan-2-000-tuoi-o-bac-ninh
+4. Jerusalem Post: "Ancient twin-hulled boats discovered in Bac Ninh deemed unique in the world," 11 Mei 2025. Jenis: sekunder (berita internasional merujuk VietnamPlus dan Institute of Archaeology Vietnam). Mendukung: F-001, F-005, F-007, F-008. URL: https://www.jpost.com/archaeology/archaeology-around-the-world/article-853478
+5. Tuoi Tre News: "Nearly 2,000-year-old boats in Vietnam prompt call for UNESCO recognition," 24 Des 2026. Jenis: sekunder. Mendukung: F-003 (pontoon-style). URL: https://news.tuoitre.vn/nearly-2000-year-old-boats-in-vietnam-prompt-call-for-unesco-recognition-103261224154716647.htm
+
 ### Batas penggunaan
 
-- Aman dinyatakan: kapal tersendam di alas kolam ikan pada kedalaman ~4 meter tanpa indikasi permukaan, baru terungkap saat penggalian kolam ikan pada Desember 2024–Maret 2025; lokasi di tepi alur sungai purba Dau River dekat situs Luy Lau.
-- Harus diberi konteks: tanggal penemuan awal memiliki variasi kecil antar sumber (Des 2024 vs awal 2025); alasan pasti penyingkapan dan pengendapan kapal belum diketahui peneliti.
-- Tidak boleh dinyatakan sebagai fakta: alasan spesifik mengapa kapal ditinggalkan oleh pembuatnya; mekanisme pasti bagaimana kapal terendam (apakah karena banjir, sedimentation alami, atau sengaja dibuang); tanggal exact penemuan awal di luar Desember 2024.
+- Aman dinyatakan: kapal adalah double-hulled/twin-hulled dengan dua hull yang terpisah berfungsi sebagai pontoon, terbuat sepenuhnya dari kayu tanpa besi, superstructure hilang, setiap hull >16 m panjang.
+- Harus diberi konteks: klasifikasi "dugout with extended plank sides" adalah klasifikasi sementara (tentative) dari VASS, bukan kesimpulan final. Ada perbedaan pendapat antara ahli mengenai tipe klasifikasi yang tepat.
+- Tidak boleh dinyatakan sebagai fakta: usianya pasti abad 11–14 M (bertentangan dengan C14 abad 2–3 M); fungsi pasti kapal; bentuk asli superstructure yang sudah hilang.
+
