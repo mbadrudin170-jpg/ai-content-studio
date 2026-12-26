@@ -131,3 +131,55 @@ Tidak, bukan kapal tempur. Tiga sumber yang dibaca secara konsisten mengklasifik
 - Harus diberi konteks: fungsi pasti kapal belum ditetapkan para ahli; interpretasi tentang fungsi masih bersifat spekulatif dan perlu verifikasi langsung. Tidak dapat dinyatakan mutlak bahwa kapal sepenuhnya bebas dari hubungan militer karena tidak ada sumber yang membahas hal ini secara eksplisit.
 - Tidak boleh dinyatakan sebagai fakta: ini adalah kapal tempur; tidak ada senjata pada kapal; usia pasti abad 11–14 M (bertentangan dengan C14 abad 2–3 M).
 
+## R-004 — Usia perkiraan kapal kuno Bac Ninh
+
+- ID pertanyaan: Q-004
+- Pertanyaan yang dijawab: "perkiraan sudah berusia berapa tahun"
+- Format video: Video pendek
+- Folder konten: /home/mbadrudin170/ai-content-studio/video_short/kapal-kuno-vietnam/
+- Tanggal riset: 2026-12-26
+- Status riset: Sebagian terverifikasi
+
+### Jawaban ringkas
+
+Berdasarkan hasil analisis carbon-14 (C14) terbaru yang disajikan pada Konferensi Ilmiah Internasional 22 Desember 2026 di Bac Ninh, dua lab independen (Australian National University dan University of Tokyo) menempatkan usia kapal kuno Bac Ninh pada abad ke-2 sampai ke-3 M (Century 2–3 AD). Dihitung dari Desember 2026, ini berarti kapal berusia sekitar 1.600–1.900 tahun, biasanya difraktur dalam narasi sebagai "sekitar 2.000 tahun". Namun ini masih perkiraan dalam rentang abad, bukan tahun tunggal pasti, dan ada pendapat ahli lain (teknik pembuatan) yang mengusulkan abad 11–14 M yang belum direkonsiliasi.
+
+### Temuan Potensial Konten
+
+| ID | Kandidat temuan | Informasi dan bukti dari sumber | Potensi sudut konten | Status verifikasi |
+|---|---|---|---|---|
+| P-007 | Kapal berusia abad 2–3 M, sekitar 2.000 tahun | VietnamPlus (24 Des 2026): "Radiocarbon dating by two independent laboratories, at the Australian National University and the University of Tokyo, placed the hulls in the 2nd–3rd centuries AD." Vietnam.vn/Công Luận (22 Des 2026): C14 di dua lab independen menetapkan abad II–III sau Công Nguyên. | Hook usia "2.000 tahun" untuk video sejarah | Terverifikasi |
+| P-008 | Usia dengan rentang ±200 tahun, sekitar 1.800 tahun | Postingan Facebook (dong.the.emp): hasil C14 konferensi 2026 = 1800 tahun (+- 200 tahun). | Rentang usia yang lebih spesifik | Perlu verifikasi silak |
+| P-009 | Awalnya diperkirakan abad 11–14 M (Lý–Trần) sebelum C14 akhir | Jerusalem Post (11 Mei 2025): opinions date boat from 11th–14th century. Baobacninhtv (14 Nov 2025): assumed theory era 11th–14th century (Trần dynasty). | Konflik pendapat ahli sebelum vs setelah C14 | Terverifikasi (sebagai pendapat ahli, bukan fakta usia) |
+| P-010 | Awalnya (Oktober 2025) belum ada hasil C14 untuk menetapkan usia | Dân Trí (17 Okt 2025): 2 sumber tin mengatakan belum ada hasil C14 untuk khẳng định chính xác niên đại. | Perkembangan pengetahuan seiring waktu | Terverifikasi |
+
+### Temuan dan bukti untuk pertanyaan utama
+
+| ID | Klaim/temuan | Status | Bukti dan batasan |
+|---|---|---|---|
+| F-001 | Usia perkiraan kapal: abad 2–3 M (sekitar 2.000 tahun) | Sebagian terverifikasi | VietnamPlus (24 Des 2026): C14 by ANU and University of Tokyo placed hulls in 2nd–3rd centuries AD. Vietnam.vn/Công Luận (22 Des 2026): kedua lab independen menetapkan abad II–III. Tidak ada tahun tunggal, hanya rentang abad; error margin tidak disebutkan dalam sumber yang dibaca. |
+| F-002 | Pendapat usia abad 11–14 M bertentangan dengan C14 abad 2–3 M | Terverifikasi (sebagai perbedaan pendapat) | Jerusalem Post (11 Mei 2025): opinions 11th–14th century, Ly–Tran dynasties. VietnamPlus: C14 placed hulls in 2nd–3rd centuries AD. Perbedaan belum direkonsiliasi dalam sumber yang dibaca. |
+| F-003 | Penemuan kapal terjadi awal 2025 (Desember 2024 menurut The History Blog) | Terverifikasi | The History Blog (25 Mar 2025): boats first came to light in December 2024. VietnamPlus (24 Des 2026): discovered last year (relative to Dec 2026). |
+
+### Perbedaan atau kekosongan bukti
+
+- Hasil C14 dinyatakan dalam rentang abad (2–3 M), tidak dalam tahun tunggal; error margin (misalnya ±200 tahun) hanya muncul di posting media sosial, bukan dalam artikel berita resmi yang dibaca.
+- Ada konflik usia: hasil C14 abad 2–3 M vs pendapat beberapa ahli tentang abad 11–14 M. Perbedaan belum direkonsiliasi.
+- Tanggal publikasi (22–24 Des 2026) berbeda dari tanggal penemuan (Desember 2024 / awal 2025) dan tanggal Konferensi C14 (22 Des 2026). Tidak boleh menyamakan keduanya.
+- Sumber primer (laporan C14 asli dari ANU/Universitas Tokyo dan VASS) tidak terbuka secara publik dalam bentuk yang dapat dibaca; semua data di atas berasal dari laporan berita sekunder yang merujuk hasil konferensi.
+
+### Sumber
+
+1. VietnamPlus (VNA/VNS): "New archaeological findings highlight unique value of Bac Ninh's ancient boats," 24 Des 2026, 23:24. Jenis: sekunder (laporan berita agensi negara berdasarkan presentasi konferensi arkeologi 22 Des 2026, VASS). Mendukung: F-001, F-002, P-007. URL: https://en.vietnamplus.vn/new-archaeological-findings-highlight-unique-value-of-bac-ninhs-ancient-boats-post357799.vnp
+2. Vietnam.vn (Công Luận): "Thuyền cổ hai thân ở Bắc Ninh có niên đại khoảng thế kỷ II–III sau Công nguyên," 22 Des 2026. Jenis: sekunder (agregasi laporan konferensi interna­sional 22 Des 2026; sumber asli Viện Khảo cổ học VASS). Mendukung: F-001, P-007. URL: https://www.vietnam.vn/thuyen-co-hai-than-o-bac-ninh-co-nien-dai-khoang-the-ky-iiiii-sau-cong-nguyen
+3. The History Blog: "Ancient boats found under fishpond in Vietnam," 25 Mar 2025. Jenis: sekunder (blog sejarah merujuk Vietnam Institute of Archaeology dan VietnamNet). Mendukung: F-003. URL: https://www.thehistoryblog.com/archives/72749
+4. Jerusalem Post: "Ancient twin-hulled boats discovered in Bac Ninh deemed unique in the world," 11 Mei 2025, 15:15. Jenis: sekunder (berita internasional merujuk VietnamPlus dan Institute of Archaeology Vietnam). Mendukung: F-002, P-009. URL: https://www.jpost.com/archaeology/archaeology-around-the-world/article-853478
+5. Baobacninhtv.vn: "Thuyền cổ dưới ao cá ở Bắc Ninh: Giải mã niên đại sau nhiều tháng chờ đợi," 14 Nov 2025. Jenis: sekunder (laporan lokal Bac Ninh merujuk PGS.TS Nguyễn Quang Miên, Viện Khảo cổ học). Mendukung: P-009. URL: https://baobacninhtv.vn/thuyen-co-duoi-ao-ca-o-bac-ninh-giai-ma-nien-dai-sau-nhieu-thang-cho-doi-postid431077.bbg
+6. Dân Trí: "Thuyền cổ dưới ao cá ở Bắc Ninh có từ thời Đông Sơn cách đây 2000 năm," 17 Okt 2025. Jenis: sekunder (laporan berita). Mendukung: P-010. URL: https://dantri.com.vn/doi-song/thuyen-co-duoi-ao-ca-o-bac-ninh-co-tu-thoi-dong-son-cach-day-2000-nam-20251017224942179.htm
+
+### Batas penggunaan
+
+- Aman dinyatakan: usia perkiraan abad 2–3 M (sekitar 1.600–1.900 tahun, sering difraktur sebagai "sekitar 2.000 tahun") berdasarkan hasil C14 dua lab independen pada konferensi 22 Des 2026.
+- Harus diberi konteks: ini adalah rentang abad, bukan tahun tunggal pasti; error margin tidak disebutkan dalam sumber berita yang dibaca. Tidak boleh menyatakan "tepat 2.000 tahun" atau "tepat 1.800 tahun" sebagai fakta.
+- Tidak boleh dinyatakan sebagai fakta: usia abad 11–14 M (ini adalah pendapat ahli yang bertentangan dengan C14, belum direkonsiliasi); tahun penemuan sama dengan tahun pembentukan usia kapal (tanggal publikasi bukan tanggal kejadian).
+

@@ -18,3 +18,10 @@
 - Tanggal dicatat: 2026-12-26
 - Status: Sudah diriset
 - ID riset: R-003
+
+## Q-004 — Perkiraan usia kapal kuno Bac Ninh
+
+- Pertanyaan asli: "perkiraan sudah berusia berapa tahun"
+- Tanggal dicatat: 2026-12-26
+- Status: Sudah diriset
+- ID riset: R-004
