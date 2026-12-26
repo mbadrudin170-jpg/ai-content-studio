@@ -58,9 +58,9 @@ Durasi tiap adegan mengikuti audio final. Jangan mengisi timecode perkiraan sebe
 
 ### Scene 1 — Hook dan identitas
 
-**Kutipan naskah:** "Seorang patih Majapahit pernah mengucapkan ikrar yang dikenal sebagai Sumpah Palapa. Namanya Gajah Mada, Mahapatih yang berperan penting dalam perluasan pengaruh Majapahit. Tetapi, apa isi sumpah itu, dan seberapa jauh kisahnya bisa dibuktikan?"
+**Kutipan naskah:** "Seorang Mahapatih Majapahit, Gajah Mada, pernah mengucapkan ikrar yang dikenal sebagai Sumpah Palapa."
 
-**Tujuan:** memperkenalkan tokoh dan membuka pertanyaan.
+**Tujuan:** memperkenalkan tokoh dan ikrar, lalu membuka penjelasan tentang sumber serta ketidakpastian.
 
 **Visual dan kamera:** wide shot halaman pendopo Majapahit, siluet pejabat dari belakang, lalu dolly-in perlahan ke meja dengan manuskrip tertutup.
 
@@ -71,7 +71,7 @@ Vertical 9:16 semi-realistic historical documentary illustration inspired by a 1
 
 ### Scene 2 — Sumpah dan perbedaan tafsir
 
-**Kutipan naskah:** "Ikrar itu tercatat dalam Pararaton. Tahun pengucapannya masih diperdebatkan: sejumlah rujukan menyebut 1334, sementara yang lain 1336. Frasa amukti palapa juga memiliki beberapa tafsir, antara lain menikmati kesenangan atau beristirahat."
+**Kutipan naskah:** "Ikrar itu tercatat dalam Pararaton, tetapi tahun pengucapannya masih diperdebatkan: ada rujukan 1334 dan ada yang 1336. Frasa amukti palapa juga punya beberapa tafsir, antara lain menikmati kesenangan atau beristirahat."
 
 **Tujuan:** menunjukkan sumber tertulis dan ketidakpastian penanggalan serta makna.
 
@@ -84,7 +84,7 @@ Vertical 9:16 close-up historical documentary illustration of an old Javanese li
 
 ### Scene 3 — Sepuluh nama wilayah
 
-**Kutipan naskah:** "Pararaton menyebut sepuluh nama wilayah: Gurun, Seran, Tanjungpura, Haru, Pahang, Dompo, Bali, Sunda, Palembang, dan Tumasik. Nama-nama itu sering dihubungkan dengan lokasi sekarang, tetapi beberapa pemetaannya belum pasti. Gurun, misalnya, masih diperdebatkan."
+**Kutipan naskah:** "Pararaton menyebut sepuluh nama wilayah: Gurun, Seran, Tanjungpura, Haru, Pahang, Dompo, Bali, Sunda, Palembang, dan Tumasik. Pemetaannya ke lokasi kini belum semua pasti, dan Gurun masih diperdebatkan."
 
 **Tujuan:** memberi gambaran isi daftar tanpa mengubah nama historis menjadi batas politik modern.
 
@@ -97,7 +97,7 @@ Vertical 9:16 elegant top-down illustrative relief map of the Indonesian archipe
 
 ### Scene 4 — Pengaruh Majapahit
 
-**Kutipan naskah:** "Pada masa Gajah Mada, Majapahit memperluas pengaruh melalui ekspedisi dan hubungan politik. Namun, pengaruh tidak selalu berarti pemerintahan langsung atas semua wilayah. Nagarakretagama menyebut Sunda dan Madura dalam ungkapan kesetiaan kepada raja, tetapi tidak menjelaskan secara rinci bentuk kendali politik di setiap wilayah."
+**Kutipan naskah:** "Pada masa Gajah Mada, Majapahit memperluas pengaruh lewat ekspedisi dan hubungan politik, tetapi pengaruh tidak selalu berarti pemerintahan langsung. Nagarakretagama menyebut Sunda dan Madura dalam ungkapan kesetiaan kepada raja, tanpa menjelaskan rinci bentuk kendali politik di setiap wilayah."
 
 **Tujuan:** menjelaskan ekspedisi dan hubungan politik tanpa klaim penaklukan menyeluruh.
 
@@ -110,7 +110,7 @@ Vertical 9:16 semi-realistic historical maritime illustration inspired by the 14
 
 ### Scene 5 — Pasunda-Bubat dan perbedaan sumber
 
-**Kutipan naskah:** "Peristiwa Pasunda-Bubat pada 1357 dicatat dalam Pararaton. Carita Parahyangan juga menyebut konflik Sunda dan Majapahit, sedangkan Kidung Sunda memberikan cerita lebih panjang tentang kedatangan rombongan Sunda dan Dyah Pitaloka. Rincian antar-sumber berbeda. Karena itu, kisah tersebut perlu dibaca sesuai sumber masing-masing, bukan dianggap sebagai satu rekaman yang pasti."
+**Kutipan naskah:** "Peristiwa Pasunda-Bubat pada 1357 dicatat dalam Pararaton; Carita Parahyangan juga menyebut konflik Sunda–Majapahit, sedangkan Kidung Sunda memberi cerita lebih panjang tentang kedatangan rombongan Sunda dan Dyah Pitaloka. Karena itu, kisahnya perlu dibaca sesuai sumber masing-masing, bukan sebagai satu rekaman yang pasti."
 
 **Tujuan:** memperlihatkan bahwa peristiwa dikenal melalui teks dengan uraian berbeda.
 
@@ -123,7 +123,7 @@ Vertical 9:16 semi-realistic historical literary illustration, a distant royal d
 
 ### Scene 6 — Akhir jabatan dan akhir hidup
 
-**Kutipan naskah:** "Setelah itu, Pararaton menyebut Gajah Mada mukti palapa. Sejumlah peneliti menafsirkannya sebagai akhir masa jabatannya. Nagarakretagama dikaitkan dengan keterangan wafatnya pada 1364, sedangkan cerita pertapaan di Madakaripura merupakan tradisi yang belum terbukti."
+**Kutipan naskah:** "Setelah itu Pararaton menyebut Gajah Mada mukti palapa, yang beberapa peneliti tafsirkan sebagai akhir masa jabatannya. Nagarakretagama dikaitkan dengan wafatnya pada 1364, sedangkan pertapaan di Madakaripura masih tradisi yang belum terbukti."
 
 **Tujuan:** membedakan ungkapan sumber, penafsiran akhir jabatan, keterangan wafat, dan tradisi.
 
@@ -141,7 +141,7 @@ Vertical 9:16 documentary landscape illustration of a tall tropical waterfall in
 
 ### Scene 7 — Wajah dan penutup
 
-**Kutipan naskah:** "Bahkan wajah Gajah Mada yang sering digambarkan sekarang bukan potret autentik, melainkan interpretasi modern." "Gajah Mada memang tokoh penting Majapahit. Namun, sejarahnya mengingatkan kita: bedakan catatan, tafsir, dan tradisi sebelum menganggap sebuah cerita sebagai fakta."
+**Kutipan naskah:** "Wajah Gajah Mada yang sering digambarkan pun bukan potret autentik, melainkan interpretasi modern. Gajah Mada memang tokoh penting Majapahit, tetapi kisahnya mengingatkan kita untuk membedakan catatan, tafsir, dan tradisi sebelum menyebut sesuatu sebagai fakta."
 
 **Tujuan:** menutup dengan pesan literasi sejarah.
 

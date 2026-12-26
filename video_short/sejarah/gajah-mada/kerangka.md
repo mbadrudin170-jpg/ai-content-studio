@@ -25,7 +25,7 @@ Gajah Mada merupakan tokoh penting Majapahit. Sumpah Palapa dan Perang Bubat dik
 - Narator: satu orang, Bahasa Indonesia.
 - Gaya: dokumenter percakapan, jelas, tidak seperti membaca artikel.
 - Target durasi: sekitar 2 menit.
-- Panjang naskah: sekitar 250 kata.
+- Panjang naskah: sekitar 215 kata.
 - Durasi final mengikuti tempo TTS, jeda, dan hasil audio. Jangan mempercepat suara secara berlebihan hanya demi mengejar angka dua menit.
 
 ## Struktur cerita
