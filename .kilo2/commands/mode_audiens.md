@@ -71,7 +71,7 @@ Jangan menandai pertanyaan verified hanya karena pencarian selesai. Status harus
 ## 6. Hubungkan hasil dengan naskah tanpa duplikasi
 
 - Pastikan `kerangka.md` tersedia. Jika belum ada, susun kerangka terlebih dahulu sesuai skill yang aktif.
-- Baca bagian terkait di `naskah-voice.md` sebelum mengusulkan penempatan informasi.
+- Baca bagian terkait di `naskah.md` sebelum mengusulkan penempatan informasi.
 - Jangan memasukkan fakta yang sudah tercantum atau mengulang informasi dengan susunan kata berbeda.
 - Kelompokkan hasil berdasarkan fungsi: alur utama, selingan/eksplorasi, atau calon Shorts. Pertanyaan random tidak harus dipaksakan ke urutan kronologis.
 - Ikuti skill penulisan naskah dan aturan persetujuan sebelum mengedit. Jika skill mewajibkan persetujuan pengguna, siapkan usulan penempatan/kalimat dan tunggu persetujuan; jangan mengubah naskah secara langsung.
