@@ -1,7 +1,7 @@
 ---
 name: manajemen-task-konten
 description: >-
-  Gunakan saat menyiapkan atau mengelola daftar tugas produksi untuk setiap konten video, terutama YouTube Shorts mandiri. Skill ini mengatur pembuatan dan pemeliharaan `task.md` sebagai peta jalan yang menghubungkan brief, riset, kerangka, naskah, audio, visual, audit, editing, subtitle, publikasi, dan evaluasi. Skill ini menjelaskan tujuan, fungsi, dependensi, bukti, serta kriteria selesai setiap task, dan menentukan kapan status harus dibuka kembali setelah revisi. Gunakan sebelum produksi dimulai, saat menentukan pekerjaan berikutnya, memperbarui progres, atau memeriksa mengapa konten belum siap masuk tahap berikutnya; skill ini tidak menggantikan skill teknis pada setiap tahap produksi.
+  Gunakan saat menyiapkan, memperbarui, atau mengevaluasi `task.md` sebagai peta SOP setiap konten YouTube Shorts. Skill ini mendefinisikan task T00–T19, termasuk brief, riset, naskah, audio, visual, strategi respons penonton (like, subscribe, komentar), audit, editing, publikasi, dan evaluasi. Gunakan ketika pengguna memilih ide, meminta daftar tugas, menentukan pekerjaan berikutnya, mencatat progres, atau memeriksa kesiapan dan hambatan produksi. Skill ini mengatur tujuan, dependensi, bukti, status, dan kriteria selesai; cara teknis setiap tahap tetap mengikuti skill produksinya. Strategi respons harus dibangun dari nilai konten, janji channel yang dapat dipenuhi, dan diskusi relevan tanpa CTA paksa, umpan interaksi, atau janji performa yang tidak dapat dijamin.
 metadata:
   scope: video-production
   category: workflow
@@ -15,7 +15,7 @@ Menjadikan setiap konten memiliki satu file `task.md` yang berfungsi sebagai pet
 
 ## Format dan status
 
-Setiap folder topik memiliki satu `task.md` dengan identitas, brief, task T00–T18, status, bukti, dependensi, hambatan, dan catatan progres. Template Shorts ada di `template/video_short/<kategori>/<contoh-topik>/task.md`. Jangan memindahkan folder konten lama demi menyeragamkan path.
+Setiap folder topik memiliki satu `task.md` dengan identitas, brief, task T00–T19, status, bukti, dependensi, hambatan, dan catatan progres. Template Shorts ada di `template/video_short/<kategori>/<contoh-topik>/task.md`. Jangan memindahkan folder konten lama demi menyeragamkan path.
 
 Gunakan status: `BELUM DIMULAI`, `SEDANG DIKERJAKAN`, `PERLU AUDIT`, `GAGAL`, `TERTUNDA`, `BELUM DIVERIFIKASI`, `SELESAI`, dan `TIDAK BERLAKU`. File yang ada bukan bukti selesai: jika belum diperiksa, gunakan PERLU AUDIT. Aset lokal yang belum diperiksa berstatus BELUM DIVERIFIKASI.
 
@@ -25,7 +25,7 @@ Gunakan status: `BELUM DIMULAI`, `SEDANG DIKERJAKAN`, `PERLU AUDIT`, `GAGAL`, `T
 
 **Tujuan:** memastikan pekerjaan dimulai pada folder yang benar dan peta task tersedia.
 **Fungsi:** tetapkan path, nama topik, kategori, format, baca catatan revisi yang relevan, buat `task.md` dari template, inventarisasi artefak, dan tentukan status awal secara konservatif.
-**Selesai jika:** target jelas, `task.md` tersedia, identitas tidak mengarang, dan seluruh T01–T18 tercatat.
+**Selesai jika:** target jelas, `task.md` tersedia, identitas tidak mengarang, dan seluruh T01–T19 tercatat.
 
 ### T01 — Brief, audiens, dan sudut cerita
 
@@ -132,13 +132,27 @@ Gunakan status: `BELUM DIMULAI`, `SEDANG DIKERJAKAN`, `PERLU AUDIT`, `GAGAL`, `T
 ### T18 — Evaluasi performa dan pembelajaran
 
 **Tujuan:** menggunakan hasil publikasi untuk memperbaiki konten berikutnya.
-**Fungsi:** setelah data tersedia, periksa viewed-versus-swiped-away, audience retention, titik penurunan, replay, komentar, dan konteks traffic. Jangan menarik sebab-akibat dari satu metrik. Catat pelajaran pada `catatan-revisi.md`; naikkan ke skill hanya pola berulang yang tervalidasi.
-**Selesai jika:** data ditinjau, batasannya dicatat, dan pelajaran atau alasan tanpa perubahan ditulis.
+**Fungsi:** setelah data tersedia, periksa viewed-versus-swiped-away, audience retention, titik penurunan, replay, likes, komentar, subscriber yang diperoleh, dan konteks traffic. Gunakan metrik interaksi yang tersedia untuk menilai apakah nilai video, konsistensi janji channel, atau pertanyaan diskusi berkaitan dengan respons penonton; bandingkan hanya dengan konteks yang sepadan dan jangan menarik sebab-akibat dari satu metrik. Catat temuan serta batas datanya pada `catatan-revisi.md`; naikkan ke skill hanya pola berulang yang tervalidasi.
+**Selesai jika:** data retensi dan respons penonton yang tersedia ditinjau, batasannya dicatat, dan pelajaran atau alasan tanpa perubahan ditulis.
+
+### T19 — Strategi respons penonton (Like, Subscribe, Komentar)
+
+**Tujuan:** merancang alasan yang wajar bagi penonton untuk mengapresiasi video, mengikuti channel, dan ikut berdiskusi tanpa membuat narasi terasa seperti iklan atau permintaan interaksi.
+
+**Fungsi:** setelah naskah master T04 final, catat strategi untuk tiga respons:
+- **Like:** tentukan nilai yang benar-benar diterima penonton, misalnya wawasan baru, penjelasan yang membantu, pengalaman yang terasa dekat, atau emosi yang layak diapresiasi. Like harus menjadi akibat dari kualitas/nilai konten, bukan diminta berulang kali.
+- **Subscribe:** jelaskan alasan penonton layak mengikuti channel berdasarkan janji konten dan pola nilai yang memang dapat dijaga secara konsisten. Jangan menjanjikan jenis, jadwal, atau kelanjutan konten yang belum pasti.
+- **Komentar:** susun pertanyaan diskusi yang tumbuh dari isi video dan mengundang pendapat/pengalaman bermakna. Bila pertanyaan akan mengganggu alur narasi, tempatkan sebagai komentar tersemat; bila tidak ada diskusi yang relevan, tulis alasan dan jangan memaksakan pertanyaan.
+
+Secara default, jangan memasukkan CTA lisan seperti permintaan like/subscribe/komentar ke naskah. Biarkan cerita dan payoff menyampaikan nilainya. CTA hanya boleh dipakai bila benar-benar relevan, alami, dan tidak menggantikan isi. Hindari engagement bait, kontroversi palsu, pertanyaan generik, iming-iming hadiah untuk interaksi, atau instruksi komentar satu kata.
+
+**Selesai jika:** alasan Like, alasan Subscribe, dan pemicu komentar atau alasan tidak menggunakannya dicatat pada bagian T19 di `task.md`; semuanya sesuai isi dan kemampuan channel, tanpa klaim performa yang dijamin.
 
 ## Dependensi dan pembukaan ulang
 
 - T01 mendahului T02–T04; T02 menjadi dasar T03 dan T04.
-- T04 harus final sebelum T05–T08 difinalkan.
+- T04 harus final sebelum T05–T08 difinalkan dan sebelum T19 diselesaikan.
+- T19 dikerjakan setelah T04 final dan sebelum T09; strategi ini tidak mewajibkan CTA lisan.
 - T16 disiapkan sebagai draft sebelum T09 karena audit memeriksa metadata; konfirmasi kembali setelah T15.
 - T09 wajib LULUS sebelum T10 dan T12.
 - T10 dan T11 harus selesai sebelum T13/T14; T12 harus selesai sebelum T14.
@@ -150,10 +164,11 @@ Gunakan status: `BELUM DIMULAI`, `SEDANG DIKERJAKAN`, `PERLU AUDIT`, `GAGAL`, `T
 1. Identifikasi folder dan jenis konten.
 2. Baca `task.md`; bila belum ada, gunakan `/siapkan-task-konten`.
 3. Periksa artefak dan bukti nyata; keberadaan file tidak berarti selesai.
-4. Tentukan task berikutnya dari status dan dependensi.
-5. Setelah bekerja, perbarui status, bukti, dan catatan.
-6. Setelah audit, sinkronkan T09 serta task dokumen yang diperiksa.
-7. Laporkan kesiapan hanya untuk tahap yang seluruh task wajibnya selesai.
+4. Setelah T04 final, susun strategi T19 untuk Like, Subscribe, dan komentar tanpa CTA paksa.
+5. Tentukan task berikutnya dari status dan dependensi.
+6. Setelah bekerja, perbarui status, bukti, dan catatan.
+7. Setelah audit, sinkronkan T09 serta task dokumen yang diperiksa.
+8. Laporkan kesiapan hanya untuk tahap yang seluruh task wajibnya selesai.
 
 ## Pemicu penggunaan
 
@@ -173,10 +188,11 @@ Gunakan status: `BELUM DIMULAI`, `SEDANG DIKERJAKAN`, `PERLU AUDIT`, `GAGAL`, `T
 ## Aturan wajib
 
 1. Setiap folder konten aktif memiliki satu `task.md`.
-2. T00–T18 menggunakan ID stabil; task yang tidak berlaku diberi alasan, bukan dihapus.
+2. T00–T19 menggunakan ID stabil; task yang tidak berlaku diberi alasan, bukan dihapus.
 3. Status dan bukti diperbarui setelah selesai, gagal, tertunda, atau revisi.
 4. Keberadaan artefak tidak sama dengan kelulusan audit.
 5. Audit pra-generate wajib LULUS sebelum generate audio/visual.
 6. Subtitle mengikuti audio final yang disetujui; naskah master dan TTS memeriksa makna, bukan menggantikan pemeriksaan audio.
 7. Semua media serta file editing disimpan di luar repository.
 8. Produksi selesai hanya setelah T15 LULUS; publikasi selesai hanya setelah T17 memiliki bukti.
+9. Strategi T19 harus berasal dari nilai cerita dan janji channel yang realistis; jangan memaksakan CTA atau mengakali interaksi.

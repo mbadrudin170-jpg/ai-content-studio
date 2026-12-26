@@ -45,7 +45,17 @@ Status hanya boleh menjadi **SELESAI** setelah hasil tugas diperiksa dan bukti p
 | `T16` | Metadata publikasi                 | **PERLU AUDIT**        | metadata-publikasi.md                                                                            |
 | `T17` | Publikasi dan pencatatan           | **BELUM DIMULAI**      | URL publikasi; tanggal unggah                                                                    |
 | `T18` | Evaluasi performa dan pembelajaran | **BELUM DIMULAI**      | data analitik; catatan-revisi.md                                                                 |
+| `T19` | Strategi respons penonton (Like, Subscribe, Komentar) | **BELUM DIMULAI** | task.md — Strategi Respons Penonton |
 
+## Strategi Respons Penonton (T19)
+
+Lengkapi setelah T04 (naskah master) final dan sebelum T09 (audit pra-generate). Strategi ini harus sesuai isi video dan janji channel. Jangan memaksakan CTA lisan; pertanyaan komentar dapat ditempatkan sebagai komentar tersemat.
+
+- **Alasan penonton memberi Like:** [nilai, wawasan, penjelasan, pengalaman, atau emosi yang benar-benar diterima]
+- **Alasan penonton Subscribe:** [janji channel dan jenis nilai konsisten yang realistis untuk diberikan]
+- **Pemicu komentar:** [pertanyaan diskusi yang relevan / TIDAK DIPERLUKAN + alasan]
+- **Penempatan:** [tertanam alami dalam cerita / komentar tersemat / CTA ringan bila benar-benar perlu]
+- **Batasan:** tidak memakai CTA paksa, engagement bait, kontroversi palsu, pertanyaan generik, atau iming-iming hadiah untuk interaksi.
 ## Aturan Status
 
 - **BELUM DIMULAI:** pekerjaan belum dimulai atau artefak wajib belum tersedia.
@@ -74,5 +84,6 @@ Status hanya boleh menjadi **SELESAI** setelah hasil tugas diperiksa dan bukti p
 6. Subtitle disusun dan diselaraskan dengan audio final yang telah disetujui, bukan disalin mentah dari `naskah.md` tanpa mendengar hasil audio.
 7. Draft `metadata-publikasi.md` perlu tersedia saat audit pra-generate, lalu periksa kembali setelah video final.
 8. Jangan menganggap task publikasi selesai sebelum URL dan tanggal publikasi benar-benar tersedia.
+9. Selesaikan T19 setelah T04 final dan sebelum T09; jaga strategi respons tetap alami dan jangan memasukkan CTA lisan secara otomatis.
 
 > Status awal dibuat dari inventaris file repository pada 27 Desember 2026. File yang sudah ada ditandai PERLU AUDIT; aset lokal yang tidak diperiksa ditandai BELUM DIVERIFIKASI.
