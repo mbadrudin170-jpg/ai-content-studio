@@ -235,3 +235,100 @@ Ya, kapal kuno Bac Ninh ditemukan di pedalaman (inland), bukan di pantai atau la
 - Harus diberi konteks: "pedalaman" dalam konteks ini berarti lokasi di sungai/daerah inside daratan, bukan di tepi pantai. Kapal ini adalah kapal sungai (river boat), bukan kapal laut.
 - Tidak boleh dinyatakan sebagai fakta: lokasi pantai atau laut; jarak exact dari Luy Lau Citadel di luar "sekitar setengah mil" yang disebutkan sumber.
 
+
+## Evaluasi Riset
+
+### R-001 — 2026-12-26
+
+- Status: Layak
+- Cakupan pemeriksaan: struktur internal dan verifikasi web (VietnamPlus 24 Des 2026, The History Blog 25 Mar 2025, Tuoi Tre 24 Des 2026, Archaeology Magazine 21 Mar 2025)
+
+#### Temuan
+- Klaim utama (kapal ditemukan di alas kolam ikan, tanpa indikasi di permukaan, baru terungkap saat warga menggali kolam ikan Desember 2024) didukung oleh The History Blog (baris 16-17 gudang-riset.md) dan Archaeology Magazine (baris 230), kedua-duanya telah diverifikasi melalui tautan asli.
+- Tanggal penemuan awal bervariasi antar sumber: The History Blog menyebut Desember 2024; VietnamPlus/Tuoi Tre menyebut "last year"/early 2025; DTI News menyebut 2025 (baris 25). Tidak memengaruhi kesimpulan utama karena semua setuju penemuan terjadi awal 2024/2025.
+- Alasan pasti mengapa kapal ditinggalkan dan bagaimana terendam belum diketahui peneliti (F-006, baris 21), sudah ditandai Belum terverifikasi dalam gudang asli.
+- Semua klaim utama dalam tabel F-001 hingga F-005 (baris 16-21) memiliki pendukung sumber yang diverifikasi web.
+
+#### Perbaikan riset yang diperlukan
+- Tidak ada. Semua klaim utama sudah mencakup batasan dan statusnya dengan benar.
+
+#### Batas penggunaan konten
+- Aman dinyatakan: kapal baru ditemukan karena tersendam di bawah lumpur/air di alas kolam ikan tanpa indikasi permukaan, terungkap saat warga menggali kolam ikan untuk restore fungsi (Desember 2024 menurut The History Blog).
+- Harus diberi konteks: tanggal penemuan awal bervariasi antar sumber (Desember 2024 vs early 2025); jangan menyatakan tanggal exact di luar Desember 2024.
+- Tidak boleh dinyatakan sebagai fakta: alasan pasti kapal ditinggalkan dan bagaimana terendam (belum diketahui peneliti).
+
+### R-002 — 2026-12-26
+
+- Status: Layak dengan catatan
+- Cakupan pemeriksaan: struktur internal dan verifikasi web (VietnamPlus 24 Des 2026, Tuoi Tre 24 Des 2026, Jerusalem Post 11 Mei 2025, Vietnam.vn 05 Des 2025)
+
+#### Temuan
+- Klaim utama (kapal double-hulled/twin-hulled, dua hull terpisah ~2,3 m berfungsi sebagai pontoon, terbuat sepenuhnya dari kayu tanpa besi, superstructure hilang, setiap hull >16 m) didukung oleh VietnamPlus (baris 52, 56-58) yang telah diverifikasi melalui tautan asli.
+- Klasifikasi "dugout with extended plank sides" adalah klasifikasi sementara Dr. Ha Van Can (VASS), bukan kesimpulan final (baris 53), sudah ditandai dengan benar.
+- Ada konflik dating: C14 abad 2–3 M (ANU dan University of Tokyo) vs pendapat beberapa ahli abad 11–14 M (baris 59), belum direkonsiliasi dalam sumber yang dibaca.
+- Tidak ada satu klasifikasi yang mendapat konsensi penuh antar ahli (baris 63).
+
+#### Perbaikan riset yang diperlukan
+- Tidak ada perbaikan yang wajib. Disarankan mencari sumber tambahan (misalnya laporan C14 asli dari ANU/Universitas Tokyo atau publikasi VASS) untuk menentukan apakah klaim abad 11–14 M masih berlaku setelah hasil C14.
+
+#### Batas penggunaan konten
+- Aman dinyatakan: kapal adalah double-hulled/twin-hulled dengan dua hull terpisah berfungsi sebagai pontoon, terbuat sepenuhnya dari kayu tanpa besi, superstructure hilang, setiap hull >16 m panjang (baris 78).
+- Harus diberi konteks: klasifikasi "dugout with extended plank sides" adalah sementara (tentative) dari VASS; ada perbedaan pendapat ahli mengenai tipe klasifikasi yang tepat (baris 79).
+- Tidak boleh dinyatakan sebagai fakta: usianya pasti abad 11–14 M (bertentangan dengan C14 abad 2–3 M); fungsi pasti kapal; bentuk asli superstructure yang sudah hilang (baris 80).
+
+### R-003 — 2026-12-26
+
+- Status: Layak dengan catatan
+- Cakupan pemeriksaan: struktur internal dan verifikasi web (VietnamPlus 24 Des 2026, Jerusalem Post 11 Mei 2025, The History Blog 25 Mar 2025)
+
+#### Temuan
+- Kesimpulan utama (bukan kapal tempur, melainkan twin-hulled untuk transportasi barang) didukung oleh tiga sumber konsisten: VietnamPlus, Jerusalem Post, The History Blog (baris 110), semua telah diverifikasi.
+- Tidak ada sumber yang menyebutkan kapal ini adalah kapal tempur (baris 116).
+- F-002 (tidak ada senjata/perlengkapan militer) ditandai Belum terverifikasi dengan benar: tidak ada sumber yang menyebutkan adanya atau tidak adanya senjata, sehingga tidak dapat menyimpulkan "tidak ada" hanya karena tidak disebutkan (baris 111).
+- Fungsi pasti kapal belum ditetapkan; beberapa interpretasi masih spekulatif (baris 112), Prof. Dun He menyebutkan interpretasi berdasarkan foto situs saja (baris 112).
+
+#### Perbaikan riset yang diperlukan
+- Tidak ada perbaikan yang wajib. Gudang asli telah secara tepat membedakan antara "tidak ada bukti kapal tempur" dan "dapat dipastikan tidak ada senjata/militer".
+
+#### Batas penggunaan konten
+- Aman dinyatakan: tidak ada bukti bahwa kapal kuno Bac Ninh adalah kapal tempur; sumber-sebutkan secara konsisten mengklasifikasikannya sebagai kapal twin-hulled untuk transportasi barang (baris 130).
+- Harus diberi konteks: fungsi pasti kapal belum ditetapkan para ahli; interpretasi tentang fungsi masih bersifat spekulatif dan perlu verifikasi langsung. Tidak dapat dinyatakan mutlak bahwa kapal sepenuhnya bebas dari hubungan militer karena tidak ada sumber yang membahas hal ini secara eksplisit (baris 131).
+- Tidak boleh dinyatakan sebagai fakta: ini adalah kapal tempur; tidak ada senjata pada kapal; usia pasti abad 11–14 M (baris 132).
+
+### R-004 — 2026-12-26
+
+- Status: Layak dengan catatan
+- Cakupan pemeriksaan: struktur internal dan verifikasi web (VietnamPlus 24 Des 2026, Tuoi Tre 24 Des 2026, Vietnam.vn/Công Luận 22 Des 2026)
+
+#### Temuan
+- Klaim utama (usia abad 2–3 M, sekitar 1.600–1.900 tahun, sering difraktur sebagai "sekitar 2.000 tahun") didukung oleh C14 dua lab independen (ANU dan University of Tokyo) yang diberitakan VietnamPlus (baris 160) dan Tuoi Tre (baris 145), kedua-duanya diverifikasi web.
+- Hasil C14 dinyatakan dalam rentang abad, tidak tahun tunggal; error margin tidak disebutkan dalam sumber berita yang dibaca (baris 166).
+- Ada konflik usia: hasil C14 abad 2–3 M vs pendapat beberapa ahli abad 11–14 M, belum direkonsiliasi (baris 161, 167).
+- Sumber primer (laporan C14 asli dari ANU/Universitas Tokyo dan VASS) tidak terbuka secara publik (baris 169).
+
+#### Perbaikan riset yang diperlukan
+- Tidak ada perbaikan yang wajib. Disarankan mencari laporan C14 asli atau publikasi resmi VASS untuk mendapatkan error margin yang spesifik dan menyelesaikan konflik dating abad 11–14 M.
+
+#### Batas penggunaan konten
+- Aman dinyatakan: usia perkiraan abad 2–3 M (sekitar 1.600–1.900 tahun, sering difraktur sebagai "sekitar 2.000 tahun") berdasarkan hasil C14 dua lab independen pada konferensi 22 Des 2026 (baris 182).
+- Harus diberi konteks: ini adalah rentang abad, bukan tahun tunggal pasti; error margin tidak disebutkan dalam sumber berita yang dibaca. Tidak boleh menyatakan "tepat 2.000 tahun" atau "tepat 1.800 tahun" sebagai fakta (baris 183).
+- Tidak boleh dinyatakan sebagai fakta: usia abad 11–14 M (pendapat ahli yang bertentangan dengan C14, belum direkonsiliasi); tahun penemuan sama dengan tahun pembentukan usia kapal (baris 184).
+
+### R-005 — 2026-12-26
+
+- Status: Layak
+- Cakupan pemeriksaan: struktur internal dan verifikasi web (The History Blog 25 Mar 2025, Vietnam Pictorial 22 Mar 2025, Archaeology Magazine 21 Mar 2025)
+
+#### Temuan
+- Klaim utama (kapal ditemukan di pedalaman, di alas kolam ikan di Thuan Thanh, Bac Ninh, Red River Delta, along Dau River, ~0,5 mile dari Luy Lau Citadel) didukung oleh tiga sumber konsisten yang semuanya diverifikasi web: The History Blog (baris 215-218), Vietnam Pictorial (baris 229), Archaeology Magazine (baris 230).
+- Tidak ada perbedaan antar sumber mengenai lokasi penemuan; semua konsisten menyebutkan Thuan Thanh, Bac Ninh, along Dau River (baris 222).
+- Semua sumber mengonfirmasi lokasi ini adalah pedalaman, bukan pantai atau laut (baris 199).
+
+#### Perbaikan riset yang diperlukan
+- Tidak ada. Semua klaim utama sudah mencakup batasan dan statusnya dengan benar.
+
+#### Batas penggunaan konten
+- Aman dinyatakan: kapal ditemukan di pedalaman (inland), di alas kolam ikan di Thuan Thanh, provinsi Bac Ninh (Red River Delta, Vietnam Utara), along Dau River, sekitar 0,5 mile dari Luy Lau Citadel. Tidak ada elemen lokasi pantai atau laut (baris 234).
+- Harus diberi konteks: "pedalaman" dalam konteks ini berarti lokasi di sungai/daerah inside daratan, bukan di tepi pantai. Kapal ini adalah kapal sungai (river boat), bukan kapal laut (baris 235).
+- Tidak boleh dinyatakan sebagai fakta: lokasi pantai atau laut; jarak exact dari Luy Lau Citadel di luar "sekitar setengah mil" yang disebutkan sumber (baris 236).
+
