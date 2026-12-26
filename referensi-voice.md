@@ -2,11 +2,11 @@
 
 ## Ruang lingkup
 
-Dokumen ini mengumpulkan 36 kandidat voice yang dipilih dari daftar **Masculine** di Google AI Studio dan dikirim dalam percakapan. Deskripsi karakter dan pitch dicatat mengikuti informasi yang terlihat pada antarmuka. Dokumen ini bukan daftar lengkap seluruh voice Google.
+Dokumen ini mengumpulkan 36 kandidat voice dari daftar **Masculine** dan 34 kandidat voice dari daftar **Feminine** yang dikirim dalam percakapan. Deskripsi karakter dan pitch dicatat mengikuti informasi yang terlihat pada antarmuka Google AI Studio. Dokumen ini bukan daftar lengkap seluruh voice Google.
 
 Kolom kecocokan adalah rekomendasi awal berdasarkan deskripsi karakter dan pitch, bukan penilaian kualitas audio. Semua kandidat tetap perlu diuji dengan naskah yang sama.
 
-## Daftar lengkap
+## Daftar lengkap — Masculine
 
 | No. | Voice | Karakter yang ditampilkan | Pitch yang ditampilkan | Kecocokan awal |
 |---:|---|---|---|---|
@@ -156,3 +156,153 @@ Salin tabel ini saat melakukan uji dengar:
 | | /5 | /5 | /5 | /5 | |
 
 **Keputusan akhir:** tetapkan satu voice utama setelah pengujian. Voice tambahan hanya digunakan bila ada karakter dialog atau kebutuhan cerita yang memang memerlukannya.
+
+
+---
+
+# Referensi Voice Feminine
+
+Daftar berikut merangkum voice perempuan yang dikirim dari Google AI Studio. Entri berulang sudah digabungkan. Deskripsi karakter dan pitch mengikuti teks yang diberikan; kecocokan merupakan rekomendasi awal, bukan penilaian hasil audio.
+
+## Daftar lengkap — Feminine
+
+| No. | Voice | Karakter yang ditampilkan | Pitch yang ditampilkan | Kecocokan awal |
+|---:|---|---|---|---|
+| 1 | Achernar | Soft | Higher | Narasi lembut dan halus |
+| 2 | Aoede | Breezy | Middle | Cerita ringan dan mengalir |
+| 3 | Autonoe | Bright | Middle | Edukasi yang cerah dan hidup |
+| 4 | Callirrhoe | Easy-going | Middle | Penceritaan santai |
+| 5 | Cleo | Warm and engaging | Medium-high | Narasi hangat dan menarik perhatian |
+| 6 | Despina | Smooth | Middle | Narasi halus dan nyaman |
+| 7 | Enya | Direct and professional | Medium | Dokumenter dan penjelasan profesional |
+| 8 | Erinome | Clear | Middle | Penjelasan yang jelas |
+| 9 | Fola | Clear and friendly | Medium | Edukasi jelas dan ramah |
+| 10 | Gacrux | Mature | Middle | Dokumenter dengan kesan dewasa |
+| 11 | Hali | Calm and comforting | Medium-high | Narasi menenangkan |
+| 12 | Jori | Warm and approachable | Medium-low | Penceritaan hangat dan akrab |
+| 13 | Kira | Cool and confident | Medium | Narasi percaya diri dan modern |
+| 14 | Kore | Firm | Middle | Penjelasan tegas |
+| 15 | Laomedeia | Upbeat | Higher | Konten bersemangat dan dinamis |
+| 16 | Leda | Youthful | Higher | Konten ringan dan berjiwa muda |
+| 17 | Lora | Clear and friendly | Medium | Edukasi yang mudah diikuti |
+| 18 | Lumi | Warm and approachable | Low | Narasi hangat dengan pitch rendah |
+| 19 | Nika | Warm and approachable | Medium | Penceritaan ramah |
+| 20 | Nyla | Direct and professional | Medium-high | Dokumenter profesional dan tegas |
+| 21 | Olin | Light and precise | Low | Penjelasan ringan dan presisi |
+| 22 | Pulcherrima | Forward | Belum tercantum | Perlu uji dengar untuk menentukan penggunaan |
+| 23 | Rina | Gentle and relaxed | Medium | Cerita lembut dan santai |
+| 24 | Sami | Cool and confident | Belum tercantum | Narasi percaya diri; pitch perlu diperiksa |
+| 25 | Sola | Belum tercantum | Low | Perlu konfirmasi karakter suara |
+| 26 | Sulafat | Warm | Middle | Narasi hangat dan bersahabat |
+| 27 | Tari | Confident and clear | Medium | Narator informatif dan percaya diri |
+| 28 | Tavi | Quiet and intimate | Medium-high | Cerita intim dan reflektif |
+| 29 | Tova | Resonant and soothing | Medium-low | Narasi menenangkan dan beresonansi |
+| 30 | Veda | Warm and approachable | High | Cerita hangat dan ekspresif |
+| 31 | Vindemiatrix | Gentle | Middle | Narasi lembut dan tenang |
+| 32 | Zali | Warm and empathetic | Medium | Cerita emosional dan penuh empati |
+| 33 | Zephyr | Bright | Higher | Konten cerah dan dinamis |
+| 34 | Zuri | Natural and clear | Medium | Narasi natural dan mudah dipahami |
+
+## Pengelompokan berdasarkan kebutuhan konten
+
+Satu voice dapat cocok untuk lebih dari satu jenis konten. Gunakan kelompok ini sebagai titik awal pengujian, bukan batas penggunaan.
+
+### Dokumenter, sejarah, dan edukasi
+
+Cocok untuk penjelasan fakta, biografi, dokumenter, dan narasi yang membutuhkan artikulasi jelas atau kesan profesional.
+
+- Enya — Direct and professional, Medium.
+- Fola — Clear and friendly, Medium.
+- Gacrux — Mature, Middle.
+- Kira — Cool and confident, Medium.
+- Lora — Clear and friendly, Medium.
+- Nyla — Direct and professional, Medium-high.
+- Tari — Confident and clear, Medium.
+- Zuri — Natural and clear, Medium.
+- Erinome — Clear, Middle.
+- Kore — Firm, Middle.
+- Olin — Light and precise, Low.
+
+### Hangat, akrab, dan menarik
+
+Cocok untuk penceritaan yang dekat dengan pendengar, edukasi ringan, dan kisah manusia.
+
+- Cleo — Warm and engaging, Medium-high.
+- Jori — Warm and approachable, Medium-low.
+- Lumi — Warm and approachable, Low.
+- Nika — Warm and approachable, Medium.
+- Veda — Warm and approachable, High.
+- Zali — Warm and empathetic, Medium.
+- Sulafat — Warm, Middle.
+
+### Tenang, lembut, dan reflektif
+
+Cocok untuk kisah perjuangan, tragedi, refleksi, dan narasi dengan suasana menenangkan.
+
+- Hali — Calm and comforting, Medium-high.
+- Rina — Gentle and relaxed, Medium.
+- Tavi — Quiet and intimate, Medium-high.
+- Tova — Resonant and soothing, Medium-low.
+- Vindemiatrix — Gentle, Middle.
+- Achernar — Soft, Higher.
+- Despina — Smooth, Middle.
+- Aoede — Breezy, Middle.
+- Callirrhoe — Easy-going, Middle.
+
+### Cerah, energik, dan ekspresif
+
+Cocok untuk Shorts, fakta menarik, petualangan, dan konten dengan tempo lebih dinamis.
+
+- Autonoe — Bright, Middle.
+- Laomedeia — Upbeat, Higher.
+- Leda — Youthful, Higher.
+- Zephyr — Bright, Higher.
+- Pulcherrima — Forward; pitch belum tercantum.
+- Sami — Cool and confident; pitch belum tercantum.
+
+## Kandidat awal untuk narator kanal
+
+Untuk menguji suara perempuan sebagai narator utama sejarah dan dokumenter, prioritaskan beberapa karakter yang berbeda agar perbandingannya bermakna:
+
+| Voice | Karakter | Alasan diuji |
+|---|---|---|
+| Enya | Direct and professional | Pembanding untuk dokumenter profesional |
+| Gacrux | Mature | Menguji kesan dewasa |
+| Tari | Confident and clear | Menguji kejelasan dan rasa percaya diri |
+| Zuri | Natural and clear | Menguji penyampaian natural |
+| Cleo | Warm and engaging | Menguji narasi yang menarik dan hangat |
+| Tova | Resonant and soothing | Menguji karakter yang tenang dan beresonansi |
+| Zali | Warm and empathetic | Menguji kemampuan membawakan bagian emosional |
+| Jori | Warm and approachable | Menguji keakraban dengan pitch medium-low |
+
+## Data yang perlu dikonfirmasi
+
+Ada beberapa bagian teks yang terpotong atau terpisah saat daftar disalin dari antarmuka:
+
+- **Sami:** karakter Cool and confident tercatat, tetapi pitch tidak terlihat.
+- **Sola:** pitch Low tercatat, tetapi karakter suara tidak terlihat.
+- **Deskripsi tanpa nama:** terdapat teks “Gentle and relaxed — Very high pitch” di antara Sola dan Tari. Nama voice tidak terlihat, sehingga tidak dipasangkan dengan Sola atau voice lain.
+- **Pulcherrima:** karakter Forward tercatat, tetapi pitch tidak terlihat.
+- **Tova:** tulisan tambahan “F” setelah Medium-low diabaikan sebagai artefak salin-tempel.
+
+Jangan mengisi data yang hilang berdasarkan tebakan. Periksa kembali nama, karakter, dan pitch di AI Studio sebelum menetapkannya.
+
+## Prosedur uji dengar voice perempuan
+
+1. Gunakan kutipan naskah yang sama untuk semua kandidat.
+2. Samakan bahasa, teks, Style instructions, tempo yang diminta, serta pengaturan lain sejauh tersedia.
+3. Dengarkan hasil pada perangkat dan volume yang sama.
+4. Nilai kejelasan pengucapan Bahasa Indonesia, termasuk nama tokoh dan tempat sejarah.
+5. Nilai kenyamanan untuk durasi panjang, variasi intonasi, ekspresi, kestabilan, dan kemampuan membangun rasa penasaran.
+6. Pilih berdasarkan hasil dengar, bukan hanya nama persona atau pitch.
+7. Setelah voice utama kanal dipilih, jaga konsistensinya. Sesuaikan Style instructions dengan situasi dan emosi cerita, bukan mengganti voice pada setiap konten tanpa kebutuhan naratif.
+
+## Lembar penilaian voice perempuan
+
+| Voice | Artikulasi Indonesia | Kenyamanan | Intonasi dan emosi | Konsistensi | Catatan |
+|---|---:|---:|---:|---:|---|
+| | /5 | /5 | /5 | /5 | |
+| | /5 | /5 | /5 | /5 | |
+| | /5 | /5 | /5 | /5 | |
+
+**Keputusan akhir:** pilih voice utama setelah uji dengar. Voice tambahan dapat digunakan untuk dialog atau karakter lain bila memang dibutuhkan oleh cerita.
