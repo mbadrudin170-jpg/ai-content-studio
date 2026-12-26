@@ -140,6 +140,18 @@ Gunakan statistik aktual sebagai dasar analisis, bukan sekadar asumsi.
 
 Bandingkan video populer dengan video yang performanya paling rendah.
 
+Tabel perbandingan harus mencantumkan minimal:
+- Judul video.
+- Tanggal publikasi (kapan diunggah).
+- Jenis konten (Shorts atau video panjang).
+- Penayangan.
+- Rata-rata persentase ditonton.
+- Tetap menonton.
+- Suka.
+- Subscriber bersih.
+- Distribusi gender penonton (laki-laki / perempuan) atau "Tidak tersedia".
+- Kelompok usia penonton atau "Tidak tersedia".
+
 Identifikasi:
 - Tema yang paling berhasil.
 - Format konten yang paling efektif.
