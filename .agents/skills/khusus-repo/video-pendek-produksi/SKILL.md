@@ -82,10 +82,10 @@ Sebelum naskah dinyatakan final:
 
 ## Fleksibilitas Durasi dan Pembagian Konten Shorts
 
-Durasi Shorts harus mengikuti kebutuhan materi, bukan target durasi yang kaku.
+Durasi Shorts wajib tetap di bawah batas platform: kurang dari 2,5 menit pada platform batas 2,5 menit, atau kurang dari 3 menit pada platform batas 3 menit. Batas itu wajib dan tidak boleh dilewati; isi dan pacing mengikuti kebutuhan materi, bukan target durasi yang dipaksakan.
 
 1. Utamakan penyampaian informasi yang lengkap, jelas, dan menarik.
-2. Jika naskah melebihi 3 menit, evaluasi apakah materi sebaiknya dibagi menjadi beberapa Shorts.
+2. Jika naskah melebihi batas 2,5/3 menit, evaluasi apakah materi sebaiknya dibagi menjadi beberapa Shorts.
 3. Pembagian harus berdasarkan kelompok informasi atau alur cerita yang logis, bukan sekadar memotong naskah berdasarkan jumlah kata atau durasi.
 4. Setiap bagian harus memiliki konteks yang cukup, hook yang kuat, dan penutup yang sesuai.
 5. Hindari pengulangan pembukaan atau informasi yang tidak diperlukan pada setiap bagian.
@@ -94,7 +94,7 @@ Durasi Shorts harus mengikuti kebutuhan materi, bukan target durasi yang kaku.
 
 Ketentuan tambahan:
 
-- Durasi di bawah 3 menit bukan target wajib.
+- Batas durasi wajib dipenuhi; jangan memperpanjang naskah hanya untuk mencapai atau mendekati batas.
 - Jangan memperpanjang naskah hanya untuk mencapai durasi tertentu.
 - Jangan memendekkan naskah dengan menghilangkan konteks atau informasi penting.
 - Jika materi dapat disampaikan dengan baik dalam satu Shorts, pertahankan sebagai satu video.
@@ -145,7 +145,7 @@ Jangan mengubah format konten secara sepihak jika berdampak besar pada ruang lin
 
 ### 1. Tetapkan brief pendek
 
-Tentukan tujuan, audiens, topik, satu pesan utama, format (vertikal/horizontal), dan durasi yang fleksibel mengikuti kebutuhan materi (bukan target kaku). Jika detail belum cukup, tetapkan asumsi wajar dan ajukan satu klarifikasi jika perlu.
+Tentukan tujuan, audiens, topik, satu pesan utama, format (vertikal/horizontal), dan batas durasi platform (kurang dari 2,5 menit atau kurang dari 3 menit). Durasi wajib mematuhi batas itu; detail lain mengikuti kebutuhan materi. Jika detail belum cukup, tetapkan asumsi wajar dan ajukan satu klarifikasi jika perlu.
 
 ### 2. Pilih sumber materi
 
@@ -183,7 +183,8 @@ Hasilkan voice dan visual sesuai arahan final. Potong dari master bila menggunak
 
 Untuk setiap topik pendek, siapkan:
 
-- `naskah.md`: teks ucapan final saja.
+- `naskah.md`: teks ucapan final saja, memakai paragraf terpisah dengan baris kosong agar mudah dibaca.
+- `naskah-generate-audio/generate-aistudio.md` dan `generate-elevenlabs.md`: narasi final + tag resmi inline, satu blok teks tanpa baris kosong dan tanpa elipsis.
 - `arahan-video.md`: panduan visual yang tersinkron dengan naskah.
 - `riset-sumber.md`: sumber dan verifikasi klaim bila diperlukan.
 
@@ -199,7 +200,7 @@ Jangan buat folder Shorts atau simpan media di repository.
 - Setiap kalimat menambah nilai; hapus kalimat yang tidak memberi informasi atau dampak cerita.
 - Isi segera mengembangkan dan membayar rasa penasaran setelah hook.
 - Penutup memberi payoff yang memuaskan.
-- Durasi mengikuti kebutuhan materi dan tidak dipaksa mengisi waktu.
+- Durasi wajib di bawah batas 2,5/3 menit platform; isi tidak dipaksa mengisi waktu.
 - Data viewed vs swiped away dan grafik retensi digunakan setelah tersedia, dengan mempertimbangkan konteks dan keterbatasannya.
 - Visual dan voice tersinkron, satu aksi utama per klip.
 - Klaim faktual dapat ditelusuri ke sumber.

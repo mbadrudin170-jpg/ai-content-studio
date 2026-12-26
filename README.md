@@ -66,7 +66,7 @@ Shorts memiliki dua pilihan sumber:
 
 Video panjang tetap menjadi konten utama proyek, tetapi Shorts mandiri diperbolehkan sebagai jalur tambahan. Untuk keduanya, verifikasi klaim faktual dan simpan seluruh media hasil produksi secara lokal di luar repository.
 
-Durasi video mengikuti kebutuhan topik dan kedalaman pembahasan. Tidak ada batas satu menit sebagai default untuk video panjang. Shorts umumnya berdurasi di bawah 60 detik, tetapi durasi ditentukan oleh satu pesan utama dan kebutuhan visual, bukan target waktu yang dipaksakan. Durasi di bawah 3 menit bukan target wajib; keputusan format dan pembagian materi mengikuti `video-pendek-produksi`.
+Durasi video mengikuti kebutuhan topik dan kedalaman pembahasan. Tidak ada batas satu menit sebagai default untuk video panjang. Konten video short wajib berdurasi kurang dari 2,5 menit pada platform dengan batas 2,5 menit, atau kurang dari 3 menit pada platform dengan batas 3 menit. Batas itu wajib dan tidak boleh dilewati; durasi ditentukan oleh satu pesan utama, kebutuhan visual, dan kecepatan voice-over, bukan target waktu yang dipaksakan. Jangan memperpanjang naskah hingga menyentuh batas. Keputusan format dan pembagian materi mengikuti `video-pendek-produksi`.
 
 ## Penyimpanan
 
@@ -85,6 +85,7 @@ Jangan membuat folder `shorts/`. Materi teks Shorts mandiri disimpan di dalam fo
 - Bahasa Indonesia dan satu pembicara sebagai default. Jika ada beberapa karakter, setiap dialog harus memiliki identitas pembicara yang jelas.
 - Tag audio hanya digunakan bila diperlukan dan harus mengikuti dokumentasi resmi di folder `tag/`. Baca seluruh isi file provider yang relevan sebelum membuat atau mengubah materi di `naskah-generate-audio/`; gunakan nama file provider baku dan jangan mencampur sintaks antarprovider. Dokumentasi tag dan panduan penggunaannya tetap di `tag/`, bukan di teks ucapan.
 - Naskah terdengar seperti seseorang berbicara langsung kepada pendengar, bukan membacakan artikel.
+- `naskah.md` memakai paragraf terpisah (baris kosong antarparagraf) agar mudah dibaca. File di `naskah-generate-audio/` tidak memakai baris kosong; isinya satu blok teks berkesinambungan, dengan tag jeda resmi provider bila perlu.
 - Pembahasan harus runtut, cukup konteks, dan tidak mengulang demi durasi.
 - Klaim faktual wajib diverifikasi dan dapat ditelusuri ke sumber.
 - Gaya visual dan kontinuitas harus direncanakan untuk keseluruhan video.

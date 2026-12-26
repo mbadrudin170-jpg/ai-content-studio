@@ -101,7 +101,7 @@ Catatan: jangan memakai referensi `tag_voice.md` di root; file itu sudah tidak a
 - Jika beberapa tag diperlukan pada bagian yang sama, pastikan tidak saling bertentangan dan ikuti format resmi provider.
 - Jangan menaruh arahan style sebagai teks yang akan dibacakan. Pada provider dengan kolom style terpisah, masukkan arahan ke kolom tersebut; pada provider berbasis tag, gunakan hanya sintaks resmi inline.
 - Jangan menambahkan tag hanya agar dialog terdengar dramatis. Ekspresi harus sesuai konteks, karakter, dan maksud kalimat.
-- Jeda antarparagraf berbeda dengan jeda di dalam paragraf. Jangan menambah paragraf hanya untuk memperpanjang jeda; gunakan mekanisme jeda resmi provider bila memang diperlukan.
+- `naskah.md` boleh memakai paragraf untuk keterbacaan, tetapi file `naskah-generate-audio/` tidak memakai paragraf atau baris kosong; isinya satu blok teks berkesinambungan. Jangan menambah paragraf hanya untuk memperpanjang jeda; gunakan mekanisme jeda resmi provider bila memang diperlukan.
 - Jangan membaca nama pembicara, nomor segmen, atau instruksi pemilihan suara sebagai dialog.
 - Gunakan hanya tag yang tercantum di dokumentasi resmi `tag/` untuk provider tersebut. Jangan membuat tag baru, menerjemahkan tag, atau mengubah ejaan/kurung tag.
 - Jika tag tidak didukung provider, jangan menggantinya dengan tag hasil karangan. Hapus tag atau gunakan narasi polos; tentukan format yang benar berdasarkan dokumentasi provider.
@@ -181,7 +181,7 @@ Jangan menambahkan vokalisasi atau efek suara yang tidak sesuai adegan. Jangan m
 - Dilarang menggunakan elipsis/titik tiga (`...` atau `…`) di `naskah-tts.md` maupun file `naskah-generate-audio/`.
 - Jangan mengganti elipsis dengan tanda baca berulang seperti `,,`, `!!!`, atau kombinasi tanda baca dekoratif.
 - Gunakan koma untuk jeda singkat, titik untuk mengakhiri kalimat, tanda tanya untuk intonasi pertanyaan, dan tanda seru hanya untuk penekanan yang sesuai konteks.
-- Atur ritme dengan memecah kalimat terlalu panjang, menyusun ulang kalimat agar alami saat diucapkan, dan memakai paragraf pada batas alur yang wajar.
+- Atur ritme dengan memecah kalimat terlalu panjang dan menyusun ulang kalimat agar alami saat diucapkan. `naskah.md` memakai paragraf pada batas alur yang wajar; file `naskah-generate-audio/` tidak memakai paragraf dan tetap satu blok.
 - Pilih perkiraan durasi berdasarkan kecepatan bicara realistis, bukan asumsi cepat. Untuk naskah Bahasa Indonesia, gunakan kisaran ± 130–140 kata/menit untuk perkiraan awal dan verifikasi setelah generate; naskah 125 kata kira-kira 50–60 detik pada kecepatan itu.
 - Tulis semua angka sebagai kata (huruf) pada file siap-generate TTS, termasuk tahun, jumlah, dan ukuran, agar pelafalan natural dan sesuai TTS. Pengecualian: untuk Google AI Studio, angka boleh tetap dalam bentuk digit karena model sudah menangani pelafalan angka dengan baik; cukup pastikan angka ditulis jelas dan tidak ambigu.
 
@@ -191,7 +191,7 @@ Jangan menambahkan vokalisasi atau efek suara yang tidak sesuai adegan. Jangan m
 
 - Style/delivery harus mengikuti situasi dan tujuan narasi secara menyeluruh. Berikan arahan baru hanya ketika perubahan suasana atau maksud penyampaian memang diperlukan, bukan karena setiap kalimat atau bagian harus diberi label.
 - Tag vokalisasi sesaat tetap selektif: gunakan hanya saat karakter benar-benar perlu tertawa, menghela napas, batuk, atau melakukan vokalisasi lain.
-- Paragraf baru menambahkan jeda singkat pada nada bicara. Gunakan paragraf hanya pada batas alur/narasi yang memang perlu; jangan menambah paragraf sekunder hanya untuk membuat jeda lebih lama.
+- File `naskah-generate-audio/` tidak memakai paragraf baru atau baris kosong; jeda diatur oleh tanda baca dan tag jeda resmi provider bila diperlukan. Jangan menambah paragraf sekunder hanya untuk membuat jeda lebih lama.
 - Bila memerlukan jeda lebih panjang, gunakan tag jeda resmi provider (`<long pause>` untuk Gemini, `[long pause]` untuk ElevenLabs) bila didukung model/antarmuka yang digunakan.
 - Atur ritme dengan tanda baca dan susunan kalimat yang alami. Hindari elipsis/titik tiga sesuai standar penulisan TTS pada skill ini.
 

@@ -89,7 +89,7 @@ Prioritas isi: naskah untuk ucapan, riset untuk fakta, `arahan-video.md` untuk s
 
 - Bahasa Indonesia untuk komunikasi & materi produksi. Default satu pembicara, audiens umum, gaya tutur alami. Jika banyak karakter, identitas pembicara jelas di dokumentasi produksi/arahan visual, bukan di file naskah voice atau siap-generate.
 - Video panjang format utama. Jangan jadikan batas satu menit/format vertikal default. Durasi ditentukan cakupan topik, kompleksitas, kecepatan bicara, kebutuhan visual.
-- Video pendek dipakai bila diminta, clipping dari master, atau produksi mandiri dari topik baru. Pendek satu pesan utama, pembuka/hook cepat, tanpa pengembangan berlebih. Durasi mengikuti kebutuhan materi, bukan target waktu dipaksakan; keputusan format & pembagian materi mengikuti `video-pendek-produksi`. Durasi di bawah 3 menit bukan target wajib.
+- Video pendek dipakai bila diminta, clipping dari master, atau produksi mandiri dari topik baru. Pendek satu pesan utama, pembuka/hook cepat, tanpa pengembangan berlebih. Konten video pendek wajib berdurasi kurang dari 2,5 menit pada platform batas 2,5 menit, atau kurang dari 3 menit pada platform batas 3 menit; batas itu wajib dan tidak boleh dilewati. Keputusan format & pembagian materi mengikuti `video-pendek-produksi`.
 - Masukan pengguna berupa ide/catatan/kalimat kasar bahan untuk memahami gagasan, bukan teks final yang harus disalin. Kembangkan jadi narasi utuh/natural; pertahankan maksud, tapi jangan mempertahankan susunan/kata mentah yang kaku/hilang konteks/keliru. Hormati permintaan eksplisit mempertahankan kata/kutipan/istilah/susunan tertentu.
 - Jika ambigu dan tafsir dapat mengubah isi, tanyakan satu klarifikasi penting sebelum menulis. Jika tidak, gunakan tafsir wajar dan nyatakan asumsi. Jangan mengarang fakta.
 - Jangan mengarang fakta/angka/tanggal/nama/kutipan/sumber/detail kejadian. Semua klaim faktual wajib melalui `verifikasi-fakta-dan-sumber`. Hanya klaim berstatus **Terverifikasi** atau **Perlu konteks** boleh masuk naskah final, dan yang kedua wajib menyertakan konteksnya. Status lain tidak boleh disajikan sebagai fakta.
@@ -127,13 +127,13 @@ Prioritas isi: naskah untuk ucapan, riset untuk fakta, `arahan-video.md` untuk s
 
 Aturan naskah:
 
-- File ini hanya berisi teks ucapan final. Gunakan paragraf dan tanda baca untuk ritme/kenyamanan pembacaan, bukan hanya tata bahasa artikel; jangan menambahkan judul/heading/metadata/timestamp/label pembicara/arahan emosi/visual/kamera/musik/efek suara/prompt/catatan produksi/catatan riset/tag audio.
-- File TTS final di `naskah-generate-audio/` berisi narasi final sama dengan naskah voice ditambah tag resmi inline bila diperlukan; tidak ada heading/metadata/instruksi pemilihan suara/JSON/contoh/arahan visual/musik/editing. Tag audio hanya di file itu dan hanya dari folder `tag/`; tag tidak dimasukkan ke naskah voice. Bila satu topik punya beberapa file provider, semuanya diturunkan dari naskah dan satu arahan universal yang sama; perbedaan hanya sintaks/format/mekanisme.
+- File ini hanya berisi teks ucapan final. Gunakan paragraf terpisah (baris kosong antarparagraf) dan tanda baca untuk ritme/kenyamanan pembacaan, bukan hanya tata bahasa artikel; jangan menambahkan judul/heading/metadata/timestamp/label pembicara/arahan emosi/visual/kamera/musik/efek suara/prompt/catatan produksi/catatan riset/tag audio.
+- File TTS final di `naskah-generate-audio/` berisi narasi final sama dengan naskah voice, satu blok teks tanpa baris kosong, ditambah tag resmi inline bila diperlukan; tidak ada heading/metadata/instruksi pemilihan suara/JSON/contoh/arahan visual/musik/editing. Tag audio hanya di file itu dan hanya dari folder `tag/`; tag tidak dimasukkan ke naskah voice. Bila satu topik punya beberapa file provider, semuanya diturunkan dari naskah dan satu arahan universal yang sama; perbedaan hanya sintaks/format/mekanisme.
 - Jangan memasukkan catatan riset/sumber/penjelasan internal ke naskah voice.
 - Hindari pengulangan dan pengisi durasi. Jangan memadatkan sampai konteks penting hilang. Jangan memaksa durasi atau memperpanjang hanya mengisi waktu.
 - Setiap kalimat harus membangun alur dan menarik pendengar terus mendengar, tanpa sensasi menyesatkan atau klaim melampaui bukti.
 - Jelaskan istilah, asumsi, sebab-akibat, contoh, batasan yang diperlukan. Bedakan fakta/opini/interpretasi/hipotesis/prediksi.
-- Untuk video pendek: satu pesan utama, hook 3–5 detik pertama, penjelasan inti cepat, kesimpulan singkat, CTA hanya bila sesuai. Untuk video panjang: alur pembahasan utuh tanpa batas satu menit.
+- Untuk video pendek: satu pesan utama, hook 3–5 detik pertama, penjelasan inti cepat, kesimpulan singkat, CTA hanya bila sesuai, dan durasi wajib di bawah batas 2,5/3 menit platform. Untuk video panjang: alur pembahasan utuh tanpa batas satu menit.
 
 ### 2. Tahap 2 — Arahan video
 
@@ -142,7 +142,7 @@ Aturan naskah:
 3. Salin kutipan voice secara persis dari naskah final sebagai penanda sinkronisasi.
 4. Finalkan `arahan-video.md` dan tandai `ARAHAN_FINAL` di catatan kerja/metadata produksi di luar file voice.
 5. Susun/perbarui `arahan-animasi.md` sebagai pelengkap: jelaskan prinsip gerak tanpa menyalin storyboard, lalu rancang musik latar, ambience, SFX umum, realisasi teknis SFX terikat narasi, sinkronisasi, mixing sesuai kebutuhan setiap adegan. Pastikan pemicu SFX yang harus tepat mengikuti kata/frasa narator sudah ditetapkan di `arahan-video.md`; jangan menggeser pemicu. Jangan memaksakan elemen audio yang tidak diperlukan.
-6. Jika file TTS final diperlukan, siapkan file di `naskah-generate-audio/` sesuai provider setelah membaca seluruh file daftar tag di folder `tag/`. Isi hanya narasi final yang cocok dengan naskah + tag resmi inline bila diperlukan; tidak ada pemilih model suara/heading/metadata/instruksi/JSON/contoh. Tag hanya untuk bagian yang dipengaruhi dan tidak dimasukkan ke naskah voice. Bila ada lebih dari satu provider, semua file memakai satu arahan universal yang sama; perbedaan hanya sintaks/format/mekanisme.
+6. Jika file TTS final diperlukan, siapkan file di `naskah-generate-audio/` sesuai provider setelah membaca seluruh file daftar tag di folder `tag/`. Isi hanya narasi final yang cocok dengan naskah + tag resmi inline bila diperlukan, satu blok teks tanpa baris kosong; tidak ada pemilih model suara/heading/metadata/instruksi/JSON/contoh. Tag hanya untuk bagian yang dipengaruhi dan tidak dimasukkan ke naskah voice. Bila ada lebih dari satu provider, semua file memakai satu arahan universal yang sama; perbedaan hanya sintaks/format/mekanisme.
 
 Aturan arahan video:
 
@@ -223,10 +223,10 @@ Video panjang tetap prioritas utama proyek, tapi Shorts mandiri diperbolehkan. U
 - [ ] Semua skill relevan dimuat dan diterapkan; keterbatasan bila ada skill tidak dapat dibaca dijelaskan.
 - [ ] Brief, audiens, sudut pandang, cakupan, bahasa, jumlah pembicara, durasi, format jelas; asumsi/klarifikasi penting ditangani.
 - [ ] `konsep-audio.md` tersedia di root setiap folder topik; bila belum ada, buat kerangka minimal sebelum audit. Jangan menetapkan voice sebagai final tanpa persetujuan pengguna.
-- [ ] `naskah.md` hanya berisi ucapan, tanpa metadata/label/arahan/tag/visual/catatan produksi.
+- [ ] `naskah.md` hanya berisi ucapan, memakai paragraf terpisah dengan baris kosong, tanpa metadata/label/arahan/tag/visual/catatan produksi.
 - [ ] `arahan-video.md` memuat kutipan identik, cakupan seluruh naskah, makna/urutan tepat, timing wajar, fakta visual tepat, kontinuitas konsisten, dan pemicu presisi untuk SFX yang terikat pada ucapan narator.
 - [ ] `arahan-animasi.md` memuat arahan gerak serta musik, ambience, SFX, sinkronisasi, mixing yang diperlukan; semua selaras dengan narasi dan visual.
-- [ ] Saat `/audit-konten` dijalankan, kedua file provider di `naskah-generate-audio/` selalu tersedia; file baru dibuat kosong (0 byte) dan berstatus `BELUM DIISI`, bukan dianggap hilang. Isi file TTS hanya ketika materi siap. Setiap file yang berisi materi harus memakai narasi yang cocok dengan naskah ditambah arahan/tag resmi provider; tanpa heading/metadata/instruksi yang ikut dibacakan. Jika ada beberapa provider, semua file memakai naskah dan arahan universal yang sama; perbandingan lintas file wajib meliputi kata/urutan, lokasi perubahan emosi, urutan ekspresi, penekanan, tempo/karakter, jeda, vokalisasi, keberlanjutan; hanya sintaks/format/mekanisme boleh berbeda.
+- [ ] Saat `/audit-konten` dijalankan, kedua file provider di `naskah-generate-audio/` selalu tersedia; file baru dibuat kosong (0 byte) dan berstatus `BELUM DIISI`, bukan dianggap hilang. Isi file TTS hanya ketika materi siap. Setiap file yang berisi materi harus memakai narasi yang cocok dengan naskah ditambah arahan/tag resmi provider, satu blok teks tanpa baris kosong; tanpa heading/metadata/instruksi yang ikut dibacakan. Jika ada beberapa provider, semua file memakai naskah dan arahan universal yang sama; perbandingan lintas file wajib meliputi kata/urutan, lokasi perubahan emosi, urutan ekspresi, penekanan, tempo/karakter, jeda, vokalisasi, keberlanjutan; hanya sintaks/format/mekanisme boleh berbeda.
 - [ ] `kerangka.md` ada di setiap topik dan representasi struktur/alur sesuai naskah terbaru: pembuka, urutan pembahasan, poin utama, transisi, bagian terpenting/klimaks, penutup. Tidak ada bagian usang dan tidak ada bagian penting hilang. Perubahan ejaan/tanda baca tanpa perubahan struktur/alur tidak menuntut pembaruan kerangka.
 - [ ] `riset-sumber.md` memuat klaim, status, sumber yang benar-benar dibuka, konteks, keterbatasan, tanggal pemeriksaan bila ada klaim faktual. Bila informasi ditambahkan, naskah dan riset diperbarui bersamaan setelah persetujuan dan tidak ada satu sisi yang sudah berubah sementara sisi lain belum.
 - [ ] Status `NASKAH_FINAL`, `ARAHAN_FINAL`, hasil audit `LULUS`/`GAGAL` dicatat di catatan kerja/metadata di luar file voice.
@@ -257,7 +257,7 @@ Video panjang tetap prioritas utama proyek, tapi Shorts mandiri diperbolehkan. U
 5. Mengarang fakta/angka/tanggal/nama/kutipan/sumber/detail kejadian; memakai klaim belum terverifikasi karena terdengar menarik; atau mengandalkan ingatan daripada membaca file dan skill terkini.
 6. Mengubah naskah setelah audit lulus tanpa membatalkan status `LULUS` dan mengaudit ulang; atau meninggalkan status lama yang sudah tidak berlaku.
 7. Menaruh media hasil generate di repository, membuat folder `shorts/`, mengunggah media besar, atau berkomitmen tanpa persetujuan.
-8. Memakai default satu menit/vertikal untuk video panjang, memaksa durasi, atau mengisi waktu dengan pengulangan dan pengisi.
+8. Memakai default satu menit/vertikal untuk video panjang, memaksa durasi, mengisi waktu dengan pengulangan dan pengisi, atau membiarkan video short melebihi batas 2,5/3 menit.
 9. Memakai tag TTS yang tidak ada di folder `tag/`, mencampur tag provider berbeda, menaruh tag di naskah voice, atau memasukkan heading/metadata/instruksi/JSON/contoh ke file siap-generate.
 10. Membuat dokumen arahan animasi yang meniru storyboard/prompt `arahan-video.md`, menghilangkan arahan audio pendukung dari `arahan-animasi.md`, atau memindahkan musik/ambience/SFX adegan ke file TTS.
 11. Menganggap helper/nama fungsi/parameter/kode contoh Cairo tersedia/teruji tanpa membaca renderer aktual; atau mengklaim render berhasil tanpa output nyata.
