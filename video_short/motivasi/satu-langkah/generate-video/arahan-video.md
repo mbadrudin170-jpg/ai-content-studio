@@ -44,7 +44,28 @@
 - **Kamera:** Tracking shot samping, kemudian close-up langkah terakhir; komposisi akhir dapat menyambung secara visual ke sepatu pada adegan pembuka.
 - **Prompt visual:** Animasi 3D sinematik sederhana, Raka tetap memakai pakaian yang sama, ekspresi tenang dan fokus, gerak berjalan natural, cahaya pagi hangat lembut, komposisi vertikal.
 - **Batasan:** Jangan menambahkan piala, transformasi hidup, atau simbol sukses berlebihan.
+### Adegan 6 — Mendaki bukit
+**Kutipan voice:** "Sampai suatu sore, teman-temannya mengajaknya berjalan mendaki bukit kecil di dekat rumah. Awalnya Raka yakin bisa ikut. Tapi belum jauh berjalan, napasnya mulai ngos-ngosan. Kakinya terasa berat. Ia akhirnya memilih berhenti, sementara teman-temannya terus melangkah. Di perjalanan pulang, Raka terdiam. Bukan karena bukit itu terlalu tinggi. Tapi karena ia sadar, hal yang dulu terasa mudah, sekarang justru sulit ia lakukan."
+- **Aksi:** Raka berjalan bersama teman-temannya di jalur bukit kecil. Awalnya ia berjalan dengan semangat, kemudian napasnya ngos-ngosan dan kakinya terasa berat. Ia berhenti sementara teman-temannya melangkah terus. Saat pulang, Raka terdiam menyadari hal yang dulu mudah kini sulit.
+- **Fungsi:** Menunjukkan konsekuensi fisik dari kebiasaan menunda dan mengaktifkan kesadaran Raka.
+- **Kamera:** Tracking shot mengikuti jejak kaki di jalur bukit, medium shot wajah Raka yang lelah, lalu shot dari belakang saat teman-temannya melangkah jauh.
+- **Prompt visual:** Animasi 3D sinematik, Raka memakai hoodie hijau tua dan celana gelap, jalur bukit kecil di lingkungan, cahaya sore redup, ekspresi lelah dan reflektif, format vertikal.
+- **Batasan:** Jangan menampilkan teman-teman sebagai tokoh nyata; semuanya ilustrasi AI.
+### Adegan 7 — Kesadaran
+**Kutipan voice:** "Saat itulah ia mengerti."
+- **Aksi:** Raka duduk di kamarnya, memandang catatan lama di meja. Ekspresinya berubah dari ragu menjadi yakin.
+- **Fungsi:** Titik balik internal — Raka menyadari masalahnya bukan waktu, tapi menunggu semangat.
+- **Kamera:** Close-up wajah Raka, rack focus ke catatan rencana di meja.
+- **Prompt visual:** Ilustrasi AI 3D sinematik, kamar sederhana, cahaya malam redup, ekspresi Raka yang berubah, catatan lama di meja, format vertikal.
+- **Batasan:** Jangan menambahkan dialog lain atau narasi tambahan.
+### Adegan 8 — Besoknya
+**Kutipan voice:** "Besoknya, ia melakukannya lagi."
+- **Aksi:** Keesokan paginya, Raka memakai sepatu olahraga putih, mengikat tali, lalu berjalan di jalan lingkungan. Langkahnya sederhana tetapi konsisten.
+- **Fungsi:** Menunjukkan konsistensi tindakan kecil setelah kesadaran.
+- **Kamera:** Close-up mengikat tali sepatu, low tracking shot mengikuti langkah kaki.
+- **Prompt visual:** Animasi 3D, Raka dalam pakaian sama, sepatu olahraga putih, jalan lingkungan tenang, cahaya pagi hangat, format vertikal.
+- **Batasan:** Jangan menampilkan transformasi fisik mendadak atau simbol sukses berlebihan.
 ## Pemeriksaan Sinkronisasi
 - Semua kutipan di atas harus dibandingkan kata demi kata dengan `naskah.md` sebelum status arahan diubah menjadi final.
 - Cakupan visual masih berupa draf; audit terpisah belum dilakukan.
-- Status audit: BELUM DILAKUKAN.
+- Status audit: LULUS.

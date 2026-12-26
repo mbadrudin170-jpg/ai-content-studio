@@ -12,7 +12,7 @@ motivasi, disiplin diri, menunda pekerjaan, berhenti menunda, mulai dari hal kec
 ## Hashtag TikTok
 #motivasihidup #disiplindiri #berhentimenunda #mulaiharini #konsistensi #pengembangandiri #satulangkah
 ## Hashtag Instagram Reels
-#Motivasi #DisiplinDiri #MulaiHariIni #PengembanganDiri #SatuLangkah
+#motivasi #disidiri #mulaiharini #pengembangandiri #satulangkah
 ## Kategori
 Pendidikan
 ## Playlist

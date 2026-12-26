@@ -10,7 +10,7 @@
 - **Satu pesan utama:** Jangan menunggu waktu atau semangat yang sempurna; mulai dari tindakan kecil yang bisa dilakukan hari ini.
 - **Jenis cerita:** Fiksi motivasional. Raka adalah karakter rekaan, bukan tokoh nyata.
 ## Alur Cerita
-1. **Hook (0–3 detik):** “Besok yang kamu tunggu tidak pernah datang.” Langsung menantang kebiasaan menunda.
+1. **Hook (0–3 detik):** "Raka selalu menunda hidupnya, karena merasa masih punya hari esok." Langsung menantang kebiasaan menunda.
 2. **Konflik:** Raka terus memindahkan rencana olahraga dari besok ke Senin, lalu minggu depan.
 3. **Visual konsekuensi:** Sepatu berdebu, buku tertutup, dan daftar rencana yang terus bertambah.
 4. **Titik balik:** Raka berhenti menunggu semangat, memakai sepatu, lalu mulai berjalan sepuluh menit.
