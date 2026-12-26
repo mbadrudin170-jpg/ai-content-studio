@@ -18,7 +18,7 @@ Pola file yang harus diikuti di setiap topik `video_panjang/`:
 - `metadata.md` — metadata publikasi (judul, deskripsi, tag, kategori, playlist, caption);
 - `naskah.md` — naskah master/faktual, sumber kebenaran isi, alur, dan fakta;
 - `naskah-tts.md` — adaptasi lisan dari naskah master untuk kelancaran pengucapan;
-- `naskah-generate-audio/generate-aistudio.md` dan `generate-elevenlabs.md` — file siap-generate TTS per provider, narasi final identik dengan `naskah-tts.md` ditambah tag resmi inline bila perlu;
+- `naskah-generate-audio/generate-aistudio.md` dan `generate-elevenlabs.md` — file instruksi generate TTS per provider, narasi tetap identik dengan `naskah-tts.md` dan setiap kalimat dipasangkan dengan arahan style/delivery melalui mekanisme resmi provider;
 - `generate-video/arahan-animasi.md` — arahan musik, ambience, SFX umum, realisasi teknis SFX terikat narasi, sinkronisasi, mixing, dan perilaku gerak;
 - `generate-video/arahan-video.md` — arahan visual dan pemicu SFX yang wajib tepat mengikuti kata/frasa narator.
 
@@ -26,13 +26,13 @@ Topik yang sudah ada (`gajah-mada`) yang belum lengkap terhadap pola di atas waj
 
 ## Tujuan
 
-File di dalam `naskah-generate-audio/` adalah **naskah final yang langsung diberikan kepada generator TTS**, bukan dokumen panduan kerja. Seluruh isi file harus dapat disalin dan dibuka langsung di generator tanpa membersihkan heading, metadata, atau instruksi. File tersebut hanya boleh berisi kata-kata narasi yang diucapkan dan tag TTS resmi yang didukung provider, bila memang diperlukan.
+File di dalam `naskah-generate-audio/` adalah **lembar instruksi generate TTS per kalimat**, bukan naskah master atau dokumen penjelasan. File harus memisahkan arahan style/delivery dari teks yang dibacakan sehingga pengguna dapat memasukkan keduanya ke kontrol yang sesuai tanpa arahan style ikut diucapkan. Format tiap provider mengikuti antarmukanya: Google AI Studio memakai pasangan `Style instructions` dan `Text`, sedangkan provider lain memakai mekanisme resmi masing-masing.
 
-`naskah.md` adalah naskah master yang menjaga fakta, konteks, dan alur. `naskah-tts.md` diturunkan darinya dengan penyesuaian diksi, susunan, panjang kalimat, dan tanda baca agar alami saat diucapkan. File provider harus identik dengan `naskah-tts.md` pada bagian narasi; tag resmi boleh ditambahkan inline. Folder `tag/` hanya dokumen referensi tag resmi; dokumentasi itu tidak boleh disalin ke file siap-generate.
+`naskah.md` adalah naskah master yang menjaga fakta, konteks, dan alur. `naskah-tts.md` diturunkan darinya dengan penyesuaian diksi, susunan, panjang kalimat, dan tanda baca agar alami saat diucapkan. Bagian `Text`/narasi pada file provider harus identik dengan kalimat `naskah-tts.md`; arahan style disimpan terpisah dan tag resmi hanya digunakan sesuai kebutuhan serta dukungan provider. Folder `tag/` adalah dokumentasi referensi resmi, bukan teks yang dibacakan.
 
 ## Peran AI
 
-Bertindak sebagai penghubung antara naskah final, dokumentasi tag resmi provider, dan generator TTS. Jangan mengubah fakta atau makna naskah master; adaptasi hanya cara penyampaian lisan di `naskah-tts.md`; jangan mengarang tag; jangan mencampur format atau tag antarprovider; jangan memasukkan heading, metadata, instruksi, contoh, JSON, atau arahan non-narasi ke file yang akan diproses sebagai suara.
+Bertindak sebagai penghubung antara naskah final, peta style per kalimat, dokumentasi resmi provider, dan generator TTS. Jangan mengubah fakta atau makna naskah master; adaptasi lisan hanya dilakukan di `naskah-tts.md`; jangan mengarang tag atau mencampur format antarprovider. Pastikan kolom `Text` hanya berisi ucapan dan kolom `Style instructions` hanya berisi arahan performa; JSON/API, metadata teknis, dan arahan visual tidak boleh masuk ke kolom teks yang dibacakan.
 
 ## Kapan wajib digunakan
 
@@ -41,7 +41,7 @@ Wajib dibaca dan diterapkan ketika:
 - menyusun, memindahkan, atau memeriksa file di `naskah-generate-audio/` untuk video panjang/pendek dan provider tertentu;
 - memeriksa apakah narasi file cocok dengan `naskah.md`;
 - memeriksa atau merevisi tag TTS ekspresi, vokalisasi, delivery, pacing, karakter, atau efek suara;
-- memastikan file siap-generate hanya berisi narasi dan tag resmi inline;
+- memastikan setiap kalimat pada file siap-generate memiliki arahan style/delivery yang terpisah dari teks ucapan dan semua tag inline sesuai dokumentasi provider;
 - memastikan tidak ada heading, metadata, instruksi pemilihan suara, atau catatan teknis di file tersebut;
 - membuat atau membandingkan lebih dari satu file `naskah-generate-audio/` untuk penyedia berbeda dan memastikan semuanya memakai arahan universal yang sama;
 - menentukan tag atau mekanisme untuk provider tertentu setelah membaca dokumentasi resminya;
@@ -51,7 +51,7 @@ Wajib dibaca dan diterapkan ketika:
 
 - `naskah.md`: naskah master/faktual dan sumber kebenaran isi, fakta, konteks, serta alur. Bukan naskah yang wajib dibacakan kata demi kata.
 - `naskah-tts.md`: adaptasi lisan dari `naskah.md`. Boleh menyesuaikan diksi, susunan, panjang kalimat, pengulangan yang membantu pendengaran, dan tanda baca, tetapi tidak boleh mengubah fakta, makna, kronologi, atau menambahkan klaim. Hanya berisi teks ucapan; tanpa tag atau instruksi produksi.
-- `naskah-generate-audio/generate-<provider>.md`: file TTS final siap tempel. Berisi narasi yang sama dengan `naskah-tts.md` ditambah tag TTS resmi inline bila diperlukan. Tidak boleh mengubah, meringkas, menambah, atau menghilangkan kata-kata narasi. Tidak boleh ada heading, judul, nama provider/model, instruksi pemilihan suara, penjelasan teknis, metadata, timestamp, nomor segmen, label pembicara, tabel/daftar tag, contoh penggunaan, JSON/konfigurasi generator, arahan visual, musik, ambience, SFX adegan, atau editing. File ini harus langsung bisa ditempel ke generator.
+- `naskah-generate-audio/generate-<provider>.md`: lembar instruksi TTS per kalimat. Untuk Google AI Studio, setiap entri memuat `Style instructions` dan `Text` secara terpisah; untuk provider lain, gunakan kontrol atau tag resmi yang setara. Bagian teks ucapan harus identik dengan `naskah-tts.md` dan tidak boleh diubah, diringkas, ditambah, atau dihilangkan. Jangan memasukkan arahan style ke kolom teks. Hindari judul, metadata, timestamp, nomor segmen yang tidak diperlukan, JSON/API request, arahan visual, musik, ambience, SFX adegan, dan catatan editing.
 - `tag/`: dokumentasi referensi tag resmi masing-masing provider. Dokumentasi tag tidak boleh disalin ke file siap-generate. Jangan mencampur tag antarprovider.
 - `arahan-video.md`: sumber storyboard dan arahan visual, bukan input TTS. Jika SFX harus muncul tepat pada kata/frasa tertentu yang diucapkan narator, pemicu dan posisi presisinya wajib dicatat di sini sebagai bagian sinkronisasi adegan.
 - `arahan-animasi.md`: sumber arahan musik latar, ambience, SFX umum, realisasi teknis SFX terikat narasi, sinkronisasi audio adegan, dan mixing. Untuk SFX yang terikat pada ucapan, dokumen ini mengikuti pemicu di `arahan-video.md` dan tidak boleh menggesernya. Skill ini tidak mengatur produksi audio adegan secara rinci; semua arahan tersebut bukan bagian file TTS.
@@ -78,7 +78,7 @@ Catatan: jangan memakai referensi `tag_voice.md` di root; file itu sudah tidak a
 
 - `naskah.md`: naskah master/faktual; sumber kebenaran isi, fakta, konteks, dan alur.
 - `naskah-tts.md`: adaptasi lisan dari naskah master; boleh mengubah cara penyampaian, bukan fakta atau makna.
-- `naskah-generate-audio/generate-<provider>.md`: narasi final identik dengan `naskah-tts.md` + tag resmi inline bila perlu; siap tempel ke provider tersebut.
+- `naskah-generate-audio/generate-<provider>.md`: lembar input TTS yang memasangkan setiap kalimat identik dengan `naskah-tts.md` dan arahan style/delivery resmi provider; arahan tidak boleh ikut dibacakan.
 - `tag/`: dokumentasi referensi tag resmi; bukan input generate.
 - `arahan-video.md`: arahan visual; bukan input TTS.
 - `arahan-video.md`: penentu pemicu SFX yang harus tepat mengikuti kata/frasa narator.
