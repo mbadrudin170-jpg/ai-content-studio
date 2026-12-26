@@ -1,6 +1,6 @@
 ---
 name: ngonten-ai-stickman-studio
-description: "Ngonten AI — Stickman Studio. Make a 55–70 s vertical animated story Short in the \"2D cartoon characters in a 3D world\" style (Ricks Clips-like), rendered with three.js + Remotion on your own Mac or PC, using a team of Claude agents, a director, frame checkers and a judge loop. Use when the user asks for an animated history or science story Short, \"like Ricks Clips\", or says to use Ngonten AI Stickman Studio. Also use it for a follow-up episode or series with the same characters (Pak Joko, Pak Darto, Pak Ujang, Bu Sri, Rani), for character consistency, a character bible or a model sheet: the built-in konsistensi-karakter module keeps every character identical across and within videos."
+description: 'Ngonten AI — Stickman Studio. Make a 55–70 s vertical animated story Short in the "2D cartoon characters in a 3D world" style (Ricks Clips-like), rendered with three.js + Remotion on your own Mac or PC, using a team of Claude agents, a director, frame checkers and a judge loop. Use when the user asks for an animated history or science story Short, "like Ricks Clips", or says to use Ngonten AI Stickman Studio. Also use it for a follow-up episode or series with the same characters (Pak Joko, Pak Darto, Pak Ujang, Bu Sri, Rani), for character consistency, a character bible or a model sheet: the built-in konsistensi-karakter module keeps every character identical across and within videos.'
 ---
 
 # Ngonten AI — Stickman Studio
@@ -25,6 +25,7 @@ After showing the welcome message, stop and wait for the user to reply with **Mu
 This skill is the method behind the lightning-rod Short: 46 versions, judge score 5.5 → 8.0.
 
 It gives you:
+
 - the engine;
 - the rulebook measured on 14 top Ricks Clips Shorts;
 - the agent briefs actually used for that Short;
@@ -36,15 +37,15 @@ Work through the steps in order, and never skip the loop at the end.
 
 ## What's inside
 
-| Path | What it is |
-|---|---|
-| `code/` | The engine: three.js + react-three-fiber + Remotion. Characters with lip-sync and acting, camera takes, moods and light, the storm-town and royal-court set kits, and the gates checker. Two finished films are in `code/src/videos/lightning` and `glassdrop`. |
-| `references/rick-study/` | Five measured reports: story, camera, characters, world, sound. Each ends with "where Rick is weak and how we beat him". |
-| `references/TEAM-template.md` | The rules file every agent reads first. |
-| `agents/` | The real briefs: 5 analysts, 4 engine builders, the set kit, the director, the film builder and the judge. Swap the film name and paths for your story. |
-| `examples/` | The lightning script, shot list, story notes and a judge report, to copy the format from. |
-| `code/tools_mix.py` | The sound mix: the voice on top, cues with `under` levels, music ducked, −14 LUFS. |
-| `konsistensi-karakter/` | **Character consistency module.** The cast registry / character bible (`cast/cast.json`), `cast_apply.py` (put registry characters into a project, DRIFT detection), `continuity.mts` (per-frame check: prop changing hands, teleports, duplicates, off-character expressions), `model_sheet.sh` (12-pose model sheet), `cast_export.mts` (save new characters), the engine feature patch they need and the kampung world kit. Read `konsistensi-karakter/README.md`. |
+| Path                          | What it is                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
+| ----------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `code/`                       | The engine: three.js + react-three-fiber + Remotion. Characters with lip-sync and acting, camera takes, moods and light, the storm-town and royal-court set kits, and the gates checker. Two finished films are in `code/src/videos/lightning` and `glassdrop`.                                                                                                                                                                                                       |
+| `references/rick-study/`      | Five measured reports: story, camera, characters, world, sound. Each ends with "where Rick is weak and how we beat him".                                                                                                                                                                                                                                                                                                                                              |
+| `references/TEAM-template.md` | The rules file every agent reads first.                                                                                                                                                                                                                                                                                                                                                                                                                               |
+| `agents/`                     | The real briefs: 5 analysts, 4 engine builders, the set kit, the director, the film builder and the judge. Swap the film name and paths for your story.                                                                                                                                                                                                                                                                                                               |
+| `examples/`                   | The lightning script, shot list, story notes and a judge report, to copy the format from.                                                                                                                                                                                                                                                                                                                                                                             |
+| `code/tools_mix.py`           | The sound mix: the voice on top, cues with `under` levels, music ducked, −14 LUFS.                                                                                                                                                                                                                                                                                                                                                                                    |
+| `konsistensi-karakter/`       | **Character consistency module.** The cast registry / character bible (`cast/cast.json`), `cast_apply.py` (put registry characters into a project, DRIFT detection), `continuity.mts` (per-frame check: prop changing hands, teleports, duplicates, off-character expressions), `model_sheet.sh` (12-pose model sheet), `cast_export.mts` (save new characters), the engine feature patch they need and the kampung world kit. Read `konsistensi-karakter/README.md`. |
 
 ## Setup
 
@@ -61,6 +62,7 @@ The user usually gives one prompt ("make a Short about X"). That is not permissi
 A one-pass render with this engine scores about 5/10. A member's first video had harsh sounds on every date card,
 a wrong date on screen, plain box cities, a basic explosion, characters out of frame and no camera movement, because
 the steps below were skipped. So, with a one-line prompt:
+
 - Do steps 0–5 in order, yourself, without asking the user to run them.
 - Show the user the script (step 0) before building. After that, keep going on your own.
 - Run **at least 3 judge rounds** (step 4) and fix every item before you show a video. Tell the user which version
@@ -71,6 +73,7 @@ the steps below were skipped. So, with a one-line prompt:
 ## The steps
 
 ### 0. The story first
+
 - Write it with the formula in `references/rick-study/STORY-REPORT.md`:
   - **Hook:** name the object by its material and shape ("an iron rod on top of his barn"), never by its nickname.
   - **Mockery:** the town mocks it in short quoted lines.
@@ -84,6 +87,7 @@ the steps below were skipped. So, with a one-line prompt:
 - Respect real tragedies: dry tone is fine, jokes about victims are not.
 
 ### 0b. The voice (this decides half of how good it feels)
+
 - Use the user's own voice clone if they have one (ElevenLabs, Gemini voice replication, etc.); otherwise the best
   natural TTS available. Ask the user which one before you spend credits.
 - Direct the performance in the request: "popular YouTube Shorts storyteller, brisk punchy pace about 3.5 words
@@ -101,6 +105,7 @@ the steps below were skipped. So, with a one-line prompt:
 - Output: `public/<id>/voice.wav` and `public/<id>/words_tl.json` (a list of `{w, s, e}` in seconds).
 
 ### 0c. Plan the world before any shot
+
 - List every place, vehicle, big object and big effect the script names (e.g. city, shipyard, train, office,
   bomber, explosion, map). For each, check whether a kit already has it (`code/src/engine/kits/*`).
 - Anything missing gets built as a new kit in `code/src/engine/kits/<name>/` **before** the film, at the detail level
@@ -111,6 +116,7 @@ the steps below were skipped. So, with a one-line prompt:
   gets a picture: a simple map with dots, a line, a ring and a label.
 
 ### 0d. Characters from the registry (konsistensi-karakter module)
+
 - Read `konsistensi-karakter/cast/cast.json` before casting. A character that already exists there is **reused, never redrawn**
   (same look, face shape, seed, prop hand, personality). Make a new character only for a role the registry does not have.
 - Put them into the project: `python3 konsistensi-karakter/scripts/cast_apply.py <project> <who>...` (or `--series kampung-warung --kit`).
@@ -121,11 +127,13 @@ the steps below were skipped. So, with a one-line prompt:
 - Full rules: `konsistensi-karakter/README.md`.
 
 ### 1. Give Claude eyes
+
 - Download 10 or more reference Shorts in the style you want and cut them into contact sheets at 2 fps.
 - Run the five analyst briefs in `agents/rick-*-analyst.md`. Each one measures with its own code and doesn't guess.
 - If you're using our rulebook, read `references/rick-study/` instead.
 
 ### 2. A team, one job each
+
 - Copy `references/TEAM-template.md` to your project and edit the goal.
 - Then run the builder briefs. Each owns its own files only:
   - faces and acting;
@@ -135,6 +143,7 @@ the steps below were skipped. So, with a one-line prompt:
 - An agent that needs something from another area writes it in `REQUESTS.md`. It never edits someone else's files.
 
 ### 3. A director and checkers
+
 - **The director** (`agents/director-shot-lists-both-films.md`) writes `SHOTLIST.md`:
   - every beat with exact word times;
   - who stands where, and their expression;
@@ -151,6 +160,7 @@ the steps below were skipped. So, with a one-line prompt:
   `VIDEO=<id> npx tsx --tsconfig src/videos/<id>/tsconfig.json <skill>/konsistensi-karakter/scripts/continuity.mts`
 
 ### 4. A judge every round
+
 - Run `agents/judge-harsh.md` (any story) on every new preview, as a fresh agent that did not build the film.
   (`agents/judge-lightning-v45-preview.md` is the original lightning version, kept as an example.) It:
   - looks at frames at 2–4 fps, plus fast strips around key moments;
@@ -170,7 +180,9 @@ the steps below were skipped. So, with a one-line prompt:
   and fill in its bible fields in `cast.json`.
 
 ### 5. You're the last judge
+
 Watch every version yourself at full size, then write down what feels off in plain words. A judge checks frames against rules, and only you can check that it makes sense. Things a judge missed on the lightning Short:
+
 - **A prop appears out of nowhere.** Props must be in a drawn hand from the start of the shot.
 - **Physics in the wrong order.** Water ran down the rope before it rained, and the shock started before the glow arrived. Effects must start on the frame their cause arrives.
 - **Unexplained objects.** Writing on a bell, a stick above a cross, scaffolding poles: if a viewer can't name it, remove it.
@@ -178,6 +190,7 @@ Watch every version yourself at full size, then write down what feels off in pla
 - **Things only visible in HD.** Black speckles from coplanar faces and a one-frame black frame. Always check the HD render too.
 
 ## Engine rules that break silently
+
 - **Props:** use the rig's 2D `prop` (held in the drawn hand). Never put a world object at a hand position.
 - **Cuts:** keys inside one camera take always glide. A hard cut needs a new take plus `{at: 'name', kind: 'cut'}` in look.ts TRANSITIONS and an `mk('name', …)` mood.
 - **Lip-sync:** `sayRange` matches the FIRST occurrence of a word, so always pass `{after: <line start>}`.
@@ -214,12 +227,14 @@ Watch every version yourself at full size, then write down what feels off in pla
 - **Props stay in the same hand** across the whole film (a cane jumping hands at a cut caps the score).
 
 ## Sound
+
 - Mix with `code/tools_mix.py`: the voice is always on top.
 - Each cue has an `under` value: LU under the voice, where 0 is as loud as the voice.
 - The music bed sits 10–15 dB under the voice, and the target is −14 LUFS.
 - **No "hit" sounds:** no whoosh, impact, pop, tick or click on words, cuts or transitions, and nothing that sounds like a gunshot. Use only real story sounds (a car passing, a laugh, a door), short ambience and one closing swell. `tools_mix.py` drops any `hit` cue or banned file name and prints what it dropped.
 
 ## Windows
+
 - The skill was built on a Mac. In PowerShell set the video with `$env:VIDEO="<id>"; npx remotion render ...`
   (the `VIDEO=<id> npx ...` form only works in bash/Git Bash). Use `python` if `python3` doesn't exist.
 - A step that fails with "command not found" (exit 127) or a missing file is usually a Mac-only command: rewrite it
@@ -227,14 +242,17 @@ Watch every version yourself at full size, then write down what feels off in pla
   in the app is not the video failing.
 
 ## Versions
+
 - Never overwrite: `build/v1_preview.mp4`, `v2_…`, and so on, with a `JUDGE_vN.md` for each judged round.
 - The broken versions are how you find out what changed.
 
 ## Credits
+
 - **Engine base:** Version Six's free animated-shorts kit (three.js + Remotion), extended here to about 13,000 lines.
 - **Style reference:** Ricks Clips. The reports describe his style; never copy his stories, characters or shots.
 
 ## Sound rules (hard rules — breaking any of these makes the video annoying to watch)
+
 - **No sound on cuts or transitions.** No tick, click, whoosh or swish when the shot changes.
 - **No sound on text.** Nothing when a caption, title, card, label or sticker appears.
 - **Nothing that sounds like a gunshot.** Hits, shakes, landings, falls, doors and impacts get no noise "crack" and no sharp bang. If an impact needs a sound, use a soft cartoon "bonk": a short low sine sweep (~320 Hz falling, 0.25 s, no noise), quieter than the voice.

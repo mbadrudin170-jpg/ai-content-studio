@@ -22,18 +22,11 @@
           "surprised",
           "proud"
         ],
-        "expr_never": [
-          "laugh",
-          "cryLaugh",
-          "evilGrin",
-          "smug"
-        ],
+        "expr_never": ["laugh", "cryLaugh", "evilGrin", "smug"],
         "costume": "seragam SMP: blus putih + rok biru dongker (pants dipakai sebagai warna rok), sabuk gelap",
         "notes": "tinggi 0.84 (anak); bicara dengan wajah serius - jangan grin"
       },
-      "films": [
-        "oksigen"
-      ],
+      "films": ["oksigen"],
       "look": {
         "skin": "#e2b089",
         "hair": "#1c1416",
@@ -56,9 +49,7 @@
         "lean": 0,
         "tilt": 0
       },
-      "requires": [
-        "dress:pants"
-      ]
+      "requires": ["dress:pants"]
     },
     "pakjoko": {
       "name": "Pak Joko",
@@ -86,9 +77,7 @@
         "costume": "peci hitam, rompi oranye bata, celana abu tua, kumis tipis",
         "notes": "duduk di sisi kiri bangku"
       },
-      "films": [
-        "oksigen"
-      ],
+      "films": ["oksigen"],
       "look": {
         "skin": "#c98e66",
         "hair": "#1c1612",
@@ -114,9 +103,7 @@
         "lean": 0.01,
         "tilt": -0.06
       },
-      "requires": [
-        "hat:peci"
-      ]
+      "requires": ["hat:peci"]
     },
     "pakdarto": {
       "name": "Pak Darto",
@@ -144,9 +131,7 @@
         "costume": "kemeja/jas hijau tosca, dasi kuning, kacamata bulat",
         "notes": "prop SELALU tangan kanan (cup; korek hanya di adegan korek)"
       },
-      "films": [
-        "oksigen"
-      ],
+      "films": ["oksigen"],
       "look": {
         "skin": "#d6a078",
         "hair": "#1c1612",
@@ -168,9 +153,7 @@
         "lean": -0.01,
         "tilt": 0
       },
-      "requires": [
-        "prop:korek"
-      ]
+      "requires": ["prop:korek"]
     },
     "pakujang": {
       "name": "Pak Ujang",
@@ -198,9 +181,7 @@
         "costume": "peci putih, rambut putih, rompi biru",
         "notes": "berdiri; jangan ditaruh di depan tiang"
       },
-      "films": [
-        "oksigen"
-      ],
+      "films": ["oksigen"],
       "look": {
         "skin": "#c38a60",
         "hair": "#dcd8d0",
@@ -225,9 +206,7 @@
         "lean": 0.02,
         "tilt": 0.05
       },
-      "requires": [
-        "hat:peci"
-      ]
+      "requires": ["hat:peci"]
     },
     "busri": {
       "name": "Bu Sri",
@@ -252,9 +231,7 @@
         "costume": "daster merah muda motif titik, celemek, rambut sanggul",
         "notes": "selalu di balik etalase (SPOT sri); jangan muncul sebagai kepala di belakang tokoh lain"
       },
-      "films": [
-        "oksigen"
-      ],
+      "films": ["oksigen"],
       "look": {
         "skin": "#d9a47c",
         "hair": "#1c1416",
@@ -289,18 +266,12 @@
         "inCar": true,
         "seed": 6,
         "expr_default": "calm",
-        "expr_allowed": [
-          "calm",
-          "startled",
-          "worried"
-        ],
+        "expr_allowed": ["calm", "startled", "worried"],
         "expr_never": [],
         "costume": "topi hijau, jaket hijau",
         "notes": "hanya di atas motor biru"
       },
-      "films": [
-        "oksigen"
-      ],
+      "films": ["oksigen"],
       "look": {
         "skin": "#cf956c",
         "hair": "#1c1612",
@@ -336,18 +307,12 @@
         "inCar": true,
         "seed": 7,
         "expr_default": "calm",
-        "expr_allowed": [
-          "calm",
-          "startled",
-          "worried"
-        ],
+        "expr_allowed": ["calm", "startled", "worried"],
         "expr_never": [],
         "costume": "topi merah, jaket kuning",
         "notes": "hanya di atas motor merah"
       },
-      "films": [
-        "oksigen"
-      ],
+      "films": ["oksigen"],
       "look": {
         "skin": "#d8a27a",
         "hair": "#1c1612",
@@ -376,17 +341,8 @@
   "series": {
     "kampung-warung": {
       "title": "Warkop Bu Sri (dari Short Oksigen)",
-      "cast": [
-        "pakjoko",
-        "pakdarto",
-        "pakujang",
-        "busri",
-        "rani"
-      ],
-      "extras": [
-        "ojek1",
-        "ojek2"
-      ],
+      "cast": ["pakjoko", "pakdarto", "pakujang", "busri", "rani"],
+      "extras": ["ojek1", "ojek2"],
       "kit": "kampung",
       "note": "set dari src/engine/kits/kampung (warung, bangku, gerobak, jalan)"
     }

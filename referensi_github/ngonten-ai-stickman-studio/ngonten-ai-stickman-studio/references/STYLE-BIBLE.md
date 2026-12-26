@@ -4,14 +4,14 @@
 
 Six of the channel's top Shorts:
 
-| Short | Views |
-|---|---|
-| Railroads | 31M |
-| Storm Oil | 17M |
-| Roller Coaster | 13M |
-| Target Fixation (road and tree) | 12M |
-| Pink Cell | 11M |
-| One Cart vs Army | 10M |
+| Short                           | Views |
+| ------------------------------- | ----- |
+| Railroads                       | 31M   |
+| Storm Oil                       | 17M   |
+| Roller Coaster                  | 13M   |
+| Target Fixation (road and tree) | 12M   |
+| Pink Cell                       | 11M   |
+| One Cart vs Army                | 10M   |
 
 Plus the transcript of Mine Salting (7M).
 
@@ -78,6 +78,7 @@ Plus the transcript of Mine Salting (7M).
    - many endings loop back into the first line ("…right as a train rolls onto it" → "He sawed gaps…").
 
 **Delivery and pacing:**
+
 - Narration is about 150–170 words a minute.
 - Everyday voice, dry jokes, present tense.
 - Music never stops; it sits low under the voice.

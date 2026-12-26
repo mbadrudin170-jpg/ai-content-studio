@@ -5,6 +5,7 @@ the community: a member (a member made this same story with the skill and got a 
 version are the list of things that must NEVER happen here (see "Never again" below).
 
 ## Files
+
 - Engine (work here): `channel/skills/story-shorts-studio/code/` (node_modules is a symlink; don't touch it).
   - Film: `src/videos/twobombs/` (copy the structure of `src/videos/lightning`).
   - New world kit: `src/engine/kits/japan45/` (your own files only).
@@ -17,6 +18,7 @@ version are the list of things that must NEVER happen here (see "Never again" be
 - Renders and notes: `channel/two-bombs/build/vN_preview.mp4`, `channel/two-bombs/build/NOTES_vN.md`. Never overwrite a version.
 
 ## Never again (Erik's notes on a member version)
+
 1. Harsh sound effects (date cards "destroying my ears"), a sound on every cut, a weird atomic-bomb sound, a 1 s silent hole.
 2. Visuals boring, "nothing much is happening", camera not moving.
 3. Bomber and parachutes "super bad quality".
@@ -32,6 +34,7 @@ version are the list of things that must NEVER happen here (see "Never again" be
 13. White-out screens held too long (looks empty).
 
 ## Must-haves
+
 - **Sound-off clarity:** every noun is a shot (STORY-REPORT §0.3). A simple stylised MAP (Japan's coast, Hiroshima and
   Nagasaki dots, a train line drawn between them) for "sent him to Hiroshima", "goes home" and the 2nd city. For "three
   kilometers": overhead map of the city with the blast point and HIS dot, a 3 km ring/line and a small walking-man "30 min"
@@ -55,5 +58,6 @@ version are the list of things that must NEVER happen here (see "Never again" be
 - Respectful: real tragedy. Dry Rick tone, but no jokes about the victims.
 
 ## Done for v1
+
 `build/v1_preview.mp4` (540x960 preview) rendered, gates run (list remaining fails in NOTES), a 2 fps contact sheet,
 and `NOTES_v1.md`: what you built, every known flaw, and the exact render commands. Then stop and report.

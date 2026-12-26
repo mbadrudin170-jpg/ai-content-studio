@@ -3,9 +3,11 @@
 //   sky recolour + sun glow, wet SSR sheen, rain, cold rim) -> GodRays (sun) -> DOF (close-ups) -> camera motion blur (fast moves only)
 //   -> Bloom + Grade (ACES, lift/gamma/gain, sat+vibrance, contrast, key-object isolation, vignette, grain; faces skip ACES) -> SMAA.
 import * as THREE from 'three';
-import {Effect, EffectAttribute, BlendFunction, Pass} from 'postprocessing';
+import { Effect, EffectAttribute, BlendFunction, Pass } from 'postprocessing';
 
-export const LAYER_SET = 0, LAYER_CHAR = 3, LAYER_FX = 5;   // ink pass sees only LAYER_SET; FX meshes (shafts, rain, sun, blobs) live on LAYER_FX
+export const LAYER_SET = 0,
+  LAYER_CHAR = 3,
+  LAYER_FX = 5; // ink pass sees only LAYER_SET; FX meshes (shafts, rain, sun, blobs) live on LAYER_FX
 
 // ---------------------------------------------------------------------------------------------
 // InkPass: set geometry only -> RGBA half float: view normal (rgb) + view depth / 1000 (a)
@@ -30,51 +32,131 @@ void main() {
   gl_FragColor = vec4(n, (sky > 0.5 ? -1.0 : 1.0) * vZ / 10000.0);   // negative = sky backdrop object
 }`;
 const inkMat = (m?: THREE.Material, sky = false) => {
-  const mm = m as any, useMap = !sky && !!(mm && mm.map && (mm.alphaTest > 0 || mm.transparent));
-  const s = new THREE.ShaderMaterial({vertexShader: INK_VS, fragmentShader: INK_FS, side: THREE.DoubleSide,
-    uniforms: {map: {value: useMap ? mm.map : null}, alphaTest: {value: useMap ? Math.max(0.3, mm.alphaTest || 0.5) : 0}, useMap: {value: useMap ? 1 : 0}, sky: {value: sky ? 1 : 0}, uvT: {value: new THREE.Matrix3()}}});
-  if (useMap) { mm.map.updateMatrix(); s.uniforms.uvT.value.copy(mm.map.matrix); }
+  const mm = m as any,
+    useMap = !sky && !!(mm && mm.map && (mm.alphaTest > 0 || mm.transparent));
+  const s = new THREE.ShaderMaterial({
+    vertexShader: INK_VS,
+    fragmentShader: INK_FS,
+    side: THREE.DoubleSide,
+    uniforms: {
+      map: { value: useMap ? mm.map : null },
+      alphaTest: { value: useMap ? Math.max(0.3, mm.alphaTest || 0.5) : 0 },
+      useMap: { value: useMap ? 1 : 0 },
+      sky: { value: sky ? 1 : 0 },
+      uvT: { value: new THREE.Matrix3() },
+    },
+  });
+  if (useMap) {
+    mm.map.updateMatrix();
+    s.uniforms.uvT.value.copy(mm.map.matrix);
+  }
   return s;
 };
 export class InkPass extends Pass {
-  rt: THREE.WebGLRenderTarget; base = inkMat(); skyMat = inkMat(undefined, true); cache = new WeakMap<THREE.Material, THREE.ShaderMaterial>();
-  sceneRef: THREE.Scene; camRef: THREE.Camera; swaps: [THREE.Mesh, THREE.Material | THREE.Material[]][] = []; hidden: THREE.Object3D[] = [];
+  rt: THREE.WebGLRenderTarget;
+  base = inkMat();
+  skyMat = inkMat(undefined, true);
+  cache = new WeakMap<THREE.Material, THREE.ShaderMaterial>();
+  sceneRef: THREE.Scene;
+  camRef: THREE.Camera;
+  swaps: [THREE.Mesh, THREE.Material | THREE.Material[]][] = [];
+  hidden: THREE.Object3D[] = [];
   constructor(scene: THREE.Scene, camera: THREE.Camera) {
-    super('InkPass'); this.sceneRef = scene; this.camRef = camera; this.needsSwap = false;
-    this.rt = new THREE.WebGLRenderTarget(4, 4, {type: THREE.HalfFloatType, format: THREE.RGBAFormat, depthBuffer: true, minFilter: THREE.NearestFilter, magFilter: THREE.NearestFilter});
+    super('InkPass');
+    this.sceneRef = scene;
+    this.camRef = camera;
+    this.needsSwap = false;
+    this.rt = new THREE.WebGLRenderTarget(4, 4, {
+      type: THREE.HalfFloatType,
+      format: THREE.RGBAFormat,
+      depthBuffer: true,
+      minFilter: THREE.NearestFilter,
+      magFilter: THREE.NearestFilter,
+    });
   }
-  setSize(w: number, h: number) { this.rt.setSize(w, h); }
+  setSize(w: number, h: number) {
+    this.rt.setSize(w, h);
+  }
   pick(m: THREE.Material): THREE.Material | null {
     const mm = m as any;
-    if (!m.visible || m.depthWrite === false || (m.transparent && !(mm.alphaTest > 0) && m.opacity < 0.6)) return null;
-    if (mm.map && (mm.alphaTest > 0 || m.transparent)) { let s = this.cache.get(m); if (!s) { s = inkMat(m); this.cache.set(m, s); } return s; }
+    if (
+      !m.visible ||
+      m.depthWrite === false ||
+      (m.transparent && !(mm.alphaTest > 0) && m.opacity < 0.6)
+    )
+      return null;
+    if (mm.map && (mm.alphaTest > 0 || m.transparent)) {
+      let s = this.cache.get(m);
+      if (!s) {
+        s = inkMat(m);
+        this.cache.set(m, s);
+      }
+      return s;
+    }
     return this.base;
   }
   /** sky backdrops (painted sky cylinders / caps / dome): userData.sky, or a big unfogged MeshBasicMaterial (back side or > 60 m) */
   static isSkyObj(o: any) {
-    if (o.userData?.sky) return true; const m = o.material; if (!m || !m.isMeshBasicMaterial || m.fog !== false) return false;
+    if (o.userData?.sky) return true;
+    const m = o.material;
+    if (!m || !m.isMeshBasicMaterial || m.fog !== false) return false;
     if (m.side === THREE.BackSide) return true;
-    const g = o.geometry; if (!g.boundingSphere) g.computeBoundingSphere(); const sc = o.scale ? Math.max(o.scale.x, o.scale.y, o.scale.z) : 1;
+    const g = o.geometry;
+    if (!g.boundingSphere) g.computeBoundingSphere();
+    const sc = o.scale ? Math.max(o.scale.x, o.scale.y, o.scale.z) : 1;
     return g.boundingSphere.radius * sc > 60;
   }
   render(renderer: THREE.WebGLRenderer) {
-    const cam = this.camRef, mask = cam.layers.mask; cam.layers.set(LAYER_SET);
-    this.swaps.length = 0; this.hidden.length = 0;
+    const cam = this.camRef,
+      mask = cam.layers.mask;
+    cam.layers.set(LAYER_SET);
+    this.swaps.length = 0;
+    this.hidden.length = 0;
     this.sceneRef.traverseVisible((o: any) => {
-      if (!o.isMesh) { if (o.isPoints || o.isSprite || o.isLine) { o.visible = false; this.hidden.push(o); } return; }
-      if (Array.isArray(o.material)) { const arr = o.material.map((m: THREE.Material) => this.pick(m) ?? this.base); this.swaps.push([o, o.material]); o.material = arr; return; }
-      const r = InkPass.isSkyObj(o) ? this.skyMat : this.pick(o.material); if (!r) { o.visible = false; this.hidden.push(o); return; }
-      this.swaps.push([o, o.material]); o.material = r;
+      if (!o.isMesh) {
+        if (o.isPoints || o.isSprite || o.isLine) {
+          o.visible = false;
+          this.hidden.push(o);
+        }
+        return;
+      }
+      if (Array.isArray(o.material)) {
+        const arr = o.material.map(
+          (m: THREE.Material) => this.pick(m) ?? this.base
+        );
+        this.swaps.push([o, o.material]);
+        o.material = arr;
+        return;
+      }
+      const r = InkPass.isSkyObj(o) ? this.skyMat : this.pick(o.material);
+      if (!r) {
+        o.visible = false;
+        this.hidden.push(o);
+        return;
+      }
+      this.swaps.push([o, o.material]);
+      o.material = r;
     });
-    const bg = this.sceneRef.background, fog = this.sceneRef.fog, au = renderer.shadowMap.autoUpdate;
-    this.sceneRef.background = null; this.sceneRef.fog = null; renderer.shadowMap.autoUpdate = false;
-    const cc = new THREE.Color(); renderer.getClearColor(cc); const ca = renderer.getClearAlpha();
-    renderer.setRenderTarget(this.rt); renderer.setClearColor(0x000000, 1); renderer.clear(true, true, false);
+    const bg = this.sceneRef.background,
+      fog = this.sceneRef.fog,
+      au = renderer.shadowMap.autoUpdate;
+    this.sceneRef.background = null;
+    this.sceneRef.fog = null;
+    renderer.shadowMap.autoUpdate = false;
+    const cc = new THREE.Color();
+    renderer.getClearColor(cc);
+    const ca = renderer.getClearAlpha();
+    renderer.setRenderTarget(this.rt);
+    renderer.setClearColor(0x000000, 1);
+    renderer.clear(true, true, false);
     renderer.render(this.sceneRef, cam);
-    renderer.setClearColor(cc, ca); renderer.setRenderTarget(null);
+    renderer.setClearColor(cc, ca);
+    renderer.setRenderTarget(null);
     for (const [o, m] of this.swaps) (o as any).material = m;
     for (const o of this.hidden) o.visible = true;
-    this.sceneRef.background = bg; this.sceneRef.fog = fog; renderer.shadowMap.autoUpdate = au;
+    this.sceneRef.background = bg;
+    this.sceneRef.fog = fog;
+    renderer.shadowMap.autoUpdate = au;
     cam.layers.mask = mask;
   }
 }
@@ -84,22 +166,54 @@ export class InkPass extends Pass {
 // depth texture (sampling that while it is attached to the bound framebuffer = WebGL feedback loop on every other pass).
 // ---------------------------------------------------------------------------------------------
 export class DepthCopyPass extends Pass {
-  rt: THREE.WebGLRenderTarget; mat: THREE.ShaderMaterial; quad: THREE.Mesh; sc = new THREE.Scene(); oc = new THREE.OrthographicCamera(-1, 1, 1, -1, 0, 1); camRef: THREE.PerspectiveCamera;
+  rt: THREE.WebGLRenderTarget;
+  mat: THREE.ShaderMaterial;
+  quad: THREE.Mesh;
+  sc = new THREE.Scene();
+  oc = new THREE.OrthographicCamera(-1, 1, 1, -1, 0, 1);
+  camRef: THREE.PerspectiveCamera;
   constructor(camera: THREE.PerspectiveCamera) {
-    super('DepthCopyPass'); this.camRef = camera; this.needsSwap = false; this.needsDepthTexture = true;
-    this.rt = new THREE.WebGLRenderTarget(4, 4, {type: THREE.FloatType, format: THREE.RGBAFormat, depthBuffer: false, minFilter: THREE.NearestFilter, magFilter: THREE.NearestFilter});
-    this.mat = new THREE.ShaderMaterial({depthTest: false, depthWrite: false, uniforms: {dTex: {value: null}, near: {value: 0.05}, far: {value: 450}},
-      vertexShader: 'varying vec2 vUv; void main(){ vUv = position.xy * 0.5 + 0.5; gl_Position = vec4(position.xy, 0.0, 1.0); }',
+    super('DepthCopyPass');
+    this.camRef = camera;
+    this.needsSwap = false;
+    this.needsDepthTexture = true;
+    this.rt = new THREE.WebGLRenderTarget(4, 4, {
+      type: THREE.FloatType,
+      format: THREE.RGBAFormat,
+      depthBuffer: false,
+      minFilter: THREE.NearestFilter,
+      magFilter: THREE.NearestFilter,
+    });
+    this.mat = new THREE.ShaderMaterial({
+      depthTest: false,
+      depthWrite: false,
+      uniforms: {
+        dTex: { value: null },
+        near: { value: 0.05 },
+        far: { value: 450 },
+      },
+      vertexShader:
+        'varying vec2 vUv; void main(){ vUv = position.xy * 0.5 + 0.5; gl_Position = vec4(position.xy, 0.0, 1.0); }',
       fragmentShader: `#include <packing>
         uniform highp sampler2D dTex; uniform float near; uniform float far; varying vec2 vUv;
-        void main(){ float d = texture2D(dTex, vUv).r; float z = -perspectiveDepthToViewZ(d, near, far); gl_FragColor = vec4(z / 1000.0, 0.0, 0.0, 1.0); }`});
-    this.quad = new THREE.Mesh(new THREE.PlaneGeometry(2, 2), this.mat); this.quad.frustumCulled = false; this.sc.add(this.quad);
+        void main(){ float d = texture2D(dTex, vUv).r; float z = -perspectiveDepthToViewZ(d, near, far); gl_FragColor = vec4(z / 1000.0, 0.0, 0.0, 1.0); }`,
+    });
+    this.quad = new THREE.Mesh(new THREE.PlaneGeometry(2, 2), this.mat);
+    this.quad.frustumCulled = false;
+    this.sc.add(this.quad);
   }
-  setDepthTexture(t: THREE.Texture) { this.mat.uniforms.dTex.value = t; }
-  setSize(w: number, h: number) { this.rt.setSize(w, h); }
+  setDepthTexture(t: THREE.Texture) {
+    this.mat.uniforms.dTex.value = t;
+  }
+  setSize(w: number, h: number) {
+    this.rt.setSize(w, h);
+  }
   render(renderer: THREE.WebGLRenderer) {
-    this.mat.uniforms.near.value = this.camRef.near; this.mat.uniforms.far.value = this.camRef.far;
-    renderer.setRenderTarget(this.rt); renderer.render(this.sc, this.oc); renderer.setRenderTarget(null);
+    this.mat.uniforms.near.value = this.camRef.near;
+    this.mat.uniforms.far.value = this.camRef.far;
+    renderer.setRenderTarget(this.rt);
+    renderer.render(this.sc, this.oc);
+    renderer.setRenderTarget(null);
   }
 }
 
@@ -218,16 +332,50 @@ void mainImage(const in vec4 inputColor, const in vec2 uv, out vec4 outputColor)
   outputColor = vec4(col, inputColor.a);
 }`;
 type U = Record<string, THREE.Uniform<any>>;
-const mkU = (o: Record<string, any>): Map<string, THREE.Uniform> => new Map(Object.entries(o).map(([k, v]) => [k, new THREE.Uniform(v)]));
+const mkU = (o: Record<string, any>): Map<string, THREE.Uniform> =>
+  new Map(Object.entries(o).map(([k, v]) => [k, new THREE.Uniform(v)]));
 export class LookEffect extends Effect {
   constructor(tInk: THREE.Texture, tDepth: THREE.Texture) {
-    super('LookEffect', LOOK_FS, {attributes: EffectAttribute.CONVOLUTION, blendFunction: BlendFunction.NORMAL,
-      uniforms: mkU({tInk, tDepth, projInv: new THREE.Matrix4(), camWorld: new THREE.Matrix4(), camPos: new THREE.Vector3(), viewProj: new THREE.Matrix4(),
-        inkAmt: 1, inkPx: 1, camFar: 450, fogMax: 0.85, fogCol: new THREE.Color(), fogD: 0.01, fogH: 0.1, skyTop: new THREE.Color(), skyHor: new THREE.Color(), skyMix: 0,
-        sunDir: new THREE.Vector3(0, 1, 0), sunCol: new THREE.Color(), sunDisc: 0, stars: 0, clouds: 0, wet: 0, rain: 0, rimCol: new THREE.Color(), rimI: 0, t: 0,
-        light: 0, lightCol: new THREE.Color(), tint: new THREE.Vector3(1, 1, 1), dbg: 0})});
+    super('LookEffect', LOOK_FS, {
+      attributes: EffectAttribute.CONVOLUTION,
+      blendFunction: BlendFunction.NORMAL,
+      uniforms: mkU({
+        tInk,
+        tDepth,
+        projInv: new THREE.Matrix4(),
+        camWorld: new THREE.Matrix4(),
+        camPos: new THREE.Vector3(),
+        viewProj: new THREE.Matrix4(),
+        inkAmt: 1,
+        inkPx: 1,
+        camFar: 450,
+        fogMax: 0.85,
+        fogCol: new THREE.Color(),
+        fogD: 0.01,
+        fogH: 0.1,
+        skyTop: new THREE.Color(),
+        skyHor: new THREE.Color(),
+        skyMix: 0,
+        sunDir: new THREE.Vector3(0, 1, 0),
+        sunCol: new THREE.Color(),
+        sunDisc: 0,
+        stars: 0,
+        clouds: 0,
+        wet: 0,
+        rain: 0,
+        rimCol: new THREE.Color(),
+        rimI: 0,
+        t: 0,
+        light: 0,
+        lightCol: new THREE.Color(),
+        tint: new THREE.Vector3(1, 1, 1),
+        dbg: 0,
+      }),
+    });
   }
-  get u(): U { return Object.fromEntries(this.uniforms) as U; }
+  get u(): U {
+    return Object.fromEntries(this.uniforms) as U;
+  }
 }
 
 // ---------------------------------------------------------------------------------------------
@@ -248,10 +396,20 @@ void mainImage(const in vec4 inputColor, const in vec2 uv, out vec4 outputColor)
 }`;
 export class MotionBlurEffect extends Effect {
   constructor(tDepth: THREE.Texture) {
-    super('MotionBlurEffect', MB_FS, {attributes: EffectAttribute.CONVOLUTION,
-      uniforms: mkU({tDepth, projInv: new THREE.Matrix4(), camWorld: new THREE.Matrix4(), prevViewProj: new THREE.Matrix4(), strength: 0})});
+    super('MotionBlurEffect', MB_FS, {
+      attributes: EffectAttribute.CONVOLUTION,
+      uniforms: mkU({
+        tDepth,
+        projInv: new THREE.Matrix4(),
+        camWorld: new THREE.Matrix4(),
+        prevViewProj: new THREE.Matrix4(),
+        strength: 0,
+      }),
+    });
   }
-  get u(): U { return Object.fromEntries(this.uniforms) as U; }
+  get u(): U {
+    return Object.fromEntries(this.uniforms) as U;
+  }
 }
 
 // ---------------------------------------------------------------------------------------------
@@ -305,10 +463,34 @@ void mainImage(const in vec4 inputColor, const in vec2 uv, out vec4 outputColor)
 }`;
 export class GradeEffect extends Effect {
   constructor(tInk: THREE.Texture, tDepth: THREE.Texture) {
-    super('GradeEffect', GRADE_FS, {attributes: EffectAttribute.NONE,
-      uniforms: mkU({tInk, tDepth, camFar: 450, projInv: new THREE.Matrix4(), camWorld: new THREE.Matrix4(), camPos: new THREE.Vector3(),
-        exposure: 1, lift: new THREE.Vector3(), gam: new THREE.Vector3(1, 1, 1), gain: new THREE.Vector3(1, 1, 1), sat: 1, vib: 0, contrast: 1,
-        vignette: 0.25, grain: 0.012, t: 0, keys: [0, 1, 2, 3].map(() => new THREE.Vector4(0, 0, 0, 0)), keyIso: 0, over: new THREE.Vector4(1, 1, 1, 0), shTint: new THREE.Vector3(1, 1, 1), warmSat: 1})});
+    super('GradeEffect', GRADE_FS, {
+      attributes: EffectAttribute.NONE,
+      uniforms: mkU({
+        tInk,
+        tDepth,
+        camFar: 450,
+        projInv: new THREE.Matrix4(),
+        camWorld: new THREE.Matrix4(),
+        camPos: new THREE.Vector3(),
+        exposure: 1,
+        lift: new THREE.Vector3(),
+        gam: new THREE.Vector3(1, 1, 1),
+        gain: new THREE.Vector3(1, 1, 1),
+        sat: 1,
+        vib: 0,
+        contrast: 1,
+        vignette: 0.25,
+        grain: 0.012,
+        t: 0,
+        keys: [0, 1, 2, 3].map(() => new THREE.Vector4(0, 0, 0, 0)),
+        keyIso: 0,
+        over: new THREE.Vector4(1, 1, 1, 0),
+        shTint: new THREE.Vector3(1, 1, 1),
+        warmSat: 1,
+      }),
+    });
   }
-  get u(): U { return Object.fromEntries(this.uniforms) as U; }
+  get u(): U {
+    return Object.fromEntries(this.uniforms) as U;
+  }
 }
