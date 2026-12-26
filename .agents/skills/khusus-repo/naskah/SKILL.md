@@ -195,6 +195,8 @@ Setiap revisi bermakna pada naskah atau materi produksi wajib dicatat di `catata
 3. Setelah revisi bermakna diterapkan, perbarui catatan pada folder konten yang sama. Catat perubahan dan hasil yang benar-benar dapat diamati; jika belum ada data atau pengujian, tulis bahwa dampaknya belum diketahui.
 4. Pada evaluasi konten berikutnya, periksa apakah pelajaran sebelumnya berhasil mencegah masalah atau perlu diperbaiki. Jika pelajaran tidak lagi relevan atau terbukti keliru, tandai dengan alasan; jangan hapus riwayatnya.
 5. Saat pola serupa muncul pada beberapa konten, bandingkan bukti dan konteksnya. Usulkan pembaruan skill hanya jika pelajaran cukup berulang, dapat diterapkan lintas konten, dan tidak bertentangan dengan aturan yang lebih tinggi. Setelah skill diperbarui, catatan per konten tetap dipertahankan sebagai jejak kasus.
+6. Sebelum menyusun naskah untuk konten baru, baca `.agents/knowledge/revisi/indeks.md` jika tersedia, lalu baca rangkuman kategori yang sesuai. Terapkan prinsip tervalidasi; gunakan temuan sementara sebagai pertimbangan yang perlu diuji, bukan aturan mutlak. Buka catatan sumber jika konteks kasus diperlukan.
+7. Setelah catatan revisi bertambah atau pola lintas konten perlu disintesis, jalankan `/rangkum-revisi`. Jangan menyalin seluruh riwayat ke skill atau mengubah rangkuman tanpa memeriksa sumber aslinya.
 
 
 1. Sebelum merevisi, periksa apakah `catatan-revisi.md` sudah ada. Jika belum, buat file tersebut; jangan menaruh riwayat revisi di root repository atau mencampurnya ke `naskah.md`.
