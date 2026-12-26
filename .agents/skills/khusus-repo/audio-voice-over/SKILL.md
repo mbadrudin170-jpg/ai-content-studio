@@ -1,6 +1,7 @@
 ---
 name: audio-voice-over
-description: Wajib dibaca saat menyusun, memeriksa, atau merevisi file siap-generate di `naskah-generate-audio/` untuk voice-over video panjang/pendek; file berisi narasi final dan tag TTS resmi inline saja, narasi harus mengikuti `naskah-tts.md`, adaptasi lisan dari naskah master `naskah.md` tanpa mengubah fakta atau makna, semua penyedia memakai arahan universal yang sama dengan adaptasi sintaks masing-masing, dan dokumentasi tag tetap di `tag/`.
+description: >-
+  Wajib dibaca saat menyusun, memeriksa, atau merevisi berkas TTS siap-generate di `naskah-generate-audio/` untuk video panjang maupun pendek. Skill ini mengatur kesetiaan narasi terhadap `naskah-tts.md` dan mewajibkan setiap kalimat memiliki arahan style/delivery yang sesuai konteks agar pembacaan tidak monoton tanpa mengubah identitas suara atau makna. Untuk Google AI Studio/Gemini, setiap kalimat dipasangkan dengan `Style instructions` dan `Text` secara terpisah; untuk provider lain, gunakan mekanisme per kalimat yang benar-benar didukung dan tag resmi bila relevan. Skill ini juga mengatur konsistensi arahan universal lintas provider, dokumentasi tag, serta audit hasil sebelum dan sesudah generate.
 metadata:
   scope: khusus-repo
   category: audio-production
@@ -62,13 +63,16 @@ Catatan: jangan memakai referensi `tag_voice.md` di root; file itu sudah tidak a
 
 ## Format file siap-generate
 
-- Simpan satu file per provider/situs di `<topik>/naskah-generate-audio/` dengan nama `generate-<provider>.md`, mis. `generate-google-ai-studio.md` atau `generate-elevenlabs.md`.
-- Bila topik memiliki beberapa provider, semua file memakai naskah dan arahan universal yang sama; perbedaan hanya sintaks, format tag, dan mekanisme pengaturan.
-- Isi file adalah teks biasa: paragraf narasi, opsional tag inline. Jangan gunakan heading, blok kode, JSON, tabel, daftar tag, atau contoh.
-- Jangan memasukkan judul, nama provider/model, instruksi pemilihan suara, gaya/voice, parameter, timestamp, nomor segmen, label pembicara, atau catatan produksi.
-- Tag hanya ditempel tepat sebelum kata/frasa yang dipengaruhi. Tag tidak wajib ada pada setiap kalimat; gunakan hanya bila ekspresi, vokalisasi, delivery, pacing, karakter, atau efek suara memang diperlukan.
-- Jika tidak ada tag yang diperlukan, cukup gunakan narasi polos.
-- Seluruh isi file adalah input generator. Tidak ada bagian yang perlu dibaca sebagai instruksi atau dibersihkan lebih dulu.
+- Simpan satu file per provider/situs di `<topik>/naskah-generate-audio/` dengan nama `generate-<provider>.md`, misalnya `generate-google-ai-studio.md` atau `generate-elevenlabs.md`.
+- Semua provider memakai naskah dan peta performa per kalimat yang sama; yang berbeda hanya cara memasukkan arahan ke kontrol resmi provider.
+- **Setiap kalimat yang diucapkan wajib memiliki arahan style/delivery tersendiri.** Tulis arahan itu secara eksplisit untuk setiap kalimat, termasuk ketika arahnya sama dengan kalimat sebelumnya. Arahan boleh sama pada beberapa kalimat berurutan bila kesinambungan cerita memerlukannya; variasikan ketika emosi, informasi, atau fungsi dramatik berubah. Jangan memaksakan perubahan emosi pada setiap kalimat.
+- Untuk Google AI Studio/Gemini, tulis pasangan `Style instructions:` dan `Text:` untuk setiap kalimat. Satu pasangan berisi satu kalimat narasi dan satu arahan style yang hanya berlaku pada kalimat/turn tersebut. Jangan menaruh arahan style di dalam teks yang dibacakan.
+- Jika antarmuka menyediakan editor screenplay/dialog per baris atau turn, masukkan setiap pasangan sebagai satu baris/turn dengan style masing-masing. Jika hanya tersedia satu kolom teks dan satu kolom style untuk satu generasi, proses pasangan satu per satu sesuai urutan naskah; jangan menggabungkan beberapa kalimat dengan style berbeda dalam satu generasi. Gabungkan hasil audio menurut urutan naskah saat editing.
+- Untuk ElevenLabs atau provider lain, representasikan arahan setiap kalimat dengan kontrol atau tag performa resmi yang didukung provider. Periksa dokumentasinya; jangan menciptakan tag atau menganggap sintaks provider lain berlaku. Tag vokalisasi sesaat (napas, tawa, desah, dan sejenisnya) tetap hanya digunakan ketika peristiwa itu memang terjadi.
+- Konten `Text`/narasi harus sama dengan kalimat pada `naskah-tts.md`, berurutan tanpa penambahan, penghilangan, atau perubahan makna. Label `Style instructions` adalah arahan produksi dan tidak boleh ikut ditempel ke kolom teks ucapan.
+- Jangan gunakan JSON sebagai pengganti kontrol antarmuka AI Studio. JSON hanya digunakan bila memang membuat request melalui API dan diminta dalam alur kerja; bukan untuk ditempel sebagai naskah ke kolom teks.
+- File boleh memakai label/struktur pemisah yang diperlukan untuk membedakan arahan style dari teks ucapan. Jangan memasukkan arahan visual, musik, ambience, SFX adegan, atau editing ke file TTS.
+- Simpan audio hasil generate dan media di luar repository.
 
 ## Pembagian tanggung jawab
 
@@ -83,10 +87,10 @@ Catatan: jangan memakai referensi `tag_voice.md` di root; file itu sudah tidak a
 
 ## Aturan penempatan tag
 
-- Tempel tag tepat sebelum kata atau bagian ucapan yang dipengaruhinya, misalnya `[angry] Jangan lakukan itu!`.
-- Tag boleh ditempatkan di antar kata/kalimat, bukan hanya di awal paragraf. Gunakan posisi yang paling tepat sesuai arahan universal (urutan ekspresi, lokasi perubahan, emosi, penekanan, jeda, vokalisasi, keberlanjutan). Jangan menumpuk semua tag di awal paragraf jika perubahan emosi/penekanan terjadi di tengah kalimat.
-- Gunakan tag sesuai kebutuhan; jangan berlebihan. Tambahkan tag hanya pada posisi perubahan emosi, penekanan, atau jeda yang memang diperlukan. Tidak setiap kalimat memerlukan tag.
-- Jangan menaruh tag sebagai metadata terpisah di atas dialog atau di heading.
+- Arahan style/delivery wajib dipetakan secara eksplisit untuk setiap kalimat. Arahan ini berbeda dari tag vokalisasi sesaat: style mengatur cara seluruh kalimat disampaikan, sedangkan tag vokal seperti napas atau tawa hanya ditambahkan bila peristiwa itu benar-benar terjadi.
+- Untuk provider yang memakai tag inline, tempel tag performa tepat sebelum kalimat yang dipengaruhinya. Gunakan posisi yang paling tepat menurut peta performa per kalimat; jangan menumpuk semua arahan di awal paragraf bila delivery berubah di tengahnya.
+- Jangan membuat tag vokalisasi hanya untuk memenuhi kewajiban style. Setiap kalimat tetap harus mempunyai arahan delivery, tetapi tidak setiap kalimat harus memiliki napas, tawa, desah, atau efek vokal.
+- Jangan menaruh arahan style sebagai teks yang akan dibacakan. Pada provider dengan kolom style terpisah, masukkan arahan ke kolom itu; pada provider berbasis tag, gunakan hanya sintaks resmi inline.
 - Tag tidak wajib ada pada setiap kalimat. Gunakan hanya ketika ekspresi, vokalisasi, delivery, pacing, karakter, atau efek suara memang diperlukan.
 - Jika ekspresi berubah di tengah dialog, letakkan tag baru tepat sebelum bagian yang berubah.
 - Jika provider menjamin emosi berkelanjutan (mis. ElevenLabs), satu tag boleh menutup rentang sampai perubahan berikutnya; jika tidak dijamin, ulangi tag di posisi yang sama. Posisi perubahan tetap sesuai arahan universal; pengulangan bukan emosi baru.
@@ -112,7 +116,8 @@ Model arahan universal untuk setiap bagian naskah:
 | Lokasi perubahan | Kata/frasa/kalimat tepat tempat emosi, penekanan, jeda, atau vokalisasi berubah |
 | Emosi/intensitas | Emosi dan kekuatannya, bukan label sintaks                                      |
 | Penekanan        | Kata/kalimat yang ditekankan                                                    |
-| Tempo/karakter   | Laju dan gaya penyampaian                                                       |
+| Tempo/karakter   | Laju dan gaya penyampaian yang ditetapkan secara eksplisit pada setiap kalimat |
+| Style per kalimat | Arahan style/delivery untuk setiap kalimat; boleh berulang bila kesinambungan memerlukannya |
 | Jeda             | Posisi dan panjang relatif jeda, termasuk jeda dari tanda baca                  |
 | Vokalisasi       | Apakah ada, jenisnya, dan posisinya                                             |
 | Keberlanjutan    | Efek yang berlanjut sampai perubahan berikutnya dan kapan harus diulang         |
@@ -131,11 +136,13 @@ Arahan universal adalah artefak perencanaan/audit, bukan isi `naskah.md` atau `n
 
 ### Google AI Studio / Gemini
 
-- Rujuk `tag/tag_google.md`.
-- Format tag inline `<...>` untuk event point-in-time; `speechMetadata.style` adalah pengaturan level-turn di API, bukan bagian dari teks narasi. File siap-generate hanya berisi narasi + tag inline; style/pemilihan voice/parameter API tidak dimasukkan ke file ini.
-- `<short pause>` dan `<long pause>` adalah tag jeda resmi untuk Gemini; jangan menganggapnya otomatis tersedia untuk provider lain.
-- Jangan memakai tag `[...]` ElevenLabs di file Gemini.
-- Inline `<...>` hanya untuk event point-in-time yang tercantum, bukan emosi umum. Emosi/prosodi/tempo level-turn lewat `speechMetadata.style`; perubahan emosi tengah dialog memakai pemisahan turn dengan style masing-masing. Jangan mengarang tag inline seperti `<angry>`. Jika alat target hanya menerima satu blok teks, laporkan keterbatasan dan gunakan mekanisme turn/multi-turn yang didukung; jangan menambahkan vokalisasi/efek pengganti yang mengubah maksud.
+- Rujuk `tag/tag_google.md` untuk aturan inline vocal tags dan dokumentasi resmi Gemini TTS untuk kontrol style terkini.
+- **Setiap kalimat harus memiliki pasangan `Style instructions` dan `Text` sendiri.** Kolom `Style instructions` berisi arahan emosi, prosodi, tempo, penekanan, dan delivery; kolom `Text` hanya berisi kalimat yang diucapkan. Jangan menyisipkan instruksi style ke dalam transkrip karena dapat ikut dibacakan.
+- Gunakan editor screenplay/line-by-line bila tersedia agar satu kalimat/turn dapat diberi style masing-masing. Jika antarmuka hanya memberi satu style untuk satu generasi, hasilkan setiap pasangan kalimat secara terpisah dan gabungkan audio sesuai urutan naskah. Jangan menganggap satu style prompt mengatur perubahan berbeda di tengah satu turn.
+- Style tidak harus selalu berbeda. Pertahankan arahan yang sama pada kalimat berurutan ketika emosi dan fungsi narasinya berlanjut; ubah secara terukur saat cerita berpindah dari hook, penjelasan, ketegangan, kejutan, refleksi, atau penutup. Hindari pergantian emosi yang dibuat-buat hanya agar semua kalimat berbeda.
+- Untuk API, padanan style turn-level berada di `speech_metadata.style`; JSON/API request bukan format yang ditempel ke kolom naskah AI Studio. Antarmuka Studio dan API adalah dua jalur input berbeda; jangan mencampur sintaksnya.
+- Inline tags Gemini hanya untuk event vokal sesaat dan jeda yang didukung, bukan label emosi umum. Gunakan tag resmi dari dokumentasi yang berlaku; jangan mengarang tag seperti `<angry>` atau menganggap tag ElevenLabs `[...]` berlaku di Gemini.
+- `<short pause>` dan `<long pause>` hanya digunakan bila didukung model/antarmuka target dan memang diperlukan. Jangan menganggap tag tersebut otomatis tersedia untuk provider lain.
 
 ### Umum
 
@@ -178,7 +185,8 @@ Jangan menambahkan vokalisasi atau efek suara yang tidak sesuai adegan. Jangan m
 
 ## Paragraf, jeda, dan pemakaian tag
 
-- Gunakan tag hanya saat ada ekspresi yang benar-benar perlu disampaikan, misalnya emosi, karakter, vokalisasi, atau delivery/pacing yang penting. Narasi plain cukup memakai tanda baca; jangan menambah tag hanya agar terdengar dramatis.
+- Setiap kalimat wajib memiliki arahan style/delivery yang sesuai maksudnya. Arahan dapat berupa style prompt terpisah atau tag performa resmi sesuai provider; jangan membiarkan kalimat tanpa arahan penyampaian.
+- Tag vokalisasi sesaat tetap selektif: gunakan hanya saat karakter benar-benar perlu tertawa, menghela napas, batuk, atau melakukan vokalisasi lain. Kewajiban style per kalimat tidak berarti menambahkan vokalisasi pada semua kalimat.
 - Paragraf baru menambahkan jeda singkat pada nada bicara. Gunakan paragraf hanya pada batas alur/narasi yang memang perlu; jangan menambah paragraf sekunder hanya untuk membuat jeda lebih lama.
 - Bila memerlukan jeda lebih panjang, gunakan tag jeda resmi provider (`<long pause>` untuk Gemini, `[long pause]` untuk ElevenLabs), bukan tambahan paragraf.
 - Contoh: `aku akan kesana karena dia` satu paragraf; `aku akan kesana` lalu baris kosong lalu `karena dia` membuat jeda lebih panjang. Untuk jeda yang jauh lebih lama, pakai tag jeda resmi provider, bukan banyak paragraf.
@@ -189,34 +197,36 @@ Jangan menambahkan vokalisasi atau efek suara yang tidak sesuai adegan. Jangan m
 2. Baca `naskah-tts.md` secara lengkap sebagai sumber teks untuk file siap-generate.
 3. Susun atau verifikasi satu arahan universal: urutan ekspresi, lokasi perubahan, emosi/intensitas, penekanan, tempo/karakter, jeda, vokalisasi, dan keberlanjutan.
 4. Petakan setiap paragraf `naskah-tts.md` ke file provider. Pastikan urutan, jumlah paragraf, dan kata-kata sama.
-5. Terapkan arahan universal ke setiap elemen dengan tag/mekanisme yang benar-benar didukung; tempatkan pada bagian ucapan yang tepat; sesuaikan sintaks per provider.
-6. Hapus semua konten non-narasi/non-tag: heading, judul, metadata, nama provider/model, instruksi pemilihan suara, penjelasan teknis, timestamp, nomor segmen, label pembicara, tabel/daftar tag, contoh, JSON/konfigurasi, arahan visual, musik, ambience, SFX adegan, dan editing.
-7. Periksa ulang bahwa file hanya berisi narasi dan tag; salin seluruh isinya dan pastikan dapat ditempel ke generator tanpa membersihkan apa pun.
-8. Verifikasi setiap tag terhadap dokumentasi provider. Jika tag tidak didukung, hapus atau gunakan narasi polos; jangan menggantinya dengan tag karangan. Jika suatu elemen tidak didukung, laporkan keterbatasannya.
-9. Jika ada lebih dari satu file provider, bandingkan semuanya lintas file: kata/urutan, lokasi perubahan emosi, urutan ekspresi, penekanan, tempo/karakter, jeda, vokalisasi, dan keberlanjutan. Hanya sintaks/format/mekanisme boleh berbeda; perbaiki perbedaan makna/posisi. Periksa sinkronisasi dengan naskah dan, bila struktur berubah, perbarui `kerangka.md`.
-10. Setelah generate, periksa pengucapan, jeda, potongan, tumpang tindih, dan sinkronisasi dengan visual. Catatan teknis hasil pemeriksaan tetap di luar file siap-generate.
+5. Buat peta style/delivery untuk setiap kalimat sebelum menerapkan mekanisme provider. Pastikan setiap kalimat memiliki arahan eksplisit yang sesuai konteks; pertahankan arahan yang sama bila kesinambungan narasi membutuhkannya, dan ubah bila fungsi/emosi cerita berubah.
+6. Terapkan arahan per kalimat dengan kontrol, style prompt, atau tag performa yang benar-benar didukung provider; untuk Google AI Studio buat pasangan `Style instructions` + `Text` terpisah per kalimat/turn. Jangan letakkan arahan di teks yang dibacakan; sesuaikan sintaks per provider.
+7. Hapus konten yang tidak diperlukan dari setiap bidang input. Kolom `Text` hanya memuat narasi; kolom `Style instructions` hanya memuat arahan delivery. Jangan menaruh JSON/konfigurasi API, instruksi pemilihan voice, arahan visual, musik, ambience, SFX adegan, atau catatan editing pada kolom teks ucapan.
+8. Periksa ulang kecocokan setiap pasangan: satu kalimat narasi dengan satu arahan style/delivery. Pastikan label style tidak terbaca sebagai ucapan dan urutan kalimat sama dengan `naskah-tts.md`.
+9. Verifikasi setiap tag atau mekanisme style terhadap dokumentasi provider. Jika tidak didukung, jangan mengarang pengganti; laporkan keterbatasannya dan jangan mengklaim arahan tersebut sudah diterapkan.
+10. Jika ada lebih dari satu file provider, bandingkan semuanya lintas file: kata/urutan, arahan style setiap kalimat, lokasi perubahan emosi, penekanan, tempo/karakter, jeda, vokalisasi, dan keberlanjutan. Hanya sintaks/format/mekanisme yang boleh berbeda; perbaiki perbedaan makna/posisi. Periksa sinkronisasi dengan naskah dan, bila struktur berubah, perbarui `kerangka.md`.
+11. Setelah generate, periksa pengucapan, konsistensi karakter suara, variasi delivery antarkalimat, jeda, potongan, tumpang tindih, dan sinkronisasi dengan visual. Catatan teknis hasil pemeriksaan tetap di luar bidang teks/style siap-generate.
 
 ## Pemeriksaan mutu
 
 - `naskah-tts.md` harus setia pada fakta, makna, dan alur `naskah.md`; penyesuaian hanya untuk kelancaran lisan.
 - Narasi file provider identik dengan `naskah-tts.md`: kata, urutan, dan tanda baca sama; tag tidak dihitung sebagai narasi.
 - Tidak ada heading, judul, metadata, nama provider/model, instruksi pemilihan suara, penjelasan teknis, timestamp, nomor segmen, label pembicara, tabel/daftar tag, contoh, JSON/konfigurasi, arahan visual, musik, atau editing.
-- Semua tag berasal dari dokumentasi resmi provider yang sesuai dan ditempel inline pada bagian yang dipengaruhi.
+- Setiap kalimat memiliki arahan style/delivery eksplisit yang sesuai konteks dan diterapkan melalui mekanisme resmi provider.
+- Semua tag vokalisasi berasal dari dokumentasi resmi provider yang sesuai dan ditempel inline pada bagian yang dipengaruhi; tidak ada vokalisasi tambahan hanya untuk memenuhi style.
 - Format tag benar untuk provider (`[...]` untuk ElevenLabs, `<...>` untuk Gemini); tidak ada campuran format atau tag antarprovider.
 - Semua file provider pada satu topik memakai naskah dan arahan universal yang sama; perbedaan hanya sintaks/format/mekanisme.
 - Lokasi perubahan emosi, urutan ekspresi, penekanan, jeda, dan vokalisasi sama di semua file; tidak ada arahan hilang atau tambahan.
 - Paragraf dan jeda: jumlah paragraf mengikuti naskah; tidak ada paragraf berlebihan; jeda lebih panjang memakai tag resmi provider, bukan banyak paragraf.
 - Setiap elemen yang tidak didukung satu provider dilaporkan sebagai keterbatasan; tidak diganti dengan emosi atau efek lain.
 - Pemeriksaan teks hanya boleh diklaim konsistensi maksud dan penempatan arahan; jangan menyatakan audio identik tanpa generate dan dengarkan.
-- File langsung siap ditempel ke generator; tidak ada bagian yang perlu dibersihkan atau dihapus.
+- Untuk Google AI Studio, setiap pasangan `Style instructions` dan `Text` dapat dimasukkan secara terpisah tanpa arahan style ikut terbaca sebagai ucapan; untuk provider lain, file mengikuti format input resmi masing-masing.
 - Dokumentasi teknis dan panduan penggunaan tag tetap di `tag/` atau skill ini.
 - Audio tidak terpotong, tidak tumpang tindih, dan sinkron dengan aksi/ekspresi visual.
 - Performa voice-over tetap jelas dan sesuai naskah. Musik, ambience, dan SFX adegan diperiksa serta diatur melalui `arahan-animasi.md`, bukan file TTS.
 
 ## Penerapan untuk video panjang dan pendek
 
-- **Panjang:** pertimbangkan transisi antar bagian, variasi delivery, dan jeda agar pacing tidak monoton; tetap hanya gunakan tag yang perlu.
-- **Pendek:** pacing lebih cepat; tag dibatasi pada yang benar-benar menegaskan pesan/hook/ekspresi. Jangan menambah tag atau audio hanya untuk mengisi durasi.
+- **Panjang:** petakan style pada setiap kalimat dengan variasi delivery yang mengikuti alur, transisi emosi, dan jeda. Jaga kesinambungan karakter suara; jangan memakai satu delivery datar untuk seluruh narasi.
+- **Pendek:** setiap kalimat hook, penjelasan, kejutan, atau penutup tetap memiliki arahan style yang tepat. Perubahan delivery harus terasa jelas tetapi hemat, tidak berlebihan hanya untuk mengisi durasi.
 - Untuk kedua durasi, satu aksi/ekspresi per bagian ucapan lebih mudah dikelola daripada banyak tag berantai yang saling bersaing.
 
 ## Batas repository
@@ -234,12 +244,14 @@ Jangan menambahkan vokalisasi atau efek suara yang tidak sesuai adegan. Jangan m
 - Membuat tag baru, menerjemahkan tag, atau mengubah ejaan/kurung tag.
 - Memakai tag dari provider yang tidak dipakai atau mencampur ElevenLabs/Gemini tanpa pemisahan.
 - Menganggap `<short pause>` atau tag `<...>` otomatis tersedia di semua provider; memakai `[...]` di Gemini atau `<...>` di ElevenLabs.
-- Menambah tag hanya agar dialog terdengar dramatis.
+- Membiarkan satu kalimat tanpa arahan style/delivery.
+- Memaksakan style berbeda pada setiap kalimat meskipun kesinambungan emosi menuntut gaya yang sama.
+- Menambah vokalisasi atau tag hanya agar dialog terdengar dramatis.
 - Memasukkan musik, ambience, atau SFX eksternal ke dalam file TTS. SFX eksternal yang terikat tepat pada ucapan harus ditandai di `arahan-video.md` dan direalisasikan melalui `arahan-animasi.md`; SFX umum, musik, dan ambience dikelola di `arahan-animasi.md`.
 - Mengandalkan `tag_voice.md` yang sudah tidak ada.
 - Membiarkan tag mengubah kata-kata naskah atau membuat audio tumpang tindih/potongan.
 - Membuat interpretasi emosi, posisi perubahan, penekanan, jeda, atau vokalisasi yang berbeda antarprovider hanya karena format tag berbeda.
-- Mengarang tag/mekanisme yang tidak didokumentasikan, memakai tag emosi inline seperti `<angry>` di Gemini, atau menukar style level-turn dengan tag inline.
+- Mengarang tag/mekanisme yang tidak didokumentasikan, memakai tag emosi inline seperti `<angry>` di Gemini, menukar style level-turn dengan tag inline, atau memasukkan arahan style ke kolom teks yang dibacakan.
 - Menyusun file provider secara independen tanpa membandingkan dengan arahan universal; atau memperbarui satu provider sementara lainnya di versi naskah/arahan lama.
 - Menganggap elemen tidak didukung otomatis bisa ditiru dengan vokalisasi/efek tambahan; atau mengganti emosi dengan emosi lain.
 - Mengklaim audio identik antarprovider tanpa generate dan dengarkan; pemeriksaan teks hanya membuktikan konsistensi maksud dan penempatan arahan.
