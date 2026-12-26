@@ -1,6 +1,7 @@
 ---
 name: verifikasi-fakta-dan-sumber
-description: Wajib digunakan saat memilih topik, melakukan riset, menyusun, memeriksa, atau merevisi video yang memuat informasi faktual, angka, klaim, sejarah, sains, kesehatan, keuangan, peristiwa, atau pengetahuan umum; terutama ketika pengguna memberi fakta, data, kutipan, atau koreksi yang ingin ditambahkan atau diperiksa, dan wajib memverifikasi sumber sebelum menambahkan informasi ke naskah.
+description: >-
+  Wajib digunakan saat menemukan, memilih, meneliti, menulis, memeriksa, atau merevisi ide dan materi video faktual, termasuk berita/peristiwa terbaru, sejarah, sains, kesehatan, keuangan, angka, kutipan, dan klaim dari pengguna. Untuk berita, skill ini mengatur pemeriksaan silang laporan dari media berbeda yang independen, penelusuran sumber primer, serta pembedaan tanggal kejadian, tanggal publikasi, dan tanggal pembaruan. Skill ini memastikan setiap klaim dibatasi oleh bukti, konteks, waktu, dan sumber asli yang benar-benar diperiksa. Gunakan juga saat memeriksa judul, hook, teks layar, deskripsi, atau metadata yang memuat klaim faktual; skill ini tidak menggantikan panduan penulisan naskah atau metadata.
 metadata:
   scope: khusus-repo
   category: research
@@ -143,6 +144,23 @@ Jangan menilai kredibilitas hanya dari tampilan situs, popularitas, jumlah pengi
 - Jangan memilih sumber yang paling cocok dengan narasi; jelaskan konflik bukti dan tahan klaim jika belum terselesaikan.
 
 Jumlah sumber bukan pengganti kualitas bukti. Satu dokumen primer yang kuat dapat lebih bernilai daripada banyak artikel salinan.
+
+### Riset berita dan peristiwa aktual
+
+Bagian ini wajib diterapkan ketika mencari ide berita, membahas peristiwa terbaru, atau menggunakan pemberitaan media sebagai dasar cerita.
+
+1. Cari sekurang-kurangnya tiga artikel dari tiga media/redaksi berbeda sebagai sasaran awal bila tersedia. Jangan berhenti pada hasil pencarian pertama atau variasi judul dari satu artikel.
+2. Cari setidaknya satu sumber primer untuk fakta inti bila tersedia, seperti pernyataan resmi, dokumen, laporan lembaga, data, rekaman, putusan, atau keterangan langsung pihak terkait.
+3. Buka dan baca bagian relevan setiap artikel dan sumber primer. Judul, cuplikan, agregator, unggahan sosial, dan ringkasan AI bukan bukti yang cukup.
+4. Uji independensi sumber. Artikel sindikasi, salinan siaran pers, terjemahan, atau situs yang mengutip laporan sama tidak dihitung sebagai konfirmasi independen tambahan.
+5. Bandingkan identitas, tempat, angka, kronologi, kutipan, dampak, penyebab, dan status peristiwa. Jangan menggabungkan versi yang bertentangan seolah-olah sama-sama benar.
+6. Catat terpisah tanggal peristiwa terjadi, tanggal artikel diterbitkan, dan tanggal artikel diperbarui. Periksa zona waktu jika memengaruhi kronologi; jangan menyamakan tanggal publikasi dengan tanggal kejadian.
+7. Buat matriks sumber: judul, media/penerbit, penulis bila ada, tanggal publikasi/pembaruan, URL yang dibuka, bagian bukti, klaim yang didukung, sumber asal yang dikutip, dan batasan.
+8. Jika tiga laporan independen atau sumber primer tidak tersedia, catat keterbatasannya. Kandidat boleh disebut sebagai petunjuk untuk riset lanjutan, tetapi jangan dinyatakan terkonfirmasi penuh atau siap menjadi naskah. Tahan klaim yang inti faktanya bertentangan atau sumbernya tak dapat diperiksa.
+9. Satu peristiwa boleh menghasilkan beberapa Shorts hanya bila tiap sudut memiliki pesan utama, bukti, hook, dan payoff yang berbeda. Jangan membuat beberapa video yang sekadar mengulang fakta sama dengan judul berbeda.
+
+Jumlah sumber bukan jaminan kebenaran. Kualitas, independensi, kewenangan, dan bukti yang benar-benar dibaca tetap lebih penting daripada banyaknya tautan.
+
 
 ## Pemeriksaan klaim dan data
 

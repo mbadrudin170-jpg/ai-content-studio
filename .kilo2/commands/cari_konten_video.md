@@ -1,227 +1,70 @@
-# Perintah: Cari Konten Video
+# Perintah: Cari Konten YouTube Shorts
 
 ## Tujuan
 
-Menemukan dan menyeleksi ide konten baru sesuai format video yang dipilih pengguna. Command ini menjadi pintu masuk pencarian konten, bukan perintah untuk memulai produksi.
+Menemukan dan menyeleksi ide YouTube Shorts yang menarik, punya satu pesan utama, dan layak dikembangkan berdasarkan bukti. Format aktif repository ini adalah YouTube Shorts; jangan menanyakan pilihan video panjang atau memulai jalur produksi video panjang.
 
-## Langkah pertama — Wajib tanyakan format
+Command ini hanya melakukan penemuan ide, riset kelayakan, dan penyusunan shortlist. Jangan menulis naskah final, membuat folder produksi, atau menghasilkan media sebelum pengguna memilih ide.
 
-Sebelum melakukan pencarian, tanyakan kepada pengguna melalui tool `question`:
+## Prasyarat
 
-**Konten untuk format video yang mana?**
+1. Baca AGENTS.md, README.md, MEMORI.md bila tersedia, aturan yang berlaku, indeks skill, dan command terkait.
+2. Muat skill verifikasi-fakta-dan-sumber untuk setiap ide faktual. Muat video-pendek-produksi untuk menilai kesesuaian format Shorts.
+3. Gunakan tema, kategori, periode, wilayah, atau batasan yang sudah diberikan pengguna. Jika tidak ada, jelajahi beberapa kategori; jangan membuat asumsi seolah-olah pengguna telah memilih bidang tertentu.
+4. Jika permintaan memang ambigu dan hasil pencarian akan berbeda secara material, ajukan satu pertanyaan yang paling penting. Jangan meminta pengguna memilih video panjang atau pendek.
 
-1. Video panjang
-2. Video pendek (Shorts)
+## 1. Temukan kandidat
 
-Jangan melakukan riset, memilih topik, atau mengasumsikan format sebelum pengguna menjawab. Jika tool `question` tidak tersedia, ajukan pertanyaan tersebut langsung dan berhenti sampai pengguna menjawab.
+Cari 3–5 kandidat awal dari variasi kategori dan sudut cerita. Pertimbangkan berita dan peristiwa terkini, sejarah dan kisah nyata, sains, teknologi, alam, budaya, pengetahuan umum, fenomena atau pertanyaan yang membuat orang penasaran, serta perkembangan yang memiliki dampak nyata bagi masyarakat.
 
-## Jalur A — Video panjang
+Bedakan topik berita yang sedang berlangsung dari topik evergreen. Gunakan pencarian terbaru untuk berita dan tren; jangan mengarang popularitas, angka pencarian, jumlah penonton, atau statistik audiens.
 
-Gunakan alur pencarian pada bagian "Cari Topik Video Panjang" di command ini sebagai acuan. Jangan menyalin atau mengubah isi yang sudah digabungkan.
+## 2. Jalur wajib untuk berita dan peristiwa aktual
 
-1. Cari topik trending dan evergreen dari berbagai kategori, bukan hanya satu bidang.
-2. Gunakan pencarian web terbaru. Untuk klaim tren, sertakan bukti, tanggal, dan sumber yang benar-benar diperiksa.
-3. Cari sudut pembahasan yang menarik, memiliki kedalaman, dan dapat dijelaskan kepada audiens umum.
-4. Nilai kandidat berdasarkan daya tarik, kedalaman materi, kekuatan sumber, keunikan sudut, potensi storytelling/animasi, serta risiko informasi keliru.
-5. Gunakan skill `.agents/skills/verifikasi-fakta-dan-sumber/SKILL.md` untuk memeriksa klaim faktual.
-6. Sajikan shortlist kandidat terbaik. Jangan memulai produksi atau membuat folder/video panjang atau video short sebelum pengguna memilih.
+Jika kandidat berasal dari berita atau peristiwa yang sedang berkembang, jangan memilihnya berdasarkan satu artikel atau cuplikan pencarian.
 
-Untuk setiap kandidat, tampilkan:
+1. Cari laporan dari beberapa situs berita dengan redaksi/penerbit berbeda. Sasaran awal adalah sekurang-kurangnya tiga laporan dari tiga media yang independen, jika tersedia.
+2. Cari sekurang-kurangnya satu sumber primer untuk fakta inti bila sumber tersebut tersedia, misalnya pernyataan resmi, dokumen, laporan lembaga, data asli, rekaman, atau keterangan pihak yang berwenang.
+3. Buka dan baca bagian relevan setiap artikel dan sumber primer. Judul, hasil pencarian, cuplikan, agregator, dan ringkasan AI bukan bukti yang cukup.
+4. Periksa independensi sumber. Artikel sindikasi, salinan siaran pers, atau situs yang hanya mengutip laporan yang sama tidak dihitung sebagai konfirmasi independen tambahan.
+5. Bandingkan nama, tempat, angka, kronologi, kutipan, dampak, penyebab, dan status peristiwa. Jangan menggabungkan versi yang bertentangan seolah-olah sama-sama benar.
+6. Catat tiga tanggal yang berbeda bila tersedia: tanggal peristiwa terjadi, tanggal artikel diterbitkan, dan tanggal artikel diperbarui. Gunakan tanggal kalender yang jelas; jangan menyebut berita sebagai kejadian hari ini bila sumber hanya melaporkan kejadian lama.
+7. Buat matriks sumber ringkas untuk setiap kandidat berita: media/judul/tautan, tanggal terbit atau pembaruan, bukti yang didukung, hubungan dengan sumber lain, serta batasan.
+8. Jika tiga laporan independen atau sumber primer tidak tersedia, sebutkan kekurangannya secara jelas. Jangan menyebut kandidat telah terkonfirmasi penuh atau memasukkannya sebagai rekomendasi berita siap-naskah.
+9. Jika fakta inti belum konsisten, sumber utama tidak bisa diperiksa, atau ada pertentangan material yang belum terselesaikan, tahan kandidat dan jelaskan apa yang masih perlu diverifikasi.
 
-- Judul sementara dan kategori (Trending/Evergreen).
-- Sudut pembahasan dan pertanyaan utama video.
-- Mengapa topik menarik bagi orang awam.
-- Gambaran materi yang dapat dikembangkan.
-- Potensi storytelling dan visual animasi.
-- Ketersediaan/kualitas sumber serta risiko informasi.
-- Sumber awal yang telah dibuka dan diperiksa.
+Jangan menghitung banyak situs yang menyalin satu kantor berita, satu pernyataan, atau satu sumber sebagai banyak bukti independen. Banyaknya tautan tidak menggantikan kualitas dan independensi bukti.
 
-## Jalur B — Video pendek (Shorts)
+## 3. Cari sudut cerita untuk Shorts
 
-Setelah pengguna memilih Shorts, tanyakan sumber kontennya sebelum melakukan pencarian:
+Satu peristiwa dapat menghasilkan satu atau beberapa ide Shorts, tetapi setiap ide harus memiliki sudut cerita yang benar-benar berbeda, satu pertanyaan atau pesan utama, fakta dan sumber yang mendukung, alasan konkret mengapa penonton perlu mengetahui cerita itu, hook 0–3 detik yang akurat, serta payoff yang bisa disampaikan secara utuh dalam satu Shorts.
 
-**Shorts ingin dibuat dari mana?**
+Jangan memecah satu peristiwa menjadi banyak video hanya untuk memperbanyak konten. Tolak sudut yang mengulang informasi, kehilangan konteks, atau memerlukan klaim yang belum terbukti.
 
-1. Dari topik/video panjang — mencari bagian yang cocok untuk dijadikan klip dari materi master.
-2. Dari topik baru — mencari ide konten Shorts mandiri yang tidak harus berasal dari video panjang.
+## 4. Nilai kelayakan setiap kandidat
 
-Jangan memilih sumber sendiri atau memulai pencarian sebelum pengguna menjawab. Jika tool `question` tidak tersedia, ajukan pertanyaan langsung dan berhenti sampai pengguna menjawab.
+Nilai secara kualitatif berdasarkan kekuatan dan independensi bukti, kejelasan satu pesan utama, daya tarik rasa ingin tahu/konflik/kejutan/dampak, kekhasan sudut cerita, kemudahan dipahami, potensi visual, risiko hoaks/konteks hilang/sensasionalisme, dan kelayakan dijelaskan dalam durasi Shorts. Jangan membuat skor numerik tanpa metode dan data yang dapat dipertanggungjawabkan. Jangan merekomendasikan topik hanya karena viral.
 
-### B1 — Shorts dari video panjang
+## 5. Format shortlist
 
-1. Periksa materi video panjang yang sudah tersedia di repository. Baca naskah voice dan arahan video yang relevan secara lengkap.
-2. Identifikasi bagian yang berpotensi menjadi klip mandiri: memiliki konteks cukup, satu gagasan utama, pembuka yang menarik, dan penutup yang terasa utuh.
-3. Prioritaskan bagian yang memberi wawasan, kejutan berbasis fakta, penjelasan ringkas, atau momen cerita yang kuat tanpa memelintir konteks.
-4. Pastikan potongan tidak membuat klaim menjadi menyesatkan karena konteks sebelum/sesudahnya dihilangkan.
-5. Gunakan skill `.agents/skills/verifikasi-fakta-dan-sumber/SKILL.md` untuk memeriksa klaim faktual yang menjadi inti klip.
-6. Sajikan kandidat klip dengan judul sementara, topik master, kutipan awal/akhir yang persis dari naskah, pesan utama, alasan menarik, konteks yang wajib dipertahankan, serta perkiraan durasi bila dapat dihitung secara wajar dari teks.
-7. Jangan mengarang timestamp. Timestamp hanya boleh diberikan jika tersedia dari sumber media atau catatan editing yang benar-benar diperiksa.
-8. Jika belum ada materi video panjang master yang dapat digunakan, jelaskan bahwa belum ada sumber untuk clipping. Jangan mengarang segmen; pengguna dapat memilih jalur topik baru.
+Untuk setiap kandidat, tampilkan judul sementara, kategori dan status verifikasi, peristiwa serta sudut cerita, alasan penonton perlu menonton, contoh hook, pesan utama dan alur singkat, fakta yang terverifikasi serta hal yang belum diketahui, potensi visual dan estimasi durasi, serta sumber yang benar-benar dibuka. Untuk berita, tampilkan beberapa media independen dan sumber primer.
 
-### B2 — Shorts dari topik baru (mandiri)
+Pisahkan fakta terverifikasi dari interpretasi dan dugaan tentang minat penonton. Sertakan tautan sumber yang benar-benar dibuka.
 
-1. Cari ide Shorts dari berbagai kategori, baik trending maupun evergreen. Gunakan pencarian terbaru untuk klaim tren dan jangan mengarang popularitas atau statistik audiens.
-2. Prioritaskan ide yang memiliki satu pesan utama, mudah dipahami, memiliki hook yang kuat tanpa sensasi menyesatkan, serta dapat dijelaskan secara utuh dalam format pendek.
-3. Lakukan pemeriksaan kelayakan awal dan gunakan skill `.agents/skills/verifikasi-fakta-dan-sumber/SKILL.md` untuk memeriksa klaim faktual. Buka sumber asli dan catat bukti yang mendukung.
-4. Nilai kandidat berdasarkan daya tarik, kejelasan pesan, kekuatan bukti, keunikan sudut, potensi visual/animasi, dan risiko salah tafsir.
-5. Sajikan kandidat dengan judul sementara, kategori, hook atau pertanyaan utama, satu pesan inti, gambaran alur singkat, potensi visual, estimasi durasi yang wajar, serta sumber awal yang telah diperiksa.
-6. Jangan menulis naskah final atau membuat file produksi sebelum pengguna memilih kandidat.
+## 6. Jika pengguna secara khusus meminta clipping
 
-Untuk Shorts mandiri yang dipilih, gunakan skill `video-pendek-naskah`, `arahan-animasi`, dan `video-pendek-produksi` sesuai tahap pekerjaan. Tetap simpan materi teks di folder `video panjang` atau `video short` sesuai format yang dipilih; jangan membuat folder `topik/` atau `shorts/` dan jangan menyimpan media hasil produksi di repository.
+Clipping dari materi lama bukan jalur default. Lakukan hanya bila pengguna meminta memilih potongan dari video atau materi yang sudah ada.
 
-## Standar pencarian dan penilaian
+1. Temukan materi master yang tersedia dan baca naskah serta arahan terkait.
+2. Pilih bagian yang punya konteks cukup, satu pesan utama, hook, dan payoff mandiri.
+3. Pertahankan makna asli; jangan memotong konteks sehingga klaim berubah.
+4. Kutip bagian awal dan akhir secara persis. Jangan mengarang timestamp; gunakan timestamp hanya jika sumber media atau catatan editing menyediakannya.
+5. Jika materi tidak tersedia atau tidak dapat dibaca, laporkan keterbatasannya.
 
-- Jelajahi beberapa kategori dan variasikan sudut pembahasan.
-- Jangan memilih topik hanya karena viral atau sensasional.
-- Jangan mengarang tren, angka popularitas, jumlah pencarian, statistik audiens, sumber, kutipan, maupun tautan.
-- Bedakan fakta terverifikasi, interpretasi, hipotesis, dan dugaan tentang minat penonton.
-- Gunakan sumber primer jika tersedia dan lakukan pemeriksaan silang untuk klaim penting.
-- Jelaskan keterbatasan jika sumber utama tidak dapat diakses.
-- Jangan menganggap banyak situs yang menyalin informasi sebagai bukti independen.
-- Gunakan Bahasa Indonesia sederhana dan jelaskan istilah teknis.
+## Batas tindakan
 
-## Hasil dan keputusan pengguna
+Jangan menulis naskah final, membuat folder produksi, men-generate media, atau otomatis menjalankan command produksi sebelum pengguna memilih ide. Jangan mengubah fakta, mengarang kutipan/tanggal/angka/tren/sumber/tautan, atau menyatakan kandidat berita siap diproduksi jika pemeriksaan lintas-sumber belum memenuhi standar atau masih ada konflik penting.
 
-- Tampilkan shortlist yang ringkas tetapi cukup untuk membandingkan kandidat.
-- Berikan rekomendasi berdasarkan kekuatan materi dan bukti, bukan angka penilaian yang dibuat-buat.
-- Sertakan tautan sumber yang benar-benar telah dibuka.
-- Tunggu pengguna memilih kandidat atau meminta pencarian lanjutan.
-- Jangan otomatis menjalankan `/produksi_video_panjang`, membuat folder video panjang atau video short, menulis naskah, atau mengubah file produksi.
+## Keputusan pengguna
 
----
-
-# Perintah: Cari Topik Video Panjang
-
-## Tujuan
-
-Menemukan, meneliti, dan menyeleksi ide topik untuk video panjang animasi AI. Fokusnya bukan sekadar menemukan topik populer, tetapi menemukan materi yang menarik, memiliki kedalaman pembahasan, didukung sumber tepercaya, dan dapat dipahami oleh audiens umum.
-
-Pengguna berperan sebagai pendengar awam pertama. AI bertugas sebagai peneliti, pengajar, dan penilai kelayakan topik.
-
-## Prinsip utama
-
-- Cari topik trending dan evergreen dalam satu sesi.
-- Jangan membatasi kategori pada satu bidang. Jelajahi ilmu pengetahuan, teknologi, sejarah, misteri, fenomena alam, ekonomi, kesehatan, budaya, hiburan, dan topik menarik lainnya.
-- Jangan menganggap pengguna harus menjadi ahli atau memahami topik sebelum memilihnya.
-- Jangan memilih topik hanya karena sedang viral.
-- Jangan mengarang tren, jumlah pencarian, popularitas, data audiens, atau sumber.
-- Utamakan topik yang bisa dijelaskan dengan benar dan menarik kepada orang awam.
-- Jangan memulai produksi video sebelum pengguna memilih topik.
-
-## Tahap 1 — Penemuan topik
-
-Cari ide dari berbagai sumber yang relevan:
-
-1. Berita dan peristiwa terkini.
-2. Tren pencarian dan pembicaraan publik.
-3. Komunitas dan diskusi internet.
-4. Fenomena yang sedang ramai diperbincangkan.
-5. Pengetahuan umum, sains, teknologi, dan sejarah.
-6. Misteri, teka-teki, dan fenomena yang memiliki bukti untuk diteliti.
-7. Kisah nyata dan peristiwa menarik.
-8. Pertanyaan yang sering membuat orang penasaran.
-
-Kelompokkan hasil menjadi:
-
-- **Trending:** topik yang sedang relevan atau ramai dibicarakan.
-- **Evergreen:** topik yang tetap menarik meskipun tidak sedang ramai.
-
-Gunakan pencarian web aktual. Cantumkan bukti dan tanggal sumber untuk klaim mengenai tren.
-
-## Tahap 2 — Penyaringan awal
-
-Nilai setiap kandidat berdasarkan:
-
-- Daya tarik dan rasa penasaran.
-- Kedalaman materi untuk satu video panjang.
-- Ketersediaan sumber yang dapat dipercaya.
-- Potensi memberikan pengetahuan baru.
-- Potensi storytelling dan ilustrasi animasi.
-- Keunikan sudut pembahasan.
-- Kemudahan menjelaskan topik kepada orang awam.
-
-Tolak atau perbaiki kandidat yang terlalu dangkal, tidak memiliki bukti memadai, atau hanya menarik karena judul sensasional.
-
-## Tahap 3 — Riset kelayakan
-
-Gunakan skill `verifikasi-fakta-dan-sumber/SKILL.md`.
-
-Untuk kandidat terbaik:
-
-1. Temukan pertanyaan utama yang bisa dijawab dalam video.
-2. Periksa sumber primer dan sumber sekunder tepercaya.
-3. Pastikan tersedia cukup bukti untuk pembahasan panjang.
-4. Identifikasi fakta yang sudah terverifikasi dan hal yang masih diperdebatkan.
-5. Periksa apakah topik rawan hoaks, salah tafsir, atau informasi usang.
-6. Jangan menyajikan hipotesis atau spekulasi sebagai fakta.
-
-Jangan melakukan riset produksi secara menyeluruh pada semua kandidat. Lakukan pemeriksaan kelayakan yang cukup untuk membantu seleksi.
-
-## Tahap 4 — Pembekalan untuk pendengar awam
-
-Jelaskan setiap kandidat terbaik dengan bahasa sederhana:
-
-- Apa sebenarnya topik ini?
-- Mengapa hal ini menarik untuk dibahas?
-- Apa pengetahuan dasar yang perlu diketahui?
-- Apa fakta paling menarik yang sudah didukung bukti?
-- Apa kesalahpahaman yang sering terjadi?
-- Apa yang kemungkinan akan dipahami penonton setelah menonton video?
-
-Jangan menggunakan istilah teknis tanpa penjelasan. Anggap pengguna belum memiliki pengetahuan khusus tentang topik tersebut.
-
-## Tahap 5 — Uji kelayakan sebagai video panjang
-
-Evaluasi apakah kandidat dapat dikembangkan menjadi satu cerita atau pembahasan utuh.
-
-Periksa:
-
-- Apakah tersedia pembuka yang membangkitkan rasa penasaran?
-- Apakah materi dapat dikembangkan secara bertahap?
-- Apakah ada konteks, penjelasan, contoh, atau bukti yang cukup?
-- Apakah pembahasan memiliki perkembangan dan kesimpulan?
-- Apakah visual animasi dapat membantu menjelaskan materi?
-- Apakah ada risiko pengulangan atau pengisi durasi?
-
-Jangan memaksakan durasi tertentu. Jika materi terlalu dangkal, cari sudut pembahasan yang lebih luas atau gugurkan kandidat.
-
-## Tahap 6 — Penilaian kandidat
-
-Berikan penilaian kualitatif, bukan angka popularitas yang tidak memiliki bukti.
-
-Untuk setiap kandidat, tampilkan:
-
-1. Judul sementara.
-2. Kategori: Trending atau Evergreen.
-3. Sudut pembahasan.
-4. Alasan topik menarik.
-5. Potensi video panjang.
-6. Potensi animasi dan storytelling.
-7. Kualitas serta ketersediaan sumber.
-8. Risiko kesalahan informasi.
-9. Ringkasan pembekalan untuk pendengar awam.
-10. Sumber awal yang telah diperiksa.
-
-Pisahkan fakta yang telah diverifikasi dari dugaan tentang minat penonton.
-
-## Tahap 7 — Hasil pencarian
-
-Tampilkan shortlist kandidat terbaik dengan variasi kategori dan sudut pembahasan.
-
-Berikan rekomendasi berdasarkan kombinasi daya tarik, kedalaman materi, kekuatan bukti, dan kemudahan dipahami.
-
-Jangan menyatakan bahwa penonton pasti menyukai suatu topik. Daya tarik audiens adalah hipotesis yang perlu diuji melalui performa video setelah dipublikasikan.
-
-## Tahap 8 — Tunggu keputusan pengguna
-
-Setelah shortlist ditampilkan:
-
-- Berikan kesempatan kepada pengguna untuk memilih topik.
-- Jika pengguna belum memahami kandidat, jelaskan kembali dengan bahasa sederhana.
-- Jika pengguna tertarik tetapi ragu, jelaskan kelebihan, kekurangan, dan risiko topik tersebut.
-- Jangan membuat folder video panjang atau video short atau file produksi sebelum pengguna memilih.
-- Jangan otomatis menjalankan command produksi video panjang.
-
-## Batasan
-
-Command ini hanya bertugas menemukan, meneliti kelayakan, menjelaskan, dan menyeleksi topik. Produksi video tetap menggunakan command `/produksi_video_panjang` dan mengikuti alur produksi empat tahap yang berlaku di repository.
+Setelah menampilkan shortlist, tunggu pengguna memilih kandidat atau meminta riset lanjutan. Bila satu peristiwa memiliki beberapa sudut Shorts yang layak, tampilkan sudut-sudut itu secara terpisah dan jelaskan perbedaannya.

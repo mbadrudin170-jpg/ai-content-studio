@@ -1,7 +1,7 @@
 ---
 name: metadata-publikasi-video
 description: >-
-  Gunakan saat membuat, memeriksa, atau merevisi metadata siap unggah untuk video panjang maupun pendek, termasuk judul, deskripsi, hashtag per platform, kolom Tag, kategori, playlist, dan caption. Muat ketika menyiapkan `metadata.md` atau `metadata-publikasi.md`, menyusun paket publikasi YouTube/Facebook/TikTok, atau memeriksa kesesuaian metadata dengan naskah final, riset, dan pola standar proyek. Skill ini mengatur penempatan serta jumlah hashtag, relevansi kata kunci, pemisahan hashtag di deskripsi dari kolom Tag YouTube, dan perbedaan format antarplatform agar metadata siap disalin ke masing-masing platform. Skill ini tidak menulis naskah atau menetapkan klaim faktual; gunakan naskah dan riset sebagai batas isi, serta skill produksi atau naskah untuk menyelesaikan materi sumber.
+  Gunakan saat membuat, memeriksa, atau merevisi metadata publikasi YouTube Shorts, terutama judul, deskripsi, hashtag, tag, kategori, playlist, dan caption. Skill ini mengarahkan AI menemukan alasan penonton perlu menonton, memilih sudut emosi yang benar-benar didukung isi, membuat beberapa alternatif judul dan deskripsi, lalu membandingkan daya tarik, kejelasan, relevansi, dan kejujurannya. Skill ini memastikan metadata menarik tanpa clickbait dan tidak menambah klaim di luar naskah serta riset yang telah diverifikasi. Platform lain hanya disiapkan bila diminta secara eksplisit.
 metadata:
   scope: khusus-repo
   category: video-production
@@ -35,7 +35,7 @@ Memastikan setiap konten memiliki file metadata khusus (misal `metadata.md`) ber
 4. Tambahkan playlist bila konten masuk seri/topik tertentu.
 5. Caption/caption: ikuti standar `arahan-video` (teks singkat dan sinkron, batas baris/kata, kata muncul bersamaan, posisi aman dari 40% bagian bawah, tanpa mengubah isi naskah).
 6. Jangan menulis ulang naskah pada metadata; gunakan ringkasan dan kata kunci.
-7. Judul dan thumbnail harus kohéren dengan isi: janji judul/thumbnail harus terpenuhi dalam 20 detik pertama. Jangan menjanjikan topik di judul namun baru membahas di menit kedua, karena penonton merasa tertipu dan meninggalkan video dini.
+7. Judul dan visual sampul harus koheren dengan isi. Untuk YouTube Shorts, janji utama judul harus mulai dibayar oleh hook pada 0–3 detik pertama bila konteks memungkinkan; jangan membuat penonton menunggu lama untuk informasi yang dijanjikan atau memelintir konteks demi klik.
 8. Tag TikTok: lowercase, tanpa spasi, kata digabung tanpa pemisah (misal #madutahanlama) agar muncul dengan benar, kecuali pengguna secara eksplisit minta pemisah lain (misal `#alat_musik_bambu`). Instruksi eksplisit pengguna prioritas lebih tinggi. Tag relevan, banyak tapi tidak berlebihan.
 9. YouTube: bagian Deskripsi wajib diakhiri blok berisi 3–5 hashtag yang relevan. Pisahkan isi deskripsi dan blok hashtag dengan satu baris kosong; setiap hashtag diawali `#` dan dipisahkan spasi. Pilih hashtag berdasarkan topik, tokoh, peristiwa, dan tema utama yang benar-benar dibahas; jangan memakai hashtag generik atau populer yang tidak berkaitan. Hashtag di Deskripsi berbeda dari bagian `Tag` yang tetap wajib dibuat terpisah dengan pemisah koma dan tanpa `#`.
 10. Semua metadata video panjang mengikuti standar model rujukan `pola standar/` (`brief.md`, `naskah.md`, `kerangka.md`, `riset-sumber.md`, `arahan-video.md`); judul, deskripsi, tag, dan kategori tidak boleh menambahkan klaim di luar naskah final.
@@ -43,3 +43,29 @@ Memastikan setiap konten memiliki file metadata khusus (misal `metadata.md`) ber
 12. Facebook: tag dimasukkan langsung ke deskripsi; jangan membuat bagian tag terpisah.
 13. Deskripsi metadata tidak boleh memuat detail produksi (format, bahasa, durasi, dll.); hanya ringkasan isi dan kata kunci.
 14. YouTube: bagian Tag diisi 10 tag relevan, dipisahkan koma dan tanpa tanda `#`. Jangan membatasi kolom Tag menjadi 5; ketentuan 3–5 hanya berlaku untuk hashtag di Deskripsi.
+
+## Standar Daya Tarik Judul dan Deskripsi
+
+Tujuan judul dan deskripsi adalah menjawab alasan nyata calon penonton untuk berhenti menggulir dan menonton, bukan sekadar menyebutkan topik. Daya tarik harus berasal dari nilai cerita yang benar-benar ada di dalam video.
+
+### 1. Temukan alasan penonton perlu menonton
+
+Sebelum menulis, baca naskah final dan riset. Rumuskan satu kalimat internal yang menjawab: **Apa yang akan dipahami, diketahui, atau dirasakan penonton setelah menonton Shorts ini yang membuat waktunya layak diberikan?**
+
+Cari alasan yang memang didukung materi: fakta mengejutkan atau jarang diketahui, pertanyaan spesifik yang dijawab video, konflik/perubahan/konsekuensi, perbedaan anggapan umum dan fakta tercatat, dampak nyata, sisi manusiawi, keunikan budaya, atau keajaiban alam. Jangan menciptakan konflik, bahaya, urgensi, atau manfaat yang tidak ada di dalam materi.
+
+### 2. Pilih sudut emosi yang sesuai
+
+Pilih emosi berdasarkan isi, bukan memaksakan formula. Sudut yang dapat digunakan antara lain rasa penasaran, keterkejutan, empati, kekaguman, kekhawatiran yang beralasan, atau rasa ingin memahami. Untuk berita, jangan mengeksploitasi ketakutan, kemarahan, tragedi, korban, atau penderitaan demi klik. Jangan membuat dugaan terdengar sebagai fakta.
+
+### 3. Buat alternatif judul
+
+Buat minimal tiga kandidat judul dengan sudut yang sungguh berbeda, misalnya pertanyaan spesifik, fakta/kontras mengejutkan, atau dampak penting. Jangan hanya mengganti satu atau dua kata pada judul yang sama. Periksa apakah topik jelas, rasa penasaran spesifik, alasan menonton nyata, klaim didukung sumber, janji dibayar oleh hook, dan teks terbaca di layar ponsel. Pilih satu judul utama dan pertahankan alternatif terbaik. Jangan menggunakan skor numerik buatan atau menjanjikan viral.
+
+### 4. Tulis deskripsi yang memberi alasan untuk menonton
+
+Buat minimal dua alternatif deskripsi. Deskripsi utama dibuka dengan kalimat yang menarik dan relevan, menjelaskan mengapa cerita layak diketahui, memberi gambaran tentang apa yang akan dipahami tanpa menyalin naskah atau membocorkan seluruh payoff, memakai kata kunci secara alami, serta menjaga konteks dan batas klaim. Hindari pembuka generik seperti "Video ini membahas", pengulangan judul, klaim tambahan, CTA generik, dan kalimat pengisi.
+
+### 5. Uji judul dan deskripsi sebelum final
+
+Periksa alasan menonton, daya tarik, kejelasan untuk orang awam, kesesuaian dengan isi Shorts, pembayaran janji oleh hook, dan kejujuran tanpa hiperbola/clickbait. Simpan satu judul dan deskripsi terpilih sebagai metadata utama serta alternatifnya sebagai bahan pemilihan.
