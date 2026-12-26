@@ -65,6 +65,8 @@ Berikut situs yang terdaftar di `riset-sumber.md` pada salah satu topik namun be
 40. Ampac Water Systems (ampacwatersystems.com)
 41. Hiju Water Treatment (hijuwatertreatment.com)
 42. James Clear (jamesclear.com)
+43. U.S. Energy Information Administration (eia.gov)
+44. U.S. Department of Energy (energy.gov)
 
 ## Aturan
 
