@@ -1,1 +1,35 @@
-Raka punya satu janji yang tak pernah ia tepati. Besok yang ia tunggu tak pernah datang. Yang selalu datang cuma hari ini. Raka berkali-kali berjanji: besok mulai olahraga. Besok jadi Senin. Senin jadi minggu depan. Sepatu olahraganya berdebu, bukunya tertutup, rencananya menumpuk. Semangat tak kunjung datang. Ia menunggu semangat, padahal semangat tak pernah datang sendiri. Sampai suatu pagi, dia menatap sepatunya yang berdebu — dan sesuatu di dalam dirinya menyala. Dia berhenti menunggu, memakai sepatu, lalu berjalan sepuluh menit. Hanya sepuluh menit. Hidupnya tidak langsung berubah. Namun hari itu, untuk pertama kalinya, dia berhasil melakukan hal yang tak pernah ia lakukan: menepati janjinya sendiri. Besok pagi, dia berjalan lagi. Lalu lusa. Langkah kecil itu tak berhenti. Langkah kecil tetap langkah, meski dilakukan tanpa semangat. Hari yang sempurna memang tak pernah datang. Yang selalu datang cuma hari ini.
+Raka selalu punya alasan untuk memulai besok.
+
+Besok olahraga. Besok membaca. Besok memperbaiki hidupnya.
+
+Namun, besok selalu berubah menjadi hari berikutnya.
+
+Sampai suatu sore, teman-temannya mengajaknya berjalan mendaki bukit kecil di dekat rumah.
+
+Awalnya Raka yakin bisa ikut. Tapi belum jauh berjalan, napasnya mulai tersengal. Kakinya terasa berat. Ia akhirnya memilih berhenti, sementara teman-temannya terus melangkah.
+
+Di perjalanan pulang, Raka terdiam.
+
+Bukan karena bukit itu terlalu tinggi. Tapi karena ia sadar, hal sederhana yang dulu bisa dilakukannya kini terasa begitu berat.
+
+Malam itu, ia membuka kembali catatan lama berisi rencana-rencana yang pernah dibuatnya.
+
+Tanggalnya sudah berganti berkali-kali. Namun, hampir tidak ada satu pun yang benar-benar dimulai.
+
+Saat itulah ia mengerti.
+
+Selama ini, ia bukan kekurangan waktu. Ia hanya terus menunggu semangat datang, tanpa pernah mengambil langkah pertama.
+
+Keesokan paginya, Raka mengenakan sepatu yang sudah lama berdebu.
+
+Ia tidak berlari jauh. Hanya berjalan sepuluh menit.
+
+Besoknya, ia melakukannya lagi.
+
+Tidak ada perubahan besar dalam semalam. Namun, perlahan ia mulai membuktikan bahwa dirinya bisa menepati janji kecil yang pernah dibuatnya sendiri.
+
+Raka akhirnya memahami satu hal.
+
+Hidup tidak berubah ketika hari yang sempurna datang.
+
+Hidup berubah ketika seseorang berhenti menunda, dan mulai melangkah.
