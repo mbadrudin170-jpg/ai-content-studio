@@ -188,6 +188,15 @@ Berlaku untuk naskah panjang dan pendek, serta bahan mentah/dialog yang perlu di
 
 Setiap revisi bermakna pada naskah atau materi produksi wajib dicatat di `catatan-revisi.md` pada folder konten yang sama.
 
+**Catatan ini wajib dipakai sebagai masukan kerja, bukan hanya diisi sebagai arsip:**
+
+1. Saat mulai mengerjakan konten, cari dan baca `catatan-revisi.md` di folder konten tersebut. Jika belum ada, lanjutkan tanpa membuat file kosong; buat ketika revisi bermakna pertama benar-benar terjadi. Untuk konten baru yang belum punya catatan, periksa catatan konten lain hanya jika topik, format, atau masalahnya relevan.
+2. Sebelum menyusun atau merevisi naskah, pilih pelajaran terdahulu yang relevan dan terapkan pada keputusan konkret. Jangan menyalin semua catatan atau memaksakan pelajaran yang tidak sesuai konteks.
+3. Setelah revisi bermakna diterapkan, perbarui catatan pada folder konten yang sama. Catat perubahan dan hasil yang benar-benar dapat diamati; jika belum ada data atau pengujian, tulis bahwa dampaknya belum diketahui.
+4. Pada evaluasi konten berikutnya, periksa apakah pelajaran sebelumnya berhasil mencegah masalah atau perlu diperbaiki. Jika pelajaran tidak lagi relevan atau terbukti keliru, tandai dengan alasan; jangan hapus riwayatnya.
+5. Saat pola serupa muncul pada beberapa konten, bandingkan bukti dan konteksnya. Usulkan pembaruan skill hanya jika pelajaran cukup berulang, dapat diterapkan lintas konten, dan tidak bertentangan dengan aturan yang lebih tinggi. Setelah skill diperbarui, catatan per konten tetap dipertahankan sebagai jejak kasus.
+
+
 1. Sebelum merevisi, periksa apakah `catatan-revisi.md` sudah ada. Jika belum, buat file tersebut; jangan menaruh riwayat revisi di root repository atau mencampurnya ke `naskah.md`.
 2. Catat setelah revisi benar-benar diterapkan, bukan sekadar usulan yang belum disetujui. Setiap entri memuat masalah/masukan, penyebab yang ditemukan, arah dan perubahan yang diterapkan, hasil evaluasi, serta pelajaran yang dapat dipakai pada konten berikutnya.
 3. Catat revisi yang memengaruhi hook, pesan, alur, sebab-akibat, karakter, emosi, akurasi, retensi, struktur, atau kualitas produksi. Koreksi typo, format, dan tanda baca kecil yang tidak mengubah makna tidak perlu menjadi entri tersendiri.
