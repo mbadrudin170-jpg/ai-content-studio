@@ -38,8 +38,8 @@ Jalankan setelah target dipastikan dan sebelum audit isi:
    - `generate-video/arahan-animasi.md`
    - `naskah-generate-audio/generate-aistudio.md`
    - `naskah-generate-audio/generate-elevenlabs.md`
-4. Buat folder dan file yang benar-benar belum ada. File arahan video/animasi berisi kerangka heading dan status `BELUM DIISI`; file TTS dibuat kosong agar tidak ada komentar, heading, atau instruksi yang ikut tersalin sebagai ucapan.
-5. Jangan menimpa, mengosongkan, menggabungkan, memindahkan, mengganti nama, atau menghapus file/folder yang sudah ada. Jangan mengubah file lama `naskah-generate-audio/` atau `naskah.md`; laporkan sebagai struktur legacy bila ditemukan.
+4. Buat folder dan file yang benar-benar belum ada. Isi awal `arahan-video.md` dengan judul, status `BELUM DIISI`, serta heading `Panduan kontinuitas`, `Struktur adegan`, dan `Audit sinkronisasi`. Isi awal `arahan-animasi.md` dengan judul, status `BELUM DIISI`, serta heading `Gerak`, `Musik dan ambience`, `SFX`, dan `Sinkronisasi dan mixing`. Kedua file TTS dibuat kosong agar tidak ada komentar, heading, atau instruksi yang ikut tersalin sebagai ucapan.
+5. Jangan menimpa, mengosongkan, menggabungkan, memindahkan, mengganti nama, atau menghapus file/folder yang sudah ada. Jangan mengubah file legacy `arahan-voice/` atau `naskah-voice.md`; laporkan keberadaannya tanpa memindahkan atau menghapusnya.
 6. Jika file sudah ada, pertahankan isinya dan lanjutkan audit. Jika gagal membuat file, laporkan path dan error; jangan mengklaim struktur lengkap.
 7. Pembuatan hanya berlaku untuk empat file generate di atas. File lain yang hilang cukup dilaporkan; jangan membuat naskah, riset, metadata, brief, atau jawaban riset secara otomatis.
 8. Catat daftar file yang dibuat dan file yang sudah tersedia sebelum audit isi. File kerangka baru berstatus `BELUM DIISI`, bukan `LULUS` atau siap generate.
