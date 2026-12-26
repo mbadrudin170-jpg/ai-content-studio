@@ -14,6 +14,7 @@ Contoh struktur topik baru:
 video_short/
 └── edukasi/
     └── nama-topik/
+        ├── task.md
         ├── kerangka.md
         ├── riset-sumber.md
         ├── naskah.md
@@ -37,6 +38,7 @@ Setiap topik memiliki folder sendiri dengan nama huruf kecil dan tanda hubung. J
 
 ## Fungsi file
 
+- task.md: peta kerja SOP per konten; melacak T00–T18, tujuan, fungsi, status, bukti, dependensi, hambatan, dan langkah berikutnya.
 - kerangka.md: pesan utama, sudut cerita, urutan informasi, hook, perkembangan cerita, dan payoff.
 - riset-sumber.md: catatan bukti untuk semua klaim faktual; wajib untuk berita dan konten faktual.
 - naskah.md: sumber kebenaran narasi, konteks, urutan, dan fakta. Gunakan paragraf terpisah agar mudah dibaca.
@@ -45,6 +47,18 @@ Setiap topik memiliki folder sendiri dengan nama huruf kecil dan tanda hubung. J
 - generate-video/arahan-video.md: arahan visual per adegan yang tersinkron dengan narasi.
 - generate-video/arahan-animasi.md: gerak, musik latar, ambience, SFX, sinkronisasi, dan mixing.
 - metadata-publikasi.md: judul utama dan alternatif, deskripsi, hashtag/tag, kategori, playlist, dan caption.
+
+## Task produksi per konten
+
+Setiap folder topik Shorts wajib memiliki satu file `task.md`. File ini menjadi peta jalan produksi, bukan pengganti artefak seperti riset, naskah, TTS, atau arahan visual. Setiap task memiliki tujuan, fungsi, bukti, status, dan dependensi. File yang tersedia tidak otomatis berarti task selesai; artefak yang belum diperiksa berstatus PERLU AUDIT dan aset lokal yang belum diperiksa berstatus BELUM DIVERIFIKASI.
+
+Sebelum mulai produksi, jalankan `/siapkan-task-konten`. Perbarui task setelah setiap tahap dan jalankan `/audit-konten` sebelum generate. Subtitle harus mengikuti audio final yang telah disetujui dan diperiksa, bukan sekadar menyalin naskah atau teks TTS.
+
+Rincian fungsi T00–T18 dan aturan status ada pada `.agents/skills/video-production/manajemen-task-konten/SKILL.md`.
+
+## Persiapan sebelum produksi
+
+Setelah ide dipilih, jalankan `/siapkan-task-konten` untuk membuat peta kerja pada folder topik.
 
 ## Alur produksi Shorts
 
@@ -84,6 +98,6 @@ GitHub hanya menyimpan materi teks dan dokumentasi produksi. Simpan audio hasil 
 
 ## Skill dan command
 
-Baca AGENTS.md sebelum membuat materi. Skill khusus proyek berada di .agents/skills/khusus-repo/; indeksnya ada di .agents/rules/skill_index/khusus-repo.md. Skill global dan aturan bersama dikelola melalui submodule docs/. Command Kilo Code berada di .kilo2/commands/.
+Baca AGENTS.md sebelum membuat materi. Skill domain produksi video berada di `.agents/skills/video-production/` dan terdaftar pada `.agents/rules/skill_index/video-production.md`. Skill proyek yang sudah ada berada di `.agents/skills/khusus-repo/` dengan indeks `.agents/rules/skill_index/khusus-repo.md`. Skill global dan aturan bersama dikelola melalui submodule docs/. Command Kilo Code berada di `.kilo2/commands/`.
 
-Command pencarian ide hanya menghasilkan shortlist dan menunggu pilihan pengguna. Command audit memeriksa kesiapan file. Produksi, generate, dan publikasi adalah tahap terpisah dan tidak boleh dijalankan hanya karena ide sudah ditemukan.
+Command pencarian ide hanya menghasilkan shortlist dan menunggu pilihan pengguna. Jalankan `/siapkan-task-konten` setelah ide dipilih dan sebelum produksi. `/audit-konten` memeriksa kesiapan artefak serta menyinkronkan status task berdasarkan hasil audit. Produksi, generate, dan publikasi tetap tahap terpisah dan memerlukan instruksi masing-masing.

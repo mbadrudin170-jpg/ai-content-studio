@@ -21,6 +21,7 @@ Folder `pola standar/` dan struktur di `video_panjang/` adalah standar kompatibi
 
 Untuk video pendek, setiap topik wajib memiliki file berikut agar konsisten:
 
+- `task.md` — peta task produksi T00–T18.
 - `kerangka.md`
 - `riset-sumber.md`
 - `naskah.md`
@@ -188,6 +189,16 @@ Untuk setiap topik pendek, siapkan:
 
 Jangan buat folder generik `shorts/` atau simpan media di repository. Materi teks Shorts berada di folder topik dalam `video_short/`.
 
+## Manajemen task produksi
+
+Setiap topik Shorts wajib memiliki `task.md` di folder topiknya. Sebelum memulai materi baru, panggil `/siapkan-task-konten`; untuk pekerjaan yang sudah berjalan, baca dan lanjutkan task yang tersedia. Muat `.agents/skills/video-production/manajemen-task-konten/SKILL.md` untuk arti setiap task, status, bukti, dependensi, dan aturan pembukaan ulang setelah revisi.
+
+Urutan task mengikuti riset → kerangka → naskah → konsep/TTS dan arahan visual → audit pra-generate → generate audio dan pemeriksaan audio → generate visual → subtitle → editing → pemeriksaan akhir → metadata → publikasi → evaluasi. Persiapan audio dan visual dapat berjalan setelah naskah final, tetapi generate tetap menunggu audit LULUS.
+
+Untuk subtitle, naskah master adalah sumber kebenaran isi dan teks TTS adalah teks yang direncanakan untuk diucapkan. Kata serta timing subtitle akhir harus dicocokkan dengan audio final yang benar-benar disetujui. Dengarkan audio penuh; jangan menyalin naskah atau teks TTS secara otomatis bila hasil suara berbeda. Simpan file subtitle produksi di luar repository bersama aset media.
+
+Task yang sudah SELESAI harus dibuka kembali sebagai PERLU AUDIT bila artefak sumber yang memengaruhinya berubah.
+
 ## Pemeriksaan mutu
 
 - Satu pesan utama yang jelas, padat, dan tidak berbelit-belit.
@@ -202,4 +213,6 @@ Jangan buat folder generik `shorts/` atau simpan media di repository. Materi tek
 - Data viewed vs swiped away dan grafik retensi digunakan setelah tersedia, dengan mempertimbangkan konteks dan keterbatasannya.
 - Visual dan voice tersinkron, satu aksi utama per klip.
 - Klaim faktual dapat ditelusuri ke sumber.
+- task.md tersedia dan status/bukti task sesuai kondisi produksi.
+- Subtitle diperiksa terhadap audio final, bukan sekadar disalin dari naskah.
 - Tidak ada media hasil generate yang masuk repository.

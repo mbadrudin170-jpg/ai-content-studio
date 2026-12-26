@@ -30,6 +30,7 @@ Semua topik video panjang harus mengikuti pola dan standar ini, termasuk topik y
 
 Untuk video short, setiap topik wajib memiliki file berikut agar konsisten:
 
+- `task.md` — peta task T00–T18 untuk tujuan, fungsi, dependensi, status, bukti, dan langkah berikutnya.
 - `kerangka.md`
 - `riset-sumber.md`
 - `naskah.md`
@@ -70,6 +71,7 @@ Urutan prioritas:
 
 Untuk video short, setiap topik wajib memiliki file berikut agar konsisten:
 
+- `task.md` — peta task T00–T18 untuk tujuan, fungsi, dependensi, status, bukti, dan langkah berikutnya.
 - `kerangka.md`
 - `riset-sumber.md`
 - `naskah.md`
@@ -85,6 +87,14 @@ Untuk video short, setiap topik wajib memiliki file berikut agar konsisten:
 8. `arahan-animasi.md` tidak boleh meniru storyboard/prompt/kamera/komposisi/detail visual yang sudah ada di `arahan-video.md`. Jika beda visual, ikuti `arahan-video.md` dan perbaiki dokumen pelengkap. SFX wajib mengikuti kata/frasa narator harus punya pemicu & posisi di `arahan-video.md`; `arahan-animasi.md` hanya realisasi teknis tanpa menggeser pemicu. Musik/ambience/SFX umum dirancang di `arahan-animasi.md`, bukan di file TTS.
 
 Prioritas isi: naskah untuk ucapan, riset untuk fakta, `arahan-video.md` untuk storyboard/visual, `arahan-animasi.md` untuk gerak+audio pendukung adegan, `naskah-generate-audio/` untuk file TTS final per provider (`generate-aistudio.md` dengan `Style instructions:` + `Text:`, `generate-elevenlabs.md` dengan narasi + tag resmi), catatan kerja untuk status. Jika dua sumber bertentangan, jangan pilih diam-diam: hentikan, sebutkan pertentangan, minta keputusan bila memengaruhi hasil.
+
+## Peta task wajib untuk setiap konten
+
+Setiap folder topik Shorts wajib memiliki `task.md`. Sebelum produksi atau melanjutkan topik yang belum memiliki peta kerja, gunakan command `/siapkan-task-konten`. Skill `.agents/skills/video-production/manajemen-task-konten/SKILL.md` adalah sumber definisi T00–T18: tujuan, fungsi, dependensi, bukti, kriteria selesai, dan pembukaan ulang task ketika materi berubah.
+
+Task adalah kendali progres SOP, bukan pengganti file produksi atau hasil audit. Keberadaan file tidak membuktikan task selesai. Perbarui status setelah tiap tahap, gunakan `/audit-konten` untuk memeriksa gerbang pra-generate, dan jangan mulai generate sebelum T09 berstatus selesai dengan bukti audit LULUS. Jika file sumber berubah, batalkan status selesai pada task turunannya sesuai kaskade dampak.
+
+Khusus subtitle, gunakan audio final yang sudah disetujui sebagai acuan kata yang benar-benar terdengar dan timing. Bandingkan dengan teks TTS dan naskah master; jika audio menyimpang tanpa persetujuan, hentikan sinkronisasi subtitle dan perbaiki audio atau putuskan revisi terlebih dahulu.
 
 ## Prinsip inti
 
@@ -247,6 +257,7 @@ Setiap revisi bermakna pada materi suatu konten harus memiliki jejak pembelajara
 
 - [ ] `AGENTS.md`, `README.md`, `MEMORI.md` bila ada, semua `.agents/rules/`, materi topik relevan sudah dibaca.
 - [ ] Semua skill relevan dimuat dan diterapkan; keterbatasan bila ada skill tidak dapat dibaca dijelaskan.
+- [ ] Setiap topik Shorts memiliki `task.md`; status T00–T18, bukti, dan task berikutnya sesuai kondisi nyata.
 - [ ] Brief, audiens, sudut pandang, cakupan, bahasa, jumlah pembicara, durasi, format jelas; asumsi/klarifikasi penting ditangani.
 - [ ] `konsep-audio.md` tersedia di root setiap folder topik; bila belum ada, buat kerangka minimal sebelum audit. Jangan menetapkan voice sebagai final tanpa persetujuan pengguna.
 - [ ] `naskah.md` hanya berisi ucapan, memakai paragraf terpisah dengan baris kosong, tanpa metadata/label/arahan/tag/visual/catatan produksi.
@@ -299,6 +310,7 @@ Setiap revisi bermakna pada materi suatu konten harus memiliki jejak pembelajara
 ```
 GATE PRODUKSI VIDEO
 [ ] Konteks, aturan, dan skill relevan dibaca versi terbaru
+[ ] task.md tersedia dan progres T00–T18 mengikuti bukti
 [ ] Brief disepakati; asumsi/klarifikasi penting ditangani
 [ ] Tahap 1: naskah hanya ucapan, fakta terverifikasi, NASKAH_FINAL di catatan kerja
 [ ] Tahap 2: arahan dibaca dari naskah final, kutipan identik, ARAHAN_FINAL di catatan kerja

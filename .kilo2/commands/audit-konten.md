@@ -14,7 +14,7 @@ Contoh pemanggilan:
 - `/audit-konten video_panjang/sejarah-batik`
 - `/audit-konten video_short/edukasi/angklung`
 
-Perintah ini adalah **audit dan diskusi kesiapan**, bukan perintah produksi. Perintah hanya boleh membuat lima kerangka file awal yang secara khusus diizinkan pada Bagian 4. Selain itu, jangan mengedit, mengisi, menulis ulang, memindahkan, mengganti nama, atau menghapus materi. Jangan men-generate audio, gambar, animasi, atau video.
+Perintah ini adalah **audit dan diskusi kesiapan**, bukan perintah produksi. Perintah hanya boleh membuat lima kerangka file awal yang secara khusus diizinkan pada Bagian 4. Perubahan tambahan yang diperbolehkan hanya memperbarui status, bukti, dan catatan pada baris T01–T18 di `task.md` yang sudah ada, berdasarkan hasil audit aktual. Jangan mengedit atau mengisi materi produksi lain, dan jangan men-generate audio, gambar, animasi, atau video. Jika `task.md` belum ada, laporkan dan minta pengguna menjalankan `/siapkan-task-konten`; jangan membuatnya dari command audit.
 
 YouTube Shorts adalah format produksi aktif dan jalur default untuk topik baru. Shorts dibuat mandiri; clipping dari materi video panjang lama hanya dilakukan bila pengguna secara khusus memintanya. Folder `video_panjang/` merupakan arsip/legacy untuk audit atau pemeliharaan atas permintaan eksplisit, bukan master atau prasyarat produksi Shorts.
 
@@ -49,6 +49,7 @@ Sebelum membuat atau memeriksa file:
    - `.agents/skills/khusus-repo/video-pendek-produksi/SKILL.md` untuk `video_short/` sebagai jalur aktif.
    - `.agents/skills/khusus-repo/video-panjang-produksi/SKILL.md` hanya untuk audit/pemeliharaan folder legacy `video_panjang/` yang diminta secara eksplisit.
    - Jika audit memang mencakup materi legacy video panjang dan Shorts clipping yang diminta pengguna, muat kedua skill. Jangan menganggap hubungan master-clipping tanpa bukti.
+   - `.agents/skills/video-production/manajemen-task-konten/SKILL.md` — arti task T00–T18, status, dependensi, dan sinkronisasi progres.
 4. Baca seluruh referensi wajib yang disebutkan oleh skill yang terpicu. Contohnya, baca dokumentasi tag provider yang relevan di `tag/`, katalog `referensi-voice.md` sebelum mengusulkan voice, dan `referensi_github/` jika diwajibkan skill arahan visual.
 5. Gunakan `.agents/skills/khusus-repo/render-animasi-cairo/SKILL.md` hanya jika materi menggunakan atau merujuk Cairo/renderer Python.
 6. Jangan mengandalkan ingatan, ringkasan percakapan, label `FINAL`/`LULUS`, atau audit sebelumnya sebagai pengganti pemeriksaan aktual.
@@ -112,6 +113,21 @@ Panduan penentuan file:
 Jika dokumen tidak tersedia, bedakan antara file yang benar-benar wajib, kondisional, dan tidak diperlukan. Jangan menyebut dokumen kondisional yang tidak relevan sebagai kegagalan.
 
 ## 6. Status audit dan aturan gerbang
+
+### Sinkronisasi dengan task.md
+
+Jika `task.md` tersedia, baca seluruh file dan sinkronkan hanya status, bukti, serta catatan untuk task yang benar-benar diperiksa. Jangan mengubah brief, keputusan, catatan lama, atau definisi task.
+
+Pemetaan: riset → T02; brief/sudut → T01; kerangka → T03; naskah → T04; konsep audio/voice → T05; teks TTS → T06; arahan video → T07; arahan animasi → T08; hasil audit → T09; metadata → T16.
+
+- Audit LULUS dengan bukti → SELESAI.
+- Audit GAGAL → GAGAL dan catat temuan.
+- PERLU KEPUTUSAN atau dependensi belum ada → TERTUNDA.
+- File ada tetapi belum diperiksa → PERLU AUDIT.
+- File wajib tidak tersedia → BELUM DIMULAI.
+- Aset lokal yang tidak dapat diperiksa → BELUM DIVERIFIKASI.
+
+Jangan ubah T10–T15 menjadi SELESAI hanya karena dokumen siap; task tersebut memerlukan pemeriksaan media nyata di luar repository. Jangan menandai T17/T18 selesai tanpa bukti publikasi/data. Perubahan sumber membatalkan status audit task turunannya.
 
 Gunakan status berikut secara konsisten:
 
@@ -276,11 +292,12 @@ Mulai setelah audit dokumen selesai sejauh tidak ada gerbang `GAGAL` atau `PERLU
 
 ## 9. Batas perubahan dan tindakan
 
-- Satu-satunya perubahan file yang diizinkan command ini adalah membuat lima artefak awal yang belum tersedia dan dirinci pada Bagian 4.
+- Perubahan file yang diizinkan hanya membuat lima artefak awal yang belum tersedia sesuai Bagian 4, serta memperbarui status, bukti, dan catatan task terkait pada `task.md`. Jangan mengubah bagian task lain atau materi produksi saat audit.
 - Dilarang menimpa, mengosongkan, menggabungkan, memindahkan, mengganti nama, atau menghapus file/folder yang sudah ada.
 - Dilarang memperbaiki atau menulis ulang riset, naskah, kerangka, TTS, metadata, prompt, storyboard, arahan video, arahan animasi, atau konsep audio saat audit.
 - Sajikan bukti, temuan, dampak, dan usulan koreksi. Tunggu instruksi pengguna untuk menerapkan perbaikan.
 - Dilarang men-generate audio, gambar, animasi, atau video.
+- Diperbolehkan memperbarui hanya status, bukti, dan catatan task terkait di `task.md`; jangan mengubah bagian lain dari file tersebut.
 - Dilarang commit, push, merge, membuat release, atau memicu workflow GitHub Actions.
 - Jika file, sumber, skill, atau alat tidak dapat diakses, laporkan keterbatasan dan jangan mengarang hasil.
 
@@ -293,6 +310,7 @@ Mulai laporan dengan identitas target: path folder, jenis konten, jalur produksi
 | Tahap     | Artefak/area                | Status | Temuan utama                               |
 | --------- | --------------------------- | ------ | ------------------------------------------ |
 | Persiapan | Struktur lima file awal     | ...    | File baru, file lama, dan hasil verifikasi |
+| Task | task.md | ... | Status task disinkronkan dengan temuan audit |
 | 1         | Riset dan sumber            | ...    | ...                                        |
 | 2         | Naskah master               | ...    | ...                                        |
 | 3         | Kerangka                    | ...    | ...                                        |

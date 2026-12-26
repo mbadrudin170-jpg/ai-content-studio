@@ -1,0 +1,78 @@
+# Peta Task Produksi — Kapal Kuno Vietnam
+
+## Identitas Konten
+
+- **Topik:** Kapal Kuno Vietnam
+- **Kategori:** BELUM DITETAPKAN — folder topik saat ini berada langsung di video_short/
+- **Format:** YouTube Shorts mandiri
+- **Folder:** video_short/kapal-kuno-vietnam
+- **Status keseluruhan:** BELUM SIAP PRODUKSI
+- **Task berikutnya:** T01 — Brief, audiens, dan sudut cerita
+- **Dibuat:** 2026-12-27
+- **Terakhir diperbarui:** 2026-12-27
+
+## Brief Singkat
+
+- **Tujuan video:** [isi]
+- **Audiens:** [isi]
+- **Sudut cerita:** [isi]
+- **Satu pesan utama:** [isi]
+- **Payoff yang harus diterima penonton:** [isi]
+- **Batasan atau keputusan penting:** [isi]
+
+## Daftar Task
+
+Status hanya boleh menjadi **SELESAI** setelah hasil tugas diperiksa dan bukti penyelesaiannya dicatat. Keberadaan file saja tidak membuktikan tugas selesai.
+
+| ID | Task | Status | Artefak atau bukti |
+|---|---|---|---|
+| `T00` | Persiapan folder dan task.md | **SELESAI** | task.md |
+| `T01` | Brief, audiens, dan sudut cerita | **PERLU AUDIT** | task.md; kerangka.md |
+| `T02` | Riset dan verifikasi fakta | **PERLU AUDIT** | riset-sumber.md — `riset-sumber.md` tersedia; periksa bukti, tanggal, dan batas setiap klaim. |
+| `T03` | Kerangka cerita | **PERLU AUDIT** | kerangka.md |
+| `T04` | Naskah master | **PERLU AUDIT** | naskah.md |
+| `T05` | Konsep audio dan keputusan voice | **BELUM DIMULAI** | konsep-audio.md — `konsep-audio.md` belum ditemukan. |
+| `T06` | Naskah TTS per provider | **PERLU AUDIT** | naskah-generate-audio/ — Kedua file provider tersedia; isi dan kesetiaannya tetap perlu diaudit. |
+| `T07` | Arahan visual per adegan | **PERLU AUDIT** | generate-video/arahan-video.md — `arahan-video.md` tersedia; belum dinyatakan LULUS. |
+| `T08` | Arahan animasi dan audio pendukung | **PERLU AUDIT** | generate-video/arahan-animasi.md — `arahan-animasi.md` tersedia; belum dinyatakan LULUS. |
+| `T09` | Audit kesiapan sebelum generate | **BELUM DIMULAI** | /audit-konten |
+| `T10` | Generate audio voice-over | **BELUM DIVERIFIKASI** | aset audio lokal |
+| `T11` | Pemeriksaan hasil audio | **BELUM DIVERIFIKASI** | audio final lokal |
+| `T12` | Generate visual dan animasi | **BELUM DIVERIFIKASI** | aset visual lokal |
+| `T13` | Subtitle dan caption tersinkron | **BELUM DIVERIFIKASI** | subtitle.srt lokal; caption video |
+| `T14` | Editing dan perakitan video | **BELUM DIVERIFIKASI** | proyek editing lokal |
+| `T15` | Pemeriksaan akhir video | **BELUM DIMULAI** | video final lokal |
+| `T16` | Metadata publikasi | **PERLU AUDIT** | metadata-publikasi.md |
+| `T17` | Publikasi dan pencatatan | **BELUM DIMULAI** | URL publikasi; tanggal unggah |
+| `T18` | Evaluasi performa dan pembelajaran | **BELUM DIMULAI** | data analitik; catatan-revisi.md |
+
+## Aturan Status
+
+- **BELUM DIMULAI:** pekerjaan belum dimulai atau artefak wajib belum tersedia.
+- **SEDANG DIKERJAKAN:** pekerjaan sedang berjalan.
+- **PERLU AUDIT:** file/hasil sudah ada tetapi belum diperiksa terhadap kriteria tugas.
+- **GAGAL:** hasil sudah diperiksa tetapi belum memenuhi kriteria; tulis masalahnya.
+- **TERTUNDA:** tidak dapat dilanjutkan karena dependensi, konflik, atau keputusan yang belum ada.
+- **BELUM DIVERIFIKASI:** hasil mungkin ada di luar repository, tetapi belum dapat diperiksa.
+- **SELESAI:** kriteria tugas terpenuhi dan bukti dicatat.
+- **TIDAK BERLAKU:** tugas memang tidak dibutuhkan; wajib tulis alasan.
+
+## Catatan Progres
+
+- **Penghambat saat ini:** [tidak ada / jelaskan]
+- **Keputusan yang ditunggu:** [tidak ada / jelaskan]
+- **Lokasi aset produksi lokal:** [path folder output di luar repository]
+- **Catatan perubahan:** [tambahkan perubahan penting yang memengaruhi task]
+
+## Aturan Penggunaan
+
+1. Kerjakan task mengikuti urutan dan dependensi pada skill `manajemen-task-konten`.
+2. Perbarui status dan bukti setelah setiap tahap selesai; jangan mencentang selesai hanya karena file sudah dibuat.
+3. Jika file sumber berubah, tandai task turunan yang terdampak sebagai **PERLU AUDIT** dan ulangi pemeriksaan yang diwajibkan.
+4. Semua audio, gambar, animasi, subtitle hasil produksi, proyek editing, dan video final disimpan di luar repository. File ini hanya melacak status serta lokasi/bukti hasilnya.
+5. Jalankan `/audit-konten` sebelum generate. Status audit **LULUS** wajib dicatat pada T09.
+6. Subtitle disusun dan diselaraskan dengan audio final yang telah disetujui, bukan disalin mentah dari `naskah.md` tanpa mendengar hasil audio.
+7. Draft `metadata-publikasi.md` perlu tersedia saat audit pra-generate, lalu periksa kembali setelah video final.
+8. Jangan menganggap task publikasi selesai sebelum URL dan tanggal publikasi benar-benar tersedia.
+
+> Status awal dibuat dari inventaris file repository pada 27 Desember 2026. File yang sudah ada ditandai PERLU AUDIT; aset lokal yang tidak diperiksa ditandai BELUM DIVERIFIKASI.
