@@ -1,7 +1,7 @@
 ---
 name: video-pendek-produksi
 description: >-
-  Gunakan saat merancang, menulis, merevisi, atau mengevaluasi video pendek seperti YouTube Shorts, Reels, dan TikTok, baik sebagai turunan video panjang maupun konsep mandiri. Skill ini mengatur pemilihan satu pesan utama, kepadatan informasi, penguatan hook pada 0–3 detik pertama, penempatan fakta atau kejutan terkuat sejak awal, alur yang segera membayar rasa penasaran, serta payoff penutup tanpa basa-basi atau pengulangan. Gunakan juga saat mengevaluasi performa berdasarkan pilihan menonton versus menggeser dan grafik retensi audiens untuk menemukan titik penurunan perhatian serta memperbaiki naskah berikutnya. Semua hook wajib akurat, relevan dengan isi, dan tidak boleh mengarang atau melebih-lebihkan fakta; riset faktual tetap mengikuti skill verifikasi, sedangkan penulisan naskah mengikuti skill naskah.
+  Gunakan saat merancang, menulis, merevisi, atau mengevaluasi YouTube Shorts mandiri dari topik baru, termasuk berita dan peristiwa faktual. Skill ini mengatur satu pesan utama, hook 0–3 detik, kepadatan informasi, alur yang membayar rasa penasaran, dan payoff penutup; satu peristiwa boleh menjadi beberapa Shorts hanya jika tiap sudut berbeda dan berdiri sendiri. Shorts mandiri adalah jalur produksi aktif, bukan turunan wajib dari video panjang. Gunakan clipping dari materi lama hanya bila pengguna memintanya secara khusus; verifikasi fakta dan penulisan naskah tetap mengikuti skill masing-masing.
 metadata:
   scope: khusus-repo
   category: video-production
@@ -11,13 +11,13 @@ metadata:
 
 ## Konteks wajib
 
-Sumber proyek adalah `mbadrudin170-jpg/video_short`, branch `main`. Sebelum tugas proyek, baca `AGENTS.md`, `README.md`, `MEMORI.md` bila ada, skill terkait, command terkait, dan materi topik yang sedang dikerjakan. Jangan mengandalkan ingatan dari sesi sebelumnya.
+Sumber proyek adalah `mbadrudin170-jpg/ai-content-studio`, branch `main`. Sebelum tugas proyek, baca `AGENTS.md`, `README.md`, `MEMORI.md` bila ada, skill terkait, command terkait, dan materi topik yang sedang dikerjakan. Jangan mengandalkan ingatan dari sesi sebelumnya.
 
 Gunakan repository hanya untuk materi teks. Semua audio, gambar, animasi, video render, dan Shorts disimpan lokal di luar repository. Jangan commit tanpa permintaan eksplisit.
 
 ## Pola standar wajib
 
-Folder `pola standar/` adalah model rujukan WAJIB untuk **semua konten di folder `video_panjang/`** (semua topik, termasuk `gajah-mada` dan topik baru). Setiap file di setiap topik `video_panjang/` harus mengikuti pola, struktur, dan standar file yang ditetapkan di `pola standar/`, agar konsisten sepenuhnya sebagai rujukan tunggal.
+Folder `pola standar/` dan struktur di `video_panjang/` adalah standar kompatibilitas untuk materi video panjang lama. Keduanya bukan jalur produksi aktif dan tidak boleh dijadikan alasan untuk memulai video panjang baru. Untuk produksi aktif, ikuti struktur Shorts pada skill ini.
 
 Untuk video pendek, setiap topik wajib memiliki file berikut agar konsisten:
 
@@ -30,31 +30,19 @@ Untuk video pendek, setiap topik wajib memiliki file berikut agar konsisten:
 - `naskah-generate-audio/generate-aistudio.md`
 - `naskah-generate-audio/generate-elevenlabs.md`
 
-Pola file yang harus diikuti di setiap topik `video_panjang/`:
-
-- `brief.md` — frontmatter (`topic`, `format`, `stance`, `output_pair`), Standar Istilah & Batas Format, Aturan Wajib untuk Kilo Code;
-- `metadata.md` — metadata publikasi (judul, deskripsi, tag, kategori, playlist, caption);
-- `naskah.md` — sumber kebenaran semua ucapan, teks murni tanpa judul/heading/metadata/timestamp/label pembicara/arahan emosi/visual/kamera/musik/efek suara/prompt/catatan produksi/tag audio;
-- `kerangka.md` — Brief (asumsi) dan Struktur bagian dengan tujuan, durasi perkiraan, dan sumber klaim;
-- `riset-sumber.md` — klaim terverifikasi dengan status, bukti, batasan, dan sumber yang dibuka langsung;
-- `generate-video/arahan-video.md` — panduan kontinuitas, struktur per adegan, pemeriksaan sinkronisasi `LULUS`/`GAGAL` (jika ada arahan visual);
-- `generate-video/arahan-animasi.md` — pelengkap gerak objek, musik latar, ambience, SFX umum, sinkronisasi, mixing (jika ada);
-- `naskah-generate-audio/generate-aistudio.md` / `generate-elevenlabs.md` — file siap-generate TTS per provider (jika diperlukan);
-- `pertanyaan/Q01–Q15.md` dan `riset/Q01–Q15.answer.md` — pasangan pertanyaan dan jawaban riset (jika diperlukan).
-
-Topik yang sudah ada (`gajah-mada`) yang belum lengkap terhadap pola di atas wajib diperbarui agar konsisten dengan model `pola standar/`.
 
 ## Tujuan
 
-Memandu pembuatan satu video pendek yang padat informasi, mudah dipahami, dan mampu mempertahankan perhatian sejak detik pertama. Setiap kalimat harus menambah fakta, konteks yang diperlukan, perkembangan cerita, ketegangan, atau payoff; hapus kalimat yang hanya mengulang, mengulur waktu, atau menjelaskan hal yang sudah jelas.
+Memandu produksi YouTube Shorts mandiri yang padat informasi, mudah dipahami, dan mempertahankan perhatian sejak detik pertama. Setiap kalimat harus menambah fakta, konteks penting, perkembangan cerita, konflik, atau payoff; hapus pengulangan dan kalimat pengisi.
 
-Posisi video pendek dalam repositori ini adalah **turunan clipping dari video panjang master**. Jika ada video panjang master untuk topik yang sama, pilih segmen yang cukup mandiri dari master lalu potong dan sesuaikan secara lokal. Jangan mengulang generate seluruh voice atau animasi untuk membuat pendek.
+Shorts mandiri dari topik baru adalah jalur produksi aktif. Satu peristiwa dapat dikembangkan menjadi satu atau beberapa Shorts berdasarkan sudut cerita berbeda, selama setiap video memiliki satu pesan utama, bukti yang cukup, hook, dan payoff sendiri. Video panjang bukan master atau prasyarat produksi Shorts.
 
-## Hubungan dengan video panjang
+## Sumber materi Shorts
 
-- Video panjang adalah master. Pendek adalah clipping atau turunan kreatif dari master.
-- Jika master belum ada, susun naskah dan arahan video panjang terlebih dahulu menggunakan skill `video-panjang-*`, baru kemudian ambil segmen untuk pendek.
-- Jika pendek dibuat sebagai konsep mandiri tanpa master, tetap simpan di bawah `topik/` sebagai satu topik tersendiri dan jangan buat folder `shorts/`.
+- **Topik baru (jalur default):** lakukan riset, pilih satu sudut, lalu produksi Shorts mandiri tanpa menunggu video panjang.
+- **Beberapa Shorts dari satu peristiwa:** pisahkan berdasarkan pertanyaan, konflik, dampak, atau fakta yang berbeda. Jangan mengulang isi yang sama dengan judul berbeda.
+- **Clipping materi lama:** gunakan hanya bila pengguna secara khusus meminta mengambil potongan dari video panjang atau materi yang telah tersedia. Pertahankan konteks dan kutipan; jangan mengarang timestamp.
+- Jangan membuat video panjang baru hanya agar dapat menghasilkan Shorts.
 
 ## Standar hook dan retensi audiens
 
@@ -89,7 +77,7 @@ Durasi Shorts wajib tetap di bawah batas platform: kurang dari 2,5 menit pada pl
 3. Pembagian harus berdasarkan kelompok informasi atau alur cerita yang logis, bukan sekadar memotong naskah berdasarkan jumlah kata atau durasi.
 4. Setiap bagian harus memiliki konteks yang cukup, hook yang kuat, dan penutup yang sesuai.
 5. Hindari pengulangan pembukaan atau informasi yang tidak diperlukan pada setiap bagian.
-6. Jika materi tidak cocok dipecah tanpa kehilangan konteks, sarankan mengubahnya menjadi video panjang.
+6. Jika materi tidak cocok dipecah tanpa kehilangan konteks, persempit sudut dan satu pesan utama, atau jangan pilih topik tersebut untuk Shorts. Jangan mengalihkannya menjadi produksi video panjang.
 7. Jangan menghilangkan fakta penting hanya untuk memenuhi batas durasi.
 
 Ketentuan tambahan:
@@ -99,7 +87,7 @@ Ketentuan tambahan:
 - Jangan memendekkan naskah dengan menghilangkan konteks atau informasi penting.
 - Jika materi dapat disampaikan dengan baik dalam satu Shorts, pertahankan sebagai satu video.
 - Jika materi memiliki beberapa bagian yang menarik dan dapat berdiri sendiri, pertimbangkan serial Shorts.
-- Jika materi membutuhkan penjelasan panjang dan saling bergantung, pertimbangkan video panjang.
+- Jika materi membutuhkan penjelasan yang terlalu luas dan saling bergantung, persempit cakupan ke satu pertanyaan yang dapat dijawab secara utuh dalam Shorts atau tunda pemilihan topik.
 - Keputusan harus mempertimbangkan kekuatan cerita, kelengkapan informasi, kesinambungan, dan kenyamanan penonton.
 
 ### Standar pengambilan keputusan
@@ -108,7 +96,7 @@ Sebelum naskah final, tentukan format konten:
 
 1. Pahami keseluruhan materi.
 2. Tentukan pesan utama.
-3. Evaluasi apakah materi cocok untuk satu Shorts, serial Shorts, atau video panjang.
+3. Evaluasi apakah materi cocok untuk satu Shorts atau serial Shorts dengan sudut yang benar-benar berbeda.
 4. Jelaskan alasan pemilihan format kepada pengguna.
 5. Jika memilih serial, susun pembagian berdasarkan alur informasi yang logis.
 6. Perkirakan durasi berdasarkan naskah dan kecepatan voice-over, bukan jumlah kata secara kaku.
@@ -134,7 +122,7 @@ Sebelum naskah final, tentukan format konten:
 
 1. Pahami keseluruhan materi.
 2. Tentukan pesan utama.
-3. Evaluasi apakah materi cocok untuk satu Shorts, serial Shorts, atau video panjang.
+3. Evaluasi apakah materi cocok untuk satu Shorts atau serial Shorts dengan sudut yang benar-benar berbeda.
 4. Jelaskan alasan pemilihan format kepada pengguna.
 5. Jika memilih serial, susun pembagian berdasarkan alur informasi yang logis.
 6. Perkirakan durasi berdasarkan naskah dan kecepatan voice-over, bukan jumlah kata secara kaku.
@@ -153,12 +141,13 @@ Saat mengevaluasi konten berikutnya, gunakan hasil baru untuk menguji kembali pe
 
 ### 1. Tetapkan brief pendek
 
-Tentukan tujuan, audiens, topik, satu pesan utama, format (vertikal/horizontal), dan batas durasi platform (kurang dari 2,5 menit atau kurang dari 3 menit). Durasi wajib mematuhi batas itu; detail lain mengikuti kebutuhan materi. Jika detail belum cukup, tetapkan asumsi wajar dan ajukan satu klarifikasi jika perlu.
+Tentukan tujuan, audiens, topik, satu pesan utama, format YouTube Shorts, dan batas durasi platform (kurang dari 2,5 menit atau kurang dari 3 menit). Durasi wajib mematuhi batas itu; detail lain mengikuti kebutuhan materi. Jika detail belum cukup, tetapkan asumsi wajar dan ajukan satu klarifikasi jika perlu.
 
 ### 2. Pilih sumber materi
 
-- **Dari master:** pilih bagian narasi yang memiliki konteks cukup dan dapat dipahami sendiri. Catat titik masuk/keluar secara lokal.
-- **Tanpa master:** susun naskah pendek dari nol dengan satu ide inti, tanpa pengembangan berlebih.
+- **Default — topik baru:** lakukan riset dan susun naskah Shorts mandiri dari satu sudut dengan satu pesan inti.
+- **Beberapa Shorts dari satu peristiwa:** pilih sudut yang benar-benar berbeda dan masing-masing memiliki bukti, hook, serta payoff.
+- **Clipping materi lama:** hanya bila diminta pengguna; pilih kutipan yang memiliki konteks cukup dan catat titik masuk/keluar berdasarkan materi yang benar-benar tersedia.
 
 ### 3. Riset dan verifikasi
 
@@ -192,12 +181,13 @@ Hasilkan voice dan visual sesuai arahan final. Potong dari master bila menggunak
 Untuk setiap topik pendek, siapkan:
 
 - `naskah.md`: teks ucapan final saja, memakai paragraf terpisah dengan baris kosong agar mudah dibaca.
+- `metadata-publikasi.md`: judul utama dan alternatif, deskripsi, hashtag/tag, kategori, playlist, dan caption sesuai skill metadata.
 - `naskah-generate-audio/generate-aistudio.md`: dua bagian berlabel `Style instructions:` + `Text:`; `Text:` memuat narasi final satu blok tanpa baris kosong dan tanpa elipsis.
 - `naskah-generate-audio/generate-elevenlabs.md`: narasi final satu blok + tag resmi inline, tanpa baris kosong dan tanpa elipsis.
 - `arahan-video.md`: panduan visual yang tersinkron dengan naskah.
-- `riset-sumber.md`: sumber dan verifikasi klaim bila diperlukan.
+- `riset-sumber.md`: wajib untuk Shorts faktual; catat setiap klaim, status, bukti, sumber asli yang dibuka, tanggal kejadian/publikasi/pembaruan untuk berita, dan batasan.
 
-Jangan buat folder Shorts atau simpan media di repository.
+Jangan buat folder generik `shorts/` atau simpan media di repository. Materi teks Shorts berada di folder topik dalam `video_short/`.
 
 ## Pemeriksaan mutu
 

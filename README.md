@@ -1,91 +1,89 @@
-# video_short
+# Produksi YouTube Shorts
 
-Repository ini mengelola materi teks untuk produksi animasi AI dengan **video panjang sebagai konten utama**, sekaligus mendukung Shorts sebagai format konten tersendiri. Shorts dapat dibuat melalui clipping video panjang atau diproduksi secara mandiri dari topik baru.
+Repository ini mengelola materi teks untuk produksi **YouTube Shorts**. Shorts mandiri dari topik baru adalah format produksi aktif; video panjang bukan konten utama atau prasyarat produksi. Satu peristiwa dapat menghasilkan satu atau beberapa Shorts jika setiap video memiliki sudut cerita, pesan utama, bukti, hook, dan payoff yang berbeda.
 
-## Struktur folder konten
+Materi di folder video panjang dipertahankan sebagai arsip/legacy. Materi tersebut hanya boleh menjadi sumber clipping jika pengguna secara khusus meminta mengambil potongan dari video yang sudah ada. Jangan memulai produksi video panjang baru sebagai langkah otomatis.
 
-Materi video panjang disimpan di `video_panjang/`, sedangkan Shorts mandiri disimpan di `video_short/`. Konten Shorts yang sudah selesai dan diarsipkan ada di `konten-sudah-produksi/video-short/`. Setiap topik memiliki folder sendiri dengan nama huruf kecil dan tanda hubung; bukan semua topik memakai file yang sama. Untuk Shorts, topik dapat berada langsung di `video_short/` atau di bawah kategori seperti `edukasi/` dan `sejarah/`.
+## Struktur materi
+
+Materi Shorts aktif disimpan di video_short/ dengan satu folder untuk setiap topik. Konten yang sudah selesai disimpan di konten-sudah-produksi/. Repository memiliki dua variasi folder arsip lama, yaitu video-short/ dan video_short/; pertahankan path yang sudah ada dan jangan memindahkan atau mengganti nama arsip secara otomatis.
+
+Contoh struktur topik baru:
 
 ```text
-video_panjang/
-└── kertas/
-    ├── kerangka.md
-    ├── naskah.md
-    ├── konsep-audio.md
-    ├── naskah-generate-audio/
-    │   ├── generate-aistudio.md
-    │   └── generate-elevenlabs.md
-    ├── generate-video/
-    │   ├── arahan-video.md
-    │   └── arahan-animasi.md
-    └── riset-sumber.md  # bila diperlukan
-
 video_short/
 └── edukasi/
-    └── cara-kerja-layar-hp/
+    └── nama-topik/
         ├── kerangka.md
+        ├── riset-sumber.md
         ├── naskah.md
         ├── konsep-audio.md
-        ├── naskah-generate-audio/
         ├── naskah-generate-audio/
         │   ├── generate-aistudio.md
         │   └── generate-elevenlabs.md
         ├── generate-video/
         │   ├── arahan-video.md
         │   └── arahan-animasi.md
-        ├── metadata-publikasi.md
-        └── riset-sumber.md
+        └── metadata-publikasi.md
+
+konten-sudah-produksi/
+├── video_short/   # arsip format folder saat ini
+└── video-short/   # arsip format folder lama; pertahankan
+
+video_panjang/     # materi legacy; sumber clipping hanya bila diminta
 ```
 
-- `kerangka.md`: kerangka cerita/brief dan status produksi sebelum naskah final; berguna untuk topik kompleks.
-- `naskah.md`: naskah master yang menjadi sumber kebenaran fakta, konteks, dan alur.
-- `konsep-audio.md`: catatan kebutuhan suara, kandidat voice, dan keputusan pemilihan voice. `/audit-konten` membuat kerangka minimal jika file belum ada.
-- `naskah-generate-audio/`: folder input TTS per provider. Nama bakunya `generate-aistudio.md` untuk Google AI Studio dan `generate-elevenlabs.md` untuk ElevenLabs. Saat `/audit-konten` dijalankan, kedua file dibuat kosong (0 byte) jika belum ada; isi materi TTS ditambahkan pada tahap produksi berikutnya.
-- `generate-video/arahan-video.md`: arahan visual per adegan/shot yang dikaitkan dengan kutipan voice persis. `/audit-konten` membuat kerangka minimal jika file belum ada; isi produksi disusun setelah naskah final.
-- `generate-video/arahan-animasi.md`: pelengkap gerakan, musik latar, ambience, SFX, sinkronisasi, dan mixing; tidak menyalin storyboard atau prompt visual. `/audit-konten` membuat kerangka minimal jika file belum ada.
-- `metadata-publikasi.md` (bila ada): metadata publikasi seperti judul, deskripsi, tag, kategori, playlist, subtitle, dan durasi perkiraan untuk topik yang siap dipublikasikan.
-- `riset-sumber.md`: catatan verifikasi, data, referensi, dan sumber; digunakan bila diperlukan.
+Setiap topik memiliki folder sendiri dengan nama huruf kecil dan tanda hubung. Jangan membuat folder generik shorts/ atau menaruh semua materi topik pada satu file.
 
-## Alur produksi empat tahap
+## Fungsi file
 
-1. **Naskah:** riset, verifikasi fakta, susun kerangka, tulis, revisi, dan finalkan `naskah.md` serta adaptasi lisannya di `naskah-generate-audio/generate-aistudio.md`. Jangan membuat arahan visual pada tahap ini.
-2. **Arahan video:** setelah naskah dinyatakan final, baca naskah lengkap dan susun `generate-video/arahan-video.md` beserta storyboard, kontinuitas, dan prompt visual.
-3. **Analisis keselarasan:** audit `naskah.md` dan `generate-video/arahan-video.md` secara menyeluruh. Periksa kecocokan kutipan secara persis, cakupan narasi, makna adegan, timing, fakta, dan kontinuitas. Perbaiki bagian yang gagal lalu ulangi audit sampai lulus.
-4. **Generate dan editing:** hanya mulai setelah tahap analisis berstatus `LULUS`. Generate voice dan visual, sinkronkan, lalu edit menjadi video panjang master.
+- kerangka.md: pesan utama, sudut cerita, urutan informasi, hook, perkembangan cerita, dan payoff.
+- riset-sumber.md: catatan bukti untuk semua klaim faktual; wajib untuk berita dan konten faktual.
+- naskah.md: sumber kebenaran narasi, konteks, urutan, dan fakta. Gunakan paragraf terpisah agar mudah dibaca.
+- konsep-audio.md: kebutuhan suara, kandidat voice, dan keputusan pemilihan voice.
+- naskah-generate-audio/: teks input TTS per provider. File provider tidak mencampur arahan teknis yang akan ikut dibacakan.
+- generate-video/arahan-video.md: arahan visual per adegan yang tersinkron dengan narasi.
+- generate-video/arahan-animasi.md: gerak, musik latar, ambience, SFX, sinkronisasi, dan mixing.
+- metadata-publikasi.md: judul utama dan alternatif, deskripsi, hashtag/tag, kategori, playlist, dan caption.
 
-Jika naskah berubah setelah `generate-video/arahan-video.md` dibuat, perbarui arahan yang terdampak dan ulangi analisis keselarasan sebelum generate. Perubahan naskah tidak mengharuskan penulisan ulang seluruh arahan jika bagian lain tetap valid.
+## Alur produksi Shorts
 
-## Jalur produksi Shorts
+1. **Penemuan ide dan riset:** cari kandidat dari beberapa kategori. Untuk berita, bandingkan laporan dari beberapa media independen, periksa sumber primer, bedakan tanggal kejadian/publikasi/pembaruan, dan jangan mengangkat klaim yang belum terkonfirmasi.
+2. **Pemilihan sudut:** tentukan satu pesan utama. Satu peristiwa boleh menghasilkan beberapa Shorts jika sudutnya benar-benar berbeda dan masing-masing dapat dipahami sendiri.
+3. **Naskah:** susun hook kuat pada 0–3 detik, konteks minimum, perkembangan cerita yang padat, dan payoff. Hindari basa-basi, pengulangan, serta CTA yang tidak diperlukan.
+4. **Audio dan visual:** finalkan naskah, siapkan teks TTS per provider, lalu susun arahan visual dan animasi yang sesuai.
+5. **Audit:** cocokkan semua klaim dengan riset, naskah dengan teks TTS, serta narasi dengan visual/audio. Perbaiki temuan dan ulangi pemeriksaan sebelum generate.
+6. **Metadata dan publikasi:** pilih judul serta deskripsi yang memberi alasan nyata untuk menonton. Pastikan judul akurat dan janji utamanya dibayar oleh hook.
 
-Shorts memiliki dua pilihan sumber:
+Jika naskah berubah setelah arahan visual atau TTS dibuat, perbarui hanya bagian yang terdampak lalu audit ulang. Jangan memakai status LULUS lama untuk materi yang sudah berubah.
 
-1. **Dari video panjang:** pilih segmen yang kuat dan cukup konteks dari video panjang master, lalu lakukan clipping. Pertahankan makna dan konteks asli; jangan mengarang timestamp.
-2. **Dari topik baru:** cari dan riset topik secara mandiri, tentukan satu pesan utama, lalu susun naskah dan arahan visual khusus video pendek. Jalur ini tidak harus menunggu video panjang.
+## Standar riset berita dan fakta
 
-Video panjang tetap menjadi konten utama proyek, tetapi Shorts mandiri diperbolehkan sebagai jalur tambahan. Untuk keduanya, verifikasi klaim faktual dan simpan seluruh media hasil produksi secara lokal di luar repository.
+- Jangan menjadikan satu artikel sebagai satu-satunya dasar pemilihan ide berita.
+- Sasaran awal berita adalah sekurang-kurangnya tiga laporan dari media independen yang berbeda dan satu sumber primer untuk fakta inti bila tersedia.
+- Jangan menghitung artikel sindikasi, salinan siaran pers, atau situs yang mengutip sumber sama sebagai konfirmasi independen.
+- Buka isi sumber asli; judul dan cuplikan pencarian bukan bukti.
+- Catat tanggal peristiwa, tanggal artikel diterbitkan, dan tanggal artikel diperbarui secara terpisah.
+- Jika sumber tidak cukup atau saling bertentangan, tandai keterbatasannya dan jangan menyajikan klaim sebagai fakta final.
 
-Durasi video mengikuti kebutuhan topik dan kedalaman pembahasan. Tidak ada batas satu menit sebagai default untuk video panjang. Konten video short wajib berdurasi kurang dari 2,5 menit pada platform dengan batas 2,5 menit, atau kurang dari 3 menit pada platform dengan batas 3 menit. Batas itu wajib dan tidak boleh dilewati; durasi ditentukan oleh satu pesan utama, kebutuhan visual, dan kecepatan voice-over, bukan target waktu yang dipaksakan. Jangan memperpanjang naskah hingga menyentuh batas. Keputusan format dan pembagian materi mengikuti `video-pendek-produksi`.
+## Standar Shorts dan metadata
+
+- Format aktif adalah YouTube Shorts. Platform lain dibuat hanya bila pengguna memintanya.
+- Hook 0–3 detik harus spesifik, akurat, dan dibayar oleh isi.
+- Setiap kalimat harus menambah fakta, konteks, perkembangan, atau payoff.
+- Satu peristiwa boleh memiliki beberapa sudut Shorts, tetapi hindari video yang mengulang isi sama.
+- Judul harus menjawab mengapa penonton perlu menonton dengan rasa penasaran atau emosi yang benar-benar didukung materi.
+- Buat beberapa alternatif judul dan deskripsi, lalu pilih yang paling kuat berdasarkan daya tarik, kejelasan, relevansi, dan kejujuran.
+- Deskripsi dibuka dengan alasan cerita layak diketahui, bukan kalimat generik. Jangan menambah klaim di luar naskah dan riset.
+
+Durasi mengikuti batas platform dan standar pada skill video-pendek-produksi. Jangan memperpanjang atau memotong naskah hanya untuk mengejar durasi; persempit sudut atau buat beberapa Shorts yang benar-benar mandiri bila materi mendukungnya.
 
 ## Penyimpanan
 
-GitHub hanya menyimpan materi teks dan dokumentasi produksi. Simpan secara lokal di luar repository:
+GitHub hanya menyimpan materi teks dan dokumentasi produksi. Simpan audio hasil generate, gambar, keyframe, animasi, video render, dan hasil editing secara lokal di luar repository. Jangan mengunggah media besar atau biner produksi ke GitHub.
 
-- audio hasil generate;
-- gambar, keyframe, dan animasi;
-- video panjang hasil render;
-- video Shorts hasil clipping;
-- seluruh media dan hasil editing lainnya.
+## Skill dan command
 
-Jangan membuat folder `shorts/`. Materi teks Shorts mandiri disimpan di dalam folder masing-masing pada `video_short/`; konten yang sudah selesai dan diarsipkan ada di `konten-sudah-produksi/video-short/`. Jangan mengunggah media besar ke repository.
+Baca AGENTS.md sebelum membuat materi. Skill khusus proyek berada di .agents/skills/khusus-repo/; indeksnya ada di .agents/rules/skill_index/khusus-repo.md. Skill global dan aturan bersama dikelola melalui submodule docs/. Command Kilo Code berada di .kilo2/commands/.
 
-## Standar konten
-
-- Bahasa Indonesia dan satu pembicara sebagai default. Jika ada beberapa karakter, setiap dialog harus memiliki identitas pembicara yang jelas.
-- Tag audio hanya digunakan bila diperlukan dan harus mengikuti dokumentasi resmi di folder `tag/`. Baca seluruh isi file provider yang relevan sebelum membuat atau mengubah materi di `naskah-generate-audio/`; gunakan nama file provider baku dan jangan mencampur sintaks antarprovider. Dokumentasi tag dan panduan penggunaannya tetap di `tag/`, bukan di teks ucapan.
-- Naskah terdengar seperti seseorang berbicara langsung kepada pendengar, bukan membacakan artikel.
-- `naskah.md` memakai paragraf terpisah (baris kosong antarparagraf) agar mudah dibaca. File di `naskah-generate-audio/` tidak memakai baris kosong; isinya satu blok teks berkesinambungan, dengan tag jeda resmi provider bila perlu.
-- Pembahasan harus runtut, cukup konteks, dan tidak mengulang demi durasi.
-- Klaim faktual wajib diverifikasi dan dapat ditelusuri ke sumber.
-- Gaya visual dan kontinuitas harus direncanakan untuk keseluruhan video.
-
-Baca `AGENTS.md` sebelum membuat materi. Skill Kilo Code berada di `.agents/skills/`; skill global dan code sebagian melalui submodule `docs/`, sedangkan skill khusus repo ada di `.agents/skills/khusus-repo/`. Command berada di `.kilo2/commands/`.
+Command pencarian ide hanya menghasilkan shortlist dan menunggu pilihan pengguna. Command audit memeriksa kesiapan file. Produksi, generate, dan publikasi adalah tahap terpisah dan tidak boleh dijalankan hanya karena ide sudah ditemukan.
