@@ -11,9 +11,13 @@ Sebuah batu dari Jawa Timur usianya hampir seribu tahun sekarang disimpan di mus
 
 ## Hashtag
 
-- YouTube: #PrasastiPucangan #SejarahJawa #Airlangga #KolkataStone #WarisanBudaya #SejarahIndonesia
+- YouTube: #PrasastiPucangan #SejarahJawa #Airlangga #KolkataStone #WarisanBudaya
 - TikTok: #prasastipucangan #sejarahjawa #airlangga #kolkatastone #warisanbudaya #sejarahindonesia #faktasejarah
 - Reels: #PrasastiPucangan #SejarahJawa #Airlangga #KolkataStone #WarisanBudaya
+
+## Tag
+
+Prasasti Pucangan, Sejarah Jawa, Airlangga, Kolkata Stone, Calcutta Stone, Warisan Budaya, Sejarah Indonesia, Indian Museum Kolkata, Repatriasi, Kolonel Mackenzie
 
 ## Kategori
 
