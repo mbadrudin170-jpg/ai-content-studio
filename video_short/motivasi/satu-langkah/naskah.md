@@ -1,4 +1,4 @@
-Raka selalu punya alasan untuk memulai besok.
+Raka selalu menunda hidupnya, karena merasa masih punya hari esok.
 
 Besok olahraga. Besok membaca. Besok memperbaiki hidupnya.
 
