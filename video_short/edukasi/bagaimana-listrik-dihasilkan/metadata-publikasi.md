@@ -18,7 +18,7 @@ Judul utama dipilih karena pertanyaan pada judul langsung dijawab oleh hook dan 
 
 Di banyak pembangkit, turbin memutar generator untuk menghasilkan listrik. Panel surya punya jalur berbeda: sel fotovoltaik mengubah cahaya langsung menjadi listrik. Kenali proses pembangkitan dan perjalanan listrik melalui jaringan hingga ke rumah.
 
-#pembangkitlistrik #generator #energilistrik #panel surya #edukasisains
+#pembangkitanlistrik #generator #energilistrik #panelsurya #edukasisains
 
 **Alternatif**
 
