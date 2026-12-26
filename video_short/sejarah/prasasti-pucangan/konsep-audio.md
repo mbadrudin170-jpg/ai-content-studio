@@ -23,7 +23,7 @@ Rekomendasi utama untuk diuji: Riko — karakter "Confident and clear" dengan pi
 
 ## Keputusan Voice
 
-- Voice terpilih: Belum dipilih
-- Disetujui pengguna: Belum
-- Alasan pemilihan: Menunggu uji sampel dan persetujuan pengguna.
+- Voice terpilih: Riko (Laki-laki, Confident and clear, pitch Deep)
+- Disetujui pengguna: Ya
+- Alasan pemilihan: Dipilih pengguna untuk narasi dokumenter sejarah Prasasti Pucangan; karakter "Confident and clear" dengan pitch "Deep" sesuai kebutuhan wibawa dan kejelasan.
 - Status uji audio: Belum diuji
