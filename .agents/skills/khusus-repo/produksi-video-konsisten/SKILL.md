@@ -217,6 +217,18 @@ Video panjang tetap prioritas utama proyek, tapi Shorts mandiri diperbolehkan. U
 | Membuat Shorts         | Clipping dari master atau naskah pendek mandiri; materi teks di folder topik                                                                                        | Tidak ada folder `shorts/`; media di luar repo            |
 | Membuat/edit skill     | Ikuti `membuat-dan-edit-skill` dan perbarui `SKILL_INDEX.md`                                                                                                        | Skill baru tanpa index dianggap tidak lengkap             |
 
+## Catatan revisi per konten
+
+Setiap revisi bermakna pada materi suatu konten harus memiliki jejak pembelajaran di `<folder-konten>/catatan-revisi.md`.
+
+1. Sebelum mengubah materi, periksa file catatan di folder konten tersebut. Jika belum ada, buat `catatan-revisi.md` di folder itu.
+2. Setelah revisi diterapkan, tambahkan catatan tentang masalah/masukan, penyebab, perubahan yang dilakukan, hasil evaluasi, dan pelajaran yang dapat digunakan ulang.
+3. Catat perubahan substansial pada naskah, hook, alur, karakter, emosi, fakta, arahan visual/audio, retensi, atau keputusan produksi. Perubahan mekanis kecil seperti typo dan format tidak perlu dicatat satu per satu.
+4. Jangan mencatat usulan yang belum diterapkan seolah-olah sudah menjadi hasil. Jangan mengarang penyebab, bukti, atau dampak; tandai hal yang masih berupa dugaan atau belum diuji.
+5. Jangan menimpa riwayat sebelumnya. Tambahkan entri baru secara kronologis dan kelompokkan perubahan yang berasal dari satu rangkaian revisi.
+6. Gunakan catatan per konten sebagai bahan evaluasi lintas konten. Hanya pelajaran berulang dan tervalidasi yang layak dirangkum menjadi standar pada skill terkait; jangan menyalin seluruh riwayat ke skill.
+7. Revisi naskah tetap mengikuti kaskade dampak dan audit yang berlaku. Catatan revisi tidak menggantikan pembaruan `kerangka.md`, `riset-sumber.md`, arahan video, atau pembatalan status audit bila file-file tersebut terdampak.
+
 ## Pemeriksaan akhir sebelum melaporkan selesai
 
 - [ ] `AGENTS.md`, `README.md`, `MEMORI.md` bila ada, semua `.agents/rules/`, materi topik relevan sudah dibaca.

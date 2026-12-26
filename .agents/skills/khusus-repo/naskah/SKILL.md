@@ -184,6 +184,31 @@ Berlaku untuk naskah panjang dan pendek, serta bahan mentah/dialog yang perlu di
 11. Finalkan teks ucapan saja dan tandai status `NASKAH_FINAL` di catatan kerja di luar file voice.
 12. Jangan membuat/memperbarui arahan video selama naskah masih direvisi. Setelah arahan video dibuat, setiap revisi naskah membatalkan kelulusan analisis keselarasan; perbarui bagian visual terdampak dan audit ulang sebelum generate.
 
+## Catatan revisi dan pembelajaran per konten
+
+Setiap revisi bermakna pada naskah atau materi produksi wajib dicatat di `catatan-revisi.md` pada folder konten yang sama.
+
+1. Sebelum merevisi, periksa apakah `catatan-revisi.md` sudah ada. Jika belum, buat file tersebut; jangan menaruh riwayat revisi di root repository atau mencampurnya ke `naskah.md`.
+2. Catat setelah revisi benar-benar diterapkan, bukan sekadar usulan yang belum disetujui. Setiap entri memuat masalah/masukan, penyebab yang ditemukan, arah dan perubahan yang diterapkan, hasil evaluasi, serta pelajaran yang dapat dipakai pada konten berikutnya.
+3. Catat revisi yang memengaruhi hook, pesan, alur, sebab-akibat, karakter, emosi, akurasi, retensi, struktur, atau kualitas produksi. Koreksi typo, format, dan tanda baca kecil yang tidak mengubah makna tidak perlu menjadi entri tersendiri.
+4. Gunakan bukti dari naskah, masukan pengguna, riset, atau hasil evaluasi. Bedakan penyebab yang terkonfirmasi dari dugaan; jangan mengarang alasan atau mengklaim hasil performa yang belum diukur.
+5. Pertahankan riwayat lama dan tambahkan entri baru secara kronologis. Jika beberapa perubahan merupakan satu rangkaian revisi, kelompokkan dalam satu entri agar catatan tidak terpecah-pecah.
+6. Tulis pelajaran yang spesifik dan dapat digunakan ulang. Jangan otomatis mengubah satu kasus menjadi aturan umum; pola yang berulang dan sudah tervalidasi dapat diusulkan untuk dirangkum ke skill terkait.
+7. Setelah revisi, pastikan catatan menjelaskan hasil akhir dan hal yang masih perlu diuji. Catatan revisi adalah sumber pembelajaran per konten, bukan pengganti riset, kerangka, atau status audit.
+
+Format entri yang disarankan:
+
+```markdown
+## Revisi: <fokus perubahan>
+
+- Masalah/masukan:
+- Penyebab:
+- Perubahan:
+- Hasil:
+- Pelajaran:
+- Status evaluasi: <terverifikasi / perlu diuji>
+```
+
 ## Pemeriksaan akhir
 
 Naskah harus mudah diikuti tanpa melihat layar, cakupan cukup, tidak mengulang, tidak terasa artikel, tidak menyampaikan klaim melampaui bukti. Setiap kalimat wajib membuat penasaran hingga akhir; tidak ada kalimat datar tanpa pemicu ketertarikan lanjutan. Untuk pendek: satu pesan utama, hook 3–5 detik, tanpa pengisi, dan tanpa elipsis. `naskah.md` memakai paragraf terpisah; file `naskah-generate-audio/` satu blok berkesinambungan tanpa baris kosong. Untuk panjang: alur pembahasan utuh dan proporsional. Periksa ritme suara dari sudut pendengar: variasi kalimat, jeda, intonasi, penekanan, tanda baca tidak berlebihan/monoton. Pastikan tidak ada aturan/kebiasaan menjadikan naskah terasa tulisan artikel yang harus dibaca. Pastikan file hanya berisi teks ucapan, tanpa metadata/label/arahan/visual/sumber/catatan editing/tag audio.
