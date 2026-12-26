@@ -212,7 +212,7 @@ Vertical 9:16 cinematic but restrained documentary illustration of a tall tropic
 
 ### Scene 9 — Wajah populer dan penutup
 
-**Kutipan naskah:** "Wajah yang populer kita kenal juga merupakan interpretasi modern, bukan potret autentik dari masa hidupnya. Gajah Mada adalah tokoh penting dalam sejarah Majapahit. Tetapi, kisahnya harus dibaca dengan membedakan isi naskah, tafsir peneliti, dan tradisi yang berkembang kemudian. Sebab, memahami sejarah bukan hanya soal mengingat cerita, tetapi juga mengetahui seberapa kuat bukti di baliknya."
+**Kutipan naskah:** "Wajah yang populer kita kenal juga merupakan interpretasi modern, bukan potret autentik dari masa hidupnya." "Gajah Mada adalah tokoh penting dalam sejarah Majapahit." "Tetapi, kisahnya harus dibaca dengan membedakan isi naskah, tafsir peneliti, dan tradisi yang berkembang kemudian." "Sebab, memahami sejarah bukan hanya soal mengingat cerita, tetapi juga mengetahui seberapa kuat bukti di baliknya."
 
 **Tujuan:** menutup dengan pesan tentang literasi sejarah dan batas rekonstruksi visual.
 
