@@ -13,3 +13,7 @@
 - 2026-12-26
   - Salahnya: tidak membuat judul dan deskripsi metadata yang menarik
   - Harusnya: harus nya buat judul dan deskripsi yang memikat penonton namun tetap sesuai isi naskah nya.
+
+- 2026-12-26
+  - Salahnya: saat memberikan command audit-konten harus nya tmabahkan file generate video dan generate audio jika belum ada
+  - Harusnya:
