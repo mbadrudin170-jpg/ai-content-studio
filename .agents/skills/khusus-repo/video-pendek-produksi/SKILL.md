@@ -192,7 +192,8 @@ Hasilkan voice dan visual sesuai arahan final. Potong dari master bila menggunak
 Untuk setiap topik pendek, siapkan:
 
 - `naskah.md`: teks ucapan final saja, memakai paragraf terpisah dengan baris kosong agar mudah dibaca.
-- `naskah-generate-audio/generate-aistudio.md` dan `generate-elevenlabs.md`: narasi final + tag resmi inline, satu blok teks tanpa baris kosong dan tanpa elipsis.
+- `naskah-generate-audio/generate-aistudio.md`: dua bagian berlabel `Style instructions:` + `Text:`; `Text:` memuat narasi final satu blok tanpa baris kosong dan tanpa elipsis.
+- `naskah-generate-audio/generate-elevenlabs.md`: narasi final satu blok + tag resmi inline, tanpa baris kosong dan tanpa elipsis.
 - `arahan-video.md`: panduan visual yang tersinkron dengan naskah.
 - `riset-sumber.md`: sumber dan verifikasi klaim bila diperlukan.
 

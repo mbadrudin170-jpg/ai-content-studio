@@ -25,19 +25,20 @@ Contoh pemanggilan:
 1. Tentukan file `errlog.md` target. Jika tidak ada, laporkan `BELUM TERSEDIA`; jangan membuat file baru.
 2. Baca seluruh isi `errlog.md` secara utuh. Catat setiap entri, tanggal, path terkait, dan statusnya.
 3. Untuk setiap entri, telusuri file/kode/dokumen yang disebutkan atau yang paling relevan. Jangan mengandalkan ingatan.
-4. Tentukan akar masalah. Bedakan:
+4. Jika entri terkait TTS/audio, pastikan file provider memisahkan arahan style/delivery dari teks ucapan sesuai provider resmi: untuk Google AI Studio/Gemini, arahan pada `Style instructions:` dan narasi pada `Text:` di `generate-aistudio.md`; ElevenLabs memakai narasi + tag inline. Jangan menambah tag/arahan yang tidak didukung dokumentasi.
+5. Tentukan akar masalah. Bedakan:
    - sudah teratasi;
    - bisa diperbaiki sekarang dengan perubahan minimal;
    - perlu keputusan pengguna;
    - tidak dapat diverifikasi dengan sumber yang tersedia.
-5. Terapkan perbaikan hanya pada sumber masalah yang jelas dan dalam cakupan entri. Jangan memperluas perubahan ke file tidak terkait.
-6. Setelah perbaikan, verifikasi dengan pemeriksaan yang sesuai (analisis statis, tes yang relevan, atau pembacaan ulang file). Jangan klaim berhasil tanpa bukti.
-7. Perbarui `errlog.md`:
-   - hapus atau tandai entri yang sudah teratasi;
+6. Terapkan perbaikan hanya pada sumber masalah yang jelas dan dalam cakupan entri. Jangan memperluas perubahan ke file tidak terkait.
+7. Setelah perbaikan, verifikasi dengan pemeriksaan yang sesuai (analisis statis, tes yang relevan, atau pembacaan ulang file). Jangan klaim berhasil tanpa bukti.
+8. Perbarui `errlog.md`:
+   - hapus entri yang sudah teratasi dan terverifikasi;
    - pertahankan entri yang belum terselesaikan;
    - tambahkan catatan singkat hasil verifikasi bila perlu;
    - jangan menghapus riwayat yang masih relevan tanpa bukti.
-8. Jangan mengubah fakta, menambah klaim, atau mengarang hasil. Jika perbaikan memerlukan data yang tidak tersedia, laporkan sebagai `PERLU KEPUTUSAN` atau `BELUM TERSEDIA`.
+9. Jangan mengubah fakta, menambah klaim, atau mengarang hasil. Jika perbaikan memerlukan data yang tidak tersedia, laporkan sebagai `PERLU KEPUTUSAN` atau `BELUM TERSEDIA`.
 
 ## Batas perubahan
 
