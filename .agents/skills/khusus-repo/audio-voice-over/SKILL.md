@@ -304,7 +304,7 @@ Rekomendasi gender, shortlist kandidat, dan keputusan voice adalah catatan peren
 - Format tag benar untuk provider (`[...]` untuk ElevenLabs, `<...>` untuk Gemini); tidak ada campuran format atau tag antarprovider.
 - Semua file provider pada satu topik menyampaikan maksud performa yang sama; perbedaan hanya sintaks, format, atau mekanisme yang diwajibkan provider.
 - Perubahan emosi, penekanan, jeda, dan vokalisasi sesuai konteks; tidak ada arahan tambahan yang mengubah maksud naskah.
-- Paragraf dan jeda mengikuti alur wajar; jangan membuat paragraf berlebihan hanya untuk memperpanjang jeda.
+- `naskah.md` memakai paragraf dan jeda pada alur wajar; file `naskah-generate-audio/` satu blok tanpa paragraf. Jangan membuat paragraf berlebihan pada naskah hanya untuk memperpanjang jeda.
 - Setiap elemen yang tidak didukung provider dilaporkan sebagai keterbatasan, bukan diganti dengan emosi atau efek lain.
 - Pemeriksaan teks hanya boleh mengklaim konsistensi maksud dan penempatan arahan; jangan menyatakan audio identik tanpa generate dan mendengarkan.
 - Untuk Google AI Studio, `Style instructions` berisi arahan kontekstual bagi teks yang digenerate dan `Text` berisi naskah ucapan; arahan style tidak ikut dibacakan.
