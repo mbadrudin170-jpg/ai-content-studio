@@ -1,10 +1,10 @@
-Sebuah batu dari Jawa Timur. Simpan di sebuah museum di Kolkata, India. Usianya hampir seribu tahun. Dan yang membuatnya istimewa, batu ini menyimpan salah satu catatan terpenting tentang kehidupan Raja Airlangga.
+Sebuah batu dari Jawa Timur. Disimpan di sebuah museum di Kolkata, India. Usianya hampir seribu tahun. Dan yang membuatnya istimewa, batu ini menyimpan salah satu catatan terpenting tentang kehidupan Raja Airlangga.
 
 Tapi bagaimana sebuah prasasti dari Jawa bisa meninggalkan tanah air, dan berakhir ribuan kilometer jauhnya di India?
 
 Mari kita bahas.
 
-Prasasti ini dikenal dengan nama Prasasti Pucangan. Di kalangan akademik, ia juga disebut Calcutta Stone atau Kolkata Stone. Nama itu merujuk pada tempat penyimpanannya sekarang: Indian Museum di Kolkata.
+Prasasti ini dikenal dengan nama Pucangan. Di kalangan akademik, ia juga disebut Calcutta Stone atau Kolkata Stone. Nama itu merujuk pada tempat penyimpanannya sekarang: Indian Museum di Kolkata.
 
 Batu ini bukan sekadar relik kuno. Isinya adalah salah satu sumber dokumenter terpenting untuk memahami perjalanan hidup dan pemerintahan Raja Airlangga, salah satu raja terbesar dalam sejarah Jawa Timur.
 
@@ -12,7 +12,7 @@ Menurut kajian IIAS, atau International Institute for Asian Studies, prasasti in
 
 Dari prasasti ini, kita mengetahui kronologi pencapaian Airlangga, serta silsilah yang membentang hingga empat generasi. Itulah sebabnya prasasti ini sangat penting.
 
-Tulisan pada prasasti menceritakan kisah Airlangga. Kehancuran kerajaan pendahulunya, Dharmawangsa, pada tahun 1016. Setelah itu, Airlangga yang masih berusia sekitar 16 tahun menyingkir ke hutan untuk menjalani tapa berat. Kemudian ia dinobatkan sebagai raja, dan memulai perjuangan selama tujuh tahun untuk menyatukan kembali wilayah Jawa.
+Tulisan pada prasasti menceritakan kisah Airlangga. Kerajaan pendahulunya, Dharmawangsa, runtuh pada tahun 1016. Setelah itu, Airlangga yang masih berusia sekitar 16 tahun menyingkir ke hutan untuk menjalani tapa berat. Kemudian ia dinobatkan sebagai raja, dan memulai perjuangan selama tujuh tahun untuk menyatukan kembali wilayah Jawa.
 
 Tetapi perlu diingat: ini adalah narasi yang tertulis dalam prasasti, sebuah dokumen kerajaan yang juga berfungsi sebagai pujian dan legitimasi kekuasaan. Jadi, jangan anggap setiap detail sebagai laporan netral dari semua pihak.
 
@@ -24,7 +24,7 @@ Menurut kajian akademik, Mackenzie kemungkinan menemukan prasasti ini dalam perj
 
 Rincian penemuan, pengiriman, dan tanggal tiba prasasti di Kolkata masih belum diketahui secara pasti. Ada kemungkinan prasasti ikut dibawa kembali ke India pada Juli 1813 dengan kapal bernama Matilda, tetapi itu juga bukan kepastian.
 
-Jangan sampai mencampur perjalanan Prasasti Pucangan dengan Prasasti Sangguran. Keduanya adalah artefak berbeda. Sangguran dikirim ke Kolkata pada April 1813 sebagai hadiah dari Raffles kepada Lord Minto, lalu dibawa ke Skotlandia. Sedangkan Pucangan, jalur pengirimannya masih belum diketahui pasti, dan ia kini berada di Indian Museum, Kolkata.
+Jangan sampai mencampur perjalanan Prasasti Pucangan dengan Prasasti Sangguran. Keduanya adalah artefak berbeda. Sangguran dikirim ke Kolkata pada April 1813 sebagai hadiah dari Raffles kepada Lord Minto, lalu dibawa ke Skotlandia. Sedangkan untuk Pucangan, jalur pengirimannya masih belum diketahui pasti, dan ia kini berada di Indian Museum, Kolkata.
 
 Sekarang, tentang upaya pemulangan.
 
