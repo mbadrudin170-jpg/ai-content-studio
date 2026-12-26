@@ -34,7 +34,7 @@
 ## Batasan Produksi
 
 - Naskah ditulis untuk didengar, bukan dibaca; satu pembicara, Bahasa Indonesia.
-- Untuk video pendek: tanpa elipsis, tanpa baris kosong, satu blok teks berkesinambungan.
+- Untuk video pendek: tanpa elipsis; `naskah.md` memakai paragraf terpisah dengan baris kosong; file `naskah-generate-audio/` satu blok teks tanpa baris kosong.
 - Hook 0–3 detik langsung menyampaikan alasan kuat untuk menonton.
 - Setiap kalimat harus menambah fakta, konteks, atau perkembangan cerita; tidak ada pengisi durasi.
 - Akhiri dengan payoff yang memenuhi rasa penasaran yang dibangun hook.
