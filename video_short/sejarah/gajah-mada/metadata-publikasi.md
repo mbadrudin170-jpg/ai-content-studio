@@ -2,15 +2,15 @@
 
 ## Judul
 
-Gajah Mada dan Sumpah Palapa: Sumpah Penyatuan Nusantara
+Gajah Mada dan Sumpah Palapa: Apa yang Tercatat dalam Sejarah?
 
 ## Deskripsi
 
-Cerita singkat tentang Gajah Mada, Mahapatih Majapahit, dan Sumpah Palapa, sumpah penyatuan Nusantara yang tercatat dalam kitab Pararaton. Cocok untuk penonton umum yang ingin mengetahui tokoh sejarah Nusantara.
+Sumpah Palapa, ekspansi Majapahit, dan Perang Bubat menyimpan kisah yang tidak selalu sederhana. Kenali catatan Pararaton, perbedaan sumber sejarah, serta batas antara fakta, tafsir, dan tradisi.
 
 ## Tag
 
-gajahmada,sumpalapa,majapahit,nusantara,sejarah,sejarahindonesia,mahapatih,pararaton
+gajahmada,sumpahpalapa,majapahit,nusantara,sejarah,sejarahindonesia,mahapatih,pararaton,perangbubat
 
 ## Kategori
 
@@ -26,4 +26,4 @@ Bahasa Indonesia
 
 ## Durasi perkiraan
 
-±2–3 menit berdasarkan panjang naskah; durasi final mengikuti audio TTS.
+Sekitar 2 menit. Durasi final mengikuti tempo narasi TTS dan jeda penyampaian.
