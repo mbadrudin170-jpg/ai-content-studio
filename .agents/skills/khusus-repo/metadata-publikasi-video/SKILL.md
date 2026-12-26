@@ -42,4 +42,4 @@ Memastikan setiap konten memiliki file metadata khusus (misal `metadata.md`) ber
 11. Video panjang: platform publikasi hanya YouTube dan Facebook. Jangan membuat atau menyesuaikan metadata Shorts/TikTok untuk video panjang. Aturan tag TikTok pada nomor 8 berlaku untuk metadata video pendek/Shorts, bukan untuk video panjang.
 12. Facebook: tag dimasukkan langsung ke deskripsi; jangan membuat bagian tag terpisah.
 13. Deskripsi metadata tidak boleh memuat detail produksi (format, bahasa, durasi, dll.); hanya ringkasan isi dan kata kunci.
-14. YouTube: bagian Tag (pemisah koma) diisi sebanyak mungkin namun tetap relevan dengan topik.
+14. YouTube: bagian Tag diisi 10 tag relevan, dipisahkan koma dan tanpa tanda `#`. Jangan membatasi kolom Tag menjadi 5; ketentuan 3–5 hanya berlaku untuk hashtag di Deskripsi.

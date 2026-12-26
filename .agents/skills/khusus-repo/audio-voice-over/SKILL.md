@@ -24,6 +24,10 @@ Pola file yang harus diikuti di setiap topik `video_panjang/`:
 
 Topik yang sudah ada (`gajah-mada`) yang belum lengkap terhadap pola di atas wajib diperbarui agar konsisten dengan model `pola standar/`.
 
+## Kerangka file saat audit konten
+
+Saat command `/audit-konten` dijalankan, sebelum audit isi dimulai wajib disiapkan empat file generate: `generate-video/arahan-video.md`, `generate-video/arahan-animasi.md`, `naskah-generate-audio/generate-aistudio.md`, dan `naskah-generate-audio/generate-elevenlabs.md`, serta `konsep-audio.md` di root folder topik. Buat hanya file yang belum ada. Kedua file arahan dibuat dengan judul, status `BELUM DIISI`, dan heading minimal yang ditetapkan command; kedua file provider TTS dibuat benar-benar kosong (0 byte); `konsep-audio.md` dibuat dengan status `BELUM DIISI` serta kerangka minimal kebutuhan suara, kandidat voice, dan keputusan voice. Jangan menimpa atau mengosongkan file yang sudah ada. Verifikasi keberadaan semua file setelah pembuatan. File provider yang ada tetapi kosong berstatus `BELUM DIISI`, bukan `BELUM TERSEDIA`; keberadaan file kosong hanya memenuhi struktur, bukan kesiapan generate. Jika pembuatan atau verifikasi gagal, hentikan audit dan laporkan file yang gagal.
+
 ## Tujuan
 
 File di dalam `naskah-generate-audio/` adalah **input generate TTS** yang memisahkan arahan style/delivery dari teks yang dibacakan. Arahan dipilih berdasarkan situasi, konteks, tujuan narasi, suasana adegan, dan perkembangan emosi cerita. Jangan membuat arahan baru untuk setiap kalimat atau membagi naskah menjadi segmen tetap. Untuk Google AI Studio, gunakan `Style instructions` sebagai arahan kontekstual bagi teks yang sedang digenerate dan `Text` sebagai naskah ucapan. Provider lain mengikuti mekanisme resmi masing-masing.
@@ -65,7 +69,7 @@ Catatan: jangan memakai referensi `tag_voice.md` di root; file itu sudah tidak a
 
 ## Format file siap-generate
 
-- Simpan satu file per provider/situs di `<topik>/naskah-generate-audio/` dengan nama `generate-<provider>.md`, misalnya `generate-google-ai-studio.md` atau `generate-elevenlabs.md`.
+- Simpan satu file per provider/situs di `<topik>/naskah-generate-audio/`. Nama baku provider utama proyek ini adalah `generate-aistudio.md` untuk Google AI Studio dan `generate-elevenlabs.md` untuk ElevenLabs. Provider tambahan menggunakan `generate-<provider>.md`.
 - Semua provider memakai teks narasi dan maksud performa yang sama; yang berbeda hanya cara memasukkan arahan ke kontrol resmi provider.
 - Tentukan style berdasarkan situasi secara menyeluruh: siapa yang berbicara, kepada siapa, tujuan penyampaian, suasana adegan, bobot informasi, dan perkembangan emosi cerita dari awal hingga akhir. Arahan harus membuat narator terdengar merespons konteks, bukan membacakan seluruh naskah dengan nada datar.
 - **Jangan membuat style wajib per kalimat dan jangan membagi naskah menjadi segmen tetap.** Berikan arahan yang sesuai dengan situasi narasi. Jelaskan perjalanan delivery secara alami, misalnya tenang ketika memberi konteks, lebih tegang ketika konflik meningkat, lebih cepat saat aksi memuncak, lalu lebih lembut ketika refleksi atau penutup—hanya bila sesuai isi cerita.

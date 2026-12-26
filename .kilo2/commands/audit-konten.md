@@ -1,5 +1,5 @@
 ---
-description: Audit kelengkapan dan keselarasan dokumen video, metadata publikasi, naskah, TTS, visual, dan audio; buat hanya kerangka file generate yang belum tersedia.
+description: Audit kelengkapan dan keselarasan dokumen video, metadata publikasi, naskah, TTS, visual, dan audio; siapkan serta verifikasi file awal minimal sebelum audit.
 ---
 
 # Perintah: Audit Konten
@@ -14,7 +14,7 @@ Contoh pemanggilan:
 - `/audit-konten video_short/edukasi/angklung`
 - `/audit-konten video_panjang/sejarah-batik`
 
-Command ini mengaudit dan boleh membuat kerangka kosong untuk file generate yang diwajibkan tetapi belum tersedia. Command tidak mengisi naskah, riset, metadata, prompt, atau arahan produksi; tidak men-generate media.
+Command ini wajib menyiapkan dan memverifikasi file awal minimal sebelum audit isi. Command tidak mengisi naskah, riset, metadata, prompt, atau arahan produksi; tidak men-generate media.
 
 ## Argumen dan penentuan folder
 
@@ -27,22 +27,91 @@ Command ini mengaudit dan boleh membuat kerangka kosong untuk file generate yang
 7. Pastikan target berada di bawah `video_panjang/` atau `video_short/` dalam repository ini. Tolak path yang keluar dari kedua lokasi tersebut.
 8. Inventarisasi isi folder secara rekursif sebelum perubahan. Baca semua dokumen produksi relevan dan telusuri referensi silang.
 
-## Persiapan struktur generate
+## Gerbang wajib: persiapan file awal
 
-Jalankan setelah target dipastikan dan sebelum audit isi:
+Jalankan setelah target dipastikan dan sebelum membaca atau mengaudit isi dokumen. Tahap ini wajib selesai lebih dahulu; jangan melewatinya meskipun file produksi utama belum lengkap.
 
 1. Tentukan jenis konten dari path: `video_panjang/` atau `video_short/`. Jangan menebak jenis konten dari nama topik.
 2. Pastikan folder `generate-video/` dan `naskah-generate-audio/` tersedia.
-3. Untuk kedua jenis konten, pastikan file berikut tersedia:
+3. Untuk kedua jenis konten, wajib tersedia empat file generate berikut:
    - `generate-video/arahan-video.md`
    - `generate-video/arahan-animasi.md`
    - `naskah-generate-audio/generate-aistudio.md`
    - `naskah-generate-audio/generate-elevenlabs.md`
-4. Buat folder dan file yang benar-benar belum ada. Isi awal `arahan-video.md` dengan judul, status `BELUM DIISI`, serta heading `Panduan kontinuitas`, `Struktur adegan`, dan `Audit sinkronisasi`. Isi awal `arahan-animasi.md` dengan judul, status `BELUM DIISI`, serta heading `Gerak`, `Musik dan ambience`, `SFX`, dan `Sinkronisasi dan mixing`. Kedua file TTS dibuat kosong agar tidak ada komentar, heading, atau instruksi yang ikut tersalin sebagai ucapan.
-5. Jangan menimpa, mengosongkan, menggabungkan, memindahkan, mengganti nama, atau menghapus file/folder yang sudah ada. Jangan mengubah file legacy `arahan-voice/` atau `naskah-voice.md`; laporkan keberadaannya tanpa memindahkan atau menghapusnya.
-6. Jika file sudah ada, pertahankan isinya dan lanjutkan audit. Jika gagal membuat file, laporkan path dan error; jangan mengklaim struktur lengkap.
-7. Pembuatan hanya berlaku untuk empat file generate di atas. File lain yang hilang cukup dilaporkan; jangan membuat naskah, riset, metadata, brief, atau jawaban riset secara otomatis.
-8. Catat daftar file yang dibuat dan file yang sudah tersedia sebelum audit isi. File kerangka baru berstatus `BELUM DIISI`, bukan `LULUS` atau siap generate.
+4. Selain empat file tersebut, wajib tersedia `konsep-audio.md` di root folder topik.
+5. Buat hanya folder dan file yang belum ada. Gunakan isi awal minimal:
+   - `arahan-video.md`: judul, status `BELUM DIISI`, dan heading `Panduan kontinuitas`, `Struktur adegan`, serta `Audit sinkronisasi`.
+   - `arahan-animasi.md`: judul, status `BELUM DIISI`, dan heading `Gerak`, `Musik dan ambience`, `SFX`, serta `Sinkronisasi dan mixing`.
+   - Kedua file TTS: benar-benar kosong (0 byte), tanpa heading, komentar, placeholder, atau instruksi.
+   - `konsep-audio.md`: judul, status `BELUM DIISI`, heading `Kebutuhan Suara`, `Kandidat Voice untuk Dipilih`, dan `Keputusan Voice`; sertakan placeholder singkat untuk peran/karakter narator serta status voice belum dipilih.
+6. Lakukan pembuatan secara nyata melalui alat filesystem/terminal yang tersedia. Pola shell berikut dapat digunakan; setiap kondisi `test ! -e` memastikan file yang sudah ada tidak ditimpa:
+
+   ```sh
+   mkdir -p generate-video naskah-generate-audio
+
+   if [ ! -e generate-video/arahan-video.md ]; then
+     cat > generate-video/arahan-video.md <<'EOF'
+   # Arahan Video
+
+   Status: BELUM DIISI
+
+   ## Panduan kontinuitas
+
+   ## Struktur adegan
+
+   ## Audit sinkronisasi
+   EOF
+   fi
+
+   if [ ! -e generate-video/arahan-animasi.md ]; then
+     cat > generate-video/arahan-animasi.md <<'EOF'
+   # Arahan Animasi
+
+   Status: BELUM DIISI
+
+   ## Gerak
+
+   ## Musik dan ambience
+
+   ## SFX
+
+   ## Sinkronisasi dan mixing
+   EOF
+   fi
+
+   if [ ! -e naskah-generate-audio/generate-aistudio.md ]; then
+     : > naskah-generate-audio/generate-aistudio.md
+   fi
+
+   if [ ! -e naskah-generate-audio/generate-elevenlabs.md ]; then
+     : > naskah-generate-audio/generate-elevenlabs.md
+   fi
+
+   if [ ! -e konsep-audio.md ]; then
+     cat > konsep-audio.md <<'EOF'
+   # Konsep Audio
+
+   Status: BELUM DIISI
+
+   ## Kebutuhan Suara
+   - Peran narator:
+   - Karakter suara:
+   - Alasan:
+
+   ## Kandidat Voice untuk Dipilih
+   Status: Menunggu pilihan pengguna
+
+   ## Keputusan Voice
+   - Voice terpilih: Belum dipilih
+   - Disetujui pengguna: Belum
+   EOF
+   fi
+   ```
+7. Verifikasi keberadaan kelima file setelah pembuatan. Periksa juga ukuran kedua file TTS: file yang baru dibuat harus 0 byte; file yang sudah ada harus tetap dipertahankan apa adanya. Jangan menyimpulkan berhasil hanya dari perintah yang sudah dijalankan.
+8. Jika ada file yang gagal dibuat atau diverifikasi, laporkan path dan error, tandai persiapan `GAGAL`, dan hentikan command. Jangan mulai audit atau menyatakan struktur lengkap sebelum seluruh lima file terverifikasi.
+9. Jangan menimpa, mengosongkan, menggabungkan, memindahkan, mengganti nama, atau menghapus file/folder yang sudah ada. File legacy `arahan-voice/` atau `naskah-voice.md` hanya boleh dicatat keberadaannya; jangan mengubah atau memindahkannya.
+10. Pembuatan hanya berlaku untuk empat file generate dan satu file `konsep-audio.md` di atas. File lain yang hilang cukup dilaporkan; jangan membuat naskah, riset, metadata, brief, atau jawaban riset secara otomatis.
+11. Catat file yang baru dibuat dan file yang sudah tersedia. File kerangka baru berstatus `BELUM DIISI`, bukan `LULUS` atau siap generate. File TTS kosong adalah file yang sudah tersedia secara struktur, tetapi belum berisi materi untuk generate.
 
 ## Inventaris dan cakupan audit
 
@@ -76,7 +145,7 @@ Kerjakan tahap secara berurutan. Jika tahap berstatus `GAGAL` atau `PERLU KEPUTU
 - `LULUS`: seluruh kriteria tahap terpenuhi dan didukung bukti.
 - `GAGAL`: ditemukan ketidaksesuaian yang harus diperbaiki.
 - `PERLU KEPUTUSAN`: terdapat ambiguitas atau pertentangan yang membutuhkan keputusan pengguna.
-- `BELUM TERSEDIA`: file atau materi belum dibuat; jangan menganggapnya lulus.
+- `BELUM DIISI`: file sudah tersedia, tetapi masih kosong atau hanya berisi kerangka; jangan menganggapnya lulus atau siap generate.\n- `BELUM TERSEDIA`: file atau materi yang dibutuhkan memang belum tersedia; jangan menganggapnya lulus.
 
 Jika tahap berstatus `GAGAL` atau `PERLU KEPUTUSAN`, hentikan urutan audit pada tahap tersebut. Laporkan temuan dan diskusikan perbaikannya. Jangan melompati tahap atau meneruskan seolah-olah lulus. Status `BELUM TERSEDIA` bukan kelulusan; lanjutkan hanya pemeriksaan yang tidak bergantung pada file tersebut dan pertahankan statusnya di laporan. Setelah perbaikan disetujui dan dilakukan melalui instruksi terpisah, audit ulang tahap yang terdampak serta seluruh tahap berikutnya yang mungkin terpengaruh.
 
@@ -187,14 +256,19 @@ Kriteria `LULUS`: kerangka merupakan representasi akurat dari struktur dan alur 
 
 Setelah kerangka lulus:
 
-1. Inventarisasi semua file di folder `naskah-generate-audio/`. Periksa setiap file provider, bukan hanya satu file pilihan.
-2. Jika folder tidak ada atau belum berisi file, beri status `BELUM TERSEDIA`; jangan mengarang file atau menyatakan TTS siap. Catat bahwa file provider masih perlu dibuat sebelum generate.
-3. Untuk setiap file TTS, baca dokumentasi tag resmi provider yang sesuai secara lengkap, termasuk file di folder `tag/`. Baca seluruh referensi tag wajib yang ditetapkan skill.
-4. Cocokkan seluruh kata narasi dengan `naskah-tts.md`. Narasi harus identik; tag resmi inline boleh menjadi tambahan sesuai mekanisme provider, tetapi tidak boleh mengubah kata-kata yang diucapkan.
-5. Periksa tag: valid untuk provider/model, benar-benar didukung dokumentasi, diletakkan pada bagian yang tepat, tidak berlebihan, dan tidak mencampur sintaks antarprovider.
-6. Pastikan semua file provider mewakili arahan penyampaian universal yang sama. Perbedaan hanya boleh pada sintaks tag atau mekanisme provider, bukan maksud emosi, delivery, jeda, penekanan, tempo, atau urutan penyampaian.
-7. Pastikan file siap-tempel hanya berisi narasi dan tag TTS resmi inline. Tidak boleh ada heading, metadata, nama model/voice, instruksi, penjelasan teknis, JSON, contoh, atau arahan visual/musik/editing.
-8. Laporkan setiap file secara terpisah dengan status dan bukti. Jangan mengubah file secara otomatis.
+1. Inventarisasi semua file di folder `naskah-generate-audio/`, terutama `generate-aistudio.md` dan `generate-elevenlabs.md`. Periksa setiap file provider, bukan hanya satu file pilihan.
+2. Folder dan kedua file provider wajib sudah dibuat pada Gerbang persiapan file awal. Jika masih hilang, tandai persiapan `GAGAL`; jangan menganggapnya sekadar materi TTS yang belum tersedia dan jangan melewati kewajiban pembuatan awal.
+3. Bedakan status file dengan tegas:
+   - File ada tetapi 0 byte: `BELUM DIISI`. Jangan membuat isi TTS secara otomatis pada tahap audit, jangan menyebutnya hilang, dan jangan menyatakan TTS siap.
+   - File ada dan berisi materi: audit isinya seperti biasa.
+   - File hilang setelah gerbang persiapan: `GAGAL` pada persiapan struktur; laporkan path dan error.
+   Tetap periksa file provider lain yang sudah berisi materi meskipun salah satu file masih kosong.
+4. Untuk setiap file TTS yang berisi materi, baca dokumentasi tag resmi provider yang sesuai secara lengkap, termasuk file di folder `tag/`. Baca seluruh referensi tag wajib yang ditetapkan skill.
+5. Cocokkan seluruh kata narasi dengan `naskah-tts.md`. Narasi harus identik; tag resmi inline boleh menjadi tambahan sesuai mekanisme provider, tetapi tidak boleh mengubah kata-kata yang diucapkan.
+6. Periksa tag: valid untuk provider/model, benar-benar didukung dokumentasi, diletakkan pada bagian yang tepat, tidak berlebihan, dan tidak mencampur sintaks antarprovider.
+7. Pastikan semua file provider mewakili arahan penyampaian universal yang sama. Perbedaan hanya boleh pada sintaks tag atau mekanisme provider, bukan maksud emosi, delivery, jeda, penekanan, tempo, atau urutan penyampaian.
+8. Pastikan file siap-tempel mengikuti format resmi masing-masing provider. Jangan memasukkan metadata, instruksi pemilihan voice, JSON, contoh, atau arahan visual/musik/editing ke teks yang akan dibacakan.
+9. Laporkan setiap file secara terpisah dengan status dan bukti. Jangan mengubah atau mengisi file secara otomatis. File berstatus `BELUM DIISI` menghalangi kesimpulan siap generate.
 
 Kriteria `LULUS`: seluruh file TTS yang tersedia sesuai naskah, tag, provider, dan aturan. Jika belum ada file TTS, tahap ini tetap `BELUM TERSEDIA` dan status kesiapan generate keseluruhan tidak boleh dinyatakan siap.
 
@@ -233,7 +307,7 @@ Gunakan skill `.agents/skills/khusus-repo/metadata-publikasi-video/SKILL.md`. Au
 2. Baca seluruh metadata dan cocokkan judul, deskripsi, hashtag, Tag, kategori, playlist, dan caption dengan naskah final serta `riset-sumber.md`.
 3. **Judul:** menarik dan spesifik, memancing rasa ingin tahu, tidak menyesatkan, tidak menjanjikan isi yang tidak dibahas, dan janji utama terpenuhi pada 20 detik pertama.
 4. **Deskripsi:** merangkum isi dengan menarik, memberi konteks dan kata kunci alami, bukan menyalin naskah. Tidak boleh memuat klaim yang melampaui naskah/riset atau detail produksi yang dilarang skill metadata.
-5. **YouTube:** blok Deskripsi wajib diakhiri 3–5 hashtag relevan, dipisahkan dari isi deskripsi dengan satu baris kosong. Bagian `Tag` wajib terpisah, dipisahkan koma, tanpa `#`, dan tetap relevan.
+5. **YouTube:** blok Deskripsi wajib diakhiri 3–5 hashtag relevan, dipisahkan dari isi deskripsi dengan satu baris kosong. Bagian `Tag` wajib terpisah dan berisi 10 tag relevan, dipisahkan koma tanpa `#`. Jangan membatasi kolom `Tag` menjadi 5; batas 3–5 hanya berlaku untuk hashtag di Deskripsi.
 6. **Facebook:** hashtag/tag yang relevan berada langsung di deskripsi; jangan membuat bagian `Tag` terpisah.
 7. **TikTok:** hashtag lowercase, tanpa spasi, kata digabung sesuai aturan skill metadata; jangan menerapkan format TikTok pada platform lain.
 8. Periksa kategori terhadap daftar kategori platform yang ditetapkan skill. Playlist hanya wajib bila konten memang masuk seri/topik yang tersedia. Caption harus sesuai naskah dan standar arahan video.
@@ -246,7 +320,7 @@ Kriteria `LULUS`: metadata lengkap untuk platform yang dituju, menarik tanpa cli
 
 Mulai hanya setelah audit riset, naskah, kerangka, TTS, arahan video, arahan animasi, dan metadata diperiksa. Status `BELUM TERSEDIA` atau `BELUM DIISI` tidak boleh disamakan dengan `LULUS`.
 
-1. Baca `konsep-audio.md` di folder topik jika tersedia. Baca `referensi-voice.md` di root repository sebelum menyebut kandidat voice dari katalog.
+1. Baca `konsep-audio.md` di folder topik yang sudah disiapkan pada gerbang awal. Jika file belum tersedia, tandai persiapan `GAGAL`. Baca `referensi-voice.md` di root repository sebelum menyebut kandidat voice dari katalog.
 2. Periksa `naskah-tts.md` dan file provider di `naskah-generate-audio/`. Teks yang dibacakan harus sesuai `naskah-tts.md`; arahan style/delivery mengikuti mekanisme resmi provider.
 3. Jika voice belum diputuskan, gunakan skill audio untuk menyusun shortlist 3–5 kandidat yang relevan dan minta pengguna memilih. Jangan mengarang nama, gender, karakter, pitch, atau atribut voice; gunakan atribut katalog yang sudah diverifikasi.
 4. Petakan delivery berdasarkan situasi cerita: hook, konteks, penjelasan, konflik, klimaks, refleksi, dan penutup bila bagian tersebut memang ada. Jangan membuat style wajib per kalimat atau membagi naskah menjadi segmen tetap.
@@ -256,7 +330,7 @@ Mulai hanya setelah audit riset, naskah, kerangka, TTS, arahan video, arahan ani
 
 ## Batas perubahan dan tindakan
 
-- Perintah ini boleh membuat hanya empat kerangka file generate yang belum tersedia sebagaimana dijelaskan pada bagian Persiapan struktur generate. Pembuatan file tidak berarti isinya telah diaudit.
+- Perintah ini boleh membuat hanya empat file generate dan satu `konsep-audio.md` yang belum tersedia sebagaimana dijelaskan pada Gerbang persiapan file awal. Pembuatan file tidak berarti isinya telah diaudit atau siap generate.
 - Jangan menimpa, mengosongkan, memindahkan, mengganti nama, atau menghapus file yang sudah ada.
 - Jangan memperbaiki atau menulis ulang klaim, riset, naskah, metadata, prompt, atau arahan produksi secara otomatis. Sajikan bukti dan usulan koreksi; tunggu instruksi penerapan pengguna.
 - Jangan men-generate audio, gambar, animasi, atau video.

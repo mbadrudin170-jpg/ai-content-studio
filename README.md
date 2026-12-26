@@ -10,29 +10,47 @@ Materi video panjang disimpan di `video_panjang/`, sedangkan Shorts mandiri disi
 video_panjang/
 └── kertas/
     ├── kerangka.md
-    ├── naskah-voice.md
+    ├── naskah.md
+    ├── naskah-tts.md
+    ├── konsep-audio.md
+    ├── naskah-generate-audio/
+    │   ├── generate-aistudio.md
+    │   └── generate-elevenlabs.md
+    ├── generate-video/
+    │   ├── arahan-video.md
+    │   └── arahan-animasi.md
     └── riset-sumber.md  # bila diperlukan
 
 video_short/
-└── cara-kerja-layar-hp/
-    ├── kerangka.md
-    ├── metadata-publikasi.md
-    ├── naskah-voice.md
-    └── riset-sumber.md
+└── edukasi/
+    └── cara-kerja-layar-hp/
+        ├── kerangka.md
+        ├── naskah.md
+        ├── naskah-tts.md
+        ├── konsep-audio.md
+        ├── naskah-generate-audio/
+        │   ├── generate-aistudio.md
+        │   └── generate-elevenlabs.md
+        ├── generate-video/
+        │   ├── arahan-video.md
+        │   └── arahan-animasi.md
+        ├── metadata-publikasi.md
+        └── riset-sumber.md
 ```
 
 - `kerangka.md`: kerangka cerita/brief dan status produksi sebelum naskah final; berguna untuk topik kompleks.
-- `naskah-voice.md`: hanya teks ucapan final untuk generator suara.
-- `arahan-video.md`: arahan visual per adegan/shot, dikaitkan dengan kutipan voice yang identik; dibuat setelah naskah final dan tidak semua topik memilikinya.
-- `arahan-animasi.md` (bila dipakai): pelengkap gerakan, musik latar, ambience, SFX, sinkronisasi, dan mixing; tidak menyalin storyboard atau prompt visual dari `arahan-video.md`.
-- `arahan-audio.md` (bila dipakai): arahan suara dan delivery per bagian; bukan file TTS final. File siap-generate tetap di `arahan-voice/`.
-- `arahan-voice/` (bila sudah dibuat): folder file TTS final per provider, satu file per provider (mis. `arahan-audio-google.md`, `arahan-audio-elevenlabs.md`). File ini berisi narasi final yang sama dengan `naskah-voice.md` ditambah tag TTS resmi inline bila diperlukan. Tidak boleh ada heading, judul, metadata, nama provider/model, instruksi pemilihan suara, penjelasan teknis, JSON, contoh, atau arahan visual/musik/editing; file langsung siap ditempel ke generator. Tag ditempel inline sebelum ucapan.
+- `naskah.md`: naskah master yang menjadi sumber kebenaran fakta, konteks, dan alur.
+- `naskah-tts.md`: adaptasi lisan dari naskah master untuk kebutuhan pengucapan; tidak boleh mengubah fakta atau makna.
+- `konsep-audio.md`: catatan kebutuhan suara, kandidat voice, dan keputusan pemilihan voice. `/audit-konten` membuat kerangka minimal jika file belum ada.
+- `naskah-generate-audio/`: folder input TTS per provider. Nama bakunya `generate-aistudio.md` untuk Google AI Studio dan `generate-elevenlabs.md` untuk ElevenLabs. Saat `/audit-konten` dijalankan, kedua file dibuat kosong (0 byte) jika belum ada; isi materi TTS ditambahkan pada tahap produksi berikutnya.
+- `generate-video/arahan-video.md`: arahan visual per adegan/shot yang dikaitkan dengan kutipan voice persis. `/audit-konten` membuat kerangka minimal jika file belum ada; isi produksi disusun setelah naskah final.
+- `generate-video/arahan-animasi.md`: pelengkap gerakan, musik latar, ambience, SFX, sinkronisasi, dan mixing; tidak menyalin storyboard atau prompt visual. `/audit-konten` membuat kerangka minimal jika file belum ada.
 - `metadata-publikasi.md` (bila ada): metadata publikasi seperti judul, deskripsi, tag, kategori, playlist, subtitle, dan durasi perkiraan untuk topik yang siap dipublikasikan.
 - `riset-sumber.md`: catatan verifikasi, data, referensi, dan sumber; digunakan bila diperlukan.
 
 ## Alur produksi empat tahap
 
-1. **Naskah:** riset, verifikasi fakta, susun kerangka, tulis, revisi, dan finalkan `naskah-voice.md`. Jangan membuat arahan visual pada tahap ini.
+1. **Naskah:** riset, verifikasi fakta, susun kerangka, tulis, revisi, dan finalkan `naskah.md` serta adaptasi lisannya di `naskah-tts.md`. Jangan membuat arahan visual pada tahap ini.
 2. **Arahan video:** setelah naskah dinyatakan final, baca naskah lengkap dan susun `arahan-video.md` beserta storyboard, kontinuitas, dan prompt visual.
 3. **Analisis keselarasan:** audit kedua file secara menyeluruh. Periksa kecocokan kutipan secara persis, cakupan narasi, makna adegan, timing, fakta, dan kontinuitas. Perbaiki bagian yang gagal lalu ulangi audit sampai lulus.
 4. **Generate dan editing:** hanya mulai setelah tahap analisis berstatus `LULUS`. Generate voice dan visual, sinkronkan, lalu edit menjadi video panjang master.
@@ -65,7 +83,7 @@ Jangan membuat folder `shorts/`. Materi teks Shorts mandiri disimpan di dalam fo
 ## Standar konten
 
 - Bahasa Indonesia dan satu pembicara sebagai default. Jika ada beberapa karakter, setiap dialog harus memiliki identitas pembicara yang jelas.
-- Tag audio hanya digunakan bila diperlukan dan harus mengikuti daftar resmi di folder `tag/`. Baca seluruh isi file tersebut sebelum membuat atau mengubah file TTS final di `arahan-voice/`; tag ditempel inline sebelum bagian ucapan yang dipengaruhi. Dokumentasi tag dan panduan penggunaannya tetap di `tag/`, bukan di file siap-generate.
+- Tag audio hanya digunakan bila diperlukan dan harus mengikuti dokumentasi resmi di folder `tag/`. Baca seluruh isi file provider yang relevan sebelum membuat atau mengubah materi di `naskah-generate-audio/`; gunakan nama file provider baku dan jangan mencampur sintaks antarprovider. Dokumentasi tag dan panduan penggunaannya tetap di `tag/`, bukan di teks ucapan.
 - Naskah terdengar seperti seseorang berbicara langsung kepada pendengar, bukan membacakan artikel.
 - Pembahasan harus runtut, cukup konteks, dan tidak mengulang demi durasi.
 - Klaim faktual wajib diverifikasi dan dapat ditelusuri ke sumber.
