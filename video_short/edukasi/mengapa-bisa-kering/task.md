@@ -28,14 +28,14 @@ Status hanya boleh menjadi **SELESAI** setelah hasil tugas diperiksa dan bukti p
 | ----- | ----------------------------------------------------- | ---------------------- | -------------------------------------------------------- |
 | `T00` | Persiapan folder dan task.md                          | **SELESAI**            | task.md                                                  |
 | `T01` | Brief, audiens, dan sudut cerita                      | **BELUM DIMULAI**      | task.md; kerangka.md                                     |
-| `T02` | Riset dan verifikasi fakta                            | **BELUM DIMULAI**      | riset-sumber.md                                          |
+| `T02` | Riset dan verifikasi fakta                            | **GAGAL**              | gudang-riset.md — FAO + AHDB dibaca penuh; klaim inti naskah tidak didukung sumber yang ada. Detail lihat laporan audit. |
 | `T03` | Kerangka cerita                                       | **BELUM DIMULAI**      | kerangka.md                                              |
-| `T04` | Naskah master                                         | **PERLU AUDIT**        | naskah.md — `naskah.md` sudah ada, tetapi belum diaudit. |
+| `T04` | Naskah master                                         | **GAGAL**              | naskah.md — diaudit; klaim faktual inti tidak didukung riset. Detail lihat laporan audit. |
 | `T05` | Konsep audio dan keputusan voice                      | **BELUM DIMULAI**      | konsep-audio.md                                          |
 | `T06` | Naskah TTS per provider                               | **BELUM DIMULAI**      | naskah-generate-audio/                                   |
 | `T07` | Arahan visual per adegan                              | **BELUM DIMULAI**      | generate-video/arahan-video.md                           |
 | `T08` | Arahan animasi dan audio pendukung                    | **BELUM DIMULAI**      | generate-video/arahan-animasi.md                         |
-| `T09` | Audit kesiapan sebelum generate                       | **BELUM DIMULAI**      | /audit-konten                                            |
+| `T09` | Audit kesiapan sebelum generate                       | **GAGAL**              | /audit-konten — gerbang Tahap 1 riset GAGAL, audit dihentikan. Detail lihat laporan audit. |
 | `T10` | Generate audio voice-over                             | **BELUM DIVERIFIKASI** | aset audio lokal                                         |
 | `T11` | Pemeriksaan hasil audio                               | **BELUM DIVERIFIKASI** | audio final lokal                                        |
 | `T12` | Generate visual dan animasi                           | **BELUM DIVERIFIKASI** | aset visual lokal                                        |
