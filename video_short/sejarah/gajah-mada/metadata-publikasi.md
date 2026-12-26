@@ -26,4 +26,4 @@ Bahasa Indonesia
 
 ## Durasi perkiraan
 
-±2 menit
+±2–3 menit berdasarkan panjang naskah; durasi final mengikuti audio TTS.
