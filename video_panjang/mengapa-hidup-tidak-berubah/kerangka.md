@@ -8,7 +8,7 @@
 - **Sudut cerita:** perjalanan Arman yang berulang kali berjanji berubah, mencoba rencana besar, lalu memahami mengapa tindakan kecil yang realistis lebih mudah dipertahankan.
 - **Cakupan:** janji yang berulang; target terlalu berat; pola tindakan sehari-hari; contoh Rian; pengaruh lingkungan; hasil yang lambat terlihat; kegagalan dan kembali memulai; perubahan identitas melalui tindakan; refleksi penutup.
 - **Format:** video panjang storytelling motivasi.
-- **Sumber inspirasi:** *Atomic Habits* — James Clear.
+- **Sumber inspirasi:** _Atomic Habits_ — James Clear.
 - **Asumsi:** Arman dan Rian adalah karakter fiktif. Cerita bukan biografi atau kejadian nyata.
 
 ## Inti konflik

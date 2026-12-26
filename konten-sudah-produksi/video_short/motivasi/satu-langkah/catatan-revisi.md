@@ -19,4 +19,3 @@ Catatan ini menyimpan masalah dan pelajaran dari revisi konten agar kesalahan ya
 - Hasil: Empat bagian menggunakan ungkapan yang lebih umum dan lebih langsung tanpa mengubah inti cerita.
 - Pelajaran: Saat memeriksa naskah untuk audiens umum, periksa bukan hanya apakah kalimat dapat dipahami, tetapi juga apakah pilihan katanya akrab saat didengar dan apakah gagasan disampaikan secara langsung. Sederhanakan bagian yang berpotensi menghambat pemahaman tanpa menghilangkan karakter narasi.
 - Status evaluasi: Revisi bahasa sudah diterapkan. Kemudahan pemahaman dan dampaknya terhadap retensi belum diuji melalui umpan balik atau data publikasi.
-

@@ -11,13 +11,13 @@
 
 Status: Menunggu pilihan pengguna
 
-| Voice | Gender | Persona | Pitch | Alasan cocok |
-| ----- | ------ | ------- | ----- | ------------ |
-| Riko | Laki-laki | Confident and clear | Deep | Penceritaan sejarah yang berwibawa, cocok untuk narator dokumenter |
-| Charon | Laki-laki | Informative | Lower | Dokumenter dan penjelasan sejarah, nada informatif yang stabil |
-| Enya | Perempuan | Direct and professional | Medium | Dokumenter dan penjelasan profesional, suara profesional dan jelas |
-| Tari | Perempuan | Confident and clear | Medium | Narator informatif dan percaya diri, cocok untuk konten fakta sejarah |
-| Sadaltager | Laki-laki | Knowledgeable | Middle | Pencerita berpengetahuan, nada yang menonjolkan keahlian |
+| Voice      | Gender    | Persona                 | Pitch  | Alasan cocok                                                          |
+| ---------- | --------- | ----------------------- | ------ | --------------------------------------------------------------------- |
+| Riko       | Laki-laki | Confident and clear     | Deep   | Penceritaan sejarah yang berwibawa, cocok untuk narator dokumenter    |
+| Charon     | Laki-laki | Informative             | Lower  | Dokumenter dan penjelasan sejarah, nada informatif yang stabil        |
+| Enya       | Perempuan | Direct and professional | Medium | Dokumenter dan penjelasan profesional, suara profesional dan jelas    |
+| Tari       | Perempuan | Confident and clear     | Medium | Narator informatif dan percaya diri, cocok untuk konten fakta sejarah |
+| Sadaltager | Laki-laki | Knowledgeable           | Middle | Pencerita berpengetahuan, nada yang menonjolkan keahlian              |
 
 Rekomendasi utama untuk diuji: Riko — karakter "Confident and clear" dengan pitch "Deep" paling sesuai untuk narasi dokumenter sejarah yang membutuhkan kejelasan dan wibawa.
 

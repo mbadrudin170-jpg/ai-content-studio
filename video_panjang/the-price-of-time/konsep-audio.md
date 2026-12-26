@@ -14,7 +14,7 @@ Status: BELUM DIISI
 Status: Menunggu pilihan pengguna
 
 | Voice | Gender | Persona | Pitch | Alasan cocok |
-|-------|--------|---------|-------|--------------|
+| ----- | ------ | ------- | ----- | ------------ |
 |       |        |         |       |              |
 
 ## Keputusan Voice

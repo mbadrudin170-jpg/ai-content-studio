@@ -20,6 +20,7 @@ Jangan menggabungkan pertanyaan yang belum terjawab dalam satu prompt. Jangan me
 ## Memilih skill sesuai format
 
 Tentukan format berdasarkan pilihan pengguna atau root folder proyek yang telah dipastikan, lalu baca skill yang relevan sebelum melakukan riset:
+
 - Folder di bawah `video_short/`: gunakan skill produksi video pendek.
 - Folder di bawah `video_panjang/`: gunakan skill produksi video panjang.
 - Keduanya: gunakan skill pertanyaan, riset, dan verifikasi fakta serta sumber.
@@ -52,6 +53,7 @@ Jangan menganggap video panjang sebagai format default. Jika pengguna memilih vi
 Jangan menentukan duplikasi hanya dari kemiripan kata atau topik. Baca pertanyaan lama beserta hasil risetnya, lalu nilai apakah pertanyaan baru meminta jawaban dengan maksud dan ruang lingkup yang sama.
 
 Bandingkan setidaknya:
+
 - Inti yang ditanyakan dan jenis jawaban yang diharapkan.
 - Objek, tokoh, tempat, atau peristiwa yang dibahas.
 - Batas geografis, periode waktu, kelompok/populasi, kondisi, dan pengecualian.
@@ -65,6 +67,7 @@ Kelompokkan hasil pemeriksaan ke dalam tiga kondisi berikut.
 Anggap duplikat jika redaksi berbeda tetapi maksud, objek, konteks, dan ruang lingkup jawabannya sama. Contohnya, pertanyaan lama dan pertanyaan baru hanya berbeda susunan kata, tetapi keduanya meminta fakta yang sama untuk cakupan yang sama.
 
 Tindakan:
+
 1. Jangan membuat entri Q baru atau hasil R baru.
 2. Jangan mengulang riset yang sudah memadai.
 3. Beri tahu pengguna bahwa pertanyaan sudah tercatat, sebutkan ID Q dan R, serta tunjukkan bagian/file tempat hasilnya tersimpan.
@@ -77,6 +80,7 @@ Gunakan kondisi ini jika inti pertanyaannya tetap sama, tetapi pengguna menambah
 Contoh: pertanyaan lama meneliti keberadaan laut secara umum, lalu pengguna menambahkan wilayah Sulawesi sebagai contoh wilayah yang perlu diperiksa. Ini **bukan duplikat** karena cakupan geografisnya bertambah dan bukti khusus Sulawesi tetap harus dicari.
 
 Tindakan:
+
 1. Jangan mengganti atau menghapus teks pertanyaan asli.
 2. Catat redaksi pertanyaan lanjutan persis seperti yang disampaikan pengguna pada entri Q lama, di bagian `Variasi/Pertanyaan Lanjutan`, disertai tanggal dan konteks tambahan.
 3. Tambahkan bagian `Riset Tambahan — [konteks baru]` pada entri R yang sama. Lakukan pencarian dan verifikasi khusus untuk konteks baru; jangan sekadar menambahkan kata atau klaim tanpa bukti.
@@ -90,6 +94,7 @@ Gunakan kondisi ini jika tambahan konteks mengubah cakupan secara material sehin
 Contoh: pertanyaan lama meneliti keberadaan laut secara umum, sedangkan pertanyaan baru secara khusus meneliti kondisi geografis atau jenis laut di Sulawesi sebagai bahasan tersendiri. Jangan melewatinya hanya karena kalimatnya mirip dengan pertanyaan lama.
 
 Tindakan:
+
 1. Buat Q baru di `gudang-pertanyaan.md` dan R baru yang berpasangan di `gudang-riset.md`.
 2. Simpan redaksi pertanyaan baru secara utuh.
 3. Cantumkan relasi ke Q/R lama sebagai `Pertanyaan terkait`, tetapi jangan menggabungkan jawaban atau mengubah pertanyaan lama.
@@ -157,31 +162,38 @@ Tambahkan hasil pada `gudang-riset.md` dengan format yang konsisten:
 - Status riset: Terverifikasi / Sebagian terverifikasi / Diperdebatkan / Belum terverifikasi
 
 ### Jawaban ringkas
+
 [Jawaban langsung berdasarkan bukti, beserta batas kepastiannya.]
 
 ### Riwayat Pertanyaan Lanjutan dan Riset Tambahan
+
 [Gunakan hanya jika ada perluasan konteks pada Q/R yang sama. Catat redaksi pertanyaan pengguna, tanggal, konteks tambahan, alasan digabung, dan ringkasan riset tambahan. Jangan menimpa jawaban atau bukti awal.]
 
 ### Temuan Potensial Konten
-| ID | Kandidat temuan | Informasi dan bukti dari sumber | Potensi sudut konten | Status verifikasi |
-|---|---|---|---|---|
-| P-001 | ... | [judul sumber, penerbit/penulis, tanggal, URL, bagian/paragraf yang mendukung] | [alasan temuan menarik atau berguna untuk konten] | Terverifikasi / Perlu verifikasi silang / Diperdebatkan / Belum terverifikasi |
+
+| ID    | Kandidat temuan | Informasi dan bukti dari sumber                                                | Potensi sudut konten                              | Status verifikasi                                                             |
+| ----- | --------------- | ------------------------------------------------------------------------------ | ------------------------------------------------- | ----------------------------------------------------------------------------- |
+| P-001 | ...             | [judul sumber, penerbit/penulis, tanggal, URL, bagian/paragraf yang mendukung] | [alasan temuan menarik atau berguna untuk konten] | Terverifikasi / Perlu verifikasi silang / Diperdebatkan / Belum terverifikasi |
 
 [Catat setiap kandidat yang benar-benar layak. Jika setelah seluruh sumber diperiksa tidak ada temuan tambahan yang memadai, tulis: "Tidak ditemukan temuan potensial tambahan yang cukup didukung sumber."]
 
 ### Temuan dan bukti untuk pertanyaan utama
-| ID | Klaim/temuan | Status | Bukti dan batasan |
-|---|---|---|---|
-| F-001 | ... | Terverifikasi / Sebagian / Diperdebatkan / Belum terverifikasi | ... |
+
+| ID    | Klaim/temuan | Status                                                         | Bukti dan batasan |
+| ----- | ------------ | -------------------------------------------------------------- | ----------------- |
+| F-001 | ...          | Terverifikasi / Sebagian / Diperdebatkan / Belum terverifikasi | ...               |
 
 ### Perbedaan atau kekosongan bukti
+
 [Catat sumber yang bertentangan, hal yang belum diketahui, dan pertanyaan yang belum terjawab. Tulis "Tidak ditemukan" hanya setelah pemeriksaan yang memadai.]
 
 ### Sumber
+
 1. [Judul] — [penerbit/penulis], [tanggal publikasi jika tersedia]. Jenis: [primer/sekunder]. Mendukung: [ID klaim atau kandidat]. URL: [tautan].
 2. ...
 
 ### Batas penggunaan
+
 [Hal yang aman dinyatakan, hal yang harus diberi konteks, dan klaim yang tidak boleh dinyatakan sebagai fakta.]
 ```
 
@@ -198,6 +210,7 @@ Jangan menulis status "Terverifikasi" jika sumber hanya berupa snippet, sumber t
 ## Verifikasi dan laporan
 
 Sebelum selesai, baca ulang kedua file dan pastikan:
+
 - Format video dan folder konten sesuai pilihan atau konteks pengguna.
 - Pertanyaan asli tersimpan persis dan tidak diubah oleh redaksi lanjutan.
 - Pemeriksaan duplikasi membandingkan maksud serta cakupan, bukan kemiripan kata saja.

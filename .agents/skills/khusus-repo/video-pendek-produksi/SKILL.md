@@ -30,7 +30,6 @@ Untuk video pendek, setiap topik wajib memiliki file berikut agar konsisten:
 - `naskah-generate-audio/generate-aistudio.md`
 - `naskah-generate-audio/generate-elevenlabs.md`
 
-
 ## Tujuan
 
 Memandu produksi YouTube Shorts mandiri yang padat informasi, mudah dipahami, dan mempertahankan perhatian sejak detik pertama. Setiap kalimat harus menambah fakta, konteks penting, perkembangan cerita, konflik, atau payoff; hapus pengulangan dan kalimat pengisi.

@@ -62,13 +62,13 @@ Lakukan setelah target dan prasyarat dipastikan, tetapi sebelum audit isi. Tujua
 
 Pastikan folder `generate-video/` dan `naskah-generate-audio/` tersedia. Untuk setiap topik, pastikan lima path berikut ada:
 
-| Path | Isi awal jika belum ada |
-|---|---|
-| `generate-video/arahan-video.md` | Judul `# Arahan Video`, status `BELUM DIISI`, heading `Panduan Kontinuitas`, `Struktur Adegan`, dan `Audit Sinkronisasi`. |
-| `generate-video/arahan-animasi.md` | Judul `# Arahan Animasi`, status `BELUM DIISI`, heading `Gerak`, `Musik dan Ambience`, `SFX`, serta `Sinkronisasi dan Mixing`. |
-| `naskah-generate-audio/generate-aistudio.md` | File kosong, 0 byte. |
-| `naskah-generate-audio/generate-elevenlabs.md` | File kosong, 0 byte. |
-| `konsep-audio.md` | Judul `# Konsep Audio`, status `BELUM DIISI`, serta bagian `Kebutuhan Suara`, `Kandidat Voice untuk Dipilih`, dan `Keputusan Voice`. Catat bahwa voice belum dipilih/disetujui. |
+| Path                                           | Isi awal jika belum ada                                                                                                                                                         |
+| ---------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `generate-video/arahan-video.md`               | Judul `# Arahan Video`, status `BELUM DIISI`, heading `Panduan Kontinuitas`, `Struktur Adegan`, dan `Audit Sinkronisasi`.                                                       |
+| `generate-video/arahan-animasi.md`             | Judul `# Arahan Animasi`, status `BELUM DIISI`, heading `Gerak`, `Musik dan Ambience`, `SFX`, serta `Sinkronisasi dan Mixing`.                                                  |
+| `naskah-generate-audio/generate-aistudio.md`   | File kosong, 0 byte.                                                                                                                                                            |
+| `naskah-generate-audio/generate-elevenlabs.md` | File kosong, 0 byte.                                                                                                                                                            |
+| `konsep-audio.md`                              | Judul `# Konsep Audio`, status `BELUM DIISI`, serta bagian `Kebutuhan Suara`, `Kandidat Voice untuk Dipilih`, dan `Keputusan Voice`. Catat bahwa voice belum dipilih/disetujui. |
 
 ### 4.2 Aturan pembuatan dan verifikasi
 
@@ -95,19 +95,19 @@ Klasifikasikan setiap artefak:
 
 Panduan penentuan file:
 
-| Artefak | Pemeriksaan |
-|---|---|
-| `naskah.md` | Naskah master; sumber kebenaran fakta, konteks, dan alur. Wajib diperiksa. |
-| `riset-sumber.md` | Periksa jika konten memuat klaim faktual; ikuti kewajiban pola standar untuk jenis konten terkait. |
-| `kerangka.md` | Cocokkan struktur dan urutan pembahasan dengan naskah terbaru. |
-| `konsep-audio.md` | Catatan kebutuhan suara, kandidat voice, dan keputusan voice; bukan teks yang dibacakan. |
-| `naskah-generate-audio/` | Periksa semua file provider yang tersedia, bukan hanya satu pilihan. |
-| `generate-video/arahan-video.md` | Arahan storyboard/visual dan pemicu SFX yang harus tepat mengikuti ucapan. |
-| `generate-video/arahan-animasi.md` | Pelengkap gerak, musik, ambience, SFX umum, realisasi teknis audio, sinkronisasi, dan mixing. |
-| `metadata.md` | Metadata video panjang. |
-| `metadata-publikasi.md` | Metadata video pendek. |
-| `brief.md`, `pertanyaan/`, `riset/` | Periksa sesuai pola standar, kebutuhan riset, dan skill jenis konten. |
-| `catatan-revisi.md` | Baca bila tersedia. Jangan membuat file kosong; pembuatan dan pemeliharaannya mengikuti aturan/skill produksi. |
+| Artefak                             | Pemeriksaan                                                                                                    |
+| ----------------------------------- | -------------------------------------------------------------------------------------------------------------- |
+| `naskah.md`                         | Naskah master; sumber kebenaran fakta, konteks, dan alur. Wajib diperiksa.                                     |
+| `riset-sumber.md`                   | Periksa jika konten memuat klaim faktual; ikuti kewajiban pola standar untuk jenis konten terkait.             |
+| `kerangka.md`                       | Cocokkan struktur dan urutan pembahasan dengan naskah terbaru.                                                 |
+| `konsep-audio.md`                   | Catatan kebutuhan suara, kandidat voice, dan keputusan voice; bukan teks yang dibacakan.                       |
+| `naskah-generate-audio/`            | Periksa semua file provider yang tersedia, bukan hanya satu pilihan.                                           |
+| `generate-video/arahan-video.md`    | Arahan storyboard/visual dan pemicu SFX yang harus tepat mengikuti ucapan.                                     |
+| `generate-video/arahan-animasi.md`  | Pelengkap gerak, musik, ambience, SFX umum, realisasi teknis audio, sinkronisasi, dan mixing.                  |
+| `metadata.md`                       | Metadata video panjang.                                                                                        |
+| `metadata-publikasi.md`             | Metadata video pendek.                                                                                         |
+| `brief.md`, `pertanyaan/`, `riset/` | Periksa sesuai pola standar, kebutuhan riset, dan skill jenis konten.                                          |
+| `catatan-revisi.md`                 | Baca bila tersedia. Jangan membuat file kosong; pembuatan dan pemeliharaannya mengikuti aturan/skill produksi. |
 
 Jika dokumen tidak tersedia, bedakan antara file yang benar-benar wajib, kondisional, dan tidak diperlukan. Jangan menyebut dokumen kondisional yang tidak relevan sebagai kegagalan.
 
@@ -290,17 +290,17 @@ Mulai laporan dengan identitas target: path folder, jenis konten, jalur produksi
 
 ### 10.1 Ringkasan status
 
-| Tahap | Artefak/area | Status | Temuan utama |
-|---|---|---|---|
-| Persiapan | Struktur lima file awal | ... | File baru, file lama, dan hasil verifikasi |
-| 1 | Riset dan sumber | ... | ... |
-| 2 | Naskah master | ... | ... |
-| 3 | Kerangka | ... | ... |
-| 4 | TTS dan delivery provider | ... | ... |
-| 5 | Arahan video | ... | ... |
-| 6 | Arahan animasi/audio adegan | ... | ... |
-| 7 | Metadata publikasi | ... | ... |
-| Akhir | Konsep/arahan audio | ... | ... |
+| Tahap     | Artefak/area                | Status | Temuan utama                               |
+| --------- | --------------------------- | ------ | ------------------------------------------ |
+| Persiapan | Struktur lima file awal     | ...    | File baru, file lama, dan hasil verifikasi |
+| 1         | Riset dan sumber            | ...    | ...                                        |
+| 2         | Naskah master               | ...    | ...                                        |
+| 3         | Kerangka                    | ...    | ...                                        |
+| 4         | TTS dan delivery provider   | ...    | ...                                        |
+| 5         | Arahan video                | ...    | ...                                        |
+| 6         | Arahan animasi/audio adegan | ...    | ...                                        |
+| 7         | Metadata publikasi          | ...    | ...                                        |
+| Akhir     | Konsep/arahan audio         | ...    | ...                                        |
 
 ### 10.2 Detail temuan
 

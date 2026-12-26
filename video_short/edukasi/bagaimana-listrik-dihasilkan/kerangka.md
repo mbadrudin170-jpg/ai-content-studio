@@ -18,42 +18,49 @@ Penonton dapat memahami hubungan antara putaran turbin, generator, panel surya, 
 ## Struktur cerita
 
 ### 1. Hook — Putaran mesin menjadi listrik
+
 - **Tujuan:** Membuka dengan hubungan yang tidak langsung terlihat: gerakan mesin dapat menghasilkan listrik.
 - **Narasi:** Di banyak pembangkit, putaran mesin menghasilkan listrik. Bagaimana caranya?
 - **Durasi perkiraan:** 0–5 detik.
 - **Klaim terkait:** Generator mengubah energi mekanis menjadi listrik.
 
 ### 2. Pembangkit listrik tenaga uap
+
 - **Tujuan:** Memberi contoh jalur pembangkitan yang mudah divisualisasikan.
 - **Narasi:** Panas mengubah air menjadi uap bertekanan; uap memutar turbin, kemudian poros turbin memutar generator. Panas dapat berasal dari pembakaran bahan bakar atau reaksi nuklir.
 - **Durasi perkiraan:** 5–19 detik.
 - **Klaim terkait:** Turbin uap dan generator.
 
 ### 3. Cara kerja generator
+
 - **Tujuan:** Menjelaskan mengapa putaran generator menghasilkan arus.
 - **Narasi:** Rotor memutar medan magnet di dekat kumparan kawat; perubahan medan magnet menimbulkan arus listrik melalui induksi elektromagnetik.
 - **Durasi perkiraan:** 19–29 detik.
 - **Klaim terkait:** Induksi elektromagnetik pada generator.
 
 ### 4. Turbin air dan angin
+
 - **Tujuan:** Menunjukkan bahwa tidak semua turbin harus digerakkan uap.
 - **Narasi:** Air yang mengalir dan angin dapat memutar turbin secara langsung.
 - **Durasi perkiraan:** 29–37 detik.
 - **Klaim terkait:** Turbin hidroelektrik dan turbin angin.
 
 ### 5. Jalur berbeda: panel surya
+
 - **Tujuan:** Mengoreksi anggapan bahwa semua pembangkit membutuhkan turbin.
 - **Narasi:** Sel fotovoltaik mengubah cahaya matahari langsung menjadi listrik arus searah; inverter mengubahnya menjadi arus bolak-balik.
 - **Durasi perkiraan:** 37–49 detik.
 - **Klaim terkait:** Efek fotovoltaik dan fungsi inverter.
 
 ### 6. Dari pembangkit ke rumah
+
 - **Tujuan:** Menutup alur dari pembangkitan ke penggunaan.
 - **Narasi:** Jaringan menyalurkan listrik; transformator menaikkan tegangan untuk transmisi jarak jauh dan menurunkannya sebelum distribusi ke rumah.
 - **Durasi perkiraan:** 49–62 detik.
 - **Klaim terkait:** Jaringan listrik dan transformator.
 
 ### 7. Payoff
+
 - **Tujuan:** Merangkum bahwa sumber energi dan teknologi pembangkitan berbeda, tetapi energi dikonversi lalu listrik disalurkan.
 - **Narasi:** Sumber energi bisa berbeda-beda, tetapi listrik sampai ke rumah setelah energi diubah melalui teknologi pembangkit dan disalurkan lewat jaringan.
 - **Durasi perkiraan:** 62–70 detik.

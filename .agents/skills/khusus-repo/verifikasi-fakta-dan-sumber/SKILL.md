@@ -161,7 +161,6 @@ Bagian ini wajib diterapkan ketika mencari ide berita, membahas peristiwa terbar
 
 Jumlah sumber bukan jaminan kebenaran. Kualitas, independensi, kewenangan, dan bukti yang benar-benar dibaca tetap lebih penting daripada banyaknya tautan.
 
-
 ## Pemeriksaan klaim dan data
 
 Periksa setiap klaim faktual secara terpisah, bukan hanya menilai naskah secara keseluruhan.

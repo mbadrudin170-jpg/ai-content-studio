@@ -11,14 +11,14 @@ Kapal kuno Dong Son di Bac Ninh baru ditemukan karena seluruh struktur kapal ter
 
 ### Temuan dan bukti
 
-| ID | Klaim/temuan | Status | Bukti dan batasan |
-|---|---|---|---|
-| F-001 | Kapal ditemukan di alas kolam ikan, kedalaman sekitar 4 meter (13 kaki) | Terverifikasi | The History Blog (25 Mar 2025): "Two ancient wooden boats... have been found under a fishpond in Thuan Thanh... Discovered at a depth of 13 feet." VietnamPlus (24 Des 2026): lokasi di Cua Nghe area, Ha Man/Song Lieu ward, Bac Ninh. |
-| F-002 | Tersembunyi tanpa indikasi di permukaan; baru terlihat saat warga menggali kolam ikan | Terverifikasi | The History Blog (25 Mar 2025): "boats first came to light in December 2024 when a local man uncovered the top edges of them while digging down into an old fish pond to restore it to function." DTI News (20 Okt 2026): "farmer was renovating a fish pond in Cong Ha neighbourhood." |
-| F-003 | Lokasi adalah tepi alur sungai purba, terendam sedimen selama ~1.800–2.000 tahun | Terverifikasi | VietnamPlus (24 Des 2026): "Preliminary geological research indicates that the boats lay along the edge of an ancient riverbed." Tuoi Tre (24 Des 2026): lokasi di Ha Man, Bac Ninh; Dau River area. The History Blog: fishpond "on the Dau River about half a mile from the ancient citadel of Luy Lau." |
-| F-004 | Kondisi airlogam (waterlogged) melindungi kayu dari kerusakan selama berabad-abad | Terverifikasi | Tuoi Tre (24 Des 2026): "Waterlogged wood can easily shrink, crack and become deformed when it loses moisture." Kapal harus dibasahi terus-menerus untuk mencegah kerusakan cepat. |
-| F-005 | Penggalian darurat dilakukan Maret–April 2025 oleh Institute of Archaeology VASS | Terverifikasi | VietnamPlus (24 Des 2026): "the institute had been working with the local Department of Culture, Sports and Tourism... to excavate the Cua Nghe area since early 2025, following a decision on emergency excavation." The History Blog: emergency excavation began March 3, 2025; excavation until April 3, 2025. |
-| F-006 | Sumber tidak sebutkan alasan pasti mengapa kapal ditinggalkan dan terendam | Belum terverifikasi | Tuoi Tre (24 Des 2026): "Researchers have established the boats' age but still need to determine... why the vessels were abandoned and how they became buried." |
+| ID    | Klaim/temuan                                                                          | Status              | Bukti dan batasan                                                                                                                                                                                                                                                                                                 |
+| ----- | ------------------------------------------------------------------------------------- | ------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| F-001 | Kapal ditemukan di alas kolam ikan, kedalaman sekitar 4 meter (13 kaki)               | Terverifikasi       | The History Blog (25 Mar 2025): "Two ancient wooden boats... have been found under a fishpond in Thuan Thanh... Discovered at a depth of 13 feet." VietnamPlus (24 Des 2026): lokasi di Cua Nghe area, Ha Man/Song Lieu ward, Bac Ninh.                                                                           |
+| F-002 | Tersembunyi tanpa indikasi di permukaan; baru terlihat saat warga menggali kolam ikan | Terverifikasi       | The History Blog (25 Mar 2025): "boats first came to light in December 2024 when a local man uncovered the top edges of them while digging down into an old fish pond to restore it to function." DTI News (20 Okt 2026): "farmer was renovating a fish pond in Cong Ha neighbourhood."                           |
+| F-003 | Lokasi adalah tepi alur sungai purba, terendam sedimen selama ~1.800–2.000 tahun      | Terverifikasi       | VietnamPlus (24 Des 2026): "Preliminary geological research indicates that the boats lay along the edge of an ancient riverbed." Tuoi Tre (24 Des 2026): lokasi di Ha Man, Bac Ninh; Dau River area. The History Blog: fishpond "on the Dau River about half a mile from the ancient citadel of Luy Lau."         |
+| F-004 | Kondisi airlogam (waterlogged) melindungi kayu dari kerusakan selama berabad-abad     | Terverifikasi       | Tuoi Tre (24 Des 2026): "Waterlogged wood can easily shrink, crack and become deformed when it loses moisture." Kapal harus dibasahi terus-menerus untuk mencegah kerusakan cepat.                                                                                                                                |
+| F-005 | Penggalian darurat dilakukan Maret–April 2025 oleh Institute of Archaeology VASS      | Terverifikasi       | VietnamPlus (24 Des 2026): "the institute had been working with the local Department of Culture, Sports and Tourism... to excavate the Cua Nghe area since early 2025, following a decision on emergency excavation." The History Blog: emergency excavation began March 3, 2025; excavation until April 3, 2025. |
+| F-006 | Sumber tidak sebutkan alasan pasti mengapa kapal ditinggalkan dan terendam            | Belum terverifikasi | Tuoi Tre (24 Des 2026): "Researchers have established the boats' age but still need to determine... why the vessels were abandoned and how they became buried."                                                                                                                                                   |
 
 ### Perbedaan atau kekosongan bukti
 
@@ -47,16 +47,16 @@ Kapal kuno Bac Ninh diklasifikasikan berbeda-beda oleh para ahli. Klasifikasi ya
 
 ### Temuan dan bukti
 
-| ID | Klaim/temuan | Status | Bukti dan batasan |
-|---|---|---|---|
-| F-001 | Kapal adalah katamaran / double-hulled boat, dua hull terpisah berfungsi sebagai pontoon | Sebagian terverifikasi | VietnamPlus / Vietnam.vn (citing Kemenbudpar 05 Des 2025): "type of catamaran... two remaining hull sections... functioning as two pontoons supporting the entire superstructure." Jerusalem Post (11 Mei 2025): "twin-hulled boat designed to carry goods," two intact blocks 2.3 m apart. Tuoi Tre (24 Des 2026): tidak menyebutkat kata "catamaran" secara eksplisit, hanya dua hull Dong Son. |
-| F-002 | Dr. Ha Van Can (VASS) mengklasifikasikan sementara sebagai "dugout with extended plank sides" | Terverifikasi (klasifikasi sementara) | VietnamPlus (24 Des 2026): "He said the vessel had been tentatively classified as a 'dugout with extended plank sides'." |
-| F-003 | Nguyen Viet (Center for Southeast Asian Prehistory): "pontoon-style vessels" | Terverifikasi | VietnamPlus (24 Des 2026): Nguyen Viet said the boats were, in fact, pontoon-style vessels. |
-| F-004 | Prof. Dun He (Wuhan University of Technology): "rare double-hulled craft" | Terverifikasi | VietnamPlus (24 Des 2026): Professor Dun He suggested that the find was a rare double-hulled craft. |
-| F-005 | Superstructure hilang sepenuhnya, mungkin karena dibongkar | Terverifikasi | Vietnam.vn (Kemenbudpar, 05 Des 2025): "The superstructure has been completely lost (possibly due to dismantling)." Jerusalem Post: "The upper structure of the ancient boats was lost, possibly due to being disassembled." |
-| F-006 | Terbuat sepenuhnya dari kayu, tanpa besi pada struktur dan pengait | Terverifikasi | Vietnam.vn (Kemenbudpar, 05 Des 2025): "built entirely of wood, without the use of iron in its structural and connecting parts." |
-| F-007 | Setiap hull >16 m panjang, terpisah 2,3 m, 6 kompartemen, 7–8 lapis papan | Terverifikasi | VietnamPlus (24 Des 2026): each more than 16m long. Jerusalem Post: two intact blocks 2.3 m apart, six compartments, 7–8 layers of planks. |
-| F-008 | Pendapat usia abad 11–14 M (Ly–Tran), tidak setelah abad 15 M — bertentangan dengan C14 abad 2–3 M | Diperdebatkan | Jerusalem Post (11 Mei 2025): "opinions that the boat dates from the 11th century to the 14th century... cannot be later than the 15th century." VietnamPlus: C14 by ANU and University of Tokyo placed hulls in 2nd–3rd centuries AD. |
+| ID    | Klaim/temuan                                                                                       | Status                                | Bukti dan batasan                                                                                                                                                                                                                                                                                                                                                                                 |
+| ----- | -------------------------------------------------------------------------------------------------- | ------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| F-001 | Kapal adalah katamaran / double-hulled boat, dua hull terpisah berfungsi sebagai pontoon           | Sebagian terverifikasi                | VietnamPlus / Vietnam.vn (citing Kemenbudpar 05 Des 2025): "type of catamaran... two remaining hull sections... functioning as two pontoons supporting the entire superstructure." Jerusalem Post (11 Mei 2025): "twin-hulled boat designed to carry goods," two intact blocks 2.3 m apart. Tuoi Tre (24 Des 2026): tidak menyebutkat kata "catamaran" secara eksplisit, hanya dua hull Dong Son. |
+| F-002 | Dr. Ha Van Can (VASS) mengklasifikasikan sementara sebagai "dugout with extended plank sides"      | Terverifikasi (klasifikasi sementara) | VietnamPlus (24 Des 2026): "He said the vessel had been tentatively classified as a 'dugout with extended plank sides'."                                                                                                                                                                                                                                                                          |
+| F-003 | Nguyen Viet (Center for Southeast Asian Prehistory): "pontoon-style vessels"                       | Terverifikasi                         | VietnamPlus (24 Des 2026): Nguyen Viet said the boats were, in fact, pontoon-style vessels.                                                                                                                                                                                                                                                                                                       |
+| F-004 | Prof. Dun He (Wuhan University of Technology): "rare double-hulled craft"                          | Terverifikasi                         | VietnamPlus (24 Des 2026): Professor Dun He suggested that the find was a rare double-hulled craft.                                                                                                                                                                                                                                                                                               |
+| F-005 | Superstructure hilang sepenuhnya, mungkin karena dibongkar                                         | Terverifikasi                         | Vietnam.vn (Kemenbudpar, 05 Des 2025): "The superstructure has been completely lost (possibly due to dismantling)." Jerusalem Post: "The upper structure of the ancient boats was lost, possibly due to being disassembled."                                                                                                                                                                      |
+| F-006 | Terbuat sepenuhnya dari kayu, tanpa besi pada struktur dan pengait                                 | Terverifikasi                         | Vietnam.vn (Kemenbudpar, 05 Des 2025): "built entirely of wood, without the use of iron in its structural and connecting parts."                                                                                                                                                                                                                                                                  |
+| F-007 | Setiap hull >16 m panjang, terpisah 2,3 m, 6 kompartemen, 7–8 lapis papan                          | Terverifikasi                         | VietnamPlus (24 Des 2026): each more than 16m long. Jerusalem Post: two intact blocks 2.3 m apart, six compartments, 7–8 layers of planks.                                                                                                                                                                                                                                                        |
+| F-008 | Pendapat usia abad 11–14 M (Ly–Tran), tidak setelah abad 15 M — bertentangan dengan C14 abad 2–3 M | Diperdebatkan                         | Jerusalem Post (11 Mei 2025): "opinions that the boat dates from the 11th century to the 14th century... cannot be later than the 15th century." VietnamPlus: C14 by ANU and University of Tokyo placed hulls in 2nd–3rd centuries AD.                                                                                                                                                            |
 
 ### Perbedaan atau kekosongan bukti
 
@@ -94,22 +94,22 @@ Tidak, bukan kapal tempur. Tiga sumber yang dibaca secara konsisten mengklasifik
 
 ### Temuan Potensial Konten
 
-| ID | Kandidat temuan | Informasi dan bukti dari sumber | Potensi sudut konten | Status verifikasi |
-|---|---|---|---|---|
-| P-001 | Kapal unik di dunia — twin-hulled/catamaran pertama kali ditemukan di Vietnam dan possibly dunia | Jerusalem Post (11 Mei 2025): "This shipbuilding technique is considered unprecedented, having never been recorded before in Vietnam or worldwide." VietnamPlus: "rare double-hulled craft." | Sudahalah unikan teknologi kapal kuno ini; hook menarik untuk video sejarah | Terverifikasi |
-| P-002 | Terdapat burn marks (tanda kebakaran) pada hull kapal | Jerusalem Post (11 Mei 2025): "Archaeologists confirmed that many burn marks appeared on the hull of the ancient boats... may indicate signs of fire damage." | Misteri apakah kebakaran adalah penyebab kapal ditinggalkan/terendam | Perlu verifikasi silak |
-| P-003 | Lebih dari 5.000 fragmen biji-bijian dan buah ditemukan dalam kompartemen hull | VietnamPlus (24 Des 2026): Dr. Ha Van Can menganalisis "wood and more than 5,000 fragments of seeds, fruits and other plant materials found within the hulls." | Petunjuk tentang jenis cargo yang diangkut kapal; dapat dibangun narasi perdagangan | Terverifikasi |
-| P-004 | Lokasi dekat Luy Lau — pusat politik, perdagangan, dan pertukaran internasional abad 2–3 M | VietnamPlus (24 Des 2026): "Luy Lau–Dau River area... a vital centre of politics, trade, culture and exchange." The History Blog (25 Mar 2025): "suggests the vessels were involved in the transport of goods along the major trade network." | Konteks perdagangan internasional yang menjadikan kapal ini penting | Terverifikasi |
-| P-005 | Superstructure hilang, mungkin karena dibongkar | Jerusalem Post (11 Mei 2025): "The upper structure of the ancient boats was lost, possibly due to being disassembled." Vietnam.vn (Kemenbudpar, 05 Des 2025): "The superstructure has been completely lost (possibly due to dismantling)." | Mengapa bagian atas hilang; rekonstruksi sulit dilakukan | Terverifikasi |
-| P-006 | Terbuat sepenuhnya dari kayu tanpa besi pada struktur dan pengait | Vietnam.vn (citing Kemenbudpar, 05 Des 2025): "built entirely of wood, without the use of iron in its structural and connecting parts." | Detail teknik pembuatan kuno yang unik | Terverifikasi |
+| ID    | Kandidat temuan                                                                                  | Informasi dan bukti dari sumber                                                                                                                                                                                                               | Potensi sudut konten                                                                | Status verifikasi      |
+| ----- | ------------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- | ---------------------- |
+| P-001 | Kapal unik di dunia — twin-hulled/catamaran pertama kali ditemukan di Vietnam dan possibly dunia | Jerusalem Post (11 Mei 2025): "This shipbuilding technique is considered unprecedented, having never been recorded before in Vietnam or worldwide." VietnamPlus: "rare double-hulled craft."                                                  | Sudahalah unikan teknologi kapal kuno ini; hook menarik untuk video sejarah         | Terverifikasi          |
+| P-002 | Terdapat burn marks (tanda kebakaran) pada hull kapal                                            | Jerusalem Post (11 Mei 2025): "Archaeologists confirmed that many burn marks appeared on the hull of the ancient boats... may indicate signs of fire damage."                                                                                 | Misteri apakah kebakaran adalah penyebab kapal ditinggalkan/terendam                | Perlu verifikasi silak |
+| P-003 | Lebih dari 5.000 fragmen biji-bijian dan buah ditemukan dalam kompartemen hull                   | VietnamPlus (24 Des 2026): Dr. Ha Van Can menganalisis "wood and more than 5,000 fragments of seeds, fruits and other plant materials found within the hulls."                                                                                | Petunjuk tentang jenis cargo yang diangkut kapal; dapat dibangun narasi perdagangan | Terverifikasi          |
+| P-004 | Lokasi dekat Luy Lau — pusat politik, perdagangan, dan pertukaran internasional abad 2–3 M       | VietnamPlus (24 Des 2026): "Luy Lau–Dau River area... a vital centre of politics, trade, culture and exchange." The History Blog (25 Mar 2025): "suggests the vessels were involved in the transport of goods along the major trade network." | Konteks perdagangan internasional yang menjadikan kapal ini penting                 | Terverifikasi          |
+| P-005 | Superstructure hilang, mungkin karena dibongkar                                                  | Jerusalem Post (11 Mei 2025): "The upper structure of the ancient boats was lost, possibly due to being disassembled." Vietnam.vn (Kemenbudpar, 05 Des 2025): "The superstructure has been completely lost (possibly due to dismantling)."    | Mengapa bagian atas hilang; rekonstruksi sulit dilakukan                            | Terverifikasi          |
+| P-006 | Terbuat sepenuhnya dari kayu tanpa besi pada struktur dan pengait                                | Vietnam.vn (citing Kemenbudpar, 05 Des 2025): "built entirely of wood, without the use of iron in its structural and connecting parts."                                                                                                       | Detail teknik pembuatan kuno yang unik                                              | Terverifikasi          |
 
 ### Temuan dan bukti untuk pertanyaan utama
 
-| ID | Klaim/temuan | Status | Bukti dan batasan |
-|---|---|---|---|
-| F-001 | Kapal kuno Bac Ninh adalah twin-hulled boat untuk carry goods (transportasi barang), bukan kapal tempur | Terverifikasi | Jerusalem Post (11 Mei 2025): "a type of twin-hulled boat designed to carry goods." VietnamPlus (24 Des 2026): menyoroti "waterborne transport and regional cultural exchange," "history of inland waterway transport." The History Blog (25 Mar 2025): "involved in the transport of goods." |
-| F-002 | Tidak ada senjata atau perlengkapan militer yang ditemukan pada kapal | Belum terverifikasi | Tidak ada sumber yang dibaca menyebutkan adanya atau tidak adanya senjata; tidak dapat menyimpulkan "tidak ada" hanya karena tidak disebutkan. |
-| F-003 | Fungsi pasti kapal belum ditetapkan; beberapa interpretasi masih spekulatif | Terverifikasi | Jerusalem Post (11 Mei 2025): Prof. Dun He stated certain interpretations "remained speculative as they were based solely on photographs from the site, particularly... the vessel's intended function." VietnamPlus: interpretasi teknik pembuatan dan fungsi perlu verifikasi langsung. |
+| ID    | Klaim/temuan                                                                                            | Status              | Bukti dan batasan                                                                                                                                                                                                                                                                             |
+| ----- | ------------------------------------------------------------------------------------------------------- | ------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| F-001 | Kapal kuno Bac Ninh adalah twin-hulled boat untuk carry goods (transportasi barang), bukan kapal tempur | Terverifikasi       | Jerusalem Post (11 Mei 2025): "a type of twin-hulled boat designed to carry goods." VietnamPlus (24 Des 2026): menyoroti "waterborne transport and regional cultural exchange," "history of inland waterway transport." The History Blog (25 Mar 2025): "involved in the transport of goods." |
+| F-002 | Tidak ada senjata atau perlengkapan militer yang ditemukan pada kapal                                   | Belum terverifikasi | Tidak ada sumber yang dibaca menyebutkan adanya atau tidak adanya senjata; tidak dapat menyimpulkan "tidak ada" hanya karena tidak disebutkan.                                                                                                                                                |
+| F-003 | Fungsi pasti kapal belum ditetapkan; beberapa interpretasi masih spekulatif                             | Terverifikasi       | Jerusalem Post (11 Mei 2025): Prof. Dun He stated certain interpretations "remained speculative as they were based solely on photographs from the site, particularly... the vessel's intended function." VietnamPlus: interpretasi teknik pembuatan dan fungsi perlu verifikasi langsung.     |
 
 ### Perbedaan atau kekosongan bukti
 
@@ -146,20 +146,20 @@ Berdasarkan hasil analisis carbon-14 (C14) terbaru yang disajikan pada Konferens
 
 ### Temuan Potensial Konten
 
-| ID | Kandidat temuan | Informasi dan bukti dari sumber | Potensi sudut konten | Status verifikasi |
-|---|---|---|---|---|
-| P-007 | Kapal berusia abad 2–3 M, sekitar 2.000 tahun | VietnamPlus (24 Des 2026): "Radiocarbon dating by two independent laboratories, at the Australian National University and the University of Tokyo, placed the hulls in the 2nd–3rd centuries AD." Vietnam.vn/Công Luận (22 Des 2026): C14 di dua lab independen menetapkan abad II–III sau Công Nguyên. | Hook usia "2.000 tahun" untuk video sejarah | Terverifikasi |
-| P-008 | Usia dengan rentang ±200 tahun, sekitar 1.800 tahun | Postingan Facebook (dong.the.emp): hasil C14 konferensi 2026 = 1800 tahun (+- 200 tahun). | Rentang usia yang lebih spesifik | Perlu verifikasi silak |
-| P-009 | Awalnya diperkirakan abad 11–14 M (Lý–Trần) sebelum C14 akhir | Jerusalem Post (11 Mei 2025): opinions date boat from 11th–14th century. Baobacninhtv (14 Nov 2025): assumed theory era 11th–14th century (Trần dynasty). | Konflik pendapat ahli sebelum vs setelah C14 | Terverifikasi (sebagai pendapat ahli, bukan fakta usia) |
-| P-010 | Awalnya (Oktober 2025) belum ada hasil C14 untuk menetapkan usia | Dân Trí (17 Okt 2025): 2 sumber tin mengatakan belum ada hasil C14 untuk khẳng định chính xác niên đại. | Perkembangan pengetahuan seiring waktu | Terverifikasi |
+| ID    | Kandidat temuan                                                  | Informasi dan bukti dari sumber                                                                                                                                                                                                                                                                         | Potensi sudut konten                         | Status verifikasi                                       |
+| ----- | ---------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------- | ------------------------------------------------------- |
+| P-007 | Kapal berusia abad 2–3 M, sekitar 2.000 tahun                    | VietnamPlus (24 Des 2026): "Radiocarbon dating by two independent laboratories, at the Australian National University and the University of Tokyo, placed the hulls in the 2nd–3rd centuries AD." Vietnam.vn/Công Luận (22 Des 2026): C14 di dua lab independen menetapkan abad II–III sau Công Nguyên. | Hook usia "2.000 tahun" untuk video sejarah  | Terverifikasi                                           |
+| P-008 | Usia dengan rentang ±200 tahun, sekitar 1.800 tahun              | Postingan Facebook (dong.the.emp): hasil C14 konferensi 2026 = 1800 tahun (+- 200 tahun).                                                                                                                                                                                                               | Rentang usia yang lebih spesifik             | Perlu verifikasi silak                                  |
+| P-009 | Awalnya diperkirakan abad 11–14 M (Lý–Trần) sebelum C14 akhir    | Jerusalem Post (11 Mei 2025): opinions date boat from 11th–14th century. Baobacninhtv (14 Nov 2025): assumed theory era 11th–14th century (Trần dynasty).                                                                                                                                               | Konflik pendapat ahli sebelum vs setelah C14 | Terverifikasi (sebagai pendapat ahli, bukan fakta usia) |
+| P-010 | Awalnya (Oktober 2025) belum ada hasil C14 untuk menetapkan usia | Dân Trí (17 Okt 2025): 2 sumber tin mengatakan belum ada hasil C14 untuk khẳng định chính xác niên đại.                                                                                                                                                                                                 | Perkembangan pengetahuan seiring waktu       | Terverifikasi                                           |
 
 ### Temuan dan bukti untuk pertanyaan utama
 
-| ID | Klaim/temuan | Status | Bukti dan batasan |
-|---|---|---|---|
-| F-001 | Usia perkiraan kapal: abad 2–3 M (sekitar 2.000 tahun) | Sebagian terverifikasi | VietnamPlus (24 Des 2026): C14 by ANU and University of Tokyo placed hulls in 2nd–3rd centuries AD. Vietnam.vn/Công Luận (22 Des 2026): kedua lab independen menetapkan abad II–III. Tidak ada tahun tunggal, hanya rentang abad; error margin tidak disebutkan dalam sumber yang dibaca. |
-| F-002 | Pendapat usia abad 11–14 M bertentangan dengan C14 abad 2–3 M | Terverifikasi (sebagai perbedaan pendapat) | Jerusalem Post (11 Mei 2025): opinions 11th–14th century, Ly–Tran dynasties. VietnamPlus: C14 placed hulls in 2nd–3rd centuries AD. Perbedaan belum direkonsiliasi dalam sumber yang dibaca. |
-| F-003 | Penemuan kapal terjadi awal 2025 (Desember 2024 menurut The History Blog) | Terverifikasi | The History Blog (25 Mar 2025): boats first came to light in December 2024. VietnamPlus (24 Des 2026): discovered last year (relative to Dec 2026). |
+| ID    | Klaim/temuan                                                              | Status                                     | Bukti dan batasan                                                                                                                                                                                                                                                                         |
+| ----- | ------------------------------------------------------------------------- | ------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| F-001 | Usia perkiraan kapal: abad 2–3 M (sekitar 2.000 tahun)                    | Sebagian terverifikasi                     | VietnamPlus (24 Des 2026): C14 by ANU and University of Tokyo placed hulls in 2nd–3rd centuries AD. Vietnam.vn/Công Luận (22 Des 2026): kedua lab independen menetapkan abad II–III. Tidak ada tahun tunggal, hanya rentang abad; error margin tidak disebutkan dalam sumber yang dibaca. |
+| F-002 | Pendapat usia abad 11–14 M bertentangan dengan C14 abad 2–3 M             | Terverifikasi (sebagai perbedaan pendapat) | Jerusalem Post (11 Mei 2025): opinions 11th–14th century, Ly–Tran dynasties. VietnamPlus: C14 placed hulls in 2nd–3rd centuries AD. Perbedaan belum direkonsiliasi dalam sumber yang dibaca.                                                                                              |
+| F-003 | Penemuan kapal terjadi awal 2025 (Desember 2024 menurut The History Blog) | Terverifikasi                              | The History Blog (25 Mar 2025): boats first came to light in December 2024. VietnamPlus (24 Des 2026): discovered last year (relative to Dec 2026).                                                                                                                                       |
 
 ### Perbedaan atau kekosongan bukti
 
@@ -200,22 +200,22 @@ Ya, kapal kuno Bac Ninh ditemukan di pedalaman (inland), bukan di pantai atau la
 
 ### Temuan Potensial Konten
 
-| ID | Kandidat temuan | Informasi dan bukti dari sumber | Potensi sudut konten | Status verifikasi |
-|---|---|---|---|---|
-| P-011 | Kapal ditemukan di alas kolam ikan di pedalaman, bukan di laut/pantai | The History Blog (25 Mar 2025): "found under a fishpond in Thuan Thanh, a town in the northern Vietnamese province of Bac Ninh." Vietnam Pictorial (22 Mar 2025): "fish pond in the Red River Delta province of Bac Ninh." | Menegaskan bahwa ini adalah find di pedalaman/sungai, bukan kapal laut; membangun narasi perdagangan sungai bukan pelayaran laut | Terverifikasi |
-| P-012 | Lokasi di along the Dau River, ~0,5 mile dari Luy Lau Citadel | The History Blog: "The fishpond is on the Dau River about half a mile from the ancient citadel of Luy Lay." Archaeology Magazine (21 Mar 2025): "findspot is located on the Dau River... around one-half mile away." Luy Lau adalah pusat perdagangan kuno Giao Chi. | Hubungan kapal dengan jaringan perdagangan sungai di Luy Lau; konteks perdagangan internasional | Terverifikasi |
-| P-013 | Ditemukan oleh warga lokal (Nguyen Van Chien) saat mencecuk/mengurangi kolam ikan Desember 2024 | Vietnam Pictorial: "Nguyen Van Chien, a local resident, found the boats in December 2024 while his family was dredging the pond." | Kisah penemuan oleh warga lokal; hook manusiawi untuk video | Terverifikasi |
-| P-014 | Bac Ninh adalah provinsi di Delta Sungai Merah, Vietnam Utara, tanpa pantai | Vietnam Pictorial: "Red River Delta province of Bac Ninh." The History Blog: "northern Vietnamese province of Bac Ninh." | Menegaskan lokasi pedalaman geografis; kontras dengan kapal laut | Terverifikasi |
-| P-015 | Lokasi dekat benteng kuno Luy Lau, pusat administrasi dan perdagangan Giao Chi/Giao Chau | Vietnam Pictorial: "near the western wall of the ancient Luy Lau Citadel... Luy Lau was once the administrative and commercial hub of ancient Giao Chi and Giao Chau." | Konteks歴史is Luy Lau sebagai hub perdagangan; mendukung teori kapal untuk transportasi barang | Terverifikasi |
+| ID    | Kandidat temuan                                                                                 | Informasi dan bukti dari sumber                                                                                                                                                                                                                                      | Potensi sudut konten                                                                                                             | Status verifikasi |
+| ----- | ----------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
+| P-011 | Kapal ditemukan di alas kolam ikan di pedalaman, bukan di laut/pantai                           | The History Blog (25 Mar 2025): "found under a fishpond in Thuan Thanh, a town in the northern Vietnamese province of Bac Ninh." Vietnam Pictorial (22 Mar 2025): "fish pond in the Red River Delta province of Bac Ninh."                                           | Menegaskan bahwa ini adalah find di pedalaman/sungai, bukan kapal laut; membangun narasi perdagangan sungai bukan pelayaran laut | Terverifikasi     |
+| P-012 | Lokasi di along the Dau River, ~0,5 mile dari Luy Lau Citadel                                   | The History Blog: "The fishpond is on the Dau River about half a mile from the ancient citadel of Luy Lay." Archaeology Magazine (21 Mar 2025): "findspot is located on the Dau River... around one-half mile away." Luy Lau adalah pusat perdagangan kuno Giao Chi. | Hubungan kapal dengan jaringan perdagangan sungai di Luy Lau; konteks perdagangan internasional                                  | Terverifikasi     |
+| P-013 | Ditemukan oleh warga lokal (Nguyen Van Chien) saat mencecuk/mengurangi kolam ikan Desember 2024 | Vietnam Pictorial: "Nguyen Van Chien, a local resident, found the boats in December 2024 while his family was dredging the pond."                                                                                                                                    | Kisah penemuan oleh warga lokal; hook manusiawi untuk video                                                                      | Terverifikasi     |
+| P-014 | Bac Ninh adalah provinsi di Delta Sungai Merah, Vietnam Utara, tanpa pantai                     | Vietnam Pictorial: "Red River Delta province of Bac Ninh." The History Blog: "northern Vietnamese province of Bac Ninh."                                                                                                                                             | Menegaskan lokasi pedalaman geografis; kontras dengan kapal laut                                                                 | Terverifikasi     |
+| P-015 | Lokasi dekat benteng kuno Luy Lau, pusat administrasi dan perdagangan Giao Chi/Giao Chau        | Vietnam Pictorial: "near the western wall of the ancient Luy Lau Citadel... Luy Lau was once the administrative and commercial hub of ancient Giao Chi and Giao Chau."                                                                                               | Konteks歴史is Luy Lau sebagai hub perdagangan; mendukung teori kapal untuk transportasi barang                                   | Terverifikasi     |
 
 ### Temuan dan bukti untuk pertanyaan utama
 
-| ID | Klaim/temuan | Status | Bukti dan batasan |
-|---|---|---|---|
+| ID    | Klaim/temuan                                                                                     | Status        | Bukti dan batasan                                                                                                                                                                                                                                                                                            |
+| ----- | ------------------------------------------------------------------------------------------------ | ------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | F-001 | Kapal kuno Bac Ninh ditemukan di pedalaman (inland), di alas kolam ikan di Thuan Thanh, Bac Ninh | Terverifikasi | The History Blog (25 Mar 2025): "fishpond in Thuan Thanh, a town in the northern Vietnamese province of Bac Ninh." Vietnam Pictorial (22 Mar 2025): "fish pond in the Red River Delta province of Bac Ninh." Archaeology Magazine (21 Mar 2025): "fishpond in the northern Vietnamese province of Bac Ninh." |
-| F-002 | Lokasi along the Dau River, ~0,5 mile dari Luy Lau Citadel | Terverifikasi | The History Blog: "on the Dau River about half a mile from the ancient citadel of Luy Lay." Archaeology Magazine: "on the Dau River... around one-half mile away." Vietnam Pictorial: "along the Dau River... near the western wall of the ancient Luy Lau Citadel." |
-| F-003 | Ditemukan oleh warga lokal saat mencecuk kolam ikan Desember 2024 | Terverifikasi | The History Blog: "a local man uncovered the top edges of them while digging down into an old fish pond... December 2024." Vietnam Pictorial: "Nguyen Van Chien, a local resident, found the boats in December 2024 while his family was dredging the pond." |
-| F-004 | Bac Ninh adalah provinsi di Red River Delta, Vietnam Utara, tidak di pantai | Terverifikasi | The History Blog: "northern Vietnamese province of Bac Ninh." Vietnam Pictorial: "Red River Delta province of Bac Ninh." Archaeology Magazine: "northern Vietnamese province of Bac Ninh." |
+| F-002 | Lokasi along the Dau River, ~0,5 mile dari Luy Lau Citadel                                       | Terverifikasi | The History Blog: "on the Dau River about half a mile from the ancient citadel of Luy Lay." Archaeology Magazine: "on the Dau River... around one-half mile away." Vietnam Pictorial: "along the Dau River... near the western wall of the ancient Luy Lau Citadel."                                         |
+| F-003 | Ditemukan oleh warga lokal saat mencecuk kolam ikan Desember 2024                                | Terverifikasi | The History Blog: "a local man uncovered the top edges of them while digging down into an old fish pond... December 2024." Vietnam Pictorial: "Nguyen Van Chien, a local resident, found the boats in December 2024 while his family was dredging the pond."                                                 |
+| F-004 | Bac Ninh adalah provinsi di Red River Delta, Vietnam Utara, tidak di pantai                      | Terverifikasi | The History Blog: "northern Vietnamese province of Bac Ninh." Vietnam Pictorial: "Red River Delta province of Bac Ninh." Archaeology Magazine: "northern Vietnamese province of Bac Ninh."                                                                                                                   |
 
 ### Perbedaan atau kekosongan bukti
 
@@ -235,7 +235,6 @@ Ya, kapal kuno Bac Ninh ditemukan di pedalaman (inland), bukan di pantai atau la
 - Harus diberi konteks: "pedalaman" dalam konteks ini berarti lokasi di sungai/daerah inside daratan, bukan di tepi pantai. Kapal ini adalah kapal sungai (river boat), bukan kapal laut.
 - Tidak boleh dinyatakan sebagai fakta: lokasi pantai atau laut; jarak exact dari Luy Lau Citadel di luar "sekitar setengah mil" yang disebutkan sumber.
 
-
 ## Evaluasi Riset
 
 ### R-001 — 2026-12-26
@@ -244,15 +243,18 @@ Ya, kapal kuno Bac Ninh ditemukan di pedalaman (inland), bukan di pantai atau la
 - Cakupan pemeriksaan: struktur internal dan verifikasi web (VietnamPlus 24 Des 2026, The History Blog 25 Mar 2025, Tuoi Tre 24 Des 2026, Archaeology Magazine 21 Mar 2025)
 
 #### Temuan
+
 - Klaim utama (kapal ditemukan di alas kolam ikan, tanpa indikasi di permukaan, baru terungkap saat warga menggali kolam ikan Desember 2024) didukung oleh The History Blog (baris 16-17 gudang-riset.md) dan Archaeology Magazine (baris 230), kedua-duanya telah diverifikasi melalui tautan asli.
 - Tanggal penemuan awal bervariasi antar sumber: The History Blog menyebut Desember 2024; VietnamPlus/Tuoi Tre menyebut "last year"/early 2025; DTI News menyebut 2025 (baris 25). Tidak memengaruhi kesimpulan utama karena semua setuju penemuan terjadi awal 2024/2025.
 - Alasan pasti mengapa kapal ditinggalkan dan bagaimana terendam belum diketahui peneliti (F-006, baris 21), sudah ditandai Belum terverifikasi dalam gudang asli.
 - Semua klaim utama dalam tabel F-001 hingga F-005 (baris 16-21) memiliki pendukung sumber yang diverifikasi web.
 
 #### Perbaikan riset yang diperlukan
+
 - Tidak ada. Semua klaim utama sudah mencakup batasan dan statusnya dengan benar.
 
 #### Batas penggunaan konten
+
 - Aman dinyatakan: kapal baru ditemukan karena tersendam di bawah lumpur/air di alas kolam ikan tanpa indikasi permukaan, terungkap saat warga menggali kolam ikan untuk restore fungsi (Desember 2024 menurut The History Blog).
 - Harus diberi konteks: tanggal penemuan awal bervariasi antar sumber (Desember 2024 vs early 2025); jangan menyatakan tanggal exact di luar Desember 2024.
 - Tidak boleh dinyatakan sebagai fakta: alasan pasti kapal ditinggalkan dan bagaimana terendam (belum diketahui peneliti).
@@ -263,15 +265,18 @@ Ya, kapal kuno Bac Ninh ditemukan di pedalaman (inland), bukan di pantai atau la
 - Cakupan pemeriksaan: struktur internal dan verifikasi web (VietnamPlus 24 Des 2026, Tuoi Tre 24 Des 2026, Jerusalem Post 11 Mei 2025, Vietnam.vn 05 Des 2025)
 
 #### Temuan
+
 - Klaim utama (kapal double-hulled/twin-hulled, dua hull terpisah ~2,3 m berfungsi sebagai pontoon, terbuat sepenuhnya dari kayu tanpa besi, superstructure hilang, setiap hull >16 m) didukung oleh VietnamPlus (baris 52, 56-58) yang telah diverifikasi melalui tautan asli.
 - Klasifikasi "dugout with extended plank sides" adalah klasifikasi sementara Dr. Ha Van Can (VASS), bukan kesimpulan final (baris 53), sudah ditandai dengan benar.
 - Ada konflik dating: C14 abad 2–3 M (ANU dan University of Tokyo) vs pendapat beberapa ahli abad 11–14 M (baris 59), belum direkonsiliasi dalam sumber yang dibaca.
 - Tidak ada satu klasifikasi yang mendapat konsensi penuh antar ahli (baris 63).
 
 #### Perbaikan riset yang diperlukan
+
 - Tidak ada perbaikan yang wajib. Disarankan mencari sumber tambahan (misalnya laporan C14 asli dari ANU/Universitas Tokyo atau publikasi VASS) untuk menentukan apakah klaim abad 11–14 M masih berlaku setelah hasil C14.
 
 #### Batas penggunaan konten
+
 - Aman dinyatakan: kapal adalah double-hulled/twin-hulled dengan dua hull terpisah berfungsi sebagai pontoon, terbuat sepenuhnya dari kayu tanpa besi, superstructure hilang, setiap hull >16 m panjang (baris 78).
 - Harus diberi konteks: klasifikasi "dugout with extended plank sides" adalah sementara (tentative) dari VASS; ada perbedaan pendapat ahli mengenai tipe klasifikasi yang tepat (baris 79).
 - Tidak boleh dinyatakan sebagai fakta: usianya pasti abad 11–14 M (bertentangan dengan C14 abad 2–3 M); fungsi pasti kapal; bentuk asli superstructure yang sudah hilang (baris 80).
@@ -282,15 +287,18 @@ Ya, kapal kuno Bac Ninh ditemukan di pedalaman (inland), bukan di pantai atau la
 - Cakupan pemeriksaan: struktur internal dan verifikasi web (VietnamPlus 24 Des 2026, Jerusalem Post 11 Mei 2025, The History Blog 25 Mar 2025)
 
 #### Temuan
+
 - Kesimpulan utama (bukan kapal tempur, melainkan twin-hulled untuk transportasi barang) didukung oleh tiga sumber konsisten: VietnamPlus, Jerusalem Post, The History Blog (baris 110), semua telah diverifikasi.
 - Tidak ada sumber yang menyebutkan kapal ini adalah kapal tempur (baris 116).
 - F-002 (tidak ada senjata/perlengkapan militer) ditandai Belum terverifikasi dengan benar: tidak ada sumber yang menyebutkan adanya atau tidak adanya senjata, sehingga tidak dapat menyimpulkan "tidak ada" hanya karena tidak disebutkan (baris 111).
 - Fungsi pasti kapal belum ditetapkan; beberapa interpretasi masih spekulatif (baris 112), Prof. Dun He menyebutkan interpretasi berdasarkan foto situs saja (baris 112).
 
 #### Perbaikan riset yang diperlukan
+
 - Tidak ada perbaikan yang wajib. Gudang asli telah secara tepat membedakan antara "tidak ada bukti kapal tempur" dan "dapat dipastikan tidak ada senjata/militer".
 
 #### Batas penggunaan konten
+
 - Aman dinyatakan: tidak ada bukti bahwa kapal kuno Bac Ninh adalah kapal tempur; sumber-sebutkan secara konsisten mengklasifikasikannya sebagai kapal twin-hulled untuk transportasi barang (baris 130).
 - Harus diberi konteks: fungsi pasti kapal belum ditetapkan para ahli; interpretasi tentang fungsi masih bersifat spekulatif dan perlu verifikasi langsung. Tidak dapat dinyatakan mutlak bahwa kapal sepenuhnya bebas dari hubungan militer karena tidak ada sumber yang membahas hal ini secara eksplisit (baris 131).
 - Tidak boleh dinyatakan sebagai fakta: ini adalah kapal tempur; tidak ada senjata pada kapal; usia pasti abad 11–14 M (baris 132).
@@ -301,15 +309,18 @@ Ya, kapal kuno Bac Ninh ditemukan di pedalaman (inland), bukan di pantai atau la
 - Cakupan pemeriksaan: struktur internal dan verifikasi web (VietnamPlus 24 Des 2026, Tuoi Tre 24 Des 2026, Vietnam.vn/Công Luận 22 Des 2026)
 
 #### Temuan
+
 - Klaim utama (usia abad 2–3 M, sekitar 1.600–1.900 tahun, sering difraktur sebagai "sekitar 2.000 tahun") didukung oleh C14 dua lab independen (ANU dan University of Tokyo) yang diberitakan VietnamPlus (baris 160) dan Tuoi Tre (baris 145), kedua-duanya diverifikasi web.
 - Hasil C14 dinyatakan dalam rentang abad, tidak tahun tunggal; error margin tidak disebutkan dalam sumber berita yang dibaca (baris 166).
 - Ada konflik usia: hasil C14 abad 2–3 M vs pendapat beberapa ahli abad 11–14 M, belum direkonsiliasi (baris 161, 167).
 - Sumber primer (laporan C14 asli dari ANU/Universitas Tokyo dan VASS) tidak terbuka secara publik (baris 169).
 
 #### Perbaikan riset yang diperlukan
+
 - Tidak ada perbaikan yang wajib. Disarankan mencari laporan C14 asli atau publikasi resmi VASS untuk mendapatkan error margin yang spesifik dan menyelesaikan konflik dating abad 11–14 M.
 
 #### Batas penggunaan konten
+
 - Aman dinyatakan: usia perkiraan abad 2–3 M (sekitar 1.600–1.900 tahun, sering difraktur sebagai "sekitar 2.000 tahun") berdasarkan hasil C14 dua lab independen pada konferensi 22 Des 2026 (baris 182).
 - Harus diberi konteks: ini adalah rentang abad, bukan tahun tunggal pasti; error margin tidak disebutkan dalam sumber berita yang dibaca. Tidak boleh menyatakan "tepat 2.000 tahun" atau "tepat 1.800 tahun" sebagai fakta (baris 183).
 - Tidak boleh dinyatakan sebagai fakta: usia abad 11–14 M (pendapat ahli yang bertentangan dengan C14, belum direkonsiliasi); tahun penemuan sama dengan tahun pembentukan usia kapal (baris 184).
@@ -320,15 +331,17 @@ Ya, kapal kuno Bac Ninh ditemukan di pedalaman (inland), bukan di pantai atau la
 - Cakupan pemeriksaan: struktur internal dan verifikasi web (The History Blog 25 Mar 2025, Vietnam Pictorial 22 Mar 2025, Archaeology Magazine 21 Mar 2025)
 
 #### Temuan
+
 - Klaim utama (kapal ditemukan di pedalaman, di alas kolam ikan di Thuan Thanh, Bac Ninh, Red River Delta, along Dau River, ~0,5 mile dari Luy Lau Citadel) didukung oleh tiga sumber konsisten yang semuanya diverifikasi web: The History Blog (baris 215-218), Vietnam Pictorial (baris 229), Archaeology Magazine (baris 230).
 - Tidak ada perbedaan antar sumber mengenai lokasi penemuan; semua konsisten menyebutkan Thuan Thanh, Bac Ninh, along Dau River (baris 222).
 - Semua sumber mengonfirmasi lokasi ini adalah pedalaman, bukan pantai atau laut (baris 199).
 
 #### Perbaikan riset yang diperlukan
+
 - Tidak ada. Semua klaim utama sudah mencakup batasan dan statusnya dengan benar.
 
 #### Batas penggunaan konten
+
 - Aman dinyatakan: kapal ditemukan di pedalaman (inland), di alas kolam ikan di Thuan Thanh, provinsi Bac Ninh (Red River Delta, Vietnam Utara), along Dau River, sekitar 0,5 mile dari Luy Lau Citadel. Tidak ada elemen lokasi pantai atau laut (baris 234).
 - Harus diberi konteks: "pedalaman" dalam konteks ini berarti lokasi di sungai/daerah inside daratan, bukan di tepi pantai. Kapal ini adalah kapal sungai (river boat), bukan kapal laut (baris 235).
 - Tidak boleh dinyatakan sebagai fakta: lokasi pantai atau laut; jarak exact dari Luy Lau Citadel di luar "sekitar setengah mil" yang disebutkan sumber (baris 236).
-

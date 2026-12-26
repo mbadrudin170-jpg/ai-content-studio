@@ -11,6 +11,7 @@
 Baca naskah dan riset sumber sebelum membuat aset. Naskah adalah satu-satunya sumber kata yang diucapkan; kutipan adegan di bawah harus dipertahankan persis. Gunakan visual 3D dengan ruang dan kedalaman, potongan melintang yang bersih, serta urutan gerak yang membantu penonton memahami sebab-akibat. Jangan menambahkan jenis pembangkit, angka, label teknis, atau proses yang tidak didukung riset.
 
 **Kontinuitas visual:**
+
 - Gunakan satu bahasa visual konsisten: model 3D edukatif, bentuk mesin sederhana namun masuk akal, material logam, tembaga, air, uap, dan kaca yang mudah dibedakan.
 - Generator yang sama dipakai kembali ketika menjelaskan putaran dan induksi elektromagnetik.
 - Gunakan palet biru gelap, biru muda, tembaga, abu-abu metalik, dan aksen kuning untuk aliran energi. Warna hanya penanda visual, bukan klaim fisika.
@@ -22,9 +23,11 @@ Baca naskah dan riset sumber sebelum membuat aset. Naskah adalah satu-satunya su
 ## Storyboard
 
 ### Adegan 1 — Hook: putaran menghasilkan listrik
+
 **Estimasi:** 0–5 detik.
 
 **Kutipan voice:**
+
 > Di banyak pembangkit, putaran mesin menghasilkan listrik. Bagaimana caranya?
 
 - **Fungsi:** Membuka dengan hubungan gerak dan listrik.
@@ -34,9 +37,11 @@ Baca naskah dan riset sumber sebelum membuat aset. Naskah adalah satu-satunya su
 - **Batasan:** Jangan menggambarkan listrik sebagai cahaya yang secara fisik keluar dari kabel; indikator hanya simbol visual.
 
 ### Adegan 2 — Uap memutar turbin dan generator
+
 **Estimasi:** 5–19 detik.
 
 **Kutipan voice:**
+
 > Di pembangkit listrik tenaga uap, panas mengubah air menjadi uap bertekanan. Uap ini memutar turbin, lalu poros turbin memutar generator. Panasnya bisa berasal dari pembakaran bahan bakar atau reaksi nuklir di dalam reaktor.
 
 - **Fungsi:** Menjelaskan satu contoh pembangkit termal.
@@ -46,9 +51,11 @@ Baca naskah dan riset sumber sebelum membuat aset. Naskah adalah satu-satunya su
 - **Batasan:** Jangan menampilkan bahan bakar nuklir terbakar. Jangan menggambarkan semua pembangkit listrik sebagai pembangkit uap.
 
 ### Adegan 3 — Induksi elektromagnetik di dalam generator
+
 **Estimasi:** 19–29 detik.
 
 **Kutipan voice:**
+
 > Di dalam generator, rotor memutar medan magnet di dekat kumparan kawat. Perubahan medan magnet menimbulkan arus listrik. Proses ini disebut induksi elektromagnetik.
 
 - **Fungsi:** Menjelaskan prinsip fisika yang menghubungkan putaran dengan arus.
@@ -59,9 +66,11 @@ Baca naskah dan riset sumber sebelum membuat aset. Naskah adalah satu-satunya su
 - **Batasan:** Garis medan magnet adalah visualisasi konsep, bukan benda yang terlihat mata. Jangan menggambarkan elektron sebagai bola bercahaya yang keluar dari magnet.
 
 ### Adegan 4 — Air dan angin dapat menggerakkan turbin langsung
+
 **Estimasi:** 29–37 detik.
 
 **Kutipan voice:**
+
 > Namun, tidak semua pembangkit memakai uap. Air yang mengalir dan angin dapat memutar turbin secara langsung.
 
 - **Fungsi:** Memperlihatkan dua sumber gerak mekanis yang berbeda dari uap.
@@ -71,9 +80,11 @@ Baca naskah dan riset sumber sebelum membuat aset. Naskah adalah satu-satunya su
 - **Batasan:** Jangan membuat air atau angin berubah langsung menjadi listrik tanpa generator pada desain yang divisualisasikan.
 
 ### Adegan 5 — Panel fotovoltaik dan inverter
+
 **Estimasi:** 37–49 detik.
 
 **Kutipan voice:**
+
 > Panel surya bahkan tidak membutuhkan turbin. Sel fotovoltaik mengubah cahaya matahari langsung menjadi listrik arus searah. Inverter kemudian mengubahnya menjadi arus bolak-balik.
 
 - **Fungsi:** Menunjukkan jalur pembangkitan yang tidak memakai turbin.
@@ -84,9 +95,11 @@ Baca naskah dan riset sumber sebelum membuat aset. Naskah adalah satu-satunya su
 - **Batasan:** Jangan menampilkan panel surya memutar poros atau turbin. Visual elektron dan aliran arus bersifat skematis, bukan rekaman langsung.
 
 ### Adegan 6 — Listrik disalurkan ke rumah
+
 **Estimasi:** 49–62 detik.
 
 **Kutipan voice:**
+
 > Setelah dihasilkan, listrik disalurkan melalui jaringan. Transformator menaikkan tegangan untuk perjalanan jauh, lalu menurunkannya sebelum listrik masuk ke jaringan distribusi menuju rumah.
 
 - **Fungsi:** Menghubungkan pembangkit dengan pemakaian listrik.
@@ -96,9 +109,11 @@ Baca naskah dan riset sumber sebelum membuat aset. Naskah adalah satu-satunya su
 - **Batasan:** Jangan menambahkan angka tegangan, nama gardu, lokasi, atau standar khusus Indonesia yang belum diverifikasi.
 
 ### Adegan 7 — Payoff
+
 **Estimasi:** 62–70 detik.
 
 **Kutipan voice:**
+
 > Jadi, sumber energinya bisa berbeda-beda. Namun, listrik sampai ke kita setelah energi diubah melalui teknologi pembangkit dan disalurkan lewat jaringan.
 
 - **Fungsi:** Menyatukan perbedaan jalur pembangkitan dalam satu pemahaman.
@@ -109,14 +124,14 @@ Baca naskah dan riset sumber sebelum membuat aset. Naskah adalah satu-satunya su
 
 ## Pemeriksaan cakupan naskah
 
-| Paragraf naskah | Adegan | Pemeriksaan |
-|---|---:|---|
-| 1 | 1 | Hook dan pertanyaan terwakili. |
-| 2 | 2 | Uap, turbin, generator, dan dua asal panas tercakup. |
-| 3 | 3 | Rotor, medan magnet, kumparan, arus, dan induksi tercakup. |
-| 4 | 4–5 | Turbin air/angin dan jalur fotovoltaik/inverter tercakup. |
-| 5 | 6 | Jaringan dan fungsi transformator tercakup. |
-| 6 | 7 | Payoff dan rangkuman tercakup. |
+| Paragraf naskah | Adegan | Pemeriksaan                                                |
+| --------------- | -----: | ---------------------------------------------------------- |
+| 1               |      1 | Hook dan pertanyaan terwakili.                             |
+| 2               |      2 | Uap, turbin, generator, dan dua asal panas tercakup.       |
+| 3               |      3 | Rotor, medan magnet, kumparan, arus, dan induksi tercakup. |
+| 4               |    4–5 | Turbin air/angin dan jalur fotovoltaik/inverter tercakup.  |
+| 5               |      6 | Jaringan dan fungsi transformator tercakup.                |
+| 6               |      7 | Payoff dan rangkuman tercakup.                             |
 
 ## Status audit keselarasan
 

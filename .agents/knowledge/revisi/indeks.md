@@ -4,8 +4,8 @@ Daftar rangkuman pembelajaran yang tersedia dan cakupan sumbernya. Rangkuman ada
 
 ## Rangkuman yang tersedia
 
-| Jenis konten | File rangkuman | Sumber catatan revisi |
-|---|---|---|
+| Jenis konten         | File rangkuman                                     | Sumber catatan revisi                                 |
+| -------------------- | -------------------------------------------------- | ----------------------------------------------------- |
 | video_short/motivasi | `.agents/knowledge/revisi/video_short/motivasi.md` | `video_short/motivasi/satu-langkah/catatan-revisi.md` |
 
 ## Cakupan pemindaian terakhir

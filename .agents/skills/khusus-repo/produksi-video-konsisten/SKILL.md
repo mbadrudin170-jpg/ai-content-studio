@@ -217,7 +217,7 @@ Video panjang adalah materi legacy dan bukan master default untuk Shorts. Produk
 | Meminta generate video | Audit `LULUS` lebih dulu, lalu generate voice/visual, sinkron, edit, dan laporkan tiga keluaran: video di luar repo, kode Python di repo, skill referensi per video | Jika tidak lulus, hentikan dan jelaskan gerbangnya        |
 | Merevisi               | Identifikasi file yang berubah; terapkan kaskade; audit ulang bila perlu                                                                                            | Jangan menulis ulang bagian yang tidak terdampak          |
 | Memeriksa/audisi       | Hasil `LULUS`/`GAGAL` dengan temuan spesifik                                                                                                                        | Jangan mengedit diam-diam bila hanya diminta memeriksa    |
-| Membuat Shorts         | Naskah Shorts mandiri dari topik baru secara default; clipping materi lama hanya bila diminta eksplisit                                                                  | Tanpa folder `shorts/`; media di luar repo                 |
+| Membuat Shorts         | Naskah Shorts mandiri dari topik baru secara default; clipping materi lama hanya bila diminta eksplisit                                                             | Tanpa folder `shorts/`; media di luar repo                |
 | Membuat/edit skill     | Ikuti `membuat-dan-edit-skill` dan perbarui `SKILL_INDEX.md`                                                                                                        | Skill baru tanpa index dianggap tidak lengkap             |
 
 ## Catatan revisi per konten
@@ -235,14 +235,13 @@ Setiap revisi bermakna pada materi suatu konten harus memiliki jejak pembelajara
 7. Sebelum produksi konten baru, baca `.agents/knowledge/revisi/indeks.md` bila tersedia dan rangkuman sesuai jenis konten. Terapkan prinsip tervalidasi; perlakukan temuan sementara sebagai hipotesis yang perlu diuji. Buka catatan sumber untuk memahami konteks.
 8. Gunakan `/rangkum-revisi` untuk menyintesis catatan lintas konten dan memperbarui rangkuman. Jangan menyalin seluruh riwayat ke skill atau mengubah rangkuman tanpa memeriksa sumber aslinya.
 
-
-1. Sebelum mengubah materi, periksa file catatan di folder konten tersebut. Jika belum ada, buat `catatan-revisi.md` di folder itu.
-2. Setelah revisi diterapkan, tambahkan catatan tentang masalah/masukan, penyebab, perubahan yang dilakukan, hasil evaluasi, dan pelajaran yang dapat digunakan ulang.
-3. Catat perubahan substansial pada naskah, hook, alur, karakter, emosi, fakta, arahan visual/audio, retensi, atau keputusan produksi. Perubahan mekanis kecil seperti typo dan format tidak perlu dicatat satu per satu.
-4. Jangan mencatat usulan yang belum diterapkan seolah-olah sudah menjadi hasil. Jangan mengarang penyebab, bukti, atau dampak; tandai hal yang masih berupa dugaan atau belum diuji.
-5. Jangan menimpa riwayat sebelumnya. Tambahkan entri baru secara kronologis dan kelompokkan perubahan yang berasal dari satu rangkaian revisi.
-6. Gunakan catatan per konten sebagai bahan evaluasi lintas konten. Hanya pelajaran berulang dan tervalidasi yang layak dirangkum menjadi standar pada skill terkait; jangan menyalin seluruh riwayat ke skill.
-7. Revisi naskah tetap mengikuti kaskade dampak dan audit yang berlaku. Catatan revisi tidak menggantikan pembaruan `kerangka.md`, `riset-sumber.md`, arahan video, atau pembatalan status audit bila file-file tersebut terdampak.
+9. Sebelum mengubah materi, periksa file catatan di folder konten tersebut. Jika belum ada, buat `catatan-revisi.md` di folder itu.
+10. Setelah revisi diterapkan, tambahkan catatan tentang masalah/masukan, penyebab, perubahan yang dilakukan, hasil evaluasi, dan pelajaran yang dapat digunakan ulang.
+11. Catat perubahan substansial pada naskah, hook, alur, karakter, emosi, fakta, arahan visual/audio, retensi, atau keputusan produksi. Perubahan mekanis kecil seperti typo dan format tidak perlu dicatat satu per satu.
+12. Jangan mencatat usulan yang belum diterapkan seolah-olah sudah menjadi hasil. Jangan mengarang penyebab, bukti, atau dampak; tandai hal yang masih berupa dugaan atau belum diuji.
+13. Jangan menimpa riwayat sebelumnya. Tambahkan entri baru secara kronologis dan kelompokkan perubahan yang berasal dari satu rangkaian revisi.
+14. Gunakan catatan per konten sebagai bahan evaluasi lintas konten. Hanya pelajaran berulang dan tervalidasi yang layak dirangkum menjadi standar pada skill terkait; jangan menyalin seluruh riwayat ke skill.
+15. Revisi naskah tetap mengikuti kaskade dampak dan audit yang berlaku. Catatan revisi tidak menggantikan pembaruan `kerangka.md`, `riset-sumber.md`, arahan video, atau pembatalan status audit bila file-file tersebut terdampak.
 
 ## Pemeriksaan akhir sebelum melaporkan selesai
 

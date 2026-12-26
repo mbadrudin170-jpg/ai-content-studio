@@ -14,13 +14,13 @@
 
 Kandidat dipilih dari katalog `referensi-voice.md` yang tersedia di root repository. Daftar ini adalah shortlist awal, bukan hasil uji audio.
 
-| Voice | Gender pada katalog | Persona dan pitch pada katalog | Alasan diuji |
-|---|---|---|---|
-| Charon | Masculine | Informative, Lower | Karakter informatif untuk penjelasan faktual. |
-| Gero | Masculine | Clear and friendly, Low | Menguji penyampaian edukasi yang jelas dan ramah. |
-| Iapetus | Masculine | Clear, Lower middle | Menguji artikulasi yang mengutamakan kejelasan. |
-| Fola | Feminine | Clear and friendly, Medium | Pembanding dengan karakter jelas dan bersahabat. |
-| Enya | Feminine | Direct and professional, Medium | Pembanding dengan penyampaian profesional dan langsung. |
+| Voice   | Gender pada katalog | Persona dan pitch pada katalog  | Alasan diuji                                            |
+| ------- | ------------------- | ------------------------------- | ------------------------------------------------------- |
+| Charon  | Masculine           | Informative, Lower              | Karakter informatif untuk penjelasan faktual.           |
+| Gero    | Masculine           | Clear and friendly, Low         | Menguji penyampaian edukasi yang jelas dan ramah.       |
+| Iapetus | Masculine           | Clear, Lower middle             | Menguji artikulasi yang mengutamakan kejelasan.         |
+| Fola    | Feminine            | Clear and friendly, Medium      | Pembanding dengan karakter jelas dan bersahabat.        |
+| Enya    | Feminine            | Direct and professional, Medium | Pembanding dengan penyampaian profesional dan langsung. |
 
 **Rekomendasi awal untuk uji sampel:** bandingkan Charon, Gero, dan Fola menggunakan teks yang sama. Keputusan akhir harus berdasarkan hasil dengar, bukan atribut katalog saja.
 

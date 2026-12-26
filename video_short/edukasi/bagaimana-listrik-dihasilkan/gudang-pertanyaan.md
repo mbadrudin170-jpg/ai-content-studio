@@ -6,5 +6,5 @@
 - Tanggal dicatat: 2026-12-26
 - Status: Sudah diriset
 - ID riset: R-001
-- Pertanyaan terkait: 
+- Pertanyaan terkait:
 - Variasi/Pertanyaan Lanjutan: "generator itu yang berputar ya" (dicatat 2026-12-26; perluasan konteks tentang komponen gerak di generator); "apakah semakin cepat rotor berputar semakin banyak listrik yang dihasilkan" (dicatat 2026-12-26; perluasan konteks tentang hubungan kecepatan putaran dengan output listrik)

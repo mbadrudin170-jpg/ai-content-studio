@@ -39,7 +39,7 @@ Penonton umum yang pernah ingin mengubah kebiasaan, menunda rencana, atau kesuli
 - Arman dan Rian adalah karakter fiktif.
 - Semua kejadian, percakapan, dan pengalaman pribadi karakter merupakan ilustrasi kreatif, bukan kisah nyata atau biografi.
 - Jangan memberi kesan bahwa Arman atau Rian adalah orang sungguhan.
-- Gagasan dari *Atomic Habits* menjadi inspirasi konsep, bukan bahan untuk menyalin paragraf, contoh khas, dialog, atau susunan pembahasan buku.
+- Gagasan dari _Atomic Habits_ menjadi inspirasi konsep, bukan bahan untuk menyalin paragraf, contoh khas, dialog, atau susunan pembahasan buku.
 
 ## Standar istilah dan klaim
 

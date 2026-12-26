@@ -198,14 +198,13 @@ Setiap revisi bermakna pada naskah atau materi produksi wajib dicatat di `catata
 6. Sebelum menyusun naskah untuk konten baru, baca `.agents/knowledge/revisi/indeks.md` jika tersedia, lalu baca rangkuman kategori yang sesuai. Terapkan prinsip tervalidasi; gunakan temuan sementara sebagai pertimbangan yang perlu diuji, bukan aturan mutlak. Buka catatan sumber jika konteks kasus diperlukan.
 7. Setelah catatan revisi bertambah atau pola lintas konten perlu disintesis, jalankan `/rangkum-revisi`. Jangan menyalin seluruh riwayat ke skill atau mengubah rangkuman tanpa memeriksa sumber aslinya.
 
-
-1. Sebelum merevisi, periksa apakah `catatan-revisi.md` sudah ada. Jika belum, buat file tersebut; jangan menaruh riwayat revisi di root repository atau mencampurnya ke `naskah.md`.
-2. Catat setelah revisi benar-benar diterapkan, bukan sekadar usulan yang belum disetujui. Setiap entri memuat masalah/masukan, penyebab yang ditemukan, arah dan perubahan yang diterapkan, hasil evaluasi, serta pelajaran yang dapat dipakai pada konten berikutnya.
-3. Catat revisi yang memengaruhi hook, pesan, alur, sebab-akibat, karakter, emosi, akurasi, retensi, struktur, atau kualitas produksi. Koreksi typo, format, dan tanda baca kecil yang tidak mengubah makna tidak perlu menjadi entri tersendiri.
-4. Gunakan bukti dari naskah, masukan pengguna, riset, atau hasil evaluasi. Bedakan penyebab yang terkonfirmasi dari dugaan; jangan mengarang alasan atau mengklaim hasil performa yang belum diukur.
-5. Pertahankan riwayat lama dan tambahkan entri baru secara kronologis. Jika beberapa perubahan merupakan satu rangkaian revisi, kelompokkan dalam satu entri agar catatan tidak terpecah-pecah.
-6. Tulis pelajaran yang spesifik dan dapat digunakan ulang. Jangan otomatis mengubah satu kasus menjadi aturan umum; pola yang berulang dan sudah tervalidasi dapat diusulkan untuk dirangkum ke skill terkait.
-7. Setelah revisi, pastikan catatan menjelaskan hasil akhir dan hal yang masih perlu diuji. Catatan revisi adalah sumber pembelajaran per konten, bukan pengganti riset, kerangka, atau status audit.
+8. Sebelum merevisi, periksa apakah `catatan-revisi.md` sudah ada. Jika belum, buat file tersebut; jangan menaruh riwayat revisi di root repository atau mencampurnya ke `naskah.md`.
+9. Catat setelah revisi benar-benar diterapkan, bukan sekadar usulan yang belum disetujui. Setiap entri memuat masalah/masukan, penyebab yang ditemukan, arah dan perubahan yang diterapkan, hasil evaluasi, serta pelajaran yang dapat dipakai pada konten berikutnya.
+10. Catat revisi yang memengaruhi hook, pesan, alur, sebab-akibat, karakter, emosi, akurasi, retensi, struktur, atau kualitas produksi. Koreksi typo, format, dan tanda baca kecil yang tidak mengubah makna tidak perlu menjadi entri tersendiri.
+11. Gunakan bukti dari naskah, masukan pengguna, riset, atau hasil evaluasi. Bedakan penyebab yang terkonfirmasi dari dugaan; jangan mengarang alasan atau mengklaim hasil performa yang belum diukur.
+12. Pertahankan riwayat lama dan tambahkan entri baru secara kronologis. Jika beberapa perubahan merupakan satu rangkaian revisi, kelompokkan dalam satu entri agar catatan tidak terpecah-pecah.
+13. Tulis pelajaran yang spesifik dan dapat digunakan ulang. Jangan otomatis mengubah satu kasus menjadi aturan umum; pola yang berulang dan sudah tervalidasi dapat diusulkan untuk dirangkum ke skill terkait.
+14. Setelah revisi, pastikan catatan menjelaskan hasil akhir dan hal yang masih perlu diuji. Catatan revisi adalah sumber pembelajaran per konten, bukan pengganti riset, kerangka, atau status audit.
 
 Format entri yang disarankan:
 

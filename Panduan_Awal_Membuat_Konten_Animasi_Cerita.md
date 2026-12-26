@@ -12,16 +12,16 @@ Panduan ini digunakan sebelum menulis naskah konten animasi cerita. Tujuannya ad
 
 Sebelum menyusun alur, tentukan delapan unsur berikut.
 
-| Unsur | Hal yang perlu ditentukan | Pertanyaan panduan |
-|---|---|---|
-| **1. Tema** | Topik utama cerita, misalnya lingkungan, keluarga, sosial, pekerjaan, atau kehidupan masyarakat. | Cerita ini membahas kehidupan atau persoalan tentang apa? |
-| **2. Pesan utama** | Pelajaran atau pemahaman yang ingin ditinggalkan kepada penonton. | Setelah menonton, hal penting apa yang sebaiknya dipahami penonton? |
-| **3. Ide cerita** | Kejadian utama yang menjadi dasar cerita. | Peristiwa apa yang akan dialami para tokoh? |
-| **4. Tokoh** | Karakter yang terlibat beserta peran dan hubungannya. | Siapa tokoh utama, tokoh pendukung, dan apa peran masing-masing? |
-| **5. Konflik** | Masalah utama yang harus dihadapi tokoh. | Apa masalah yang mengganggu keadaan tokoh? |
-| **6. Tujuan tokoh** | Hal yang ingin dicapai, diperbaiki, atau diselamatkan oleh tokoh. | Apa yang sedang diperjuangkan tokoh? |
-| **7. Hambatan** | Kesulitan yang membuat tujuan tokoh tidak mudah dicapai. | Apa yang menghalangi tokoh dan bagaimana masalah bisa semakin rumit? |
-| **8. Penyelesaian** | Cara konflik berakhir serta perubahan yang terjadi setelahnya. | Bagaimana masalah diselesaikan dan apa akibat atau perubahan yang tersisa? |
+| Unsur               | Hal yang perlu ditentukan                                                                        | Pertanyaan panduan                                                         |
+| ------------------- | ------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------- |
+| **1. Tema**         | Topik utama cerita, misalnya lingkungan, keluarga, sosial, pekerjaan, atau kehidupan masyarakat. | Cerita ini membahas kehidupan atau persoalan tentang apa?                  |
+| **2. Pesan utama**  | Pelajaran atau pemahaman yang ingin ditinggalkan kepada penonton.                                | Setelah menonton, hal penting apa yang sebaiknya dipahami penonton?        |
+| **3. Ide cerita**   | Kejadian utama yang menjadi dasar cerita.                                                        | Peristiwa apa yang akan dialami para tokoh?                                |
+| **4. Tokoh**        | Karakter yang terlibat beserta peran dan hubungannya.                                            | Siapa tokoh utama, tokoh pendukung, dan apa peran masing-masing?           |
+| **5. Konflik**      | Masalah utama yang harus dihadapi tokoh.                                                         | Apa masalah yang mengganggu keadaan tokoh?                                 |
+| **6. Tujuan tokoh** | Hal yang ingin dicapai, diperbaiki, atau diselamatkan oleh tokoh.                                | Apa yang sedang diperjuangkan tokoh?                                       |
+| **7. Hambatan**     | Kesulitan yang membuat tujuan tokoh tidak mudah dicapai.                                         | Apa yang menghalangi tokoh dan bagaimana masalah bisa semakin rumit?       |
+| **8. Penyelesaian** | Cara konflik berakhir serta perubahan yang terjadi setelahnya.                                   | Bagaimana masalah diselesaikan dan apa akibat atau perubahan yang tersisa? |
 
 ## Catatan saat menentukan fondasi
 
@@ -37,16 +37,16 @@ Sebelum menyusun alur, tentukan delapan unsur berikut.
 
 Setelah fondasi terbentuk, susun perjalanan cerita dengan delapan bagian berikut.
 
-| Urutan | Bagian | Fungsi dalam cerita |
-|---|---|---|
-| **1** | **Hook** | Menampilkan kejadian, fakta, konflik, atau konsekuensi yang menarik perhatian dalam 1–3 detik pertama. Hindari salam dan pengantar yang terlalu umum. |
-| **2** | **Pengenalan situasi** | Memperkenalkan tokoh, lokasi, dan keadaan awal secukupnya agar penonton memahami konteks. |
-| **3** | **Munculnya masalah** | Menghadirkan kejadian yang mengganggu keadaan normal dan memulai konflik utama. |
-| **4** | **Upaya mengatasi masalah** | Memperlihatkan tindakan tokoh untuk mencapai tujuannya. |
-| **5** | **Konflik meningkat** | Membuat keadaan semakin sulit, menambah hambatan, atau menghadirkan perubahan yang tidak terduga. |
-| **6** | **Klimaks** | Menampilkan titik paling menegangkan atau keputusan yang paling menentukan jalannya cerita. |
-| **7** | **Penyelesaian** | Memperlihatkan hasil dari konflik dan tindakan para tokoh. |
-| **8** | **Penutup bermakna** | Mengakhiri cerita dengan dampak, perubahan, atau pemahaman yang muncul secara alami dari kejadian. |
+| Urutan | Bagian                      | Fungsi dalam cerita                                                                                                                                   |
+| ------ | --------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **1**  | **Hook**                    | Menampilkan kejadian, fakta, konflik, atau konsekuensi yang menarik perhatian dalam 1–3 detik pertama. Hindari salam dan pengantar yang terlalu umum. |
+| **2**  | **Pengenalan situasi**      | Memperkenalkan tokoh, lokasi, dan keadaan awal secukupnya agar penonton memahami konteks.                                                             |
+| **3**  | **Munculnya masalah**       | Menghadirkan kejadian yang mengganggu keadaan normal dan memulai konflik utama.                                                                       |
+| **4**  | **Upaya mengatasi masalah** | Memperlihatkan tindakan tokoh untuk mencapai tujuannya.                                                                                               |
+| **5**  | **Konflik meningkat**       | Membuat keadaan semakin sulit, menambah hambatan, atau menghadirkan perubahan yang tidak terduga.                                                     |
+| **6**  | **Klimaks**                 | Menampilkan titik paling menegangkan atau keputusan yang paling menentukan jalannya cerita.                                                           |
+| **7**  | **Penyelesaian**            | Memperlihatkan hasil dari konflik dan tindakan para tokoh.                                                                                            |
+| **8**  | **Penutup bermakna**        | Mengakhiri cerita dengan dampak, perubahan, atau pemahaman yang muncul secara alami dari kejadian.                                                    |
 
 ## Pemeriksaan alur
 
@@ -68,16 +68,16 @@ Contoh ini menunjukkan bagaimana fondasi cerita dapat disusun sebelum dibuat men
 
 ## Fondasi cerita
 
-| Unsur | Contoh isi |
-|---|---|
-| **Tema** | Kebersihan lingkungan dan gotong royong masyarakat. |
-| **Pesan utama** | Sampah yang menyumbat aliran air dapat memperburuk risiko banjir; menjaga sungai merupakan tanggung jawab bersama. |
-| **Ide cerita** | Warga menghadapi kenaikan debit sungai setelah hujan deras, sementara pintu air tersumbat sampah. |
-| **Tokoh** | Juragan Darto menyiapkan karung pasir; Ujang menemukan sumbatan; Pak Karto membantu menangani sampah. |
-| **Konflik** | Debit air meningkat dan aliran sungai terhambat oleh tumpukan sampah. |
-| **Tujuan tokoh** | Mengurangi ancaman banjir dan melindungi warga. |
-| **Hambatan** | Sampah sulit diangkat, arus semakin deras, dan tanggul telah lama terendam. |
-| **Penyelesaian** | Tanggul jebol dan warga mengungsi. Setelah keadaan aman, warga kembali membersihkan sungai. |
+| Unsur            | Contoh isi                                                                                                         |
+| ---------------- | ------------------------------------------------------------------------------------------------------------------ |
+| **Tema**         | Kebersihan lingkungan dan gotong royong masyarakat.                                                                |
+| **Pesan utama**  | Sampah yang menyumbat aliran air dapat memperburuk risiko banjir; menjaga sungai merupakan tanggung jawab bersama. |
+| **Ide cerita**   | Warga menghadapi kenaikan debit sungai setelah hujan deras, sementara pintu air tersumbat sampah.                  |
+| **Tokoh**        | Juragan Darto menyiapkan karung pasir; Ujang menemukan sumbatan; Pak Karto membantu menangani sampah.              |
+| **Konflik**      | Debit air meningkat dan aliran sungai terhambat oleh tumpukan sampah.                                              |
+| **Tujuan tokoh** | Mengurangi ancaman banjir dan melindungi warga.                                                                    |
+| **Hambatan**     | Sampah sulit diangkat, arus semakin deras, dan tanggul telah lama terendam.                                        |
+| **Penyelesaian** | Tanggul jebol dan warga mengungsi. Setelah keadaan aman, warga kembali membersihkan sungai.                        |
 
 ## Perkembangan alur
 
@@ -98,18 +98,18 @@ Contoh ini menunjukkan bagaimana fondasi cerita dapat disusun sebelum dibuat men
 
 Gunakan urutan berikut sebagai gambaran dari ide sampai evaluasi publikasi.
 
-| Tahap | Pekerjaan | Hasil yang diharapkan |
-|---|---|---|
-| **1. Riset dan pencarian ide** | Mengamati persoalan, kejadian, pengalaman, atau topik yang layak diceritakan. Untuk cerita faktual, periksa kebenaran informasi dan sumbernya. | Kumpulan ide dan bahan cerita. |
-| **2. Penentuan tema dan pesan** | Memilih fokus cerita dan menentukan pemahaman yang ingin ditinggalkan. | Tema dan pesan utama. |
-| **3. Pembuatan fondasi cerita** | Menentukan delapan unsur pada Bagian A. | Fondasi cerita yang jelas. |
-| **4. Penyusunan alur cerita** | Mengembangkan delapan bagian alur pada Bagian B. | Rangkaian kejadian dari pembuka sampai penutup. |
-| **5. Penulisan naskah** | Mengubah alur menjadi narasi dan dialog yang mengalir, padat, serta sesuai durasi. | Naskah final untuk produksi. |
-| **6. Evaluasi kualitas cerita** | Memeriksa kekuatan hook, kejelasan konflik, sebab-akibat, tempo, klimaks, dan penyelesaian. | Naskah yang sudah diperbaiki dan siap diproduksi. |
-| **7. Persiapan visual dan karakter** | Menentukan tampilan tokoh, lokasi, suasana, adegan, dan kesinambungan visual. | Rencana visual atau storyboard. |
-| **8. Produksi audio dan video** | Membuat audio, visual animasi, musik, efek suara, dan menyatukannya. | Video hasil produksi. |
-| **9. Pemeriksaan hasil akhir** | Memeriksa kesesuaian audio dengan naskah, visual, subtitle, ejaan, tempo, dan kualitas teknis. | Video final yang siap dipublikasikan. |
-| **10. Publikasi dan evaluasi performa** | Menerbitkan konten dan mempelajari respons penonton, seperti retensi, bagian yang ditinggalkan, dan interaksi. | Catatan evaluasi untuk konten berikutnya. |
+| Tahap                                   | Pekerjaan                                                                                                                                      | Hasil yang diharapkan                             |
+| --------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------- |
+| **1. Riset dan pencarian ide**          | Mengamati persoalan, kejadian, pengalaman, atau topik yang layak diceritakan. Untuk cerita faktual, periksa kebenaran informasi dan sumbernya. | Kumpulan ide dan bahan cerita.                    |
+| **2. Penentuan tema dan pesan**         | Memilih fokus cerita dan menentukan pemahaman yang ingin ditinggalkan.                                                                         | Tema dan pesan utama.                             |
+| **3. Pembuatan fondasi cerita**         | Menentukan delapan unsur pada Bagian A.                                                                                                        | Fondasi cerita yang jelas.                        |
+| **4. Penyusunan alur cerita**           | Mengembangkan delapan bagian alur pada Bagian B.                                                                                               | Rangkaian kejadian dari pembuka sampai penutup.   |
+| **5. Penulisan naskah**                 | Mengubah alur menjadi narasi dan dialog yang mengalir, padat, serta sesuai durasi.                                                             | Naskah final untuk produksi.                      |
+| **6. Evaluasi kualitas cerita**         | Memeriksa kekuatan hook, kejelasan konflik, sebab-akibat, tempo, klimaks, dan penyelesaian.                                                    | Naskah yang sudah diperbaiki dan siap diproduksi. |
+| **7. Persiapan visual dan karakter**    | Menentukan tampilan tokoh, lokasi, suasana, adegan, dan kesinambungan visual.                                                                  | Rencana visual atau storyboard.                   |
+| **8. Produksi audio dan video**         | Membuat audio, visual animasi, musik, efek suara, dan menyatukannya.                                                                           | Video hasil produksi.                             |
+| **9. Pemeriksaan hasil akhir**          | Memeriksa kesesuaian audio dengan naskah, visual, subtitle, ejaan, tempo, dan kualitas teknis.                                                 | Video final yang siap dipublikasikan.             |
+| **10. Publikasi dan evaluasi performa** | Menerbitkan konten dan mempelajari respons penonton, seperti retensi, bagian yang ditinggalkan, dan interaksi.                                 | Catatan evaluasi untuk konten berikutnya.         |
 
 ---
 

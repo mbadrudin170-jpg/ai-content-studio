@@ -50,25 +50,31 @@ Setiap file kategori harus ringkas dan mudah dipakai sebelum produksi:
 # Pembelajaran Revisi: <Jenis Konten>
 
 ## Cara menggunakan
+
 Terapkan hanya pelajaran yang sesuai dengan konteks konten. Buka catatan sumber jika membutuhkan detail kasus.
 
 ## Prinsip yang tervalidasi
+
 - Pelajaran — alasan singkat/status bukti.
   - Sumber: `path/catatan-revisi.md`
 
 ## Temuan sementara
+
 - Pelajaran — batas bukti dan hal yang masih perlu diuji.
   - Sumber: `path/catatan-revisi.md`
 
 ## Belum diuji
+
 - Pertanyaan atau dugaan yang belum memiliki hasil pengujian.
   - Sumber: `path/catatan-revisi.md`
 
 ## Perlu ditinjau ulang
+
 - Pelajaran yang bukti barunya bertentangan atau perlu konteks tambahan.
   - Sumber: `path/catatan-revisi.md`
 
 ## Riwayat sumber
+
 - Daftar seluruh catatan yang dipakai dalam rangkuman.
 ```
 
