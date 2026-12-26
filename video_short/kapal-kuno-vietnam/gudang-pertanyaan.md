@@ -32,7 +32,7 @@
 - Format video: Video pendek
 - Folder konten: /home/mbadrudin170/ai-content-studio/video_short/kapal-kuno-vietnam/
 - Tanggal dicatat: 2026-12-26
-- Status: Menunggu riset
+- Status: Sudah diriset
 - ID riset: R-005
 - Pertanyaan terkait: Q-001/R-001, Q-002/R-002, Q-003/R-003, Q-004/R-004 (topik sama: kapal kuno Bac Ninh, tetapi cakupan lokasi geografis berbeda)
 - Variasi/Pertanyaan Lanjutan:

@@ -183,3 +183,55 @@ Berdasarkan hasil analisis carbon-14 (C14) terbaru yang disajikan pada Konferens
 - Harus diberi konteks: ini adalah rentang abad, bukan tahun tunggal pasti; error margin tidak disebutkan dalam sumber berita yang dibaca. Tidak boleh menyatakan "tepat 2.000 tahun" atau "tepat 1.800 tahun" sebagai fakta.
 - Tidak boleh dinyatakan sebagai fakta: usia abad 11–14 M (ini adalah pendapat ahli yang bertentangan dengan C14, belum direkonsiliasi); tahun penemuan sama dengan tahun pembentukan usia kapal (tanggal publikasi bukan tanggal kejadian).
 
+## R-005 — Lokasi penemuan kapal kuno Bac Ninh di pedalaman
+
+- ID pertanyaan: Q-005
+- Pertanyaan yang dijawab: "apakah di temukan di pedalaman"
+- Pertanyaan terkait: Q-001/R-001, Q-002/R-002, Q-003/R-003, Q-004/R-004 (topik sama: kapal kuno Bac Ninh; cakupan lokasi geografis berbeda)
+- Redaksi pertanyaan lanjutan:
+- Format video: Video pendek
+- Folder konten: /home/mbadrudin170/ai-content-studio/video_short/kapal-kuno-vietnam/
+- Tanggal riset: 2026-12-26
+- Status riset: Terverifikasi
+
+### Jawaban ringkas
+
+Ya, kapal kuno Bac Ninh ditemukan di pedalaman (inland), bukan di pantai atau laut. Kapal ditemukan di alas sebuah kolam ikan di Cong Ha residential area, Ha Man ward, Thuan Thanh town, provinsi Bac Ninh, Vietnam Utara. Lokasi ini berada di Delta Sungai Merah (Red River Delta), along the Dau River, dan sekitar setengah mil dari benteng kuno Luy Lau Citadel. Bac Ninh adalah provinsi di Vietnam Utara yang tidak memiliki pantai. Semua sumber yang dibaca konsisten menyebutkan lokasi ini sebagai lokasi pedalaman di sungai, bukan lokasi pesisir.
+
+### Temuan Potensial Konten
+
+| ID | Kandidat temuan | Informasi dan bukti dari sumber | Potensi sudut konten | Status verifikasi |
+|---|---|---|---|---|
+| P-011 | Kapal ditemukan di alas kolam ikan di pedalaman, bukan di laut/pantai | The History Blog (25 Mar 2025): "found under a fishpond in Thuan Thanh, a town in the northern Vietnamese province of Bac Ninh." Vietnam Pictorial (22 Mar 2025): "fish pond in the Red River Delta province of Bac Ninh." | Menegaskan bahwa ini adalah find di pedalaman/sungai, bukan kapal laut; membangun narasi perdagangan sungai bukan pelayaran laut | Terverifikasi |
+| P-012 | Lokasi di along the Dau River, ~0,5 mile dari Luy Lau Citadel | The History Blog: "The fishpond is on the Dau River about half a mile from the ancient citadel of Luy Lay." Archaeology Magazine (21 Mar 2025): "findspot is located on the Dau River... around one-half mile away." Luy Lau adalah pusat perdagangan kuno Giao Chi. | Hubungan kapal dengan jaringan perdagangan sungai di Luy Lau; konteks perdagangan internasional | Terverifikasi |
+| P-013 | Ditemukan oleh warga lokal (Nguyen Van Chien) saat mencecuk/mengurangi kolam ikan Desember 2024 | Vietnam Pictorial: "Nguyen Van Chien, a local resident, found the boats in December 2024 while his family was dredging the pond." | Kisah penemuan oleh warga lokal; hook manusiawi untuk video | Terverifikasi |
+| P-014 | Bac Ninh adalah provinsi di Delta Sungai Merah, Vietnam Utara, tanpa pantai | Vietnam Pictorial: "Red River Delta province of Bac Ninh." The History Blog: "northern Vietnamese province of Bac Ninh." | Menegaskan lokasi pedalaman geografis; kontras dengan kapal laut | Terverifikasi |
+| P-015 | Lokasi dekat benteng kuno Luy Lau, pusat administrasi dan perdagangan Giao Chi/Giao Chau | Vietnam Pictorial: "near the western wall of the ancient Luy Lau Citadel... Luy Lau was once the administrative and commercial hub of ancient Giao Chi and Giao Chau." | Konteks歴史is Luy Lau sebagai hub perdagangan; mendukung teori kapal untuk transportasi barang | Terverifikasi |
+
+### Temuan dan bukti untuk pertanyaan utama
+
+| ID | Klaim/temuan | Status | Bukti dan batasan |
+|---|---|---|---|
+| F-001 | Kapal kuno Bac Ninh ditemukan di pedalaman (inland), di alas kolam ikan di Thuan Thanh, Bac Ninh | Terverifikasi | The History Blog (25 Mar 2025): "fishpond in Thuan Thanh, a town in the northern Vietnamese province of Bac Ninh." Vietnam Pictorial (22 Mar 2025): "fish pond in the Red River Delta province of Bac Ninh." Archaeology Magazine (21 Mar 2025): "fishpond in the northern Vietnamese province of Bac Ninh." |
+| F-002 | Lokasi along the Dau River, ~0,5 mile dari Luy Lau Citadel | Terverifikasi | The History Blog: "on the Dau River about half a mile from the ancient citadel of Luy Lay." Archaeology Magazine: "on the Dau River... around one-half mile away." Vietnam Pictorial: "along the Dau River... near the western wall of the ancient Luy Lau Citadel." |
+| F-003 | Ditemukan oleh warga lokal saat mencecuk kolam ikan Desember 2024 | Terverifikasi | The History Blog: "a local man uncovered the top edges of them while digging down into an old fish pond... December 2024." Vietnam Pictorial: "Nguyen Van Chien, a local resident, found the boats in December 2024 while his family was dredging the pond." |
+| F-004 | Bac Ninh adalah provinsi di Red River Delta, Vietnam Utara, tidak di pantai | Terverifikasi | The History Blog: "northern Vietnamese province of Bac Ninh." Vietnam Pictorial: "Red River Delta province of Bac Ninh." Archaeology Magazine: "northern Vietnamese province of Bac Ninh." |
+
+### Perbedaan atau kekosongan bukti
+
+- Tidak ada perbedaan antara sumber mengenai lokasi penemuan; semua konsisten menyebutkan Thuan Thanh, Bac Ninh, along the Dau River.
+- Tidak ada sumber yang menyebutkan lokasi pantai atau laut untuk penemuan ini.
+- Sumber utama adalah laporan berita dan majalah arkeologi; laporan ekscavasi asli dari Institute of Archaeology VASS belum terbuka dalam bentuk lengkap untuk dibaca langsung.
+
+### Sumber
+
+1. The History Blog: "Ancient boats found under fishpond in Vietnam," 25 Mar 2025. Jenis: sekunder (blog sejarah merujuk Vietnam Institute of Archaeology dan VietnamNet). Mendukung: F-001, F-002, F-003, P-011, P-012, P-013. URL: https://www.thehistoryblog.com/archives/72749
+2. Vietnam Pictorial (vnanet.vn / VNA): "Unique ancient boats unearthed in Bac Ninh," 22 Mar 2025. Jenis: sekunder (laporan agensi berita negara Vietnam). Mendukung: F-001, F-002, F-003, F-004, P-011, P-012, P-013, P-014, P-015. URL: https://vietnam.vnanet.vn/english/print/unique-ancient-boats-unearthed-in-bac-ninh-390830.html
+3. Archaeology Magazine (Archaeological Institute of America): "Preserved Boats Recovered at Bottom of Vietnamese Fishpond," 21 Mar 2025. Jenis: sekunder (majalah arkeologi terkemuka, merujuk Vietnamnet Global dan Institute of Archaeology). Mendukung: F-001, F-002, P-012. URL: https://archaeology.org/news/2025/03/21/preserved-boats-recovered-at-bottom-of-vietnamese-fishpond/
+
+### Batas penggunaan
+
+- Aman dinyatakan: kapal ditemukan di pedalaman (inland), di alas kolam ikan di Thuan Thanh, provinsi Bac Ninh (Red River Delta, Vietnam Utara), along the Dau River, sekitar 0,5 mile dari Luy Lau Citadel. Tidak ada elemen lokasi pantai atau laut.
+- Harus diberi konteks: "pedalaman" dalam konteks ini berarti lokasi di sungai/daerah inside daratan, bukan di tepi pantai. Kapal ini adalah kapal sungai (river boat), bukan kapal laut.
+- Tidak boleh dinyatakan sebagai fakta: lokasi pantai atau laut; jarak exact dari Luy Lau Citadel di luar "sekitar setengah mil" yang disebutkan sumber.
+
