@@ -30,7 +30,7 @@ Gajah Mada merupakan tokoh penting Majapahit. Sumpah Palapa dan Perang Bubat dik
 
 ## Struktur cerita
 
-1. **Hook dan identitas:** perkenalkan Gajah Mada dan ajukan pertanyaan tentang isi serta bukti Sumpah Palapa.
+1. **Hook dan identitas:** perkenalkan Gajah Mada dan bahas isi serta bukti Sumpah Palapa.
 2. **Sumpah dan penafsiran:** Pararaton sebagai sumber, perbedaan rekonstruksi tahun 1334/1336, serta beberapa tafsir amukti palapa.
 3. **Sepuluh nama wilayah:** sebut daftar sesuai Pararaton dan jelaskan bahwa beberapa pemetaan modern belum pasti.
 4. **Pengaruh Majapahit:** jelaskan ekspedisi dan hubungan politik tanpa menyamakan pengaruh dengan pemerintahan langsung yang seragam.
