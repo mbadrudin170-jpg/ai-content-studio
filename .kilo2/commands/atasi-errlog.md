@@ -34,6 +34,7 @@ Mengubah setiap catatan di errlog.md menjadi perbaikan yang dapat ditelusuri dan
 ## 2. Inventarisasi semua entri
 
 Buat daftar kerja internal dengan ID berurutan E01, E02, dan seterusnya. Untuk setiap entri catat:
+
 - teks kesalahan dan hasil yang sebenarnya diharapkan pengguna;
 - tanggal serta path/file/fitur yang disebut;
 - klaim verifikasi yang sudah tercatat;
@@ -70,6 +71,7 @@ Jika sumber penyebab belum dapat dibuktikan, jangan mengubah file berdasarkan du
 ## 5. Verifikasi setiap perbaikan
 
 Untuk setiap entri:
+
 1. Baca ulang seluruh file yang diubah dan pastikan hasilnya sesuai dengan harapan pengguna.
 2. Periksa format/frontmatter, path, referensi, indeks skill, tautan, serta konsistensi sumber kanonik dan mirror.
 3. Susun skenario uji yang mereproduksi kesalahan semula. Telusuri apakah instruksi baru secara eksplisit mengarahkan AI pada tindakan yang benar dan mencegah perilaku salah yang sama.
@@ -80,6 +82,7 @@ Untuk setiap entri:
 ## 6. Perbarui errlog tanpa menghilangkan riwayat
 
 Gunakan dua bagian:
+
 - BELUM TERSELESAIKAN: entri yang belum diperbaiki, masih gagal diverifikasi, atau memerlukan keputusan.
 - RIWAYAT TERSELESAIKAN: entri yang perbaikannya sudah diverifikasi.
 
