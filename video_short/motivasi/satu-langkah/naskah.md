@@ -6,15 +6,15 @@ Namun, besok selalu berubah menjadi hari berikutnya.
 
 Sampai suatu sore, teman-temannya mengajaknya berjalan mendaki bukit kecil di dekat rumah.
 
-Awalnya Raka yakin bisa ikut. Tapi belum jauh berjalan, napasnya mulai tersengal. Kakinya terasa berat. Ia akhirnya memilih berhenti, sementara teman-temannya terus melangkah.
+Awalnya Raka yakin bisa ikut. Tapi belum jauh berjalan, napasnya mulai ngos-ngosan. Kakinya terasa berat. Ia akhirnya memilih berhenti, sementara teman-temannya terus melangkah.
 
 Di perjalanan pulang, Raka terdiam.
 
-Bukan karena bukit itu terlalu tinggi. Tapi karena ia sadar, hal sederhana yang dulu bisa dilakukannya kini terasa begitu berat.
+Bukan karena bukit itu terlalu tinggi. Tapi karena ia sadar, hal yang dulu terasa mudah, sekarang justru sulit ia lakukan.
 
 Malam itu, ia membuka kembali catatan lama berisi rencana-rencana yang pernah dibuatnya.
 
-Tanggalnya sudah berganti berkali-kali. Namun, hampir tidak ada satu pun yang benar-benar dimulai.
+Banyak hari sudah berlalu sejak ia menulis rencana itu. Namun, hampir tidak ada satu pun yang benar-benar dimulai.
 
 Saat itulah ia mengerti.
 
@@ -30,6 +30,6 @@ Tidak ada perubahan besar dalam semalam. Namun, perlahan ia mulai membuktikan ba
 
 Raka akhirnya memahami satu hal.
 
-Hidup tidak berubah ketika hari yang sempurna datang.
+Hidup tidak akan berubah hanya dengan menunggu waktu yang tepat.
 
 Hidup berubah ketika seseorang berhenti menunda, dan mulai melangkah.
