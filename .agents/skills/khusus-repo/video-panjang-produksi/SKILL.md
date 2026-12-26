@@ -1,6 +1,7 @@
 ---
 name: video-panjang-produksi
-description: Gunakan saat merancang dan memproduksi video panjang animasi AI dari riset, kerangka, naskah, storyboard, prompt visual, audio, hingga editing; Shorts hanya turunan clipping.
+description: >-
+  Gunakan hanya ketika pengguna secara eksplisit meminta membuat, melanjutkan, atau memelihara materi video panjang pada folder legacy `video_panjang/`. Skill ini mengatur brief, riset, kerangka, naskah, storyboard, audio, audit keselarasan, generate, dan editing untuk format video panjang. Video panjang bukan format utama atau jalur default proyek ini; produksi aktif adalah YouTube Shorts mandiri dari topik baru. Skill ini tidak mengatur produksi Shorts mandiri dan tidak boleh digunakan untuk menyimpulkan bahwa Shorts harus menunggu video panjang master; gunakan `video-pendek-produksi` untuk Shorts.
 metadata:
   scope: khusus-repo
   category: video-production
@@ -28,15 +29,15 @@ Topik yang sudah ada (`gajah-mada`) yang belum lengkap terhadap pola di atas waj
 
 ## Konteks wajib
 
-Sumber proyek adalah `mbadrudin170-jpg/video_short`, branch `main`. Sebelum tugas proyek, baca `AGENTS.md`, `README.md`, `MEMORI.md` bila ada, skill terkait, command terkait, dan materi topik yang sedang dikerjakan. Jangan mengandalkan ingatan dari sesi sebelumnya.
+Sumber proyek adalah `mbadrudin170-jpg/ai-content-studio`, branch `main`. Sebelum tugas proyek, baca `AGENTS.md`, `README.md`, `MEMORI.md` bila ada, skill terkait, command terkait, dan materi topik yang sedang dikerjakan. Jangan mengandalkan ingatan dari sesi sebelumnya.
 
 Gunakan repository hanya untuk materi teks. Semua audio, gambar, animasi, video render, dan Shorts disimpan lokal di luar repository. Jangan commit tanpa permintaan eksplisit.
 
 ## Tujuan
 
-Memandu pembuatan satu video panjang yang utuh, informatif, enak didengar, dan memiliki kesinambungan visual. Video panjang adalah master. Shorts dibuat belakangan melalui clipping dari master.
+Memandu pembuatan atau pemeliharaan video panjang yang memang diminta pengguna secara eksplisit. Skill ini adalah panduan legacy untuk folder `video_panjang/`, bukan alur produksi default proyek. YouTube Shorts mandiri dari topik baru adalah format aktif; gunakan `video-pendek-produksi` untuk membuat Shorts.
 
-Jika short dihasilkan dari master, gunakan skill `video-pendek-*` (produksi, naskah, arahan video) untuk menyiapkan materi teks pendek yang dirujuk ke master. Jangan mengulang generate seluruh voice atau animasi master untuk membuat short.
+Skill ini tidak menetapkan video panjang sebagai master wajib. Clipping dari materi video panjang yang sudah tersedia hanya dilakukan bila pengguna secara khusus memintanya; bila diminta, gunakan skill `video-pendek-produksi` untuk menyiapkan potongan yang konteks dan maknanya tetap utuh.
 
 Jangan mengasumsikan durasi, rasio, platform, atau gaya visual. Tentukan sesuai topik, audiens, kedalaman materi, dan alat yang digunakan. Bahasa Indonesia dan satu pembicara adalah default, kecuali pengguna menentukan lain.
 

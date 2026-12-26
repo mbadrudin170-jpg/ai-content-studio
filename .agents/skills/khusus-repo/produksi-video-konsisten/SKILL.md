@@ -1,6 +1,7 @@
 ---
 name: produksi-video-konsisten
-description: Wajib dibaca saat menghasilkan, menyusun, atau merevisi materi produksi video panjang/pendek agar Claude mengikuti AGENTS.md: empat tahap, standar naskah dan arahan, verifikasi fakta, audit LULUS, dan batas repository.
+description: >-
+  Wajib dibaca saat menyusun, menulis, merevisi, mengaudit, atau menyiapkan produksi konten video agar urutan kerja, pembagian file, verifikasi fakta, keselarasan naskah-audio-visual, status LULUS, dan batas repository konsisten dengan AGENTS.md. Untuk proyek ini, YouTube Shorts mandiri dari topik baru adalah jalur produksi aktif dan default; satu peristiwa dapat memiliki beberapa Shorts dengan sudut berbeda. Materi video panjang diperlakukan sebagai legacy dan hanya ditangani bila pengguna secara eksplisit memintanya atau meminta clipping dari materi yang sudah tersedia. Skill ini menjadi gerbang umum dan tidak menggantikan skill riset, naskah, metadata, audio, maupun arahan visual.
 metadata:
   scope: khusus-repo
   category: video-production
@@ -88,8 +89,9 @@ Prioritas isi: naskah untuk ucapan, riset untuk fakta, `arahan-video.md` untuk s
 ## Prinsip inti
 
 - Bahasa Indonesia untuk komunikasi & materi produksi. Default satu pembicara, audiens umum, gaya tutur alami. Jika banyak karakter, identitas pembicara jelas di dokumentasi produksi/arahan visual, bukan di file naskah voice atau siap-generate.
-- Video panjang format utama. Jangan jadikan batas satu menit/format vertikal default. Durasi ditentukan cakupan topik, kompleksitas, kecepatan bicara, kebutuhan visual.
-- Video pendek dipakai bila diminta, clipping dari master, atau produksi mandiri dari topik baru. Pendek satu pesan utama, pembuka/hook cepat, tanpa pengembangan berlebih. Konten video pendek wajib berdurasi kurang dari 2,5 menit pada platform batas 2,5 menit, atau kurang dari 3 menit pada platform batas 3 menit; batas itu wajib dan tidak boleh dilewati. Keputusan format & pembagian materi mengikuti `video-pendek-produksi`.
+- YouTube Shorts mandiri dari topik baru adalah format aktif dan jalur default proyek. Satu peristiwa dapat dikembangkan menjadi beberapa Shorts jika tiap video memiliki sudut, pesan utama, bukti, hook, dan payoff yang berbeda.
+- Video panjang adalah jalur legacy, bukan prioritas atau prasyarat Shorts. Tangani atau produksi video panjang hanya jika pengguna secara eksplisit memintanya. Clipping dari materi video panjang yang sudah ada juga hanya dilakukan atas permintaan eksplisit; jangan menganggap setiap Shorts harus berasal dari master. Ikuti `video-pendek-produksi` untuk seluruh jalur Shorts.
+- Shorts wajib mematuhi batas durasi platform: kurang dari 2,5 menit pada platform dengan batas 2,5 menit atau kurang dari 3 menit pada platform dengan batas 3 menit. Jangan memperpanjang naskah untuk mendekati batas.
 - Masukan pengguna berupa ide/catatan/kalimat kasar bahan untuk memahami gagasan, bukan teks final yang harus disalin. Kembangkan jadi narasi utuh/natural; pertahankan maksud, tapi jangan mempertahankan susunan/kata mentah yang kaku/hilang konteks/keliru. Hormati permintaan eksplisit mempertahankan kata/kutipan/istilah/susunan tertentu.
 - Jika ambigu dan tafsir dapat mengubah isi, tanyakan satu klarifikasi penting sebelum menulis. Jika tidak, gunakan tafsir wajar dan nyatakan asumsi. Jangan mengarang fakta.
 - Jangan mengarang fakta/angka/tanggal/nama/kutipan/sumber/detail kejadian. Semua klaim faktual wajib melalui `verifikasi-fakta-dan-sumber`. Hanya klaim berstatus **Terverifikasi** atau **Perlu konteks** boleh masuk naskah final, dan yang kedua wajib menyertakan konteksnya. Status lain tidak boleh disajikan sebagai fakta.
@@ -183,7 +185,7 @@ Hanya setelah tahap 3 berstatus `LULUS` dan hanya untuk cakupan yang diminta:
 1. Generate voice dari `naskah.md` final menggunakan file TTS final di `naskah-generate-audio/` yang sesuai. Periksa pengucapan TTS, tag, pembicara, kecepatan, jeda, kenyamanan didengar.
 2. Gunakan `arahan-animasi.md` sebagai panduan produksi/editing musik latar, ambience, SFX. Terapkan titik mulai, durasi, transisi, fade, sinkronisasi sesuai aksi visual dan narasi. Atur mixing agar voice-over tetap paling jelas dan musik/SFX tidak menutupi dialog.
 3. Generate visual dari `arahan-video.md` final. Jika menggunakan renderer/kode, periksa dependensi, helper, koordinat, waktu, kontrak renderer yang benar-benar ada. Jalankan pemeriksaan/render hanya jika alat dan dependensi tersedia.
-4. Sinkronkan voice-over, musik, ambience, SFX, visual; edit menjadi video panjang master atau produk yang diminta, lalu pemeriksaan akhir: kelengkapan narasi, sinkronisasi, kontinuitas, kualitas suara, ritme, potongan, tidak ada narasi tambahan.
+4. Sinkronkan voice-over, musik, ambience, SFX, dan visual; edit menjadi output sesuai format yang secara eksplisit dipilih pengguna. Untuk jalur aktif, output adalah YouTube Shorts mandiri atau beberapa Shorts dengan sudut berbeda. Produksi video panjang hanya dilakukan atas permintaan eksplisit. Periksa kelengkapan narasi, sinkronisasi, kontinuitas, kualitas suara, ritme, potongan, dan pastikan tidak ada narasi tambahan.
 5. Simpan seluruh media hasil generate dan editing secara lokal di luar repository, simpan skrip Python sebagai teks di repository, dan buat skill referensi per video bila media dihasilkan. Laporkan jalur dan bukti output yang benar-benar ada. Jika alat gagal atau dependensi hilang, laporkan apa yang gagal dan apa yang masih dibutuhkan; jangan klaim render/generate berhasil.
 
 "Generate" dalam konteks Claude bisa berarti menghasilkan teks produksi, prompt, atau kode referensi. Itu bukan berarti media biner sudah ada. Bedakan jelas: teks produksi di repository, aset media lokal di luar repository, hasil render final. Jangan samakan ketiganya.
@@ -199,10 +201,11 @@ Hanya setelah tahap 3 berstatus `LULUS` dan hanya untuk cakupan yang diminta:
 
 ## Jalur Shorts
 
-1. **Dari video panjang master:** pilih segmen konteks cukup dan dapat dipahami sendiri. Catat titik masuk/keluar secara lokal, potong dari master, lalu sesuaikan rasio, caption, framing, pembuka bila perlu. Pertahankan konteks dan makna asli; jangan mengarang timestamp. Jangan ulang generate seluruh voice atau animasi master.
-2. **Produksi mandiri dari topik baru:** gunakan alur video pendek dan tetap lakukan riset+verifikasi fakta. Tetapkan satu pesan utama, buka dengan hook, sampaikan inti cepat, akhiri dengan kesimpulan atau CTA singkat bila sesuai. Simpan materi teks di dalam folder topiknya, bukan folder `shorts/`.
+1. **Produksi mandiri dari topik baru — default:** lakukan riset dan verifikasi fakta, tentukan satu pesan utama, buka dengan hook yang kuat, sampaikan inti secara padat, lalu akhiri dengan payoff. Simpan materi teks di folder topiknya dalam `video_short/`.
+2. **Beberapa Shorts dari satu peristiwa:** pilih sudut yang benar-benar berbeda. Setiap Shorts harus memiliki bukti, hook, pesan utama, dan payoff sendiri; jangan memecah atau mengulang cerita hanya demi jumlah konten.
+3. **Clipping materi lama — hanya atas permintaan eksplisit:** pilih segmen dari video panjang atau materi yang sudah tersedia, pertahankan konteks dan makna, catat kutipan/titik masuk-keluar yang dapat diverifikasi, dan jangan mengarang timestamp. Jangan mengulang generate seluruh voice atau animasi master.
 
-Video panjang tetap prioritas utama proyek, tapi Shorts mandiri diperbolehkan. Untuk keduanya, verifikasi klaim faktual dan simpan media hasil produksi secara lokal di luar repository.
+Video panjang adalah materi legacy dan bukan master default untuk Shorts. Produksi atau pemeliharaan video panjang hanya dilakukan atas permintaan eksplisit. Untuk semua jalur Shorts, verifikasi klaim faktual dan simpan media hasil produksi secara lokal di luar repository.
 
 ## Format keluaran sesuai permintaan
 
@@ -214,7 +217,7 @@ Video panjang tetap prioritas utama proyek, tapi Shorts mandiri diperbolehkan. U
 | Meminta generate video | Audit `LULUS` lebih dulu, lalu generate voice/visual, sinkron, edit, dan laporkan tiga keluaran: video di luar repo, kode Python di repo, skill referensi per video | Jika tidak lulus, hentikan dan jelaskan gerbangnya        |
 | Merevisi               | Identifikasi file yang berubah; terapkan kaskade; audit ulang bila perlu                                                                                            | Jangan menulis ulang bagian yang tidak terdampak          |
 | Memeriksa/audisi       | Hasil `LULUS`/`GAGAL` dengan temuan spesifik                                                                                                                        | Jangan mengedit diam-diam bila hanya diminta memeriksa    |
-| Membuat Shorts         | Clipping dari master atau naskah pendek mandiri; materi teks di folder topik                                                                                        | Tidak ada folder `shorts/`; media di luar repo            |
+| Membuat Shorts         | Naskah Shorts mandiri dari topik baru secara default; clipping materi lama hanya bila diminta eksplisit                                                                  | Tanpa folder `shorts/`; media di luar repo                 |
 | Membuat/edit skill     | Ikuti `membuat-dan-edit-skill` dan perbarui `SKILL_INDEX.md`                                                                                                        | Skill baru tanpa index dianggap tidak lengkap             |
 
 ## Catatan revisi per konten
@@ -304,7 +307,7 @@ GATE PRODUKSI VIDEO
 [ ] Tahap 4: generate hanya setelah LULUS; media nyata di luar repo
 [ ] Tiga keluaran: video di luar repo, kode Python di repo, skill referensi per video; pengecualian dinyatakan
 [ ] Revisi: batalkan LULUS bila naskah berubah; audit ulang sebelum generate
-[ ] Shorts: clipping dari master atau produksi mandiri; tanpa folder shorts/ dan media di repo
+[ ] Shorts: produksi mandiri sebagai default; clipping materi lama hanya bila diminta; tanpa folder shorts/ dan media di repo
 [ ] Retensi: hook 10–30 detik, janji judul/thumbnail, pattern interrupt, pacing padat, penutup singkat/loop dicek sebelum generate
 [ ] Final: no media biner di repo, no commit tanpa izin, status dan batasan jujur
 ```

@@ -2,7 +2,11 @@
 
 ## Tujuan
 
-Mengarahkan Kilo Code menyusun materi produksi video panjang secara bertahap dan konsisten dengan aturan repository.
+Mengarahkan Kilo Code membuat atau memelihara materi video panjang hanya ketika pengguna secara eksplisit meminta format legacy ini. YouTube Shorts tetap menjadi jalur produksi default repository.
+
+## Gerbang penggunaan
+
+Jalankan command ini hanya jika pengguna secara eksplisit meminta pembuatan atau pemeliharaan video panjang. Jangan menjalankannya sebagai langkah otomatis ketika pengguna meminta ide, riset, atau produksi YouTube Shorts. Untuk Shorts mandiri dari topik baru, gunakan alur Shorts; video panjang bukan prasyarat atau master wajib. Clipping dari materi panjang yang sudah ada hanya dilakukan atas permintaan eksplisit.
 
 ## Prosedur empat tahap wajib
 

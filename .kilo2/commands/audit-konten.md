@@ -16,7 +16,7 @@ Contoh pemanggilan:
 
 Perintah ini adalah **audit dan diskusi kesiapan**, bukan perintah produksi. Perintah hanya boleh membuat lima kerangka file awal yang secara khusus diizinkan pada Bagian 4. Selain itu, jangan mengedit, mengisi, menulis ulang, memindahkan, mengganti nama, atau menghapus materi. Jangan men-generate audio, gambar, animasi, atau video.
 
-Video panjang adalah format utama proyek. Shorts dapat berasal dari clipping video panjang master atau dibuat mandiri jika memang tidak memiliki master yang relevan. Tentukan jalur dari lokasi folder, bukan dari nama topik.
+YouTube Shorts adalah format produksi aktif dan jalur default untuk topik baru. Shorts dibuat mandiri; clipping dari materi video panjang lama hanya dilakukan bila pengguna secara khusus memintanya. Folder `video_panjang/` merupakan arsip/legacy untuk audit atau pemeliharaan atas permintaan eksplisit, bukan master atau prasyarat produksi Shorts.
 
 ## 2. Menentukan target
 
@@ -27,8 +27,8 @@ Video panjang adalah format utama proyek. Shorts dapat berasal dari clipping vid
 5. Tolak target yang berada di luar `video_panjang/` dan `video_short/`, termasuk path traversal atau symlink yang keluar dari kedua lokasi tersebut.
 6. Pastikan root repository dan working directory diketahui. Semua pemeriksaan dan pembuatan kerangka file harus dibatasi pada folder topik yang dipilih.
 7. Catat path target, jenis konten, dan jalur produksi:
-   - `video_panjang/`: video master.
-   - `video_short/`: Shorts; periksa apakah merupakan clipping dari master atau produksi mandiri.
+   - `video_short/`: jalur aktif YouTube Shorts; anggap produksi mandiri dari topik baru sebagai default, clipping hanya bila diminta.
+   - `video_panjang/`: materi legacy; audit hanya saat pengguna memberikan path atau secara eksplisit meminta pemeriksaan/pemeliharaan materi video panjang.
 
 Jika target belum dapat dipastikan, berhenti setelah meminta satu klarifikasi yang diperlukan.
 
@@ -46,9 +46,9 @@ Sebelum membuat atau memeriksa file:
    - `.agents/skills/khusus-repo/arahan-animasi/SKILL.md` — gerak, musik, ambience, SFX, sinkronisasi, dan mixing.
    - `.agents/skills/khusus-repo/metadata-publikasi-video/SKILL.md` — metadata dan format per platform.
 3. Muat skill jenis konten sesuai target:
-   - `.agents/skills/khusus-repo/video-panjang-produksi/SKILL.md` untuk `video_panjang/`.
-   - `.agents/skills/khusus-repo/video-pendek-produksi/SKILL.md` untuk `video_short/`.
-   - Jika satu audit secara nyata mencakup master panjang dan turunannya, muat kedua skill.
+   - `.agents/skills/khusus-repo/video-pendek-produksi/SKILL.md` untuk `video_short/` sebagai jalur aktif.
+   - `.agents/skills/khusus-repo/video-panjang-produksi/SKILL.md` hanya untuk audit/pemeliharaan folder legacy `video_panjang/` yang diminta secara eksplisit.
+   - Jika audit memang mencakup materi legacy video panjang dan Shorts clipping yang diminta pengguna, muat kedua skill. Jangan menganggap hubungan master-clipping tanpa bukti.
 4. Baca seluruh referensi wajib yang disebutkan oleh skill yang terpicu. Contohnya, baca dokumentasi tag provider yang relevan di `tag/`, katalog `referensi-voice.md` sebelum mengusulkan voice, dan `referensi_github/` jika diwajibkan skill arahan visual.
 5. Gunakan `.agents/skills/khusus-repo/render-animasi-cairo/SKILL.md` hanya jika materi menggunakan atau merujuk Cairo/renderer Python.
 6. Jangan mengandalkan ingatan, ringkasan percakapan, label `FINAL`/`LULUS`, atau audit sebelumnya sebagai pengganti pemeriksaan aktual.
