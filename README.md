@@ -11,7 +11,6 @@ video_panjang/
 └── kertas/
     ├── kerangka.md
     ├── naskah.md
-    ├── naskah-tts.md
     ├── konsep-audio.md
     ├── naskah-generate-audio/
     │   ├── generate-aistudio.md
@@ -26,8 +25,8 @@ video_short/
     └── cara-kerja-layar-hp/
         ├── kerangka.md
         ├── naskah.md
-        ├── naskah-tts.md
         ├── konsep-audio.md
+        ├── naskah-generate-audio/
         ├── naskah-generate-audio/
         │   ├── generate-aistudio.md
         │   └── generate-elevenlabs.md
@@ -40,7 +39,6 @@ video_short/
 
 - `kerangka.md`: kerangka cerita/brief dan status produksi sebelum naskah final; berguna untuk topik kompleks.
 - `naskah.md`: naskah master yang menjadi sumber kebenaran fakta, konteks, dan alur.
-- `naskah-tts.md`: adaptasi lisan dari naskah master untuk kebutuhan pengucapan; tidak boleh mengubah fakta atau makna.
 - `konsep-audio.md`: catatan kebutuhan suara, kandidat voice, dan keputusan pemilihan voice. `/audit-konten` membuat kerangka minimal jika file belum ada.
 - `naskah-generate-audio/`: folder input TTS per provider. Nama bakunya `generate-aistudio.md` untuk Google AI Studio dan `generate-elevenlabs.md` untuk ElevenLabs. Saat `/audit-konten` dijalankan, kedua file dibuat kosong (0 byte) jika belum ada; isi materi TTS ditambahkan pada tahap produksi berikutnya.
 - `generate-video/arahan-video.md`: arahan visual per adegan/shot yang dikaitkan dengan kutipan voice persis. `/audit-konten` membuat kerangka minimal jika file belum ada; isi produksi disusun setelah naskah final.
@@ -50,7 +48,7 @@ video_short/
 
 ## Alur produksi empat tahap
 
-1. **Naskah:** riset, verifikasi fakta, susun kerangka, tulis, revisi, dan finalkan `naskah.md` serta adaptasi lisannya di `naskah-tts.md`. Jangan membuat arahan visual pada tahap ini.
+1. **Naskah:** riset, verifikasi fakta, susun kerangka, tulis, revisi, dan finalkan `naskah.md` serta adaptasi lisannya di `naskah-generate-audio/generate-aistudio.md`. Jangan membuat arahan visual pada tahap ini.
 2. **Arahan video:** setelah naskah dinyatakan final, baca naskah lengkap dan susun `generate-video/arahan-video.md` beserta storyboard, kontinuitas, dan prompt visual.
 3. **Analisis keselarasan:** audit `naskah.md` dan `generate-video/arahan-video.md` secara menyeluruh. Periksa kecocokan kutipan secara persis, cakupan narasi, makna adegan, timing, fakta, dan kontinuitas. Perbaiki bagian yang gagal lalu ulangi audit sampai lulus.
 4. **Generate dan editing:** hanya mulai setelah tahap analisis berstatus `LULUS`. Generate voice dan visual, sinkronkan, lalu edit menjadi video panjang master.
