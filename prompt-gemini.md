@@ -145,9 +145,10 @@ Tabel perbandingan harus mencantumkan minimal:
 - Tanggal publikasi (kapan diunggah).
 - Jenis konten (Shorts atau video panjang).
 - Penayangan.
+- Suka.
+- Komentar.
 - Rata-rata persentase ditonton.
 - Tetap menonton.
-- Suka.
 - Subscriber bersih.
 - Distribusi gender penonton (laki-laki / perempuan) atau "Tidak tersedia".
 - Kelompok usia penonton atau "Tidak tersedia".
@@ -174,6 +175,19 @@ Berdasarkan hasil analisis, tentukan:
 - Pola yang sebaiknya dihindari.
 - Perbaikan pada judul, hook, narasi, durasi, dan penyampaian.
 - Rekomendasi strategi untuk meningkatkan views, retensi, engagement, dan subscriber.
+
+### 7.1 Saran Ringkas Peningkatan Kualitas Konten
+
+Berikan saran ringkas dan dapat ditindaklanjuti untuk meningkatkan kualitas konten, minimal mencakup:
+
+- Perbaikan pada judul agar lebih spesifik dan menarik tanpa clickbait.
+- Perbaikan pada hook 0–3 detik pertama agar penonton bertahan menonton.
+- Perbaikan pada struktur cerita / alur informasi agar padat dan tidak membosankan.
+- Perbaikan pada durasi video agar sesuai dengan retensi audiens yang terukur.
+- Perbaikan pada penyampaian narasi dan visual agar mudah dipahami.
+- Saran spesifik per video berdasarkan data audiens (gender, usia, negara, perangkat) yang tersedia.
+
+Setiap saran harus didasarkan pada statistik aktual dari analisis, bukan asumsi umum.
 
 Rekomendasi harus didasarkan pada performa konten milik saya sendiri.
 
