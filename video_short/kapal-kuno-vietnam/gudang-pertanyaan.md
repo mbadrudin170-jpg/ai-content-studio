@@ -25,3 +25,14 @@
 - Tanggal dicatat: 2026-12-26
 - Status: Sudah diriset
 - ID riset: R-004
+
+## Q-005 — Lokasi penemuan kapal kuno Bac Ninh di pedalaman
+
+- Pertanyaan asli: "apakah di temukan di pedalaman"
+- Format video: Video pendek
+- Folder konten: /home/mbadrudin170/ai-content-studio/video_short/kapal-kuno-vietnam/
+- Tanggal dicatat: 2026-12-26
+- Status: Menunggu riset
+- ID riset: R-005
+- Pertanyaan terkait: Q-001/R-001, Q-002/R-002, Q-003/R-003, Q-004/R-004 (topik sama: kapal kuno Bac Ninh, tetapi cakupan lokasi geografis berbeda)
+- Variasi/Pertanyaan Lanjutan:
