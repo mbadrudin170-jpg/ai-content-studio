@@ -1,5 +1,5 @@
 ---
-description: Audit kesiapan seluruh dokumen dalam satu folder konten dari riset hingga arahan audio sebelum generate.
+description: Audit kelengkapan dan keselarasan dokumen video, metadata publikasi, naskah, TTS, visual, dan audio; buat hanya kerangka file generate yang belum tersedia.
 ---
 
 # Perintah: Audit Konten
@@ -14,18 +14,39 @@ Contoh pemanggilan:
 - `/audit-konten video_short/edukasi/angklung`
 - `/audit-konten video_panjang/sejarah-batik`
 
-Perintah ini adalah audit dan diskusi kesiapan, bukan perintah untuk langsung mengubah dokumen atau men-generate media.
+Command ini mengaudit dan boleh membuat kerangka kosong untuk file generate yang diwajibkan tetapi belum tersedia. Command tidak mengisi naskah, riset, metadata, prompt, atau arahan produksi; tidak men-generate media.
 
 ## Argumen dan penentuan folder
 
-1. Baca seluruh argumen dari `$ARGUMENTS`.
-2. Jika argumen berupa path relatif yang valid, gunakan folder tersebut.
-3. Jika argumen hanya nama topik, cari folder dengan nama itu pada lokasi konten yang benar-benar tersedia, terutama `video_panjang/` dan `video_short/`.
-4. Jika hanya ditemukan satu folder, gunakan folder tersebut.
-5. Jika ditemukan lebih dari satu folder dengan nama sama, jangan memilih sendiri. Tanyakan folder yang dimaksud.
-6. Jika argumen kosong, tampilkan cara pemanggilan dan minta nama folder konten.
-7. Pastikan target berada di dalam direktori konten repository. Jangan menerima path yang keluar dari repository.
-8. Inventarisasi seluruh file secara rekursif di dalam folder target. Baca semua dokumen produksi yang relevan dan telusuri referensi silang. Abaikan hanya media biner/hasil generate yang memang disimpan di luar repository atau file non-dokumentasi yang tidak relevan; laporkan dokumen yang tidak dapat dibaca.
+1. Ambil path atau nama topik yang ditulis pengguna setelah pemanggilan `/audit-konten`.
+2. Jangan memakai placeholder argumen posisi atau sintaks substitusi yang tidak didukung dokumentasi Kilo.
+3. Jika path relatif valid diberikan, gunakan folder tersebut.
+4. Jika hanya nama topik diberikan, cari di `video_panjang/` dan `video_short/`. Gunakan hanya jika hasilnya tepat satu.
+5. Jika ditemukan lebih dari satu folder dengan nama sama, minta pengguna memilih; jangan menebak.
+6. Jika tidak ada target yang dapat dipastikan dari pesan pemanggilan, minta path folder konten.
+7. Pastikan target berada di bawah `video_panjang/` atau `video_short/` dalam repository ini. Tolak path yang keluar dari kedua lokasi tersebut.
+8. Inventarisasi isi folder secara rekursif sebelum perubahan. Baca semua dokumen produksi relevan dan telusuri referensi silang.
+
+## Persiapan struktur generate
+
+Jalankan setelah target dipastikan dan sebelum audit isi:
+
+1. Tentukan jenis konten dari path: `video_panjang/` atau `video_short/`. Jangan menebak jenis konten dari nama topik.
+2. Pastikan folder `generate-video/` dan `naskah-generate-audio/` tersedia.
+3. Untuk kedua jenis konten, pastikan file berikut tersedia:
+   - `generate-video/arahan-video.md`
+   - `generate-video/arahan-animasi.md`
+   - `naskah-generate-audio/generate-aistudio.md`
+   - `naskah-generate-audio/generate-elevenlabs.md`
+4. Buat folder dan file yang benar-benar belum ada. Isi awal `arahan-video.md` dengan judul, status `BELUM DIISI`, serta heading `Panduan kontinuitas`, `Struktur adegan`, dan `Audit sinkronisasi`. Isi awal `arahan-animasi.md` dengan judul, status `BELUM DIISI`, serta heading `Gerak`, `Musik dan ambience`, `SFX`, dan `Sinkronisasi dan mixing`. Kedua file TTS dibuat kosong agar tidak ada komentar, heading, atau instruksi yang ikut tersalin sebagai ucapan.
+5. Jangan menimpa, mengosongkan, menggabungkan, memindahkan, mengganti nama, atau menghapus file/folder yang sudah ada. Jangan mengubah file legacy `arahan-voice/` atau `naskah-voice.md`; laporkan keberadaannya tanpa memindahkan atau menghapusnya.
+6. Jika file sudah ada, pertahankan isinya dan lanjutkan audit. Jika gagal membuat file, laporkan path dan error; jangan mengklaim struktur lengkap.
+7. Pembuatan hanya berlaku untuk empat file generate di atas. File lain yang hilang cukup dilaporkan; jangan membuat naskah, riset, metadata, brief, atau jawaban riset secara otomatis.
+8. Catat daftar file yang dibuat dan file yang sudah tersedia sebelum audit isi. File kerangka baru berstatus `BELUM DIISI`, bukan `LULUS` atau siap generate.
+
+## Inventaris dan cakupan audit
+
+Inventarisasi semua file secara rekursif. Bedakan file wajib, file kondisional, file legacy, dan file tambahan. Jangan menyimpulkan siap produksi hanya dari keberadaan nama file; baca dan periksa isinya.
 
 ## Prasyarat
 
@@ -35,11 +56,12 @@ Sebelum audit:
 2. Wajib baca skill berikut dari repository aktif sebelum memulai audit:
    - `.agents/skills/khusus-repo/produksi-video-konsisten/SKILL.md` — gerbang umum: empat tahap, standar dokumen, verifikasi fakta, audit `LULUS`, dan batas repository.
    - `.agents/skills/khusus-repo/verifikasi-fakta-dan-sumber/SKILL.md` — audit Tahap 1 dan setiap klaim faktual.
-   - `.agents/skills/khusus-repo/naskah-voice/SKILL.md` — audit kualitas naskah, tanda baca, ritme, dan kelayakan TTS.
-   - `.agents/skills/khusus-repo/audio-voice-over/SKILL.md` — audit file `arahan-voice/`, tag provider, dan kesamaan narasi.
+   - `.agents/skills/khusus-repo/naskah/SKILL.md` — audit kualitas naskah, tanda baca, ritme, dan kelayakan TTS.
+   - `.agents/skills/khusus-repo/audio-voice-over/SKILL.md` — audit `naskah-tts.md`, arahan style, file `naskah-generate-audio/`, tag provider, pilihan voice, dan kesamaan narasi.
    - `.agents/skills/khusus-repo/arahan-video/SKILL.md` — aturan keselarasan arahan visual dan animasi.
    - `.agents/skills/khusus-repo/video-panjang-produksi/SKILL.md` — bila konten video panjang; alur empat tahap, master, dan klipping Shorts.
    - `.agents/skills/khusus-repo/video-pendek-produksi/SKILL.md` — bila konten video pendek; satu pesan utama, hook, dan hubungan dengan master.
+   - `.agents/skills/khusus-repo/metadata-publikasi-video/SKILL.md` — audit judul, deskripsi, hashtag, Tag, kategori, playlist, dan format metadata per platform.
    - `.agents/skills/khusus-repo/arahan-animasi/SKILL.md` — untuk audit tahap 5 dan 6.
    - `.agents/skills/khusus-repo/render-animasi-cairo/SKILL.md` — hanya jika arahan animasi menggunakan atau merujuk Cairo/renderer Python.
    - `docs/.agents/skills/global/pemadatan-informasi/SKILL.md` — untuk memadatkan temuan dan laporan audit tanpa menghilangkan informasi penting.
@@ -75,7 +97,7 @@ Jika tahap berstatus `GAGAL` atau `PERLU KEPUTUSAN`, hentikan urutan audit pada 
 
 **Gerbang keras Tahap 1:** status hanya boleh `LULUS` jika semua klaim faktual yang akan dipakai naskah memiliki dukungan yang dapat ditelusuri ke isi sumber yang benar-benar dibaca, konteks/status klaim tepat, dan tidak ada konflik penting yang belum diselesaikan. Jika ada klaim inti yang belum didukung, sumber penting tidak dapat dibaca, atau isi URL belum diperiksa, beri status `GAGAL` atau `PERLU KEPUTUSAN` sesuai masalahnya dan hentikan audit. Jangan melanjutkan ke Tahap 2 atau menyatakan riset lulus hanya berdasarkan daftar tautan.
 
-### Tahap 2 — Naskah: naskah-voice.md
+### Tahap 2 — Naskah: naskah.md
 
 Setelah riset lulus, lakukan audit naskah secara mendalam. Naskah adalah sumber kebenaran utama untuk seluruh dokumen produksi turunan. Jangan menganggap naskah berkualitas hanya karena faktanya benar, sudah diberi label FINAL, atau pernah disetujui sebelumnya.
 
@@ -161,14 +183,14 @@ Setelah naskah lulus:
 
 Kriteria `LULUS`: kerangka merupakan representasi akurat dari struktur dan alur naskah terbaru.
 
-### Tahap 4 — File TTS: folder `arahan-voice/`
+### Tahap 4 — File TTS: folder `naskah-generate-audio/`
 
 Setelah kerangka lulus:
 
-1. Inventarisasi semua file di folder `arahan-voice/`. Periksa setiap file provider, bukan hanya satu file pilihan.
+1. Inventarisasi semua file di folder `naskah-generate-audio/`. Periksa setiap file provider, bukan hanya satu file pilihan.
 2. Jika folder tidak ada atau belum berisi file, beri status `BELUM TERSEDIA`; jangan mengarang file atau menyatakan TTS siap. Catat bahwa file provider masih perlu dibuat sebelum generate.
 3. Untuk setiap file TTS, baca dokumentasi tag resmi provider yang sesuai secara lengkap, termasuk file di folder `tag/`. Baca seluruh referensi tag wajib yang ditetapkan skill.
-4. Cocokkan seluruh kata narasi dengan `naskah-voice.md`. Narasi harus identik; tag resmi inline boleh menjadi tambahan sesuai mekanisme provider, tetapi tidak boleh mengubah kata-kata yang diucapkan.
+4. Cocokkan seluruh kata narasi dengan `naskah-tts.md`. Narasi harus identik; tag resmi inline boleh menjadi tambahan sesuai mekanisme provider, tetapi tidak boleh mengubah kata-kata yang diucapkan.
 5. Periksa tag: valid untuk provider/model, benar-benar didukung dokumentasi, diletakkan pada bagian yang tepat, tidak berlebihan, dan tidak mencampur sintaks antarprovider.
 6. Pastikan semua file provider mewakili arahan penyampaian universal yang sama. Perbedaan hanya boleh pada sintaks tag atau mekanisme provider, bukan maksud emosi, delivery, jeda, penekanan, tempo, atau urutan penyampaian.
 7. Pastikan file siap-tempel hanya berisi narasi dan tag TTS resmi inline. Tidak boleh ada heading, metadata, nama model/voice, instruksi, penjelasan teknis, JSON, contoh, atau arahan visual/musik/editing.
@@ -181,7 +203,7 @@ Kriteria `LULUS`: seluruh file TTS yang tersedia sesuai naskah, tag, provider, d
 Setelah tahap sebelumnya lulus atau status ketersediaan TTS sudah dicatat:
 
 1. Baca seluruh `arahan-video.md`.
-2. Cocokkan setiap kutipan voice secara persis dengan `naskah-voice.md`.
+2. Cocokkan setiap kutipan voice secara persis dengan `naskah.md`.
 3. Pastikan semua bagian naskah terwakili secara visual; tidak ada narasi yang terlewat atau narasi/dialog tambahan yang hanya muncul di arahan.
 4. Periksa kesesuaian makna, konteks, urutan adegan, timing, durasi, transisi, kontinuitas karakter, lokasi, properti, gaya, palet, pencahayaan, dan kamera.
 5. Cocokkan visual faktual dengan riset. Bedakan rekonstruksi, simbol, ilustrasi, mitos, dan kejadian yang benar-benar terdokumentasi.
@@ -203,53 +225,60 @@ Setelah arahan video lulus:
 
 Kriteria `LULUS`: seluruh arahan gerak yang tersedia konsisten dengan arahan video dan tidak menambahkan detail yang bertentangan.
 
+### Tahap 7 — Metadata publikasi
+
+Gunakan skill `.agents/skills/khusus-repo/metadata-publikasi-video/SKILL.md`. Audit file sesuai jenis konten: `metadata.md` untuk video panjang dan `metadata-publikasi.md` untuk video pendek.
+
+1. Pastikan file metadata tersedia. Jika belum ada, beri status `BELUM TERSEDIA`; jangan membuat atau mengisi metadata otomatis.
+2. Baca seluruh metadata dan cocokkan judul, deskripsi, hashtag, Tag, kategori, playlist, dan caption dengan naskah final serta `riset-sumber.md`.
+3. **Judul:** menarik dan spesifik, memancing rasa ingin tahu, tidak menyesatkan, tidak menjanjikan isi yang tidak dibahas, dan janji utama terpenuhi pada 20 detik pertama.
+4. **Deskripsi:** merangkum isi dengan menarik, memberi konteks dan kata kunci alami, bukan menyalin naskah. Tidak boleh memuat klaim yang melampaui naskah/riset atau detail produksi yang dilarang skill metadata.
+5. **YouTube:** blok Deskripsi wajib diakhiri 3–5 hashtag relevan, dipisahkan dari isi deskripsi dengan satu baris kosong. Bagian `Tag` wajib terpisah, dipisahkan koma, tanpa `#`, dan tetap relevan.
+6. **Facebook:** hashtag/tag yang relevan berada langsung di deskripsi; jangan membuat bagian `Tag` terpisah.
+7. **TikTok:** hashtag lowercase, tanpa spasi, kata digabung sesuai aturan skill metadata; jangan menerapkan format TikTok pada platform lain.
+8. Periksa kategori terhadap daftar kategori platform yang ditetapkan skill. Playlist hanya wajib bila konten memang masuk seri/topik yang tersedia. Caption harus sesuai naskah dan standar arahan video.
+9. Jangan menyamakan hashtag di deskripsi dengan kolom `Tag`. Laporkan keduanya secara terpisah.
+10. Jika judul/deskripsi datar, terlalu generik, tidak memancing rasa ingin tahu, atau tidak sesuai isi, beri status `GAGAL` dan usulkan perbaikan; jangan mengedit tanpa instruksi penerapan.
+
+Kriteria `LULUS`: metadata lengkap untuk platform yang dituju, menarik tanpa clickbait, sesuai naskah dan riset, serta setiap platform mengikuti format hashtag/Tag yang benar.
+
 ## Tahap akhir — Diskusi arahan audio
 
-Tahap ini hanya boleh dimulai setelah audit riset, naskah, kerangka, file TTS yang tersedia, arahan video, dan arahan animasi selesai diperiksa tanpa kegagalan atau konflik yang belum diselesaikan. Status `BELUM TERSEDIA` harus tetap dilaporkan dan tidak boleh disamakan dengan `LULUS`.
+Mulai hanya setelah audit riset, naskah, kerangka, TTS, arahan video, arahan animasi, dan metadata diperiksa. Status `BELUM TERSEDIA` atau `BELUM DIISI` tidak boleh disamakan dengan `LULUS`.
 
-Tujuannya menentukan bagaimana narator membawakan konten, bukan mengubah kata-kata naskah.
-
-1. Baca `arahan-audio.md` jika tersedia. Perlakukan dokumen ini sebagai panduan karakter dan performa narator, bukan sebagai file siap-tempel TTS. Jika file tidak ada, jangan membuatnya otomatis; siapkan rancangan untuk didiskusikan.
-2. Baca `profil-narator.md` jika tersedia untuk mengetahui jenis/identitas suara, provider, model, Voice ID/Voice Name, bahasa, aksen, dan status persetujuan. Jangan mengarang identitas suara atau menganggap rekomendasi sudah disetujui.
-3. Baca keseluruhan naskah dan petak perubahan suasana serta kebutuhan penyampaian berdasarkan makna setiap bagian.
-4. Diskusikan setidaknya:
-   - karakter dasar suara: usia kesan suara, warna/timbre, kehangatan, kejernihan, kedalaman, dan wibawa;
-   - jenis suara dan identitas narator yang dipilih, bila sudah ada keputusan;
-   - bahasa, pelafalan, dan aksen;
-   - nada dasar narasi dan tingkat formalitas;
-   - tempo bicara, variasi kecepatan, jeda, dan panjang napas;
-   - intonasi, penekanan kata/frasa, artikulasi, dan dinamika volume;
-   - emosi serta delivery per bagian/paragraf, termasuk hook, penjelasan, bagian sejarah/fakta, bagian sensitif atau budaya, klimaks, dan penutup;
-   - konsistensi karakter suara dari awal sampai akhir;
-   - kemampuan provider/model yang dipilih untuk mewujudkan arahan tersebut.
-5. Rekomendasikan karakter dan delivery berdasarkan topik, audiens, naskah, serta nuansa visual. Jangan menggunakan satu emosi, tempo, atau intensitas yang sama untuk seluruh naskah.
-6. Berikan contoh arahan per bagian dengan kutipan pendek dari naskah agar pengguna dapat menilai apakah penyampaiannya cocok. Jangan mengubah naskah.
-7. Jika provider berbeda, pertahankan maksud penyampaian yang sama. Adaptasi hanya pada tag, sintaks, dan kontrol yang benar-benar tersedia pada masing-masing provider.
-8. Tampilkan usulan dalam bentuk diskusi dan minta keputusan pengguna. Jangan menandai arahan audio sebagai final, mengubah `arahan-audio.md`, menetapkan profil narator sebagai final, atau menyatakan siap generate sebelum pengguna menyetujui.
-9. Setelah pengguna menyetujui arahan, perubahan file hanya dilakukan melalui instruksi penerapan yang jelas. `arahan-audio.md` tetap menjadi dokumen arahan karakter/performa suara; file di `arahan-voice/` tetap menjadi input TTS bersih sesuai aturan repository.
+1. Baca `konsep-audio.md` di folder topik jika tersedia. Baca `referensi-voice.md` di root repository sebelum menyebut kandidat voice dari katalog.
+2. Periksa `naskah-tts.md` dan file provider di `naskah-generate-audio/`. Teks yang dibacakan harus sesuai `naskah-tts.md`; arahan style/delivery mengikuti mekanisme resmi provider.
+3. Jika voice belum diputuskan, gunakan skill audio untuk menyusun shortlist 3–5 kandidat yang relevan dan minta pengguna memilih. Jangan mengarang nama, gender, karakter, pitch, atau atribut voice; gunakan atribut katalog yang sudah diverifikasi.
+4. Petakan delivery berdasarkan situasi cerita: hook, konteks, penjelasan, konflik, klimaks, refleksi, dan penutup bila bagian tersebut memang ada. Jangan membuat style wajib per kalimat atau membagi naskah menjadi segmen tetap.
+5. Google AI Studio: jelaskan arahan yang ditempatkan pada kontrol `Style instructions` dan bedakan dari teks pada kolom `Text`. Provider lain mengikuti kontrol/tag resmi masing-masing.
+6. Periksa konsistensi maksud arahan antarprovider; yang boleh berbeda hanya sintaks atau kontrol teknis yang memang berbeda.
+7. Tampilkan temuan dan rekomendasi untuk didiskusikan. Jangan mengubah `konsep-audio.md`, menetapkan voice sebagai final, atau menyatakan siap generate sebelum keputusan pengguna tersedia.
 
 ## Batas perubahan dan tindakan
 
-- Perintah ini bersifat audit dan diskusi. Jangan membuat, mengedit, memindahkan, mengganti nama, atau menghapus file secara otomatis.
-- Jangan memperbaiki klaim atau naskah secara diam-diam. Jika menemukan masalah, tampilkan bukti, lokasi, dampak, dan usulan koreksi; tunggu instruksi penerapan pengguna.
+- Perintah ini boleh membuat hanya empat kerangka file generate yang belum tersedia sebagaimana dijelaskan pada bagian Persiapan struktur generate. Pembuatan file tidak berarti isinya telah diaudit.
+- Jangan menimpa, mengosongkan, memindahkan, mengganti nama, atau menghapus file yang sudah ada.
+- Jangan memperbaiki atau menulis ulang klaim, riset, naskah, metadata, prompt, atau arahan produksi secara otomatis. Sajikan bukti dan usulan koreksi; tunggu instruksi penerapan pengguna.
 - Jangan men-generate audio, gambar, animasi, atau video.
-- Jangan menandai seluruh konten siap generate hanya karena semua file ditemukan. Kesiapan memerlukan seluruh audit lulus, file TTS provider yang dibutuhkan tersedia, dan arahan audio disetujui.
-- Jangan melakukan commit, push, merge, atau memicu workflow.
+- Jangan menyatakan siap generate hanya karena struktur file lengkap. Semua isi audit, file TTS, arahan audio, dan persetujuan yang diperlukan harus lulus/tersedia.
+- Jangan melakukan commit, push, merge, atau memicu workflow ketika command dijalankan.
 - Jika sumber, file, atau alat tidak dapat diakses, nyatakan batas pemeriksaan dan jangan mengarang hasil.
 
 ## Format laporan
 
 Tampilkan ringkasan tahap dengan tabel:
 
-| Tahap | File/area            | Status | Temuan utama |
-| ----- | -------------------- | ------ | ------------ |
-| 1     | Riset dan sumber     | ...    | ...          |
-| 2     | Naskah               | ...    | ...          |
-| 3     | Kerangka             | ...    | ...          |
-| 4     | Folder arahan-voice  | ...    | ...          |
-| 5     | Arahan video         | ...    | ...          |
-| 6     | Arahan animasi       | ...    | ...          |
-| Akhir | Diskusi arahan audio | ...    | ...          |
+| Tahap | File/area | Status | Temuan utama |
+| ----- | --------- | ------ | ------------ |
+| Awal  | Struktur generate | ... | File baru dan file yang sudah tersedia |
+| 1     | Riset dan sumber | ... | ... |
+| 2     | Naskah dan TTS master | ... | ... |
+| 3     | Kerangka | ... | ... |
+| 4     | File TTS provider | ... | ... |
+| 5     | Arahan video | ... | ... |
+| 6     | Arahan animasi | ... | ... |
+| 7     | Metadata publikasi | ... | ... |
+| Akhir | Diskusi arahan audio | ... | ... |
 
 Untuk setiap temuan, sertakan path file, bagian/heading, kutipan atau klaim yang bermasalah, bukti pembanding, dampak, dan usulan koreksi. Cantumkan URL sumber yang benar-benar dibuka. Bedakan temuan pasti dari hal yang belum dapat diverifikasi.
 
