@@ -18,10 +18,10 @@ Pola file yang harus diikuti di setiap topik `video_panjang/`:
 - `naskah.md` — sumber kebenaran semua ucapan, teks murni tanpa judul/heading/metadata/timestamp/label pembicara/arahan emosi/visual/kamera/musik/efek suara/prompt/catatan produksi/tag audio;
 - `kerangka.md` — Brief (asumsi) dan Struktur bagian dengan tujuan, durasi perkiraan, dan sumber klaim;
 - `riset-sumber.md` — klaim terverifikasi dengan status, bukti, batasan, dan sumber yang dibuka langsung;
-- `metadata.md` — metadata publikasi (judul, deskripsi, tag, kategori, playlist, caption);
+- `metadata.md` — metadata publikasi (judul, deskripsi, tag, kategori, playlist, caption);\n- `konsep-audio.md` — kebutuhan suara, shortlist kandidat voice, dan keputusan voice;
 - `generate-video/arahan-video.md` — panduan kontinuitas, struktur per adegan, pemeriksaan sinkronisasi `LULUS`/`GAGAL`;
 - `generate-video/arahan-animasi.md` — pelengkap gerak objek, musik latar, ambience, SFX umum, sinkronisasi, mixing;
-- `naskah-generate-audio/generate-aistudio.md` / `generate-elevenlabs.md` — file siap-generate TTS per provider;
+- `naskah-generate-audio/generate-aistudio.md` / `generate-elevenlabs.md` — kerangka input TTS wajib tersedia; saat `/audit-konten` dijalankan, file yang belum ada dibuat kosong (0 byte), lalu diisi hanya ketika materi TTS siap;
 - `pertanyaan/Q01–Q15.md` dan `riset/Q01–Q15.answer.md` — pasangan riset.
 
 Semua topik video panjang harus mengikuti pola dan standar ini, termasuk topik yang sudah ada (mis. `gajah-mada`) yang perlu diperbarui agar konsisten dengan `pola standar/`.
@@ -35,7 +35,7 @@ Untuk video short, setiap topik wajib memiliki file berikut agar konsisten:
 - `generate-video/arahan-video.md`
 - `generate-video/arahan-animasi.md`
 - `naskah-generate-audio/generate-aistudio.md`
-- `naskah-generate-audio/generate-elevenlabs.md`## Tujuan
+- `naskah-generate-audio/generate-elevenlabs.md`\n- `konsep-audio.md` — kebutuhan suara, kandidat voice, dan keputusan pemilihan voice.\n\n## Tujuan
 
 Gerbang kerja agar materi produksi konsisten dengan `AGENTS.md`: urutan empat tahap, pembagian file benar, fakta terverifikasi, kutipan identik, audit keselarasan sebelum generate, media hanya di luar repository. Skill ini tidak menggantikan skill spesifik; ia menuntut skill tersebut dimuat dan diterapkan. Tujuan: hasil generate mudah diprediksi—pengguna tahu tahap apa yang berjalan, apa final, apa diaudit, apa belum boleh digenerate.
 
@@ -218,10 +218,10 @@ Video panjang tetap prioritas utama proyek, tapi Shorts mandiri diperbolehkan. U
 - [ ] `AGENTS.md`, `README.md`, `MEMORI.md` bila ada, semua `.agents/rules/`, materi topik relevan sudah dibaca.
 - [ ] Semua skill relevan dimuat dan diterapkan; keterbatasan bila ada skill tidak dapat dibaca dijelaskan.
 - [ ] Brief, audiens, sudut pandang, cakupan, bahasa, jumlah pembicara, durasi, format jelas; asumsi/klarifikasi penting ditangani.
-- [ ] `naskah.md` hanya berisi ucapan, tanpa metadata/label/arahan/tag/visual/catatan produksi.
+- [ ] `konsep-audio.md` tersedia di root setiap folder topik; bila belum ada, buat kerangka minimal sebelum audit. Jangan menetapkan voice sebagai final tanpa persetujuan pengguna.\n- [ ] `naskah.md` hanya berisi ucapan, tanpa metadata/label/arahan/tag/visual/catatan produksi.
 - [ ] `arahan-video.md` memuat kutipan identik, cakupan seluruh naskah, makna/urutan tepat, timing wajar, fakta visual tepat, kontinuitas konsisten, dan pemicu presisi untuk SFX yang terikat pada ucapan narator.
 - [ ] `arahan-animasi.md` memuat arahan gerak serta musik, ambience, SFX, sinkronisasi, mixing yang diperlukan; semua selaras dengan narasi dan visual.
-- [ ] File di `naskah-generate-audio/` hanya bila diperlukan; satu file per provider dan nama file menyebut provider; isi hanya narasi yang cocok dengan naskah ditambah tag resmi inline; tidak ada heading/metadata/instruksi; tag hanya dari folder `tag/` dan sesuai provider. Bila ada beberapa provider, semua file memakai naskah dan arahan universal yang sama; perbandingan lintas file wajib meliputi kata/urutan, lokasi perubahan emosi, urutan ekspresi, penekanan, tempo/karakter, jeda, vokalisasi, keberlanjutan; hanya sintaks/format/mekanisme boleh berbeda.
+- [ ] Saat `/audit-konten` dijalankan, kedua file provider di `naskah-generate-audio/` selalu tersedia; file baru dibuat kosong (0 byte) dan berstatus `BELUM DIISI`, bukan dianggap hilang. Isi file TTS hanya ketika materi siap. Setiap file yang berisi materi harus memakai narasi yang cocok dengan naskah ditambah arahan/tag resmi provider; tanpa heading/metadata/instruksi yang ikut dibacakan. Jika ada beberapa provider, semua file memakai naskah dan arahan universal yang sama; perbandingan lintas file wajib meliputi kata/urutan, lokasi perubahan emosi, urutan ekspresi, penekanan, tempo/karakter, jeda, vokalisasi, keberlanjutan; hanya sintaks/format/mekanisme boleh berbeda.
 - [ ] `kerangka.md` ada di setiap topik dan representasi struktur/alur sesuai naskah terbaru: pembuka, urutan pembahasan, poin utama, transisi, bagian terpenting/klimaks, penutup. Tidak ada bagian usang dan tidak ada bagian penting hilang. Perubahan ejaan/tanda baca tanpa perubahan struktur/alur tidak menuntut pembaruan kerangka.
 - [ ] `riset-sumber.md` memuat klaim, status, sumber yang benar-benar dibuka, konteks, keterbatasan, tanggal pemeriksaan bila ada klaim faktual. Bila informasi ditambahkan, naskah dan riset diperbarui bersamaan setelah persetujuan dan tidak ada satu sisi yang sudah berubah sementara sisi lain belum.
 - [ ] Status `NASKAH_FINAL`, `ARAHAN_FINAL`, hasil audit `LULUS`/`GAGAL` dicatat di catatan kerja/metadata di luar file voice.

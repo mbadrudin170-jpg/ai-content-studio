@@ -51,11 +51,11 @@ video_short/
 ## Alur produksi empat tahap
 
 1. **Naskah:** riset, verifikasi fakta, susun kerangka, tulis, revisi, dan finalkan `naskah.md` serta adaptasi lisannya di `naskah-tts.md`. Jangan membuat arahan visual pada tahap ini.
-2. **Arahan video:** setelah naskah dinyatakan final, baca naskah lengkap dan susun `arahan-video.md` beserta storyboard, kontinuitas, dan prompt visual.
-3. **Analisis keselarasan:** audit kedua file secara menyeluruh. Periksa kecocokan kutipan secara persis, cakupan narasi, makna adegan, timing, fakta, dan kontinuitas. Perbaiki bagian yang gagal lalu ulangi audit sampai lulus.
+2. **Arahan video:** setelah naskah dinyatakan final, baca naskah lengkap dan susun `generate-video/arahan-video.md` beserta storyboard, kontinuitas, dan prompt visual.
+3. **Analisis keselarasan:** audit `naskah.md` dan `generate-video/arahan-video.md` secara menyeluruh. Periksa kecocokan kutipan secara persis, cakupan narasi, makna adegan, timing, fakta, dan kontinuitas. Perbaiki bagian yang gagal lalu ulangi audit sampai lulus.
 4. **Generate dan editing:** hanya mulai setelah tahap analisis berstatus `LULUS`. Generate voice dan visual, sinkronkan, lalu edit menjadi video panjang master.
 
-Jika naskah berubah setelah arahan video dibuat, perbarui arahan yang terdampak dan ulangi analisis keselarasan sebelum generate. Perubahan naskah tidak mengharuskan penulisan ulang seluruh arahan jika bagian lain tetap valid.
+Jika naskah berubah setelah `generate-video/arahan-video.md` dibuat, perbarui arahan yang terdampak dan ulangi analisis keselarasan sebelum generate. Perubahan naskah tidak mengharuskan penulisan ulang seluruh arahan jika bagian lain tetap valid.
 
 ## Jalur produksi Shorts
 

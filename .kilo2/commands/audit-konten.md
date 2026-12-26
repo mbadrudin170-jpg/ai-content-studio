@@ -44,7 +44,7 @@ Jalankan setelah target dipastikan dan sebelum membaca atau mengaudit isi dokume
    - `arahan-animasi.md`: judul, status `BELUM DIISI`, dan heading `Gerak`, `Musik dan ambience`, `SFX`, serta `Sinkronisasi dan mixing`.
    - Kedua file TTS: benar-benar kosong (0 byte), tanpa heading, komentar, placeholder, atau instruksi.
    - `konsep-audio.md`: judul, status `BELUM DIISI`, heading `Kebutuhan Suara`, `Kandidat Voice untuk Dipilih`, dan `Keputusan Voice`; sertakan placeholder singkat untuk peran/karakter narator serta status voice belum dipilih.
-6. Lakukan pembuatan secara nyata melalui alat filesystem/terminal yang tersedia. Pola shell berikut dapat digunakan; setiap kondisi `test ! -e` memastikan file yang sudah ada tidak ditimpa:
+6. Pastikan working directory filesystem/terminal adalah root folder topik yang sedang diaudit, bukan root repository. Jalankan pembuatan secara nyata melalui alat filesystem/terminal yang tersedia. Pola shell berikut dapat digunakan; setiap kondisi `test ! -e` memastikan file yang sudah ada tidak ditimpa:
 
    ```sh
    mkdir -p generate-video naskah-generate-audio
@@ -107,7 +107,23 @@ Jalankan setelah target dipastikan dan sebelum membaca atau mengaudit isi dokume
    EOF
    fi
    ```
-7. Verifikasi keberadaan kelima file setelah pembuatan. Periksa juga ukuran kedua file TTS: file yang baru dibuat harus 0 byte; file yang sudah ada harus tetap dipertahankan apa adanya. Jangan menyimpulkan berhasil hanya dari perintah yang sudah dijalankan.
+7. Verifikasi keberadaan kelima file setelah pembuatan dengan pemeriksaan filesystem, misalnya:
+
+   ```sh
+   for f in \
+     generate-video/arahan-video.md \
+     generate-video/arahan-animasi.md \
+     naskah-generate-audio/generate-aistudio.md \
+     naskah-generate-audio/generate-elevenlabs.md \
+     konsep-audio.md
+   do
+     test -f "$f" || { echo "MISSING: $f"; exit 1; }
+   done
+
+   wc -c naskah-generate-audio/generate-aistudio.md naskah-generate-audio/generate-elevenlabs.md
+   ```
+
+   Kedua file TTS yang baru dibuat harus berukuran 0 byte. Jika file TTS sudah ada sebelum command dijalankan, jangan mengosongkannya atau mewajibkan ukurannya 0 byte. Jangan menyimpulkan berhasil hanya dari perintah pembuatan yang sudah dijalankan.
 8. Jika ada file yang gagal dibuat atau diverifikasi, laporkan path dan error, tandai persiapan `GAGAL`, dan hentikan command. Jangan mulai audit atau menyatakan struktur lengkap sebelum seluruh lima file terverifikasi.
 9. Jangan menimpa, mengosongkan, menggabungkan, memindahkan, mengganti nama, atau menghapus file/folder yang sudah ada. File legacy `arahan-voice/` atau `naskah-voice.md` hanya boleh dicatat keberadaannya; jangan mengubah atau memindahkannya.
 10. Pembuatan hanya berlaku untuk empat file generate dan satu file `konsep-audio.md` di atas. File lain yang hilang cukup dilaporkan; jangan membuat naskah, riset, metadata, brief, atau jawaban riset secara otomatis.
@@ -145,7 +161,8 @@ Kerjakan tahap secara berurutan. Jika tahap berstatus `GAGAL` atau `PERLU KEPUTU
 - `LULUS`: seluruh kriteria tahap terpenuhi dan didukung bukti.
 - `GAGAL`: ditemukan ketidaksesuaian yang harus diperbaiki.
 - `PERLU KEPUTUSAN`: terdapat ambiguitas atau pertentangan yang membutuhkan keputusan pengguna.
-- `BELUM DIISI`: file sudah tersedia, tetapi masih kosong atau hanya berisi kerangka; jangan menganggapnya lulus atau siap generate.\n- `BELUM TERSEDIA`: file atau materi yang dibutuhkan memang belum tersedia; jangan menganggapnya lulus.
+- `BELUM DIISI`: file sudah tersedia, tetapi masih kosong atau hanya berisi kerangka; jangan menganggapnya lulus atau siap generate.
+- `BELUM TERSEDIA`: file atau materi yang dibutuhkan memang belum tersedia; jangan menganggapnya lulus.
 
 Jika tahap berstatus `GAGAL` atau `PERLU KEPUTUSAN`, hentikan urutan audit pada tahap tersebut. Laporkan temuan dan diskusikan perbaikannya. Jangan melompati tahap atau meneruskan seolah-olah lulus. Status `BELUM TERSEDIA` bukan kelulusan; lanjutkan hanya pemeriksaan yang tidak bergantung pada file tersebut dan pertahankan statusnya di laporan. Setelah perbaikan disetujui dan dilakukan melalui instruksi terpisah, audit ulang tahap yang terdampak serta seluruh tahap berikutnya yang mungkin terpengaruh.
 
@@ -270,13 +287,13 @@ Setelah kerangka lulus:
 8. Pastikan file siap-tempel mengikuti format resmi masing-masing provider. Jangan memasukkan metadata, instruksi pemilihan voice, JSON, contoh, atau arahan visual/musik/editing ke teks yang akan dibacakan.
 9. Laporkan setiap file secara terpisah dengan status dan bukti. Jangan mengubah atau mengisi file secara otomatis. File berstatus `BELUM DIISI` menghalangi kesimpulan siap generate.
 
-Kriteria `LULUS`: seluruh file TTS yang tersedia sesuai naskah, tag, provider, dan aturan. Jika belum ada file TTS, tahap ini tetap `BELUM TERSEDIA` dan status kesiapan generate keseluruhan tidak boleh dinyatakan siap.
+Kriteria `LULUS`: seluruh file provider yang berisi materi sesuai naskah, tag, provider, dan aturan. Jika satu atau kedua file provider masih kosong, Tahap 4 berstatus `BELUM DIISI`; jangan menyebut file kosong sebagai `BELUM TERSEDIA` dan jangan menyatakan TTS siap generate. File provider yang hilang setelah gerbang persiapan berarti persiapan `GAGAL`.
 
-### Tahap 5 — Arahan visual: `arahan-video.md`
+### Tahap 5 — Arahan visual: `generate-video/arahan-video.md`
 
 Setelah tahap sebelumnya lulus atau status ketersediaan TTS sudah dicatat:
 
-1. Baca seluruh `arahan-video.md`.
+1. Baca seluruh `generate-video/arahan-video.md`. Jika file hanya berisi kerangka awal, beri status `BELUM DIISI`; jangan menganggapnya sudah diaudit atau lulus.
 2. Cocokkan setiap kutipan voice secara persis dengan `naskah.md`.
 3. Pastikan semua bagian naskah terwakili secara visual; tidak ada narasi yang terlewat atau narasi/dialog tambahan yang hanya muncul di arahan.
 4. Periksa kesesuaian makna, konteks, urutan adegan, timing, durasi, transisi, kontinuitas karakter, lokasi, properti, gaya, palet, pencahayaan, dan kamera.
@@ -286,15 +303,15 @@ Setelah tahap sebelumnya lulus atau status ketersediaan TTS sudah dicatat:
 
 Kriteria `LULUS`: seluruh narasi tercakup dan setiap arahan visual sesuai isi, urutan, fakta, serta kontinuitas.
 
-### Tahap 6 — Arahan animasi: `arahan-animasi.md`
+### Tahap 6 — Arahan animasi: `generate-video/arahan-animasi.md`
 
 Setelah arahan video lulus:
 
-1. Jika `arahan-animasi.md` tersedia, baca seluruh isinya.
+1. Baca seluruh `generate-video/arahan-animasi.md`. File ini wajib tersedia secara struktur sejak gerbang awal. Jika hanya berisi kerangka awal, beri status `BELUM DIISI`; jangan menganggapnya sudah diaudit atau lulus.
 2. Cocokkan gerakan objek, karakter, ekspresi, interaksi, perubahan bentuk, timing gerak, dan batasan animasi dengan adegan yang ditetapkan di `arahan-video.md`.
 3. Pastikan arahan animasi hanya melengkapi kebutuhan gerak. Jangan menduplikasi atau mengganti storyboard, prompt, komposisi, kamera, transisi, maupun detail visual utama yang menjadi tanggung jawab `arahan-video.md`.
 4. Pastikan tidak ada gerakan atau objek baru yang mengubah fakta, konteks, atau makna adegan.
-5. Jika file tidak tersedia, catat `BELUM TERSEDIA`. Jangan menganggap file wajib untuk semua konten; tentukan berdasarkan kebutuhan dan aturan proyek.
+5. Jika file hilang setelah gerbang persiapan, tandai persiapan `GAGAL`. Kebutuhan untuk mengisi arahan animasi/audio secara substantif tetap ditentukan oleh kebutuhan konten; jangan menambahkan arahan yang tidak diperlukan hanya untuk mengisi kerangka.
 6. Jika arahan animasi bertentangan dengan arahan video, `arahan-video.md` menjadi sumber utama. Catat konflik dan minta persetujuan untuk perbaikan bila diperlukan.
 
 Kriteria `LULUS`: seluruh arahan gerak yang tersedia konsisten dengan arahan video dan tidak menambahkan detail yang bertentangan.
