@@ -5,6 +5,7 @@
 Mengubah naskah final dan audio final menjadi visual Shorts sekitar dua menit. Versi ini berfokus pada karier awal Gajah Mada, pemberontakan Ra Kuti, Sumpah Palapa, reaksi pejabat istana menurut Pararaton, dan batas penafsiran daftar wilayah.
 
 Prioritas sumber:
+
 1. `../naskah.md`: teks narasi dan urutan cerita.
 2. `../riset-sumber.md`: bukti, status klaim, perbedaan sumber, dan batas penafsiran.
 3. `../kerangka.md`: pesan utama serta struktur cerita.
@@ -65,9 +66,10 @@ Durasi tiap adegan mengikuti audio final. Jangan mengisi timecode perkiraan sebe
 **Visual dan kamera:** wide shot ibu kota Majapahit pada malam hari, suasana tegang tanpa adegan perang. Cut ke rombongan kecil pengawal yang mengantar sosok raja keluar dari gerbang, dengan seorang komandan terlihat dari belakang. Angka "1319" dan "15 Bhayangkara" ditambahkan saat editing.
 
 **Prompt:**
-~~~
+
+```
 Vertical 9:16 semi-realistic historical documentary illustration inspired by a 14th-century Javanese royal capital at night, brick palace walls and timber gate under restrained torchlight, a small disciplined group of royal guards escorting an anonymous royal figure away from the palace, one officer seen from behind guiding the group, faces indistinct, tense but controlled atmosphere, natural earthy brick and dark brown palette, historically cautious illustrative reconstruction, no battle, no visible injuries, no readable text, no modern objects, no fantasy effects.
-~~~
+```
 
 ### Scene 2 — Gajah Mada kembali dan naik jabatan
 
@@ -78,9 +80,10 @@ Vertical 9:16 semi-realistic historical documentary illustration inspired by a 1
 **Visual dan kamera:** figur komandan kembali melewati gerbang kota; potong ke beberapa pengawal dan pejabat yang berkumpul secara simbolik. Lanjut ke peta Jawa sederhana dengan kartu teks "Badander" dan "Bedander, Jombang — kemungkinan, belum terbukti". Jangan hubungkan keduanya dengan pin yang menyatakan kepastian.
 
 **Prompt:**
-~~~
+
+```
 Vertical 9:16 semi-realistic historical documentary illustration, an anonymous royal officer seen from behind returning through a 14th-century Javanese brick city gate, several loyal guards gathering in the distance, quiet purposeful mood after a political crisis, later dissolve to a neutral parchment map of eastern Java with broad geographic context and clear empty space for editorial labels, no exact location marker, no modern borders, no readable text, no identifiable face, no fantasy effects.
-~~~
+```
 
 ### Scene 3 — Pengangkatan dan Sumpah Palapa
 
@@ -91,9 +94,10 @@ Vertical 9:16 semi-realistic historical documentary illustration, an anonymous r
 **Visual dan kamera:** interior balairung yang tenang, siluet ratu di posisi utama dan seorang pejabat berdiri menyampaikan ikrar. Gunakan komposisi formal tanpa wajah yang dapat dikenali.
 
 **Prompt:**
-~~~
+
+```
 Vertical 9:16 semi-realistic historical documentary illustration of a 14th-century Javanese royal audience hall, anonymous queen seated at a restrained elevated position, one senior court official standing respectfully before her, several ministers seated along the sides, all faces indistinct and non-identifiable, timber pillars and brick flooring, formal serious atmosphere, warm natural light, muted gold, brown and brick-red palette, no readable text, no fantasy throne, no modern objects.
-~~~
+```
 
 ### Scene 4 — Tahun dan makna yang diperdebatkan
 
@@ -104,9 +108,10 @@ Vertical 9:16 semi-realistic historical documentary illustration of a 14th-centu
 **Visual dan kamera:** close-up manuskrip ilustratif yang dibuka, lalu tampilan grafis dua tahun sejajar "1334" dan "1336" dengan label "rekonstruksi berbeda". Akhiri dengan dua kartu tafsir "menikmati kesenangan" dan "beristirahat".
 
 **Prompt:**
-~~~
+
+```
 Vertical 9:16 close-up historical documentary illustration of an old Javanese literary manuscript on a wooden reading table, aged leaf and paper textures as an illustrative prop rather than an authenticated original, a hand carefully opening one leaf, warm directional light, shallow depth of field, blurred royal audience hall in the background, muted brown and antique gold palette, no readable writing, no modern bookbinding, no fantasy effects.
-~~~
+```
 
 ### Scene 5 — Reaksi para pejabat istana
 
@@ -117,9 +122,10 @@ Vertical 9:16 close-up historical documentary illustration of an old Javanese li
 **Visual dan kamera:** medium-wide shot deretan pejabat anonim dalam balairung; beberapa tampak saling berpaling atau tertawa secara tertahan, tanpa ekspresi berlebihan. Cut ke siluet Gajah Mada berjalan turun dari balairung. Tambahkan label editor "Menurut kisah Pararaton".
 
 **Prompt:**
-~~~
+
+```
 Vertical 9:16 semi-realistic historical documentary illustration inside a 14th-century Javanese royal audience hall, several anonymous ministers seated in a formal gathering, a few reacting skeptically with restrained gestures while one senior official seen from behind walks down from the hall, no identifiable faces, no exaggerated laughter, no confrontation or violence, natural warm light, muted earthy palette, historically cautious symbolic reconstruction, no readable text, no modern objects.
-~~~
+```
 
 ### Scene 6 — Sepuluh nama dalam sumpah
 
@@ -130,9 +136,10 @@ Vertical 9:16 semi-realistic historical documentary illustration inside a 14th-c
 **Visual dan kamera:** top-down relief map kepulauan Asia Tenggara. Nama historis muncul sebagai daftar grafis di samping peta, bukan pin geografis presisi. Gurun diberi label "identifikasi diperdebatkan". Tidak ada garis atau warna wilayah taklukan.
 
 **Prompt:**
-~~~
+
+```
 Vertical 9:16 elegant top-down illustrative relief map of the Indonesian archipelago and nearby Southeast Asian maritime region, natural coastlines and islands rendered as muted aged parchment and shallow embossed terrain, subtle sea-blue water, warm paper texture, educational historical map background, no borders, no highlighted territories, no route lines, no labels, no flags, no modern political boundaries, clear negative space for later editorial annotations, accurate natural geography prioritized over decoration.
-~~~
+```
 
 ### Scene 7 — Makna dan batas bukti
 
@@ -143,9 +150,10 @@ Vertical 9:16 elegant top-down illustrative relief map of the Indonesian archipe
 **Visual dan kamera:** manuskrip diletakkan di atas meja, kemudian transisi ke peta kepulauan tanpa garis batas atau tanda penaklukan. Akhiri pada halaman manuskrip yang tertutup dan suasana tenang.
 
 **Prompt:**
-~~~
+
+```
 Vertical 9:16 restrained historical documentary closing illustration, an old Javanese manuscript resting on a wooden table in a quiet royal study, a softly visible natural archipelago map in the background without political borders or conquest markings, warm side light, reflective and analytical mood, earthy brown, muted gold and deep blue palette, realistic paper and wood textures, no readable text, no identifiable portrait, no modern objects, no fantasy effects.
-~~~
+```
 
 ## Timing, caption, dan editing
 

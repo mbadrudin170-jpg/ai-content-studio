@@ -10,13 +10,13 @@ python skills/blender-core/scripts/run_in_blender.py --blend painted.blend --too
 
 Check the mesh's material users and normal directions. The tool separates mesh and material data shared with unselected objects. Check the returned names if the source had linked duplicates. The tool inserts a `TX_Layers` group before Principled inputs for base color, roughness and metallic. Inspect `objects`, `materials`, `curvature`, `warning` and `note`.
 
-| Layer | Where it belongs | Signal to verify |
-|---|---|---|
-| Edge wear | Handling points and exposed corners | The correct substrate appears under damaged paint. Use `--under-metallic 0` for wood or primer. |
-| Rust | Exposed ferrous surfaces with moisture | Oxidized areas become rougher and dielectric. Reduce uniform orange noise. |
-| Grime | Protected recesses and fastener bases | Cavities accumulate more dirt than contact surfaces. |
-| Dust | Up-facing surfaces shielded from wiping | Change roughness as well as color. Inspect underside leakage. |
-| Breakup | Local changes in surface finish | Broad highlights reveal scale and repetition more reliably than flat albedo. |
+| Layer     | Where it belongs                        | Signal to verify                                                                                |
+| --------- | --------------------------------------- | ----------------------------------------------------------------------------------------------- |
+| Edge wear | Handling points and exposed corners     | The correct substrate appears under damaged paint. Use `--under-metallic 0` for wood or primer. |
+| Rust      | Exposed ferrous surfaces with moisture  | Oxidized areas become rougher and dielectric. Reduce uniform orange noise.                      |
+| Grime     | Protected recesses and fastener bases   | Cavities accumulate more dirt than contact surfaces.                                            |
+| Dust      | Up-facing surfaces shielded from wiping | Change roughness as well as color. Inspect underside leakage.                                   |
+| Breakup   | Local changes in surface finish         | Broad highlights reveal scale and repetition more reliably than flat albedo.                    |
 
 Live curvature is a point attribute named `TX_Curvature`. Set `--edge-width` near the intended band width and match object scale. Sparse meshes can smear wear across whole faces. Recompute it after topology changes. Use `--scale` to control the feature size of the object-space noise.
 

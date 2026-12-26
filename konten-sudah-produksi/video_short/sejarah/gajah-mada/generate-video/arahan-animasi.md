@@ -22,14 +22,14 @@ Arah musik: instrumental bernuansa Nusantara modern, memadukan warna gamelan sec
 
 ## Alur musik
 
-| Bagian narasi | Arahan |
-|---|---|
-| Pemberontakan Ra Kuti dan pengungsian Jayanagara | Ketegangan ringan, ritme terkendali; jangan terdengar seperti trailer perang. |
-| Kembali ke ibu kota dan kenaikan jabatan | Musik mulai terbuka dan stabil, menandai perubahan situasi. |
-| Sumpah Palapa, tahun, dan makna | Serius, ingin tahu, dan informatif; beri ruang untuk penekanan perbedaan tafsir. |
-| Reaksi pejabat istana | Tegangan singkat dan terkendali; jangan menambahkan tawa atau ejekan audio yang seolah rekaman asli. |
-| Sepuluh nama wilayah | Musik minimal dan rata agar artikulasi nama tetap jelas. |
-| Kesimpulan dan batas bukti | Reflektif dan tenang; kalimat akhir menjadi fokus. |
+| Bagian narasi                                    | Arahan                                                                                               |
+| ------------------------------------------------ | ---------------------------------------------------------------------------------------------------- |
+| Pemberontakan Ra Kuti dan pengungsian Jayanagara | Ketegangan ringan, ritme terkendali; jangan terdengar seperti trailer perang.                        |
+| Kembali ke ibu kota dan kenaikan jabatan         | Musik mulai terbuka dan stabil, menandai perubahan situasi.                                          |
+| Sumpah Palapa, tahun, dan makna                  | Serius, ingin tahu, dan informatif; beri ruang untuk penekanan perbedaan tafsir.                     |
+| Reaksi pejabat istana                            | Tegangan singkat dan terkendali; jangan menambahkan tawa atau ejekan audio yang seolah rekaman asli. |
+| Sepuluh nama wilayah                             | Musik minimal dan rata agar artikulasi nama tetap jelas.                                             |
+| Kesimpulan dan batas bukti                       | Reflektif dan tenang; kalimat akhir menjadi fokus.                                                   |
 
 Perubahan intensitas mengikuti audio final, bukan durasi perkiraan tiap bagian.
 
@@ -46,15 +46,16 @@ Perubahan intensitas mengikuti audio final, bukan durasi perkiraan tiap bagian.
 
 SFX tidak wajib pada setiap adegan. Gunakan hanya jika memperjelas aksi visual.
 
-| Pemicu visual | SFX | Batas penggunaan |
-|---|---|---|
+| Pemicu visual                            | SFX                                         | Batas penggunaan                                                               |
+| ---------------------------------------- | ------------------------------------------- | ------------------------------------------------------------------------------ |
 | Transisi suasana ibu kota ke pengungsian | Langkah kaki atau gesekan kain sangat halus | Hanya bila gerakan itu benar-benar terlihat; jangan membuat suara pertempuran. |
-| Pengawal melewati gerbang | Denting gerbang atau langkah singkat | Hindari jenis senjata atau perlengkapan yang tidak terverifikasi. |
-| Manuskrip dibuka | Gesekan lembaran yang halus | Hanya bila gerak membuka terlihat. |
-| Peralihan ke daftar wilayah | Aksen perkusi lembut | Jangan menutupi pelafalan nama. |
-| Penutup manuskrip | Gesekan lembaran atau tanpa SFX | Akhiri secara sederhana dan tidak melodramatis. |
+| Pengawal melewati gerbang                | Denting gerbang atau langkah singkat        | Hindari jenis senjata atau perlengkapan yang tidak terverifikasi.              |
+| Manuskrip dibuka                         | Gesekan lembaran yang halus                 | Hanya bila gerak membuka terlihat.                                             |
+| Peralihan ke daftar wilayah              | Aksen perkusi lembut                        | Jangan menutupi pelafalan nama.                                                |
+| Penutup manuskrip                        | Gesekan lembaran atau tanpa SFX             | Akhiri secara sederhana dan tidak melodramatis.                                |
 
 Aturan umum:
+
 - SFX harus singkat, tidak berulang tanpa alasan, dan tidak lebih menonjol daripada voice-over.
 - Jangan menambahkan suara yang menyiratkan kejadian atau dialog di luar visual dan naskah.
 - Catat timecode aktual ketika editing, bukan berdasarkan perkiraan.

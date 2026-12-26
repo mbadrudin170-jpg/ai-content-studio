@@ -110,17 +110,17 @@ Satu naskah boleh memiliki beberapa file provider. Semua file harus mengikuti ma
 
 Model arahan universal untuk setiap bagian naskah:
 
-| Elemen           | Isi yang harus sama di semua provider                                           |
-| ---------------- | ------------------------------------------------------------------------------- |
-| Urutan           | Urutan seluruh ekspresi dari awal ke akhir                                      |
+| Elemen            | Isi yang harus sama di semua provider                                                           |
+| ----------------- | ----------------------------------------------------------------------------------------------- |
+| Urutan            | Urutan seluruh ekspresi dari awal ke akhir                                                      |
 | Situasi perubahan | Bagian cerita ketika suasana, tujuan, atau emosi memang berubah dan delivery perlu menyesuaikan |
-| Emosi/intensitas | Emosi dan kekuatannya, bukan label sintaks                                      |
-| Penekanan        | Kata/kalimat yang ditekankan                                                    |
-| Tempo/karakter   | Laju dan gaya penyampaian yang sesuai dengan situasi narasi                      |
-| Kesinambungan    | Karakter suara dan delivery tetap alami sepanjang narasi                          |
-| Jeda             | Posisi dan panjang relatif jeda, termasuk jeda dari tanda baca                  |
-| Vokalisasi       | Apakah ada, jenisnya, dan posisinya                                             |
-| Keberlanjutan    | Efek yang berlanjut sampai perubahan berikutnya dan kapan harus diulang         |
+| Emosi/intensitas  | Emosi dan kekuatannya, bukan label sintaks                                                      |
+| Penekanan         | Kata/kalimat yang ditekankan                                                                    |
+| Tempo/karakter    | Laju dan gaya penyampaian yang sesuai dengan situasi narasi                                     |
+| Kesinambungan     | Karakter suara dan delivery tetap alami sepanjang narasi                                        |
+| Jeda              | Posisi dan panjang relatif jeda, termasuk jeda dari tanda baca                                  |
+| Vokalisasi        | Apakah ada, jenisnya, dan posisinya                                                             |
+| Keberlanjutan     | Efek yang berlanjut sampai perubahan berikutnya dan kapan harus diulang                         |
 
 Contoh: naskah "Ah, ternyata begitu. Saya tidak menyangka!" berarti "Ah," diucapkan terkejut atau sesuai konteks; setelah itu nada berubah menjadi kesal; "ternyata begitu. Saya tidak menyangka!" disampaikan kesal; urutan terkejut → kesal; perubahan tepat setelah "Ah,"; tanpa emosi tambahan.
 
@@ -234,21 +234,24 @@ Simpan hasil analisis dan shortlist di `konsep-audio.md` pada root folder topik,
 # Konsep Audio
 
 ## Kebutuhan Suara
+
 - Peran narator:
 - Gender yang direkomendasikan:
 - Karakter suara yang dicari:
 - Alasan:
 
 ## Kandidat Voice untuk Dipilih
+
 Status: Menunggu pilihan pengguna
 
-| Voice | Gender | Persona | Pitch | Alasan cocok |
-|---|---|---|---|---|
-| Kandidat utama | ... | ... | ... | ... |
-| Alternatif 1 | ... | ... | ... | ... |
-| Alternatif 2 | ... | ... | ... | ... |
+| Voice          | Gender | Persona | Pitch | Alasan cocok |
+| -------------- | ------ | ------- | ----- | ------------ |
+| Kandidat utama | ...    | ...     | ...   | ...          |
+| Alternatif 1   | ...    | ...     | ...   | ...          |
+| Alternatif 2   | ...    | ...     | ...   | ...          |
 
 ## Keputusan Voice
+
 - Voice terpilih: Belum dipilih
 - Disetujui pengguna: Belum
 - Alasan pemilihan:
@@ -344,4 +347,3 @@ Rekomendasi gender, shortlist kandidat, dan keputusan voice adalah catatan peren
 - Mengabaikan pembaruan `kerangka.md` bila naskah berubah struktur/alur.
 - Menyimpan file TTS final di root topik atau menggabungkan dua provider dalam satu file.
 - Menganggap keberadaan file arahan berarti audio sudah siap; generate tetap memerlukan gate dan verifikasi output.
-

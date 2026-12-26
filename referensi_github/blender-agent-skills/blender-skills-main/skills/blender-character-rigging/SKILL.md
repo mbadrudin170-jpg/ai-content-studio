@@ -4,7 +4,7 @@ description: Build and fit Blender armatures, Rigify metarigs and game skeletons
 license: MIT
 metadata:
   author: blender-agent-skills
-  version: "2.1.2"
+  version: '2.1.2'
 ---
 
 # Rigging and skinning
@@ -39,13 +39,13 @@ python skills/blender-core/scripts/run_in_blender.py --blend skinned.blend --too
 
 `rig_check --fix` cleans, limits and normalizes deform groups. It preserves unrelated masks and reports groups without bones. Verify that your character has the right armature before applying it. A sampled symmetry warning can reflect an intentional asymmetry.
 
-| Pose | Inspect | Typical correction |
-|---|---|---|
-| 1, rest | Double transforms or detached clothing | Check parent inverse, scale and Armature modifier order |
-| 10, arms raised | Shoulder collapse, moving chest | Spread clavicle and upper-arm influence across support loops |
-| 20, elbows bent | Creasing, forearm twist | Adjust outer bend falloff, twist distribution or a corrective |
-| 30 and 40, knee lift and crouch | Pinched knee, hip volume, feet | Move the pivot and refine the thigh-to-pelvis transition |
-| 50, torso and head turn | Neck shear and sliding accessories | Check spine roll and rigid attachment weights |
+| Pose                            | Inspect                                | Typical correction                                            |
+| ------------------------------- | -------------------------------------- | ------------------------------------------------------------- |
+| 1, rest                         | Double transforms or detached clothing | Check parent inverse, scale and Armature modifier order       |
+| 10, arms raised                 | Shoulder collapse, moving chest        | Spread clavicle and upper-arm influence across support loops  |
+| 20, elbows bent                 | Creasing, forearm twist                | Adjust outer bend falloff, twist distribution or a corrective |
+| 30 and 40, knee lift and crouch | Pinched knee, hip volume, feet         | Move the pivot and refine the thigh-to-pelvis transition      |
+| 50, torso and head turn         | Neck shear and sliding accessories     | Check spine roll and rigid attachment weights                 |
 
 Read `missing_roles`. A missing bone means the corresponding motion was never tested. Review the actual evaluated mesh. Keep stress poses in a separate file. `--clear` removes the generated test action and restores the previous action, recorded IK/FK controls and original range if unchanged. Do production work from `skinned.blend`.
 

@@ -67,12 +67,12 @@ For a Codex marketplace installation run `codex plugin marketplace upgrade blend
 
 Four former skills now live in related workflows. All headless tool names are unchanged. Use these names in prompts, imports and direct file paths.
 
-| Earlier name | Current skill | Where to start |
-|---|---|---|
-| `blender-workflow-recipes` | `blender-core` | [Multi-stage jobs](../skills/blender-core/references/workflows.md) |
-| `blender-texturing` | `blender-pbr-materials` | [Surface layers and decals](../skills/blender-pbr-materials/references/surface-detail.md) |
-| `blender-time-of-day` | `blender-weather-fx` | [Sky and fog](../skills/blender-weather-fx/references/sky-and-fog.md) |
-| `blender-interchange-qa` | `blender-export-pipelines` | [Delivery checks](../skills/blender-export-pipelines/references/verify-delivery.md) |
+| Earlier name               | Current skill              | Where to start                                                                            |
+| -------------------------- | -------------------------- | ----------------------------------------------------------------------------------------- |
+| `blender-workflow-recipes` | `blender-core`             | [Multi-stage jobs](../skills/blender-core/references/workflows.md)                        |
+| `blender-texturing`        | `blender-pbr-materials`    | [Surface layers and decals](../skills/blender-pbr-materials/references/surface-detail.md) |
+| `blender-time-of-day`      | `blender-weather-fx`       | [Sky and fog](../skills/blender-weather-fx/references/sky-and-fog.md)                     |
+| `blender-interchange-qa`   | `blender-export-pipelines` | [Delivery checks](../skills/blender-export-pipelines/references/verify-delivery.md)       |
 
 The installers in this checkout accept earlier names for installation. The runner resolves moved scripts and prefers the current copy if both exist. An upgrade leaves old folders intact. Review any local edits before removing stale copies. For example, after installing `blender-pbr-materials`, running `node cli/blender-skills.js uninstall --project . --agent codex --skills blender-texturing` removes only the old folder. Use the original project and agent options.
 
@@ -89,9 +89,9 @@ python skills/blender-core/scripts/run_in_blender.py --tool qa_check -- --help
 
 Runner options go before `--` and tool arguments after it. Use `--empty` for a new scene or `--blend input.blend` for an existing one. Each invocation gets its own process. Save a working copy with `--save` where supported and use the returned `saved` path next.
 
-| Exit | Meaning |
-|---|---|
-| 0 | Execution completed. Read `pass` for checks. |
-| 1 | Script or Blender failure, or missing result. |
-| 2 | Invalid runner request or Blender unavailable. |
-| 3 | `--require-pass` was set and the final record lacked `pass=true`. |
+| Exit | Meaning                                                           |
+| ---- | ----------------------------------------------------------------- |
+| 0    | Execution completed. Read `pass` for checks.                      |
+| 1    | Script or Blender failure, or missing result.                     |
+| 2    | Invalid runner request or Blender unavailable.                    |
+| 3    | `--require-pass` was set and the final record lacked `pass=true`. |

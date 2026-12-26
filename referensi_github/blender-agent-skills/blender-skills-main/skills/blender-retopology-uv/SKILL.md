@@ -4,7 +4,7 @@ description: Retopologize a Blender sculpt or scan, unwrap UVs, pack islands, se
 license: MIT
 metadata:
   author: blender-agent-skills
-  version: "2.1.2"
+  version: '2.1.2'
 ---
 
 # Retopology and UV layout
@@ -19,12 +19,12 @@ python skills/blender-core/scripts/run_in_blender.py --blend scan.blend --tool a
 
 Read `objects.Sculpt.low` for the actual new name. The tool hides the source in the viewport and render. It clears shape keys on the copy because the vertex correspondence changes. Check `tris_after`, `uvs_kept` and `shape_keys_dropped`. Reveal and select the source explicitly when baking.
 
-| Method | When to use it | What to check |
-|---|---|---|
-| `quadriflow` | Organic scan or static prop | Targets roughly half the requested triangles in quads. Voxel remesh precedes a retry on the unremeshed mesh. Inspect fingers, holes and thin walls for fusion. Unwrap again. |
-| `decimate` | Background prop or proxy | Targets a ratio and projects onto the source. Check boundary drift, silhouette and UV distortion. |
-| `planar` | Flat CAD panels and boolean results | Dissolves by angle while respecting sharp, seam, material and UV borders. The triangle target does not control this mode. Check triangulation. |
-| Manual | Faces and bending joints | Start with a separate mesh, surface snapping and Shrinkwrap. Check inside tight folds for projection to the opposite wall. |
+| Method       | When to use it                      | What to check                                                                                                                                                                |
+| ------------ | ----------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `quadriflow` | Organic scan or static prop         | Targets roughly half the requested triangles in quads. Voxel remesh precedes a retry on the unremeshed mesh. Inspect fingers, holes and thin walls for fusion. Unwrap again. |
+| `decimate`   | Background prop or proxy            | Targets a ratio and projects onto the source. Check boundary drift, silhouette and UV distortion.                                                                            |
+| `planar`     | Flat CAD panels and boolean results | Dissolves by angle while respecting sharp, seam, material and UV borders. The triangle target does not control this mode. Check triangulation.                               |
+| Manual       | Faces and bending joints            | Start with a separate mesh, surface snapping and Shrinkwrap. Check inside tight folds for projection to the opposite wall.                                                   |
 
 Build concentric rings around the eyes and mouth. Route the cheek loop around the mouth corner. At elbows and knees, support the bending crease and allow enough loops on the stretching side. Place poles away from curvature peaks. Judge the loops in stress poses before committing to a bake. In 5.3 use `mesh.relax_edge_loops` or `mesh.space_edge_loops_evenly` on selected loops where appropriate.
 

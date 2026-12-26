@@ -12,13 +12,13 @@ python skills/blender-core/scripts/run_in_blender.py --blend street.blend --tool
 python skills/blender-core/scripts/run_in_blender.py --blend street.blend --tool scene_mood -- --time morning --fog-visibility 120 --fog-height 4 --save mist.blend
 ```
 
-| Starting point | Adjust and check |
-|---|---|
-| `noon`, `morning`, `afternoon` | Look at shadow direction first. Increase `--overcast` toward 1 to reduce direct light. |
-| `golden`, `sunrise`, `sunset` | The defaults use 6°, 1° and 1° respectively. Set `--heading` to distinguish opposite horizons. Watch long shadows and reflected highlights. |
-| `blue_hour` | Sun elevation starts at −4°. Balance cool ambient fill against practical lights. |
-| `night`, `moonless` | Preserve a readable silhouette. Adjust `--stars` and `--city-glow`. A moonless scene usually needs local light sources. |
-| Art-directed shots | `--mood cyberpunk`, `horror`, `desert` or `underwater` supplies defaults. Explicit options override them. Check the effect on skin, neutrals and emissive signs. |
+| Starting point                 | Adjust and check                                                                                                                                                 |
+| ------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `noon`, `morning`, `afternoon` | Look at shadow direction first. Increase `--overcast` toward 1 to reduce direct light.                                                                           |
+| `golden`, `sunrise`, `sunset`  | The defaults use 6°, 1° and 1° respectively. Set `--heading` to distinguish opposite horizons. Watch long shadows and reflected highlights.                      |
+| `blue_hour`                    | Sun elevation starts at −4°. Balance cool ambient fill against practical lights.                                                                                 |
+| `night`, `moonless`            | Preserve a readable silhouette. Adjust `--stars` and `--city-glow`. A moonless scene usually needs local light sources.                                          |
+| Art-directed shots             | `--mood cyberpunk`, `horror`, `desert` or `underwater` supplies defaults. Explicit options override them. Check the effect on skin, neutrals and emissive signs. |
 
 Heading 0 points toward +Y and 90 toward +X. The default derives from camera yaw plus 135°. The daytime rig pairs a multiple-scattering sky with a separate Sun and disables the sky disc. Inspect existing lamps and disable competing keys in the working copy if appropriate. Rebuilding the rig replaces its own lights and fog.
 

@@ -1,8 +1,9 @@
 Read references/TEAM-template.md first (shared rules), then references/rick-study/CAMERA-REPORT.md fully (and the strips in study/camera/), and the kit's references/03_CAMERA_GRAMMAR.md.
 
-You are the CAMERA engineer. Your files: code/src/engine/camera/*, code/src/engine/core/clock.ts and core/staging.ts, code/src/engine/check/*, and a test folder studio/src/videos/_camtest/ (copy 01_example). Nothing else.
+You are the CAMERA engineer. Your files: code/src/engine/camera/_, code/src/engine/core/clock.ts and core/staging.ts, code/src/engine/check/_, and a test folder studio/src/videos/_camtest/ (copy 01_example). Nothing else.
 
 The owner said the old camera "felt weird" and didn't flow. Make the take/key system produce camera work that is measurably as good as or better than Rick's:
+
 1. Ease: cubic-bezier(0.30, 0, 0.60, 1), velocity peak ≈0.42; fast snap moves peak ≈0.28 then decay; no overshoot, no jitter, no shake. Holds keep a 3–6 %/s creep. Moves ~1.2 s typical; 5–6 moves per 10 s; mix ≈ push 48 %, pull 20 %, pan/arc 16 %, tilt 15 %; ~60 % re-aim while pushing; typical push ×1.4, snap push to object close-up ×2.5–3.5. Low wide lens (vertical FOV ≈60°) by default.
 2. Beat Rick: a move's ARRIVAL locks to the stressed word of the key noun (API: key on a word index/text from words_tl.json rather than seconds); captions never cover the key object (expose per-frame screen-space bbox of the key subject so the look/caption layer can dodge it — write the data to an exported function); consistent screen direction; eyeline continuity.
 3. New shot types needed by both films: MACRO creep on a small object (glass drop the size of a grape; an iron rod tip; a wire entering dirt), TOP-DOWN overhead, CUTAWAY/X-ray framing (camera that frames a cut-open object), POV (periscope-like/over-the-shoulder), following a falling/moving thing (lightning down a rope, a bullet), whip/fly-through for hidden cuts, crane up to a bell tower, slow-motion support (a take can map story time → scene time with a speed curve, e.g. 0.2× during the drop exploding).

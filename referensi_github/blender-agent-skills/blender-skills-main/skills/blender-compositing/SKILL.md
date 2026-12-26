@@ -4,7 +4,7 @@ description: Finish a Blender render in the compositor. Inspect scene effects, c
 license: MIT
 metadata:
   author: blender-agent-skills
-  version: "2.1.2"
+  version: '2.1.2'
 ---
 
 # Compositing and finishing
@@ -32,11 +32,11 @@ python skills/blender-core/scripts/run_in_blender.py --blend graded.blend --tool
 
 `--apply` builds a complete effect. Repeating the same name replaces that tool-owned grade in place, so include all desired controls. Use a distinct name to preserve hand edits. `--remove --name Finish --save clean.blend` detaches only the managed effect. Other effects, their order, render flags and the scene's global compositing switch stay under the artist's control.
 
-| Intent | Procedure and checks |
-|---|---|
+| Intent                          | Procedure and checks                                                                                                                                                                                                                                                   |
+| ------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Put a render over a still plate | Add `--plate //plates/room.exr --fit Crop`. `Fit` preserves the whole background with possible bars. Render with `--transparent` so the foreground exposes the plate. Check the image color space, input alpha mode and silhouette against light and dark backgrounds. |
-| Control glare | Start without bloom. Locate bright emitters in scene-linear values. Set the threshold above ordinary diffuse highlights and raise strength until only intended sources glow. Compare at delivery resolution. |
-| Match exposure | `--exposure 1` doubles linear RGB. Saturation follows exposure, then bloom. The plate sits behind the foreground before this grade. For foreground-only correction, grade in a separate upstream effect. |
+| Control glare                   | Start without bloom. Locate bright emitters in scene-linear values. Set the threshold above ordinary diffuse highlights and raise strength until only intended sources glow. Compare at delivery resolution.                                                           |
+| Match exposure                  | `--exposure 1` doubles linear RGB. Saturation follows exposure, then bloom. The plate sits behind the foreground before this grade. For foreground-only correction, grade in a separate upstream effect.                                                               |
 
 ## Verify the handoff
 

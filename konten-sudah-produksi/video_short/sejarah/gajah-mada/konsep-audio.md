@@ -18,13 +18,13 @@ Menyampaikan kisah sejarah secara jelas, menarik, dan mudah diikuti dalam format
 
 **Status: Menunggu pilihan pengguna.** Belum ada voice yang ditetapkan atau diuji melalui hasil audio.
 
-| Voice | Gender | Persona di AI Studio | Pitch | Alasan cocok untuk naskah ini |
-|---|---|---|---|---|
-| **Rasalgethi** | Masculine | Informative | Middle | Rekomendasi utama untuk diuji lebih dulu; sesuai dengan porsi penjelasan fakta dan perbandingan sumber, dengan pitch menengah. |
-| Sadaltager | Masculine | Knowledgeable | Middle | Alternatif untuk kesan pencerita yang berpengetahuan, tetap dengan pitch menengah. |
-| Charon | Masculine | Informative | Lower | Alternatif dokumenter dengan karakter informatif dan pitch lebih rendah. |
-| Enya | Feminine | Direct and professional | Medium | Pembanding suara perempuan dengan karakter profesional dan penyampaian langsung. |
-| Tari | Feminine | Confident and clear | Medium | Pembanding suara perempuan yang percaya diri dan jelas untuk penjelasan sejarah. |
+| Voice          | Gender    | Persona di AI Studio    | Pitch  | Alasan cocok untuk naskah ini                                                                                                  |
+| -------------- | --------- | ----------------------- | ------ | ------------------------------------------------------------------------------------------------------------------------------ |
+| **Rasalgethi** | Masculine | Informative             | Middle | Rekomendasi utama untuk diuji lebih dulu; sesuai dengan porsi penjelasan fakta dan perbandingan sumber, dengan pitch menengah. |
+| Sadaltager     | Masculine | Knowledgeable           | Middle | Alternatif untuk kesan pencerita yang berpengetahuan, tetap dengan pitch menengah.                                             |
+| Charon         | Masculine | Informative             | Lower  | Alternatif dokumenter dengan karakter informatif dan pitch lebih rendah.                                                       |
+| Enya           | Feminine  | Direct and professional | Medium | Pembanding suara perempuan dengan karakter profesional dan penyampaian langsung.                                               |
+| Tari           | Feminine  | Confident and clear     | Medium | Pembanding suara perempuan yang percaya diri dan jelas untuk penjelasan sejarah.                                               |
 
 **Rekomendasi pertama untuk uji dengar: Rasalgethi.** Ini hanya prioritas pengujian berdasarkan deskripsi katalog, bukan keputusan final atau klaim bahwa audionya paling baik. Enya dan Tari disertakan agar pilihan gender tidak ditentukan oleh asumsi.
 

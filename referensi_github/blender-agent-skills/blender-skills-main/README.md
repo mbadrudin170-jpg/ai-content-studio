@@ -19,12 +19,12 @@ Each skill teaches the agent how to approach a Blender task, which tools to run 
 
 ## What can I ask for?
 
-| Start with | Ask your agent | Review |
-|---|---|---|
-| An empty scene | “Build a pine forest on a hillside. Let me change the density and seed.” | An editable Geometry Nodes setup and a lit preview |
-| A moving product | “Leave room on the right for a headline. Check all 48 frames.” | A new camera, a saved copy and the frames closest to each edge |
+| Start with       | Ask your agent                                                                          | Review                                                          |
+| ---------------- | --------------------------------------------------------------------------------------- | --------------------------------------------------------------- |
+| An empty scene   | “Build a pine forest on a hillside. Let me change the density and seed.”                | An editable Geometry Nodes setup and a lit preview              |
+| A moving product | “Leave room on the right for a headline. Check all 48 frames.”                          | A new camera, a saved copy and the frames closest to each edge  |
 | A high-poly prop | “Preserve the silhouette with at most 5,000 triangles. Export a GLB and open it again.” | The game asset, its imported triangle count, UVs and dimensions |
-| A character rig | “Find the first frame where the exported elbow stops matching the source.” | A comparison of the evaluated meshes over the animation |
+| A character rig  | “Find the first frame where the exported elbow stops matching the source.”              | A comparison of the evaluated meshes over the animation         |
 
 ## Install
 
@@ -64,36 +64,36 @@ Without skills on the left, with skills on the right. Drag the slider on the [ca
 
 ## Skills
 
-| Skill | Use for |
-|---|---|
-| [`blender-core`](skills/blender-core/SKILL.md) | Inspect the build, run tools and plan multi-stage handoffs |
-| [`blender-scene-setup`](skills/blender-scene-setup/SKILL.md) | Audit transforms, units, collections, links and libraries |
-| [`blender-hardsurface-modeling`](skills/blender-hardsurface-modeling/SKILL.md) | Choose a bevel, boolean and normals stack for mechanical forms |
-| [`blender-sculpting`](skills/blender-sculpting/SKILL.md) | Shape organic forms and manage multiresolution detail |
-| [`blender-retopology-uv`](skills/blender-retopology-uv/SKILL.md) | Retopologize, unwrap, pack and measure texel density |
-| [`blender-pbr-materials`](skills/blender-pbr-materials/SKILL.md) | Build Principled materials, paint surfaces, add wear and place decals |
-| [`blender-texture-baking`](skills/blender-texture-baking/SKILL.md) | Bake normals, AO, curvature, IDs and packed maps |
-| [`blender-geometry-nodes`](skills/blender-geometry-nodes/SKILL.md) | Build and inspect procedural modifiers from JSON |
-| [`blender-gaussian-splats`](skills/blender-gaussian-splats/SKILL.md) | Inspect PLY or SPZ scans and filter a copy with native 5.3 splats |
-| [`blender-character-rigging`](skills/blender-character-rigging/SKILL.md) | Build Rigify rigs, bind meshes and test joint deformation |
-| [`blender-facial-shapekeys`](skills/blender-facial-shapekeys/SKILL.md) | Check actual deformation of expressions, visemes and corrective keys |
-| [`blender-animation`](skills/blender-animation/SKILL.md) | Retarget motion, bake actions and test loop boundaries |
-| [`blender-clothing`](skills/blender-clothing/SKILL.md) | Fit clothing, transfer weights and check penetration across poses |
-| [`blender-hair-grooming`](skills/blender-hair-grooming/SKILL.md) | Groom hair and fur or prepare cards for a game |
-| [`blender-game-optimization`](skills/blender-game-optimization/SKILL.md) | Measure geometry and texture budgets, build and compare LODs |
-| [`blender-export-pipelines`](skills/blender-export-pipelines/SKILL.md) | Export FBX, GLB or USD and verify the imported mesh, skin and motion |
-| [`blender-camera-framing`](skills/blender-camera-framing/SKILL.md) | Fit or audit a camera over multiple frames with asymmetric safe areas |
-| [`blender-lighting-lookdev`](skills/blender-lighting-lookdev/SKILL.md) | Light a product, build an HDRI setup or make a turntable |
-| [`blender-rendering`](skills/blender-rendering/SKILL.md) | Render stills and sequences with EEVEE, Cycles or Workbench |
-| [`blender-compositing`](skills/blender-compositing/SKILL.md) | Inspect the effect stack, composite a plate and add a removable grade |
-| [`blender-stylized-npr`](skills/blender-stylized-npr/SKILL.md) | Create cel bands, contours, ink and Grease Pencil Line Art |
-| [`blender-environment-kits`](skills/blender-environment-kits/SKILL.md) | Generate terrain, scatter prototypes and test modular seams |
-| [`blender-weather-fx`](skills/blender-weather-fx/SKILL.md) | Light the sky and add fog, precipitation, wet surfaces and lightning |
-| [`blender-simulation`](skills/blender-simulation/SKILL.md) | Prepare rigid bodies, cloth, fluids and caches |
-| [`blender-video-editing`](skills/blender-video-editing/SKILL.md) | Sequence clips and sound, or solve camera motion in a live Clip Editor |
-| [`blender-addon-development`](skills/blender-addon-development/SKILL.md) | Build an extension and check registration and teardown |
-| [`blender-pipeline-automation`](skills/blender-pipeline-automation/SKILL.md) | Convert or audit a folder with per-file JSON results |
-| [`blender-asset-qa`](skills/blender-asset-qa/SKILL.md) | Check topology, UVs, weights, missing textures and multi-angle previews |
+| Skill                                                                          | Use for                                                                 |
+| ------------------------------------------------------------------------------ | ----------------------------------------------------------------------- |
+| [`blender-core`](skills/blender-core/SKILL.md)                                 | Inspect the build, run tools and plan multi-stage handoffs              |
+| [`blender-scene-setup`](skills/blender-scene-setup/SKILL.md)                   | Audit transforms, units, collections, links and libraries               |
+| [`blender-hardsurface-modeling`](skills/blender-hardsurface-modeling/SKILL.md) | Choose a bevel, boolean and normals stack for mechanical forms          |
+| [`blender-sculpting`](skills/blender-sculpting/SKILL.md)                       | Shape organic forms and manage multiresolution detail                   |
+| [`blender-retopology-uv`](skills/blender-retopology-uv/SKILL.md)               | Retopologize, unwrap, pack and measure texel density                    |
+| [`blender-pbr-materials`](skills/blender-pbr-materials/SKILL.md)               | Build Principled materials, paint surfaces, add wear and place decals   |
+| [`blender-texture-baking`](skills/blender-texture-baking/SKILL.md)             | Bake normals, AO, curvature, IDs and packed maps                        |
+| [`blender-geometry-nodes`](skills/blender-geometry-nodes/SKILL.md)             | Build and inspect procedural modifiers from JSON                        |
+| [`blender-gaussian-splats`](skills/blender-gaussian-splats/SKILL.md)           | Inspect PLY or SPZ scans and filter a copy with native 5.3 splats       |
+| [`blender-character-rigging`](skills/blender-character-rigging/SKILL.md)       | Build Rigify rigs, bind meshes and test joint deformation               |
+| [`blender-facial-shapekeys`](skills/blender-facial-shapekeys/SKILL.md)         | Check actual deformation of expressions, visemes and corrective keys    |
+| [`blender-animation`](skills/blender-animation/SKILL.md)                       | Retarget motion, bake actions and test loop boundaries                  |
+| [`blender-clothing`](skills/blender-clothing/SKILL.md)                         | Fit clothing, transfer weights and check penetration across poses       |
+| [`blender-hair-grooming`](skills/blender-hair-grooming/SKILL.md)               | Groom hair and fur or prepare cards for a game                          |
+| [`blender-game-optimization`](skills/blender-game-optimization/SKILL.md)       | Measure geometry and texture budgets, build and compare LODs            |
+| [`blender-export-pipelines`](skills/blender-export-pipelines/SKILL.md)         | Export FBX, GLB or USD and verify the imported mesh, skin and motion    |
+| [`blender-camera-framing`](skills/blender-camera-framing/SKILL.md)             | Fit or audit a camera over multiple frames with asymmetric safe areas   |
+| [`blender-lighting-lookdev`](skills/blender-lighting-lookdev/SKILL.md)         | Light a product, build an HDRI setup or make a turntable                |
+| [`blender-rendering`](skills/blender-rendering/SKILL.md)                       | Render stills and sequences with EEVEE, Cycles or Workbench             |
+| [`blender-compositing`](skills/blender-compositing/SKILL.md)                   | Inspect the effect stack, composite a plate and add a removable grade   |
+| [`blender-stylized-npr`](skills/blender-stylized-npr/SKILL.md)                 | Create cel bands, contours, ink and Grease Pencil Line Art              |
+| [`blender-environment-kits`](skills/blender-environment-kits/SKILL.md)         | Generate terrain, scatter prototypes and test modular seams             |
+| [`blender-weather-fx`](skills/blender-weather-fx/SKILL.md)                     | Light the sky and add fog, precipitation, wet surfaces and lightning    |
+| [`blender-simulation`](skills/blender-simulation/SKILL.md)                     | Prepare rigid bodies, cloth, fluids and caches                          |
+| [`blender-video-editing`](skills/blender-video-editing/SKILL.md)               | Sequence clips and sound, or solve camera motion in a live Clip Editor  |
+| [`blender-addon-development`](skills/blender-addon-development/SKILL.md)       | Build an extension and check registration and teardown                  |
+| [`blender-pipeline-automation`](skills/blender-pipeline-automation/SKILL.md)   | Convert or audit a folder with per-file JSON results                    |
+| [`blender-asset-qa`](skills/blender-asset-qa/SKILL.md)                         | Check topology, UVs, weights, missing textures and multi-angle previews |
 
 ## Run a first check
 
@@ -111,12 +111,12 @@ The last command checks the factory cube without editing a project. Use `--empty
 
 The runner accepts its flags before `--`. After the separator, `--help` prints the tool's actual JSON argument schema. Read both the process status and the result.
 
-| Exit | Meaning |
-|---|---|
-| 0 | The command ran. Read `pass` for checks without `--require-pass`. |
-| 1 | The script or Blender failed, or a required result was missing. |
-| 2 | The runner could not resolve the request or start Blender. |
-| 3 | `--require-pass` was set and the final record did not have `pass=true`. |
+| Exit | Meaning                                                                 |
+| ---- | ----------------------------------------------------------------------- |
+| 0    | The command ran. Read `pass` for checks without `--require-pass`.       |
+| 1    | The script or Blender failed, or a required result was missing.         |
+| 2    | The runner could not resolve the request or start Blender.              |
+| 3    | `--require-pass` was set and the final record did not have `pass=true`. |
 
 ## Check an animated delivery
 

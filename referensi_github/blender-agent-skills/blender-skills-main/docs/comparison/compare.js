@@ -53,11 +53,19 @@ let data,
 const time = (ms) =>
   ms < 60000
     ? (ms / 1000).toFixed(1) + 's'
-    : Math.floor(ms / 60000) + 'm ' + String(Math.floor(ms / 1000) % 60).padStart(2, '0') + 's';
+    : Math.floor(ms / 60000) +
+      'm ' +
+      String(Math.floor(ms / 1000) % 60).padStart(2, '0') +
+      's';
 const stat = (r) => time(r.durationMs) + ' · ' + r.calls + ' tool calls';
-const total = (r) => Object.values(r.checks).filter(Boolean).length + ' / ' + Object.keys(r.checks).length;
+const total = (r) =>
+  Object.values(r.checks).filter(Boolean).length +
+  ' / ' +
+  Object.keys(r.checks).length;
 const fmt = (n, digits = 2) =>
-  n == null ? '—' : n.toLocaleString('en-US', { maximumFractionDigits: digits });
+  n == null
+    ? '—'
+    : n.toLocaleString('en-US', { maximumFractionDigits: digits });
 const shot = (r, label, css = '') =>
   '<img class="' +
   css +
@@ -87,7 +95,8 @@ function buttons() {
   $('stack').hidden = mode !== 'motion';
   $('stack').setAttribute('aria-pressed', stacked);
   $('stack').textContent = stacked ? 'Videos side by side' : 'Stack videos';
-  $('expand').textContent = mode === 'motion' ? 'Full-size stills ↗' : 'Full size ↗';
+  $('expand').textContent =
+    mode === 'motion' ? 'Full-size stills ↗' : 'Full size ↗';
   $('motion').hidden = !moving;
   $('detail').hidden = mode === 'motion';
   $('detail').setAttribute('aria-pressed', zoom);
@@ -101,11 +110,22 @@ function buttons() {
     $(id).setAttribute('aria-pressed', mode === m);
 }
 function images() {
-  const set = wire ? ['plain', 'skills'].map((c) => ({ image: 'media/radio-wire-' + c + '.webp' })) : runs;
+  const set = wire
+    ? ['plain', 'skills'].map((c) => ({
+        image: 'media/radio-wire-' + c + '.webp',
+      }))
+    : runs;
   if ($('versus').value === 'pair' || mode === 'motion') return [set, labels];
   const i = $('versus').value === 'plain' ? 0 : 1;
   return [
-    [{ image: wire ? 'media/radio-wire-source.webp' : 'media/source-' + key + '.webp' }, set[i]],
+    [
+      {
+        image: wire
+          ? 'media/radio-wire-source.webp'
+          : 'media/source-' + key + '.webp',
+      },
+      set[i],
+    ],
     ['Original', labels[i]],
   ];
 }
@@ -118,12 +138,17 @@ function gallery() {
   const lines = key === 'headphones' && guide && !zoom ? ' has-guide' : '';
   const stage = $('stage');
   stage.className =
-    (over ? 'over ' : '') + (zoom && mode !== 'motion' ? 'zoom ' : '') + (mode === 'motion' ? 'movies' : '');
+    (over ? 'over ' : '') +
+    (zoom && mode !== 'motion' ? 'zoom ' : '') +
+    (mode === 'motion' ? 'movies' : '');
   stage.classList.toggle('wires', wire);
   stage.classList.toggle('stacked', stacked && mode === 'motion');
-  const [focusX, focusY] = { camera: [49, 62], game: [49, 52], lamp: [45, 45], headphones: [33, 55] }[
-    key
-  ] || [50, 50];
+  const [focusX, focusY] = {
+    camera: [49, 62],
+    game: [49, 52],
+    lamp: [45, 45],
+    headphones: [33, 55],
+  }[key] || [50, 50];
   stage.style.setProperty('--focus', focusX + '% ' + focusY + '%');
   stage.style.setProperty('--origin', focusX / 2 + '%');
   if (over) {
@@ -182,7 +207,7 @@ function gallery() {
               names[i] +
               '"></video>'
             : shot(r, names[i])) +
-          '</div></figure>',
+          '</div></figure>'
       )
       .join('');
     if (mode === 'motion') playback();
@@ -190,12 +215,14 @@ function gallery() {
   $('hint').textContent = wire
     ? 'Mesh edges after GLB reimport. Compare the grille and tuning knobs.'
     : over
-      ? 'Drag to compare. ' + (lines ? 'The dashed line marks the safe area.' : '')
+      ? 'Drag to compare. ' +
+        (lines ? 'The dashed line marks the safe area.' : '')
       : mode === 'motion'
         ? 'Synchronized playback · 24 fps · Rendered from the saved scenes'
         : 'Select an image to inspect the full render.';
   stage.onclick = (e) => {
-    if (e.target.tagName === 'IMG') dialog(e.target.alt, e.target.outerHTML, true);
+    if (e.target.tagName === 'IMG')
+      dialog(e.target.alt, e.target.outerHTML, true);
   };
 }
 function playback() {
@@ -231,7 +258,11 @@ function playback() {
   const tick = () => {
     if (!playing || !active) return;
     const t = left.currentTime;
-    if (Math.abs(t - right.currentTime) > 1 / fps && !right.seeking && right.readyState >= 2)
+    if (
+      Math.abs(t - right.currentTime) > 1 / fps &&
+      !right.seeking &&
+      right.readyState >= 2
+    )
       right.currentTime = t;
     if (frameAt(t) !== Number(seek.value)) update(frameAt(t));
     raf = requestAnimationFrame(tick);
@@ -260,7 +291,8 @@ function playback() {
     video.onerror = () => {
       if (!active) return;
       pause();
-      $('hint').textContent = 'Video playback is unavailable. Use Slider or Side by side to compare stills.';
+      $('hint').textContent =
+        'Video playback is unavailable. Use Slider or Side by side to compare stills.';
     };
   });
   playButton.onclick = () => {
@@ -299,7 +331,10 @@ function observations(r, i) {
         i
           ? 'Deep knurling and a green reflection inside the lens. Bright highlights soften the viewfinder edges.'
           : 'Purple viewfinder windows, a small shutter lever and fine lettering around the lens.',
-        fmt(m.width_pct) + '% of the image width. The tightest margin is ' + fmt(m.margin_pct) + '%.',
+        fmt(m.width_pct) +
+          '% of the image width. The tightest margin is ' +
+          fmt(m.margin_pct) +
+          '%.',
       ];
     case 'lamp':
       return [
@@ -372,7 +407,7 @@ function results() {
         observations(r, i)
           .map((x) => '<li>' + x + '</li>')
           .join('') +
-        '</ul></article>',
+        '</ul></article>'
     )
     .join('');
   const notes = {
@@ -457,8 +492,13 @@ function results() {
     ],
   };
   for (const [name, field, unit] of measures[key] || [])
-    rows.push([name, (r) => (r.metrics[field] == null ? '—' : fmt(r.metrics[field]) + unit)]);
-  const checks = Array.from(new Set(runs.flatMap((r) => Object.keys(r?.checks || {}))));
+    rows.push([
+      name,
+      (r) => (r.metrics[field] == null ? '—' : fmt(r.metrics[field]) + unit),
+    ]);
+  const checks = Array.from(
+    new Set(runs.flatMap((r) => Object.keys(r?.checks || {})))
+  );
   const table = (list) =>
     '<table><thead><tr><th>Measurement</th><th>Without skills</th><th>With skills</th></tr></thead><tbody>' +
     list
@@ -468,7 +508,7 @@ function results() {
           name +
           '</th>' +
           runs.map((r) => '<td>' + (r ? fn(r) : '—') + '</td>').join('') +
-          '</tr>',
+          '</tr>'
       )
       .join('') +
     '</tbody></table>';
@@ -479,8 +519,13 @@ function results() {
         table(
           checks.map((k) => [
             k,
-            (r) => (r.checks[k] == null ? '—' : r.checks[k] ? 'Pass' : '<strong class="fail">Fail</strong>'),
-          ]),
+            (r) =>
+              r.checks[k] == null
+                ? '—'
+                : r.checks[k]
+                  ? 'Pass'
+                  : '<strong class="fail">Fail</strong>',
+          ])
         ) +
         '</details>'
       : '');
@@ -495,31 +540,44 @@ function results() {
           s +
           '/SKILL.md">' +
           s.replace('blender-', '').replaceAll('-', ' ') +
-          '</a>',
+          '</a>'
       )
       .join(' · ');
 }
 function render() {
   const hash = location.hash.slice(1);
   const aliases = { blanket: 'bed', soldier: 'rts', radio: 'game' };
-  key = Object.hasOwn(scenes, hash) ? hash : Object.hasOwn(aliases, hash) ? aliases[hash] : 'camera';
+  key = Object.hasOwn(scenes, hash)
+    ? hash
+    : Object.hasOwn(aliases, hash)
+      ? aliases[hash]
+      : 'camera';
   reveal = 50;
-  runs = ['plain', 'skills'].map((c) => data.runs.find((r) => r.task === key && r.condition === c));
+  runs = ['plain', 'skills'].map((c) =>
+    data.runs.find((r) => r.task === key && r.condition === c)
+  );
   const scene = scenes[key];
   guide = key === 'headphones';
   zoom = wire = stacked = false;
-  mode = ['bed', 'rts', 'lamp'].includes(key) && runs.every((r) => r?.movie) ? 'motion' : 'split';
+  mode =
+    ['bed', 'rts', 'lamp'].includes(key) && runs.every((r) => r?.movie)
+      ? 'motion'
+      : 'split';
   $('versus').value = 'pair';
   if (!$('scenes').childElementCount) {
     $('scenes').innerHTML = Object.entries(scenes)
       .map(([k, s]) => '<button data-scene="' + k + '">' + s[0] + '</button>')
       .join('');
   }
-  for (const tab of $('scenes').children) tab.setAttribute('aria-pressed', tab.dataset.scene === key);
-  document.title = scene[0] + ' · With and without skills · Blender Agent Skills';
+  for (const tab of $('scenes').children)
+    tab.setAttribute('aria-pressed', tab.dataset.scene === key);
+  document.title =
+    scene[0] + ' · With and without skills · Blender Agent Skills';
   const selected = $('scenes').querySelector('[aria-pressed=true]');
   $('scenes').scrollLeft =
-    selected.offsetLeft - $('scenes').offsetLeft - ($('scenes').clientWidth - selected.offsetWidth) / 2;
+    selected.offsetLeft -
+    $('scenes').offsetLeft -
+    ($('scenes').clientWidth - selected.offsetWidth) / 2;
   $('setup').open = innerWidth > 700;
   $('kind').textContent = scene[1];
   $('name').textContent = scene[2];
@@ -530,8 +588,10 @@ function render() {
         '<div><b>' +
         label +
         '</b><q>' +
-        (i ? briefs.conditions.skills.split(' Do not edit')[0] : briefs.conditions.plain) +
-        '</q></div>',
+        (i
+          ? briefs.conditions.skills.split(' Do not edit')[0]
+          : briefs.conditions.plain) +
+        '</q></div>'
     )
     .join('');
   $('status').hidden = true;
@@ -579,15 +639,21 @@ $('versus').onchange = () => {
 $('source').onclick = () =>
   dialog(
     'Original scene',
-    '<img src="media/source-' + key + '.webp" alt="Original ' + scenes[key][0] + '">',
-    true,
+    '<img src="media/source-' +
+      key +
+      '.webp" alt="Original ' +
+      scenes[key][0] +
+      '">',
+    true
   );
 $('expand').onclick = () => {
   const [files, names] = images();
   dialog(
     scenes[key][2],
-    files.map((r, i) => (r ? '<h3>' + names[i] + '</h3>' + shot(r, names[i]) : '')).join(''),
-    true,
+    files
+      .map((r, i) => (r ? '<h3>' + names[i] + '</h3>' + shot(r, names[i]) : ''))
+      .join(''),
+    true
   );
 };
 $('prompt').onclick = () => {
@@ -601,16 +667,18 @@ $('prompt').onclick = () => {
             (!i ? 'open' : '') +
             '><summary>' +
             label +
-            '</summary><button class="copy">Copy prompt</button><pre></pre></details>',
+            '</summary><button class="copy">Copy prompt</button><pre></pre></details>'
         )
-        .join(''),
+        .join('')
   );
   $('content')
     .querySelectorAll('pre')
     .forEach((el, i) => {
-      el.textContent = [briefs.common, briefs.conditions[i ? 'skills' : 'plain'], briefs.tasks[key]].join(
-        '\n\n',
-      );
+      el.textContent = [
+        briefs.common,
+        briefs.conditions[i ? 'skills' : 'plain'],
+        briefs.tasks[key],
+      ].join('\n\n');
       const btn = el.previousElementSibling;
       btn.onclick = async () => {
         try {
@@ -632,7 +700,7 @@ $('method').onclick = () =>
     'How we tested',
     '<p>Each pair used Claude Code 2.1.348 with Sonnet 5.5 at high effort on one Windows PC running Blender 5.3.1. Sessions ran in parallel in separate folders. Each had 30 minutes and one prompt. They could inspect previews and revise their own work before finishing. Delegation and MCP access were disabled.</p><p>Both sides started with the same task and input files. One also received a <a href="https://github.com/EL4CTEO/blender-skills/tree/' +
       data.packCommit +
-      '/skills">fixed copy of the skills</a>. A separate Blender script reopened the output files and ran the technical checks.</p><p>Stills show the original render pixels. The animation previews were rendered from the saved scenes at 960 × 640 and 24 fps. Technical checks do not rate aesthetics. Time includes tool calls, file inspection and rendering on shared hardware. Each task has one result per condition. Failed and denied calls count toward the total.</p><p><a href="https://github.com/EL4CTEO/blender-skills/tree/main/docs/comparison/protocol">Read the protocol and inspect the Blender checks ↗</a></p>',
+      '/skills">fixed copy of the skills</a>. A separate Blender script reopened the output files and ran the technical checks.</p><p>Stills show the original render pixels. The animation previews were rendered from the saved scenes at 960 × 640 and 24 fps. Technical checks do not rate aesthetics. Time includes tool calls, file inspection and rendering on shared hardware. Each task has one result per condition. Failed and denied calls count toward the total.</p><p><a href="https://github.com/EL4CTEO/blender-skills/tree/main/docs/comparison/protocol">Read the protocol and inspect the Blender checks ↗</a></p>'
   );
 $('close').onclick = () => $('modal').close();
 $('modal').onclick = (e) => {
@@ -647,14 +715,31 @@ async function load() {
     if (!r.ok) throw Error(p);
     return r.json();
   };
-  [data, briefs] = await Promise.all([read('results.json'), read('protocol/briefs.json')]);
+  [data, briefs] = await Promise.all([
+    read('results.json'),
+    read('protocol/briefs.json'),
+  ]);
   $('allruns').querySelector('tbody').innerHTML = Object.entries(scenes)
     .map(([id, scene]) => {
       const cells = ['plain', 'skills'].map((c) => {
         const r = data.runs.find((r) => r.task === id && r.condition === c);
-        return '<td>' + time(r.durationMs) + ' <span>' + r.calls + ' calls</span></td>';
+        return (
+          '<td>' +
+          time(r.durationMs) +
+          ' <span>' +
+          r.calls +
+          ' calls</span></td>'
+        );
       });
-      return '<tr><th scope="row"><a href="#' + id + '">' + scene[0] + '</a></th>' + cells.join('') + '</tr>';
+      return (
+        '<tr><th scope="row"><a href="#' +
+        id +
+        '">' +
+        scene[0] +
+        '</a></th>' +
+        cells.join('') +
+        '</tr>'
+      );
     })
     .join('');
   $('allruns').onclick = (e) => {
@@ -663,5 +748,6 @@ async function load() {
   render();
 }
 load().catch(() => {
-  $('status').textContent = 'Unable to load the results. Please refresh the page.';
+  $('status').textContent =
+    'Unable to load the results. Please refresh the page.';
 });

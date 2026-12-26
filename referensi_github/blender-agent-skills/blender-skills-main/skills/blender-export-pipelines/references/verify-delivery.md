@@ -41,13 +41,13 @@ python skills/blender-core/scripts/run_in_blender.py --blend rig.blend --tool ch
 - `--require uv materials` checks layer and face assignment presence across meshes. `textures` requires an imported file image. Missing external files fail the check. None of these prove the right image is wired to the right channel.
 - `skin` needs an armature and a nonzero deform weight. `morphs` needs a non-Basis key. `animation` needs a keyed action. Check influence limits, weight normalization, morph response and root motion in the target application.
 
-| Symptom | Next check |
-|---|---|
-| All axes differ by 100× | Compare source unit scale with exporter unit metadata and importer settings before applying any scale. |
-| X and Y swap or height becomes depth | Check forward/up conversion and the reference frame. |
-| Extra or missing geometry | Compare the explicit source list, export children, hidden LODs, collection visibility, modifiers and instances. |
-| Rest pose passes, motion drifts | Check clip selection, frame rate, key offsets, root transforms and deform weights at the worst frame. |
-| Missing skin or morph | Inspect deform groups and the Armature modifier. Check whether applying other modifiers discarded shape keys. |
+| Symptom                                        | Next check                                                                                                         |
+| ---------------------------------------------- | ------------------------------------------------------------------------------------------------------------------ |
+| All axes differ by 100×                        | Compare source unit scale with exporter unit metadata and importer settings before applying any scale.             |
+| X and Y swap or height becomes depth           | Check forward/up conversion and the reference frame.                                                               |
+| Extra or missing geometry                      | Compare the explicit source list, export children, hidden LODs, collection visibility, modifiers and instances.    |
+| Rest pose passes, motion drifts                | Check clip selection, frame rate, key offsets, root transforms and deform weights at the worst frame.              |
+| Missing skin or morph                          | Inspect deform groups and the Armature modifier. Check whether applying other modifiers discarded shape keys.      |
 | Correct Blender re-import, wrong engine result | Reproduce in the target importer and check its version, compression support, material conventions and retargeting. |
 
 Report the checked file, counts, tolerance, actual dimensions, failed requirements and which importer was used. When only Blender was tested, leave engine acceptance open.

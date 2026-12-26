@@ -4,7 +4,7 @@ description: Sculpt organic forms and creatures in Blender. Use for multires det
 license: MIT
 metadata:
   author: blender-agent-skills
-  version: "2.1.2"
+  version: '2.1.2'
 ---
 
 # Sculpting and high-poly preparation
@@ -13,12 +13,12 @@ Work from the largest readable volume down to the smallest feature visible in th
 
 ## Choose the surface
 
-| Goal | Use | Main risk |
-|---|---|---|
-| Fuse a rough blockout | Voxel remesh on a disposable joined mesh | Thin details disappear and neighboring parts can fuse |
-| Move a local form while exploring | Dynamic topology or a localized procedural displacement | Changing topology breaks vertex correspondence |
-| Preserve a clean deforming base | Multires on a retopologized mesh | Editing the base topology invalidates higher levels |
-| Add pores or small textile detail | Normal or displacement maps | Excess geometry and aliasing at delivery distance |
+| Goal                              | Use                                                     | Main risk                                             |
+| --------------------------------- | ------------------------------------------------------- | ----------------------------------------------------- |
+| Fuse a rough blockout             | Voxel remesh on a disposable joined mesh                | Thin details disappear and neighboring parts can fuse |
+| Move a local form while exploring | Dynamic topology or a localized procedural displacement | Changing topology breaks vertex correspondence        |
+| Preserve a clean deforming base   | Multires on a retopologized mesh                        | Editing the base topology invalidates higher levels   |
+| Add pores or small textile detail | Normal or displacement maps                             | Excess geometry and aliasing at delivery distance     |
 
 ## Work headlessly
 
@@ -39,12 +39,12 @@ Avoid viewport brush operators in background mode. Use the mesh and modifier pat
 
 Build the plane changes first with Grab or Clay Strips, then sharpen selected transitions. Use masks and face sets to isolate adjoining forms. Check under broad light and rotate the light to reveal lumps without relying on cavity shading.
 
-| Need | Brush types or controls |
-|---|---|
-| Mass and gesture | `GRAB`, `CLAY_STRIPS`, `SNAKE_HOOK`, `ELASTIC_DEFORM`, `POSE` |
-| Planes and folds | `PLANE`, `MULTIPLANE_SCRAPE`, `CREASE`, `PINCH`, `DRAW_SHARP` |
-| Cleanup and isolation | `SMOOTH`, `MASK`, `DRAW_FACE_SETS`, `sculpt.expand` |
-| Subdivision detail | `DISPLACEMENT_ERASER` and the current Multires level |
+| Need                  | Brush types or controls                                       |
+| --------------------- | ------------------------------------------------------------- |
+| Mass and gesture      | `GRAB`, `CLAY_STRIPS`, `SNAKE_HOOK`, `ELASTIC_DEFORM`, `POSE` |
+| Planes and folds      | `PLANE`, `MULTIPLANE_SCRAPE`, `CREASE`, `PINCH`, `DRAW_SHARP` |
+| Cleanup and isolation | `SMOOTH`, `MASK`, `DRAW_FACE_SETS`, `sculpt.expand`           |
+| Subdivision detail    | `DISPLACEMENT_ERASER` and the current Multires level          |
 
 In 5.x inspect `brush.sculpt_brush_type`, `brush.stroke_method` and `brush.mesh_automasking_settings`. Load the appropriate Essentials asset before relying on brush settings.
 

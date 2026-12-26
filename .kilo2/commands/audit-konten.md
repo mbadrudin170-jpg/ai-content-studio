@@ -268,17 +268,17 @@ Mulai hanya setelah audit riset, naskah, kerangka, TTS, arahan video, arahan ani
 
 Tampilkan ringkasan tahap dengan tabel:
 
-| Tahap | File/area | Status | Temuan utama |
-| ----- | --------- | ------ | ------------ |
-| Awal  | Struktur generate | ... | File baru dan file yang sudah tersedia |
-| 1     | Riset dan sumber | ... | ... |
-| 2     | Naskah dan TTS master | ... | ... |
-| 3     | Kerangka | ... | ... |
-| 4     | File TTS provider | ... | ... |
-| 5     | Arahan video | ... | ... |
-| 6     | Arahan animasi | ... | ... |
-| 7     | Metadata publikasi | ... | ... |
-| Akhir | Diskusi arahan audio | ... | ... |
+| Tahap | File/area             | Status | Temuan utama                           |
+| ----- | --------------------- | ------ | -------------------------------------- |
+| Awal  | Struktur generate     | ...    | File baru dan file yang sudah tersedia |
+| 1     | Riset dan sumber      | ...    | ...                                    |
+| 2     | Naskah dan TTS master | ...    | ...                                    |
+| 3     | Kerangka              | ...    | ...                                    |
+| 4     | File TTS provider     | ...    | ...                                    |
+| 5     | Arahan video          | ...    | ...                                    |
+| 6     | Arahan animasi        | ...    | ...                                    |
+| 7     | Metadata publikasi    | ...    | ...                                    |
+| Akhir | Diskusi arahan audio  | ...    | ...                                    |
 
 Untuk setiap temuan, sertakan path file, bagian/heading, kutipan atau klaim yang bermasalah, bukti pembanding, dampak, dan usulan koreksi. Cantumkan URL sumber yang benar-benar dibuka. Bedakan temuan pasti dari hal yang belum dapat diverifikasi.
 

@@ -52,6 +52,7 @@ Susun scene berdasarkan urutan audio final. Pembagian berikut adalah panduan vis
 Narasi: seorang pemuda dari keluarga ulama hukum di Tangier, Maroko, berangkat menunaikan ibadah haji.
 
 Arahan visual:
+
 - Buka dengan establishing shot kota Tangier sebagai kota pesisir Afrika Utara, dengan kawasan permukiman, gerbang kota, atau pelabuhan.
 - Jangan membuka video dengan hamparan gurun; Tangier bukan latar gurun.
 - Perlihatkan seorang pengembara muda bersiap meninggalkan rumah atau kota.
@@ -63,6 +64,7 @@ Arahan visual:
 Narasi: ia baru pulang sekitar 29 tahun kemudian setelah menempuh sekitar 75.000 mil atau 120.000 kilometer, melalui wilayah yang kini mencakup sekitar 44 negara.
 
 Arahan visual:
+
 - Tampilkan perjalanan lintas lanskap melalui transisi peta dan beberapa lingkungan yang berbeda, misalnya kota, jalan berbatu, kawasan kering, pegunungan, oasis, gurun, pesisir, dan wilayah subur.
 - Gurun Sahara boleh menjadi salah satu adegan perjalanan untuk memberi variasi dan skala, tetapi jangan mendominasi seluruh montage.
 - Gunakan karavan unta hanya jika sesuai dengan konteks visual perjalanan dan jangan mengklaimnya sebagai adegan spesifik yang tercatat.
@@ -76,6 +78,7 @@ Arahan visual:
 Narasi: berapa banyak dalam catatan itu yang dialaminya secara pribadi?
 
 Arahan visual:
+
 - Beralih dari perjalanan fisik ke manuskrip, halaman tulisan, tinta, atau seseorang yang sedang membaca catatan.
 - Gunakan gerakan kamera lebih tenang agar penonton menangkap perubahan topik.
 - Jangan menampilkan tulisan buatan generator sebagai kutipan asli dari `Rihla`.
@@ -86,6 +89,7 @@ Arahan visual:
 Narasi: Ibnu Battuta tidak pernah bertemu Mansa Musa; Mansa Musa wafat sekitar 1332, sementara Ibnu Battuta tiba di Mali pada 1352. Tokoh yang ditemuinya adalah Mansa Sulayman, adik Mansa Musa.
 
 Arahan visual:
+
 - Buat perbedaan visual yang jelas antara informasi tentang Mansa Musa dan kedatangan Ibnu Battuta di Mali.
 - Gunakan peta Mali atau grafis waktu sederhana untuk membantu menjelaskan jarak waktu antara kedua peristiwa.
 - Jangan membuat satu adegan yang memperlihatkan Ibnu Battuta dan Mansa Musa bersama.
@@ -98,6 +102,7 @@ Arahan visual:
 Narasi: hal yang lebih mengagumkan adalah adanya orang yang menulis apa yang dilihatnya dan penjaga yang melestarikan catatan itu sampai sekarang.
 
 Arahan visual:
+
 - Tampilkan manuskrip yang dirawat, disimpan, dibaca, atau diwariskan.
 - Gunakan transisi menuju manuskrip atau perpustakaan sebagai simbol pelestarian pengetahuan.
 - Akhiri dengan visual tenang dan kuat, memberi ruang bagi kalimat penutup.

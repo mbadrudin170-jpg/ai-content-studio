@@ -4,7 +4,7 @@ description: Create anime, cartoon or cel shading in Blender. Use for toon bands
 license: MIT
 metadata:
   author: blender-agent-skills
-  version: "2.1.2"
+  version: '2.1.2'
 ---
 
 # Cel shading, ink and Grease Pencil
@@ -26,11 +26,11 @@ These are alternatives. The tool puts an emission group on the active material o
 
 ## Choose a line treatment
 
-| Need | Method | Common failure |
-|---|---|---|
-| Outer contour | `--outline` adds an inverted hull. Try 0.002–0.006 m on a human-scale mesh with applied scale. Use `--outline-group` to taper. | Open seams, inside surfaces, doubled geometry and varying apparent thickness with distance. |
-| Creases and intersections | `--line-art --outline 0` adds scene-wide Grease Pencil Line Art. Set a scene camera and tune `--line-radius`. | Flicker during motion, unintended background contours, absent strokes without a camera. |
-| Outline pass in an engine | `--smooth-normals` stores `NPR_OutlineNormal` as corner colors. Requires UVs. Decode tangent-space direction with `TBN × (2c − 1)` and normalize. | Missing attribute, changed tangents, hard splits or color conversion in the destination. |
+| Need                      | Method                                                                                                                                            | Common failure                                                                              |
+| ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
+| Outer contour             | `--outline` adds an inverted hull. Try 0.002–0.006 m on a human-scale mesh with applied scale. Use `--outline-group` to taper.                    | Open seams, inside surfaces, doubled geometry and varying apparent thickness with distance. |
+| Creases and intersections | `--line-art --outline 0` adds scene-wide Grease Pencil Line Art. Set a scene camera and tune `--line-radius`.                                     | Flicker during motion, unintended background contours, absent strokes without a camera.     |
+| Outline pass in an engine | `--smooth-normals` stores `NPR_OutlineNormal` as corner colors. Requires UVs. Decode tangent-space direction with `TBN × (2c − 1)` and normalize. | Missing attribute, changed tangents, hard splits or color conversion in the destination.    |
 
 For a face with noisy bands, test custom normals transferred from a smooth proxy on a masked copy. Inspect eyelids, lips and the neck while turning the head. For manually drawn strokes, access `bpy.data.grease_pencils`, create a layer and frame, and call `drawing.add_strokes([point_count])` before setting point positions and radii.
 

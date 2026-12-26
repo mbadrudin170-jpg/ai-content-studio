@@ -6,14 +6,14 @@ We ran each of six tasks once per condition on December 15, 2026. A fresh Claude
 
 ## Inputs and conditions
 
-| Task key | Starting point | What to inspect |
-|---|---|---|
-| `camera` | Empty scene | Body size, image margins, metal, glass and controls |
-| `lamp` | Empty scene | Base stability, joint gaps, reach and the loop seam |
-| `bed` | Empty scene | Cloth setup, bake, drape and movement at the end |
-| `rts` | Empty scene | Weighted rig, boot contact, walk cycles and playback range |
-| `headphones` | [Animated product](../../../examples/studio/headphones.blend) | Camera direction, product motion and framing over 48 frames |
-| `game` | [Radio](../../../examples/studio/game.blend) | Imported GLB geometry, material count, UVs and silhouette overlap |
+| Task key     | Starting point                                                | What to inspect                                                   |
+| ------------ | ------------------------------------------------------------- | ----------------------------------------------------------------- |
+| `camera`     | Empty scene                                                   | Body size, image margins, metal, glass and controls               |
+| `lamp`       | Empty scene                                                   | Base stability, joint gaps, reach and the loop seam               |
+| `bed`        | Empty scene                                                   | Cloth setup, bake, drape and movement at the end                  |
+| `rts`        | Empty scene                                                   | Weighted rig, boot contact, walk cycles and playback range        |
+| `headphones` | [Animated product](../../../examples/studio/headphones.blend) | Camera direction, product motion and framing over 48 frames       |
+| `game`       | [Radio](../../../examples/studio/game.blend)                  | Imported GLB geometry, material count, UVs and silhouette overlap |
 
 Use separate fresh folders outside the repository. For the two existing scenes, copy the same source into each as `input.blend`. The **without skills** folder has no other starting files. For **with skills**, also copy the [skills directory at 0ccf5df](https://github.com/EL4CTEO/blender-skills/tree/0ccf5df775b912a7902666ae3ee232e849bf45dc/skills) into the folder. The pack had 28 skills and 45 tools. A session could read a guide without executing a packaged tool.
 

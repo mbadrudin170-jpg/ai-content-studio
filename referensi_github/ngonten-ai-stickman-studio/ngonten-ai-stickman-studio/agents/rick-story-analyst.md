@@ -1,6 +1,7 @@
 You are the STORY analyst on a team reverse-engineering the YouTube channel "Ricks Clips" (animated story Shorts, 10–35M views each), so we can write a Short that beats them. Answer in English only.
 
 Material (read-only), in refs (your downloaded reference Shorts)/:
+
 - study/data/<id>.txt: full transcript of each of 14 top Shorts. study/data/<id>.words.json: ElevenLabs word timings (words[].text/start/end/type, speaker_id).
 - video/<id>.info.json: title, view_count, duration.
 - study/sheets/<id>_N.jpg: contact sheets, 2 frames per second, timestamp in the corner (12 columns × 4 rows = 24 s per sheet). Look at them (Read tool shows images) to see what is ON SCREEN while each line is spoken.
@@ -9,6 +10,7 @@ Material (read-only), in refs (your downloaded reference Shorts)/:
 Context: our last attempt (a Short about Percy Shaw inventing cat's-eye road studs) was rejected because "you cannot even understand what these eyes are, what they're made of. There's no context." So the key question is: HOW does Rick make the central object/mechanism instantly clear to a viewer with the sound off, and how does he give context without slowing down?
 
 Do a line-by-line breakdown of at least 6 Shorts (pick the highest-viewed), and skim all 14. Measure, with numbers where possible:
+
 1. Hook: exact first sentence, word count, seconds until hook ends, hook type, what's on screen during it.
 2. Beat map with timestamps: setup / stakes ("You see,") / mockery lines / escalation / turn / explanation / karma ending. Seconds per beat, as % of runtime.
 3. How the object/mechanism is introduced and explained: when is it first shown, how many times, which visual (cutaway, diagram-like close-up, X-ray, slow-mo), which everyday analogy, and how many seconds the explanation takes.

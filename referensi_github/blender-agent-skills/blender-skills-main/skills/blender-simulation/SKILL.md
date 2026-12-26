@@ -4,7 +4,7 @@ description: Simulate Blender cloth draping, rigid body collisions, soft fabric,
 license: MIT
 metadata:
   author: blender-agent-skills
-  version: "2.1.2"
+  version: '2.1.2'
 ---
 
 # Simulation and cached motion
@@ -13,13 +13,13 @@ Establish the frame rate, scale, gravity direction, collision thickness and inte
 
 ## Choose a solver and a test interval
 
-| Need | Approach |
-|---|---|
-| Falling rigid props | Rigid Body with simple moving colliders, then transform keys for export |
-| A flag, fabric or drape | Classic Cloth with a pin group, collision surfaces and optional self-collision |
-| Editable procedural cloth or hair | Blender 5.2+ bundled dynamics groups, with compatible colliders and effectors |
-| Liquids, smoke or fire | Mantaflow domain, flows, effectors and a dedicated disk cache |
-| Growth or trails | Geometry Nodes simulation zone with explicit state and a reproducible start frame |
+| Need                              | Approach                                                                          |
+| --------------------------------- | --------------------------------------------------------------------------------- |
+| Falling rigid props               | Rigid Body with simple moving colliders, then transform keys for export           |
+| A flag, fabric or drape           | Classic Cloth with a pin group, collision surfaces and optional self-collision    |
+| Editable procedural cloth or hair | Blender 5.2+ bundled dynamics groups, with compatible colliders and effectors     |
+| Liquids, smoke or fire            | Mantaflow domain, flows, effectors and a dedicated disk cache                     |
+| Growth or trails                  | Geometry Nodes simulation zone with explicit state and a reproducible start frame |
 
 ```bash
 python skills/blender-core/scripts/run_in_blender.py --blend props.blend --tool sim_setup -- --rigid --active Crate --passive Floor --density 500 --frames 1 60 --bake --to-keys --save drop.blend

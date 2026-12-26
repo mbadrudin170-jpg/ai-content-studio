@@ -4,7 +4,7 @@ description: Run bpy in Blender 5.2 LTS or 5.3 via MCP or headless CLI. Inspect 
 license: MIT
 metadata:
   author: blender-agent-skills
-  version: "2.1.2"
+  version: '2.1.2'
 ---
 
 # Blender for agents
@@ -30,35 +30,35 @@ python skills/blender-core/scripts/run_in_blender.py --tool qa_check -- --help
 
 For multi-stage work, [workflow recipes](references/workflows.md) cover handoffs. Reuse an existing check before writing a custom diagnostic. To measure a shot, for instance, `camera_frame` projects geometry without rendering a mask. Use `-- --help` for the installed arguments.
 
-| Work | Skill | Entry points |
-|---|---|---|
-| Scene units, paths, libraries | `blender-scene-setup` | `scene_audit` |
-| Mechanical forms, shading | `blender-hardsurface-modeling` | `apply_stack` |
-| Organic detail | `blender-sculpting` | `sculpt_ops` |
-| Topology and UVs | `blender-retopology-uv` | `auto_retopo`, `uv_pack`, `texel_density` |
-| PBR, paint, wear and decals | `blender-pbr-materials` | `build_pbr_material`, `smart_material`, `decal` |
-| Transfer detail to maps | `blender-texture-baking` | `bake_maps` |
-| Procedural node trees | `blender-geometry-nodes` | `gn_builder` |
-| PLY/SPZ captures | `blender-gaussian-splats` | `splat` |
-| Armatures and weights | `blender-character-rigging` | `rigify_build`, `bind_mesh`, `stress_poses`, `rig_check` |
-| Facial rigs and morphs | `blender-facial-shapekeys` | `shapekeys` |
-| Clips, mocap and cycles | `blender-animation` | `retarget`, `bake_action`, `loop_check` |
-| Garments and penetration | `blender-clothing` | `garment` |
-| Curves, fur, cards | `blender-hair-grooming` | `groom` |
-| Budgets and LODs | `blender-game-optimization` | `mesh_stats`, `make_lods` |
-| Export and re-import checks | `blender-export-pipelines` | `export_asset`, `check_export` |
-| Sampling, color and files | `blender-rendering` | `render_batch` |
-| Camera crop and motion | `blender-camera-framing` | `camera_frame` |
-| Studio light, HDRI, orbit | `blender-lighting-lookdev` | `turntable` |
-| Plates, grade, bloom | `blender-compositing` | `composite` |
-| Cel shading and outlines | `blender-stylized-npr` | `toon_setup` |
-| Terrain and modular kits | `blender-environment-kits` | `terrain`, `scatter`, `kit_check` |
-| Sequencing and tracking | `blender-video-editing` | `vse_edit`, `track_camera` (live only) |
-| Sun, fog and weather | `blender-weather-fx` | `scene_mood`, `precipitation`, `surface_weather`, `lightning` |
-| Physics and caches | `blender-simulation` | `sim_setup` |
-| Operators and panels | `blender-addon-development` | `check_addon`, extension template |
-| Folders and conversion | `blender-pipeline-automation` | `batch_process` |
-| Mesh checks and images | `blender-asset-qa` | `qa_check`, `review_shots` |
+| Work                          | Skill                          | Entry points                                                  |
+| ----------------------------- | ------------------------------ | ------------------------------------------------------------- |
+| Scene units, paths, libraries | `blender-scene-setup`          | `scene_audit`                                                 |
+| Mechanical forms, shading     | `blender-hardsurface-modeling` | `apply_stack`                                                 |
+| Organic detail                | `blender-sculpting`            | `sculpt_ops`                                                  |
+| Topology and UVs              | `blender-retopology-uv`        | `auto_retopo`, `uv_pack`, `texel_density`                     |
+| PBR, paint, wear and decals   | `blender-pbr-materials`        | `build_pbr_material`, `smart_material`, `decal`               |
+| Transfer detail to maps       | `blender-texture-baking`       | `bake_maps`                                                   |
+| Procedural node trees         | `blender-geometry-nodes`       | `gn_builder`                                                  |
+| PLY/SPZ captures              | `blender-gaussian-splats`      | `splat`                                                       |
+| Armatures and weights         | `blender-character-rigging`    | `rigify_build`, `bind_mesh`, `stress_poses`, `rig_check`      |
+| Facial rigs and morphs        | `blender-facial-shapekeys`     | `shapekeys`                                                   |
+| Clips, mocap and cycles       | `blender-animation`            | `retarget`, `bake_action`, `loop_check`                       |
+| Garments and penetration      | `blender-clothing`             | `garment`                                                     |
+| Curves, fur, cards            | `blender-hair-grooming`        | `groom`                                                       |
+| Budgets and LODs              | `blender-game-optimization`    | `mesh_stats`, `make_lods`                                     |
+| Export and re-import checks   | `blender-export-pipelines`     | `export_asset`, `check_export`                                |
+| Sampling, color and files     | `blender-rendering`            | `render_batch`                                                |
+| Camera crop and motion        | `blender-camera-framing`       | `camera_frame`                                                |
+| Studio light, HDRI, orbit     | `blender-lighting-lookdev`     | `turntable`                                                   |
+| Plates, grade, bloom          | `blender-compositing`          | `composite`                                                   |
+| Cel shading and outlines      | `blender-stylized-npr`         | `toon_setup`                                                  |
+| Terrain and modular kits      | `blender-environment-kits`     | `terrain`, `scatter`, `kit_check`                             |
+| Sequencing and tracking       | `blender-video-editing`        | `vse_edit`, `track_camera` (live only)                        |
+| Sun, fog and weather          | `blender-weather-fx`           | `scene_mood`, `precipitation`, `surface_weather`, `lightning` |
+| Physics and caches            | `blender-simulation`           | `sim_setup`                                                   |
+| Operators and panels          | `blender-addon-development`    | `check_addon`, extension template                             |
+| Folders and conversion        | `blender-pipeline-automation`  | `batch_process`                                               |
+| Mesh checks and images        | `blender-asset-qa`             | `qa_check`, `review_shots`                                    |
 
 ## Run and check each handoff
 
