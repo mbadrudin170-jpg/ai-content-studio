@@ -1,3 +1,3 @@
 bsm = 27 Des - 05.40
-indriyani =
+indriyani = 27 Des - 08.40
 warkop =
