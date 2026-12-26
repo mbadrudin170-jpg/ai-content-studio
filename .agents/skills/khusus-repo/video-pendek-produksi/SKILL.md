@@ -143,7 +143,7 @@ Jangan mengubah format konten secara sepihak jika berdampak besar pada ruang lin
 
 ## Pembelajaran dari revisi konten
 
-Sebelum merancang atau menulis Shorts, periksa `catatan-revisi.md` pada folder konten yang sedang dikerjakan. Terapkan pelajaran yang relevan pada hook, alur, karakter, kepadatan, payoff, dan keputusan produksi; jangan memaksakan pelajaran yang tidak sesuai konteks. Untuk konten baru, gunakan catatan konten lain hanya jika topik atau masalahnya relevan.
+Sebelum merancang atau menulis Shorts, periksa `catatan-revisi.md` pada folder konten yang sedang dikerjakan. Terapkan pelajaran yang relevan pada hook, alur, karakter, kepadatan, payoff, dan keputusan produksi; jangan memaksakan pelajaran yang tidak sesuai konteks. Untuk konten baru, gunakan catatan konten lain hanya jika topik atau masalahnya relevan.Sebelum merancang atau menulis Shorts, periksa `catatan-revisi.md` pada folder konten yang sedang dikerjakan. Untuk konten baru, baca `.agents/knowledge/revisi/indeks.md` bila tersedia, lalu rangkuman kategori yang sesuai. Terapkan prinsip tervalidasi pada hook, alur, karakter, kepadatan, payoff, dan keputusan produksi; perlakukan temuan sementara sebagai hipotesis yang perlu diuji. Jangan memaksakan pelajaran yang tidak sesuai konteks dan buka catatan sumber jika detail kasus diperlukan.
 
 Setiap revisi bermakna yang sudah diterapkan wajib dicatat di `catatan-revisi.md` pada folder konten yang sama. Jika file belum ada, buat saat revisi bermakna pertama, bukan sebagai file kosong. Catat masalah/masukan, penyebab yang didukung bukti, perubahan, hasil evaluasi, pelajaran, dan status apakah sudah terverifikasi atau masih perlu diuji. Koreksi kecil seperti typo tidak perlu dicatat satu per satu.
 
