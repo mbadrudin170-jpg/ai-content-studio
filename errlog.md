@@ -1,3 +1,3 @@
 - 2026-12-27
-  - Salahnya: ketika merevisi file naskah.md tidak membuat atau memperbarui file catatan-revisi.md
-  - Harusnya: harus nya buat kan file nya jika belum ada, kalau sudah ada cukup perbarui file catatan-revisi itu
+  - Salahnya: mencari ide konten berita tidak mencari dari berbagai sumber artikel berita
+  - Harusnya: harus nya cari sumber kebenaranya dari berbagai sumber artikel website berbeda agar tidak menimbulkan hoax 
