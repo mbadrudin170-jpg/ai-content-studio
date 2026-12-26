@@ -1,3 +1,3 @@
 - 2026-12-27
-  - Salahnya: kenapa command /home/mbadrudin170/ai-content-studio/.kilo2/commands/riset-pertanyaan.md menanyakan repository 
-  - Harusnya: harusnya kan menanyakan konten nya apa bukan repository nya misal nya /home/mbadrudin170/ai-content-studio/video_short/kapal-kuno-vietnam
+  - Salahnya: agar command /home/mbadrudin170/ai-content-studio/.kilo2/commands/riset-pertanyaan.md tidak membuat pertanyaan duplikat
+  - Harusnya: ketika saya menanyakan pertanyaan duplikat skip, terkecuali begini misalnya saya bertanya `apakah ada laut` dan ternyata sudah ada pertanyaan seperti itu maka skip dan beri tahu jika misalnya saya bertanya begini `apakah ada laut di sulwesi` maka itu beda lagi konteks nya, dan identifikasi apakah perlu di satukan ke question yang ada dan riset ulang tambahan kata di sulawesi atau buat question baru di file gudan riset
