@@ -91,7 +91,7 @@ Catatan: jangan memakai referensi `tag_voice.md` di root; file itu sudah tidak a
 - Untuk provider yang memakai tag inline, tempel tag performa tepat sebelum kalimat yang dipengaruhinya. Gunakan posisi yang paling tepat menurut peta performa per kalimat; jangan menumpuk semua arahan di awal paragraf bila delivery berubah di tengahnya.
 - Jangan membuat tag vokalisasi hanya untuk memenuhi kewajiban style. Setiap kalimat tetap harus mempunyai arahan delivery, tetapi tidak setiap kalimat harus memiliki napas, tawa, desah, atau efek vokal.
 - Jangan menaruh arahan style sebagai teks yang akan dibacakan. Pada provider dengan kolom style terpisah, masukkan arahan ke kolom itu; pada provider berbasis tag, gunakan hanya sintaks resmi inline.
-- Tag tidak wajib ada pada setiap kalimat. Gunakan hanya ketika ekspresi, vokalisasi, delivery, pacing, karakter, atau efek suara memang diperlukan.
+- Tag vokalisasi atau efek sesaat tidak wajib ada pada setiap kalimat. Gunakan hanya ketika peristiwa suara tersebut memang terjadi; kewajiban arahan style/delivery per kalimat tetap berlaku melalui mekanisme resmi provider.
 - Jika ekspresi berubah di tengah dialog, letakkan tag baru tepat sebelum bagian yang berubah.
 - Jika provider menjamin emosi berkelanjutan (mis. ElevenLabs), satu tag boleh menutup rentang sampai perubahan berikutnya; jika tidak dijamin, ulangi tag di posisi yang sama. Posisi perubahan tetap sesuai arahan universal; pengulangan bukan emosi baru.
 - Jika beberapa tag diperlukan pada bagian yang sama, tulis berurutan sebelum bagian ucapan tersebut dan pastikan tidak saling bertentangan; ikuti format yang didukung provider.
