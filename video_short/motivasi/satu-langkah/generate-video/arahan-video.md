@@ -17,7 +17,7 @@
 - **Prompt visual:** Ilustrasi AI 3D sinematik, karakter Raka konsisten memakai hoodie hijau tua dan celana gelap, kamar sederhana, ekspresi ragu, gerakan tangan jelas ketika meletakkan sepatu, pencahayaan pagi redup, komposisi vertikal.
 - **Batasan:** Jangan membuka dengan logo, intro kanal, atau montase dekoratif.
 ### Adegan 2 — Siklus penundaan
-**Kutipan voice:** “Malam itu, ia membuka kembali catatan lama berisi rencana-rencana yang pernah dibuatnya. Tanggalnya sudah berganti berkali-kali. Namun, hampir tidak ada satu pun yang benar-benar dimulai.”
+**Kutipan voice:** “Malam itu, ia membuka kembali catatan lama berisi rencana-rencana yang pernah dibuatnya. Banyak hari sudah berlalu sejak ia menulis rencana itu. Namun, hampir tidak ada satu pun yang benar-benar dimulai.”
 - **Aksi:** Raka menandai rencana pada kalender, menggeser catatan ke hari berikutnya, lalu mengulang gerakan itu. Perubahan halaman kalender menjadi transisi singkat, bukan lompatan waktu literal yang mengklaim durasi tertentu.
 - **Fungsi:** Menunjukkan pola menunda yang berulang.
 - **Kamera:** Potongan close-up kalender ke medium shot Raka yang kembali duduk.
@@ -38,7 +38,7 @@
 - **Prompt visual:** Animasi 3D karakter Raka yang sama, gerak tubuh natural, tali sepatu terikat dengan jelas, berjalan di jalan lingkungan yang tenang, cahaya pagi hangat, format vertikal.
 - **Batasan:** Jangan menggambarkan transformasi fisik mendadak atau kesuksesan instan.
 ### Adegan 5 — Payoff
-**Kutipan voice:** “Tidak ada perubahan besar dalam semalam. Namun, perlahan ia mulai membuktikan bahwa dirinya bisa menepati janji kecil yang pernah dibuatnya sendiri. Raka akhirnya memahami satu hal. Hidup tidak berubah ketika hari yang sempurna datang. Hidup berubah ketika seseorang berhenti menunda, dan mulai melangkah.”
+**Kutipan voice:** “Tidak ada perubahan besar dalam semalam. Namun, perlahan ia mulai membuktikan bahwa dirinya bisa menepati janji kecil yang pernah dibuatnya sendiri. Raka akhirnya memahami satu hal. Hidup tidak akan berubah hanya dengan menunggu waktu yang tepat. Hidup berubah ketika seseorang berhenti menunda, dan mulai melangkah.”
 - **Aksi:** Raka terus berjalan melewati kamera. Ia tidak berpose kemenangan; cukup menunjukkan langkah yang berlanjut. Akhiri dengan close-up sepatu melangkah ke depan.
 - **Fungsi:** Menunjukkan keberhasilan kecil yang realistis dan mengikat pesan utama.
 - **Kamera:** Tracking shot samping, kemudian close-up langkah terakhir; komposisi akhir dapat menyambung secara visual ke sepatu pada adegan pembuka.
