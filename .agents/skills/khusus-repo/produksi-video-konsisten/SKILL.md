@@ -221,6 +221,16 @@ Video panjang tetap prioritas utama proyek, tapi Shorts mandiri diperbolehkan. U
 
 Setiap revisi bermakna pada materi suatu konten harus memiliki jejak pembelajaran di `<folder-konten>/catatan-revisi.md`.
 
+**Catatan revisi harus masuk ke siklus produksi berikutnya:**
+
+1. Saat memulai pekerjaan pada suatu konten, baca catatan revisinya sebelum membuat keputusan produksi. Untuk konten baru, gunakan catatan konten lain hanya bila konteks dan pelajarannya relevan.
+2. Terapkan pelajaran relevan secara nyata pada brief, naskah, arahan, atau keputusan produksi. Jangan sekadar menyebut bahwa catatan sudah dibaca.
+3. Setelah revisi bermakna diterapkan, catat perubahan dan evaluasi yang dapat dibuktikan. Dampak yang belum diuji harus tetap berstatus belum diketahui.
+4. Ketika konten berikutnya memberi bukti baru, periksa kembali pelajaran lama. Pertahankan riwayat; koreksi atau tandai pelajaran yang tidak berlaku lagi dengan alasan yang jelas.
+5. Sintesis lintas konten secara berkala atau ketika pola berulang terlihat. Naikkan hanya pelajaran yang berulang, tervalidasi, dan berlaku umum ke skill terkait. Hindari menambah aturan skill untuk satu kasus yang belum terbukti.
+6. Jangan membuat `catatan-revisi.md` kosong hanya untuk memenuhi prosedur. Buat file ketika revisi bermakna pertama terjadi, lalu pertahankan sebagai riwayat yang terus digunakan.
+
+
 1. Sebelum mengubah materi, periksa file catatan di folder konten tersebut. Jika belum ada, buat `catatan-revisi.md` di folder itu.
 2. Setelah revisi diterapkan, tambahkan catatan tentang masalah/masukan, penyebab, perubahan yang dilakukan, hasil evaluasi, dan pelajaran yang dapat digunakan ulang.
 3. Catat perubahan substansial pada naskah, hook, alur, karakter, emosi, fakta, arahan visual/audio, retensi, atau keputusan produksi. Perubahan mekanis kecil seperti typo dan format tidak perlu dicatat satu per satu.
