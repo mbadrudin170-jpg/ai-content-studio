@@ -14,11 +14,11 @@ Bukan karena bukit itu terlalu tinggi. Tapi karena ia sadar, hal yang dulu teras
 
 Malam itu, ia membuka kembali catatan lama berisi rencana-rencana yang pernah dibuatnya.
 
-Banyak hari sudah berlalu sejak ia menulis rencana itu. Namun, hampir tidak ada satu pun yang benar-benar dimulai.
+Banyak hari sudah berlalu sejak ia menulis rencana itu. Namun, hampir tidak satu pun rencana itu benar-benar ia mulai.
 
 Saat itulah ia mengerti.
 
-Selama ini, ia bukan kekurangan waktu. Ia hanya terus menunggu semangat datang, tanpa pernah mengambil langkah pertama.
+Selama ini, masalahnya bukan kekurangan waktu. Ia hanya terus menunggu semangat datang, tanpa pernah mengambil langkah pertama.
 
 Keesokan paginya, Raka mengenakan sepatu yang sudah lama berdebu.
 
@@ -32,4 +32,4 @@ Raka akhirnya memahami satu hal.
 
 Hidup tidak akan berubah hanya dengan menunggu waktu yang tepat.
 
-Hidup berubah ketika seseorang berhenti menunda, dan mulai melangkah.
+Hidup berubah ketika seseorang berhenti menunda dan mulai melangkah.
