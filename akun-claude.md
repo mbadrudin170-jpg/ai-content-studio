@@ -1,1 +1,2 @@
-bsm = 17.40
+bsm = 27 Des - 05.40
+indriyani = 

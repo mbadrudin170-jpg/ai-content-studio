@@ -1,3 +1,3 @@
 - 2026-12-27
-  - Salahnya: agar command /home/mbadrudin170/ai-content-studio/.kilo2/commands/riset-pertanyaan.md tidak membuat pertanyaan duplikat
-  - Harusnya: ketika saya menanyakan pertanyaan duplikat skip, terkecuali begini misalnya saya bertanya `apakah ada laut` dan ternyata sudah ada pertanyaan seperti itu maka skip dan beri tahu jika misalnya saya bertanya begini `apakah ada laut di sulwesi` maka itu beda lagi konteks nya, dan identifikasi apakah perlu di satukan ke question yang ada dan riset ulang tambahan kata di sulawesi atau buat question baru di file gudan riset
+  - Salahnya: saya ingin membuat file tuntuk task
+  - Harusnya: jadi harus nya tiap konten ada file task nya atau todos nya untuk menjadi peta jalan agar konten video saya konsisten layak nya SOP, untuk SOP nya begini, buatkan task nya, lalu buatkan satu skill baru untuk task ini, jadi di skill menjelaskan task A untuk apa dan fungsi task untuk apa, lalu buat command baru untuk saya panggil sebelum produksi, semua nya ini di repo ai content
