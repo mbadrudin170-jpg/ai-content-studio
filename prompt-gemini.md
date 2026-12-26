@@ -99,10 +99,11 @@ WAJIB tampilkan statistik berikut untuk setiap video, baik video terpopuler maup
 - Channel pages.
 - Sumber traffic lainnya jika tersedia.
 
-**F. Statistik audiens**
+**F. Statistik audiens (wajib untuk semua konten)**
 - Negara atau wilayah penonton.
-- Usia penonton.
-- Jenis kelamin jika tersedia.
+- Usia penonton (kelompok usia) — wajib ditampilkan untuk semua konten; jika tidak tersedia, tulis "Tidak tersedia".
+- Jenis kelamin penonton (distribusi laki-laki dan perempuan) — wajib ditampilkan untuk semua konten; jika tidak tersedia, tulis "Tidak tersedia".
+- Statistik gender dan usia ini harus dicantumkan pada setiap video yang dianalisis, baik dalam daftar konten terpopuler maupun maksimal 5 konten paling tidak populer.
 - Penonton baru dan penonton kembali.
 - Perangkat yang digunakan.
 - Waktu penonton aktif jika tersedia.
