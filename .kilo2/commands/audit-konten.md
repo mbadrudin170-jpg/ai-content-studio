@@ -142,7 +142,7 @@ Sebelum audit:
    - `.agents/skills/khusus-repo/produksi-video-konsisten/SKILL.md` — gerbang umum: empat tahap, standar dokumen, verifikasi fakta, audit `LULUS`, dan batas repository.
    - `.agents/skills/khusus-repo/verifikasi-fakta-dan-sumber/SKILL.md` — audit Tahap 1 dan setiap klaim faktual.
    - `.agents/skills/khusus-repo/naskah/SKILL.md` — audit kualitas naskah, tanda baca, ritme, dan kelayakan TTS.
-   - `.agents/skills/khusus-repo/audio-voice-over/SKILL.md` — audit `naskah-tts.md`, arahan style, file `naskah-generate-audio/`, tag provider, pilihan voice, dan kesamaan narasi.
+   - `.agents/skills/khusus-repo/audio-voice-over/SKILL.md` — audit `naskah-generate-audio/generate-aistudio.md`, arahan style, file `naskah-generate-audio/`, tag provider, pilihan voice, dan kesamaan narasi.
    - `.agents/skills/khusus-repo/arahan-video/SKILL.md` — aturan keselarasan arahan visual dan animasi.
    - `.agents/skills/khusus-repo/video-panjang-produksi/SKILL.md` — bila konten video panjang; alur empat tahap, master, dan klipping Shorts.
    - `.agents/skills/khusus-repo/video-pendek-produksi/SKILL.md` — bila konten video pendek; satu pesan utama, hook, dan hubungan dengan master.
@@ -281,7 +281,7 @@ Setelah kerangka lulus:
    - File hilang setelah gerbang persiapan: `GAGAL` pada persiapan struktur; laporkan path dan error.
    Tetap periksa file provider lain yang sudah berisi materi meskipun salah satu file masih kosong.
 4. Untuk setiap file TTS yang berisi materi, baca dokumentasi tag resmi provider yang sesuai secara lengkap, termasuk file di folder `tag/`. Baca seluruh referensi tag wajib yang ditetapkan skill.
-5. Cocokkan seluruh kata narasi dengan `naskah-tts.md`. Narasi harus identik; tag resmi inline boleh menjadi tambahan sesuai mekanisme provider, tetapi tidak boleh mengubah kata-kata yang diucapkan.
+5. Cocokkan seluruh kata narasi dengan `generate-aistudio.md`. Narasi harus identik; tag resmi inline boleh menjadi tambahan sesuai mekanisme provider, tetapi tidak boleh mengubah kata-kata yang diucapkan.
 6. Periksa tag: valid untuk provider/model, benar-benar didukung dokumentasi, diletakkan pada bagian yang tepat, tidak berlebihan, dan tidak mencampur sintaks antarprovider.
 7. Pastikan semua file provider mewakili arahan penyampaian universal yang sama. Perbedaan hanya boleh pada sintaks tag atau mekanisme provider, bukan maksud emosi, delivery, jeda, penekanan, tempo, atau urutan penyampaian.
 8. Pastikan file siap-tempel mengikuti format resmi masing-masing provider. Jangan memasukkan metadata, instruksi pemilihan voice, JSON, contoh, atau arahan visual/musik/editing ke teks yang akan dibacakan.
@@ -338,7 +338,7 @@ Kriteria `LULUS`: metadata lengkap untuk platform yang dituju, menarik tanpa cli
 Mulai hanya setelah audit riset, naskah, kerangka, TTS, arahan video, arahan animasi, dan metadata diperiksa. Status `BELUM TERSEDIA` atau `BELUM DIISI` tidak boleh disamakan dengan `LULUS`.
 
 1. Baca `konsep-audio.md` di folder topik yang sudah disiapkan pada gerbang awal. Jika file belum tersedia, tandai persiapan `GAGAL`. Baca `referensi-voice.md` di root repository sebelum menyebut kandidat voice dari katalog.
-2. Periksa `naskah-tts.md` dan file provider di `naskah-generate-audio/`. Teks yang dibacakan harus sesuai `naskah-tts.md`; arahan style/delivery mengikuti mekanisme resmi provider.
+2. Periksa `generate-aistudio.md` dan file provider di `naskah-generate-audio/`. Teks yang dibacakan harus sesuai `generate-aistudio.md`; arahan style/delivery mengikuti mekanisme resmi provider.
 3. Jika voice belum diputuskan, gunakan skill audio untuk menyusun shortlist 3–5 kandidat yang relevan dan minta pengguna memilih. Jangan mengarang nama, gender, karakter, pitch, atau atribut voice; gunakan atribut katalog yang sudah diverifikasi.
 4. Petakan delivery berdasarkan situasi cerita: hook, konteks, penjelasan, konflik, klimaks, refleksi, dan penutup bila bagian tersebut memang ada. Jangan membuat style wajib per kalimat atau membagi naskah menjadi segmen tetap.
 5. Google AI Studio: jelaskan arahan yang ditempatkan pada kontrol `Style instructions` dan bedakan dari teks pada kolom `Text`. Provider lain mengikuti kontrol/tag resmi masing-masing.
