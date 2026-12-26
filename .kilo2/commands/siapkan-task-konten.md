@@ -6,7 +6,7 @@ description: Membuat atau memperbarui task.md sebagai peta kerja sebelum produks
 
 ## Tujuan dan batas tugas
 
-Menyiapkan satu file `task.md` pada folder setiap konten sebagai peta jalan SOP produksi YouTube Shorts. Command mengidentifikasi target konten, membuat atau memperbarui task T00–T18, menginventarisasi artefak, menentukan status awal secara konservatif, dan menunjukkan pekerjaan berikutnya.
+Menyiapkan satu file `task.md` pada folder setiap konten sebagai peta jalan SOP produksi YouTube Shorts. Command mengidentifikasi target konten, membuat atau memperbarui task T00–T19, menginventarisasi artefak, menentukan status awal secara konservatif, dan menunjukkan pekerjaan berikutnya.
 
 Command ini hanya menyiapkan dan mengelola task. Jangan menulis naskah, memperbaiki riset, membuat arahan visual, men-generate audio/video, mengedit, mengunggah, atau memublikasikan konten.
 
@@ -37,15 +37,15 @@ Command ini hanya menyiapkan dan mengelola task. Jangan menulis naskah, memperba
 2. Buat `task.md` pada folder target.
 3. Isi identitas hanya dari informasi yang tersedia: topik, kategori, format, path, tanggal, dan status.
 4. Isi brief hanya bila keputusan dapat ditelusuri. Jika belum, biarkan placeholder dan tandai T01 belum selesai.
-5. Tambahkan task T00–T18 beserta status, artefak/bukti, dan dependensinya. Task yang tidak berlaku ditandai TIDAK BERLAKU dengan alasan.
+5. Tambahkan task T00–T19 beserta status, artefak/bukti, dan dependensinya. Task yang tidak berlaku ditandai TIDAK BERLAKU dengan alasan.
 6. Tandai T00 SELESAI hanya setelah target dan task.md berhasil disiapkan. Task lain tidak otomatis selesai.
 
 ### Jika sudah tersedia
 
 1. Baca file secara lengkap.
 2. Pertahankan status, brief, keputusan, bukti, dan catatan pengguna.
-3. Jangan mengganti seluruh file dengan template. Tambahkan task yang benar-benar hilang tanpa menghapus catatan lama.
-4. Jika struktur berbeda dari T00–T18, petakan informasi terlebih dahulu dan jelaskan perbedaannya.
+3. Jangan mengganti seluruh file dengan template. Tambahkan task yang benar-benar hilang tanpa menghapus catatan lama, termasuk baris T19 dan bagian Strategi Respons Penonton.
+4. Jika struktur berbeda dari T00–T19, petakan informasi terlebih dahulu dan jelaskan perbedaannya.
 5. Ubah status SELESAI hanya setelah pemeriksaan ulang dan bukti baru.
 
 ## Menetapkan status awal
@@ -62,6 +62,7 @@ Periksa khusus:
 - T02: `riset-sumber.md`; `gudang-riset.md` tidak otomatis menggantikannya.
 - T03: `kerangka.md`.
 - T04: `naskah.md`.
+- T19: bagian `Strategi Respons Penonton` di `task.md` — alasan Like, alasan Subscribe berdasarkan janji channel, serta pertanyaan komentar yang relevan atau alasan tidak menggunakannya.
 - T05: `konsep-audio.md` dan keputusan voice.
 - T06: file provider di `naskah-generate-audio/`.
 - T07–T08: `generate-video/arahan-video.md` dan `arahan-animasi.md`.
@@ -77,7 +78,8 @@ Jangan mengklaim telah memeriksa aset lokal yang tidak dapat diakses. Catat kete
 1. T00 menyiapkan target dan task.
 2. T01 menetapkan brief dan sudut.
 3. T02 memverifikasi fakta; T03 menyusun kerangka; T04 memfinalkan naskah.
-4. T05–T08 menyiapkan konsep/TTS dan arahan visual.
+4. Setelah T04 final, selesaikan T19: rancang alasan Like, alasan Subscribe yang realistis, dan pemicu komentar yang relevan tanpa CTA paksa.
+5. T05–T08 menyiapkan konsep/TTS dan arahan visual.
 5. T16 menyiapkan draft metadata sebelum T09 karena audit memeriksa metadata; konfirmasi ulang setelah video final.
 6. T09 menjalankan audit. T10 dan T12 tidak boleh dimulai sebelum audit wajib LULUS.
 7. T10 menghasilkan audio; T11 memeriksa audio penuh.

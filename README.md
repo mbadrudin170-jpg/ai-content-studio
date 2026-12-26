@@ -38,7 +38,7 @@ Setiap topik memiliki folder sendiri dengan nama huruf kecil dan tanda hubung. J
 
 ## Fungsi file
 
-- task.md: peta kerja SOP per konten; melacak T00–T18, tujuan, fungsi, status, bukti, dependensi, hambatan, dan langkah berikutnya.
+- task.md: peta kerja SOP per konten; melacak T00–T19, tujuan, fungsi, status, bukti, dependensi, hambatan, dan langkah berikutnya.
 - kerangka.md: pesan utama, sudut cerita, urutan informasi, hook, perkembangan cerita, dan payoff.
 - riset-sumber.md: catatan bukti untuk semua klaim faktual; wajib untuk berita dan konten faktual.
 - naskah.md: sumber kebenaran narasi, konteks, urutan, dan fakta. Gunakan paragraf terpisah agar mudah dibaca.
@@ -50,11 +50,11 @@ Setiap topik memiliki folder sendiri dengan nama huruf kecil dan tanda hubung. J
 
 ## Task produksi per konten
 
-Setiap folder topik Shorts wajib memiliki satu file `task.md`. File ini menjadi peta jalan produksi, bukan pengganti artefak seperti riset, naskah, TTS, atau arahan visual. Setiap task memiliki tujuan, fungsi, bukti, status, dan dependensi. File yang tersedia tidak otomatis berarti task selesai; artefak yang belum diperiksa berstatus PERLU AUDIT dan aset lokal yang belum diperiksa berstatus BELUM DIVERIFIKASI.
+Setiap folder topik Shorts wajib memiliki satu file `task.md`. File ini menjadi peta jalan produksi, bukan pengganti artefak seperti riset, naskah, TTS, atau arahan visual. Setiap task memiliki tujuan, fungsi, bukti, status, dan dependensi. T19 merancang alasan penonton memberi Like, mengikuti channel, serta berdiskusi melalui komentar yang relevan tanpa CTA paksa. File yang tersedia tidak otomatis berarti task selesai; artefak yang belum diperiksa berstatus PERLU AUDIT dan aset lokal yang belum diperiksa berstatus BELUM DIVERIFIKASI.
 
 Sebelum mulai produksi, jalankan `/siapkan-task-konten`. Perbarui task setelah setiap tahap dan jalankan `/audit-konten` sebelum generate. Subtitle harus mengikuti audio final yang telah disetujui dan diperiksa, bukan sekadar menyalin naskah atau teks TTS.
 
-Rincian fungsi T00–T18 dan aturan status ada pada `.agents/skills/video-production/manajemen-task-konten/SKILL.md`.
+Rincian fungsi T00–T19 dan aturan status ada pada `.agents/skills/video-production/manajemen-task-konten/SKILL.md`.
 
 ## Persiapan sebelum produksi
 
@@ -65,9 +65,10 @@ Setelah ide dipilih, jalankan `/siapkan-task-konten` untuk membuat peta kerja pa
 1. **Penemuan ide dan riset:** cari kandidat dari beberapa kategori. Untuk berita, bandingkan laporan dari beberapa media independen, periksa sumber primer, bedakan tanggal kejadian/publikasi/pembaruan, dan jangan mengangkat klaim yang belum terkonfirmasi.
 2. **Pemilihan sudut:** tentukan satu pesan utama. Satu peristiwa boleh menghasilkan beberapa Shorts jika sudutnya benar-benar berbeda dan masing-masing dapat dipahami sendiri.
 3. **Naskah:** susun hook kuat pada 0–3 detik, konteks minimum, perkembangan cerita yang padat, dan payoff. Hindari basa-basi, pengulangan, serta CTA yang tidak diperlukan.
-4. **Audio dan visual:** finalkan naskah, siapkan teks TTS per provider, lalu susun arahan visual dan animasi yang sesuai.
-5. **Audit:** cocokkan semua klaim dengan riset, naskah dengan teks TTS, serta narasi dengan visual/audio. Perbaiki temuan dan ulangi pemeriksaan sebelum generate.
-6. **Metadata dan publikasi:** pilih judul serta deskripsi yang memberi alasan nyata untuk menonton. Pastikan judul akurat dan janji utamanya dibayar oleh hook.
+4. **Respons penonton:** selesaikan T19 setelah naskah final. Tentukan nilai yang layak diapresiasi, alasan realistis untuk mengikuti channel, dan pertanyaan komentar yang benar-benar terkait isi; gunakan komentar tersemat bila lebih alami daripada CTA di narasi.
+5. **Audio dan visual:** finalkan naskah, siapkan teks TTS per provider, lalu susun arahan visual dan animasi yang sesuai.
+6. **Audit:** cocokkan semua klaim dengan riset, naskah dengan teks TTS, serta narasi dengan visual/audio. Perbaiki temuan dan ulangi pemeriksaan sebelum generate.
+7. **Metadata dan publikasi:** pilih judul serta deskripsi yang memberi alasan nyata untuk menonton. Pastikan judul akurat dan janji utamanya dibayar oleh hook.
 
 Jika naskah berubah setelah arahan visual atau TTS dibuat, perbarui hanya bagian yang terdampak lalu audit ulang. Jangan memakai status LULUS lama untuk materi yang sudah berubah.
 
