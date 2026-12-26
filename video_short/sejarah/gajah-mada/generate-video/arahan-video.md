@@ -71,7 +71,7 @@ Vertical 9:16 semi-realistic historical documentary illustration inspired by a 1
 
 ### Scene 2 — Sumpah dan perbedaan tafsir
 
-**Kutipan naskah:** "Ikrar itu tercatat dalam kitab Pararaton. Tahun pengucapannya masih diperdebatkan: sejumlah rujukan menyebut 1334, sementara yang lain 1336. Frasa amukti palapa juga memiliki beberapa tafsir, antara lain menikmati kesenangan atau beristirahat."
+**Kutipan naskah:** "Ikrar itu tercatat dalam Pararaton. Tahun pengucapannya masih diperdebatkan: sejumlah rujukan menyebut 1334, sementara yang lain 1336. Frasa amukti palapa juga memiliki beberapa tafsir, antara lain menikmati kesenangan atau beristirahat."
 
 **Tujuan:** menunjukkan sumber tertulis dan ketidakpastian penanggalan serta makna.
 
@@ -141,7 +141,7 @@ Vertical 9:16 documentary landscape illustration of a tall tropical waterfall in
 
 ### Scene 7 — Wajah dan penutup
 
-**Kutipan naskah:** "Bahkan wajah Gajah Mada yang sering digambarkan sekarang bukan potret autentik, melainkan interpretasi modern. Gajah Mada memang tokoh penting Majapahit. Namun, sejarahnya mengingatkan kita: bedakan catatan, tafsir, dan tradisi sebelum menganggap sebuah cerita sebagai fakta."
+**Kutipan naskah:** "Bahkan wajah Gajah Mada yang sering digambarkan sekarang bukan potret autentik, melainkan interpretasi modern." "Gajah Mada memang tokoh penting Majapahit. Namun, sejarahnya mengingatkan kita: bedakan catatan, tafsir, dan tradisi sebelum menganggap sebuah cerita sebagai fakta."
 
 **Tujuan:** menutup dengan pesan literasi sejarah.
 
