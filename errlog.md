@@ -1,3 +1,0 @@
-- 2026-12-26
-  - Salahnya: kenapa chat gpt mencari file naskah-tts.md
-  - Harusnya: harus nya cari folder naskah-generate-audio
