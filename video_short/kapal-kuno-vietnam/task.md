@@ -27,14 +27,14 @@ Status hanya boleh menjadi **SELESAI** setelah hasil tugas diperiksa dan bukti p
 | ID    | Task                               | Status                 | Artefak atau bukti                                                                               |
 | ----- | ---------------------------------- | ---------------------- | ------------------------------------------------------------------------------------------------ |
 | `T00` | Persiapan folder dan task.md       | **SELESAI**            | task.md                                                                                          |
-| `T01` | Brief, audiens, dan sudut cerita   | **PERLU AUDIT**        | task.md; kerangka.md                                                                             |
-| `T02` | Riset dan verifikasi fakta         | **PERLU AUDIT**        | riset-sumber.md — `riset-sumber.md` tersedia; periksa bukti, tanggal, dan batas setiap klaim.    |
-| `T03` | Kerangka cerita                    | **PERLU AUDIT**        | kerangka.md                                                                                      |
-| `T04` | Naskah master                      | **PERLU AUDIT**        | naskah.md                                                                                        |
-| `T05` | Konsep audio dan keputusan voice   | **BELUM DIMULAI**      | konsep-audio.md — `konsep-audio.md` belum ditemukan.                                             |
-| `T06` | Naskah TTS per provider            | **PERLU AUDIT**        | naskah-generate-audio/ — Kedua file provider tersedia; isi dan kesetiaannya tetap perlu diaudit. |
-| `T07` | Arahan visual per adegan           | **PERLU AUDIT**        | generate-video/arahan-video.md — `arahan-video.md` tersedia; belum dinyatakan LULUS.             |
-| `T08` | Arahan animasi dan audio pendukung | **PERLU AUDIT**        | generate-video/arahan-animasi.md — `arahan-animasi.md` tersedia; belum dinyatakan LULUS.         |
+| `T01` | Brief, audiens, dan sudut cerita   | **PERLU AUDIT**        | task.md — brief masih placeholder `[isi]`, belum diisi.                                          |
+| `T02` | Riset dan verifikasi fakta         | **GAGAL**              | riset-sumber.md — 5 sumber dibuka via webfetch (DIBACA PENUH), tetapi tabel klaim tidak mencakup semua klaim naskah.md (double-hulled/pontoon, tanpa besi, bukan kapal tempur, kolam ikan/warga lokal, pedalaman Delta Sungai Merah, Dong Son, Luy Lau). Perlu ditambahkan ke riset-sumber.md. |
+| `T03` | Kerangka cerita                    | **LULUS**              | kerangka.md — 5 bagian sesuai naskah.md, total 55 detik, sumber klaim tercantum.                  |
+| `T04` | Naskah master                      | **PERLU KEPUTUSAN**    | naskah.md — fakta terverifikasi melalui sumber, tetapi beberapa klaim tidak tercatat dalam riset-sumber.md. Perlu keputusan apakah riset-sumber.md diperbarui terlebih dahulu. |
+| `T05` | Konsep audio dan keputusan voice   | **PERLU AUDIT**        | konsep-audio.md — telah dibuat (BELUM DIISI), voice belum dipilih/disetujui.                      |
+| `T06` | Naskah TTS per provider            | **GAGAL**              | generate-aistudio.md Text tidak sesuai naskah.md (mengabaikan 4 klaim penting dan mengubah urutan). generate-elevenlabs.md menggunakan tag `[voice: ...]` yang tidak ada di tag_elevenLabs.md. Keduanya tidak identik dengan naskah.md. |
+| `T07` | Arahan visual per adegan           | **GAGAL**              | arahan-video.md — kutipan Bagian 3, 4, 5 tidak disalin persis dari naskah.md (parafrase/penggabung/omisi). Melanggar aturan sinkronisasi kutipan persis. |
+| `T08` | Arahan animasi dan audio pendukung | **LULUS**              | arahan-animasi.md — musik, ambience, SFX, sinkronisasi, mixing konsisten; tidak menduplikasi arahan-video.md. |
 | `T09` | Audit kesiapan sebelum generate    | **BELUM DIMULAI**      | /audit-konten                                                                                    |
 | `T10` | Generate audio voice-over          | **BELUM DIVERIFIKASI** | aset audio lokal                                                                                 |
 | `T11` | Pemeriksaan hasil audio            | **BELUM DIVERIFIKASI** | audio final lokal                                                                                |
@@ -42,7 +42,7 @@ Status hanya boleh menjadi **SELESAI** setelah hasil tugas diperiksa dan bukti p
 | `T13` | Subtitle dan caption tersinkron    | **BELUM DIVERIFIKASI** | subtitle.srt lokal; caption video                                                                |
 | `T14` | Editing dan perakitan video        | **BELUM DIVERIFIKASI** | proyek editing lokal                                                                             |
 | `T15` | Pemeriksaan akhir video            | **BELUM DIMULAI**      | video final lokal                                                                                |
-| `T16` | Metadata publikasi                 | **PERLU AUDIT**        | metadata-publikasi.md                                                                            |
+| `T16` | Metadata publikasi                 | **GAGAL**              | metadata-publikasi.md — kategori "Sejarah / Arkeologi" bukan daftar resmi YouTube, hanya 6 tag (wajib 10), deskripsi tanpa blok hashtag 3–5. |
 | `T17` | Publikasi dan pencatatan           | **BELUM DIMULAI**      | URL publikasi; tanggal unggah                                                                    |
 | `T18` | Evaluasi performa dan pembelajaran | **BELUM DIMULAI**      | data analitik; catatan-revisi.md                                                                 |
 
