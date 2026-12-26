@@ -13,12 +13,12 @@
 
 ## Brief Singkat
 
-- **Tujuan video:** [isi]
-- **Audiens:** [isi]
-- **Sudut cerita:** [isi]
-- **Satu pesan utama:** [isi]
-- **Payoff yang harus diterima penonton:** [isi]
-- **Batasan atau keputusan penting:** [isi]
+- **Tujuan video:** Mengungkapkan temuan kapal kuno usia hampir 2.000 tahun di Bac Ninh, Vietnam, sebagai bukti teknik bangun kapal canggih abad ke-2–3 M, tanpa menambahkan klaim di luar bukti riset.
+- **Audiens:** Penonton yang tertarik sejarah, arkeologi, dan warisan bahtera Asia Tenggara; umur dewasa muda, suka konten edukasi singkat dan fakta unik.
+- **Sudut cerita:** Kapal double-hulled (pontoon) yang ditemukan oleh warga lokal di alas kolam ikan pedalaman Delta Sungai Merah — bukan di pantai, bukan kapal tempur — dengan teknik mortise-and-tenon tanpa besi.
+- **Satu pesan utama:** Ribuan tahun lalu, masyarakat di Delta Sungai Merah sudah memahami teknik bangun kapal canggih yang kini layak diajukan sebagai warisan dunia.
+- **Payoff yang harus diterima penonton:** Penonton paham bahwa sejarah laut dan sungai Asia kaya lebih dari yang biasa dibayangkan, dan temuan ini masih dalam proses verifikasi lanjutan.
+- **Batasan atau keputusan penting:** Klaim "dirancang untuk transportasi barang, bukan kapal tempur" bertentangan dengan sumber riset (fungsi belum dipastikan, kemungkinan upacara/agama) — jangan gunakan di naskah. Klaim "tanpa besi" belum terverifikasi (tidak ada sumber eksplisit) — jangan sampaikan sebagai fakta. Tidak ada CTA paksa. Maksimal 55–60 detik sesuai kerangka.md.
 
 ## Daftar Task
 
@@ -27,7 +27,7 @@ Status hanya boleh menjadi **SELESAI** setelah hasil tugas diperiksa dan bukti p
 | ID    | Task                                                  | Status                 | Artefak atau bukti                                                                                                                                                                                                                                                                             |
 | ----- | ----------------------------------------------------- | ---------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `T00` | Persiapan folder dan task.md                          | **SELESAI**            | task.md                                                                                                                                                                                                                                                                                        |
-| `T01` | Brief, audiens, dan sudut cerita                      | **PERLU AUDIT**        | task.md — brief masih placeholder `[isi]`, belum diisi.                                                                                                                                                                                                                                        |
+| `T01` | Brief, audiens, dan sudut cerita                      | **SELESAI**            | task.md — brief terisi: tujuan, audiens, sudut cerita, pesan utama, payoff, dan batasan/keputusan penting.                                                                                                                                                                                      |
 | `T02` | Riset dan verifikasi fakta                            | **SELESAI**            | riset-sumber.md — 7 klaim hilang dari naskah.md ditambahkan ke tabel dengan status dan bukti: double-hulled/pontoon (Terverifikasi, VietnamPlus/DTiNews), tanpa besi (Belum terverifikasi — tidak ada sumber eksplisit), kolam ikan/warga lokal (Terverifikasi, DTiNews), pedalaman Delta Sungai Merah (Terverifikasi dengan konteks, VietnamPlus/DTiNews), Dong Son (Terverifikasi, VietnamPlus/DTiNews/Tuoi Tre), Luy Lau (Terverifikasi dengan konteks, VietnamPlus/VietnamNet), transportasi bukan kapal tempur (Bertentangan — Tuoi Tre/DTiNews sebutkan fungsi belum dipastikan/kemungkinan upacara). Sumber: 5 sumber dibuka via webfetch (DIBACA PENUH) + Vietnam.vn. |
 | `T03` | Kerangka cerita                                       | **LULUS**              | kerangka.md — 5 bagian sesuai naskah.md, total 55 detik, sumber klaim tercantum.                                                                                                                                                                                                               |
 | `T04` | Naskah master                                         | **PERLU AUDIT**    | naskah.md — riset-sumber.md sudah diperbarui (7 klaim ditambahkan), tetapi ada klaim bertentangan ("transportasi barang, bukan kapal tempur" ditandai Bertentangan karena sumber sebutkan fungsi belum dipastikan/kemungkinan upacara) dan klaim Belum terverifikasi ("tanpa besi"). Perlu keputusan apakah naskah.md disesuaikan dengan bukti riset.                                                                                                                 |
