@@ -42,10 +42,65 @@ Jangan menganggap video panjang sebagai format default. Jika pengguna memilih vi
 
 1. Gunakan pertanyaan yang diberikan secara eksplisit. Jika tidak ada pada argumen atau konteks percakapan setelah alur klarifikasi di atas, tanyakan pertanyaan yang hendak diteliti.
 2. Simpan teks pertanyaan asli tanpa mengubah kata, maksud, batasan, atau sudut pertanyaannya. Boleh menambahkan ID dan metadata di sekelilingnya, tetapi jangan mengganti teks aslinya.
-3. Periksa `gudang-pertanyaan.md` dan `gudang-riset.md` untuk menemukan pertanyaan atau riset yang sama secara persis maupun substansial.
-4. Jika pertanyaan duplikat, jangan menambahkan entri baru. Gunakan ID dan riset yang sudah ada; lakukan riset tambahan hanya jika ada kekurangan atau informasi yang perlu diperbarui.
-5. Jika pertanyaannya berbeda, buat ID unik berurutan, misalnya `Q-001`. Buat ID riset `R-001` untuk hasil riset baru. Periksa ID terakhir sebelum menentukan nomor.
-6. Satu hasil riset dapat dihubungkan dengan beberapa ID pertanyaan jika bukti dan ruang lingkupnya memang sama. Catat semua ID penghubung; jangan menggabungkan pertanyaan yang berbeda hanya karena topiknya mirip.
+3. Baca seluruh entri di `gudang-pertanyaan.md` dan bagian terkait di `gudang-riset.md`. Bandingkan maksud, objek, batas geografis, periode waktu, subjek, kondisi, dan jenis jawaban yang diminta; jangan hanya membandingkan kata-katanya.
+4. Terapkan klasifikasi pada bagian **Memeriksa Duplikasi dan Perubahan Konteks** sebelum menentukan apakah akan melewati pertanyaan, memperluas riset yang sudah ada, atau membuat pasangan pertanyaan-riset baru.
+5. Jangan membuat ID baru untuk pertanyaan yang benar-benar duplikat. Jika perlu perluasan konteks, pertahankan teks pertanyaan asli dan catat redaksi lanjutan secara terpisah.
+6. Jika memang merupakan pertanyaan baru, buat ID unik berurutan, misalnya `Q-001`, beserta ID hasil riset `R-001`. Periksa ID terakhir sebelum menentukan nomor dan hubungkan dengan pertanyaan terkait bila ada.
+
+## Memeriksa Duplikasi dan Perubahan Konteks
+
+Jangan menentukan duplikasi hanya dari kemiripan kata atau topik. Baca pertanyaan lama beserta hasil risetnya, lalu nilai apakah pertanyaan baru meminta jawaban dengan maksud dan ruang lingkup yang sama.
+
+Bandingkan setidaknya:
+- Inti yang ditanyakan dan jenis jawaban yang diharapkan.
+- Objek, tokoh, tempat, atau peristiwa yang dibahas.
+- Batas geografis, periode waktu, kelompok/populasi, kondisi, dan pengecualian.
+- Apakah konteks tambahan mengubah bukti yang harus dicari atau kesimpulan yang mungkin dihasilkan.
+- Apakah pertanyaan baru masih mendukung tujuan cerita yang sama atau sudah menjadi bahasan mandiri.
+
+Kelompokkan hasil pemeriksaan ke dalam tiga kondisi berikut.
+
+### A. Duplikat — lewati
+
+Anggap duplikat jika redaksi berbeda tetapi maksud, objek, konteks, dan ruang lingkup jawabannya sama. Contohnya, pertanyaan lama dan pertanyaan baru hanya berbeda susunan kata, tetapi keduanya meminta fakta yang sama untuk cakupan yang sama.
+
+Tindakan:
+1. Jangan membuat entri Q baru atau hasil R baru.
+2. Jangan mengulang riset yang sudah memadai.
+3. Beri tahu pengguna bahwa pertanyaan sudah tercatat, sebutkan ID Q dan R, serta tunjukkan bagian/file tempat hasilnya tersimpan.
+4. Jika riset lama memiliki kekosongan bukti, sumber sudah tidak memadai, atau pengguna secara eksplisit meminta pendalaman/pembaruan, lanjutkan hanya bagian yang diperlukan pada ID R yang sama. Jangan membuat pertanyaan duplikat.
+
+### B. Perluasan konteks — gabungkan ke pertanyaan dan riset yang sudah ada
+
+Gunakan kondisi ini jika inti pertanyaannya tetap sama, tetapi pengguna menambahkan batasan atau sudut yang masih menjadi bagian wajar dari pertanyaan lama. Pertanyaan baru tidak memerlukan tujuan cerita dan kesimpulan mandiri; jawabannya dapat ditempatkan sebagai subbagian yang jelas di riset lama.
+
+Contoh: pertanyaan lama meneliti keberadaan laut secara umum, lalu pengguna menambahkan wilayah Sulawesi sebagai contoh wilayah yang perlu diperiksa. Ini **bukan duplikat** karena cakupan geografisnya bertambah dan bukti khusus Sulawesi tetap harus dicari.
+
+Tindakan:
+1. Jangan mengganti atau menghapus teks pertanyaan asli.
+2. Catat redaksi pertanyaan lanjutan persis seperti yang disampaikan pengguna pada entri Q lama, di bagian `Variasi/Pertanyaan Lanjutan`, disertai tanggal dan konteks tambahan.
+3. Tambahkan bagian `Riset Tambahan — [konteks baru]` pada entri R yang sama. Lakukan pencarian dan verifikasi khusus untuk konteks baru; jangan sekadar menambahkan kata atau klaim tanpa bukti.
+4. Perbarui jawaban/kesimpulan hanya sejauh diperlukan. Pertahankan bukti dan kesimpulan lama, dan bedakan hasil awal dari hasil perluasan konteks.
+5. Beri tahu pengguna bahwa pertanyaan digabung ke Q/R yang sudah ada, jelaskan alasan penggabungan, dan sebutkan konteks tambahan yang diteliti.
+
+### C. Pertanyaan baru yang berkaitan — buat Q dan R baru
+
+Gunakan kondisi ini jika tambahan konteks mengubah cakupan secara material sehingga membutuhkan jawaban, bukti, atau kesimpulan tersendiri. Termasuk ketika tempat, periode, tokoh, kelompok, kondisi, atau sudut yang ditambahkan dapat menjadi bahasan mandiri dan menggabungkannya akan membuat pertanyaan lama terlalu luas atau membingungkan.
+
+Contoh: pertanyaan lama meneliti keberadaan laut secara umum, sedangkan pertanyaan baru secara khusus meneliti kondisi geografis atau jenis laut di Sulawesi sebagai bahasan tersendiri. Jangan melewatinya hanya karena kalimatnya mirip dengan pertanyaan lama.
+
+Tindakan:
+1. Buat Q baru di `gudang-pertanyaan.md` dan R baru yang berpasangan di `gudang-riset.md`.
+2. Simpan redaksi pertanyaan baru secara utuh.
+3. Cantumkan relasi ke Q/R lama sebagai `Pertanyaan terkait`, tetapi jangan menggabungkan jawaban atau mengubah pertanyaan lama.
+4. Lakukan riset dengan bukti yang memang menjawab konteks baru. Sumber lama boleh digunakan kembali hanya setelah dibuka/diperiksa dan dipastikan relevan terhadap cakupan baru.
+5. Beri tahu pengguna bahwa pertanyaan dibuat sebagai Q/R baru dan jelaskan mengapa cakupannya berbeda.
+
+### Aturan keputusan jika masih meragukan
+
+Jangan menebak dan jangan otomatis melewati pertanyaan. Jika belum jelas apakah konteks baru hanya perluasan dari riset lama atau sudah merupakan bahasan mandiri, ajukan satu pertanyaan klarifikasi dengan tool `question`. Tampilkan perbedaan cakupan dan tanyakan apakah pengguna ingin memperluas riset lama atau memisahkannya sebagai pertanyaan tersendiri.
+
+Prinsip akhirnya: **pertanyaan dengan maksud dan cakupan sama dilewati; perubahan konteks wajib dievaluasi dan diteliti; pertanyaan mandiri mendapat Q/R baru.** Setiap keputusan harus dijelaskan kepada pengguna secara singkat.
 
 ## Menyimpan pertanyaan
 
@@ -60,9 +115,11 @@ Tambahkan entri ke `gudang-pertanyaan.md` dengan format:
 - Tanggal dicatat: YYYY-MM-DD
 - Status: Menunggu riset / Sudah diriset
 - ID riset: R-001
+- Pertanyaan terkait: [Q/R terkait jika ini pertanyaan baru; jika tidak, kosongkan]
+- Variasi/Pertanyaan Lanjutan: [redaksi tambahan yang digabung ke Q ini, jika ada]
 ```
 
-Judul hanya label pemindai; pertanyaan asli tetap menjadi acuan. Jangan mengubah pertanyaan asli menjadi judul atau ringkasan.
+Judul hanya label pemindai; pertanyaan asli tetap menjadi acuan. Jangan mengubah pertanyaan asli menjadi judul atau ringkasan. Isian relasi dan pertanyaan lanjutan bersifat kondisional; jangan membuat relasi atau variasi jika tidak ada.
 
 ## Melakukan riset dan verifikasi
 
@@ -92,6 +149,8 @@ Tambahkan hasil pada `gudang-riset.md` dengan format yang konsisten:
 
 - ID pertanyaan: Q-001
 - Pertanyaan yang dijawab: [rujuk pertanyaan asli]
+- Pertanyaan terkait: [Q/R terkait jika ini pertanyaan baru]
+- Redaksi pertanyaan lanjutan: [redaksi dan konteks baru jika riset ini memperluas Q yang ada]
 - Format video: Video pendek / Video panjang
 - Folder konten: [path folder proyek]
 - Tanggal riset: YYYY-MM-DD
@@ -99,6 +158,9 @@ Tambahkan hasil pada `gudang-riset.md` dengan format yang konsisten:
 
 ### Jawaban ringkas
 [Jawaban langsung berdasarkan bukti, beserta batas kepastiannya.]
+
+### Riwayat Pertanyaan Lanjutan dan Riset Tambahan
+[Gunakan hanya jika ada perluasan konteks pada Q/R yang sama. Catat redaksi pertanyaan pengguna, tanggal, konteks tambahan, alasan digabung, dan ringkasan riset tambahan. Jangan menimpa jawaban atau bukti awal.]
 
 ### Temuan Potensial Konten
 | ID | Kandidat temuan | Informasi dan bukti dari sumber | Potensi sudut konten | Status verifikasi |
@@ -137,7 +199,11 @@ Jangan menulis status "Terverifikasi" jika sumber hanya berupa snippet, sumber t
 
 Sebelum selesai, baca ulang kedua file dan pastikan:
 - Format video dan folder konten sesuai pilihan atau konteks pengguna.
-- Pertanyaan asli tersimpan persis dan tidak duplikat.
+- Pertanyaan asli tersimpan persis dan tidak diubah oleh redaksi lanjutan.
+- Pemeriksaan duplikasi membandingkan maksud serta cakupan, bukan kemiripan kata saja.
+- Duplikat murni dilewati dan diberitahukan tanpa membuat Q/R baru.
+- Perluasan konteks dicatat dan diteliti pada Q/R lama hanya jika memang satu tujuan riset.
+- Pertanyaan dengan konteks mandiri mendapat pasangan Q/R baru dan relasi ke pertanyaan terkait.
 - ID pertanyaan dan riset saling terhubung.
 - Setiap klaim penting memiliki bukti dan sumber yang dapat ditelusuri.
 - Artikel sumber yang digunakan telah dibaca sampai akhir konten substantifnya, atau keterbatasan aksesnya telah dicatat.
