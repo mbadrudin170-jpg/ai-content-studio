@@ -469,6 +469,66 @@ Untuk menjaga perbandingan adil, bandingkan video pada umur publikasi yang sama.
 8. **Evaluasi:** catat Analytics pada jendela yang sama dengan benchmark.
 9. **Perbarui pembelajaran:** masukkan temuan yang cukup kuat ke bagian kategori; simpan hipotesis yang belum terbukti sebagai hipotesis.
 
+### 8.1 Kewajiban AI memeriksa folder konten benchmark
+
+Saat diminta membuat atau meningkatkan ide, riset, naskah, audio, maupun video, AI **wajib mempelajari bahan produksi asli dari konten benchmark kategori terkait**. Membaca statistik dan ringkasan pada dokumen ini saja belum cukup untuk memahami bagaimana konten unggulan dibuat.
+
+Urutan kerja AI:
+
+1. Baca dokumen standar ini dan tentukan kategori utama pekerjaan.
+2. Gunakan katalog benchmark pada bagian 8.2 untuk menentukan video rujukan.
+3. Buka folder proyek konten yang sedang digunakan. Cari folder produksi berdasarkan judul, slug, ID video, indeks konten, atau metadata yang tersedia. Jangan menebak lokasi folder.
+4. Setelah folder yang benar ditemukan, periksa materi produksi yang tersedia dan relevan. Catat lokasi relatif folder tersebut agar dapat digunakan kembali pada pekerjaan berikutnya.
+5. Bandingkan bahan produksi dengan statistik benchmark. Pisahkan hal yang benar-benar terlihat pada materi dari dugaan tentang penyebab performanya.
+6. Terapkan pola yang relevan pada konten baru tanpa menyalin topik, kalimat, urutan cerita, atau aset secara mentah.
+7. Bila folder atau berkas tidak ditemukan, laporkan bahwa rujukan belum berhasil diperiksa. Jangan mengaku telah membaca atau menganalisis materi yang tidak tersedia.
+
+Bahan yang perlu diperiksa sesuai ketersediaan:
+
+- Catatan ide, brief, dan sudut cerita.
+- Berkas riset, sumber, kutipan, dan pemeriksaan fakta.
+- Naskah awal serta versi naskah yang benar-benar dipakai.
+- Storyboard, daftar adegan, dan pembagian visual.
+- Prompt gambar, ilustrasi, atau animasi serta aset visual hasilnya.
+- Proses dan hasil pembuatan audio. Prioritaskan folder `naskah-generate-audio/` beserta berkas provider atau konfigurasi yang digunakan, bila tersedia. Jangan menjadikan `naskah-tts.md` sebagai syarat awal untuk menemukan atau memeriksa proses audio.
+- Audio final, subtitle, dan materi penyuntingan bila tersedia.
+- Hasil video final untuk mencocokkan naskah, audio, subtitle, dan visual.
+
+AI tidak perlu memindai seluruh arsip konten populer setiap kali bekerja. Periksa benchmark utama dari kategori yang sedang dikerjakan dan rujukan pembanding hanya jika diperlukan. Jika satu kategori belum memiliki folder benchmark yang dapat ditemukan, gunakan statistik yang tersedia sebagai konteks sementara dan tandai analisis proses produksinya sebagai belum tersedia.
+
+**Yang harus dihasilkan dari pemeriksaan folder:**
+
+- Lokasi relatif folder benchmark yang telah diverifikasi.
+- Daftar materi yang ditemukan dan materi yang tidak tersedia.
+- Pola produksi yang benar-benar terlihat pada ide, riset, naskah, visual, dan audio.
+- Kesesuaian atau perbedaan antara materi produksi dan hasil Analytics.
+- Pelajaran yang layak diterapkan, hipotesis yang masih perlu diuji, serta hal yang tidak boleh ditiru.
+
+### 8.2 Katalog referensi konten benchmark
+
+Katalog ini menghubungkan statistik Analytics dengan bahan produksi asli. Judul dan ID video di bawah berasal dari laporan Analytics. **Lokasi folder produksi belum tercantum dalam laporan sumber**, sehingga AI harus menemukannya di folder proyek yang tersedia dan mencatat path relatif yang benar setelah diverifikasi. Jangan membuat path berdasarkan perkiraan.
+
+| Kategori | Konten rujukan | ID video | Peran benchmark | Lokasi folder produksi |
+|---|---|---|---|---|
+| Sejarah Nusantara dan peninggalan sejarah | Prasasti Pucangan: Batu Jawa di Kolkata, Masih Belum Pulang | `s50LdJ8W7mc` | Retensi rata-rata 78,32%; tetap menonton 76,23% | Belum dipetakan; cari dan verifikasi |
+| Sejarah tokoh, kerajaan, dan kekuasaan Nusantara | Gajah Mada dan Sumpah Palapa: Apa yang Tercatat dalam Sejarah? | `ahf2pU9_4fk` | Retensi rata-rata 78,24%; tetap menonton 71,4% | Belum dipetakan; cari dan verifikasi |
+| Sejarah Indonesia dan peristiwa nasional | Proklamasi 17 Agustus 1945: Soekarno Baca Naskah di Pegangsaan Timur | `-rbLl2FHnQc` | Pembanding sejarah nasional; retensi 66,43% | Belum dipetakan; cari dan verifikasi |
+| Sejarah dunia dan arkeologi | Madu Ribuan Tahun Masih Bisa Dimakan? Fakta vs Mitos Makam Mesir | `J2Vy7eAKDdY` | Pembanding cerita fakta versus mitos; retensi 49,45% | Belum dipetakan; cari dan verifikasi |
+| Sains dan teknologi terapan | Air Laut Menjadi Air Tawar: Bagaimana Desalinasi Bekerja | `FwfGYD9tVWM` | Konversi subscriber tertinggi: +3; retensi 62,19% | Belum dipetakan; cari dan verifikasi |
+| Fenomena alam dan ilmu pengetahuan | Mengapa Air Tidak Membasahi Daun Talas? Fenomena Superhidropobik Ternyata Begini | `7xGJsFrzU8Y` | Bahan pembelajaran perbaikan; retensi 35,16%; +2 subscriber | Belum dipetakan; cari dan verifikasi |
+| Seni dan budaya | Angklung: Alat Musik Bambu yang Mengajarkan Harmoni | `Q99QGuza9eg` | Bahan pembelajaran perbaikan; retensi 33,30% | Belum dipetakan; cari dan verifikasi |
+| Kisah perjalanan dan kehidupan manusia | Berangkat Haji, Baru Pulang 29 Tahun Kemudian! | `RMfxk30WyXs` | Bahan pembelajaran perbaikan; tetap menonton 51,21% | Belum dipetakan; cari dan verifikasi |
+
+**Panduan pemilihan rujukan:**
+
+- Untuk kategori Sejarah Nusantara, gunakan Prasasti Pucangan sebagai benchmark utama retensi dan Gajah Mada sebagai pembanding pola cerita sejarah tokoh jika relevan.
+- Untuk Sains dan Teknologi, gunakan Desalinasi sebagai rujukan utama konversi subscriber. Daun Talas merupakan bahan pembelajaran perbaikan untuk fenomena alam, bukan contoh retensi tinggi.
+- Untuk kategori lain, gunakan video yang tercantum sebagai rujukan awal. Statusnya bukan berarti seluruh teknik produksinya sudah terbukti berhasil.
+- Jangan menggabungkan semua kategori hanya karena angkanya berdekatan. Pilih rujukan berdasarkan kesamaan fokus cerita dan tujuan evaluasi.
+- Jika kelak ditemukan beberapa konten yang lebih kuat dalam satu kategori, tambahkan sebagai pembanding dan evaluasi konsistensinya sebelum mengganti benchmark utama.
+
+Setelah lokasi folder berhasil diverifikasi, perbarui kolom lokasi folder pada katalog dengan **path relatif terhadap root proyek/repository**, bukan path absolut mesin tertentu. Jika lokasi berubah, perbarui katalog agar AI tidak memakai rujukan yang sudah kedaluwarsa.
+
 ## 9. Template penambahan atau pembaruan kategori
 
 Gunakan struktur berikut ketika kategori baru ditambahkan atau standar kategori diperbarui.
@@ -480,6 +540,15 @@ Gunakan struktur berikut ketika kategori baru ditambahkan atau standar kategori 
 
 **Benchmark:**  
 [Judul, ID video, tanggal publikasi, dan jendela pengukuran.]
+
+**Folder konten benchmark:**  
+[Path relatif yang sudah ditemukan dan diverifikasi; jangan mengisi dengan perkiraan.]
+
+**Materi produksi yang diperiksa:**  
+[Daftar berkas/folder yang ditemukan, serta materi penting yang tidak tersedia.]
+
+**Hasil pemeriksaan materi produksi:**  
+[Temuan konkret dari ide, riset, naskah, visual, audio, subtitle, dan video final sesuai ketersediaan.]
 
 **Statistik benchmark:**  
 [Penayangan, penayangan tak dilewati, waktu tonton, rata-rata durasi, rata-rata persentase ditonton, tetap menonton, suka, komentar, berbagi, subscriber, dan sumber traffic bila tersedia.]
