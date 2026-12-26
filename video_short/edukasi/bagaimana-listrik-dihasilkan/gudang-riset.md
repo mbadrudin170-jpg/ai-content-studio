@@ -66,3 +66,57 @@ Tidak ditemukan perbedaan signifikan antar sumber mengenai prinsip induksi elekt
 - Aman dinyatakan: generator mengubah energi mekanik menjadi listrik melalui induksi elektromagnetik; generator tidak menciptakan energi dari nol; terdapat jenis AC dan DC; rotor adalah bagian yang berputar dan stator adalah bagian yang diam; kecepatan putaran rotor yang lebih tinggi cenderung menghasilkan tegangan output yang lebih tinggi; output voltage tergantung pada jumlah konduktor, panjang konduktor, kecepatan generator, dan kekuatan medan magnet, bukan pada ukuran fisik rotor itu sendiri.
 - Harus diberi konteks: sumber listrik primer (mesin/bahan bakar/tenaga air) diperlukan agar generator dapat bekerja; "semakin banyak listrik" tidak hanya tergantung kecepatan putaran, tetapi juga beban, kapasitas generator, dan arus eksitasi; daya mesin adalah fungsi dari ukuran mesin secara keseluruhan, bukan hanya rotor; detail teknis regulator tegangan dan sistem pendingin tidak relevan untuk Shorts pendek.
 - Tidak boleh dinyatakan sebagai fakta: generator 'menghasilkan' listrik dari tanpa sumber energi; kecepatan putaran yang semakin tinggi selalu menghasilkan daya lebih besar tanpa batas; ukuran rotor yang lebih besar selalu menghasilkan output lebih besar; spesifikasi teknis daya atau tegangan tertentu tanpa sumber data produsen; hubungan linear pasti antara rpm dan output tanpa mengetahui jenis generator dan beban.
+
+## R-002 — Listrik dari magnet
+
+- ID pertanyaan: Q-002
+- Pertanyaan yang dijawab: "apakah listrik dari magnet yang di hasilkan"
+- Pertanyaan terkait: Q-001/R-001 (pertanyaan tentang generator; magnet adalah komponen dalam generator, bukan sumber listrik sendiri tanpa gerakan relatif)
+- Redaksi pertanyaan lanjutan:
+- Format video: Video pendek
+- Folder konten: /home/mbadrudin170/ai-content-studio/video_short/edukasi/bagaimana-listrik-dihasilkan/
+- Tanggal riset: 2026-12-26
+- Status riset: Terverifikasi
+
+### Jawaban ringkas
+
+Tidak, magnet itu sendiri tidak menghasilkan listrik. Magnet yang diam di samping kawat konduktor tidak membuat arus listrik mengalir. Listrik hanya muncul ketika ada gerakan relatif antara magnet dan kawat (atau kawat yang bergerak di sekitar magnet), sehingga medan magnet melalui kawat berubah seiring waktu. Fenomena ini disebut induksi elektromagnetik, yang ditemukan oleh Michael Faraday pada tahun 1831. Generator menggunakan magnet untuk mengubah energi gerak (kinetik) menjadi energi listrik melalui prinsip ini — magnet bukan sumber listrik itu sendiri, melainkan bagian dari mekanisme yang memicu aliran elektron ketika bergerak relatif terhadap konduktor.
+
+### Riwayat Pertanyaan Lanjutan dan Riset Tambahan
+
+Tidak ada.
+
+### Temuan Potensial Konten
+
+| ID    | Kandidat temuan                                                                                        | Informasi dan bukti dari sumber                                                                                                                                                                                                                                                               | Potensi sudut konten                                                                                                                         | Status verifikasi       |
+| ----- | ------------------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------- |
+| P-001 | Magnet itu sendiri tidak menghasilkan listrik jika diam                                                | EIA (U.S. Energy Information Administration): "Moving a magnet around a coil of wire, or moving a coil of wire around a magnet, pushes out the electrons in the wire and creates an electrical current." Berimplikasi bahwa magnet tanpa gerakan tidak menghasilkan arus. | Membongkar mitos bahwa magnet itu sendiri 'menghasilkan' listrik; benarnya membutuhkan gerakan                                             | Terverifikasi           |
+| P-002 | Induksi elektromagnetik memerlukan gerakan relatif antara magnet dan konduktor                          | OpenStax Physics 20.3: "He found that current is induced only when the magnet moves with respect to the coil. When the magnet is motionless with respect to the coil, no current is induced in the coil."                                                             | Penjelasan sederhana mengapa gerakan diperlukan; cocok untuk visual Shorts                                                                  | Terverifikasi           |
+| P-003 | Prinsip induksi elektromagnetik ditemukan Faraday tahun 1831                                           | OpenStax Physics 20.3: "In 1831, some 12 years after the discovery that an electric current generates a magnetic field, English scientist Michael Faraday (1791–1862) and American scientist Joseph Henry (1797–1878) independently demonstrated that magnetic fields can produce currents." | Sejarah penemuan hubungan antara magnet dan listrik; konteks ilmiah                                                                        | Terverifikasi           |
+| P-004 | Generator menggunakan magnet untuk mengubah energi gerak (kinetik) menjadi listrik                     | EIA: "Electricity generators essentially convert kinetic energy (the energy of motion) into electrical energy." OpenStax: "The electric generator... uses magnetism to generate electric current."                                        | Menghubungkan magnet dengan generator sebagai mesin yang mengubah gerak menjadi listrik                                                      | Terverifikasi           |
+| P-005 | Semakin cepat gerakan magnet, semakin besar arus yang dihasilkan                                       | OpenStax Physics 20.3 Figure 20.33 caption: "The greater the speed, the greater the magnitude of the current, and the current is zero when there is no motion."                                                                                                     | Menunjukkan hubungan kecepatan dengan output listrik; cocok untuk penjelasan singkat di Shorts                                                | Terverifikasi           |
+
+### Temuan dan bukti untuk pertanyaan utama
+
+| ID    | Klaim/temuan                                                                                                                         | Status                 | Bukti dan batasan                                                                                                                                                                        |
+| ----- | ------------------------------------------------------------------------------------------------------------------------------------ | ---------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| F-001 | Magnet tidak menghasilkan listrik jika diam (tidak ada gerakan relatif)                                                              | Terverifikasi          | EIA "Magnets and electricity": magnet harus bergerak di sekitar kawat untuk menciptakan arus; OpenStax: magnet yang diam tidak menginduksi arus.                                          |
+| F-002 | Listrik dihasilkan melalui induksi elektromagnetik ketika ada gerakan relatif magnet dan konduktor                                   | Terverifikasi          | EIA; OpenStax Physics 20.3. Kedua sumber sejalan tentang kebutuhan gerakan/perubahan fluks magnetik.                                                                                     |
+| F-003 | Prinsip induksi elektromagnetik ditemukan Faraday dan Henry pada tahun 1831                                                          | Terverifikasi          | OpenStax Physics 20.3 (2020); Britannica. Kedua sumber menyebutkan tahun 1831.                                                                                                           |
+| F-004 | Generator mengubah energi gerak (kinetik) menjadi energi listrik melalui magnet                                                      | Terverifikasi          | EIA: "convert kinetic energy (the energy of motion) into electrical energy"; OpenStax: generator "uses magnetism to generate electric current."                                            |
+
+### Perbedaan atau kekosongan bukti
+
+Tidak ditemukan perbedaan signifikan antar sumber. Semua sumber sepakat bahwa magnet itu sendiri tidak menghasilkan listrik tanpa gerakan relatif, dan bahwa induksi elektromagnetik memerlukan perubahan fluks magnetik seiring waktu. Tidak ada kekosongan bukti yang signifikan untuk inti pertanyaan ini.
+
+### Sumber
+
+1. "Electricity explained: Magnets and electricity" — U.S. Energy Information Administration (EIA). Jenis: primer (lemaga pemerintah AS). Mendukung: F-001, F-002, F-004, P-001, P-002, P-004. URL: https://www.eia.gov/energyexplained/electricity/magnets-and-electricity.php
+2. "20.3 Electromagnetic Induction" — OpenStax Physics, Rice University. Terbit: 26 Maret 2020. Jenis: sekunder (buku teks akademik). Mendukung: F-001, F-002, F-003, F-004, P-002, P-003, P-005. URL: https://openstax.org/books/physics/pages/20-3-electromagnetic-induction
+3. "Faraday's law of induction" — Encyclopaedia Britannica. Jenis: sekunder (ensiklopedia terkemuka). Mendukung: F-003. URL: https://www.britannica.com/science/Faradays-law-of-induction
+
+### Batas penggunaan
+
+- Aman dinyatakan: magnet itu sendiri tidak menghasilkan listrik tanpa gerakan; listrik dihasilkan melalui induksi elektromagnetik ketika ada gerakan relatif antara magnet dan konduktor; Faraday menemukan prinsip ini pada 1831; generator menggunakan magnet untuk mengubah energi gerak menjadi listrik.
+- Harus diberi konteks: magnet adalah komponen dalam generator, bukan sumber listrik mandiri; tanpa gerakan relatif atau perubahan fluks magnetik, tidak ada arus yang dihasilkan; kecepatan gerakan memengaruhi besarnya arus tetapi bukan satu-satunya faktor (jumlah gulungan kawat, kekuatan magnet juga mempengaruhi).
+- Tidak boleh dinyatakan sebagai fakta: magnet 'menghasilkan' listrik dari tanpa gerakan; magnet statis dapat membangkitkan arus listrik; semua listrik berasal dari magnet (terdapat juga sumber lain seperti panel fotovoltaik, baterai, dll).
