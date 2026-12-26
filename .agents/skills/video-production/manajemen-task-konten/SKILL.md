@@ -22,96 +22,115 @@ Gunakan status: `BELUM DIMULAI`, `SEDANG DIKERJAKAN`, `PERLU AUDIT`, `GAGAL`, `T
 ## Peta task dan fungsi setiap task
 
 ### T00 — Persiapan folder dan task
+
 **Tujuan:** memastikan pekerjaan dimulai pada folder yang benar dan peta task tersedia.
 **Fungsi:** tetapkan path, nama topik, kategori, format, baca catatan revisi yang relevan, buat `task.md` dari template, inventarisasi artefak, dan tentukan status awal secara konservatif.
 **Selesai jika:** target jelas, `task.md` tersedia, identitas tidak mengarang, dan seluruh T01–T18 tercatat.
 
 ### T01 — Brief, audiens, dan sudut cerita
+
 **Tujuan:** mengunci alasan konten dibuat dan hal yang akan dipahami penonton.
 **Fungsi:** tetapkan tujuan, audiens, pesan utama, sudut cerita, alasan menonton, hook potensial, dan payoff. Setiap Shorts dari peristiwa yang sama harus memiliki sudut mandiri.
 **Selesai jika:** brief jelas dan tercatat di `task.md` atau `kerangka.md`.
 
 ### T02 — Riset dan verifikasi fakta
+
 **Tujuan:** memastikan klaim yang digunakan didukung bukti.
 **Fungsi:** kumpulkan sumber primer/sekunder, buka sumber asli, hubungkan klaim dengan bukti, catat konteks/batasan. Untuk berita, bedakan tanggal kejadian, publikasi, pembaruan, dan independensi media.
 **Selesai jika:** `riset-sumber.md` memuat klaim, status, bukti, sumber yang diperiksa, tanggal relevan, dan batasan. Konten tanpa klaim faktual boleh TIDAK BERLAKU dengan alasan.
 
 ### T03 — Kerangka cerita
+
 **Tujuan:** merancang alur sebelum naskah.
 **Fungsi:** susun hook, konteks, urutan informasi, perkembangan, transisi, klimaks, dan payoff.
 **Selesai jika:** `kerangka.md` menunjukkan satu pesan utama serta alur logis yang sesuai riset.
 
 ### T04 — Naskah master
+
 **Tujuan:** menghasilkan naskah yang akurat dan menarik saat didengar.
 **Fungsi:** tulis `naskah.md` sebagai sumber kebenaran isi, fakta, konteks, dan sebab-akibat. Gunakan hook kuat 0–3 detik, hindari pengantar umum/pengulangan, dan tutup dengan payoff tanpa CTA yang tidak diperlukan.
 **Selesai jika:** naskah final sesuai riset/kerangka, nyaman didengar, dan status final tercatat.
 
 ### T05 — Konsep audio dan keputusan voice
+
 **Tujuan:** menentukan identitas suara serta gaya penyampaian.
 **Fungsi:** tetapkan kebutuhan suara, provider, kandidat voice, delivery, tempo, intonasi, jeda, dan perubahan emosi. Gunakan kembali voice yang sudah disetujui.
 **Selesai jika:** `konsep-audio.md` mencatat kebutuhan dan keputusan voice, atau penggunaan ulang voice yang telah disetujui.
 
 ### T06 — Naskah TTS per provider
+
 **Tujuan:** menyiapkan teks yang dimasukkan ke layanan text-to-speech.
 **Fungsi:** turunkan teks dari naskah master sesuai provider. Adaptasi lisan boleh selama fakta, makna, kronologi, dan sebab-akibat tetap setia. Pisahkan arahan delivery dari teks yang dibacakan.
 **Selesai jika:** file provider lengkap, format benar, teks ucapan disetujui, dan perbedaan terhadap naskah master diperiksa.
 
 ### T07 — Arahan visual per adegan
+
 **Tujuan:** menerjemahkan narasi final menjadi rencana visual.
 **Fungsi:** buat `generate-video/arahan-video.md` dengan urutan adegan, fungsi, kutipan narasi persis, timing, subjek/aksi, lokasi/properti, kamera, transisi, dan batasan fakta.
 **Selesai jika:** semua narasi tercakup, kutipan identik, visual mendukung cerita, dan kontinuitas jelas.
 
 ### T08 — Arahan animasi dan audio pendukung
+
 **Tujuan:** merencanakan gerak dan suara tambahan tanpa menggandakan storyboard.
 **Fungsi:** isi `generate-video/arahan-animasi.md` dengan gerak, musik, ambience, SFX, sinkronisasi, dan mixing. Pemicu SFX yang mengikuti ucapan tetap ditetapkan pada arahan video.
 **Selesai jika:** arahan pelengkap selaras; yang tidak diperlukan diberi alasan.
 
 ### T09 — Audit kesiapan sebelum generate
+
 **Tujuan:** mencegah produksi media dimulai dari materi yang belum siap.
 **Fungsi:** jalankan `/audit-konten`; periksa riset, naskah, kerangka, TTS, arahan visual/animasi, metadata, dan keputusan audio.
 **Selesai jika:** semua pemeriksaan wajib LULUS, tidak ada konflik/keputusan tertunda, dan bukti audit tercatat.
 
 ### T10 — Generate audio voice-over
+
 **Tujuan:** menghasilkan audio dari teks TTS dan voice yang disetujui.
 **Fungsi:** gunakan provider, voice, teks, dan delivery terpilih; simpan audio di luar repository.
 **Selesai jika:** audio nyata tersedia, dapat diputar, serta versi teks/voice dan lokasi output dicatat.
 
 ### T11 — Pemeriksaan hasil audio
+
 **Tujuan:** memastikan audio mengucapkan narasi yang dimaksud.
 **Fungsi:** dengarkan audio penuh; cocokkan kata/urutan, penghilangan atau penambahan kata, pelafalan nama/angka, jeda, intonasi, volume, noise, dan potongan awal/akhir dengan teks provider. Jika ada kesalahan TTS, jangan lanjut ke subtitle; perbaiki dan generate ulang atau putuskan revisi.
 **Selesai jika:** audio didengar penuh, semua ucapan diterima, perbedaan yang diizinkan tercatat, dan versi final ditetapkan.
 
 ### T12 — Generate visual dan animasi
+
 **Tujuan:** menghasilkan aset visual sesuai arahan dan audio final.
 **Fungsi:** buat gambar, video, animasi, karakter, diagram, serta aset sesuai tool yang tersedia. Gunakan audio final sebagai acuan timing; simpan aset di luar repository.
 **Selesai jika:** aset nyata dapat dibuka/diputar, sesuai arahan, dan lokasi output dicatat.
 
 ### T13 — Subtitle dan caption
+
 **Tujuan:** memastikan teks layar sesuai dengan ucapan final.
 **Fungsi:** gunakan audio final yang disetujui sebagai sumber utama transkrip aktual dan timing. Cocokkan dengan teks TTS serta naskah master. Jangan menyalin `naskah.md` atau teks TTS tanpa memeriksa audio. Jika ada penyimpangan, selesaikan melalui generate ulang atau keputusan revisi. Simpan .srt di luar repository.
 **Selesai jika:** kata dan timing cocok dengan audio, tidak ada kata terlewat/duplikat, dan caption memenuhi safe area.
 
 ### T14 — Editing dan perakitan video
+
 **Tujuan:** menyatukan suara, visual, animasi, subtitle, musik, dan efek.
 **Fungsi:** susun timeline dari audio final; sinkronkan adegan, transisi, subtitle, musik, ambience, dan SFX.
 **Selesai jika:** video utuh dapat diputar, seluruh elemen sinkron, dan file tersimpan di luar repository.
 
 ### T15 — Pemeriksaan akhir video
+
 **Tujuan:** memastikan hasil layak dipublikasikan.
 **Fungsi:** tonton video penuh; periksa fakta, hook, payoff, alur, visual, suara, subtitle, ejaan, safe area, rasio, durasi, clipping audio, frame kosong, dan gangguan render.
 **Selesai jika:** video diperiksa utuh, temuan kritis diperbaiki, dan versi final tercatat.
 
 ### T16 — Metadata publikasi
+
 **Tujuan:** menyiapkan metadata yang akurat dan menarik.
 **Fungsi:** siapkan draft judul/deskripsi, hashtag/tag, kategori, playlist, dan caption dari naskah serta riset sebelum audit pra-generate karena audit memeriksa metadata; setelah video final, periksa kembali agar sesuai output.
 **Selesai jika:** metadata-publikasi.md siap diaudit dan kemudian dikonfirmasi sesuai video final.
 
 ### T17 — Publikasi dan pencatatan
+
 **Tujuan:** memastikan konten benar-benar dipublikasikan dan dapat dilacak.
 **Fungsi:** unggah/jadwalkan hanya sesuai instruksi. Catat platform, URL, tanggal, judul final, dan lokasi aset.
 **Selesai jika:** publikasi terlihat di platform dan URL/tanggal tercatat.
 
 ### T18 — Evaluasi performa dan pembelajaran
+
 **Tujuan:** menggunakan hasil publikasi untuk memperbaiki konten berikutnya.
 **Fungsi:** setelah data tersedia, periksa viewed-versus-swiped-away, audience retention, titik penurunan, replay, komentar, dan konteks traffic. Jangan menarik sebab-akibat dari satu metrik. Catat pelajaran pada `catatan-revisi.md`; naikkan ke skill hanya pola berulang yang tervalidasi.
 **Selesai jika:** data ditinjau, batasannya dicatat, dan pelajaran atau alasan tanpa perubahan ditulis.

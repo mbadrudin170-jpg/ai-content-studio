@@ -307,18 +307,18 @@ Mulai laporan dengan identitas target: path folder, jenis konten, jalur produksi
 
 ### 10.1 Ringkasan status
 
-| Tahap     | Artefak/area                | Status | Temuan utama                               |
-| --------- | --------------------------- | ------ | ------------------------------------------ |
-| Persiapan | Struktur lima file awal     | ...    | File baru, file lama, dan hasil verifikasi |
-| Task | task.md | ... | Status task disinkronkan dengan temuan audit |
-| 1         | Riset dan sumber            | ...    | ...                                        |
-| 2         | Naskah master               | ...    | ...                                        |
-| 3         | Kerangka                    | ...    | ...                                        |
-| 4         | TTS dan delivery provider   | ...    | ...                                        |
-| 5         | Arahan video                | ...    | ...                                        |
-| 6         | Arahan animasi/audio adegan | ...    | ...                                        |
-| 7         | Metadata publikasi          | ...    | ...                                        |
-| Akhir     | Konsep/arahan audio         | ...    | ...                                        |
+| Tahap     | Artefak/area                | Status | Temuan utama                                 |
+| --------- | --------------------------- | ------ | -------------------------------------------- |
+| Persiapan | Struktur lima file awal     | ...    | File baru, file lama, dan hasil verifikasi   |
+| Task      | task.md                     | ...    | Status task disinkronkan dengan temuan audit |
+| 1         | Riset dan sumber            | ...    | ...                                          |
+| 2         | Naskah master               | ...    | ...                                          |
+| 3         | Kerangka                    | ...    | ...                                          |
+| 4         | TTS dan delivery provider   | ...    | ...                                          |
+| 5         | Arahan video                | ...    | ...                                          |
+| 6         | Arahan animasi/audio adegan | ...    | ...                                          |
+| 7         | Metadata publikasi          | ...    | ...                                          |
+| Akhir     | Konsep/arahan audio         | ...    | ...                                          |
 
 ### 10.2 Detail temuan
 

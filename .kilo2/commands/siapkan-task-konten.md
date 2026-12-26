@@ -57,6 +57,7 @@ Command ini hanya menyiapkan dan mengelola task. Jangan menulis naskah, memperba
 - Jangan menandai SELESAI hanya karena file/folder ditemukan.
 
 Periksa khusus:
+
 - T01: brief, audiens, sudut, pesan utama.
 - T02: `riset-sumber.md`; `gudang-riset.md` tidak otomatis menggantikannya.
 - T03: `kerangka.md`.
