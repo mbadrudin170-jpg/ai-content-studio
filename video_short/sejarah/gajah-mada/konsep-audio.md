@@ -2,7 +2,7 @@
 
 ## Tujuan audio
 
-Menyampaikan kisah sejarah secara jelas, menarik, dan mudah diikuti dalam format Shorts sekitar dua menit. Narasi harus terasa seperti dokumenter yang diceritakan kepada penonton, bukan pembacaan artikel atau trailer dramatis.
+Menyampaikan kisah sejarah secara jelas, menarik, dan mudah diikuti dalam format Shorts sekitar dua menit. Narasi harus terasa seperti dokumenter yang diceritakan kepada penonton, bukan pembacaan artikel atau trailer dramatis. Untuk format pendek, jaga tempo natural dan maju: jelas dan padat, tidak berlarut, berulang, atau terlalu lambat.
 
 ## Kebutuhan suara narator
 
