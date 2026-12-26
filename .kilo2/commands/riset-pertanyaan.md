@@ -5,37 +5,38 @@ agent: code
 
 # Riset Pertanyaan Konten
 
-Tentukan format video dan repository terlebih dahulu, simpan pertanyaan pengguna secara utuh, lalu teliti pertanyaan tersebut beserta temuan lain yang berpotensi menjadi bahan konten. Catat semuanya pada file hasil riset yang sama.
+Tentukan format video dan folder proyek konten terlebih dahulu, simpan pertanyaan pengguna secara utuh, lalu teliti pertanyaan tersebut beserta temuan lain yang berpotensi menjadi bahan konten. Repository mengikuti workspace aktif dan tidak perlu ditanyakan. Catat semuanya pada file hasil riset yang sama.
 
 ## Alur klarifikasi wajib
 
-Periksa argumen command dan konteks percakapan sebelum bertanya. Jangan meminta informasi yang sudah jelas diberikan. Jika command dipanggil tanpa argumen konten, gunakan tool `question` dan ajukan pertanyaan secara berurutan, satu per satu:
+Periksa argumen command dan konteks percakapan sebelum bertanya. Jangan meminta informasi yang sudah jelas diberikan. Gunakan repository/workspace aktif; jangan pernah menanyakan repository kepada pengguna. Jika command dipanggil tanpa informasi konten yang cukup, gunakan tool `question` dan ajukan pertanyaan secara berurutan, satu per satu:
 
-1. **Format video:** tanyakan apakah riset ditujukan untuk video pendek (YouTube Shorts) atau video panjang. Jangan menentukan format hanya berdasarkan default repository.
-2. **Repository:** setelah format dijawab, tanyakan repository mana yang harus digunakan. Periksa repository yang benar-benar tersedia pada workspace terlebih dahulu dan tampilkan nama serta path yang bisa dipilih. Jangan mengarang pilihan. Jika daftar repository tidak dapat diperiksa, minta pengguna menyebutkan repository atau path-nya.
-3. **Topik/pertanyaan riset:** setelah repository dipilih, tanyakan topik atau pertanyaan yang ingin diteliti hanya jika belum tersedia secara jelas dalam argumen atau konteks percakapan.
+1. **Format video:** jika belum dapat diketahui dari argumen, path folder, atau konteks, tanyakan apakah riset ditujukan untuk video pendek (YouTube Shorts) atau video panjang.
+2. **Folder proyek konten:** tanyakan konten/proyek mana yang akan diteliti. Sebelum bertanya, periksa folder proyek yang benar-benar tersedia di workspace aktif pada root yang sesuai format, yaitu `video_short/` atau `video_panjang/`. Tampilkan nama dan path folder proyek sebagai pilihan, bukan nama repository. Gunakan path lengkap workspace bila tersedia, misalnya `/home/mbadrudin170/ai-content-studio/video_short/kapal-kuno-vietnam`. Jika daftar folder tidak dapat diperiksa atau tidak ada kandidat yang sesuai, minta pengguna menyebutkan path folder kontennya. Jangan mengarang pilihan dan jangan membuat folder baru.
+3. **Topik/pertanyaan riset:** setelah folder konten dipilih, tanyakan topik atau pertanyaan yang ingin diteliti hanya jika belum tersedia secara jelas dalam argumen atau konteks percakapan.
 
-Jangan menggabungkan ketiga pertanyaan dalam satu prompt. Jangan melanjutkan ke pertanyaan berikutnya sebelum jawaban sebelumnya diterima. Jika sebagian informasi sudah tersedia, lewati hanya pertanyaan yang jawabannya sudah jelas, tetapi tetap pertahankan urutan format video, repository, lalu topik.
+Jangan menggabungkan pertanyaan yang belum terjawab dalam satu prompt. Jangan melanjutkan ke pertanyaan berikutnya sebelum jawaban sebelumnya diterima. Jika path folder sudah disebutkan secara jelas, validasi folder tersebut dan lewati pertanyaan format atau folder yang jawabannya sudah dapat diketahui. Pertahankan urutan format video, folder konten, lalu topik.
 
 ## Memilih skill sesuai format
 
-Setelah format video dipastikan, baca skill yang relevan sebelum melakukan riset:
-- Video pendek: gunakan skill produksi video pendek.
-- Video panjang: gunakan skill produksi video panjang.
+Tentukan format berdasarkan pilihan pengguna atau root folder proyek yang telah dipastikan, lalu baca skill yang relevan sebelum melakukan riset:
+- Folder di bawah `video_short/`: gunakan skill produksi video pendek.
+- Folder di bawah `video_panjang/`: gunakan skill produksi video panjang.
 - Keduanya: gunakan skill pertanyaan, riset, dan verifikasi fakta serta sumber.
 
-Jangan menganggap video panjang sebagai format default. Jika pengguna memilih video panjang, ikuti pilihan itu meskipun repository lebih sering digunakan untuk Shorts. Jangan menjalankan produksi video; command ini hanya menyimpan pertanyaan dan hasil riset.
+Jangan menganggap video panjang sebagai format default. Jika pengguna memilih video panjang, ikuti pilihan itu. Jangan menjalankan produksi video; command ini hanya menyimpan pertanyaan dan hasil riset.
 
 ## Lokasi dan konteks proyek
 
-1. Gunakan repository yang dipilih pengguna, bukan repository aktif yang diasumsikan dari konteks.
-2. Tentukan folder proyek konten dari path repository, topik, dan percakapan. Contoh: `video_short/kapal-kuno-vietnam/`.
-3. Pastikan folder tersebut benar-benar folder satu proyek konten, bukan root `video_short/`, `video_panjang/`, atau folder kategori umum.
-4. Jika ada lebih dari satu kandidat atau folder proyek tidak dapat dipastikan, ajukan satu pertanyaan untuk meminta path proyek. Jangan membuat folder baru atau memilih berdasarkan tebakan.
-5. Gunakan dua file langsung di dalam folder proyek:
+1. Gunakan repository/workspace aktif tempat command dijalankan. Jangan meminta pengguna memilih repository.
+2. Tentukan folder proyek konten dari path yang diberikan pengguna atau dari folder proyek yang tersedia di workspace. Contoh: `/home/mbadrudin170/ai-content-studio/video_short/kapal-kuno-vietnam/`.
+3. Jika format video belum diketahui tetapi path folder sudah berada di bawah `video_short/` atau `video_panjang/`, tentukan format dari root folder tersebut.
+4. Pastikan folder tersebut benar-benar satu folder proyek konten, bukan root `video_short/`, `video_panjang/`, atau folder kategori umum.
+5. Jika ada beberapa kandidat, tampilkan path folder-folder tersebut dan minta pengguna memilih folder konten yang dimaksud. Jangan menanyakan repository. Jangan membuat folder baru atau memilih berdasarkan tebakan.
+6. Gunakan dua file langsung di dalam folder proyek:
    - `gudang-pertanyaan.md`
    - `gudang-riset.md`
-6. Buat file yang belum ada. Jika sudah ada, baca seluruh isinya dan pertahankan catatan lama. Jangan menimpa atau menghapus isi yang sudah tersimpan.
+7. Buat file yang belum ada. Jika sudah ada, baca seluruh isinya dan pertahankan catatan lama. Jangan menimpa atau menghapus isi yang sudah tersimpan.
 
 ## Menentukan pertanyaan
 
@@ -55,7 +56,7 @@ Tambahkan entri ke `gudang-pertanyaan.md` dengan format:
 
 - Pertanyaan asli: "[salin persis pertanyaan pengguna]"
 - Format video: Video pendek / Video panjang
-- Repository: [nama repository dan path]
+- Folder konten: [path folder proyek]
 - Tanggal dicatat: YYYY-MM-DD
 - Status: Menunggu riset / Sudah diriset
 - ID riset: R-001
@@ -92,7 +93,7 @@ Tambahkan hasil pada `gudang-riset.md` dengan format yang konsisten:
 - ID pertanyaan: Q-001
 - Pertanyaan yang dijawab: [rujuk pertanyaan asli]
 - Format video: Video pendek / Video panjang
-- Repository: [nama repository dan path]
+- Folder konten: [path folder proyek]
 - Tanggal riset: YYYY-MM-DD
 - Status riset: Terverifikasi / Sebagian terverifikasi / Diperdebatkan / Belum terverifikasi
 
@@ -135,7 +136,7 @@ Jangan menulis status "Terverifikasi" jika sumber hanya berupa snippet, sumber t
 ## Verifikasi dan laporan
 
 Sebelum selesai, baca ulang kedua file dan pastikan:
-- Format video dan repository yang dipakai sesuai jawaban pengguna.
+- Format video dan folder konten sesuai pilihan atau konteks pengguna.
 - Pertanyaan asli tersimpan persis dan tidak duplikat.
 - ID pertanyaan dan riset saling terhubung.
 - Setiap klaim penting memiliki bukti dan sumber yang dapat ditelusuri.
@@ -145,4 +146,4 @@ Sebelum selesai, baca ulang kedua file dan pastikan:
 - Temuan yang belum pasti atau bertentangan diberi label.
 - Tidak ada file produksi lain yang berubah.
 
-Laporkan path kedua file, format video, repository, ID yang dibuat atau digunakan ulang, ringkasan jawaban, temuan potensial yang ditemukan, status verifikasi, sumber utama, dan keterbatasan riset.
+Laporkan path folder konten dan kedua file riset, format video, ID yang dibuat atau digunakan ulang, ringkasan jawaban, temuan potensial yang ditemukan, status verifikasi, sumber utama, dan keterbatasan riset.
