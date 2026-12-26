@@ -1,0 +1,3 @@
+- 2026-12-26
+  - Salahnya: kenapa naskah-tts.md
+  - Harusnya: harus nya folder naskah-generate-audio dan file nya `generate-aistudio.md`
