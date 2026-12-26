@@ -12,12 +12,12 @@
 
 | ID | Gagasan dalam naskah | Status | Bukti dan batasan |
 | --- | --- | --- | --- |
-| K01 | Tindakan dan rutinitas sehari-hari lebih dekat dengan sistem perubahan daripada hanya menetapkan tujuan. | KLAIM CATATAN | James Clear membahas perbedaan tujuan dan sistem serta proses membangun kebiasaan. Gunakan sebagai kerangka penjelasan buku, bukan hukum universal. |
-| K02 | Memulai kebiasaan dari tindakan yang sangat kecil dapat mengurangi hambatan awal. | KLAIM CATATAN | Artikel resmi James Clear mengutip Two-Minute Rule dan memberi contoh membaca satu halaman atau berjalan sebentar. Jangan menyatakan durasi tertentu cocok untuk semua orang. |
-| K03 | Lingkungan dan hal yang terlihat dapat menjadi pemicu kebiasaan. | KLAIM CATATAN | James Clear menjelaskan bagaimana penataan lingkungan memudahkan atau mempersulit tindakan tertentu. |
-| K04 | Hasil usaha membangun kebiasaan dapat terlambat terlihat. | KLAIM CATATAN | Artikel habit tracker menjelaskan bahwa umpan balik kebiasaan sering tertunda. Hindari menyimpulkan bahwa setiap usaha pasti akan berhasil jika ditunggu. |
-| K05 | Setelah satu kali melewatkan rutinitas, seseorang dapat kembali secepat mungkin dan tidak menjadikan satu kali terlewat sebagai alasan berhenti. | KLAIM CATATAN | James Clear menyebut prinsip "Never miss twice". Ini adalah saran praktis penulis, bukan jaminan hasil atau aturan mutlak untuk semua situasi. |
-| K06 | Tindakan berulang dapat menjadi bukti identitas yang sedang dibangun. | KLAIM CATATAN | Artikel James Clear tentang identity-based habits membahas kebiasaan yang terkait dengan identitas. Sajikan sebagai konsep penulis, bukan label psikologis atau diagnosis. |
+| K01 | Tindakan dan rutinitas sehari-hari lebih dekat dengan sistem perubahan daripada hanya menetapkan tujuan. | Terverifikasi | James Clear membahas perbedaan tujuan dan sistem serta proses membangun kebiasaan. Gunakan sebagai kerangka penjelasan buku, bukan hukum universal. |
+| K02 | Memulai kebiasaan dari tindakan yang sangat kecil dapat mengurangi hambatan awal. | Terverifikasi | Artikel resmi James Clear mengutip Two-Minute Rule dan memberi contoh membaca satu halaman atau berjalan sebentar. Jangan menyatakan durasi tertentu cocok untuk semua orang. |
+| K03 | Lingkungan dan hal yang terlihat dapat menjadi pemicu kebiasaan. | Terverifikasi | James Clear menjelaskan bagaimana penataan lingkungan memudahkan atau mempersulit tindakan tertentu. |
+| K04 | Hasil usaha membangun kebiasaan dapat terlambat terlihat. | Terverifikasi | Artikel habit tracker menjelaskan bahwa umpan balik kebiasaan sering tertunda. Hindari menyimpulkan bahwa setiap usaha pasti akan berhasil jika ditunggu. |
+| K05 | Setelah satu kali melewatkan rutinitas, seseorang dapat kembali secepat mungkin dan tidak menjadikan satu kali terlewat sebagai alasan berhenti. | Terverifikasi | James Clear menyebut prinsip "Never miss twice". Ini adalah saran praktis penulis, bukan jaminan hasil atau aturan mutlak untuk semua situasi. |
+| K06 | Tindakan berulang dapat menjadi bukti identitas yang sedang dibangun. | Terverifikasi | Artikel James Clear tentang identity-based habits membahas kebiasaan yang terkait dengan identitas. Sajikan sebagai konsep penulis, bukan label psikologis atau diagnosis. |
 
 ## Klaim yang sengaja tidak digunakan
 

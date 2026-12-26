@@ -1,0 +1,3 @@
+- 2026-12-27
+  - Salahnya: ketika merevisi file naskah.md tidak membuat atau memperbarui file catatan-revisi.md
+  - Harusnya: harus nya buat kan file nya jika belum ada, kalau sudah ada cukup perbarui file catatan-revisi itu

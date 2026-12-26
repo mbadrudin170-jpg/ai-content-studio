@@ -1,16 +1,16 @@
-Setiap malam, dia berjanji bahwa besok hidupnya akan berubah.
+Setiap malam, Arman berjanji bahwa besok hidupnya akan berubah.
 
-Besok dia akan bangun lebih pagi. Berhenti membuang waktu. Mulai bekerja lebih serius. Mengurangi kebiasaan buruk yang selama ini terus menghambat hidupnya.
+Besok Arman akan bangun lebih pagi. Berhenti membuang waktu. Mulai bekerja lebih serius. Mengurangi kebiasaan buruk yang selama ini terus menghambat hidupnya.
 
 Malam itu, semuanya terasa begitu mudah.
 
-Dia bahkan sudah membayangkan dirinya menjadi orang yang lebih disiplin, lebih produktif, dan lebih dekat dengan kehidupan yang selama ini diinginkan.
+Arman bahkan sudah membayangkan dirinya menjadi orang yang lebih disiplin, lebih produktif, dan lebih dekat dengan kehidupan yang selama ini diinginkan.
 
 Namun, ketika pagi datang, semuanya kembali seperti biasa.
 
 Alarm berbunyi. Tangannya meraih ponsel. Lima menit berubah menjadi setengah jam. Rencana yang dibuat semalam perlahan terlupakan.
 
-Dia kembali melakukan hal yang sama, melihat hal yang sama, dan menghabiskan waktu dengan cara yang sama.
+Arman kembali melakukan hal yang sama, melihat hal yang sama, dan menghabiskan waktu dengan cara yang sama.
 
 Awalnya, dia tidak terlalu mempermasalahkannya.
 
@@ -22,15 +22,15 @@ Hari berganti hari. Minggu berganti minggu. Bahkan bulan demi bulan berlalu tanp
 
 Yang membuatnya semakin kecewa bukan karena hidupnya belum menjadi lebih baik, melainkan karena dia tahu apa yang seharusnya dilakukan, tetapi terus gagal melakukannya.
 
-Dia ingin berubah.
+Arman ingin berubah.
 
 Namun, entah mengapa, selalu kembali menjadi dirinya yang dulu.
 
-Suatu hari, dia memutuskan untuk benar-benar memulai kembali.
+Suatu hari, Arman memutuskan untuk benar-benar memulai kembali.
 
-Kali ini, dia tidak ingin setengah-setengah.
+Kali ini, Arman tidak ingin setengah-setengah.
 
-Dia membuat daftar panjang tentang kehidupan barunya.
+Arman membuat daftar panjang tentang kehidupan barunya.
 
 Bangun pukul lima pagi. Berolahraga setiap hari. Membaca buku. Belajar keterampilan baru. Mengurangi penggunaan ponsel. Menyelesaikan pekerjaan lebih awal.
 
@@ -38,9 +38,9 @@ Semuanya terlihat bagus di atas kertas.
 
 Hari pertama berjalan cukup baik.
 
-Dia berhasil bangun lebih pagi, berolahraga, dan membaca beberapa halaman buku.
+Arman berhasil bangun lebih pagi, berolahraga, dan membaca beberapa halaman buku.
 
-Hari kedua, dia masih berusaha mempertahankan semuanya.
+Hari kedua, Arman masih berusaha mempertahankan semuanya.
 
 Tetapi hari ketiga mulai terasa berbeda.
 
@@ -50,27 +50,27 @@ Satu kebiasaan mulai terlewat. Kemudian kebiasaan lainnya ikut ditinggalkan.
 
 Pada akhirnya, daftar panjang yang dibuat dengan penuh semangat itu kembali menjadi catatan yang tidak pernah diselesaikan.
 
-Dia mulai menyalahkan dirinya sendiri.
+Arman mulai menyalahkan dirinya sendiri.
 
-Mungkin dia memang kurang disiplin.
+Mungkin Arman memang kurang disiplin.
 
-Mungkin dia tidak punya tekad yang cukup kuat.
+Mungkin Arman tidak punya tekad yang cukup kuat.
 
 Atau mungkin, memang ada sesuatu dalam dirinya yang membuat perubahan selalu terasa sulit.
 
-Padahal, ada satu hal yang belum dia sadari.
+Padahal, ada satu hal yang belum Arman sadari.
 
-Selama ini, dia selalu mencoba mengubah terlalu banyak hal dalam waktu bersamaan.
+Selama ini, Arman selalu mencoba mengubah terlalu banyak hal dalam waktu bersamaan.
 
-Dia mengharapkan kehidupan yang berbeda, tetapi berusaha memulainya dengan perubahan yang terlalu besar untuk dipertahankan.
+Arman mengharapkan kehidupan yang berbeda, tetapi berusaha memulainya dengan perubahan yang terlalu besar untuk dipertahankan.
 
-Ada sesuatu yang sering tidak disadari manusia.
+Arman mulai menyadari sesuatu yang selama ini diabaikan.
 
 Kehidupan sehari-hari bukan hanya dibentuk oleh keputusan besar yang diambil sesekali.
 
 Banyak bagian dari kehidupan justru terbentuk melalui tindakan kecil yang terus dilakukan.
 
-Cara seseorang memulai pagi. Cara dia menggunakan waktu luang. Cara dia merespons pekerjaan. Bahkan hal-hal sederhana yang dilakukan ketika tidak ada orang lain yang memperhatikan.
+Cara Arman memulai pagi. Cara ia menggunakan waktu luang. Cara ia merespons pekerjaan. Bahkan hal-hal sederhana yang dilakukan ketika tidak ada orang lain yang memperhatikan.
 
 Semua itu mungkin terlihat tidak penting.
 
@@ -94,11 +94,15 @@ Seperti seseorang yang ingin tiba di kota berbeda, tetapi terus mengambil jalan 
 
 Tidak peduli seberapa besar keinginannya untuk sampai di tujuan, perjalanan itu tidak akan berubah selama arah yang ditempuh tetap sama.
 
+Tetapi tahu saja belum cukup. Arman masih menunda hal-hal penting dan menghabiskan waktu dengan ponsel, lalu berjanji akan mulai "besok" yang sama sekali tidak tiba.
+
+Suatu hari, Arman ketinggalan janji penting karena terlalu lama menggulung layar ponsel di pagi hari. Janji itu terlewat, dan kesempatan yang menunggu di ujung janji itu hilang. Ia duduk di meja, memandang ponsel yang masih bergetar di tangannya, merasakan kecewa yang melanda. Ini bukan sekadar kebiasaan yang bisa diabaikan — ini adalah konsekuensi nyata dari rutinitas yang selama ini ia biarkan terus berlanjut.
+
 Beberapa waktu kemudian, Arman memperhatikan sesuatu dari seorang teman kerjanya.
 
 Namanya Rian.
 
-Rian bukan orang yang terlihat luar biasa. Dia tidak selalu datang dengan semangat tinggi. Tidak pernah banyak membicarakan kesuksesan. Bahkan kehidupannya terlihat cukup sederhana.
+Rian bukan orang yang terlihat luar biasa. Dia adalah teman kerja Arman yang sudah dikenal sejak lama. Rian tidak selalu datang dengan semangat tinggi. Tidak pernah banyak membicarakan kesuksesan. Bahkan kehidupannya terlihat cukup sederhana.
 
 Namun, ada satu kebiasaan yang selalu dia lakukan.
 
@@ -302,23 +306,9 @@ Dia tidak lagi hanya membayangkan menjadi seseorang yang berbeda.
 
 Dia mulai memiliki bukti dari tindakan sehari-hari bahwa dirinya sedang bergerak ke arah tersebut.
 
-Sebuah tindakan kecil mungkin tidak langsung mengubah kehidupan.
+Sekarang, Arman tidak lagi menunggu besok.
 
-Tetapi tindakan itu bisa menjadi bukti bahwa seseorang sedang membangun cara hidup yang baru.
-
-Dan ketika bukti-bukti kecil itu terus bertambah, cara seseorang memandang dirinya sendiri juga perlahan berubah.
-
-Pada akhirnya, Arman mengerti mengapa selama ini dirinya sulit berubah.
-
-Dia selalu menunggu satu momen besar.
-
-Satu hari ketika motivasinya sangat tinggi.
-
-Satu keputusan yang membuatnya langsung menjadi pribadi yang berbeda.
-
-Padahal, kehidupan tidak selalu berubah melalui peristiwa besar.
-
-Kadang perubahan justru dimulai dari hal-hal yang sangat sederhana.
+Dia mulai hari ini.
 
 Dari keputusan untuk tidak langsung membuka ponsel setelah bangun.
 
@@ -330,22 +320,10 @@ Dari kebiasaan buruk yang perlahan dikurangi.
 
 Dan dari keberanian untuk kembali memulai setelah mengalami kegagalan.
 
-Semua itu mungkin terlihat biasa saja.
+Perubahannya mungkin belum sempurna. Masih ada hari ketika pekerjaan tertunda. Masih ada kebiasaan lama yang muncul kembali.
 
-Bahkan terkadang terlalu kecil untuk dianggap sebagai kemajuan.
+Tapi Arman sudah tidak hanya membayangkan kehidupan yang berbeda.
 
-Namun, apa yang dilakukan berulang kali akan meninggalkan pengaruh pada kehidupan seseorang.
+Dia mulai memilahnya.
 
-Tujuan besar memang bisa memberikan arah.
-
-Tetapi kebiasaan sehari-hari yang menentukan bagaimana seseorang menjalani perjalanan menuju ke sana.
-
-Sebab, seseorang tidak dibentuk hanya oleh apa yang ingin dicapainya.
-
-Dia juga dibentuk oleh apa yang terus dilakukannya.
-
-Dan mungkin, alasan hidup seseorang tidak kunjung berubah bukan karena dia tidak memiliki kesempatan, bukan pula karena dia tidak memiliki impian.
-
-Mungkin, selama ini dia hanya terlalu sibuk menunggu perubahan besar, sampai lupa bahwa kehidupan sedang dibentuk oleh hal-hal kecil yang dilakukan setiap hari.
-
-Sebab, masa depan tidak hanya ditentukan oleh apa yang ingin kita lakukan suatu hari nanti, tetapi juga oleh apa yang terus kita ulangi hari ini.
+Satu tindakan kecil pada satu waktu.

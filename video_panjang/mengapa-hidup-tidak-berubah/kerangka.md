@@ -21,10 +21,10 @@ Arman ingin kehidupannya berubah, tetapi setiap hari masih diisi kebiasaan yang 
 
 **Tujuan:** membuat penonton mengenali konflik utama sejak awal.
 
-- Seseorang selalu berjanji akan berubah mulai besok.
+- Arman selalu berjanji akan berubah mulai besok.
 - Ketika pagi tiba, ia kembali ke rutinitas lama.
 - Hari dan bulan berlalu tanpa perubahan berarti.
-- **Evaluasi:** karakter utama perlu disebutkan sejak awal agar penonton cepat mengenal siapa yang diikuti.
+- Arman diperkenalkan dengan nama sejak pembukaan.
 
 ### 2. Keinginan besar, perubahan yang terlalu berat
 
@@ -49,9 +49,8 @@ Arman ingin kehidupannya berubah, tetapi setiap hari masih diisi kebiasaan yang 
 **Tujuan:** memperkenalkan contoh tindakan kecil yang realistis.
 
 - Arman memperhatikan rutinitas Rian.
-- Rian membaca beberapa halaman dan memilih satu pekerjaan penting.
+- Rian adalah teman kerja Arman yang dikenal sejak lama; hubungan mereka dijelaskan secara alami.
 - Arman mulai menurunkan targetnya menjadi tindakan lebih sederhana.
-- **Evaluasi:** alasan Arman memperhatikan Rian dan hubungan mereka perlu terasa alami, bukan sekadar alat untuk menyampaikan teori.
 
 ### 5. Lingkungan yang tanpa disadari mengarahkan pilihan
 
@@ -95,15 +94,19 @@ Arman ingin kehidupannya berubah, tetapi setiap hari masih diisi kebiasaan yang 
 
 - Arman memahami perbedaan antara menunggu perubahan dan menjalani tindakan yang membentuknya.
 - Penutup mengikat kembali janji yang selalu ditunda di awal cerita.
-- **Evaluasi:** bagian akhir perlu dipadatkan agar pesan penutup tidak mengulang bagian 8.
+- Bagian akhir telah dipadatkan menjadi penutup karakter yang tidak mengulang bagian 8.
 
 ## Catatan evaluasi alur
 
-1. Sebutkan Arman pada pembukaan, bukan membiarkan tokoh utama hanya disebut "dia" selama beberapa bagian.
-2. Berikan pemicu konkret yang membuat Arman benar-benar merasa perlu berubah. Jangan menggantungkan perubahan hanya pada percakapan dengan Rian.
-3. Perjelas hubungan Arman dan Rian serta alasan Arman memperhatikan kebiasaannya.
-4. Bedakan fungsi bagian 3, 6, 8, dan 9 agar gagasan perubahan bertahap tidak terus diulang.
-5. Beri ruang pada tindakan, konsekuensi, dan respons karakter agar video tetap berupa cerita, bukan ceramah.
+Semua revisi dari evaluasi-naskah.md telah diterapkan:
+
+1. Arman disebutkan pada pembukaan (baris 1 naskah.md).
+2. Pemicu konkret ditambahkan sebelum Rian: Arman ketinggalan janji penting karena ponsel, merasakan konsekuensi nyata kebiasaan lamanya (baris 97-99 naskah.md).
+3. Hubungan Arman-Rian dijelaskan: Rian adalah teman kerja yang dikenal sejak lama (baris 105 naskah.md).
+4. Fungsi bagian 3, 6, 8, 9 dibedakan; bagian 9 dipadatkan menjadi penutup karakter, bukan rangkapan panjang (baris 309-329 naskah.md).
+5. Ruang diberikan pada tindakan, konsekuensi, dan respons karakter agar video berupa cerita, bukan ceramah.
+
+Bagian-bagian ini telah diperbarui sesuai naskah terbaru.
 
 ## Perkiraan durasi
 
