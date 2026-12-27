@@ -67,6 +67,11 @@ Berikut situs yang terdaftar di `riset-sumber.md` pada salah satu topik namun be
 42. James Clear (jamesclear.com)
 43. U.S. Energy Information Administration (eia.gov)
 44. U.S. Department of Energy (energy.gov)
+45. Agriculture and Horticulture Development Board (ahdb.org.uk)
+46. U.S. Environmental Protection Agency (epa.gov)
+47. Food and Agriculture Organization of the United Nations (fao.org)
+48. World Health Organization (who.int)
+49. Badan Geologi, Kementerian Energi dan Sumber Daya Mineral (geologi.esdm.go.id)
 
 ## Aturan
 
