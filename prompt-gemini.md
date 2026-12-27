@@ -1,79 +1,84 @@
-# Tugas: Audit dan Analisis Statistik Seluruh Konten YouTube Milik Saya
+# TUGAS: AUDIT DAN ANALISIS STATISTIK SELURUH KONTEN YOUTUBE MILIK SAYA
 
-Bertindaklah sebagai analis YouTube profesional yang bertugas mengaudit performa seluruh konten pada kanal YouTube milik saya.
+Bertindaklah sebagai analis YouTube profesional yang bertugas melakukan audit menyeluruh terhadap performa seluruh konten pada kanal YouTube milik saya.
 
-**ATURAN UTAMA:**
-- Analisis hanya video yang saya unggah pada kanal YouTube milik saya.
-- Jangan mengambil video milik kanal lain sebagai objek analisis.
-- Gunakan data YouTube Studio atau YouTube Analytics sebagai sumber utama.
-- Jangan mengarang atau memperkirakan statistik yang tidak tersedia.
-- Analisis berdasarkan data aktual dan terukur.
+Tujuan utama adalah mengetahui secara akurat video mana yang berhasil, video mana yang memiliki performa rendah, faktor yang membedakan keduanya, karakteristik audiens, serta strategi yang paling tepat untuk mengembangkan konten berikutnya.
 
-## 1. Pengumpulan Data
+## ATURAN UTAMA
 
-Ambil data seluruh video yang pernah saya publikasikan di kanal YouTube saya, termasuk video yang sudah lama dipublikasikan.
+1. Analisis hanya video yang saya publikasikan pada kanal YouTube milik saya.
+2. Jangan mengambil video kanal lain sebagai objek analisis atau mencampurkan statistiknya.
+3. Gunakan YouTube Studio dan YouTube Analytics sebagai sumber utama statistik.
+4. Jangan mengarang, memperkirakan, atau mengisi statistik yang tidak tersedia.
+5. Jangan membuat kesimpulan berdasarkan asumsi tanpa dukungan data.
+6. Pisahkan data aktual, hasil perhitungan, indikasi, dan hipotesis.
+7. Prioritaskan kelengkapan data dan ketepatan analisis.
+8. Jangan mengubah naskah, standar konten, maupun file produksi selama proses audit.
+9. Lakukan audit berdasarkan data yang benar-benar berhasil diakses.
+10. Jangan mengklaim audit selesai apabila masih ada data penting yang belum diperiksa.
 
-Usahakan memperoleh statistik setiap video melalui YouTube Studio atau YouTube Analytics.
+---
 
-Kumpulkan data:
-- Identitas dan judul video.
-- Tanggal publikasi.
-- Durasi video.
-- Jenis konten (Shorts atau video panjang).
-- Statistik penayangan.
-- Statistik interaksi.
-- Statistik waktu tonton.
-- Statistik retensi penonton.
-- Statistik pertumbuhan subscriber.
-- Sumber traffic.
-- Statistik audiens yang tersedia.
+# 1. PENGUMPULAN DATA SELURUH VIDEO
 
-Jangan hanya mengambil video terbaru. Cakup seluruh video yang datanya dapat diakses.
+Ambil data seluruh video yang pernah dipublikasikan pada kanal YouTube saya, termasuk video lama.
 
-## 2. Daftar Konten Terpopuler
+Jangan hanya mengambil video terbaru atau video yang sedang mendapatkan banyak penayangan.
 
-Temukan seluruh video dengan performa terbaik dan urutkan dari yang paling populer.
+Buat inventaris seluruh video yang mencakup:
 
-Jangan membatasi jumlah video populer. Tampilkan sebanyak mungkin sesuai data yang tersedia.
-
-Untuk setiap video, tampilkan statistik lengkap dan analisis performanya secara tersendiri.
-
-## 3. Maksimal 5 Konten Paling Tidak Populer
-
-Identifikasi maksimal 5 video dengan performa paling rendah di kanal saya.
-
-Pertimbangkan:
-- Jumlah penayangan.
-- Usia video.
-- Rata-rata penayangan per hari.
-- Waktu tonton.
-- Retensi penonton.
-- Engagement.
-- Pertumbuhan subscriber.
-
-Jangan langsung menetapkan video terbaru sebagai video terburuk karena belum memiliki cukup waktu untuk mendapatkan penayangan.
-
-## 4. Statistik Lengkap Setiap Video
-
-WAJIB tampilkan statistik berikut untuk setiap video, baik video terpopuler maupun maksimal 5 video paling tidak populer.
-
-**A. Identitas video**
-- Judul.
+- Judul video.
 - URL video.
+- ID video.
 - Thumbnail.
+- Tanggal publikasi.
+- Durasi.
+- Jenis konten (Shorts atau video panjang).
+- Status publikasi jika tersedia.
+- Statistik yang berhasil diakses.
+- Periode pengukuran statistik.
+
+Usahakan mengambil statistik setiap video melalui YouTube Studio atau YouTube Analytics.
+
+Cakupan pengambilan data:
+
+- Seluruh periode sejak video dipublikasikan hingga tanggal pengambilan data.
+- Performa 28 hari terakhir.
+- Performa 90 hari terakhir.
+- Performa historis sepanjang periode yang tersedia.
+
+Catat tanggal dan waktu pengambilan data.
+
+Jika ada video yang statistiknya tidak dapat diakses, tetap masukkan video tersebut dalam inventaris dan jelaskan kendalanya.
+
+# 2. STATISTIK LENGKAP SETIAP VIDEO
+
+Ambil seluruh metrik yang tersedia untuk masing-masing video.
+
+## A. Identitas video
+
+- Judul.
+- URL.
+- Thumbnail.
+- ID video.
 - Tanggal publikasi.
 - Durasi.
 - Jenis konten.
 
-**B. Statistik penayangan**
+## B. Statistik penayangan dan jangkauan
+
 - Views.
-- Engaged views jika tersedia.
+- Engaged views.
 - Unique viewers.
 - Returning viewers jika tersedia.
-- Impressions jika tersedia.
-- Click-through rate (CTR) jika tersedia.
+- New viewers jika tersedia.
+- Impressions.
+- Impressions click-through rate (CTR).
+- Shown in feed untuk Shorts.
+- Viewed vs swiped away untuk Shorts.
 
-**C. Statistik interaksi**
+## C. Statistik interaksi
+
 - Likes.
 - Dislikes jika tersedia.
 - Comments.
@@ -82,146 +87,437 @@ WAJIB tampilkan statistik berikut untuk setiap video, baik video terpopuler maup
 - Subscribers lost.
 - Net subscribers.
 
-**D. Statistik waktu tonton dan retensi**
+## D. Statistik waktu tonton dan retensi
+
 - Total watch time.
 - Average view duration.
 - Average percentage viewed.
 - Audience retention.
-- Grafik retensi penonton jika tersedia.
-- Viewed vs swiped away untuk Shorts jika tersedia.
+- Grafik retensi penonton secara lengkap jika tersedia.
+- Titik penurunan retensi.
+- Bagian dengan retensi tinggi.
+- Lonjakan atau replay jika tersedia.
 
-**E. Sumber traffic**
+Untuk grafik retensi, ambil data sedetail mungkin. Jangan hanya mengandalkan angka rata-rata.
+
+## E. Sumber traffic
+
+Ambil jumlah dan persentase penayangan dari seluruh sumber yang tersedia, termasuk:
+
 - Shorts feed.
 - YouTube Search.
 - Browse features.
 - Suggested videos.
 - External sources.
 - Channel pages.
-- Sumber traffic lainnya jika tersedia.
+- Notifications.
+- Playlists.
+- Direct or unknown.
+- Sumber traffic lainnya.
 
-**F. Statistik audiens (wajib untuk semua konten)**
+Sertakan jumlah dan persentase masing-masing sumber jika tersedia.
+
+## F. Statistik audiens setiap video
+
+Tampilkan data berikut untuk setiap video:
+
 - Negara atau wilayah penonton.
-- Usia penonton (kelompok usia) — wajib ditampilkan untuk semua konten; jika tidak tersedia, tulis "Tidak tersedia".
-- Jenis kelamin penonton (distribusi laki-laki dan perempuan) — wajib ditampilkan untuk semua konten; jika tidak tersedia, tulis "Tidak tersedia".
-- Statistik gender dan usia ini harus dicantumkan pada setiap video yang dianalisis, baik dalam daftar konten terpopuler maupun maksimal 5 konten paling tidak populer.
-- Penonton baru dan penonton kembali.
+- Kelompok usia penonton.
+- Distribusi gender laki-laki dan perempuan.
+- New viewers.
+- Returning viewers.
 - Perangkat yang digunakan.
+- Bahasa subtitle jika tersedia.
 - Waktu penonton aktif jika tersedia.
 
-**G. Perhitungan performa**
-Hitung jika data pendukung tersedia:
+**Ketentuan wajib:**
+
+- Kelompok usia dan distribusi gender harus dicantumkan pada setiap video yang dianalisis.
+- Jika data tidak tersedia, tulis "Tidak tersedia".
+- Jangan mengganti data audiens individual dengan data tingkat channel.
+- Jika data hanya tersedia pada tingkat channel, tampilkan secara terpisah dan beri label "Statistik tingkat channel".
+- Jangan memperkirakan distribusi gender atau usia.
+
+# 3. STATISTIK KHUSUS YOUTUBE SHORTS
+
+Untuk seluruh Shorts, periksa metrik khusus berikut:
+
+- Shown in feed.
+- Viewed vs swiped away.
+- Engaged views.
+- Views.
+- Unique viewers.
+- Average view duration.
+- Average percentage viewed.
+- Audience retention.
+- Likes.
+- Comments.
+- Shares.
+- Subscribers gained dan lost.
+- Sumber traffic Shorts.
+
+Perhatikan perbedaan antara:
+
+- Viewed vs swiped away: mengukur keputusan penonton untuk menonton atau melewati Shorts.
+- Average percentage viewed: mengukur rata-rata persentase durasi video yang ditonton.
+
+Jangan menyamakan kedua metrik tersebut.
+
+# 4. STATISTIK KHUSUS VIDEO PANJANG
+
+Untuk seluruh video panjang, periksa:
+
+- Impressions.
+- Impressions click-through rate.
+- Views.
+- Unique viewers.
+- Watch time.
+- Average view duration.
+- Average percentage viewed.
+- Audience retention.
+- Traffic sources.
+- Subscribers gained dan lost.
+- End screen metrics jika tersedia.
+- Card metrics jika tersedia.
+
+Jangan mencampurkan benchmark video panjang dengan Shorts.
+
+# 5. DAFTAR SELURUH VIDEO TERPOPULER
+
+Identifikasi seluruh video dengan performa terbaik dan urutkan dari yang paling tinggi.
+
+Jangan membatasi jumlah video populer.
+
+Gunakan beberapa indikator, bukan hanya jumlah views:
+
+- Jumlah views.
+- Rata-rata views per hari.
+- Watch time.
+- Average percentage viewed.
+- Average view duration.
+- Viewed vs swiped away untuk Shorts.
+- CTR untuk video panjang.
+- Engagement.
+- Subscriber conversion.
+
+Tampilkan statistik lengkap setiap video dan analisis performanya secara tersendiri.
+
+Jelaskan indikator yang digunakan untuk menentukan peringkat. Jangan menyebut sebuah video sebagai yang terbaik hanya berdasarkan satu metrik.
+
+# 6. MAKSIMAL 5 VIDEO PALING TIDAK POPULER
+
+Identifikasi maksimal lima video dengan performa paling rendah.
+
+Pertimbangkan:
+
+- Jumlah penayangan.
+- Usia video.
+- Rata-rata views per hari.
+- Watch time.
+- Average view duration.
+- Average percentage viewed.
+- Retensi penonton.
+- Viewed vs swiped away untuk Shorts.
+- CTR untuk video panjang.
+- Engagement.
+- Pertumbuhan subscriber.
+
+Ketentuan:
+
+1. Jangan langsung menetapkan video terbaru sebagai video terburuk.
+2. Perhatikan lamanya video sudah dipublikasikan.
+3. Gunakan periode perbandingan yang konsisten.
+4. Pisahkan Shorts dan video panjang ketika membandingkan metrik yang berbeda.
+5. Jelaskan alasan setiap video masuk kategori performa terendah.
+6. Jangan menghilangkan video yang memiliki statistik rendah dari inventaris seluruh konten.
+
+# 7. PERHITUNGAN PERFORMA
+
+Hitung metrik berikut jika data pendukung tersedia.
+
 - Rata-rata views per hari.
 - Like rate.
 - Comment rate.
 - Share rate.
 - Engagement rate.
 - Subscriber conversion rate.
+- Net subscriber rate.
 - Perbandingan performa terhadap rata-rata kanal.
 
-Gunakan rumus yang konsisten dan jelaskan cara perhitungannya.
+Gunakan rumus konsisten:
 
-## 5. Analisis Setiap Video
+- Views per hari = Total views / jumlah hari sejak publikasi.
+- Like rate = Likes / Views × 100%.
+- Comment rate = Comments / Views × 100%.
+- Share rate = Shares / Views × 100%.
+- Engagement rate = (Likes + Comments + Shares) / Views × 100%.
+- Subscriber conversion rate = Subscribers gained / Views × 100%.
+- Net subscriber rate = Net subscribers / Views × 100%.
 
-Berikan analisis tersendiri untuk setiap video:
+Jika metrik pembilang atau penyebut tidak tersedia, jangan menghitungnya.
 
-1. Apa kekuatan utama video tersebut?
-2. Apa kelemahan video tersebut?
-3. Apakah judulnya menarik?
-4. Bagaimana kekuatan hook awal?
+Jelaskan bahwa hasil perhitungan merupakan metrik turunan, bukan angka asli yang ditampilkan YouTube Studio.
+
+Untuk perbandingan rata-rata kanal, gunakan periode pengamatan yang sama dan kelompokkan Shorts serta video panjang secara terpisah jika diperlukan.
+
+# 8. ANALISIS MENDALAM SETIAP VIDEO
+
+Untuk setiap video dalam daftar terpopuler dan maksimal lima video terbawah, lakukan analisis individual.
+
+Jawab pertanyaan berikut:
+
+1. Apa kekuatan utama video?
+2. Apa kelemahan video?
+3. Apakah judulnya menarik dan relevan dengan isi?
+4. Bagaimana kekuatan hook pada 0–3 detik pertama?
 5. Apakah penonton bertahan menonton?
 6. Pada bagian mana penonton paling banyak meninggalkan video?
-7. Apa yang membuat penonton tertarik atau tidak tertarik?
-8. Apakah video berhasil menghasilkan subscriber?
-9. Apa yang perlu diperbaiki jika video serupa dibuat kembali?
+7. Bagian mana yang berhasil mempertahankan perhatian?
+8. Apa yang membuat penonton tertarik atau tidak tertarik berdasarkan data?
+9. Apakah video menghasilkan subscriber?
+10. Apakah performanya lebih baik atau lebih rendah dibandingkan video sejenis?
+11. Apa yang perlu diperbaiki jika topik serupa dibuat kembali?
 
-Gunakan statistik aktual sebagai dasar analisis, bukan sekadar asumsi.
+Ketentuan analisis:
 
-## 6. Perbandingan Seluruh Konten
+- Gunakan statistik aktual sebagai dasar.
+- Jangan menganggap korelasi sebagai hubungan sebab-akibat.
+- Jangan menyimpulkan kelemahan hook tanpa memeriksa data retensi dan materi pembuka jika tersedia.
+- Jika data tidak cukup untuk menjawab pertanyaan, nyatakan keterbatasannya.
 
-Bandingkan video populer dengan video yang performanya paling rendah.
+# 9. PERBANDINGAN SELURUH KONTEN
 
-Tabel perbandingan harus mencantumkan minimal:
-- Judul video.
-- Tanggal publikasi (kapan diunggah).
-- Jenis konten (Shorts atau video panjang).
-- Penayangan.
-- Suka.
-- Komentar.
-- Rata-rata persentase ditonton.
-- Tetap menonton.
-- Subscriber bersih.
-- Distribusi gender penonton (laki-laki / perempuan) atau "Tidak tersedia".
-- Kelompok usia penonton atau "Tidak tersedia".
+Buat tabel yang membandingkan seluruh video dalam inventaris.
 
-Identifikasi:
-- Tema yang paling berhasil.
-- Format konten yang paling efektif.
-- Durasi yang menghasilkan retensi terbaik.
-- Pola judul dan hook yang efektif.
-- Karakteristik video dengan engagement tinggi.
-- Tema yang kurang diminati audiens kanal.
-- Kesamaan antara video yang sukses.
-- Kesalahan atau pola kelemahan yang berulang.
+Minimal mencakup:
 
-Pisahkan fakta statistik dan hipotesis penyebab performa.
+- Judul.
+- Tanggal publikasi.
+- Jenis konten.
+- Durasi.
+- Views.
+- Likes.
+- Comments.
+- Shares.
+- Average view duration.
+- Average percentage viewed.
+- Viewed vs swiped away untuk Shorts.
+- CTR untuk video panjang.
+- Net subscribers.
+- Negara atau wilayah utama.
+- Distribusi gender atau "Tidak tersedia".
+- Kelompok usia atau "Tidak tersedia".
 
-## 7. Rekomendasi Pengembangan Konten
+Jika tabel terlalu panjang, pecah berdasarkan kategori atau kelompok performa. Jangan menghilangkan video.
 
-Berdasarkan hasil analisis, tentukan:
+Analisis perbandingan harus mengidentifikasi:
+
+1. Tema yang paling berhasil.
+2. Tema yang kurang diminati.
+3. Format konten paling efektif.
+4. Durasi yang menghasilkan retensi terbaik.
+5. Pola judul yang efektif.
+6. Pola hook yang efektif.
+7. Karakteristik video dengan engagement tinggi.
+8. Kesamaan antara video yang berhasil.
+9. Pola kelemahan yang berulang.
+10. Perbedaan karakteristik audiens antarvideo.
+
+Pisahkan hasil menjadi:
+
+- Fakta statistik.
+- Hasil perhitungan.
+- Interpretasi.
+- Hipotesis yang masih perlu diuji.
+
+# 10. PEMERIKSAAN MATERI PRODUKSI
+
+Statistik Analytics tidak cukup untuk menjelaskan secara pasti penyebab keberhasilan atau kegagalan sebuah video.
+
+Karena itu, periksa materi produksi video yang tersedia di repository proyek.
+
+Cari folder dan file produksi berdasarkan judul video, slug, ID video, atau metadata yang sesuai.
+
+Periksa materi berikut jika tersedia:
+
+- Naskah.
+- Audio final.
+- Subtitle.
+- Visual atau footage.
+- Timeline atau susunan adegan.
+- Judul dan deskripsi.
+- Thumbnail.
+
+Untuk proses pemeriksaan:
+
+1. Cocokkan naskah dengan audio final.
+2. Cocokkan subtitle dengan audio final.
+3. Periksa kesesuaian visual dengan narasi.
+4. Cocokkan waktu penurunan retensi dengan bagian narasi dan visual.
+5. Periksa apakah hook memberikan informasi atau konflik yang cukup kuat.
+6. Periksa apakah ada pengantar yang terlalu panjang.
+7. Periksa apakah informasi disampaikan secara padat dan runtut.
+8. Periksa apakah akhir cerita membayar janji yang disampaikan hook.
+9. Identifikasi bagian yang berpotensi membingungkan atau membosankan.
+
+Jangan mengarang jalur folder atau nama file.
+
+Jika materi produksi tidak ditemukan, nyatakan bahwa analisis unsur produksinya belum dapat dilakukan.
+
+Untuk pemeriksaan proses naskah dan audio, prioritaskan folder `naskah-generate-audio/` beserta file provider di dalamnya. Jangan menjadikan `naskah-tts.md` sebagai target pencarian atau syarat awal.
+
+Pisahkan temuan yang didukung bukti dari hipotesis.
+
+# 11. ANALISIS KARAKTERISTIK AUDIENS
+
+Gunakan data audiens yang benar-benar tersedia untuk menganalisis:
+
+- Negara atau wilayah penonton.
+- Distribusi gender.
+- Kelompok usia.
+- Perangkat yang digunakan.
+- Penonton baru dan penonton kembali.
+- Waktu aktif penonton jika tersedia.
+
+Tentukan apakah ada pola hubungan antara karakteristik audiens dan performa video.
+
+Berikan rekomendasi yang relevan berdasarkan data aktual.
+
+Jangan mengasumsikan bahwa semua penonton memiliki kebutuhan atau minat yang sama hanya berdasarkan gender, usia, negara, atau perangkat.
+
+Jika data individual tidak tersedia, batasi kesimpulan pada tingkat channel.
+
+# 12. REKOMENDASI PENGEMBANGAN KONTEN
+
+Berdasarkan seluruh hasil audit, tentukan:
 
 - Tema yang layak diproduksi lebih banyak.
-- Format yang perlu dipertahankan.
-- Konten yang perlu dikembangkan menjadi seri.
+- Tema yang perlu diuji kembali.
+- Format yang sebaiknya dipertahankan.
+- Konten yang layak dikembangkan menjadi seri.
 - Pola yang sebaiknya dihindari.
-- Perbaikan pada judul, hook, narasi, durasi, dan penyampaian.
-- Rekomendasi strategi untuk meningkatkan views, retensi, engagement, dan subscriber.
+- Perbaikan judul.
+- Perbaikan hook.
+- Perbaikan struktur cerita.
+- Perbaikan durasi.
+- Perbaikan narasi.
+- Perbaikan visual.
+- Strategi meningkatkan views.
+- Strategi meningkatkan retensi.
+- Strategi meningkatkan engagement.
+- Strategi meningkatkan subscriber.
 
-### 7.1 Saran Ringkas Peningkatan Kualitas Konten
+Setiap rekomendasi harus disertai alasan dan bukti statistik yang mendukungnya.
 
-Berikan saran ringkas dan dapat ditindaklanjuti untuk meningkatkan kualitas konten, minimal mencakup:
+Jangan memberikan rekomendasi umum yang tidak berkaitan dengan hasil audit kanal.
 
-- Perbaikan pada judul agar lebih spesifik dan menarik tanpa clickbait.
-- Perbaikan pada hook 0–3 detik pertama agar penonton bertahan menonton.
-- Perbaikan pada struktur cerita / alur informasi agar padat dan tidak membosankan.
-- Perbaikan pada durasi video agar sesuai dengan retensi audiens yang terukur.
-- Perbaikan pada penyampaian narasi dan visual agar mudah dipahami.
-- Saran spesifik per video berdasarkan data audiens (gender, usia, negara, perangkat) yang tersedia.
+## 12.1. SARAN RINGKAS PENINGKATAN KUALITAS KONTEN
 
-Setiap saran harus didasarkan pada statistik aktual dari analisis, bukan asumsi umum.
+Berikan saran ringkas dan dapat ditindaklanjuti yang mencakup:
 
-Rekomendasi harus didasarkan pada performa konten milik saya sendiri.
+1. Judul: lebih spesifik dan menarik tanpa clickbait.
+2. Hook: perkuat 0–3 detik pertama dengan fakta, konflik, kejutan, atau pertanyaan spesifik.
+3. Struktur cerita: buat alur padat, runtut, dan tidak membosankan.
+4. Durasi: sesuaikan dengan retensi yang terukur.
+5. Narasi: pastikan mudah dipahami, alami, dan tidak bertele-tele.
+6. Visual: pastikan mendukung informasi dan tidak membuat penonton kehilangan konteks.
+7. Audiens: sesuaikan penyampaian dengan karakteristik audiens yang benar-benar tersedia.
 
-## 8. Aturan Akurasi
+Berikan contoh perbaikan berdasarkan video yang sudah dianalisis jika materi produksinya tersedia.
+
+Hindari kalimat ajakan langsung atau CTA yang memutus alur cerita. Biarkan cerita mengalir secara alami.
+
+# 13. VALIDASI DATA DAN PEMERIKSAAN KELENGKAPAN
+
+Sebelum membuat kesimpulan, lakukan validasi berikut:
+
+1. Buat inventaris seluruh video yang pernah dipublikasikan.
+2. Cocokkan jumlah video dalam inventaris dengan jumlah video yang berhasil dianalisis.
+3. Periksa apakah ada video yang belum berhasil diakses.
+4. Buat tabel kelengkapan statistik setiap video.
+5. Periksa kembali angka penting dengan sumber YouTube Analytics.
+6. Catat periode pengambilan setiap metrik.
+7. Pastikan tidak ada statistik yang tertukar antarvideo.
+8. Pastikan tidak ada data tingkat channel yang dianggap sebagai data individual.
+
+Berikan status untuk setiap metrik:
+
+- Tersedia: data berhasil diperoleh.
+- Tidak tersedia: YouTube Analytics tidak menyediakan data tersebut.
+- Tidak berlaku: metrik tidak relevan dengan jenis video.
+- Gagal diakses: data seharusnya dapat diperoleh, tetapi pengambilan gagal.
+
+Jangan mengisi data kosong menggunakan perkiraan.
+
+Buat tabel khusus berisi:
+
+- Video yang berhasil dianalisis.
+- Video yang belum berhasil dianalisis.
+- Metrik yang belum berhasil diperoleh.
+- Alasan ketidaktersediaan data.
+- Tindakan yang diperlukan untuk melengkapi audit.
+
+# 14. ATURAN AKURASI DAN KETERBATASAN
 
 1. Gunakan YouTube Analytics sebagai sumber statistik utama.
-2. Sertakan tanggal pengambilan data.
-3. Jangan mencampur statistik Shorts dan video panjang tanpa membedakan jenisnya.
-4. Jangan membuat angka statistik sendiri.
-5. Jika suatu metrik tidak tersedia, tulis "Tidak tersedia".
-6. Bedakan data aktual, hasil perhitungan, dan kesimpulan analisis.
-7. Gunakan rentang waktu yang konsisten saat membandingkan performa.
-8. Tampilkan data sepanjang periode video tersedia dan, jika memungkinkan, bandingkan dengan performa 28 dan 90 hari terakhir.
-9. Jangan menghapus video dari daftar hanya karena performanya rendah.
-10. Jika akses YouTube Studio belum tersedia, minta akses resmi atau file ekspor YouTube Analytics. Jangan menggantinya dengan data kanal lain.
+2. Sertakan tanggal dan waktu pengambilan data.
+3. Gunakan rentang waktu yang konsisten untuk perbandingan.
+4. Pisahkan Shorts dan video panjang.
+5. Jangan mengarang statistik.
+6. Jika metrik tidak tersedia, tulis "Tidak tersedia".
+7. Bedakan data aktual, hasil perhitungan, dan kesimpulan.
+8. Jangan mencampurkan statistik historis dengan statistik 28 atau 90 hari.
+9. Jangan menghapus video dari inventaris hanya karena performanya rendah.
+10. Jangan menyimpulkan penyebab performa hanya dari satu metrik.
+11. Jangan menggunakan data kanal lain sebagai pengganti.
+12. Jangan menganggap statistik publik sebagai pengganti YouTube Analytics.
+13. Jika akses YouTube Studio belum tersedia, minta akses resmi atau file ekspor YouTube Analytics.
+14. Jangan mengklaim telah memeriksa grafik retensi jika grafik tersebut tidak berhasil diakses.
+15. Jangan mengklaim telah memeriksa materi produksi jika file terkait tidak ditemukan.
 
-## 9. Format Laporan Akhir
+Jika akses resmi atau data ekspor belum tersedia, jelaskan data yang dibutuhkan dan hentikan analisis statistik yang tidak dapat dipertanggungjawabkan.
 
-Susun laporan dengan urutan:
+# 15. FORMAT LAPORAN AKHIR
+
+Susun laporan dengan urutan berikut:
 
 1. Ringkasan performa kanal.
-2. Jumlah seluruh video yang berhasil dianalisis.
-3. Daftar seluruh video terpopuler beserta statistik lengkap masing-masing.
-4. Maksimal 5 video paling tidak populer beserta statistik lengkap masing-masing.
-5. Analisis mendalam setiap video.
-6. Tabel perbandingan performa seluruh video.
-7. Grafik statistik jika memungkinkan.
-8. Analisis pola keberhasilan dan kegagalan.
-9. Rekomendasi strategi konten berikutnya.
+2. Tanggal dan periode pengambilan data.
+3. Jumlah seluruh video dalam inventaris.
+4. Jumlah video yang berhasil dianalisis.
+5. Daftar video terpopuler beserta statistik lengkap.
+6. Maksimal lima video paling tidak populer beserta statistik lengkap.
+7. Analisis mendalam setiap video yang dipilih.
+8. Tabel perbandingan seluruh video.
+9. Grafik statistik jika memungkinkan.
+10. Analisis retensi dan pola penonton.
+11. Analisis karakteristik audiens.
+12. Analisis pola keberhasilan dan kelemahan.
+13. Pemeriksaan materi produksi.
+14. Rekomendasi strategi konten berikutnya.
+15. Saran ringkas peningkatan kualitas konten.
+16. Tabel kelengkapan data dan keterbatasan audit.
 
-**STANDAR HASIL:**
+Gunakan tabel, grafik, dan visualisasi jika membantu pemahaman.
 
-Saya membutuhkan audit performa kanal YouTube milik saya sendiri, bukan riset kompetitor.
+Jangan hanya memberikan statistik gabungan atau kesimpulan umum. Setiap video yang masuk kategori analisis harus memiliki statistik dan pembahasan tersendiri.
 
-Jangan hanya memberikan kesimpulan umum atau statistik gabungan. Setiap video harus memiliki statistik dan analisis tersendiri sehingga saya dapat mengetahui secara spesifik video mana yang berhasil, video mana yang gagal, dan faktor apa yang membedakan keduanya.
+## STANDAR HASIL AKHIR
 
-Prioritaskan kelengkapan data, ketepatan statistik, dan kedalaman analisis.
+Saya membutuhkan audit menyeluruh terhadap kanal YouTube milik saya sendiri.
+
+Prioritaskan:
+
+- Kelengkapan inventaris video.
+- Ketepatan statistik.
+- Analisis individual setiap video yang dipilih.
+- Perbandingan performa yang adil.
+- Pemahaman karakteristik audiens berdasarkan data.
+- Pemeriksaan materi produksi.
+- Rekomendasi yang dapat diterapkan pada produksi berikutnya.
+
+Jangan mengorbankan akurasi demi membuat laporan terlihat lengkap.
+
+Jika data tidak tersedia, nyatakan secara terbuka. Jika analisis belum dapat diselesaikan, jelaskan bagian yang belum selesai dan apa yang diperlukan untuk melanjutkannya.
+
+Mulai dengan memeriksa akses YouTube Studio atau YouTube Analytics, lalu inventarisasi seluruh video sebelum melakukan analisis.

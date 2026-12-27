@@ -1,6 +1,7 @@
 # Arahan Video — Kapal Kuno Vietnam Abad 2–3 M
 
 ## Header
+
 - Judul: Kapal Kuno Vietnam Abad 2–3 M
 - Status kerja: DRAFT (belum audit)
 - Sumber narasi: naskah.md (5 paragraf, sumber kebenaran ucapan)
@@ -9,6 +10,7 @@
 - Catatan generate: hanya setelah audit sinkronisasi LULUS
 
 ## Konsep dan gaya visual
+
 - Ide besar: rekonstruksi arkeologi kapal kuno Dong Son di pedalaman Delta Sungai Merah, nuansa purba, air dan kayu
 - Gaya animasi: 3D rekonstruksi arkeologi (kedalaman/ruang); bila 2D, catat alasan
 - Palet warna: coklat kayu, biru sungai, hijau tumbuhan, abu-abu batu
@@ -20,28 +22,35 @@
 - Aturan fakta/rekonstruksi: visual rekonstruksi diberi label [ILUSTRASI AI], bukan foto asli; tidak menampilkan pantai atau laut karena naskah menyebutkan lokasi pedalaman, bukan pantai atau laut; tidak menampilkan kapal berlayar karena fungsi kapal belum dipastikan oleh riset
 
 ## Prompt utama untuk generator/Claude AI
+
 Instruksi menjaga naskah.md sebagai sumber kebenaran, meminta prompt per adegan (bukan satu prompt untuk video utuh), kutipan voice disalin persis dari naskah.md, visual tidak menambahkan klaim faktual di luar naskah dan riset.
 
 ## Struktur bagian
 
 ### Bagian 1 — Hook/Pembuka
+
 Adegan: 1, Tujuan: menarik perhatian dengan temuan kapal kuno
 
 ### Bagian 2 — Usia dan lokasi penemuan
+
 Adegan: 2, Tujuan: menjelaskan asal usul dan lokasi kapal
 
 ### Bagian 3 — Teknik pembuatan kapal
+
 Adegan: 3, Tujuan: menunjukkan teknik mortise-and-tenon dan bahan kayu
 
 ### Bagian 4 — Konteks dan bukti tambahan
+
 Adegan: 4, Tujuan: menunjukkan lokasi sungai kuno, Luy Lau, dan fragmen biji-bijian
 
 ### Bagian 5 — Payoff dan penutup
+
 Adegan: 5, Tujuan: menyampaikan makna temuan dan status warisan
 
 ## Adegan
 
 ### Adegan 1
+
 - Fungsi: hook pembuka
 - Durasi perkiraan: 11 detik
 - Kutipan voice persis: "Di Vietnam, ditemukan kapal berusia hampir 2.000 tahun — dan ini bukan perahu biasa."
@@ -57,6 +66,7 @@ Adegan: 5, Tujuan: menyampaikan makna temuan dan status warisan
 - Batasan: Tidak menambahkan klaim detail siapa pembuat kapal yang tidak diketahui; [ILUSTRASI AI] untuk rekonstruksi, bukan foto asli
 
 ### Adegan 2
+
 - Fungsi: usia dan lokasi penemuan
 - Durasi perkiraan: 11 detik
 - Kutipan voice persis: "Dua bahu kapal kuno dari masa Dong Son ditemukan di Bac Ninh, Vietnam Utara. Setiap bahu panjang lebih dari 16 meter. Kapal ini ditemukan di alas sebuah kolam ikan, tersembunyi tanpa indikasi di permukaan, baru terlihat saat seorang warga lokal menggali kolam itu untuk mengembalikan fungsinya. Lokasi ini berada di pedalaman, di Delta Sungai Merah, bukan di pantai atau laut."
@@ -72,6 +82,7 @@ Adegan: 5, Tujuan: menyampaikan makna temuan dan status warisan
 - Batasan: [ILUSTRASI AI] untuk rekonstruksi, bukan foto asli; jangan menampilkan pantai atau laut
 
 ### Adegan 3
+
 - Fungsi: teknik pembuatan
 - Durasi perkiraan: 11 detik
 - Kutipan voice persis: "Kapal ini adalah kapal double-hulled, dua badan kapal terpisah yang berfungsi sebagai pontoon. Terbuat sepenuhnya dari kayu. Teknik pembuatannya canggih, menggunakan pasak dan tenon — papan kayu disambung dengan mortise dan tenon, lalu dipaku dengan pasak kayu."
@@ -87,6 +98,7 @@ Adegan: 5, Tujuan: menyampaikan makna temuan dan status warisan
 - Batasan: Jangan menambahkan detail teknik yang tidak didukung sumber; [ILUSTRASI AI]
 
 ### Adegan 4
+
 - Fungsi: konteks dan bukti tambahan
 - Durasi perkiraan: 11 detik
 - Kutipan voice persis: "Kapal ditemukan di tepi alur sungai kuno, dekat benteng kuno Luy Lau, pusat perdagangan internasional abad ke-2 hingga ke-3 Masehi. Dalam badan kapal ditemukan lebih dari 5.000 fragmen biji-bijian dan bahan tumbuhan. Peneliti belum menentukan fungsi pasti kapal; kemungkinan digunakan untuk upacara atau kegiatan agama, bukan transportasi rutin."
@@ -102,6 +114,7 @@ Adegan: 5, Tujuan: menyampaikan makna temuan dan status warisan
 - Batasan: Jangan mengarang jenis biji-bijian spesifik yang tidak disebut sumber; [ILUSTRASI AI]; jangan menampilkan pantai atau laut
 
 ### Adegan 5
+
 - Fungsi: payoff dan penutup
 - Durasi perkiraan: 11 detik
 - Kutipan voice persis: "Temuan ini diajukan untuk status warisan nasional dan bahkan UNESCO. Bukti langka bahwa ribuan tahun lalu, orang Vietnam sudah memahami teknik bangun kapal yang luar biasa. Perahu kuno ini bukan sekadar kayu tua. Ini adalah petunjuk bahwa sejarah laut dan sungai Asia kaya lebih dari yang kita kira."

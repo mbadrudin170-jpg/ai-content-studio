@@ -20,7 +20,7 @@ Dokumen ini digunakan pada tahap pemilihan ide, riset, penulisan naskah, perenca
 5. Video panjang Proklamasi memperoleh **62 tayangan (impressions), 0 penayangan, dan CTR 0%**. Data ini belum cukup untuk menyimpulkan penyebab kegagalan distribusi atau menyatakan bahwa pengulangan topik Shorts adalah penyebabnya.
 6. Grafik retensi tidak tersedia untuk Prasasti Pucangan dan video panjang Proklamasi. **Data demografi per video (usia dan gender per video) juga tidak tersedia**, hanya tersedia pada level kanal.
 7. Hubungan antara pola cerita dan hasil Analytics dalam dokumen ini adalah **temuan awal atau hipotesis kerja**, bukan bukti sebab-akibat. Satu video yang berhasil belum cukup untuk menetapkan aturan mutlak sebuah kategori.
-8. Istilah *penayangan tak dilewati* mengikuti istilah pada laporan sumber. Jangan menyamakannya dengan metrik lain sebelum definisi di YouTube Analytics dipastikan.
+8. Istilah _penayangan tak dilewati_ mengikuti istilah pada laporan sumber. Jangan menyamakannya dengan metrik lain sebelum definisi di YouTube Analytics dipastikan.
 
 ## 3. Gambaran kanal dan standar umum
 
@@ -118,32 +118,34 @@ Kategori ditetapkan berdasarkan **fokus utama cerita**. Satu video boleh memilik
 
 ### 4.1 Sejarah Nusantara dan peninggalan sejarah
 
-**Konten benchmark awal:** *Prasasti Pucangan: Batu Jawa di Kolkata, Masih Belum Pulang*  
+**Konten benchmark awal:** _Prasasti Pucangan: Batu Jawa di Kolkata, Masih Belum Pulang_  
 **ID video:** `s50LdJ8W7mc`  
 **Dipublikasikan:** 26 Desember 2026, 02:23  
 **Jendela pengukuran:** 11 jam pertama
 
-| Metrik | Hasil |
-|---|---:|
-| Penayangan | 293 |
-| Penayangan tak dilewati | Tidak tersedia |
-| Waktu tonton | Tidak tersedia |
-| Rata-rata durasi tonton | Tidak tersedia |
-| Rata-rata persentase ditonton | 73,49% |
-| Tetap menonton | 73,44% |
-| Suka | 6 |
-| Komentar / berbagi | 1 (0,34%) / Tidak tersedia |
-| Subscriber | 0 |
+| Metrik                        |                      Hasil |
+| ----------------------------- | -------------------------: |
+| Penayangan                    |                        293 |
+| Penayangan tak dilewati       |             Tidak tersedia |
+| Waktu tonton                  |             Tidak tersedia |
+| Rata-rata durasi tonton       |             Tidak tersedia |
+| Rata-rata persentase ditonton |                     73,49% |
+| Tetap menonton                |                     73,44% |
+| Suka                          |                          6 |
+| Komentar / berbagi            | 1 (0,34%) / Tidak tersedia |
+| Subscriber                    |                          0 |
 
 **Pembacaan data:** Video ini memiliki rata-rata persentase ditonton dan tingkat tetap menonton yang tinggi. Grafik retensi rinci tidak tersedia, sehingga bagian cerita yang paling kuat belum dapat ditentukan dari kurva retensi. Penayangan relatif rendah karena baru diunggah pada 26 Desember 2026.
 
 **Pola yang layak diuji:**
+
 - Angkat peninggalan, prasasti, artefak, lokasi, atau dokumen sejarah yang menyimpan pertanyaan menarik.
 - Gunakan ketegangan yang bersumber dari fakta, misalnya asal-usul, perpindahan, nasib, perubahan fungsi, atau makna sebuah peninggalan.
 - Berikan konteks sejarah yang cukup agar penonton memahami mengapa objek tersebut penting.
 - Akhiri dengan status, arti, atau persoalan yang benar-benar dapat dijelaskan oleh bukti.
 
 **Standar produksi:**
+
 - Hook dapat dimulai dari kejanggalan atau pertanyaan spesifik tentang peninggalan.
 - Susun cerita dari objek atau fakta menarik menuju konteks, bukti, perjalanan sejarah, dan arti pentingnya.
 - Gunakan visual artefak, prasasti, peta, lokasi, dan rekonstruksi yang dibedakan dengan jelas.
@@ -153,30 +155,32 @@ Kategori ditetapkan berdasarkan **fokus utama cerita**. Satu video boleh memilik
 
 ### 4.2 Sejarah tokoh, kerajaan, dan kekuasaan Nusantara
 
-**Konten benchmark awal:** *Gajah Mada dan Sumpah Palapa: Apa yang Tercatat dalam Sejarah?*  
+**Konten benchmark awal:** _Gajah Mada dan Sumpah Palapa: Apa yang Tercatat dalam Sejarah?_  
 **ID video:** `ahf2pU9_4fk`  
 **Durasi video:** 02:08  
 **Jendela pengukuran:** 11 jam pertama
 
-| Metrik | Hasil |
-|---|---:|
-| Penayangan | 1.028 |
-| Waktu tonton | Tidak tersedia |
-| Rata-rata durasi tonton | Tidak tersedia |
-| Rata-rata persentase ditonton | 81,62% |
-| Tetap menonton | 72,22% |
-| Suka | 12 |
-| Subscriber | 0 |
+| Metrik                        |          Hasil |
+| ----------------------------- | -------------: |
+| Penayangan                    |          1.028 |
+| Waktu tonton                  | Tidak tersedia |
+| Rata-rata durasi tonton       | Tidak tersedia |
+| Rata-rata persentase ditonton |         81,62% |
+| Tetap menonton                |         72,22% |
+| Suka                          |             12 |
+| Subscriber                    |              0 |
 
 **Pembacaan data:** Retensi rata-rata 81,62% merupakan yang tertinggi pada laporan. Jumlah penayangannya relatif rendah dalam kelompok tersebut, tetapi hal itu tidak menghapus sinyal positif pada durasi tonton. Data penayangan tak dilewati dan rasio interaksi rinci tidak tersedia dalam laporan.
 
 **Pola yang layak diuji:**
+
 - Bangun cerita melalui keputusan tokoh, tujuan, konflik, strategi, atau dampaknya.
 - Bedakan hal yang tercatat dalam sumber sejarah dari kisah populer yang berkembang kemudian.
 - Gunakan satu pertanyaan utama, misalnya apa yang sebenarnya diketahui dari sebuah sumpah, keputusan, atau peristiwa.
 - Jelaskan hubungan antara tindakan tokoh dan konteks politik pada zamannya.
 
 **Standar produksi:**
+
 - Buka dengan keputusan, pernyataan, konflik, atau konsekuensi yang paling menarik.
 - Perkenalkan tokoh dan konteks seperlunya, lalu kembangkan konflik dan bukti secara berurutan.
 - Gunakan peta wilayah, garis waktu, ilustrasi tokoh, dan visual kerajaan secara konsisten.
@@ -186,34 +190,36 @@ Kategori ditetapkan berdasarkan **fokus utama cerita**. Satu video boleh memilik
 
 ### 4.3 Sejarah Indonesia dan peristiwa nasional
 
-**Konten benchmark awal:** *Proklamasi 17 Agustus 1945: Soekarno Baca Naskah di Pegangsaan Timur*  
+**Konten benchmark awal:** _Proklamasi 17 Agustus 1945: Soekarno Baca Naskah di Pegangsaan Timur_  
 **ID video:** `-rbLl2FHnQc`  
 **Dipublikasikan:** 26 Desember 2026, 01:00  
 **Jendela pengukuran:** 11 jam pertama
 
-| Metrik | Hasil |
-|---|---:|
-| Penayangan | 1.368 |
-| Penayangan tak dilewati | Tidak tersedia |
-| Waktu tonton | Tidak tersedia |
-| Rata-rata durasi tonton | Tidak tersedia |
-| Rata-rata persentase ditonton | 66,51% |
-| Tetap menonton | 59,67% |
-| Suka | 19 (1,39%) |
-| Komentar / berbagi | 1 (0,07%) / Tidak tersedia |
-| Subscriber | +1 (0,07%) |
+| Metrik                        |                      Hasil |
+| ----------------------------- | -------------------------: |
+| Penayangan                    |                      1.368 |
+| Penayangan tak dilewati       |             Tidak tersedia |
+| Waktu tonton                  |             Tidak tersedia |
+| Rata-rata durasi tonton       |             Tidak tersedia |
+| Rata-rata persentase ditonton |                     66,51% |
+| Tetap menonton                |                     59,67% |
+| Suka                          |                 19 (1,39%) |
+| Komentar / berbagi            | 1 (0,07%) / Tidak tersedia |
+| Subscriber                    |                 +1 (0,07%) |
 
 **Sumber traffic yang dilaporkan:** Shorts feed; YouTube Search.
 
 **Catatan retensi:** Grafik retensi tidak tersedia dalam detail. Data menunjukkan penayangan tertinggi di antara semua Shorts karena konten sejarah nasional dengan daya tarik lebar.
 
 **Pola yang layak diuji:**
+
 - Pilih satu momen, keputusan, dokumen, tokoh, atau detail yang mengubah jalannya peristiwa.
 - Mulai dari detail paling kuat, kemudian jelaskan konteks dan urutan kejadian secukupnya.
 - Buat kronologi akurat tanpa mengubah urutan demi efek dramatis.
 - Manfaatkan dokumen, foto, rekaman, lokasi, dan arsip yang relevan.
 
 **Standar produksi:**
+
 - Sampaikan tanggal, tempat, dan pelaku secara jelas jika diperlukan untuk memahami peristiwa.
 - Gunakan garis waktu dan visual arsip untuk membedakan tahap peristiwa.
 - Periksa ejaan nama, tanggal, lokasi, naskah dokumen, dan atribusi foto atau rekaman.
@@ -223,31 +229,33 @@ Kategori ditetapkan berdasarkan **fokus utama cerita**. Satu video boleh memilik
 
 ### 4.4 Sejarah dunia dan arkeologi
 
-**Konten benchmark awal:** *Madu Ribuan Tahun Masih Bisa Dimakan? Fakta vs Mitos Makam Mesir*  
+**Konten benchmark awal:** _Madu Ribuan Tahun Masih Bisa Dimakan? Fakta vs Mitos Makam Mesir_  
 **ID video:** `J2Vy7eAKDdY`  
 **Dipublikasikan:** 23 Desember 2026, 01:35  
 **Jendela pengukuran:** 11 jam pertama
 
-| Metrik | Hasil |
-|---|---:|
-| Penayangan | 1.273 |
-| Penayangan tak dilewati | Tidak tersedia |
-| Waktu tonton | Tidak tersedia |
-| Rata-rata durasi tonton | Tidak tersedia |
-| Rata-rata persentase ditonton | 49,23% |
-| Tetap menonton | 67,01% |
-| Suka | 19 |
-| Komentar / berbagi / subscriber | 0 / 0 / 0 |
+| Metrik                          |          Hasil |
+| ------------------------------- | -------------: |
+| Penayangan                      |          1.273 |
+| Penayangan tak dilewati         | Tidak tersedia |
+| Waktu tonton                    | Tidak tersedia |
+| Rata-rata durasi tonton         | Tidak tersedia |
+| Rata-rata persentase ditonton   |         49,23% |
+| Tetap menonton                  |         67,01% |
+| Suka                            |             19 |
+| Komentar / berbagi / subscriber |      0 / 0 / 0 |
 
 **Pembacaan data:** Tingkat tetap menonton relatif tinggi, tetapi rata-rata persentase ditonton berada di bawah beberapa video lain. Ini memberi ruang untuk menguji penyampaian jawaban yang lebih cepat dan alur yang lebih rapat.
 
 **Pola yang layak diuji:**
+
 - Gunakan pertanyaan yang mempertemukan klaim populer dengan bukti arkeologi atau sains.
 - Pisahkan apa yang benar-benar ditemukan, apa yang ditafsirkan peneliti, dan apa yang hanya menjadi cerita populer.
 - Jelaskan batas bukti: temuan bahwa sesuatu masih tersisa atau terawetkan tidak otomatis membuktikan bahwa benda tersebut aman dikonsumsi.
 - Sampaikan konteks tempat dan periode agar fakta tidak terlepas dari sejarahnya.
 
 **Standar produksi:**
+
 - Buka dengan pertanyaan atau klaim yang sedang diuji.
 - Tampilkan bukti dan penjelasannya sebelum memperluas konteks.
 - Gunakan visual artefak, makam, lokasi, peta, dan rekonstruksi yang sesuai periode.
@@ -257,31 +265,33 @@ Kategori ditetapkan berdasarkan **fokus utama cerita**. Satu video boleh memilik
 
 ### 4.5 Sains dan teknologi terapan
 
-**Konten benchmark awal:** *Air Laut Menjadi Air Tawar: Bagaimana Desalinasi Bekerja*  
+**Konten benchmark awal:** _Air Laut Menjadi Air Tawar: Bagaimana Desalinasi Bekerja_  
 **ID video:** `FwfGYD9tVWM`  
 **Dipublikasikan:** 24 Desember 2026, 01:47  
 **Jendela pengukuran:** 11 jam pertama
 
-| Metrik | Hasil |
-|---|---:|
-| Penayangan | 1.288 |
-| Penayangan tak dilewati | Tidak tersedia |
-| Waktu tonton | Tidak tersedia |
-| Rata-rata durasi tonton | Tidak tersedia |
-| Rata-rata persentase ditonton | 64,04% |
-| Tetap menonton | 63,37% |
-| Suka | 16 (1,24%) |
-| Subscriber | +3 (0,23%) |
+| Metrik                        |          Hasil |
+| ----------------------------- | -------------: |
+| Penayangan                    |          1.288 |
+| Penayangan tak dilewati       | Tidak tersedia |
+| Waktu tonton                  | Tidak tersedia |
+| Rata-rata durasi tonton       | Tidak tersedia |
+| Rata-rata persentase ditonton |         64,04% |
+| Tetap menonton                |         63,37% |
+| Suka                          |     16 (1,24%) |
+| Subscriber                    |     +3 (0,23%) |
 
 **Pembacaan data:** Video ini menghasilkan **+3 subscriber**, jumlah tertinggi di antara sembilan Shorts pada laporan. Rata-rata persentase ditonton juga berada di atas median sederhana sembilan video. Data ini menjadikannya benchmark awal yang kuat untuk menguji penyampaian sains terapan, khususnya kemampuan menarik subscriber.
 
 **Pola yang layak diuji:**
+
 - Mulai dari masalah yang dekat dengan kehidupan atau hasil yang mudah dibayangkan.
 - Jelaskan mekanisme melalui tahapan sebab-akibat yang sederhana.
 - Gunakan perbandingan visual untuk menjelaskan proses yang tidak mudah terlihat.
 - Akhiri dengan hasil, manfaat, keterbatasan, atau konsekuensi teknologi tersebut.
 
 **Standar produksi:**
+
 - Pastikan istilah teknis dijelaskan dengan bahasa sederhana tanpa mengubah maknanya.
 - Visualisasikan input, proses, dan output secara berurutan.
 - Periksa angka, satuan, efisiensi, batas penggunaan, dan dampak lingkungan dari sumber tepercaya.
@@ -291,29 +301,31 @@ Kategori ditetapkan berdasarkan **fokus utama cerita**. Satu video boleh memilik
 
 ### 4.6 Fenomena alam dan ilmu pengetahuan
 
-**Konten benchmark awal untuk pembelajaran perbaikan:** *Mengapa Air Tidak Membasahi Daun Talas? Fenomena Superhidropobik Ternyata Begini #edukasi*  
+**Konten benchmark awal untuk pembelajaran perbaikan:** _Mengapa Air Tidak Membasahi Daun Talas? Fenomena Superhidropobik Ternyata Begini #edukasi_  
 **ID video:** `7xGJsFrzU8Y`  
 **Durasi video:** 01:19  
 **Jendela pengukuran:** 11 jam pertama
 
-| Metrik | Hasil |
-|---|---:|
-| Penayangan | 1.253 |
-| Rata-rata durasi tonton | Tidak tersedia |
-| Rata-rata persentase ditonton | 35,19% |
-| Tetap menonton | 58,07% |
-| Suka | 16 |
-| Subscriber | +2 |
+| Metrik                        |          Hasil |
+| ----------------------------- | -------------: |
+| Penayangan                    |          1.253 |
+| Rata-rata durasi tonton       | Tidak tersedia |
+| Rata-rata persentase ditonton |         35,19% |
+| Tetap menonton                |         58,07% |
+| Suka                          |             16 |
+| Subscriber                    |             +2 |
 
 **Pembacaan data:** Video ini memiliki rata-rata persentase ditonton 35,19%, termasuk yang terendah pada kelompok. Namun, video memperoleh +2 subscriber. Data ini menunjukkan bahwa topik masih dapat menghasilkan subscriber, tetapi pembukaan dan kesinambungan penjelasan perlu diuji ulang.
 
 **Pola perbaikan yang perlu diuji:**
+
 - Perlihatkan fenomena secara langsung sebelum masuk ke penjelasan.
 - Gunakan pertanyaan spesifik yang muncul dari apa yang terlihat.
 - Jelaskan mekanisme ilmiah melalui satu atau dua konsep utama, bukan terlalu banyak istilah sekaligus.
 - Hubungkan setiap istilah dengan demonstrasi atau visual yang mudah dipahami.
 
 **Standar produksi:**
+
 - Tampilkan contoh nyata atau simulasi yang akurat sejak awal.
 - Jelaskan istilah seperti hidrofobik atau superhidrofobik hanya ketika diperlukan.
 - Susun visual dari fenomena, penyebab, mekanisme, lalu penerapan atau kesimpulan.
@@ -323,29 +335,31 @@ Kategori ditetapkan berdasarkan **fokus utama cerita**. Satu video boleh memilik
 
 ### 4.7 Seni dan budaya
 
-**Konten benchmark untuk pembelajaran perbaikan:** *Angklung: Alat Musik Bambu yang Mengajarkan Harmoni #edukasi*  
+**Konten benchmark untuk pembelajaran perbaikan:** _Angklung: Alat Musik Bambu yang Mengajarkan Harmoni #edukasi_  
 **ID video:** `Q99QGuza9eg`  
 **Durasi video:** 01:35  
 **Jendela pengukuran:** 11 jam pertama
 
-| Metrik | Hasil |
-|---|---:|
-| Penayangan | 1.261 |
-| Rata-rata durasi tonton | Tidak tersedia |
-| Rata-rata persentase ditonton | 33,17% |
-| Tetap menonton | 63,95% |
-| Suka | 8 (0,63%) |
-| Subscriber | 0 |
+| Metrik                        |          Hasil |
+| ----------------------------- | -------------: |
+| Penayangan                    |          1.261 |
+| Rata-rata durasi tonton       | Tidak tersedia |
+| Rata-rata persentase ditonton |         33,17% |
+| Tetap menonton                |         63,95% |
+| Suka                          |      8 (0,63%) |
+| Subscriber                    |              0 |
 
 **Pembacaan data:** Video memiliki rata-rata persentase ditonton terendah pada sembilan Shorts. Tingkat tetap menonton 63,95% menunjukkan bahwa keputusan untuk berhenti atau melanjutkan menonton tidak menjelaskan seluruh persoalan retensi.
 
 **Pola perbaikan yang perlu diuji:**
+
 - Tampilkan suara, gerakan, atau keunikan alat/seni sejak awal.
 - Angkat satu hal yang membuat budaya tersebut berbeda, lalu jelaskan makna dan konteksnya.
 - Seimbangkan daya tarik visual dengan informasi tentang fungsi, sejarah, teknik, atau nilai budaya.
 - Gunakan demonstrasi atau contoh langsung sebelum penjelasan yang lebih abstrak.
 
 **Standar produksi:**
+
 - Periksa istilah lokal, asal-usul, fungsi, teknik, dan konteks budaya melalui sumber yang dapat dipertanggungjawabkan.
 - Tampilkan cara kerja atau bentuk seni dengan visual yang benar.
 - Hindari menggeneralisasi satu tradisi untuk seluruh daerah atau kelompok.
@@ -355,31 +369,33 @@ Kategori ditetapkan berdasarkan **fokus utama cerita**. Satu video boleh memilik
 
 ### 4.8 Kisah perjalanan dan kehidupan manusia
 
-**Konten benchmark untuk pembelajaran perbaikan:** *Berangkat Haji, Baru Pulang 29 Tahun Kemudian!*  
+**Konten benchmark untuk pembelajaran perbaikan:** _Berangkat Haji, Baru Pulang 29 Tahun Kemudian!_  
 **ID video:** `RMfxk30WyXs`  
 **Durasi video:** 00:59  
 **Jendela pengukuran:** 11 jam pertama
 
-| Metrik | Hasil |
-|---|---:|
-| Penayangan | 1.289 |
-| Penayangan tak dilewati | Tidak tersedia |
-| Waktu tonton | Tidak tersedia |
-| Rata-rata durasi tonton | Tidak tersedia |
-| Rata-rata persentase ditonton | 43,53% |
-| Tetap menonton | 51,21% |
-| Suka | 7 (0,54%) |
-| Komentar / berbagi / subscriber | 0 / 0 / 0 |
+| Metrik                          |          Hasil |
+| ------------------------------- | -------------: |
+| Penayangan                      |          1.289 |
+| Penayangan tak dilewati         | Tidak tersedia |
+| Waktu tonton                    | Tidak tersedia |
+| Rata-rata durasi tonton         | Tidak tersedia |
+| Rata-rata persentase ditonton   |         43,53% |
+| Tetap menonton                  |         51,21% |
+| Suka                            |      7 (0,54%) |
+| Komentar / berbagi / subscriber |      0 / 0 / 0 |
 
 **Pembacaan data:** Tingkat tetap menonton 51,21% merupakan yang terendah pada sembilan Shorts. Rata-rata persentase ditonton 43,53% juga relatif rendah. Judul memiliki rentang waktu yang kuat sebagai pemancing rasa ingin tahu, tetapi pembukaan harus segera menjelaskan konflik dan memastikan cerita memenuhi janji judul.
 
 **Pola perbaikan yang perlu diuji:**
+
 - Buka dengan situasi atau konsekuensi paling tidak biasa yang benar-benar terjadi.
 - Perjelas siapa tokohnya, apa tujuan atau perjalanannya, dan mengapa perjalanan berlangsung lama.
 - Susun perubahan keadaan secara kronologis dan pilih hanya kejadian yang penting.
 - Berikan payoff yang menjelaskan bagaimana perjalanan berakhir dan apa yang terjadi pada tokoh.
 
 **Standar produksi:**
+
 - Verifikasi kisah melalui sumber yang dapat dipercaya; periksa identitas, tanggal, durasi, dan detail perjalanan.
 - Bedakan fakta terdokumentasi dari bagian yang hanya diceritakan ulang.
 - Jaga martabat tokoh dan pihak yang terlibat; jangan mengeksploitasi penderitaan demi dramatisasi.
@@ -391,18 +407,18 @@ Kategori ditetapkan berdasarkan **fokus utama cerita**. Satu video boleh memilik
 
 Semua angka berikut adalah data aktual sejak publikasi, kecuali jika kolom menyatakan lain. Data demografi per video (gender dan usia) **tidak tersedia**; hanya tersedia pada level kanal (lihat bagian 3.1).
 
-| Konten | Kategori | Tgl Publikasi | Jenis | Penayangan | Suka | Komentar | Rata-rata ditonton | Tetap menonton | Subscriber | Gender | Usia |
-|---|---|---|---|---:|---:|---:|---:|---:|---:|---|---|
-| Proklamasi 17 Agustus 1945: Soekarno Baca Naskah di Pegangsaan Timur | Sejarah Indonesia | 26 Des 2026 | Shorts | 1.368 | 19 | 1 | 66,51% | 59,67% | +1 | Tidak tersedia | Tidak tersedia |
-| Berangkat Haji, Baru Pulang 29 Tahun Kemudian! | Kisah manusia | 25 Des 2026 | Shorts | 1.289 | 7 | 0 | 43,53% | 51,21% | 0 | Tidak tersedia | Tidak tersedia |
-| Air Laut Menjadi Air Tawar: Bagaimana Desalinasi Bekerja | Sains/teknologi | 24 Des 2026 | Shorts | 1.288 | 16 | 0 | 64,04% | 63,37% | +3 | Tidak tersedia | Tidak tersedia |
-| Madu Ribuan Tahun Masih Bisa Dimakan? Fakta vs Mitos Makam Mesir | Sejarah dunia/arkeologi | 23 Des 2026 | Shorts | 1.273 | 19 | 0 | 49,23% | 67,01% | 0 | Tidak tersedia | Tidak tersedia |
-| Angklung: Alat Musik Bambu yang Mengajarkan Harmoni #edukasi | Seni/budaya | 24 Des 2026 | Shorts | 1.261 | 8 | 0 | 33,17% | 63,95% | 0 | Tidak tersedia | Tidak tersedia |
-| Mengapa Air Tidak Membasahi Daun Talas? Fenomena Superhidropobik Ternyata Begini #edukasi | Fenomena alam/sains | 24 Des 2026 | Shorts | 1.253 | 16 | 0 | 35,19% | 58,07% | +2 | Tidak tersedia | Tidak tersedia |
-| Gajah Mada dan Sumpah Palapa: Apa yang Tercatat dalam Sejarah? | Sejarah tokoh/kerajaan | 26 Des 2026 | Shorts | 1.028 | 12 | 0 | 81,62% | 72,22% | 0 | Tidak tersedia | Tidak tersedia |
-| Besok yang Tidak Pernah Datang | Kisah manusia | 26 Des 2026 | Shorts | 534 | 4 | 0 | 44,78% | 55,27% | 0 | Tidak tersedia | Tidak tersedia |
-| Prasasti Pucangan: Batu Jawa di Kolkata, Masih Belum Pulang | Sejarah Nusantara | 26 Des 2026 | Shorts | 293 | 6 | 1 | 73,49% | 73,44% | 0 | Tidak tersedia | Tidak tersedia |
-| Proklamasi 17 Agustus 1945: Soekarno Baca Naskah di Pegangsaan Timur | Sejarah Indonesia | 24 Des 2026 | Video panjang | 0 | 0 | 0 | Tidak tersedia | Tidak tersedia | 0 | Tidak tersedia | Tidak tersedia |
+| Konten                                                                                    | Kategori                | Tgl Publikasi | Jenis         | Penayangan | Suka | Komentar | Rata-rata ditonton | Tetap menonton | Subscriber | Gender         | Usia           |
+| ----------------------------------------------------------------------------------------- | ----------------------- | ------------- | ------------- | ---------: | ---: | -------: | -----------------: | -------------: | ---------: | -------------- | -------------- |
+| Proklamasi 17 Agustus 1945: Soekarno Baca Naskah di Pegangsaan Timur                      | Sejarah Indonesia       | 26 Des 2026   | Shorts        |      1.368 |   19 |        1 |             66,51% |         59,67% |         +1 | Tidak tersedia | Tidak tersedia |
+| Berangkat Haji, Baru Pulang 29 Tahun Kemudian!                                            | Kisah manusia           | 25 Des 2026   | Shorts        |      1.289 |    7 |        0 |             43,53% |         51,21% |          0 | Tidak tersedia | Tidak tersedia |
+| Air Laut Menjadi Air Tawar: Bagaimana Desalinasi Bekerja                                  | Sains/teknologi         | 24 Des 2026   | Shorts        |      1.288 |   16 |        0 |             64,04% |         63,37% |         +3 | Tidak tersedia | Tidak tersedia |
+| Madu Ribuan Tahun Masih Bisa Dimakan? Fakta vs Mitos Makam Mesir                          | Sejarah dunia/arkeologi | 23 Des 2026   | Shorts        |      1.273 |   19 |        0 |             49,23% |         67,01% |          0 | Tidak tersedia | Tidak tersedia |
+| Angklung: Alat Musik Bambu yang Mengajarkan Harmoni #edukasi                              | Seni/budaya             | 24 Des 2026   | Shorts        |      1.261 |    8 |        0 |             33,17% |         63,95% |          0 | Tidak tersedia | Tidak tersedia |
+| Mengapa Air Tidak Membasahi Daun Talas? Fenomena Superhidropobik Ternyata Begini #edukasi | Fenomena alam/sains     | 24 Des 2026   | Shorts        |      1.253 |   16 |        0 |             35,19% |         58,07% |         +2 | Tidak tersedia | Tidak tersedia |
+| Gajah Mada dan Sumpah Palapa: Apa yang Tercatat dalam Sejarah?                            | Sejarah tokoh/kerajaan  | 26 Des 2026   | Shorts        |      1.028 |   12 |        0 |             81,62% |         72,22% |          0 | Tidak tersedia | Tidak tersedia |
+| Besok yang Tidak Pernah Datang                                                            | Kisah manusia           | 26 Des 2026   | Shorts        |        534 |    4 |        0 |             44,78% |         55,27% |          0 | Tidak tersedia | Tidak tersedia |
+| Prasasti Pucangan: Batu Jawa di Kolkata, Masih Belum Pulang                               | Sejarah Nusantara       | 26 Des 2026   | Shorts        |        293 |    6 |        1 |             73,49% |         73,44% |          0 | Tidak tersedia | Tidak tersedia |
+| Proklamasi 17 Agustus 1945: Soekarno Baca Naskah di Pegangsaan Timur                      | Sejarah Indonesia       | 24 Des 2026   | Video panjang |          0 |    0 |        0 |     Tidak tersedia | Tidak tersedia |          0 | Tidak tersedia | Tidak tersedia |
 
 ### 5.1 Pelajaran lintas kategori
 
@@ -418,7 +434,7 @@ Semua angka berikut adalah data aktual sejak publikasi, kecuali jika kolom menya
 
 ## 6. Video panjang: status evaluasi terpisah
 
-**Video:** *Proklamasi 17 Agustus 1945: Soekarno Baca Naskah di Pegangsaan Timur*  
+**Video:** _Proklamasi 17 Agustus 1945: Soekarno Baca Naskah di Pegangsaan Timur_  
 **ID video:** `xccbKc3umx4`  
 **Dipublikasikan:** 24 Desember 2026, 03:24
 
@@ -517,17 +533,17 @@ AI tidak perlu memindai seluruh arsip konten populer setiap kali bekerja. Periks
 
 Katalog ini menghubungkan statistik Analytics dengan bahan produksi asli. Judul dan ID video di bawah berasal dari laporan Analytics. **Lokasi folder produksi belum tercantum dalam laporan sumber**, sehingga AI harus menemukannya di folder proyek yang tersedia dan mencatat path relatif yang benar setelah diverifikasi. Jangan membuat path berdasarkan perkiraan.
 
-| Kategori | Konten rujukan | ID video | Peran benchmark | Lokasi folder produksi |
-|---|---|---|---|---|
-| Sejarah Nusantara dan peninggalan sejarah | Prasasti Pucangan: Batu Jawa di Kolkata, Masih Belum Pulang | `s50LdJ8W7mc` | Retensi rata-rata 73,49%; tetap menonton 73,44%; 293 penayangan | Belum dipetakan; cari dan verifikasi |
-| Sejarah tokoh, kerajaan, dan kekuasaan Nusantara | Gajah Mada dan Sumpah Palapa: Apa yang Tercatat dalam Sejarah? | `ahf2pU9_4fk` | Retensi rata-rata 81,62%; tetap menonton 72,22%; 1.028 penayangan | Belum dipetakan; cari dan verifikasi |
-| Sejarah Indonesia dan peristiwa nasional | Proklamasi 17 Agustus 1945: Soekarno Baca Naskah di Pegangsaan Timur (Shorts) | `-rbLl2FHnQc` | Penayangan tertinggi 1.368; retensi 66,51%; +1 subscriber | Belum dipetakan; cari dan verifikasi |
-| Sejarah dunia dan arkeologi | Madu Ribuan Tahun Masih Bisa Dimakan? Fakta vs Mitos Makam Mesir | `J2Vy7eAKDdY` | Pembanding cerita fakta versus mitos; retensi 49,23%; 67,01% tetap menonton | Belum dipetakan; cari dan verifikasi |
-| Sains dan teknologi terapan | Air Laut Menjadi Air Tawar: Bagaimana Desalinasi Bekerja | `FwfGYD9tVWM` | Konversi subscriber tertinggi: +3; retensi 64,04%; 1.288 penayangan | Belum dipetakan; cari dan verifikasi |
-| Fenomena alam dan ilmu pengetahuan | Mengapa Air Tidak Membasahi Daun Talas? Fenomena Superhidropobik Ternyata Begini | `7xGJsFrzU8Y` | Bahan pembelajaran perbaikan; retensi 35,19%; +2 subscriber | Belum dipetakan; cari dan verifikasi |
-| Seni dan budaya | Angklung: Alat Musik Bambu yang Mengajarkan Harmoni | `Q99QGuza9eg` | Bahan pembelajaran perbaikan; retensi 33,17%; 63,95% tetap menonton | Belum dipetakan; cari dan verifikasi |
-| Kisah perjalanan dan kehidupan manusia | Berangkat Haji, Baru Pulang 29 Tahun Kemudian! | `RMfxk30WyXs` | Bahan pembelajaran perbaikan; tetap menonton 51,21%; 1.289 penayangan | Belum dipetakan; cari dan verifikasi |
-| Video panjang (belum bernilai) | Proklamasi 17 Agustus 1945: Soekarno Baca Naskah di Pegangsaan Timur (panjang) | `xccbKc3umx4` | 0 penayangan; 62 impressions; CTR 0% | Belum dipetakan; cari dan verifikasi |
+| Kategori                                         | Konten rujukan                                                                   | ID video      | Peran benchmark                                                             | Lokasi folder produksi               |
+| ------------------------------------------------ | -------------------------------------------------------------------------------- | ------------- | --------------------------------------------------------------------------- | ------------------------------------ |
+| Sejarah Nusantara dan peninggalan sejarah        | Prasasti Pucangan: Batu Jawa di Kolkata, Masih Belum Pulang                      | `s50LdJ8W7mc` | Retensi rata-rata 73,49%; tetap menonton 73,44%; 293 penayangan             | Belum dipetakan; cari dan verifikasi |
+| Sejarah tokoh, kerajaan, dan kekuasaan Nusantara | Gajah Mada dan Sumpah Palapa: Apa yang Tercatat dalam Sejarah?                   | `ahf2pU9_4fk` | Retensi rata-rata 81,62%; tetap menonton 72,22%; 1.028 penayangan           | Belum dipetakan; cari dan verifikasi |
+| Sejarah Indonesia dan peristiwa nasional         | Proklamasi 17 Agustus 1945: Soekarno Baca Naskah di Pegangsaan Timur (Shorts)    | `-rbLl2FHnQc` | Penayangan tertinggi 1.368; retensi 66,51%; +1 subscriber                   | Belum dipetakan; cari dan verifikasi |
+| Sejarah dunia dan arkeologi                      | Madu Ribuan Tahun Masih Bisa Dimakan? Fakta vs Mitos Makam Mesir                 | `J2Vy7eAKDdY` | Pembanding cerita fakta versus mitos; retensi 49,23%; 67,01% tetap menonton | Belum dipetakan; cari dan verifikasi |
+| Sains dan teknologi terapan                      | Air Laut Menjadi Air Tawar: Bagaimana Desalinasi Bekerja                         | `FwfGYD9tVWM` | Konversi subscriber tertinggi: +3; retensi 64,04%; 1.288 penayangan         | Belum dipetakan; cari dan verifikasi |
+| Fenomena alam dan ilmu pengetahuan               | Mengapa Air Tidak Membasahi Daun Talas? Fenomena Superhidropobik Ternyata Begini | `7xGJsFrzU8Y` | Bahan pembelajaran perbaikan; retensi 35,19%; +2 subscriber                 | Belum dipetakan; cari dan verifikasi |
+| Seni dan budaya                                  | Angklung: Alat Musik Bambu yang Mengajarkan Harmoni                              | `Q99QGuza9eg` | Bahan pembelajaran perbaikan; retensi 33,17%; 63,95% tetap menonton         | Belum dipetakan; cari dan verifikasi |
+| Kisah perjalanan dan kehidupan manusia           | Berangkat Haji, Baru Pulang 29 Tahun Kemudian!                                   | `RMfxk30WyXs` | Bahan pembelajaran perbaikan; tetap menonton 51,21%; 1.289 penayangan       | Belum dipetakan; cari dan verifikasi |
+| Video panjang (belum bernilai)                   | Proklamasi 17 Agustus 1945: Soekarno Baca Naskah di Pegangsaan Timur (panjang)   | `xccbKc3umx4` | 0 penayangan; 62 impressions; CTR 0%                                        | Belum dipetakan; cari dan verifikasi |
 
 **Panduan pemilihan rujukan:**
 
@@ -564,24 +580,31 @@ Gunakan struktur berikut ketika kategori baru ditambahkan atau standar kategori 
 [Penayangan, penayangan tak dilewati, waktu tonton, rata-rata durasi, rata-rata persentase ditonton, tetap menonton, suka, komentar, berbagi, subscriber, dan sumber traffic bila tersedia.]
 
 **Temuan yang didukung data:**
+
 - [Tuliskan hal yang benar-benar terlihat pada data.]
 
 **Hipotesis yang perlu diuji:**
+
 - [Tuliskan dugaan pola atau penyebab yang belum terbukti.]
 
 **Standar ide dan riset:**
+
 - [Karakteristik topik, pertanyaan utama, bukti, dan sumber.]
 
 **Standar hook dan storytelling:**
+
 - [Cara membuka, mengembangkan, dan menyelesaikan cerita.]
 
 **Standar naskah, visual, dan audio:**
+
 - [Ketentuan khusus kategori.]
 
 **Hal yang harus dihindari:**
+
 - [Kesalahan faktual, naratif, visual, atau audio.]
 
 **Checklist produksi:**
+
 - [ ] Topik sesuai definisi kategori.
 - [ ] Sudut cerita jelas dan berbeda dari konten sebelumnya.
 - [ ] Fakta utama sudah diverifikasi.

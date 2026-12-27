@@ -13,13 +13,13 @@ Status: Menunggu pilihan pengguna
 
 Status: Menunggu pilihan pengguna
 
-| Voice | Gender | Persona | Pitch | Alasan cocok untuk naskah ini |
-| ----- | ------ | ------- | ----- | ----------------------------- |
-| Riko | Laki-laki | Confident and clear | Deep | Penceritaan sejarah yang berwibawa, cocok untuk dokumenter arkeologi. |
-| Charon | Laki-laki | Informative | Lower | Dokumenter dan penjelasan sejarah, nada informatif yang tenang. |
-| Orus | Laki-laki | Firm | Lower middle | Narasi tegas dan meyakinkan, cocok untuk menyampaikan fakta temuan kapal kuno. |
-| Tari | Perempuan | Confident and clear | Medium | Narator informatif dan percaya diri, alternatif gender perempuan. |
-| Gacrux | Perempuan | Mature | Middle | Dokumenter dengan kesan dewasa, cocok untuk materi sejarah. |
+| Voice  | Gender    | Persona             | Pitch        | Alasan cocok untuk naskah ini                                                  |
+| ------ | --------- | ------------------- | ------------ | ------------------------------------------------------------------------------ |
+| Riko   | Laki-laki | Confident and clear | Deep         | Penceritaan sejarah yang berwibawa, cocok untuk dokumenter arkeologi.          |
+| Charon | Laki-laki | Informative         | Lower        | Dokumenter dan penjelasan sejarah, nada informatif yang tenang.                |
+| Orus   | Laki-laki | Firm                | Lower middle | Narasi tegas dan meyakinkan, cocok untuk menyampaikan fakta temuan kapal kuno. |
+| Tari   | Perempuan | Confident and clear | Medium       | Narator informatif dan percaya diri, alternatif gender perempuan.              |
+| Gacrux | Perempuan | Mature              | Middle       | Dokumenter dengan kesan dewasa, cocok untuk materi sejarah.                    |
 
 Rekomendasi utama untuk diuji: Riko (karakter percaya diri dan jelas, pitch deep, sesuai kategori dokumenter/sejarah di referensi-voice.md).
 

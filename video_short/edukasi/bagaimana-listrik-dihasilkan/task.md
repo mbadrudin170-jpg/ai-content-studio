@@ -24,28 +24,28 @@
 
 Status hanya boleh menjadi **SELESAI** setelah hasil tugas diperiksa dan bukti penyelesaiannya dicatat. Keberadaan file saja tidak membuktikan tugas selesai.
 
-| ID    | Task                                                  | Status                 | Artefak atau bukti                                                                               |
-| ----- | ----------------------------------------------------- | ---------------------- | ------------------------------------------------------------------------------------------------ |
-| `T00` | Persiapan folder dan task.md                          | **SELESAI**            | task.md                                                                                          |
-| `T01` | Brief, audiens, dan sudut cerita                      | **SELESAI**            | kerangka.md (brief baris 3–12: pesan utama, audiens, durasi, sumber)                             |
-| `T02` | Riset dan verifikasi fakta                            | **SELESAI**            | riset-sumber.md — 8 klaim K1–K8 Terverifikasi; 5 sumber EIA/DOE dibuka langsung via webfetch     |
-| `T03` | Kerangka cerita                                       | **SELESAI**            | kerangka.md — 7 bagian cocok 6 paragraf naskah.md, klaim terkait sesuai riset                    |
-| `T04` | Naskah master                                         | **SELESAI**            | naskah.md — klaim cocok riset, tanpa elipsis (baik video pendek), tanda baca standar             |
-| `T05` | Konsep audio dan keputusan voice                      | **TERTUNDA**           | konsep-audio.md — 5 kandidat tercantum, voice Belum dipilih, menunggu pemilihan pengguna         |
-| `T06` | Naskah TTS per provider                               | **SELESAI**            | generate-aistudio.md + generate-elevenlabs.md — teks identik naskah.md, format sesuai provider   |
-| `T07` | Arahan visual per adegan                              | **SELESAI**            | arahan-video.md — 7 adegan, kutipan cocok persis naskah, tidak ada narasi tambahan               |
-| `T08` | Arahan animasi dan audio pendukung                    | **SELESAI**            | arahan-animasi.md — pelengkap gerak/musik/ambience/SFX/mixing, tidak menduplikasi storyboard     |
+| ID    | Task                                                  | Status                 | Artefak atau bukti                                                                             |
+| ----- | ----------------------------------------------------- | ---------------------- | ---------------------------------------------------------------------------------------------- |
+| `T00` | Persiapan folder dan task.md                          | **SELESAI**            | task.md                                                                                        |
+| `T01` | Brief, audiens, dan sudut cerita                      | **SELESAI**            | kerangka.md (brief baris 3–12: pesan utama, audiens, durasi, sumber)                           |
+| `T02` | Riset dan verifikasi fakta                            | **SELESAI**            | riset-sumber.md — 8 klaim K1–K8 Terverifikasi; 5 sumber EIA/DOE dibuka langsung via webfetch   |
+| `T03` | Kerangka cerita                                       | **SELESAI**            | kerangka.md — 7 bagian cocok 6 paragraf naskah.md, klaim terkait sesuai riset                  |
+| `T04` | Naskah master                                         | **SELESAI**            | naskah.md — klaim cocok riset, tanpa elipsis (baik video pendek), tanda baca standar           |
+| `T05` | Konsep audio dan keputusan voice                      | **TERTUNDA**           | konsep-audio.md — 5 kandidat tercantum, voice Belum dipilih, menunggu pemilihan pengguna       |
+| `T06` | Naskah TTS per provider                               | **SELESAI**            | generate-aistudio.md + generate-elevenlabs.md — teks identik naskah.md, format sesuai provider |
+| `T07` | Arahan visual per adegan                              | **SELESAI**            | arahan-video.md — 7 adegan, kutipan cocok persis naskah, tidak ada narasi tambahan             |
+| `T08` | Arahan animasi dan audio pendukung                    | **SELESAI**            | arahan-animasi.md — pelengkap gerak/musik/ambience/SFX/mixing, tidak menduplikasi storyboard   |
 | `T09` | Audit kesiapan sebelum generate                       | **TERTUNDA**           | /audit-konten selesai — dokumen LULUS, generate tertunda karena T05 (voice) dan T19            |
-| `T10` | Generate audio voice-over                             | **BELUM DIVERIFIKASI** | aset audio lokal                                                                                 |
-| `T11` | Pemeriksaan hasil audio                               | **BELUM DIVERIFIKASI** | audio final lokal                                                                                |
-| `T12` | Generate visual dan animasi                           | **BELUM DIVERIFIKASI** | aset visual lokal                                                                                |
-| `T13` | Subtitle dan caption tersinkron                       | **BELUM DIVERIFIKASI** | subtitle.srt lokal; caption video                                                                |
-| `T14` | Editing dan perakitan video                           | **BELUM DIVERIFIKASI** | proyek editing lokal                                                                             |
-| `T15` | Pemeriksaan akhir video                               | **BELUM DIMULAI**      | video final lokal                                                                                |
-| `T16` | Metadata publikasi                                    | **SELESAI**            | metadata-publikasi.md — judul/deskripsi/hashtag/tag/kategori cocok naskah dan riset              |
-| `T17` | Publikasi dan pencatatan                              | **BELUM DIMULAI**      | URL publikasi; tanggal unggah                                                                    |
-| `T18` | Evaluasi performa dan pembelajaran                    | **BELUM DIMULAI**      | data analitik; catatan-revisi.md                                                                 |
-| `T19` | Strategi respons penonton (Like, Subscribe, Komentar) | **TERTUNDA**           | task.md T19 — isi masih "[isi]", perlu disusun strategi Like/Subscribe/komentar sesuai isi       |
+| `T10` | Generate audio voice-over                             | **BELUM DIVERIFIKASI** | aset audio lokal                                                                               |
+| `T11` | Pemeriksaan hasil audio                               | **BELUM DIVERIFIKASI** | audio final lokal                                                                              |
+| `T12` | Generate visual dan animasi                           | **BELUM DIVERIFIKASI** | aset visual lokal                                                                              |
+| `T13` | Subtitle dan caption tersinkron                       | **BELUM DIVERIFIKASI** | subtitle.srt lokal; caption video                                                              |
+| `T14` | Editing dan perakitan video                           | **BELUM DIVERIFIKASI** | proyek editing lokal                                                                           |
+| `T15` | Pemeriksaan akhir video                               | **BELUM DIMULAI**      | video final lokal                                                                              |
+| `T16` | Metadata publikasi                                    | **SELESAI**            | metadata-publikasi.md — judul/deskripsi/hashtag/tag/kategori cocok naskah dan riset            |
+| `T17` | Publikasi dan pencatatan                              | **BELUM DIMULAI**      | URL publikasi; tanggal unggah                                                                  |
+| `T18` | Evaluasi performa dan pembelajaran                    | **BELUM DIMULAI**      | data analitik; catatan-revisi.md                                                               |
+| `T19` | Strategi respons penonton (Like, Subscribe, Komentar) | **TERTUNDA**           | task.md T19 — isi masih "[isi]", perlu disusun strategi Like/Subscribe/komentar sesuai isi     |
 
 ## Strategi Respons Penonton (T19)
 
