@@ -184,6 +184,7 @@ Untuk setiap klaim, pastikan:
 - Hitung ulang operasi matematika yang digunakan dalam naskah dan periksa rumus serta sumber angka masukannya.
 - Jangan membuat angka perkiraan tampak seperti angka pasti.
 - Jika angka tidak penting untuk pesan utama atau sumbernya lemah, lebih baik hilangkan.
+- Satu angka konkret diperbolehkan di hook atau judul bila didukung riset dan divalidasi; angka harus difakta-kan melalui `riset-sumber.md` sebelum masuk ke naskah atau metadata.
 
 ### Informasi yang berubah
 
@@ -308,6 +309,7 @@ Pastikan:
 - Informasi lama tidak disajikan sebagai informasi terbaru.
 - Opini, dugaan, prediksi, dan dramatisasi tidak disamarkan sebagai fakta.
 - Hook, judul, teks layar, dan caption tidak membuat klaim yang lebih kuat daripada isi bukti.
+- Judul, hook 0–3 detik pertama, dan teks layar di frame pertama konsisten satu sama lain; janji judul dibayar oleh hook dan payoff di akhir naskah.
 - Catatan sumber tersimpan dan dapat diperiksa ulang.
 - Ketidakpastian atau pertentangan yang belum selesai dinyatakan dengan jelas.
 

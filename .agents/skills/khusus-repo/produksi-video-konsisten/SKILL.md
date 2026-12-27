@@ -276,7 +276,10 @@ Setiap revisi bermakna pada materi suatu konten harus memiliki jejak pembelajara
 - [ ] Tidak ada media biner/video/animasi/gambar/audio di repository; tidak ada folder `shorts/`; media besar tidak diunggah.
 - [ ] Tidak ada commit tanpa persetujuan eksplisit; tidak ada perubahan `.kilo2/kilo2.json`, CI, workflow, file rahasia tanpa instruksi.
 - [ ] Komunikasi dan materi produksi dalam Bahasa Indonesia, tanpa pengisi durasi atau klaim berlebihan.
-- [ ] Audience retention dicek: hook 10–30 detik pertama sudah ada, janji judul/thumbnail terpenuhi di awal, pattern interrupt setiap 30–45 detik, pacing padat tanpa jeda panjang, penutup singkat dengan opsi loop agar penonton bertahan hingga akhir.
+- [ ] Audience retention dicek: hook 0–3 detik pertama sudah ada, janji judul/thumbnail terpenuhi di awal, pattern interrupt setiap 30–45 detik, pacing padat tanpa jeda panjang, penutup singkat dengan opsi loop agar penonton bertahan hingga akhir.
+- [ ] Word budget terpenuhi: sekitar 60–80 kata untuk 30 detik, 120 kata untuk 45 detik, 140–160 kata untuk 60 detik (pada kecepatan ~150 kata/menit), diukur dengan membaca keras-keras.
+- [ ] Payoff mendarat di sekitar 80–90% durasi, bukan di baris terakhir; Next/Loop line ada dan tidak ada sign-off paksa.
+- [ ] Teks layar di frame pertama memperkuat hook; setiap kalimat caption maksimal 6–15 kata; posisi teks aman dari 20% bawah frame dan tepi kanan.
 
 ## Batas repository dan tindakan dilarang
 
@@ -323,7 +326,10 @@ GATE PRODUKSI VIDEO
 [ ] Tiga keluaran: video di luar repo, kode Python di repo, skill referensi per video; pengecualian dinyatakan
 [ ] Revisi: batalkan LULUS bila naskah berubah; audit ulang sebelum generate
 [ ] Shorts: produksi mandiri sebagai default; clipping materi lama hanya bila diminta; tanpa folder shorts/ dan media di repo
-[ ] Retensi: hook 10–30 detik, janji judul/thumbnail, pattern interrupt, pacing padat, penutup singkat/loop dicek sebelum generate
+[ ] Retensi: hook 0–3 detik, janji judul/thumbnail, pattern interrupt, pacing padat, penutup singkat/loop dicek sebelum generate
+[ ] Word budget terpenuhi dan diukur dengan membaca keras-keras
+[ ] Payoff mendarat di 80–90% durasi; Next/Loop line ada, tidak ada sign-off paksa
+[ ] Teks layar di frame pertama memperkuat hook; caption maksimal 6–15 kata
 [ ] Final: no media biner di repo, no commit tanpa izin, status dan batasan jujur
 ```
 

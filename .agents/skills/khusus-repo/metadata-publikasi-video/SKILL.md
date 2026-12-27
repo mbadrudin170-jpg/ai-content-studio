@@ -68,4 +68,4 @@ Buat minimal dua alternatif deskripsi. Deskripsi utama dibuka dengan kalimat yan
 
 ### 5. Uji judul dan deskripsi sebelum final
 
-Periksa alasan menonton, daya tarik, kejelasan untuk orang awam, kesesuaian dengan isi Shorts, pembayaran janji oleh hook, dan kejujuran tanpa hiperbola/clickbait. Simpan satu judul dan deskripsi terpilih sebagai metadata utama serta alternatifnya sebagai bahan pemilihan.
+Periksa alasan menonton, daya tarik, kejelasan untuk orang awam, kesesuaian dengan isi Shorts, pembayaran janji oleh hook, dan kejujuran tanpa hiperbola/clickbait. Judul harus koheren dengan hook 0–3 detik pertama dan payoff di akhir; jangan menjanjikan di judul sesuatu yang tidak ada di isi. Satu angka konkret diperbolehkan di judul bila didukung riset dan divalidasi via `verifikasi-fakta-dan-sumber`. Simpan satu judul dan deskripsi terpilih sebagai metadata utama serta alternatifnya sebagai bahan pemilihan.

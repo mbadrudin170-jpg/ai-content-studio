@@ -64,6 +64,10 @@ Hook adalah prioritas utama pembuka Shorts. Tujuannya membuat penonton segera me
 6. **Jaga kesinambungan setelah hook.** Setiap kalimat berikutnya harus mempertahankan perhatian dengan informasi baru, perkembangan, konflik, konsekuensi, atau hubungan sebab-akibat. Jangan mengulang hook dengan kata berbeda.
 7. **Akhiri dengan payoff.** Berikan jawaban, konsekuensi, kesimpulan bermakna, atau fakta penutup yang memenuhi rasa ingin tahu penonton. CTA hanya digunakan jika relevan dan tidak menggantikan payoff.
 8. **Jangan menyamakan padat dengan terburu-buru.** Kalimat boleh memiliki panjang dan ritme berbeda. Beri ruang jeda dan intonasi saat dibutuhkan, tetapi jangan mempertahankan kalimat yang tidak memberi nilai.
+9. **Word budget.** Target sekitar 60–80 kata untuk 30 detik, 120 kata untuk 45 detik, 140–160 kata untuk 60 detik (pada kecepatan ~150 kata/menit). Ukur kecepatan bicara sendiri dengan membaca keras-keras; jangan mengandalkan rata-rata umum.
+10. **Payoff sebelum akhir.** Payoff wajib mendarat di sekitar 80–90% durasi (misalnya detik ke-25 dari 30 detik, detik ke-40 dari 45 detik, atau detik ke-50 dari 60 detik), bukan di baris terakhir. Biarkan beberapa detik untuk Next/Loop line.
+11. **Next/Loop line.** Akhiri dengan satu kalimat yang mengembalikan penonton ke pembuka (loop), bukan sign-off. Hindari sign-off seperti "Terima kasih sudah menonton" atau "Follow untuk selanjutnya" di akhir narasi.
+12. **Teks layar di frame pertama.** Teks layar di frame pertama memperkuat hook. Setiap kalimat caption maksimal 6–15 kata agar tidak pecah pada layar pendek. Posisi teks aman dari 20% bawah frame dan tepi kanan agar tidak tertutup UI platform.
 
 ### Cara menguji hook
 
