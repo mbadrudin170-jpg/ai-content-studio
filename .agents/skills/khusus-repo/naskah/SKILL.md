@@ -1,10 +1,7 @@
 ---
 name: naskah
 description: >-
-  Gunakan saat menyusun, menulis, merevisi, atau memeriksa naskah voice-over untuk video panjang dan pendek, termasuk meracik bahan mentah, menambahkan informasi, serta menilai hook, alur, payoff, ritme, dan kelayakan narasi berdasarkan teks.
-  Skill ini mengatur akurasi klaim, gaya tutur, tanda baca, durasi, struktur cerita, dan konsistensi naskah dengan kerangka serta riset.
-  Skill ini menetapkan format `naskah.md` dengan peta struktur berlabel untuk penulis dan Claude serta bagian `Naskah TTS` yang bersih tanpa label agar dapat diolah menjadi audio.
-  Gunakan juga saat menyiapkan, meninjau, atau memperbarui `naskah.md` sebelum membuat arahan visual atau berkas TTS; pengaturan voice/provider dan tag audio mengikuti skill `audio-voice-over`.
+  Gunakan saat menyusun, menulis, merevisi, atau memeriksa naskah voice-over YouTube Shorts maupun video panjang, termasuk meracik bahan mentah, menyusun hook, perkembangan, payoff, ritme, dan kelayakan narasi saat didengar. Skill ini mengatur akurasi klaim, gaya tutur, tanda baca, durasi, struktur cerita, dan konsistensi naskah dengan kerangka serta riset. Untuk Shorts, naskah memakai komposisi mikro dengan label fungsi seperti [HOOK], [OPEN LOOP], [RE-HOOK], [MINI PAYOFF], dan [PAYOFF UTAMA] yang diletakkan tepat sebelum segmen terkait; label bukan bagian ucapan dan harus dibuang saat menyiapkan teks provider TTS. Untuk video panjang, skill ini mempertahankan struktur pembahasan bertahap serta format arsip yang sudah berlaku; pengaturan voice/provider dan tag audio mengikuti skill `audio-voice-over`.
 metadata:
   scope: khusus-repo
   category: audio-production
@@ -36,20 +33,19 @@ Menghasilkan naskah voice utuh, akurat, runtut, terdengar seperti seseorang berb
 
 ## Format wajib `naskah.md` untuk penulis dan Claude
 
-Setiap `naskah.md` memiliki dua bagian:
+Untuk **YouTube Shorts aktif**, gunakan satu bagian `## Naskah Berstruktur`. Tulis seluruh narasi dalam urutan ucapan, dibagi menjadi segmen yang masing-masing punya fungsi. Letakkan label fungsi dalam tanda kurung siku pada baris tersendiri tepat sebelum segmen yang ditandainya. Contoh label: `[HOOK]`, `[OPEN LOOP]`, `[KONTEKS]`, `[RE-HOOK]`, `[REVEAL]`, `[MINI PAYOFF]`, `[ESKALASI]`, `[BUKTI]`, `[BATAS KEPASTIAN]`, `[PAYOFF UTAMA]`, dan `[PENUTUP]`. Pilih hanya label yang benar-benar berguna; daftar ini bukan checklist dan urutan maupun jumlah segmen tidak ditetapkan.
 
-1. **`## Peta Struktur Cerita`** — penanda non-ucapan yang memberi nama fungsi tiap bagian, misalnya Hook, Konteks/Setup, Perkembangan/Value-Beats, Konflik/Pendalaman, Puncak, Payoff, Penutup, atau Next/Loop. Setiap penanda menyebut rentang paragraf pada bagian TTS atau kalimat awal sebagai jangkar jika beberapa bagian berada dalam satu paragraf. Tambahkan keterangan singkat; jangan menyalin ulang seluruh narasi ke peta.
-2. **`## Naskah TTS`** — seluruh kata yang benar-benar diucapkan, disusun dalam paragraf terpisah. Bagian ini menjadi sumber teks berkas TTS, kutipan voice, dan sinkronisasi arahan video. Jangan masukkan label struktur, nomor paragraf, timestamp, catatan, atau arahan ke bagian ini.
+Label adalah metadata untuk penulis dan Claude, bukan ucapan. Saat membuat file provider TTS, buang baris label lalu pertahankan semua kata narasi, urutan, dan tanda baca secara persis. Kutipan untuk arahan visual juga diambil dari narasi setelah label dipisahkan. Jangan membuat peta terpisah yang menyalin ulang narasi Shorts karena dapat menghasilkan dua sumber yang berbeda.
 
-Untuk Shorts, struktur yang lazim adalah Hook → Konteks/Setup → Perkembangan/Value-Beats → Payoff; Next/Loop hanya dipakai jika muncul alami dan tidak menggantikan payoff. Untuk video panjang, gunakan Hook/Pembuka → Konteks → satu atau beberapa bagian Perkembangan/Pendalaman → Puncak atau Penjelasan Utama → Payoff/Penutup. Ini pola bantu, bukan urutan kaku: sesuaikan label dan jumlah bagian dengan cerita, jangan memaksakan konflik, CTA, atau loop yang tidak ada.
+Untuk **video panjang legacy**, pertahankan format `## Peta Struktur Cerita` dan `## Naskah TTS`: peta memuat label non-ucapan beserta rentang paragraf atau kalimat awal sebagai jangkar, sedangkan Naskah TTS berisi kata yang diucapkan saja tanpa metadata, label, timestamp, catatan, atau arahan. Struktur panjang tetap mengikuti pembuka, konteks, perkembangan/pendalaman, puncak atau penjelasan utama, dan penutup secara proporsional.
 
-Peta struktur bukan caption/subtitle dan tidak perlu dibuat sebagai file terpisah untuk diberikan kepada Claude. Berikan `naskah.md` lengkap; Claude menggunakan peta untuk memahami alur dan hanya mengambil bagian `Naskah TTS` sebagai teks ucapan. Saat urutan atau batas paragraf berubah, perbarui peta. Jangan membuat salinan narasi kedua di dalam peta karena dapat menyebabkan dua versi teks tidak sinkron.
+Pada kedua format, jangan masukkan label struktur ke teks yang dikirim ke provider TTS. Saat urutan atau batas segmen berubah, pastikan penanda dan kutipan arahan visual tetap menunjuk ke narasi yang benar.
 
 ## Standar naskah yang wajib diterapkan
 
 - Pilih satu gagasan utama untuk satu video; tentukan sudut cerita sebelum menulis.
 - Hook: mulai dengan fakta paling menarik, konflik, konsekuensi, kejanggalan, atau pertanyaan spesifik; dalam 1–3 detik penonton harus tahu alasan terus menonton; hindari salam, perkenalan kanal, dan pengantar umum; pastikan janji hook dibayar oleh isi dan penutup.
-- Alur: hook → konteks minimum → perkembangan bertahap (tiap bagian menambah informasi) → puncak/penjelasan (jawaban, bukti, mekanisme, titik balik) → payoff (konsekuensi/pemahaman yang menutup cerita).
+- Komposisi cerita: susun bagian-bagian kecil berdasarkan fungsi dan kebutuhan cerita. Untuk Shorts, gunakan micro-storytelling: hook membuka perhatian; open loop dapat menanam pertanyaan; konteks memberi bekal minimum; reveal/bukti menambah informasi; re-hook membuka alasan baru untuk menyimak; mini payoff memberi kepuasan parsial; eskalasi menambah bobot; payoff utama membayar janji atau pertanyaan utama; penutup memberi kesan bila diperlukan. Ini pilihan fungsi, bukan urutan atau daftar wajib.
 - Naskah padat tetapi tidak terasa daftar fakta; setiap kalimat membantu alur, memperjelas fakta, membangun ketegangan wajar, atau mengantar payoff; hindari pengulangan dan kalimat pengisi; biarkan cerita mengalir alami; hindari CTA lisan yang memutus alur.
 - Pisahkan fakta terverifikasi, interpretasi, dugaan, legenda, dan informasi yang diperdebatkan; gunakan sumber primer bila tersedia dan bandingkan beberapa sumber independen yang kredibel; periksa tanggal, nama, lokasi, istilah, angka, kutipan, dan konteks sumber; jangan ubah dugaan menjadi kepastian demi dramatisasi; jika sumber berbeda, jelaskan proporsional atau hindari klaim yang tidak dapat dipastikan.
 - Ejaan dan bahasa: periksa typo, kata terduplikasi/tertinggal, ejaan, imbuhan, kata depan, bentuk kata, tata bahasa, rujukan kata ganti, kejelasan kalimat, kapitalisasi, dan konsistensi istilah; jangan membakukan nama atau istilah resmi tanpa verifikasi.
@@ -86,7 +82,7 @@ Berlaku saat pengguna memberi kata/istilah/kalimat/fakta/angka/peristiwa/kutipan
 1. Tulis kalimat menyatu dengan alur, gaya tutur, panjang sehat. Pertahankan makna, jangan melampaui bukti.
 2. Tambah transisi bila perlu; hindari pengulangan informasi yang sudah ada.
 3. Jangan ubah bagian lain yang tidak berkaitan. Jika informasi baru bertentangan dengan naskah lama, jelaskan pertentangan sebelum mengubah kesimpulan.
-4. Simpan usulan sebagai teks ucapan, bukan catatan produksi; masukkan kata yang dibacakan ke bagian `Naskah TTS`, lalu pastikan `Peta Struktur Cerita` tetap sesuai.
+4. Simpan usulan sebagai teks ucapan, bukan catatan produksi. Untuk Shorts, masukkan narasi ke `Naskah Berstruktur` dan sesuaikan label segmen; untuk video panjang, masukkan kata ucapan ke `Naskah TTS` dan perbarui `Peta Struktur Cerita`.
 
 ### Persetujuan sebelum mengedit
 
@@ -150,7 +146,7 @@ Tanda baca berfungsi sebagai arahan pembacaan: jeda, intonasi, penekanan, arah p
 
 **Gaya tutur:** seolah-olah menjelaskan kepada seseorang; tulis untuk didengar, bukan dibaca; variasikan panjang kalimat/paragraf; gunakan tanda baca ekspresif (rujuk bagian Tanda baca); hindari nada monoton; gunakan pertanyaan/analogi/contoh/transisi percakapan bila membantu; jangan ulang gagasan hanya tambah durasi.
 
-**Ketertarikan pendengar:** setiap kalimat wajib membuat penasaran untuk mendengar kalimat berikutnya hingga akhir. Hindari kalimat hanya menyampaikan info datar tanpa pemicu ketertarikan lanjutan (pertanyaan tersirat, kontras, janji penjelasan, revelasi, glimps). Setiap kalimat jembatan ke berikutnya. Gunakan kontras, pertanyaan retoris, analogi, contoh menarik, transisi membuka ketertarikan baru, tanpa pengisi durasi. Pemicu berdasarkan fakta terverifikasi, bukan klaim rekaan/sensasi menyesatkan.
+**Ketertarikan pendengar:** setiap segmen harus memberi nilai atau alasan yang wajar untuk menyimak bagian berikutnya, misalnya informasi baru, hubungan sebab-akibat, kontras, bukti, pertanyaan yang akan dijawab, atau perubahan pemahaman. Tidak semua kalimat harus menjadi pemancing rasa penasaran; variasikan kalimat informatif, penjelas, dan transisi agar narasi tetap alami. Jangan menambahkan misteri atau dramatisasi yang tidak didukung fakta.
 
 **Durasi dan ritme:** perkirakan durasi dari jumlah kata dan kecepatan bicara wajar, termasuk jeda. Beri ruang visual menjelaskan tanpa narasi terus-menerus. Hindari bagian panjang monoton/penuh fakta tanpa penjelasan. Atur ritme dengan variasi kalimat, contoh, pertanyaan, jeda.
 
@@ -162,29 +158,34 @@ Tanda baca berfungsi sebagai arahan pembacaan: jeda, intonasi, penekanan, arah p
 
 **Tujuan dan satu pesan utama:** inti, cepat dipahami, nyaman didengar. Pilih satu ide inti saja; hindari banyak topik sekaligus. Durasi wajib di bawah batas platform: kurang dari 2,5 menit pada platform batas 2,5 menit, atau kurang dari 3 menit pada platform batas 3 menit; jangan memperpanjang naskah hingga menyentuh batas. Keputusan format (satu Shorts, serial Shorts, video panjang) dan pembagian materi mengikuti `video-pendek-produksi`. Jika pendek diambil dari video panjang master, gunakan segmen naskah master secara persis tanpa mengubah kata-kata; jangan meringkas/parafrasekan narasi master.
 
-**Struktur 5 bagian:** setiap Shorts pendek mengikuti urutan Hook → Setup → Value/Beats → Payoff → Next/Loop. Setiap bagian harus "membayar" bagian berikutnya agar penonton tetap bertahan.
+**Komposisi mikro (micro-storytelling):** tulis Shorts sebagai rangkaian segmen pendek yang masing-masing punya fungsi jelas dan membuat alur terus bergerak. Letakkan label dalam tanda kurung siku pada baris tersendiri tepat sebelum segmen terkait di `Naskah Berstruktur`. Label yang dapat dipilih antara lain:
 
-**Pembuka dan hook:** buka dengan hook 0–3 detik pertama: fakta paling mengejutkan, konflik, konsekuensi, pertanyaan spesifik, atau pernyataan yang memancing rasa ingin tahu dan benar-benar dibayar oleh isi. Jangan membuka dengan salam, perkenalan kanal, atau pengantar umum. Mulai langsung manfaat/hasil utama dalam 1–3 detik pertama. Tidak ada "Hai guys", "Ini video tentang", atau pembukaan panjang. Janji hook wajib dibayar oleh isi dan penutup. Satu angka konkret diperbolehkan di hook bila didukung riset dan divalidasi via `verifikasi-fakta-dan-sumber`.
+- `[HOOK]` — pembuka spesifik yang segera memberi alasan untuk menonton.
+- `[OPEN LOOP]` — pertanyaan atau informasi yang sengaja belum lengkap dan akan dibayar kemudian.
+- `[KONTEKS]` — latar minimum agar penonton memahami cerita.
+- `[RE-HOOK]` — fakta, kontras, perubahan, atau pertanyaan baru yang membuka alasan lanjutan untuk menyimak.
+- `[REVEAL]` / `[BUKTI]` — pengungkapan atau bukti yang mengembangkan pemahaman.
+- `[MINI PAYOFF]` — jawaban atau kepuasan parsial sebelum bagian cerita berikutnya.
+- `[ESKALASI]` — perkembangan yang menambah bobot, konsekuensi, atau kompleksitas.
+- `[BATAS KEPASTIAN]` — penjelasan tentang hal yang belum dapat dipastikan agar cerita tetap akurat.
+- `[PAYOFF UTAMA]` — jawaban atau pemahaman yang membayar janji dan pertanyaan utama.
+- `[PENUTUP]` — kesan akhir atau penghubung tambahan bila memang diperlukan.
 
-**Pedoman Retensi Penonton (Audience Retention):** setiap kalimat wajib membuat pendengar penasaran hingga akhir; hindari kalimat datar tanpa pemicu ketertarikan lanjutan (pertanyaan tersirat, kontras, janji penjelasan, revelasi, glimps). Jangan mulai dengan salam panjang/logo/pengantar tanpa nilai; mulai langsung manfaat/hasil utama dalam 1–3 detik pertama. Janji awal terpenuhi dalam 20 detik pertama; jangan tunda topik utama ke akhir. Setiap kalimat harus membawa informasi penting atau pemicu ketertarikan baru, bukan pengulangan. Penutup singkat dan jelas; untuk pendek akhir nyambung kembali ke pembuka agar penonton replay. Pemicu berdasarkan fakta terverifikasi, bukan klaim rekaan/sensasi menyesatkan.
+Daftar label dan urutannya bukan pola wajib. Pilih, ulangi, gabungkan, atau lewati fungsi sesuai materi. Re-hook boleh muncul beberapa kali, termasuk setelah mini payoff atau payoff utama, hanya bila ada informasi baru yang benar-benar layak dibuka. Pastikan payoff utama tetap menyelesaikan janji utama; jangan membuka loop baru hanya untuk menunda penyelesaian.
 
-**Isi dan pengisi durasi:** sampaikan satu pesan utama saja; hindari pengantar panjang, pengulangan, pengisi durasi; jangan tambah kalimat hanya memperpanjang waktu; jangan memaksa semua waktu terisi suara; beri ruang jeda dan visual; hindari kalimat terlalu panjang untuk satu tarikan ucapan.
+**Hook dan rasa penasaran:** buka dalam 0–3 detik dengan fakta, konflik, konsekuensi, kejanggalan, atau pertanyaan spesifik yang akurat. Jangan membuka dengan salam, perkenalan kanal, atau pengantar umum. Bayar janji pembuka secepat mungkin dan jangan menahan fakta utama tanpa alasan cerita. Open loop harus memiliki jawaban atau penyelesaian yang jelas; jangan membuat pertanyaan sensasional yang tidak dibayar.
 
-**Word budget dan durasi:** tentukan panjang dari satu pesan utama dan kebutuhan visual, dengan batas wajib kurang dari 2,5 menit pada platform batas 2,5 menit atau kurang dari 3 menit pada platform batas 3 menit. Jangan perpanjang naskah hanya mendekati atau menembus batas. Word budget target: sekitar 60–80 kata untuk 30 detik, 120 kata untuk 45 detik, 140–160 kata untuk 60 detik (pada kecepatan bicara ~150 kata/menit). Ukur kecepatan bicara sendiri dengan membaca naskah keras-keras dengan stopwatch; jangan mengandalkan rata-rata umum. Jika materi tidak muat dalam satu Shorts, pertimbangkan serial Shorts atau video panjang sesuai `video-pendek-produksi`.
+**Retensi melalui perkembangan segmen:** setiap segmen harus menambah fakta, konteks, bukti, konsekuensi, perubahan pemahaman, atau pertanyaan lanjutan yang relevan. Mini payoff memberi kepuasan kecil agar semua informasi menarik tidak ditahan sampai akhir. Setelah mini payoff, re-hook dapat membuka lapisan cerita baru. Variasikan bentuknya; tidak semua re-hook harus berupa pertanyaan. Tidak semua kalimat harus dramatis atau menjadi pemancing rasa penasaran—kalimat penjelas yang diperlukan tetap boleh tenang dan langsung.
 
-**Payoff sebelum akhir:** payoff wajib mendarat di sekitar 80–90% durasi (misalnya detik ke-25 dari 30 detik, detik ke-40 dari 45 detik, atau detik ke-50 dari 60 detik), bukan di baris terakhir. Biarkan beberapa detik untuk Next/Loop line. Hindari sign-off seperti "Terima kasih sudah menonton" atau "Follow untuk selanjutnya" di akhir narasi.
+**Payoff dan penutup:** payoff utama membayar pertanyaan/pesan utama pada saat isi sudah siap, bukan pada persentase durasi yang ditetapkan secara kaku. Setelah payoff utama, penutup boleh memberi implikasi, konteks lebih luas, atau re-hook tambahan jika benar-benar menambah nilai. Loop kembali ke hook hanya opsional bila muncul alami; jangan menambahkan loop, sign-off, CTA, cliffhanger, atau kalimat penggantung secara paksa.
 
-**Next/Loop line:** akhiri dengan satu kalimat yang mengembalikan penonton ke pembuka (loop), bukan sign-off. Contoh: kalimat terakhir menegaskan kembali ide yang sama dengan hook pertama, sehingga penonton yang sampai akhir tertarik menonton ulang.
+**Isi dan pengisi durasi:** pegang satu pesan utama; hindari pengantar panjang, pengulangan, dan kalimat pengisi. Jangan menambah segmen hanya untuk memperpanjang durasi atau memaksa semua waktu terisi suara; beri ruang bagi jeda dan visual. Pastikan setiap segmen saling terhubung secara sebab-akibat atau perkembangan informasi.
 
-**Gaya tutur:** prinsip sama seperti panjang tapi lebih padat: kalimat lebih pendek, satu ide per kalimat, maksimal sekitar 20 kata per kalimat, transisi langsung, hindari kalimat terlalu kompleks untuk satu tarikan. Tetap variesikan ritme dan hindari nada monoton. Gunakan tanda baca ekspresif dengan bijak untuk menegaskan hook/info penting/jeda. Gunakan koma, titik, tanda tanya, tanda seru, atau tanda pisah sesuai kebutuhan. **Dilarang menggunakan elipsis (`...`) dalam naskah video pendek karena berpotensi menghasilkan jeda panjang dan memutus kesinambungan narasi.** Jangan mengganti elipsis dengan rangkaian titik atau bentuk elipsis lain. Bangun rasa penasaran melalui susunan kalimat, pilihan kata, kontras, dan urutan informasi, bukan melalui elipsis atau jeda panjang. Jangan bahasa gaul/dramatisasi/CTA otomatis. Gunakan bahasa yang sangat sederhana (kata pendek, konkret, sehari-hari); hindari kata teknis yang tidak perlu dan kalimat abstrak.
+**Word budget dan durasi:** tentukan panjang dari pesan utama dan kebutuhan visual, dengan batas wajib kurang dari 2,5 menit pada platform batas 2,5 menit atau kurang dari 3 menit pada platform batas 3 menit. Jangan memperpanjang atau memotong naskah demi mengejar angka durasi. Word budget tetap menjadi estimasi awal: sekitar 60–80 kata untuk 30 detik, 120 kata untuk 45 detik, dan 140–160 kata untuk 60 detik pada kecepatan sekitar 150 kata/menit; ukur kecepatan aktual dengan membaca keras-keras.
 
-**Ketertarikan pendengar:** sama: setiap kalimat harus membuat pendengar ingin mendengar hingga akhir pendek; hindari kalimat datar tanpa pemicu; gunakan kontras/pertanyaan/analogi/transisi terbuka tanpa pengisi; pemicu berdasarkan fakta terverifikasi.
+**Gaya tutur:** kalimat cenderung ringkas dan mudah diucapkan, tetapi panjangnya boleh bervariasi mengikuti kebutuhan. Gunakan bahasa sederhana, konkret, dan alami. Gunakan koma, titik, tanda tanya, tanda seru, atau tanda pisah untuk ritme; elipsis (`...`) tetap dilarang dalam naskah video pendek. Bangun rasa penasaran lewat isi dan urutan informasi, bukan tanda baca berlebihan, dramatisasi, atau bahasa gaul yang dipaksakan.
 
-**Teks layar dan caption:** tulis teks layar bersama dengan ucapan, tidak terpisah. Teks layar di frame pertama harus memperkuat hook. Setiap kalimat caption maksimal 6–15 kata agar tidak pecah pada layar pendek. Angka ditulis sebagai digit di teks layar, dieja secara alami di suara. Posisi teks aman dari 20% bawah frame dan tepi kanan agar tidak tertutup UI platform.
-
-**Format `naskah.md` dan file TTS:** `naskah.md` (panjang maupun pendek) memakai paragraf terpisah dengan baris kosong antarparagraf agar mudah dibaca; perpindahan gagasan diatur pada batas paragraf, bukan dengan menggabungkan gagasan yang tidak berkaitan. `generate-aistudio.md` memakai dua bagian berlabel `Style instructions:` dan `Text:`; bagian `Text:` dan file ElevenLabs tidak memakai baris kosong dan ditulis satu blok teks berkesinambungan, dengan tag jeda resmi provider bila jeda diperlukan. Setiap kalimat tetap harus mudah dipahami dan nyaman diucapkan. Ketentuan ini berlaku untuk isi `naskah.md` dan file TTS, bukan untuk dokumen skill, kerangka, riset, atau catatan produksi.
-
-**File voice:** `naskah.md` memuat peta penanda struktur yang tidak dibacakan dan bagian `Naskah TTS` yang hanya berisi ucapan. Penanda Hook/Setup/Value-Beats/Payoff/Next-Loop berada di peta, bukan di dalam teks TTS; Next/Loop tidak wajib bila tidak alami. Bagian `Naskah TTS` tetap memakai paragraf terpisah dan tidak memuat metadata/label/arahan/visual/sumber/catatan editing/tag audio. File provider tetap mengikuti formatnya sendiri; bagian `Text:`/narasi ElevenLabs satu blok tanpa baris kosong dan tanpa elipsis.
+**Format naskah dan TTS:** `naskah.md` untuk Shorts memakai `## Naskah Berstruktur`, paragraf narasi, dan label fungsi non-ucapan sebelum segmen terkait. Saat menyusun file provider, hapus semua baris label dan gabungkan narasi sesuai urutan menjadi satu blok teks bersih tanpa baris kosong; pertahankan kata, urutan, dan tanda baca. Google AI Studio tetap memakai `Style instructions:` + `Text:`, sedangkan ElevenLabs memakai narasi dan tag resmi inline sesuai skill `audio-voice-over`. Teks layar/caption tetap disusun terpisah sesuai kebutuhan visual; jangan mencampur arahan visual atau produksi ke narasi.
 
 ## Peracikan final
 
@@ -200,7 +201,7 @@ Berlaku untuk naskah panjang dan pendek, serta bahan mentah/dialog yang perlu di
 
 **Penyesuaian durasi:** sesuaikan panjang ucapan dengan waktu tersedia, termasuk perkiraan kecepatan bicara, jeda, dan perubahan emosi. Jangan memenuhi seluruh durasi dengan suara; beri ruang aksi/ekspresi/momen visual. Jika terlalu panjang, padatkan tanpa hilangkan inti. Jangan percepat secara tidak wajar agar seluruh teks masuk durasi.
 
-**Format hasil:** jika pengguna memberi bahan mentah, tampilkan hasil ucapan yang sudah diracik. Jika memberi naskah lengkap, tampilkan naskah hasil perbaikan secara utuh sesuai cakupan. Untuk kerja, `naskah.md` memuat peta struktur non-ucapan dan bagian `Naskah TTS` yang berisi teks narasi final; catatan emosi, tempo, jeda, penekanan, serta pengucapan tidak dimasukkan ke bagian TTS dan hanya dicatat terpisah bila diperlukan. Kontrol audio ditempatkan di `naskah-generate-audio/` sesuai tool/provider.
+**Format hasil:** jika pengguna memberi bahan mentah, tampilkan hasil ucapan yang sudah diracik. Jika memberi naskah lengkap, tampilkan hasil sesuai cakupan. Untuk Shorts aktif, `naskah.md` memuat `Naskah Berstruktur` dengan label fungsi non-ucapan sebelum segmen; teks provider dibuat dengan menghapus label dan mempertahankan narasi secara persis. Untuk video panjang legacy, pertahankan `Peta Struktur Cerita` dan `Naskah TTS`. Catatan emosi, tempo, jeda, penekanan, serta pengucapan tidak dimasukkan ke teks ucapan; kontrol audio ditempatkan di `naskah-generate-audio/` sesuai tool/provider.
 
 **Aturan penting:** jangan ubah maksud demi kalimat terdengar indah; jangan buat ucapan terlalu puitis jika konteks percakapan biasa; jangan gunakan ungkapan dramatis berlebihan; jangan buat setiap kalimat seperti slogan; jangan ulang informasi hanya perpanjang durasi; jangan anggap kalimat benar tata bahasa otomatis nyaman didengar; jangan ubah karakter pembicara tanpa alasan; utamakan kejelasan dan kenyamanan pendengar daripada keindahan tulisan.
 
@@ -256,7 +257,7 @@ Format entri yang disarankan:
 
 ## Pemeriksaan akhir
 
-Naskah harus mudah diikuti tanpa melihat layar, cakupan cukup, tidak mengulang, tidak terasa artikel, tidak menyampaikan klaim melampaui bukti. Setiap kalimat wajib membuat penasaran hingga akhir; tidak ada kalimat datar tanpa pemicu ketertarikan lanjutan. Untuk pendek: satu pesan utama, hook 3–5 detik, tanpa pengisi, dan tanpa elipsis. `naskah.md` memakai paragraf terpisah; `generate-aistudio.md` memakai dua bagian berlabel `Style instructions:` + `Text:`, sedangkan bagian `Text:`/`generate-elevenlabs.md` satu blok berkesinambungan tanpa baris kosong. Untuk panjang: alur pembahasan utuh dan proporsional. Periksa ritme suara dari sudut pendengar: variasi kalimat, jeda, intonasi, penekanan, tanda baca tidak berlebihan/monoton. Pastikan tidak ada aturan/kebiasaan menjadikan naskah terasa tulisan artikel yang harus dibaca. Pastikan `naskah.md` memiliki peta struktur yang sesuai dan bagian `Naskah TTS` hanya berisi teks ucapan; bagian `Text:`/`generate-elevenlabs.md` hanya berisi narasi, tanpa metadata/label/arahan/visual/sumber/catatan editing/tag audio.
+Naskah harus mudah diikuti tanpa melihat layar, cakupan cukup, tidak mengulang, tidak terasa artikel, dan tidak menyampaikan klaim melampaui bukti. Untuk Shorts, periksa satu pesan utama, hook 0–3 detik, komposisi segmen mikro yang fungsional, variasi re-hook/mini payoff hanya bila relevan, payoff utama yang membayar janji cerita, serta tidak ada pengisi atau elipsis. Setiap segmen harus menambah nilai atau mengantar perkembangan berikutnya; tidak semua kalimat harus dramatis. `naskah.md` Shorts memakai `Naskah Berstruktur` dengan label non-ucapan sebelum segmen; teks provider dibuat dengan membuang label dan mempertahankan narasi persis dalam satu blok tanpa baris kosong. `generate-aistudio.md` memakai `Style instructions:` + `Text:`, sedangkan `generate-elevenlabs.md` memakai narasi dan tag resmi inline. Untuk video panjang legacy, pertahankan `Peta Struktur Cerita` dan `Naskah TTS`. Periksa ritme dari sudut pendengar: variasi kalimat, jeda, intonasi, penekanan, serta tanda baca yang tidak berlebihan atau monoton.
 
 ## Batas repository
 
@@ -267,7 +268,7 @@ Naskah harus mudah diikuti tanpa melihat layar, cakupan cukup, tidak mengulang, 
 
 ## Gotchas
 
-- Menaruh metadata/timestamp/label pembicara/arahan emosi/visual/musik/efek suara/prompt/catatan produksi/tag audio di `Naskah TTS`; heading dan label struktur hanya boleh berada di `Peta Struktur Cerita`.
+- Memasukkan label seperti `[HOOK]` atau `[RE-HOOK]` ke teks provider TTS; pada Shorts label hanya menjadi penanda di `Naskah Berstruktur` dan wajib dibuang sebelum generate. Pada video panjang legacy, heading serta label struktur tetap hanya berada di `Peta Struktur Cerita`, bukan di `Naskah TTS`.
 - Memakai tanda baca berlebihan/acak sehingga pembacaan terasa tersendat, atau sebaliknya hanya tata bahasa formal sehingga naskah terasa artikel yang harus dibaca.
 - Membuat semua kalimat dramatis dengan elipsis/seru/tanya, sehingga narasi kehilangan ketenangan, kredibilitas, ritme alami. **Khusus video pendek, elipsis tidak boleh digunakan sama sekali.**
 - Menggunakan elipsis dalam naskah video pendek sehingga menghasilkan jeda panjang dan mengganggu kesinambungan narasi.

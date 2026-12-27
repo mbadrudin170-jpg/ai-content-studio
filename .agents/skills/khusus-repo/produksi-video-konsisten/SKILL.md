@@ -16,7 +16,7 @@ Folder `pola standar/` adalah model rujukan WAJIB untuk **semua konten di folder
 Pola file yang harus diikuti di setiap topik `video_panjang/`:
 
 - `brief.md` — frontmatter (`topic`, `format`, `stance`, `output_pair`), Standar Istilah & Batas Format, Aturan Wajib untuk Kilo Code (tag klaim `[FAKTA]` / `[KLAIM CATATAN]` / `[BELUM TERKONFIRMASI]`, penanda `[ILUSTRASI AI]`);
-- `naskah.md` — sumber kebenaran narasi dengan `Peta Struktur Cerita` untuk penanda non-ucapan dan `Naskah TTS` untuk teks ucapan murni; bagian `Naskah TTS` tidak berisi heading/metadata/timestamp/label pembicara/arahan/visual/kamera/musik/efek suara/prompt/catatan produksi/tag audio;
+- `naskah.md` — format Shorts memakai `Naskah Berstruktur` dengan label fungsi sebelum tiap segmen, sedangkan video panjang legacy memakai `Peta Struktur Cerita` dan `Naskah TTS`; label Shorts dibuang saat teks ucapan diturunkan ke file TTS;
 - `kerangka.md` — Brief (asumsi) dan Struktur bagian dengan tujuan, durasi perkiraan, dan sumber klaim;
 - `riset-sumber.md` — klaim terverifikasi dengan status, bukti, batasan, dan sumber yang dibuka langsung;
 - `metadata.md` — metadata publikasi (judul, deskripsi, tag, kategori, playlist, caption);
@@ -114,7 +114,7 @@ Aturan produksi subtitle: gunakan audio final yang sudah disetujui sebagai acuan
 - Masukan pengguna berupa ide/catatan/kalimat kasar bahan untuk memahami gagasan, bukan teks final yang harus disalin. Kembangkan jadi narasi utuh/natural; pertahankan maksud, tapi jangan mempertahankan susunan/kata mentah yang kaku/hilang konteks/keliru. Hormati permintaan eksplisit mempertahankan kata/kutipan/istilah/susunan tertentu.
 - Jika ambigu dan tafsir dapat mengubah isi, tanyakan satu klarifikasi penting sebelum menulis. Jika tidak, gunakan tafsir wajar dan nyatakan asumsi. Jangan mengarang fakta.
 - Jangan mengarang fakta/angka/tanggal/nama/kutipan/sumber/detail kejadian. Semua klaim faktual wajib melalui `verifikasi-fakta-dan-sumber`. Hanya klaim berstatus **Terverifikasi** atau **Perlu konteks** boleh masuk naskah final, dan yang kedua wajib menyertakan konteksnya. Status lain tidak boleh disajikan sebagai fakta.
-- `naskah.md` terdiri dari `Peta Struktur Cerita` (penanda non-ucapan) dan `Naskah TTS` (hanya kata-kata yang diucapkan). Heading dan label struktur hanya boleh berada di peta; larangan heading/metadata/timestamp/label pembicara/arahan emosi/visual/kamera/musik/efek suara/prompt/catatan produksi/catatan riset/tag audio berlaku pada bagian `Naskah TTS`.
+- Format `naskah.md` mengikuti jenis konten: Shorts aktif memakai `Naskah Berstruktur` dengan label fungsi non-ucapan pada baris tersendiri sebelum setiap segmen; video panjang legacy memakai `Peta Struktur Cerita` dan `Naskah TTS`. Pada Shorts, baris label tidak dibacakan dan harus dihapus saat menyusun file provider; jangan masukkan metadata, timestamp, label pembicara, arahan emosi/visual/kamera/musik/efek suara, prompt, catatan produksi/riset, atau tag audio ke narasi. Pada video panjang legacy, heading dan label struktur hanya boleh berada di peta, sedangkan `Naskah TTS` hanya kata-kata yang diucapkan.
 - `arahan-animasi.md` menampung prinsip gerak, musik latar, ambience, SFX umum, realisasi teknis SFX terikat narasi, sinkronisasi, mixing. Namun jika SFX harus muncul tepat pada kata/frasa tertentu yang diucapkan narator, pemicu dan posisi presisinya wajib ditentukan di `arahan-video.md`. Jangan menaruh arahan audio adegan tersebut di `naskah-generate-audio/`.
 - Arahan video harus menyalin kutipan voice secara persis sebagai penanda sinkronisasi. Tidak ada narasi/dialog/tokoh/lokasi/angka/detail baru yang hanya ada di arahan video.
 - Produksi wajib mengikuti empat tahap berurutan: naskah, arahan video, analisis keselarasan, lalu generate dan editing. Jangan mengerjakan naskah dan arahan visual bolak-balik selama naskah masih direvisi.
@@ -154,16 +154,16 @@ Aturan naskah:
 - Hindari pengulangan dan pengisi durasi. Jangan memadatkan sampai konteks penting hilang. Jangan memaksa durasi atau memperpanjang hanya mengisi waktu.
 - Setiap kalimat harus membangun alur dan menarik pendengar terus mendengar, tanpa sensasi menyesatkan atau klaim melampaui bukti.
 - Jelaskan istilah, asumsi, sebab-akibat, contoh, batasan yang diperlukan. Bedakan fakta/opini/interpretasi/hipotesis/prediksi.
-- Untuk video pendek: satu pesan utama, hook 3–5 detik pertama, penjelasan inti cepat, kesimpulan singkat, CTA hanya bila sesuai, dan durasi wajib di bawah batas 2,5/3 menit platform. Untuk video panjang: alur pembahasan utuh tanpa batas satu menit.
+- Untuk Shorts: satu pesan utama, hook 0–3 detik, komposisi mikro dengan segmen fungsional, re-hook/mini payoff yang dipakai secara selektif, payoff utama yang membayar janji cerita, CTA hanya bila sesuai, dan durasi di bawah batas platform. Tidak ada persentase waktu wajib untuk payoff atau loop wajib. Untuk video panjang: alur pembahasan utuh tanpa batas satu menit.
 
 ### 2. Tahap 2 — Arahan video
 
-1. Baca `naskah.md` final secara lengkap, termasuk peta struktur; gunakan hanya bagian `Naskah TTS` sebagai sumber kata-kata yang diucapkan.
+1. Baca `naskah.md` final secara lengkap. Untuk Shorts, gunakan narasi di `Naskah Berstruktur` setelah baris label dipisahkan; untuk video panjang legacy, gunakan bagian `Naskah TTS`.
 2. Susun panduan kontinuitas, pembagian bagian/adegan/shot, timing, visual, gerakan, kamera, transisi, prompt.
-3. Salin kutipan voice secara persis dari bagian `Naskah TTS` sebagai penanda sinkronisasi.
+3. Salin kutipan voice secara persis dari teks ucapan: narasi Shorts setelah baris label dihapus, atau bagian `Naskah TTS` untuk video panjang legacy.
 4. Finalkan `arahan-video.md` dan tandai `ARAHAN_FINAL` di catatan kerja/metadata produksi di luar file voice.
 5. Susun/perbarui `arahan-animasi.md` sebagai pelengkap: jelaskan prinsip gerak tanpa menyalin storyboard, lalu rancang musik latar, ambience, SFX umum, realisasi teknis SFX terikat narasi, sinkronisasi, mixing sesuai kebutuhan setiap adegan. Pastikan pemicu SFX yang harus tepat mengikuti kata/frasa narator sudah ditetapkan di `arahan-video.md`; jangan menggeser pemicu. Jangan memaksakan elemen audio yang tidak diperlukan.
-6. Jika file TTS final diperlukan, siapkan file di `naskah-generate-audio/` sesuai provider setelah membaca seluruh file daftar tag di folder `tag/`. `generate-aistudio.md` memakai `Style instructions:` + `Text:`; `generate-elevenlabs.md` memakai narasi final + tag resmi inline. Isi `Text:`/narasi hanya dengan teks yang cocok dengan bagian `Naskah TTS`, satu blok tanpa baris kosong; tidak ada pemilih model suara/heading/metadata/instruksi/JSON/contoh. Tag hanya untuk bagian yang dipengaruhi dan tidak dimasukkan ke naskah voice. Bila ada lebih dari satu provider, semua file memakai satu arahan universal yang sama; perbedaan hanya sintaks/format/mekanisme.
+6. Jika file TTS final diperlukan, siapkan file di `naskah-generate-audio/` sesuai provider setelah membaca seluruh file daftar tag di folder `tag/`. `generate-aistudio.md` memakai `Style instructions:` + `Text:`; `generate-elevenlabs.md` memakai narasi final + tag resmi inline. Isi `Text:`/narasi hanya dengan teks ucapan yang cocok dengan sumber naskah: narasi Shorts setelah label dihapus atau bagian `Naskah TTS` untuk video panjang, satu blok tanpa baris kosong; tidak ada pemilih model suara/heading/metadata/instruksi/JSON/contoh. Tag hanya untuk bagian yang dipengaruhi dan tidak dimasukkan ke naskah voice. Bila ada lebih dari satu provider, semua file memakai satu arahan universal yang sama; perbedaan hanya sintaks/format/mekanisme.
 
 Aturan arahan video:
 
@@ -184,7 +184,7 @@ Periksa minimal:
 
 | Aspek                           | Kriteria lulus                                                                                                                                                                                                                                |
 | ------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Kutipan                         | Setiap kutipan di `arahan-video.md` identik dengan teks pada bagian `Naskah TTS` di `naskah.md`, termasuk ejaan dan tanda baca. Normalisasi spasi boleh hanya untuk pencarian; kutipan asli tetap disimpan.                                                          |
+| Kutipan                         | Setiap kutipan di `arahan-video.md` identik dengan teks ucapan di sumber naskah: narasi Shorts setelah label dihapus atau bagian `Naskah TTS` untuk video panjang legacy, termasuk ejaan dan tanda baca. Normalisasi spasi hanya untuk pencarian; kutipan asli tetap disimpan. |
 | Audio adegan                    | `arahan-animasi.md` memuat musik, ambience, SFX umum, realisasi teknis SFX terikat narasi, sinkronisasi, mixing; pemicu SFX yang harus tepat mengikuti ucapan ditetapkan di `arahan-video.md` dan tidak digeser saat implementasi.            |
 | Cakupan                         | Seluruh bagian naskah tercakup secara visual. Tidak ada narasi terlewat dan tidak ada narasi tambahan yang hanya ada di arahan.                                                                                                               |
 | Makna dan urutan                | Makna, urutan, konteks adegan sesuai ucapan. Perubahan urutan tidak mengubah logika atau menghilangkan transisi.                                                                                                                              |
@@ -201,7 +201,7 @@ Keluaran `LULUS` atau `GAGAL` beserta daftar temuan spesifik: lokasi file/adegan
 
 Hanya setelah tahap 3 berstatus `LULUS` dan hanya untuk cakupan yang diminta:
 
-1. Generate voice dari bagian `Naskah TTS` pada `naskah.md` final menggunakan file TTS final di `naskah-generate-audio/` yang sesuai. Periksa pengucapan TTS, tag, pembicara, kecepatan, jeda, kenyamanan didengar.
+1. Generate voice dari file provider final di `naskah-generate-audio/`. Untuk Shorts, file provider berisi narasi `Naskah Berstruktur` setelah semua baris label dihapus; untuk video panjang legacy, sumbernya bagian `Naskah TTS`. Periksa pengucapan, tag, pembicara, kecepatan, jeda, dan kenyamanan didengar.
 2. Gunakan `arahan-animasi.md` sebagai panduan produksi/editing musik latar, ambience, SFX. Terapkan titik mulai, durasi, transisi, fade, sinkronisasi sesuai aksi visual dan narasi. Atur mixing agar voice-over tetap paling jelas dan musik/SFX tidak menutupi dialog.
 3. Generate visual dari `arahan-video.md` final. Jika menggunakan renderer/kode, periksa dependensi, helper, koordinat, waktu, kontrak renderer yang benar-benar ada. Jalankan pemeriksaan/render hanya jika alat dan dependensi tersedia.
 4. Sinkronkan voice-over, musik, ambience, SFX, dan visual; edit menjadi output sesuai format yang secara eksplisit dipilih pengguna. Untuk jalur aktif, output adalah YouTube Shorts mandiri atau beberapa Shorts dengan sudut berbeda. Produksi video panjang hanya dilakukan atas permintaan eksplisit. Pemeriksaan kelengkapan narasi, sinkronisasi, kontinuitas, kualitas suara, ritme, potongan, dan narasi tambahan dilakukan pengguna/operator atau alat lain yang mampu memeriksa media; Kilo Code tidak menjalankan pemeriksaan audio/video hasil render dan hanya mencatat laporan pemeriksaan yang diberikan.
@@ -220,7 +220,7 @@ Hanya setelah tahap 3 berstatus `LULUS` dan hanya untuk cakupan yang diminta:
 
 ## Jalur Shorts
 
-1. **Produksi mandiri dari topik baru — default:** lakukan riset dan verifikasi fakta, tentukan satu pesan utama, buka dengan hook yang kuat, sampaikan inti secara padat, lalu akhiri dengan payoff. Simpan materi teks di folder topiknya dalam `video_short/`.
+1. **Produksi mandiri dari topik baru — default:** lakukan riset dan verifikasi fakta, tentukan satu pesan utama, susun komposisi mikro berlabel sesuai fungsi cerita, gunakan re-hook dan mini payoff bila relevan, lalu bayar janji utama dengan payoff yang tepat. Simpan materi teks di folder topiknya dalam `video_short/`.
 2. **Beberapa Shorts dari satu peristiwa:** pilih sudut yang benar-benar berbeda. Setiap Shorts harus memiliki bukti, hook, pesan utama, dan payoff sendiri; jangan memecah atau mengulang cerita hanya demi jumlah konten.
 3. **Clipping materi lama — hanya atas permintaan eksplisit:** pilih segmen dari video panjang atau materi yang sudah tersedia, pertahankan konteks dan makna, catat kutipan/titik masuk-keluar yang dapat diverifikasi, dan jangan mengarang timestamp. Jangan mengulang generate seluruh voice atau animasi master.
 
@@ -269,7 +269,7 @@ Setiap revisi bermakna pada materi suatu konten harus memiliki jejak pembelajara
 - [ ] Setiap topik Shorts memiliki `task.md`; status T00–T19, bukti, dan task berikutnya sesuai kondisi nyata.
 - [ ] Brief, audiens, sudut pandang, cakupan, bahasa, jumlah pembicara, durasi, format jelas; asumsi/klarifikasi penting ditangani.
 - [ ] `konsep-audio.md` tersedia di root setiap folder topik; bila belum ada, buat kerangka minimal sebelum audit. Jangan menetapkan voice sebagai final tanpa persetujuan pengguna.
-- [ ] `naskah.md` memiliki `Peta Struktur Cerita` yang menunjuk ke bagian yang benar dan `Naskah TTS` yang hanya berisi ucapan, memakai paragraf terpisah tanpa metadata/label/arahan/tag/visual/catatan produksi.
+- [ ] Format `naskah.md` sesuai konten: Shorts memakai `Naskah Berstruktur` dengan label non-ucapan sebelum segmen dan narasi yang tetap akurat; video panjang legacy memakai `Peta Struktur Cerita` + `Naskah TTS`. Semua file provider bersih dari baris label dan hanya memuat teks ucapan.
 - [ ] `arahan-video.md` memuat kutipan identik, cakupan seluruh naskah, makna/urutan tepat, timing wajar, fakta visual tepat, kontinuitas konsisten, dan pemicu presisi untuk SFX yang terikat pada ucapan narator.
 - [ ] `arahan-animasi.md` memuat arahan gerak serta musik, ambience, SFX, sinkronisasi, mixing yang diperlukan; semua selaras dengan narasi dan visual.
 - [ ] Saat `/audit-konten` dijalankan, kedua file provider di `naskah-generate-audio/` selalu tersedia; file baru dibuat kosong (0 byte) dan berstatus `BELUM DIISI`, bukan dianggap hilang. Isi file TTS hanya ketika materi siap. `generate-aistudio.md` harus memakai dua bagian berlabel `Style instructions:` dan `Text:`; `Text:` memuat narasi yang cocok dengan naskah, satu blok tanpa baris kosong, tanpa heading/metadata/instruksi yang ikut dibacakan. `generate-elevenlabs.md` memuat narasi final + tag resmi inline, satu blok tanpa baris kosong; tanpa heading/metadata/instruksi yang ikut dibacakan. Jika ada beberapa provider, semua file memakai naskah dan arahan universal yang sama; perbandingan lintas file wajib meliputi kata/urutan, lokasi perubahan emosi, urutan ekspresi, penekanan, tempo/karakter, jeda, vokalisasi, keberlanjutan; hanya sintaks/format/mekanisme boleh berbeda.
@@ -281,9 +281,9 @@ Setiap revisi bermakna pada materi suatu konten harus memiliki jejak pembelajara
 - [ ] Tidak ada media biner/video/animasi/gambar/audio di repository; tidak ada folder `shorts/`; media besar tidak diunggah.
 - [ ] Tidak ada commit tanpa persetujuan eksplisit; tidak ada perubahan `.kilo2/kilo2.json`, CI, workflow, file rahasia tanpa instruksi.
 - [ ] Komunikasi dan materi produksi dalam Bahasa Indonesia, tanpa pengisi durasi atau klaim berlebihan.
-- [ ] Audience retention dicek: hook 0–3 detik pertama sudah ada, janji judul/thumbnail terpenuhi di awal, pattern interrupt setiap 30–45 detik, pacing padat tanpa jeda panjang, penutup singkat dengan opsi loop agar penonton bertahan hingga akhir.
+- [ ] Retensi dicek: hook 0–3 detik, janji awal dibayar, segmen mikro memberi perkembangan bernilai, re-hook/mini payoff tidak dipaksakan, serta pacing dan penutup terasa alami; tidak ada interval pattern interrupt atau loop wajib.
 - [ ] Word budget terpenuhi: sekitar 60–80 kata untuk 30 detik, 120 kata untuk 45 detik, 140–160 kata untuk 60 detik (pada kecepatan ~150 kata/menit), diukur dengan membaca keras-keras.
-- [ ] Payoff mendarat di sekitar 80–90% durasi, bukan di baris terakhir; Next/Loop line ada dan tidak ada sign-off paksa.
+- [ ] Payoff utama membayar pesan/pertanyaan utama pada saat yang tepat; loop hanya dipakai bila alami, tanpa target persentase durasi atau Next/Loop wajib.
 - [ ] Teks layar di frame pertama memperkuat hook; setiap kalimat caption maksimal 6–15 kata; posisi teks aman dari 20% bawah frame dan tepi kanan.
 
 ## Batas repository dan tindakan dilarang
@@ -325,16 +325,16 @@ GATE PRODUKSI VIDEO
 [ ] Konteks, aturan, dan skill relevan dibaca versi terbaru
 [ ] task.md tersedia dan progres T00–T19 mengikuti bukti
 [ ] Brief disepakati; asumsi/klarifikasi penting ditangani
-[ ] Tahap 1: naskah hanya ucapan, fakta terverifikasi, NASKAH_FINAL di catatan kerja
+[ ] Tahap 1: naskah sesuai format Shorts berstruktur / video panjang legacy, fakta terverifikasi, NASKAH_FINAL di catatan kerja
 [ ] Tahap 2: arahan dibaca dari naskah final, kutipan identik, ARAHAN_FINAL di catatan kerja
 [ ] Tahap 3: audit terpisah; LULUS dengan temuan spesifik atau GAGAL + perbaikan
 [ ] Tahap 4: generate hanya setelah LULUS; media nyata di luar repo
 [ ] Tiga keluaran: video di luar repo, kode Python di repo, skill referensi per video; pengecualian dinyatakan
 [ ] Revisi: batalkan LULUS bila naskah berubah; audit ulang sebelum generate
 [ ] Shorts: produksi mandiri sebagai default; clipping materi lama hanya bila diminta; tanpa folder shorts/ dan media di repo
-[ ] Retensi: hook 0–3 detik, janji judul/thumbnail, pattern interrupt, pacing padat, penutup singkat/loop dicek sebelum generate
+[ ] Retensi: hook 0–3 detik, janji awal, segmen mikro fungsional, re-hook/mini payoff selektif, pacing dan penutup alami
 [ ] Word budget terpenuhi dan diukur dengan membaca keras-keras
-[ ] Payoff mendarat di 80–90% durasi; Next/Loop line ada, tidak ada sign-off paksa
+[ ] Payoff utama membayar janji cerita; loop opsional bila alami, tanpa persentase waktu atau label penutup wajib
 [ ] Teks layar di frame pertama memperkuat hook; caption maksimal 6–15 kata
 [ ] Final: no media biner di repo, no commit tanpa izin, status dan batasan jujur
 ```

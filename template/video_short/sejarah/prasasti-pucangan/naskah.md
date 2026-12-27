@@ -1,24 +1,46 @@
 # Naskah Voice — Prasasti Pucangan (Shorts)
 
-## Peta Struktur Cerita
+## Naskah Berstruktur
 
-Penanda ini menjelaskan fungsi dan batas bagian untuk penulis serta Claude. Rentang mengacu pada urutan paragraf di bagian **Naskah TTS**; pada satu paragraf yang memuat beberapa bagian, gunakan kalimat awal sebagai penunjuk. Peta ini bukan teks yang dibacakan.
+Tulis narasi lengkap dalam urutan ucapan. Pisahkan menjadi segmen pendek berdasarkan perubahan fungsi cerita; letakkan label non-ucapan pada baris tersendiri tepat sebelum segmen terkait.
 
-### Hook
-Tandai paragraf pembuka yang memberi alasan spesifik untuk menonton dalam 0–3 detik.
+Contoh label (pilih sesuai kebutuhan, bukan checklist atau urutan wajib):
 
-### Setup/Konteks
-Tandai konteks minimum agar penonton memahami topik.
+- `[HOOK]`
+- `[OPEN LOOP]`
+- `[KONTEKS]`
+- `[RE-HOOK]`
+- `[REVEAL]`
+- `[MINI PAYOFF]`
+- `[ESKALASI]`
+- `[BUKTI]`
+- `[BATAS KEPASTIAN]`
+- `[PAYOFF UTAMA]`
+- `[PENUTUP]`
 
-### Value/Beats
-Tandai perkembangan fakta atau konflik secara bertahap; setiap bagian menambah informasi.
+Re-hook dan mini payoff boleh berulang bila ada perkembangan baru yang layak. Payoff utama harus membayar janji utama; loop kembali ke hook hanya digunakan bila alami. Jangan memaksakan semua label, misteri, cliffhanger, atau CTA.
 
-### Payoff
-Tandai jawaban atau pengungkapan yang membayar rasa penasaran hook.
+## Narasi
 
-### Next/Loop (opsional)
-Gunakan hanya bila penutup alami menghubungkan kembali ke pembuka; jangan menambahkan CTA atau loop secara paksa.
+[HOOK]
+[Tulis pembuka yang spesifik, akurat, dan memberi alasan untuk menonton.]
 
-## Naskah TTS
+[KONTEKS]
+[Tulis konteks minimum yang dibutuhkan.]
 
-[Isi naskah voice lengkap: paragraf terpisah dengan baris kosong, tanpa elipsis, satu pembicara, Bahasa Indonesia. Hook 0–3 detik langsung menyampaikan alasan kuat untuk menonton. Setiap kalimat menambah fakta/konteks/perkembangan cerita. Akhiri dengan payoff yang memenuhi rasa penasaran hook.]
+[RE-HOOK]
+[Opsional: buka rasa penasaran baru yang didukung materi.]
+
+[REVEAL]
+[Tulis perkembangan atau pengungkapan.]
+
+[MINI PAYOFF]
+[Opsional: berikan jawaban parsial sebelum perkembangan berikutnya.]
+
+[PAYOFF UTAMA]
+[Tulis jawaban atau pemahaman yang membayar pesan utama.]
+
+[PENUTUP]
+[Opsional: akhiri dengan kesan atau implikasi yang relevan.]
+
+Catatan: baris label bukan teks yang dibacakan. Saat menyiapkan file provider TTS, hapus semua baris label dan pertahankan narasi, urutan, serta tanda baca secara persis. Teks provider menjadi satu blok bersih tanpa baris kosong.

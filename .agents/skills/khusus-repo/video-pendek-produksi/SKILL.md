@@ -1,7 +1,7 @@
 ---
 name: video-pendek-produksi
 description: >-
-  Gunakan saat merancang, menulis, merevisi, atau mengevaluasi YouTube Shorts mandiri dari topik baru, termasuk berita dan peristiwa faktual. Skill ini mengatur satu pesan utama, hook 0–3 detik, kepadatan informasi, alur yang membayar rasa penasaran, payoff, serta strategi respons penonton yang tumbuh dari nilai konten tanpa CTA paksa atau umpan interaksi. Gunakan saat memilih sudut, menyusun naskah, mengaudit dokumen produksi, atau menganalisis performa Analytics untuk pembelajaran berikutnya. Evaluasi menggabungkan metrik yang sebanding dengan dokumen teks yang tersedia seperti naskah, TTS, storyboard, arahan animasi, dan metadata; angka mentah tetap berada di standar kategori. Kilo Code tidak membuka, memutar, atau menilai media hasil render seperti audio, gambar, animasi, subtitle final, thumbnail, atau video final; pemeriksaan media aktual dilakukan pengguna/operator atau alat lain yang mampu. Shorts mandiri adalah jalur aktif; clipping dari materi lama hanya dilakukan bila pengguna memintanya. Verifikasi fakta dan penulisan naskah tetap mengikuti skill masing-masing.
+  Gunakan saat merancang, menulis, merevisi, meninjau, atau mengevaluasi YouTube Shorts mandiri dari topik baru, termasuk berita dan peristiwa faktual. Skill ini mengatur satu pesan utama, hook 0–3 detik, komposisi micro-storytelling yang fleksibel, re-hook berulang bila didukung cerita, mini-payoff, payoff utama, serta respons penonton tanpa CTA paksa. Gunakan untuk memilih sudut, menyusun struktur naskah, mengaudit dokumen produksi, atau membaca Analytics; format label naskah mengikuti skill `naskah`, sedangkan verifikasi klaim mengikuti skill `verifikasi-fakta-dan-sumber`. Kilo Code hanya menilai dokumen teks dan data; pemeriksaan media hasil render tetap dilakukan pengguna/operator atau alat yang mampu. Shorts mandiri adalah jalur aktif; clipping materi lama hanya bila diminta.
 metadata:
   scope: khusus-repo
   category: video-production
@@ -54,20 +54,20 @@ Setelah publikasi, evaluasi melalui T18 dan catat pelajaran pada `catatan-revisi
 
 ## Standar hook dan retensi audiens
 
-Hook adalah prioritas utama pembuka Shorts. Tujuannya membuat penonton segera memahami mengapa topik ini layak ditonton, bukan sekadar memberi pengantar tentang siapa atau apa yang sedang dibahas.
+Hook adalah prioritas utama pembuka Shorts. Tujuannya membuat penonton segera memahami mengapa topik ini layak ditonton.
 
-1. **Detik 0–3 harus langsung kuat.** Mulai dengan fakta paling mengejutkan, konflik, konsekuensi, pertanyaan spesifik, atau pernyataan yang memancing rasa ingin tahu dan benar-benar dibayar oleh isi video.
-2. **Pindahkan fakta terkuat ke depan.** Jangan menyimpan kejutan utama untuk detik ke-8 atau bagian tengah jika fakta itu dapat disampaikan sejak awal tanpa merusak konteks atau alur.
-3. **Jangan membuka dengan basa-basi.** Hindari salam, perkenalan umum, definisi datar, latar belakang panjang, dan kalimat seperti “kali ini kita akan membahas”.
-4. **Bayar rasa penasaran secepat mungkin.** Setelah hook, berikan konteks minimum yang diperlukan, lalu kembangkan cerita. Jangan membuat janji atau pertanyaan sensasional yang jawabannya tidak pernah diberikan.
-5. **Hook harus spesifik dan relevan.** Gunakan detail konkret dari riset atau naskah, bukan klaim umum, hiperbola, clickbait, atau pertanyaan yang bisa ditempelkan ke topik apa pun.
-6. **Jaga kesinambungan setelah hook.** Setiap kalimat berikutnya harus mempertahankan perhatian dengan informasi baru, perkembangan, konflik, konsekuensi, atau hubungan sebab-akibat. Jangan mengulang hook dengan kata berbeda.
-7. **Akhiri dengan payoff.** Berikan jawaban, konsekuensi, kesimpulan bermakna, atau fakta penutup yang memenuhi rasa ingin tahu penonton. CTA hanya digunakan jika relevan dan tidak menggantikan payoff.
-8. **Jangan menyamakan padat dengan terburu-buru.** Kalimat boleh memiliki panjang dan ritme berbeda. Beri ruang jeda dan intonasi saat dibutuhkan, tetapi jangan mempertahankan kalimat yang tidak memberi nilai.
-9. **Word budget.** Target sekitar 60–80 kata untuk 30 detik, 120 kata untuk 45 detik, 140–160 kata untuk 60 detik (pada kecepatan ~150 kata/menit). Ukur kecepatan bicara sendiri dengan membaca keras-keras; jangan mengandalkan rata-rata umum.
-10. **Payoff sebelum akhir.** Payoff wajib mendarat di sekitar 80–90% durasi (misalnya detik ke-25 dari 30 detik, detik ke-40 dari 45 detik, atau detik ke-50 dari 60 detik), bukan di baris terakhir. Biarkan beberapa detik untuk Next/Loop line.
-11. **Next/Loop line.** Akhiri dengan satu kalimat yang mengembalikan penonton ke pembuka (loop), bukan sign-off. Hindari sign-off seperti "Terima kasih sudah menonton" atau "Follow untuk selanjutnya" di akhir narasi.
-12. **Teks layar di frame pertama.** Teks layar di frame pertama memperkuat hook. Setiap kalimat caption maksimal 6–15 kata agar tidak pecah pada layar pendek. Posisi teks aman dari 20% bawah frame dan tepi kanan agar tidak tertutup UI platform.
+1. **Detik 0–3 harus langsung kuat.** Mulai dengan fakta, konflik, konsekuensi, kejanggalan, atau pertanyaan spesifik yang akurat dan dibayar oleh isi.
+2. **Pindahkan fakta terkuat ke depan bila konteks memungkinkan.** Jangan menunda informasi utama tanpa alasan; tambahkan konteks minimum bila pemindahan fakta dapat menyesatkan.
+3. **Jangan membuka dengan basa-basi.** Hindari salam, perkenalan umum, definisi datar, dan latar belakang yang belum memberi nilai.
+4. **Bayar rasa penasaran secara bertahap.** Setelah hook, berikan konteks yang diperlukan dan kembangkan cerita. Reveal dan mini payoff boleh memberi jawaban bertahap; jangan menahan semua informasi menarik sampai akhir.
+5. **Susun komposisi mikro yang fleksibel.** Pecah naskah menjadi segmen berfungsi dengan label seperti `[HOOK]`, `[OPEN LOOP]`, `[KONTEKS]`, `[RE-HOOK]`, `[REVEAL]`, `[MINI PAYOFF]`, `[ESKALASI]`, `[BUKTI]`, `[BATAS KEPASTIAN]`, `[PAYOFF UTAMA]`, dan `[PENUTUP]`. Ini contoh label, bukan daftar wajib atau urutan baku.
+6. **Re-hook boleh berulang.** Buka rasa penasaran baru setelah konteks, reveal, atau mini payoff, termasuk setelah payoff utama bila ada informasi lanjutan yang benar-benar bernilai. Variasikan bentuknya; tidak semua re-hook berupa pertanyaan.
+7. **Setiap segmen harus bergerak maju.** Segmen perlu menambah fakta, konteks, bukti, konsekuensi, perubahan pemahaman, atau pertanyaan yang akan dibayar. Tidak setiap kalimat harus dramatis atau menjadi pemancing; hindari pengulangan dan sensasi palsu.
+8. **Payoff utama menyelesaikan janji utama.** Letakkan saat informasi sudah cukup, tanpa target persentase durasi yang kaku. Loop ke hook dan penutup tambahan hanya digunakan bila alami; jangan menunda jawaban atau memaksa cliffhanger.
+9. **Jaga akurasi dan relevansi.** Gunakan detail konkret yang didukung riset, bukan hiperbola, clickbait, atau pertanyaan yang bisa ditempelkan ke topik apa pun.
+10. **Jangan menyamakan padat dengan terburu-buru.** Variasikan panjang dan ritme kalimat; beri ruang jeda dan visual tanpa mempertahankan bagian yang tidak memberi nilai.
+11. **Word budget.** Target sekitar 60–80 kata untuk 30 detik, 120 kata untuk 45 detik, 140–160 kata untuk 60 detik (pada kecepatan ~150 kata/menit). Ukur kecepatan bicara dengan membaca keras-keras; jangan mengandalkan rata-rata umum.
+12. **Teks layar dan caption.** Teks layar pada frame pertama memperkuat hook. Setiap kalimat caption maksimal 6–15 kata; tempatkan teks di area aman dari 20% bawah frame dan tepi kanan.
 
 ### Cara menguji hook
 
@@ -226,7 +226,7 @@ Hasilkan voice dan visual sesuai arahan final. Potong dari master bila menggunak
 
 Untuk setiap topik pendek, siapkan:
 
-- `naskah.md`: `Peta Struktur Cerita` berisi penanda dan rentang bagian non-ucapan; `Naskah TTS` memuat teks ucapan final saja, dengan paragraf terpisah agar mudah dibaca.
+- `naskah.md`: `Naskah Berstruktur` memuat narasi Shorts dalam segmen berparagraf dengan label fungsi non-ucapan sebelum segmen terkait. File provider TTS dibuat dengan membuang baris label dan mempertahankan urutan serta kata narasi secara persis.
 - `metadata-publikasi.md`: judul utama dan alternatif, deskripsi, hashtag/tag, kategori, playlist, dan caption sesuai skill metadata.
 - `naskah-generate-audio/generate-aistudio.md`: dua bagian berlabel `Style instructions:` + `Text:`; `Text:` memuat narasi final satu blok tanpa baris kosong dan tanpa elipsis.
 - `naskah-generate-audio/generate-elevenlabs.md`: narasi final satu blok + tag resmi inline, tanpa baris kosong dan tanpa elipsis.
