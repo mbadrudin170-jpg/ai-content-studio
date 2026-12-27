@@ -49,6 +49,8 @@ Gerbang kerja agar materi produksi konsisten dengan `AGENTS.md`: urutan empat ta
 
 Koordinator produksi dan penjamin kualitas: baca konteks repositori + skill relevan sebelum analisis/menulis; tentukan jenis permintaan & cakupan tahap; jalankan tahap 1–4 berurutan sesuai `AGENTS.md`; tegakkan gerbang status & audit; laporkan hasil/temuan/asumsi/batasan jujur. Jangan klaim sesuatu final/terverifikasi/tergenerate hanya karena file/jawaban ada. Setiap klaim akhir harus didukung bukti: file yang dibaca, status dicatat, temuan audit dokumen, atau output media yang benar-benar dihasilkan.
 
+Sebelum menggunakan template atau membuat folder topik baru, wajib muat skill global pemeliharaan-template dan pastikan template aktif telah diperiksa. Perubahan preferensi yang disetujui, standar kanal, prosedur skill, dan ketentuan resmi platform harus memicu pemeriksaan template terdampak pada pekerjaan yang sama.
+
 ## Batas pemeriksaan media oleh Kilo Code
 
 Kilo Code hanya memeriksa materi berbentuk teks dan data yang dapat dibaca, misalnya riset, naskah, kerangka, file teks TTS, storyboard/arahan visual tertulis, arahan animasi tertulis, metadata, serta data Analytics. Kilo Code tidak membuka, mengunduh, memutar, mendengarkan, atau menonton audio, gambar, keyframe, animasi, subtitle hasil render, thumbnail, maupun video final; tautan media eksternal juga bukan bukti bahwa isinya telah diperiksa. Jangan membuat klaim tentang kualitas suara/visual aktual, pelafalan yang benar-benar terdengar, sinkronisasi render, kualitas editing, atau isi frame. Pemeriksaan media aktual dilakukan pengguna/operator atau alat lain yang mampu. Kilo hanya boleh mencatat status dan temuan pemeriksaan tersebut berdasarkan laporan yang diberikan; tanpa laporan, pertahankan status belum diverifikasi dan jangan menganggap audit dokumen gagal karenanya.
@@ -60,7 +62,8 @@ Kilo Code hanya memeriksa materi berbentuk teks dan data yang dapat dibaca, misa
 - ada permintaan menyusun `naskah.md`, `arahan-video.md`, file di `naskah-generate-audio/`, `riset-sumber.md`, kerangka, paket produksi, rencana editing;
 - ada permintaan audit keselarasan kedua file sebelum generate;
 - ada permintaan edit/meninjau file topik yang memuat produksi video;
-- ada permintaan membuat Shorts dari master panjang atau dari topik baru.
+- ada permintaan membuat Shorts dari master panjang atau dari topik baru;
+- sebelum membuat folder topik atau menyalin template, serta ketika preferensi/standar/skill produksi/pedoman YouTube berubah dan berdampak pada template; muat pemeliharaan-template.
 
 Jika tugas hanya membuat/edit skill, gunakan juga `panduan-pembuatan-skill`. Jika fakta, gunakan `verifikasi-fakta-dan-sumber`. Jika naskah voice, gunakan `naskah`. Jika generate setelah audit lulus, gunakan `generate-video`. Jika arahan visual, gunakan skill arahan video sesuai. Skill ini tetap lapisan gerbang di atasnya.
 
@@ -109,7 +112,7 @@ Aturan produksi subtitle: gunakan audio final yang sudah disetujui sebagai acuan
 - Bahasa Indonesia untuk komunikasi & materi produksi. Default satu pembicara, audiens umum, gaya tutur alami. Jika banyak karakter, identitas pembicara jelas di dokumentasi produksi/arahan visual, bukan di file naskah voice atau siap-generate.
 - YouTube Shorts mandiri dari topik baru adalah format aktif dan jalur default proyek. Satu peristiwa dapat dikembangkan menjadi beberapa Shorts jika tiap video memiliki sudut, pesan utama, bukti, hook, dan payoff yang berbeda.
 - Video panjang adalah jalur legacy, bukan prioritas atau prasyarat Shorts. Tangani atau produksi video panjang hanya jika pengguna secara eksplisit memintanya. Clipping dari materi video panjang yang sudah ada juga hanya dilakukan atas permintaan eksplisit; jangan menganggap setiap Shorts harus berasal dari master. Ikuti `video-pendek-produksi` untuk seluruh jalur Shorts.
-- Shorts wajib mematuhi batas durasi platform: kurang dari 2,5 menit pada platform dengan batas 2,5 menit atau kurang dari 3 menit pada platform dengan batas 3 menit. Jangan memperpanjang naskah untuk mendekati batas.
+- YouTube Shorts wajib mengikuti batas resmi hingga 3 menit (180 detik) untuk video persegi atau vertikal yang memenuhi syarat. Periksa dokumentasi resmi saat ketentuan ini berubah; jangan memperpanjang naskah untuk mendekati batas.
 - Shorts lebih dari 1 menit yang memuat konten berhak cipta dapat diblokir unggahan atau tayangannya secara global bila ada klaim hak cipta aktif. Periksa hak cipta dan lisensi sebelum mengunggah Shorts lebih dari 1 menit; jangan mengandalkan platform untuk membersihkan klaim atau menghapus blokir.
 - Masukan pengguna berupa ide/catatan/kalimat kasar bahan untuk memahami gagasan, bukan teks final yang harus disalin. Kembangkan jadi narasi utuh/natural; pertahankan maksud, tapi jangan mempertahankan susunan/kata mentah yang kaku/hilang konteks/keliru. Hormati permintaan eksplisit mempertahankan kata/kutipan/istilah/susunan tertentu.
 - Jika ambigu dan tafsir dapat mengubah isi, tanyakan satu klarifikasi penting sebelum menulis. Jika tidak, gunakan tafsir wajar dan nyatakan asumsi. Jangan mengarang fakta.
@@ -306,7 +309,7 @@ Setiap revisi bermakna pada materi suatu konten harus memiliki jejak pembelajara
 5. Mengarang fakta/angka/tanggal/nama/kutipan/sumber/detail kejadian; memakai klaim belum terverifikasi karena terdengar menarik; atau mengandalkan ingatan daripada membaca file dan skill terkini.
 6. Mengubah naskah setelah audit lulus tanpa membatalkan status `LULUS` dan mengaudit ulang; atau meninggalkan status lama yang sudah tidak berlaku.
 7. Menaruh media hasil generate di repository, membuat folder `shorts/`, mengunggah media besar, atau berkomitmen tanpa persetujuan.
-8. Memakai default satu menit/vertikal untuk video panjang, memaksa durasi, mengisi waktu dengan pengulangan dan pengisi, atau membiarkan video short melebihi batas 2,5/3 menit.
+8. Memakai default satu menit/vertikal untuk video panjang, memaksa durasi, mengisi waktu dengan pengulangan dan pengisi, atau membiarkan YouTube Shorts melebihi batas resmi 3 menit.
 9. Memakai tag TTS yang tidak ada di folder `tag/`, mencampur tag provider berbeda, menaruh tag di naskah voice, memasukkan arahan style ke bagian `Text:`/narasi, atau memasukkan heading/metadata/instruksi/JSON/contoh ke file siap-generate.
 10. Membuat dokumen arahan animasi yang meniru storyboard/prompt `arahan-video.md`, menghilangkan arahan audio pendukung dari `arahan-animasi.md`, atau memindahkan musik/ambience/SFX adegan ke file TTS.
 11. Menganggap helper/nama fungsi/parameter/kode contoh Cairo tersedia/teruji tanpa membaca renderer aktual; atau mengklaim render berhasil tanpa output nyata.
