@@ -24,7 +24,7 @@ Gunakan status: `BELUM DIMULAI`, `SEDANG DIKERJAKAN`, `PERLU AUDIT`, `GAGAL`, `T
 ### T00 — Persiapan folder dan task
 
 **Tujuan:** memastikan pekerjaan dimulai pada folder yang benar dan peta task tersedia.
-**Fungsi:** tetapkan path, nama topik, kategori, format, baca catatan revisi yang relevan, buat `task.md` dari template, inventarisasi artefak, dan tentukan status awal secara konservatif.
+**Fungsi:** tetapkan path, nama topik, kategori, format, baca catatan revisi yang relevan, muat pemeliharaan-template untuk memeriksa dan menyinkronkan template aktif sebelum disalin, buat `task.md` dari template, inventarisasi artefak, dan tentukan status awal secara konservatif.
 **Selesai jika:** target jelas, `task.md` tersedia, identitas tidak mengarang, dan seluruh T01–T19 tercatat.
 
 ### T01 — Brief, audiens, dan sudut cerita
@@ -166,7 +166,7 @@ Secara default, jangan memasukkan CTA lisan seperti permintaan like/subscribe/ko
 
 ## Langkah penggunaan
 
-1. Identifikasi folder dan jenis konten.
+1. Identifikasi folder dan jenis konten; sebelum menyalin template atau membuat task.md baru, muat pemeliharaan-template dan pastikan template aktif sudah sesuai.
 2. Baca `task.md`; bila belum ada, gunakan `/siapkan-task-konten`.
 3. Periksa dokumen teks dan data yang tersedia; untuk pemeriksaan media aktual, jangan membuka atau memutarnya. Catat hanya hasil yang dilaporkan pengguna/operator.
 4. Setelah T04 final, susun strategi T19 untuk Like, Subscribe, dan komentar tanpa CTA paksa.
