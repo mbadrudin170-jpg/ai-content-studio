@@ -1,11 +1,11 @@
-Kok bisa kering? Air sudah kembali ke tanah, tapi sumur tetap kering dan sungai tetap mencair.
+Kok bisa kering? Sudah dikembalikan ke tanah, kenapa sumur tetap kering dan sungai tetap mencair?
 
-Setiap hari kita membuang air ke saluran dan ke tanah. Air tidak hilang, tapi tidak langsung bisa dipakai lagi.
+Setiap hari kita pakai air untuk mandi, cuci, dan masak. Kita buang air ke saluran dan tanah. Air tidak hilang, tapi belum segera bisa dipakai lagi.
 
-Sebagian menguap ke udara karena panas matahari. Sebagian meresap ke tanah dalam yang sulit diakses. Sebagian bahkan terbuang ke laut.
+Sebagian menguap ke udara karena panas matahari. Sebagian meresap ke tanah dalam yang sulit diambil. Sebagian bahkan terbuang ke laut.
 
-Air butuh waktu dalam siklusnya. Pohon dan vegetasi menahan air di tanah agar tidak langsung menguap atau terbuang. Tanpa cekungan air alami, air hujan langsung lari ke laut.
+Air butuh waktu untuk kembali ke tempat yang bisa kita gunakan. Pohon membantu menahan air di tanah agar tidak langsung menguap atau terbuang. Tanpa pohon dan tempat penampung air, air hujan langsung lari ke laut.
 
-Jadi kekeringan bukan berarti air tidak ada. Artinya air tidak cukup, tidak layak pakai, atau tidak ada di tempat yang tepat saat kita butuhkan.
+Jadi kekeringan bukan artinya air tidak ada sama sekali. Artinya air tidak cukup, tidak bisa dipakai, atau tidak ada di tempat yang tepat saat kita butuhkan.
 
-Menjaga air adalah menjaga kehidupan. Setiap titik air berharga. Setiap pohon yang kita tanam membantu menyimpan air untuk masa depan.
+Jaga air, jaga kehidupan. Setiap titik air berharga. Setiap pohon yang kita tanam membantu menyimpan air untuk masa depan.

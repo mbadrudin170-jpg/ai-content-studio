@@ -357,3 +357,15 @@ Pilih satu kesimpulan dan jelaskan alasannya:
 - **Siap masuk tahap generate:** hanya jika seluruh pemeriksaan wajib `LULUS`, file TTS yang dibutuhkan sudah terisi dan sesuai, tidak ada konflik penting, serta keputusan voice/arahan audio yang diperlukan sudah disetujui.
 
 Perintah ini hanya menilai kesiapan. **Jangan mulai proses generate** meskipun kesimpulan menyatakan `Siap masuk tahap generate`; generate memerlukan instruksi terpisah dari pengguna.
+
+## 11. Rekomendasi satu pekerjaan berikutnya
+
+Berikan tepat satu rekomendasi pekerjaan konkret yang harus dikerjakan pengguna setelah audit, disesuaikan dengan kesimpulan akhir pada Bagian 10.3:
+
+- **Siap masuk tahap generate:** rekomendasikan melanjutkan ke tahap generate audio dan/atau video sesuai instruksi terpisah dari pengguna.
+- **Dokumen sinkron; konsep audio menunggu keputusan:** rekomendasikan memilih dan menyetujui voice serta arahan audio melalui `konsep-audio.md` dan `referensi-voice.md` sebelum generate.
+- **Belum siap generate:** rekomendasikan melengkapi file, provider, bukti, atau persetujuan yang masih belum tersedia sesuai yang disebutkan kesimpulan.
+- **Audit terhenti:** rekomendasikan menyelesaikan tahap pertama yang berstatus `GAGAL` atau `PERLU KEPUTUSAN` beserta gerbang yang menghalangi kelanjutan terlebih dahulu.
+- **Audit belum lengkap:** rekomendasikan melengkapi artefak yang berstatus `BELUM DIISI` atau `BELUM TERSEDIA` yang masih diperlukan.
+
+Pilih hanya satu rekomendasi yang paling cocok dengan kesimpulan akhir audit, sebutkan tugas secara spesifik, dan jangan menambahkan pekerjaan lain di luar rekomendasi yang dipilih.
