@@ -106,6 +106,7 @@ Khusus subtitle, gunakan audio final yang sudah disetujui sebagai acuan kata yan
 - YouTube Shorts mandiri dari topik baru adalah format aktif dan jalur default proyek. Satu peristiwa dapat dikembangkan menjadi beberapa Shorts jika tiap video memiliki sudut, pesan utama, bukti, hook, dan payoff yang berbeda.
 - Video panjang adalah jalur legacy, bukan prioritas atau prasyarat Shorts. Tangani atau produksi video panjang hanya jika pengguna secara eksplisit memintanya. Clipping dari materi video panjang yang sudah ada juga hanya dilakukan atas permintaan eksplisit; jangan menganggap setiap Shorts harus berasal dari master. Ikuti `video-pendek-produksi` untuk seluruh jalur Shorts.
 - Shorts wajib mematuhi batas durasi platform: kurang dari 2,5 menit pada platform dengan batas 2,5 menit atau kurang dari 3 menit pada platform dengan batas 3 menit. Jangan memperpanjang naskah untuk mendekati batas.
+- Shorts lebih dari 1 menit yang memuat konten berhak cipta dapat diblokir unggahan atau tayangannya secara global bila ada klaim hak cipta aktif. Periksa hak cipta dan lisensi sebelum mengunggah Shorts lebih dari 1 menit; jangan mengandalkan platform untuk membersihkan klaim atau menghapus blokir.
 - Masukan pengguna berupa ide/catatan/kalimat kasar bahan untuk memahami gagasan, bukan teks final yang harus disalin. Kembangkan jadi narasi utuh/natural; pertahankan maksud, tapi jangan mempertahankan susunan/kata mentah yang kaku/hilang konteks/keliru. Hormati permintaan eksplisit mempertahankan kata/kutipan/istilah/susunan tertentu.
 - Jika ambigu dan tafsir dapat mengubah isi, tanyakan satu klarifikasi penting sebelum menulis. Jika tidak, gunakan tafsir wajar dan nyatakan asumsi. Jangan mengarang fakta.
 - Jangan mengarang fakta/angka/tanggal/nama/kutipan/sumber/detail kejadian. Semua klaim faktual wajib melalui `verifikasi-fakta-dan-sumber`. Hanya klaim berstatus **Terverifikasi** atau **Perlu konteks** boleh masuk naskah final, dan yang kedua wajib menyertakan konteksnya. Status lain tidak boleh disajikan sebagai fakta.
@@ -311,6 +312,7 @@ Setiap revisi bermakna pada materi suatu konten harus memiliki jejak pembelajara
 15. Memperlakukan catatan pengguna mentah sebagai naskah final, mempertahankan kata yang kaku justru karena dibaca ulang, atau menambahkan fakta/pengembangan yang tidak relevan dan belum terverifikasi.
 16. Melaporkan hasil tanpa menyebut asumsi, temuan, batasan, atau keterbatasan alat; atau mengklaim selesai ketika pemeriksaan wajib belum lulus.
 17. Menganggap generate selesai hanya karena video ada, tanpa kode Python dan skill referensi per video; atau menyimpan skrip sebagai biner/arsip.
+18. Memakai konten berhak cipta tanpa pengecekan lisensi pada Shorts lebih dari 1 menit, lalu menganggap blokir global tidak akan terjadi atau menunggu platform untuk membersihkan klaim.
 
 ## Ringkasan gate
 

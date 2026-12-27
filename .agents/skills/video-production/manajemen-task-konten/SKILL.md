@@ -133,6 +133,9 @@ Gunakan status: `BELUM DIMULAI`, `SEDANG DIKERJAKAN`, `PERLU AUDIT`, `GAGAL`, `T
 
 **Tujuan:** menggunakan hasil publikasi untuk memperbaiki konten berikutnya.
 **Fungsi:** setelah data tersedia, baca `standar-konten-per-kategori.md` dan pilih benchmark sesuai kategori serta jenis video. Bandingkan video pada umur publikasi, jendela waktu, sumber traffic, dan skala penayangan yang sepadan. Untuk Shorts, periksa viewed-versus-swiped-away, engaged views, audience retention, titik penurunan/kenaikan, replay, average percentage viewed, likes, komentar, shares, dan subscriber; untuk video panjang, gunakan CTR, impressions, watch time, dan retensi video panjang secara terpisah. Jangan mencampur metrik atau benchmark Shorts dengan video panjang. Periksa materi produksi yang tersedia untuk menghubungkan titik retensi dengan bagian narasi, audio, subtitle, visual, dan metadata; korelasi tetap hipotesis sampai diuji. Gunakan hanya demografi tingkat video untuk kesimpulan individual; data tingkat kanal harus diberi label dan tidak boleh dipakai sebagai pengganti. Catat data, tanggal pengambilan, jendela, perbandingan, bukti materi, temuan, hipotesis, dan batasan pada `catatan-revisi.md`. Jika standar kategori belum memuat kategori terkait, catat kekosongan dan jangan membuat benchmark dari asumsi.
+
+Definisi views publik, engaged views, stayed to watch, dan cara membaca like rate mengikuti bagian **Metrik engagement, views publik, dan like rate** pada `.agents/skills/khusus-repo/video-pendek-produksi/SKILL.md`; jangan memakai views publik sebagai pengganti engaged views.
+
 **Selesai jika:** data performa dan benchmark yang sebanding ditinjau, keterbatasan serta temuan/hipotesis dicatat, dan keputusan pembelajaran untuk konten berikutnya ditulis.
 
 ### T19 — Strategi respons penonton (Like, Subscribe, Komentar)

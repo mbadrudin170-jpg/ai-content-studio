@@ -145,6 +145,18 @@ Gunakan data performa setelah tersedia untuk mendiagnosis naskah, bukan untuk me
 - Jangan mengklaim sebab-akibat hanya dari satu grafik. Perlakukan data sebagai petunjuk untuk diuji pada konten berikutnya dan catat hasilnya di `catatan-revisi.md`.
 - Jangan menetapkan target angka hook, retensi, durasi, atau engagement dari satu video. Benchmark hanya berubah setelah data sebanding menunjukkan pola yang konsisten.
 
+### Metrik engagement, views publik, dan like rate
+
+- **Views (publik)** dihitung saat video mulai bermain dan dapat mencakup putaran ulang; sejak November 2026, hitungan publik juga dapat memuat co-views. Angka ini bukan pengganti engaged views.
+- **Engaged views** adalah penonton yang tetap menonton setelah detik awal, tanpa putaran ulang dan tanpa co-views. Ini metrik yang dipakai untuk pendapatan YPP/Shorts dan paling mendekati penonton yang benar-benar menyelesaikan atau terus menonton.
+- **Stayed to watch** adalah persentase waktu penonton tetap menonton setelah detik awal; **average percentage viewed** dihitung dari penonton yang tetap menonton. Gunakan keduanya untuk melihat kualitas penonton, bukan hanya jumlah seperti.
+- **Like** pada halaman Content tab didefinisikan sebagai perubahan total like (selisih like dan dislike); gunakan definisi dan periode yang sama saat membandingkan.
+- **Like rate** sebaiknya dihitung sebagai like per 1.000 engaged views, bukan like per views publik. Views publik yang diisi co-views/putaran ulang bisa membuat like rate terlihat lebih rendah daripada penonton sebenarnya.
+- Like adalah satu sinyal di antara banyak sinyal; like rate tinggi tidak otomatis berarti jangkauan besar. Satu dataset kanal yang dipublikasikan menunjukkan like rate tertinggi sering berasosiasi dengan views lebih rendah, kemungkinan karena audiensnya lebih sempit/fan-heavy. Perlakukan ini sebagai petunjuk, bukan bukti sebab-akibat dan bukan target universal.
+- Jika views di bawah median kanal dan like rate di bawah biasa, periksa hook dan retensi; jika views di bawah median tetapi like rate di atas biasa, itu sering favorit penggemar—uji hook yang lebih luas; jika views di atas median dan like rate di bawah biasa, itu biasanya breakout normal; kombinasi di atas biasa adalah studi yang menarik tetapi jangan dijadikan aturan. Ini heuristik dari satu dataset kanal, bukan hukum algoritma.
+- Share, loop, dan subscriber menjalani jalur yang berbeda: share membuka jalur baru, loop menambah putaran, dan subscriber berubah lebih lambat. Jangan menyamakan like dengan reach.
+- Halaman publik dan tab Earn dapat bergeser 24–72 jam; jangan menilai sebelum data terproses. Bandingkan format, umur publikasi, jendela, dan skala penayangan yang sepadan; gunakan beberapa video sebanding, bukan satu video atau satu snapshot.
+
 ## Standar pengambilan keputusan
 
 Sebelum naskah final, tentukan format konten:
@@ -161,7 +173,7 @@ Jangan mengubah format konten secara sepihak jika berdampak besar pada ruang lin
 
 ## Pembelajaran dari revisi konten
 
-Sebelum merancang atau menulis Shorts, periksa `catatan-revisi.md` pada folder konten yang sedang dikerjakan. Terapkan pelajaran yang relevan pada hook, alur, karakter, kepadatan, payoff, dan keputusan produksi; jangan memaksakan pelajaran yang tidak sesuai konteks. Untuk konten baru, gunakan catatan konten lain hanya jika topik atau masalahnya relevan.Sebelum merancang atau menulis Shorts, periksa `catatan-revisi.md` pada folder konten yang sedang dikerjakan. Untuk konten baru, baca `.agents/knowledge/revisi/indeks.md` bila tersedia, lalu rangkuman kategori yang sesuai. Terapkan prinsip tervalidasi pada hook, alur, karakter, kepadatan, payoff, dan keputusan produksi; perlakukan temuan sementara sebagai hipotesis yang perlu diuji. Jangan memaksakan pelajaran yang tidak sesuai konteks dan buka catatan sumber jika detail kasus diperlukan.
+Sebelum merancang atau menulis Shorts, periksa `catatan-revisi.md` pada folder konten yang sedang dikerjakan. Terapkan pelajaran yang relevan pada hook, alur, karakter, kepadatan, payoff, dan keputusan produksi; jangan memaksakan pelajaran yang tidak sesuai konteks. Untuk konten baru, baca `.agents/knowledge/revisi/indeks.md` bila tersedia, lalu rangkuman kategori yang sesuai; gunakan catatan konten lain hanya jika topik atau masalahnya relevan. Terapkan prinsip tervalidasi; perlakukan temuan sementara sebagai hipotesis yang perlu diuji, dan buka catatan sumber jika detail kasus diperlukan.
 
 Setiap revisi bermakna yang sudah diterapkan wajib dicatat di `catatan-revisi.md` pada folder konten yang sama. Jika file belum ada, buat saat revisi bermakna pertama, bukan sebagai file kosong. Catat masalah/masukan, penyebab yang didukung bukti, perubahan, hasil evaluasi, pelajaran, dan status apakah sudah terverifikasi atau masih perlu diuji. Koreksi kecil seperti typo tidak perlu dicatat satu per satu.
 
