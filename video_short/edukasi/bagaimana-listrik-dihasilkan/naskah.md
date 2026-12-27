@@ -20,6 +20,6 @@ Namun, tidak semua pembangkit memakai uap. Air yang mengalir dan angin dapat mem
 
 Setelah dihasilkan, listrik disalurkan melalui jaringan. Transformator menaikkan tegangan untuk perjalanan jauh, lalu menurunkannya sebelum listrik masuk ke jaringan distribusi menuju rumah.
 
-[PAYOFF_UTAMA]
+[PAYOFF UTAMA]
 
 Jadi, sumber energinya bisa berbeda-beda. Namun, listrik sampai ke kita setelah energi diubah melalui teknologi pembangkit dan disalurkan lewat jaringan.
