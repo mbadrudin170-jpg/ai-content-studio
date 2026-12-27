@@ -4,17 +4,15 @@
 set -euo pipefail
 
 BASE_DIR="/home/mbadrudin170/ai-content-studio/referensi_github"
-cd "$BASE_DIR"
 
-for dir in */; do
-    name="${dir%/}"
-    zip_file="${name}.zip"
+for dir in "$BASE_DIR"/*/; do
+    name="$(basename "$dir")"
+    zip_file="$BASE_DIR/${name}.zip"
     echo "Mengompres folder: $name"
-    zip -r "$zip_file" "$name"
+    zip -r "$zip_file" "$dir"
     echo "Unduh arsip: $zip_file"
-    cloudshell download "$BASE_DIR/$zip_file"
-    rm -f "$zip_file"
-    echo "Hapus arsip: $zip_file"
+    cloudshell download "$zip_file"
 done
 
 echo "Selesai."
+
