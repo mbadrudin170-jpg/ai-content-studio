@@ -69,7 +69,7 @@ Adegan: 5, Tujuan: menyampaikan makna temuan dan status warisan
 
 - Fungsi: usia dan lokasi penemuan
 - Durasi perkiraan: 11 detik
-- Kutipan voice persis: "Kapal ini ditemukan di Bac Ninh, Vietnam Utara, di alas sebuah kolam ikan. Lokasinya dekat benteng kuno Luy Lau, yang pada abad ke-2 hingga ke-3 Masehi menjadi pusat politik, perdagangan, dan budaya, dan berada di Delta Sungai Merah, jauh dari pantai. Bentuknya unik: kapal double-hulled, yaitu dua bahu kapal yang berfungsi seperti pontoon. Kapal dibuat dari kayu dengan teknik canggih memakai mortise dan tenon serta pasak kayu. Setiap bahu kapal panjangnya lebih dari 16 meter."
+- Kutipan voice persis: "Kapal ini ditemukan di Bac Ninh, Vietnam Utara, di alas sebuah kolam ikan. Lokasinya dekat benteng kuno Luy Lau, yang pada abad ke-2 hingga ke-3 Masehi menjadi pusat politik, perdagangan, dan budaya, dan berada di Delta Sungai Merah, jauh dari pantai."
 - Subjek dan aksi: Ilustrasi dua bahu kapal berdampingan di alas kolam ikan, ukuran perbandingan dengan manusia
 - Ekspresi/bahasa tubuh: Tidak ada
 - Latar dan suasana: Lapang padi/kolam ikan, situs penggalian arkeologi, pedalaman
@@ -85,7 +85,7 @@ Adegan: 5, Tujuan: menyampaikan makna temuan dan status warisan
 
 - Fungsi: teknik pembuatan
 - Durasi perkiraan: 11 detik
-- Kutipan voice persis: "Dalam bahu kapal ditemukan lebih dari 5.000 fragmen biji-bijian dan bahan tumbuhan. Tapi fungsi pastinya belum ditentukan; kemungkinan kapal ini dipakai untuk upacara atau kegiatan agama, bukan transportasi rutin."
+- Kutipan voice persis: "Bentuknya unik: kapal double-hulled, yaitu dua bahu kapal yang berfungsi seperti pontoon. Kapal dibuat dari kayu dengan teknik canggih memakai mortise dan tenon serta pasak kayu. Setiap bahu kapal panjangnya lebih dari 16 meter."
 - Subjek dan aksi: Close-up pasak kayu dan sambungan mortise-tenon pada papan kayu
 - Ekspresi/bahasa tubuh: Tidak ada
 - Latar dan suasana: Detail teknik kayu, up-close
@@ -101,7 +101,7 @@ Adegan: 5, Tujuan: menyampaikan makna temuan dan status warisan
 
 - Fungsi: konteks dan bukti tambahan
 - Durasi perkiraan: 11 detik
-- Kutipan voice persis: "Temuan ini diajukan untuk status warisan nasional, bahkan UNESCO. Yang jelas, ini bukti langka bahwa ribuan tahun lalu, orang Vietnam sudah memahami teknik bangun kapal yang luar biasa. Perahu kuno ini bukan sekadar kayu tua, melainkan petunjuk bahwa sejarah laut dan sungai Asia lebih kaya dari yang kita kira."
+- Kutipan voice persis: "Dalam bahu kapal ditemukan lebih dari 5.000 fragmen biji-bijian dan bahan tumbuhan. Tapi fungsi pastinya belum ditentukan; kemungkinan kapal ini dipakai untuk upacara atau kegiatan agama, bukan transportasi rutin."
 - Subjek dan aksi: Ilustrasi alur sungai kuno, biji-bijian di dalam bahu kapal, dekat benteng kuno Luy Lau
 - Ekspresi/bahasa tubuh: Tidak ada
 - Latar dan suasana: Tepi sungai purba, endapan biji-bijian, dekat benteng kuno

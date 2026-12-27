@@ -177,6 +177,10 @@ Tanda baca berfungsi sebagai arahan pembacaan: jeda, intonasi, penekanan, arah p
 - `[PAYOFF UTAMA]` — jawaban atau pemahaman yang membayar janji dan pertanyaan utama.
 - `[PENUTUP]` — kesan akhir atau penghubung tambahan bila memang diperlukan.
 
+## Konsistensi format label fungsi
+
+Label fungsi dalam `Naskah Berstruktur` harus menggunakan format yang konsisten dalam satu file `naskah.md`. Jika label ditulis dengan spasi (mis. `[BATAS KEPASTIAN]`), semua label dalam file harus menggunakan spasi. Jika ditulis dengan garis bawah (mis. `[BATAS_KEPASTIAN]`), semua label harus menggunakan garis bawah. Jangan mencampur spasi dan garis bawah dalam satu file. Pilihan format (spasi atau garis bawah) adalah keputusan yang harus konsisten dalam satu proyek; skill ini tidak memaksakan satu format, tetapi memaksa konsistensi dalam satu naskah agar pemicu sinkronisasi dan kutipan arahan visual tidak ambigu.
+
 Daftar label dan urutannya bukan pola wajib. Pilih, ulangi, gabungkan, atau lewati fungsi sesuai materi. Re-hook boleh muncul beberapa kali, termasuk setelah mini payoff atau payoff utama, hanya bila ada informasi baru yang benar-benar layak dibuka. Pastikan payoff utama tetap menyelesaikan janji utama; jangan membuka loop baru hanya untuk menunda penyelesaian.
 
 **Hook dan rasa penasaran:** buka dalam 0–3 detik dengan fakta, konflik, konsekuensi, kejanggalan, atau pertanyaan spesifik yang akurat. Jangan membuka dengan salam, perkenalan kanal, atau pengantar umum. Bayar janji pembuka secepat mungkin dan jangan menahan fakta utama tanpa alasan cerita. Open loop harus memiliki jawaban atau penyelesaian yang jelas; jangan membuat pertanyaan sensasional yang tidak dibayar.

@@ -20,7 +20,7 @@ Dalam bahu kapal ditemukan lebih dari 5.000 fragmen biji-bijian dan bahan tumbuh
 
 Tapi fungsi pastinya belum ditentukan; kemungkinan kapal ini dipakai untuk upacara atau kegiatan agama, bukan transportasi rutin.
 
-[PAYOFF UTAMA]
+[PAYOFF_UTAMA]
 
 Temuan ini diajukan untuk status warisan nasional, bahkan UNESCO. Yang jelas, ini bukti langka bahwa ribuan tahun lalu, orang Vietnam sudah memahami teknik bangun kapal yang luar biasa.
 
