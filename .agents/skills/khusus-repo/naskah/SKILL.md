@@ -30,6 +30,18 @@ Topik yang sudah ada (`gajah-mada`) yang belum lengkap terhadap pola di atas waj
 
 Menghasilkan naskah voice utuh, akurat, runtut, terdengar seperti seseorang berbicara langsung ke pendengar. Berlaku untuk video panjang (pembahasan bertahap) dan pendek (satu pesan utama + hook cepat). Naskah ditulis untuk didengar, bukan dibaca: dirancang berdasarkan bagaimana kalimat terdengar diucapkan, bukan tampilannya. Termasuk peracikan final dan pemeriksaan ritme suara berdasarkan teks.
 
+## Standar naskah yang wajib diterapkan
+
+- Pilih satu gagasan utama untuk satu video; tentukan sudut cerita sebelum menulis.
+- Hook: mulai dengan fakta paling menarik, konflik, konsekuensi, kejanggalan, atau pertanyaan spesifik; dalam 1–3 detik penonton harus tahu alasan terus menonton; hindari salam, perkenalan kanal, dan pengantar umum; pastikan janji hook dibayar oleh isi dan penutup.
+- Alur: hook → konteks minimum → perkembangan bertahap (tiap bagian menambah informasi) → puncak/penjelasan (jawaban, bukti, mekanisme, titik balik) → payoff (konsekuensi/pemahaman yang menutup cerita).
+- Naskah padat tetapi tidak terasa daftar fakta; setiap kalimat membantu alur, memperjelas fakta, membangun ketegangan wajar, atau mengantar payoff; hindari pengulangan dan kalimat pengisi; biarkan cerita mengalir alami; hindari CTA lisan yang memutus alur.
+- Pisahkan fakta terverifikasi, interpretasi, dugaan, legenda, dan informasi yang diperdebatkan; gunakan sumber primer bila tersedia dan bandingkan beberapa sumber independen yang kredibel; periksa tanggal, nama, lokasi, istilah, angka, kutipan, dan konteks sumber; jangan ubah dugaan menjadi kepastian demi dramatisasi; jika sumber berbeda, jelaskan proporsional atau hindari klaim yang tidak dapat dipastikan.
+- Ejaan dan bahasa: periksa typo, kata terduplikasi/tertinggal, ejaan, imbuhan, kata depan, bentuk kata, tata bahasa, rujukan kata ganti, kejelasan kalimat, kapitalisasi, dan konsistensi istilah; jangan membakukan nama atau istilah resmi tanpa verifikasi.
+- Tanda baca dan kelayakan suara: periksa fungsi titik, koma, titik dua, titik koma, tanda tanya, tanda seru, tanda petik, tanda kurung, tanda hubung, tanda pisah, dan elipsis sesuai standar jenis konten; pemenggalan harus membantu napas, jeda, intonasi, penekanan, dan pelafalan TTS; periksa angka, singkatan, simbol, dan istilah asing yang berisiko salah diucapkan; hindari elipsis pada naskah TTS, gunakan tanda baca yang lebih tepat.
+- Respons penonton (Like, Subscribe, Komentar): strategi T19 harus selaras dengan nilai cerita dan janji channel; like berbasis nilai nyata, subscribe berbasis alasan mengikuti yang realistis, komentar berasal dari isi video; secara default naskah tidak meminta like/subscribe/komentar secara lisan; payoff tetap penutup utama; tolak engagement bait, kontroversi palsu, pertanyaan generik, iming-iming hadiah, dan instruksi komentar satu kata; jangan janjikan peningkatan metrik.
+- Durasi mengikuti kebutuhan cerita; rentang 90–140 detik dapat diuji untuk cerita sejarah yang membutuhkan konteks, tetapi bukan ketentuan wajib bagi semua kategori.
+
 ## Peran AI
 
 Penulis narasi sekaligus pendengar. Jangan sekadar transfer catatan atau parafrasa dangkal; kembangkan gagasan menjadi narasi utuh, periksa tiap kalimat enak didengar, pastikan tidak ada klaim di luar bukti. Nilai dari sudut pendengar dan kemungkinan pembacaan suara, bukan kerapian artikel.
