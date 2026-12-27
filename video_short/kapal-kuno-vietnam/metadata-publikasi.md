@@ -9,6 +9,6 @@
 - **Platform target:** YouTube Shorts (vertikal 9:16)
 - **Durasi estimasi:** 55 detik
 - **Tag:** kapal kuno, Vietnam, arkeologi, Dong Son, sejarah laut, bangun kapal purba, Bac Ninh, mortise tenon, kapal double-hulled, warisan nasional
-- **Playlist:** (kosong)
-- **Caption:** (kosong)
+- **Playlist:** Sejarah dan Penjelajah
+- **Caption:** Dua bahu kapal kuno Dong Son berusia hampir 2.000 tahun ditemukan di pedalaman Bac Ninh, Vietnam, di alas sebuah kolam ikan. Dengan teknik mortise-and-tenon dan pasak kayu, kapal double-hulled panjang lebih dari 16 meter ini menyimpan bukti keahlian bangun kapal Asia kuno yang layak diajukan sebagai warisan dunia.
 - **Sumber:** VietnamPlus/VNA, ANU, Universitas Tokyo, DTiNews, Tuoi Tre, ASEAN Coverage, VietnamNet
