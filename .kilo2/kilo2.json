@@ -84,7 +84,12 @@
         { "action": "shell", "resource": "jq *", "effect": "allow" },
         { "action": "shell", "resource": "pwd *", "effect": "allow" },
         { "action": "shell", "resource": "echo *", "effect": "allow" }
-      ]
+      ],
+      "model": {
+        "providerID": "kilo",
+        "model": "nvidia/nemotron-3.5-super-vl:free",
+        "variant": "thinking"
+      }
     },
     "debug": {
       "disabled": true,
@@ -99,8 +104,8 @@
       "system": "\"Sebelum tugas repository apa pun, baca AGENTS.md pada root proyek aktif dan setiap AGENTS.md yang berlaku di direktori induk atau direktori target. Patuhi semua instruksi yang relevan. Jangan mengandalkan ingatan atau menganggap file sudah dibaca; jika file tidak ditemukan atau gagal dibaca, laporkan dan hentikan pekerjaan yang bergantung padanya",
       "model": {
         "providerID": "kilo",
-        "model": "kilo-auto/free",
-        "variant": "high"
+        "model": "nvidia/nemotron-3.5-super-vl:free",
+        "variant": "thinking"
       }
     }
   },
