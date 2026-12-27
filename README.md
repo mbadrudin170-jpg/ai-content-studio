@@ -63,15 +63,17 @@ Setelah ide dipilih, sebelum membuat folder topik atau menyalin file, AI wajib m
 
 ## Alur produksi Shorts
 
-1. **Penemuan ide dan riset:** cari kandidat dari beberapa kategori. Untuk berita, bandingkan laporan dari beberapa media independen, periksa sumber primer, bedakan tanggal kejadian/publikasi/pembaruan, dan jangan mengangkat klaim yang belum terkonfirmasi.
-2. **Pemilihan sudut:** tentukan satu pesan utama. Satu peristiwa boleh menghasilkan beberapa Shorts jika sudutnya benar-benar berbeda dan masing-masing dapat dipahami sendiri.
-3. **Naskah:** susun hook kuat pada 0–3 detik, konteks minimum, perkembangan cerita yang padat, dan payoff. Hindari basa-basi, pengulangan, serta CTA yang tidak diperlukan.
-4. **Respons penonton:** selesaikan T19 setelah naskah final. Tentukan nilai yang layak diapresiasi, alasan realistis untuk mengikuti channel, dan pertanyaan komentar yang benar-benar terkait isi; gunakan komentar tersemat bila lebih alami daripada CTA di narasi.
-5. **Audio dan visual:** finalkan naskah, siapkan teks TTS per provider, lalu susun arahan visual dan animasi yang sesuai.
-6. **Audit:** Kilo mencocokkan klaim dengan riset, naskah dengan teks TTS, serta naskah dengan storyboard dan arahan animasi tertulis. Kilo tidak memeriksa media hasil render; pemeriksaan media aktual dilakukan pengguna/operator atau alat lain yang mampu.
-7. **Metadata dan publikasi:** pilih judul serta deskripsi yang memberi alasan nyata untuk menonton. Pastikan judul akurat dan janji utamanya dibayar oleh hook.
+1. **Brief dan riset awal:** pilih satu sudut mandiri, satu pesan utama, lalu kumpulkan dan verifikasi bukti awal. Susun kerangka.md berdasarkan riset.
+2. **Draf naskah:** tulis draf naskah.md dari kerangka dan bukti yang tersedia; draf ini belum final.
+3. **Riset tambahan setelah draf:** baca ulang naskah, kerangka, dan riset-sumber.md; buka kembali sumber relevan dan cari temuan tambahan yang dapat memperkuat konteks atau cerita. Tambahkan hanya bukti yang benar-benar diperiksa ke riset-sumber.md yang sama, pisahkan fakta terverifikasi dari temuan potensial/ketidakpastian, dan sinkronkan rujukan di kerangka.
+4. **Rekomendasi pengayaan:** sampaikan apakah ada fakta/konteks yang layak ditambahkan, diperjelas, atau dikoreksi pada naskah, lengkap dengan bukti dan contoh kalimat. Jangan mengubah isi naskah sebelum pengguna menyetujui usulan. Jika tidak ada tambahan yang layak, nyatakan naskah tidak perlu diperkaya.
+5. **Audit naskah master:** setelah keputusan rekomendasi selesai, periksa seluruh naskah terhadap skill naskah—akurasi, struktur, hook, alur, gaya tutur, ejaan, tanda baca, dan kelayakan suara—lalu finalkan.
+6. **Naskah TTS:** tetapkan voice, siapkan semua file provider, dan audit menggunakan skill audio-voice-over serta dokumentasi resmi provider. Selesaikan ini sebelum arahan visual.
+7. **Arahan produksi:** audit arahan-video.md memakai skill arahan video; setelah lulus, audit arahan-animasi.md memakai skill arahan animasi.
+8. **Dokumen pendukung dan audit akhir:** selesaikan teks subtitle/caption, metadata draft, dan T19. Jalankan /audit-konten sebagai gerbang terakhir setelah semua dokumen dan pemeriksaan skill selesai. Audit ini memeriksa dokumen; bukan tempat melakukan riset tambahan atau mengubah naskah.
+9. **Generate dan editing:** setelah T09 LULUS, generate audio terlebih dahulu. Setelah audio final, generate visual/video, lalu lakukan editing/perakitan. Jangan generate untuk menguji draf atau arahan yang belum final.
 
-Jika naskah berubah setelah arahan visual atau TTS dibuat, perbarui hanya bagian yang terdampak lalu audit ulang. Jangan memakai status LULUS lama untuk materi yang sudah berubah.
+Jika naskah berubah setelah TTS atau arahan visual dibuat, buka kembali hanya task turunannya yang terdampak, sinkronkan artefak, dan audit ulang sebelum generate. Jangan menggunakan status LULUS lama untuk materi yang sudah berubah.
 
 ## Standar riset berita dan fakta
 
