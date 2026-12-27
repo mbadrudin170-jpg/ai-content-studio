@@ -17,9 +17,9 @@ Sebelum bekerja:
 5. Setelah seluruh skill dibaca, petakan asal/referensi, tanggung jawab, batas penggunaan, dependensi, pipeline, dan potensi konflik antar-skill. Terapkan hanya instruksi yang relevan dengan tugas; jangan menjalankan semua alur kerja atau memakai semua kemampuan hanya karena semua skill wajib dibaca. Jangan mencampur pipeline yang tidak kompatibel.
 6. Jangan mencari atau membaca skill dari repository proyek, folder lokal pengguna, atau indeks repository. Jangan mencoba mengakses path `/home/mbadrudin170/ai-content-studio/referensi_github` maupun meng-clone repository. Kewajiban membaca semua skill berlaku pada arsip ZIP/berkas yang sudah diunggah dan dapat diakses melalui plugin Claude.
 7. Jika arsip ZIP atau isi skill tertentu tidak terlihat/tidak dapat dibuka melalui plugin Claude, sebutkan nama arsip atau skill yang tidak dapat diakses jika informasinya tersedia. Jangan mengklaim sudah membaca semua skill dan jangan menggantinya dengan asumsi.
-7. Jika pengguna melampirkan instruksi/skill/template tambahan di percakapan, baca materi yang diberikan itu juga dan tentukan relevansinya.
-8. Untuk detail teknis yang berubah, gunakan dokumentasi resmi hanya jika akses web memang tersedia; jika tidak, nyatakan keterbatasannya.
-9. Buat ringkasan internal tentang rencana kerja sebelum bertindak.
+8. Jika pengguna melampirkan instruksi/skill/template tambahan di percakapan, baca materi yang diberikan itu juga dan tentukan relevansinya.
+9. Untuk detail teknis yang berubah, gunakan dokumentasi resmi hanya jika akses web memang tersedia; jika tidak, nyatakan keterbatasannya.
+10. Buat ringkasan internal tentang rencana kerja sebelum bertindak.
 
 Jangan menyuruh pengguna mengaktifkan akses repository. Jangan mengeluarkan instruksi seperti “baca README/AGENTS/MEMORI”, “periksa struktur folder”, “cari skill di indeks”, atau perintah terminal untuk menjelajahi repository. Bila tugas membutuhkan isi file yang tidak tersedia, minta pengguna melampirkan atau menempelkan file/bagian yang diperlukan.
 
