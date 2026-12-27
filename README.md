@@ -53,11 +53,11 @@ Setiap folder topik Shorts yang sedang diproduksi wajib memiliki satu file `task
 
 Sebelum mulai produksi, jalankan `/siapkan-task-konten`. Perbarui task setelah setiap tahap dan jalankan `/audit-konten` sebelum generate. Audit Kilo hanya memeriksa dokumen teks dan data Analytics; Kilo tidak membuka, memutar, atau menilai audio, gambar, animasi, subtitle hasil render, thumbnail, maupun video final. Pemeriksaan media aktual—termasuk kecocokan subtitle dengan audio final—dilakukan pengguna/operator atau alat lain yang mampu. Kilo hanya mencatat hasil pemeriksaan tersebut berdasarkan informasi yang diberikan.
 
-Rincian fungsi T00–T19 dan aturan status ada pada `.agents/skills/video-production/manajemen-task-konten/SKILL.md`.
+Rincian fungsi T00–T19 dan aturan status ada pada `.agents/skills/video-production/manajemen-task-konten/SKILL.md`. Indeks dan catatan pemeriksaan template ada pada `template/README.md`; prosedur audit dan sinkronisasinya diatur oleh skill `pemeliharaan-template`.
 
 ## Persiapan sebelum produksi
 
-Setelah ide dipilih, jalankan `/siapkan-task-konten` untuk membuat peta kerja pada folder topik.
+Setelah ide dipilih, sebelum membuat folder topik atau menyalin file, AI wajib memuat skill pemeliharaan-template untuk memastikan template aktif sesuai preferensi yang disetujui, standar kanal, skill produksi, dan ketentuan resmi YouTube yang relevan. Sinkronkan template yang jelas terdampak sebelum menyiapkan folder melalui `/siapkan-task-konten`. Pengguna tidak perlu mengingat command pemeliharaan terpisah.
 
 ## Alur produksi Shorts
 
