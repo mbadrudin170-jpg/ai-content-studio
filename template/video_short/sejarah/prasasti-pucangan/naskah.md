@@ -1,5 +1,9 @@
 # Naskah Voice — Prasasti Pucangan (Shorts)
 
+## Rujukan gaya tutur
+
+Gunakan [Referensi Gaya Tutur — Friendly Conversational Storytelling](../../referensi-gaya-tutur.md) sebagai contoh konkret karakter bahasa yang diharapkan. Ikuti keakraban, kealamian, alur penjelasan, dan ritmenya; jangan menyalin kalimat atau isi contoh. Sesuaikan dengan topik dan audiens, serta tetap verifikasi semua fakta melalui riset.
+
 ## Naskah Berstruktur
 
 Tulis narasi lengkap dalam urutan ucapan. Pisahkan menjadi segmen pendek berdasarkan perubahan fungsi cerita; letakkan label non-ucapan pada baris tersendiri tepat sebelum segmen terkait.

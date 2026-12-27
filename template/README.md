@@ -1,6 +1,6 @@
 # Indeks Template Produksi
 
-Diperbarui: 27 Desember 2026 (Asia/Jakarta).
+Diperbarui: 28 Desember 2026 (Asia/Jakarta).
 
 ## Jalur aktif
 
@@ -10,19 +10,21 @@ Produksi aktif proyek adalah YouTube Shorts mandiri. Template aktif saat ini ber
 
 Paketnya terdiri dari task.md, kerangka.md, riset-sumber.md, naskah.md, konsep-audio.md, metadata-publikasi.md, naskah-generate-audio/generate-aistudio.md, naskah-generate-audio/generate-elevenlabs.md, generate-video/arahan-video.md, dan generate-video/arahan-animasi.md.
 
-Folder ini adalah sumber pola struktur, bukan sumber fakta atau keputusan topik. Identitas, fakta, status, dan isi produksi harus diisi ulang berdasarkan materi konten yang sebenarnya.
+Referensi gaya tutur bersama berada di `template/video_short/referensi-gaya-tutur.md` dan ditautkan dari template naskah. Referensi ini menjadi contoh penerapan gaya, bukan sumber fakta atau pola kalimat yang harus disalin.
+
+Folder topik adalah sumber pola struktur, bukan sumber fakta atau keputusan topik. Identitas, fakta, status, dan isi produksi harus diisi ulang berdasarkan materi konten yang sebenarnya.
 
 ## Jalur legacy
 
-template/video_panjang/ dipertahankan sebagai arsip/legacy. Jangan menjadikannya jalur produksi default, menyalin strukturnya ke Shorts, atau memperbaruinya massal. Gunakan hanya bila pengguna secara eksplisit meminta pekerjaan video panjang atau menggunakan materi legacy.
+`template/video_panjang/` dipertahankan sebagai arsip/legacy. Jangan menjadikannya jalur produksi default, menyalin strukturnya ke Shorts, atau memperbaruinya massal. Gunakan hanya bila pengguna secara eksplisit meminta pekerjaan video panjang atau menggunakan materi legacy.
 
 ## Sumber kanonik
 
 Urutan pemeriksaan template:
 
 1. Preferensi dan keputusan editorial yang secara eksplisit telah disetujui pengguna.
-2. standar-konten-per-kategori.md untuk prinsip kanal, kategori, benchmark, dan pembelajaran Analytics.
-3. README.md serta skill produksi yang menjadi pemilik setiap tahap.
+2. `standar-konten-per-kategori.md` untuk prinsip kanal, kategori, benchmark, dan pembelajaran Analytics.
+3. `README.md` serta skill produksi yang menjadi pemilik setiap tahap.
 4. Dokumentasi resmi YouTube untuk ketentuan platform yang dapat berubah, termasuk batas Shorts, hak cipta, dan metadata.
 
 Skill pemeliharaan-template mengatur audit dan sinkronisasi. Skill tersebut harus dimuat otomatis sebelum template disalin, sebelum folder konten baru dibuat, dan saat sumber prinsip berubah. Pengguna tidak perlu mengingat command pemeliharaan terpisah.
@@ -60,4 +62,5 @@ Sumber resmi yang diperiksa:
 
 ## Riwayat perubahan
 
+- 28 Desember 2026 — Menambahkan referensi gaya tutur Friendly Conversational Storytelling untuk Shorts, menautkannya dari template naskah, dan mencatat bahwa contoh hanya menjadi acuan gaya, bukan sumber fakta atau teks untuk disalin.
 - 27 Desember 2026 — Audit awal template Shorts; platform tambahan dijadikan opsional, kuota 10 tag YouTube dihapus, batas durasi diselaraskan menjadi maksimum 3 menit, dan konflik safe-zone dicatat untuk keputusan.
