@@ -2,17 +2,17 @@
 
 ## Identitas Konten
 
-- **Format:** [Isi format video, misal Video pendek / Shorts (YouTube, Reels, TikTok)]
+- **Format:** YouTube Shorts
 - **Topik:** [Isi topik konten]
 - **Folder:** [Isi path folder konten]
-- **Sumber:** [Isi sumber, misal Turunan clipping dari video panjang]
+- **Sumber:** [Ide mandiri / peristiwa yang diteliti / clipping hanya bila diminta]
 - **Status:** [Isi status naskah/riset]
 - **Satu pesan utama:** [Isi satu pesan utama video]
 - **Durasi target:** [Isi durasi target]
 
 ## Alur Cerita
 
-[Isi daftar alur cerita per segmen waktu (Hook, Identifikasi, Nilai historis, dst) dengan deskripsi singkat tiap segmen.]
+[Susun urutan informasi sesuai cerita: hook, konteks minimum, perkembangan/bukti, reveal, eskalasi atau re-hook bila diperlukan, dan payoff. Ini contoh fungsi, bukan urutan atau jumlah wajib; satu segmen harus menambah informasi atau mengubah pemahaman.]
 
 ## Fakta Kunci yang Harus Dijaga
 
