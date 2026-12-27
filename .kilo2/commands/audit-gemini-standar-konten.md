@@ -47,7 +47,7 @@ Baca `prompt-gemini/analisa-konten-sendiri.md` dari baris 1 hingga akhir. Catat 
 - Pemeriksaan materi produksi: naskah, audio final, subtitle, visual, adegan, judul, deskripsi, dan thumbnail jika tersedia.
 - Rekomendasi strategi dan saran ringkas peningkatan kualitas konten.
 - Validasi kelengkapan, tanggal/periode pengambilan data, status setiap metrik, dan keterbatasan.
-- Format laporan akhir (15 bagian).
+- Format laporan akhir (16 bagian).
 
 ### Langkah 2 — Verifikasi data audiens (gender dan usia)
 
@@ -56,21 +56,28 @@ Pastikan setiap video yang dianalisis mencantumkan:
 - Kelompok usia penonton, atau "Tidak tersedia" jika data tidak ada.
 - Distribusi jenis kelamin penonton (laki-laki dan perempuan), atau "Tidak tersedia" jika data tidak ada.
 
-Ini berlaku untuk konten terpopuler dan maksimal 5 konten paling tidak populer, sesuai perubahan pada `analisa-konten-sendiri.md:102-109`.
+Ini berlaku untuk konten terpopuler dan maksimal 5 konten paling tidak populer, sesuai ketentuan pada `prompt-gemini/analisa-konten-sendiri.md`.
 
 ### Langkah 3 — Eksekusi audit
 
-Jalankan seluruh 9 bagian laporan dari `analisa-konten-sendiri.md`:
+Jalankan seluruh 16 bagian laporan dari `prompt-gemini/analisa-konten-sendiri.md`:
 
 1. Ringkasan performa kanal.
-2. Jumlah seluruh video yang berhasil dianalisis.
-3. Daftar seluruh video terpopuler beserta statistik lengkap masing-masing.
-4. Maksimal 5 video paling tidak populer beserta statistik lengkap masing-masing.
-5. Analisis mendalam setiap video.
-6. Tabel perbandingan performa seluruh video.
-7. Grafik statistik jika memungkinkan.
-8. Analisis pola keberhasilan dan kegagalan.
-9. Rekomendasi strategi konten berikutnya.
+2. Tanggal dan periode pengambilan data.
+3. Jumlah seluruh video dalam inventaris.
+4. Jumlah video yang berhasil dianalisis.
+5. Daftar seluruh video terpopuler beserta statistik lengkap.
+6. Maksimal lima video paling tidak populer beserta statistik lengkap.
+7. Analisis mendalam setiap video yang dipilih.
+8. Tabel perbandingan seluruh video.
+9. Grafik statistik jika memungkinkan.
+10. Analisis retensi dan pola penonton.
+11. Analisis karakteristik audiens.
+12. Analisis pola keberhasilan dan kelemahan.
+13. Pemeriksaan materi produksi.
+14. Rekomendasi strategi konten berikutnya.
+15. Saran ringkas peningkatan kualitas konten.
+16. Tabel kelengkapan data dan keterbatasan audit.
 
 Pisahkan dengan tegas: data aktual YouTube Analytics, hasil perhitungan, dan kesimpulan analisis. Jika metrik tidak tersedia, tulis "Tidak tersedia". Jangan mencampur statistik Shorts dan video panjang tanpa membedakan jenisnya.
 
@@ -126,7 +133,7 @@ Jangan menghapus data lama yang masih valid tanpa alasan. Tandai tanggal pengamb
 Tampilkan:
 
 - Path command yang dipanggil: `.kilo2/commands/audit-gemini-standar-konten.md`.
-- File spesifikasi yang digunakan: `analisa-konten-sendiri.md`.
+- File spesifikasi yang digunakan: `prompt-gemini/analisa-konten-sendiri.md`.
 - File target yang diperbarui: `standar-konten-per-kategori.md`.
 - Sumber data YouTube Analytics yang digunakan (atau keterbatasan jika tidak tersedia).
 - Jumlah video yang dianalisis.
