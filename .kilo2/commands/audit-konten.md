@@ -118,7 +118,9 @@ Jika dokumen tidak tersedia, bedakan antara file yang benar-benar wajib, kondisi
 
 Jika `task.md` tersedia, baca seluruh file dan sinkronkan status, bukti, serta catatan untuk task yang benar-benar diperiksa. Jangan mengubah brief, keputusan editorial, atau definisi task.
 
-Pemetaan: brief/sudut → T01; riset → T02; kerangka → T03; naskah → T04; strategi respons penonton → T19; konsep audio/voice → T05; teks TTS → T06; arahan video → T07; arahan animasi → T08; hasil audit → T09; metadata → T16.
+Pemetaan ID task kanonis: persiapan folder → T00; brief/sudut → T01; riset → T02; kerangka → T03; naskah → T04; konsep audio/voice → T05; teks TTS → T06; arahan video → T07; arahan animasi → T08; hasil audit pra-generate → T09; metadata → T16; strategi respons penonton → T19.
+
+Nomor `Tahap 1–7` pada Bagian 7 hanya menunjukkan urutan pemeriksaan, bukan ID task. Jangan mengonversi nomor tahap menjadi angka Txx (contoh: `Tahap 2` → T04 dan `Tahap 3` → T03). Gunakan pemetaan kanonis di atas; saat melaporkan hasil, tulis `Tahap audit` dan `ID task` pada kolom terpisah. Untuk pekerjaan yang tidak memiliki tahap bernomor, isi `Tahap audit` dengan `—`.
 
 - Audit LULUS dengan bukti → SELESAI.
 - Audit GAGAL → GAGAL dan catat temuan.
@@ -145,9 +147,9 @@ Aturan gerbang:
 3. Jika satu tahap memiliki bagian yang bergantung dan bagian yang independen, lanjutkan bagian independen dan beri status terpisah pada tiap bagian. Contoh wajib: T02 riset GAGAL menghalangi verifikasi fakta pada T04, tetapi T04 tetap harus mengaudit format file menurut jenis konten, kepatuhan terhadap skill `naskah`, struktur cerita, hook, alur, retensi, bahasa, ejaan, tanda baca, dan kelayakan suara berdasarkan teks.
 4. Catat bagian yang tidak dapat dinilai sebagai `TERTUNDA` atau `BELUM TERVERIFIKASI` beserta penyebabnya. Jangan menganggapnya lulus, tetapi jangan juga menyebutnya gagal bila belum diperiksa.
 5. Status `BELUM DIISI` atau `BELUM TERSEDIA` bukan kelulusan. Pemeriksaan lain yang tidak bergantung pada materi tersebut boleh dilanjutkan, tetapi kesiapan generate tidak boleh dinyatakan lulus.
-4. `TIDAK DIPERLUKAN` hanya sah jika ketidakrelevanannya dapat dijelaskan berdasarkan jenis konten dan kebutuhan produksi.
-5. Setelah pengguna menyetujui dan menerapkan perbaikan melalui instruksi terpisah, audit ulang tahap yang terdampak serta semua tahap berikutnya yang mungkin ikut berubah.
-6. Perubahan pada naskah, riset, TTS, arahan visual, atau metadata setelah audit membatalkan status `LULUS` pada bagian yang terdampak. Jangan memakai hasil audit lama tanpa verifikasi ulang.
+6. `TIDAK DIPERLUKAN` hanya sah jika ketidakrelevanannya dapat dijelaskan berdasarkan jenis konten dan kebutuhan produksi.
+7. Setelah pengguna menyetujui dan menerapkan perbaikan melalui instruksi terpisah, audit ulang tahap yang terdampak serta semua tahap berikutnya yang mungkin ikut berubah.
+8. Perubahan pada naskah, riset, TTS, arahan visual, atau metadata setelah audit membatalkan status `LULUS` pada bagian yang terdampak. Jangan memakai hasil audit lama tanpa verifikasi ulang.
 
 ### Ringkasan operasional wajib diperbarui sebelum laporan
 
@@ -342,19 +344,21 @@ Mulai laporan dengan identitas target: path folder, jenis konten, jalur produksi
 
 ### 10.1 Ringkasan status
 
-| Tahap     | Artefak/area                           | Status | Temuan utama                                    |
-| --------- | -------------------------------------- | ------ | ----------------------------------------------- |
-| Persiapan | Struktur lima file awal                | ...    | File baru, file lama, dan hasil verifikasi      |
-| Task      | task.md                                | ...    | Status, bukti, hambatan, task berikutnya, dan tanggal pembaruan disinkronkan |
-| 1         | Riset dan sumber                       | ...    | ...                                             |
-| 2         | Naskah master                          | ...    | ...                                             |
-| Respons   | Strategi Like/Subscribe/komentar (T19) | ...    | Nilai konten, janji channel, pertanyaan diskusi |
-| 3         | Kerangka                               | ...    | ...                                             |
-| 4         | TTS dan delivery provider              | ...    | ...                                             |
-| 5         | Arahan video                           | ...    | ...                                             |
-| 6         | Arahan animasi/audio adegan            | ...    | ...                                             |
-| 7         | Metadata publikasi                     | ...    | ...                                             |
-| Akhir     | Konsep/arahan audio                    | ...    | ...                                             |
+| Tahap audit | ID task | Artefak/area                           | Status | Temuan utama                                    |
+| ----------- | ------- | -------------------------------------- | ------ | ----------------------------------------------- |
+| Persiapan   | T00     | Struktur lima file awal                | ...    | File baru, file lama, dan hasil verifikasi      |
+| Brief       | T01     | Brief dan sudut cerita                  | ...    | ...                                             |
+| Sinkronisasi | T00–T19 | task.md                                | ...    | Status, bukti, hambatan, task berikutnya, dan tanggal pembaruan disinkronkan |
+| 1           | T02     | Riset dan sumber                       | ...    | ...                                             |
+| 2           | T04     | Naskah master                          | ...    | ...                                             |
+| —           | T19     | Strategi Like/Subscribe/komentar       | ...    | Nilai konten, janji channel, pertanyaan diskusi |
+| 3           | T03     | Kerangka                               | ...    | ...                                             |
+| 4           | T06     | TTS dan delivery provider              | ...    | ...                                             |
+| 5           | T07     | Arahan video                           | ...    | ...                                             |
+| 6           | T08     | Arahan animasi/audio adegan            | ...    | ...                                             |
+| 7           | T16     | Metadata publikasi                     | ...    | ...                                             |
+| Akhir       | T05     | Konsep/arahan audio                    | ...    | ...                                             |
+| Keseluruhan | T09     | Audit kesiapan pra-generate            | ...    | ...                                             |
 
 ### 10.2 Detail temuan
 
