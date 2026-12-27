@@ -31,7 +31,7 @@ Memastikan setiap konten memiliki file metadata khusus (misal `metadata.md`) ber
 
 1. Setiap konten wajib memiliki file metadata khusus di folder kontennya.
 2. Isi minimal: judul, deskripsi, tag, kategori.
-3. Pilih kategori dari daftar resmi YouTube yang paling relevan: Berita & Politik, Blog & Orang, Cara & Gaya, Film & Animasi, Game, Hewan & Peliharaan, Hiburan, Komedi, Mobil & Kendaraan, Musik, Nonprofit & Aktivisme, Olahraga, Pendidikan, Perjalanan & Acara.
+3. Sebelum memilih kategori, periksa `daftar-playlist.md` di root repository terlebih dahulu. Pilih salah satu kategori yang tersedia bila relevan; jika tidak ada yang relevan, buat kategori baru dan tambahkan ke `daftar-playlist.md`. Kategori yang dipilih juga harus relevan dengan daftar resmi YouTube: Berita & Politik, Blog & Orang, Cara & Gaya, Film & Animasi, Game, Hewan & Peliharaan, Hiburan, Komedi, Mobil & Kendaraan, Musik, Nonprofit & Aktivisme, Olahraga, Pendidikan, Perjalanan & Acara.
 4. Tambahkan playlist bila konten masuk seri/topik tertentu.
 5. Caption/caption: ikuti standar `arahan-video` (teks singkat dan sinkron, batas baris/kata, kata muncul bersamaan, posisi aman dari 40% bagian bawah, tanpa mengubah isi naskah).
 6. Jangan menulis ulang naskah pada metadata; gunakan ringkasan dan kata kunci.

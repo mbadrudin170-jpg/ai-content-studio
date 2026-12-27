@@ -30,7 +30,7 @@ Gunakan status: `BELUM DIMULAI`, `SEDANG DIKERJAKAN`, `PERLU AUDIT`, `GAGAL`, `T
 ### T01 — Brief, audiens, dan sudut cerita
 
 **Tujuan:** mengunci alasan konten dibuat dan hal yang akan dipahami penonton.
-**Fungsi:** tetapkan tujuan, audiens, pesan utama, sudut cerita, alasan menonton, hook potensial, dan payoff. Setiap Shorts dari peristiwa yang sama harus memiliki sudut mandiri.
+**Fungsi:** periksa `daftar-playlist.md` di root repository terlebih dahulu. Pilih salah satu kategori yang tersedia bila relevan; jika tidak ada yang relevan, buat playlist baru dan tambahkan ke `daftar-playlist.md` sebelum menentukan kategori. Tetapkan tujuan, audiens, pesan utama, sudut cerita, alasan menonton, hook potensial, dan payoff. Setiap Shorts dari peristiwa yang sama harus memiliki sudut mandiri.
 **Selesai jika:** brief jelas dan tercatat di `task.md` atau `kerangka.md`.
 
 ### T02 — Riset dan verifikasi fakta
@@ -120,7 +120,7 @@ Gunakan status: `BELUM DIMULAI`, `SEDANG DIKERJAKAN`, `PERLU AUDIT`, `GAGAL`, `T
 ### T16 — Metadata publikasi
 
 **Tujuan:** menyiapkan metadata yang akurat dan menarik.
-**Fungsi:** siapkan draft judul/deskripsi, hashtag/tag, kategori, playlist, dan caption dari naskah serta riset sebelum audit pra-generate karena audit memeriksa metadata; setelah video final, periksa kembali agar sesuai output.
+**Fungsi:** periksa `daftar-playlist.md` di root repository terlebih dahulu untuk kategori/playlist. Pilih salah satu yang tersedia bila relevan; jika tidak ada yang relevan, buat kategori baru dan tambahkan ke `daftar-playlist.md`. Siapkan draft judul/deskripsi, hashtag/tag, kategori, playlist, dan caption dari naskah serta riset sebelum audit pra-generate karena audit memeriksa metadata; setelah video final, periksa kembali agar sesuai output.
 **Selesai jika:** metadata-publikasi.md siap diaudit dan kemudian dikonfirmasi sesuai video final.
 
 ### T17 — Publikasi dan pencatatan

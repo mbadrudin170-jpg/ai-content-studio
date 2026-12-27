@@ -119,7 +119,7 @@ Khusus subtitle, gunakan audio final yang sudah disetujui sebagai acuan kata yan
 
 ### 0. Pemeriksaan awal sebelum mengerjakan
 
-1. Periksa root proyek aktif dan setiap `AGENTS.md` berlaku di direktori target. Baca `README.md`, `MEMORI.md` bila ada, semua `.agents/rules/`.
+1. Periksa root proyek aktif dan setiap `AGENTS.md` berlaku di direktori target. Baca `README.md`, `MEMORI.md` bila ada, semua `.agents/rules/`. Periksa juga `daftar-playlist.md` di root repository terlebih dahulu sebelum menentukan kategori konten.
 2. Periksa daftar skill di `.agents/skills/` dan tentukan skill relevan berdasarkan bagian pekerjaan. Baca seluruh isi `SKILL.md` relevan sebelum analisis/instruksi teknis/perubahan file.
 3. Jika tugas mencakup beberapa bidang, muat semua skill relevan. Jangan pilih satu skill hanya karena terlihat cukup.
 4. Identifikasi jenis permintaan dan cakupan: hanya naskah, hanya arahan, paket lengkap, audit, revisi, generate media, atau clipping Shorts. Jangan buat seluruh paket bila pengguna hanya minta satu tahap.

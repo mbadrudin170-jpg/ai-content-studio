@@ -106,6 +106,7 @@ Ketentuan tambahan:
 
 Sebelum naskah final, tentukan format konten:
 
+0. Periksa `daftar-playlist.md` di root repository terlebih dahulu. Pilih salah satu kategori yang tersedia bila relevan. Jika tidak ada yang relevan, buat playlist baru dengan nama kategori yang sesuai, lalu tambahkan ke `daftar-playlist.md` sebelum menentukan kategori konten.
 1. Pahami keseluruhan materi.
 2. Tentukan pesan utama.
 3. Evaluasi apakah materi cocok untuk satu Shorts atau serial Shorts dengan sudut yang benar-benar berbeda.
@@ -133,6 +134,7 @@ Gunakan data performa setelah tersedia untuk mendiagnosis naskah, bukan untuk me
 
 Sebelum naskah final, tentukan format konten:
 
+0. Periksa `daftar-playlist.md` di root repository terlebih dahulu. Pilih salah satu kategori yang tersedia bila relevan. Jika tidak ada yang relevan, buat playlist baru dengan nama kategori yang sesuai, lalu tambahkan ke `daftar-playlist.md` sebelum menentukan kategori konten.
 1. Pahami keseluruhan materi.
 2. Tentukan pesan utama.
 3. Evaluasi apakah materi cocok untuk satu Shorts atau serial Shorts dengan sudut yang benar-benar berbeda.
