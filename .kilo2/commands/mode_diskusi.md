@@ -1,1 +1,1 @@
-/home/mbadrudin170/ai-content-studio/docs/.kilo2/commands/global/mode_diskusi.md
+/home/muhamadbadrudin1000/ai-content-studio/docs/.kilo2/commands/global/mode_diskusi.md

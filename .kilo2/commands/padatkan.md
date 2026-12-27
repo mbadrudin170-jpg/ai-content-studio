@@ -1,1 +1,1 @@
-/home/mbadrudin170/ai-content-studio/docs/.kilo2/commands/global/padatkan.md
+/home/muhamadbadrudin1000/ai-content-studio/docs/.kilo2/commands/global/padatkan.md

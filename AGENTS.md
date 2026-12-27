@@ -1,1 +1,1 @@
-/home/mbadrudin170/ai-content-studio/docs/AGENTS.md
+/home/muhamadbadrudin1000/ai-content-studio/docs/AGENTS.md
