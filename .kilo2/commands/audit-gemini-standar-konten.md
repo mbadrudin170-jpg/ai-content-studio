@@ -77,6 +77,17 @@ Pisahkan dengan tegas: data aktual YouTube Analytics, hasil perhitungan, dan kes
 
 Tulis atau perbarui `/home/mbadrudin170/ai-content-studio/standar-konten-per-kategori.md` dengan hasil audit. Pertahankan struktur dan heading yang ada di file target, sisipkan atau perbarui bagian statistik per kategori dengan data baru dari audit, termasuk kolom gender dan usia penonton pada setiap entri benchmark.
 
+### Langkah 4b — Identifikasi skill/command yang perlu diperbarui
+
+Berdasarkan temuan audit dan standar yang diperbarui, tentukan skill atau command mana yang harus diperbarui agar konsisten dengan standar baru. Minimal petakan:
+
+- Hook dan storytelling → `.agents/skills/khusus-repo/naskah/SKILL.md` serta `.kilo2/commands/audit-konten.md`.
+- Visual dan arahan adegan → `.agents/skills/khusus-repo/arahan-video/SKILL.md` dan `.agents/skills/khusus-repo/arahan-animasi/SKILL.md`.
+- Metadata publikasi → `.agents/skills/khusus-repo/metadata-publikasi-video/SKILL.md`.
+- Respons penonton (Like/Subscribe/Komentar) → `.agents/skills/khusus-repo/video-pendek-produksi/SKILL.md` dan `.agents/skills/khusus-repo/video-panjang-produksi/SKILL.md` bila relevan.
+
+Catat daftar skill/command yang perlu diperbarui pada laporan akhir; jangan mengubahnya otomatis kecuali pengguna meminta.
+
 Jangan menghapus data lama yang masih valid tanpa alasan. Tandai tanggal pengambilan data baru pada header file.
 
 ## 5. Batas tindakan dan larangan
