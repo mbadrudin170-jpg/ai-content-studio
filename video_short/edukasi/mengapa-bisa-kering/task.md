@@ -6,10 +6,11 @@
 - **Kategori:** edukasi
 - **Format:** YouTube Shorts mandiri
 - **Folder:** video_short/edukasi/mengapa-bisa-kering
-- **Status keseluruhan:** BELUM SIAP PRODUKSI
-- **Task berikutnya:** T01 — Brief, audiens, dan sudut cerita
+- **Status keseluruhan:** TERHAMBAT — riset belum mendukung klaim inti dan format naskah belum sesuai skill Shorts
+- **Task berikutnya:** T01 — Audit brief, audiens, dan sudut cerita; pastikan kategori/playlist sesuai daftar proyek
+- **Task terhambat:** T02 (riset tidak mendukung klaim inti), T03 (menunggu T02), T04 (format naskah salah dan klaim faktual belum didukung), T09 (audit pra-generate belum lulus)
 - **Dibuat:** 2026-12-27
-- **Terakhir diperbarui:** 2026-12-27
+- **Terakhir diperbarui:** 2026-12-28 (Asia/Jakarta)
 
 ## Brief Singkat
 
@@ -30,12 +31,12 @@ Status hanya boleh menjadi **SELESAI** setelah hasil tugas diperiksa dan bukti p
 | `T01` | Brief, audiens, dan sudut cerita                      | **BELUM DIMULAI**      | task.md; kerangka.md                                                                                                     |
 | `T02` | Riset dan verifikasi fakta                            | **GAGAL**              | riset-sumber.md belum terlihat; gudang-riset.md — FAO + AHDB dibaca penuh tetapi belum mendukung klaim inti naskah. Detail lihat laporan audit. |
 | `T03` | Kerangka cerita                                       | **BELUM DIMULAI**      | kerangka.md                                                                                                              |
-| `T04` | Naskah master                                         | **GAGAL**              | naskah.md — diaudit; klaim faktual inti tidak didukung riset. Detail lihat laporan audit.                                |
+| `T04` | Naskah master                                         | **GAGAL**              | naskah.md — format Shorts tidak sesuai: memakai `Peta Struktur Cerita` + `Naskah TTS` (legacy), bukan `Naskah Berstruktur` dengan label fungsi sesuai skill. Klaim faktual inti juga belum didukung riset. Audit penuh aspek narasi, bahasa, tanda baca, dan suara masih harus diselesaikan. |
 | `T05` | Konsep audio dan keputusan voice                      | **BELUM DIMULAI**      | konsep-audio.md                                                                                                          |
 | `T06` | Naskah TTS per provider                               | **BELUM DIMULAI**      | naskah-generate-audio/                                                                                                   |
 | `T07` | Arahan visual per adegan                              | **BELUM DIMULAI**      | generate-video/arahan-video.md                                                                                           |
 | `T08` | Arahan animasi dan audio pendukung                    | **BELUM DIMULAI**      | generate-video/arahan-animasi.md                                                                                         |
-| `T09` | Audit kesiapan sebelum generate                       | **GAGAL**              | /audit-konten — gerbang Tahap 1 riset GAGAL, audit dihentikan. Detail lihat laporan audit.                               |
+| `T09` | Audit kesiapan sebelum generate                       | **GAGAL**              | /audit-konten — T02 riset GAGAL; audit pra-generate tidak lulus. Pemeriksaan T04 sebelumnya belum menyelesaikan audit penuh terhadap format dan seluruh kriteria skill naskah. Jalankan ulang dengan aturan audit yang sudah diperbaiki. |
 | `T10` | Generate audio voice-over                             | **BELUM DIVERIFIKASI** | Output generate audio; status hanya berdasarkan konfirmasi pengguna, tanpa membuka atau memutar file                     |
 | `T11` | Tidak digunakan: pemeriksaan audio                    | **TIDAK BERLAKU**      | Di luar cakupan Kilo Code; tidak membuka atau memutar audio                                                              |
 | `T12` | Generate visual dan animasi                           | **BELUM DIVERIFIKASI** | Output generate visual; status hanya berdasarkan konfirmasi pengguna, tanpa membuka atau melihat media                   |
@@ -70,10 +71,10 @@ Lengkapi setelah T04 (naskah master) final dan sebelum T09 (audit pra-generate).
 
 ## Catatan Progres
 
-- **Penghambat saat ini:** [tidak ada / jelaskan]
-- **Keputusan yang ditunggu:** [tidak ada / jelaskan]
-- **Lokasi aset produksi lokal:** [path folder output di luar repository]
-- **Catatan perubahan:** [tambahkan perubahan penting yang memengaruhi task]
+- **Penghambat saat ini:** T02 gagal karena bukti riset yang tersedia belum mendukung klaim inti. T04 gagal karena format naskah Shorts masih memakai format video panjang legacy; pemeriksaan penuh aspek narasi, bahasa, tanda baca, dan kelayakan suara belum selesai. T03 dan T09 masih terhambat.
+- **Keputusan yang ditunggu:** Tentukan perbaikan riset/sudut cerita setelah T01 diverifikasi; jangan mengubah klaim faktual sebelum bukti tersedia.
+- **Lokasi aset produksi lokal:** [belum dicatat]
+- **Catatan perubahan:** 2026-12-28 — Ditemukan ketidaksesuaian format naskah Shorts terhadap skill `naskah`; catatan T04/T09 diperjelas agar tidak menganggap pemeriksaan faktual sebagai audit naskah lengkap.
 
 ## Aturan Penggunaan
 

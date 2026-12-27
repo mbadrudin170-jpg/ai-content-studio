@@ -141,8 +141,10 @@ Gunakan status berikut secara konsisten:
 Aturan gerbang:
 
 1. Jalankan audit sesuai urutan tahap pada Bagian 7.
-2. Jika tahap berstatus `GAGAL` atau `PERLU KEPUTUSAN`, hentikan tahap berikutnya yang bergantung pada hasil tahap tersebut. Laporkan temuan dan bahas penyelesaian terlebih dahulu.
-3. Status `BELUM DIISI` atau `BELUM TERSEDIA` bukan kelulusan. Pemeriksaan lain yang tidak bergantung pada materi tersebut boleh dilanjutkan, tetapi kesiapan generate tidak boleh dinyatakan lulus.
+2. Jika tahap berstatus `GAGAL` atau `PERLU KEPUTUSAN`, hentikan **hanya pemeriksaan atau keputusan yang benar-benar bergantung** pada hasil yang gagal. Jangan menghentikan seluruh audit dokumen secara otomatis.
+3. Jika satu tahap memiliki bagian yang bergantung dan bagian yang independen, lanjutkan bagian independen dan beri status terpisah pada tiap bagian. Contoh wajib: T02 riset GAGAL menghalangi verifikasi fakta pada T04, tetapi T04 tetap harus mengaudit format file menurut jenis konten, kepatuhan terhadap skill `naskah`, struktur cerita, hook, alur, retensi, bahasa, ejaan, tanda baca, dan kelayakan suara berdasarkan teks.
+4. Catat bagian yang tidak dapat dinilai sebagai `TERTUNDA` atau `BELUM TERVERIFIKASI` beserta penyebabnya. Jangan menganggapnya lulus, tetapi jangan juga menyebutnya gagal bila belum diperiksa.
+5. Status `BELUM DIISI` atau `BELUM TERSEDIA` bukan kelulusan. Pemeriksaan lain yang tidak bergantung pada materi tersebut boleh dilanjutkan, tetapi kesiapan generate tidak boleh dinyatakan lulus.
 4. `TIDAK DIPERLUKAN` hanya sah jika ketidakrelevanannya dapat dijelaskan berdasarkan jenis konten dan kebutuhan produksi.
 5. Setelah pengguna menyetujui dan menerapkan perbaikan melalui instruksi terpisah, audit ulang tahap yang terdampak serta semua tahap berikutnya yang mungkin ikut berubah.
 6. Perubahan pada naskah, riset, TTS, arahan visual, atau metadata setelah audit membatalkan status `LULUS` pada bagian yang terdampak. Jangan memakai hasil audit lama tanpa verifikasi ulang.
@@ -183,7 +185,18 @@ Tujuan: memastikan setiap klaim faktual yang akan dipakai dapat ditelusuri ke bu
 
 Tujuan: memastikan naskah benar secara faktual, kuat sebagai narasi lisan, dan siap menjadi sumber untuk dokumen turunan.
 
-Audit seluruh naskah, bukan hanya pembukaan atau bagian yang tampak bermasalah. Gunakan matriks bukti Tahap 1 dan skill `naskah`.
+Audit seluruh `naskah.md`, bukan hanya pembukaan atau bagian yang tampak bermasalah. Gunakan skill `naskah` sebagai standar pemeriksaan wajib dan matriks bukti Tahap 1 untuk bagian faktual.
+
+**Pemisahan pemeriksaan ketika T02 tidak LULUS:** jangan menghentikan T04 secara keseluruhan. Pemeriksaan format, struktur, hook, alur, retensi, bahasa, ejaan, tanda baca, dan kelayakan suara berdasarkan teks tetap wajib diselesaikan. Pada bagian akurasi, tandai klaim yang tidak didukung sebagai `TIDAK DIDUKUNG` atau `BELUM TERVERIFIKASI`; jangan mengarang verifikasi atau menyatakan klaim benar. T04 boleh berstatus `GAGAL` karena temuan format/narasi yang terbukti, sementara subpemeriksaan faktual diberi keterangan tertunda/tidak didukung. Jika bagian independen sudah diperiksa penuh, laporkan hasilnya secara terpisah meskipun T02 masih GAGAL.
+
+**A0. Format file dan kepatuhan terhadap skill naskah — wajib dilakukan sebelum menilai kualitas**
+
+1. Tentukan jenis konten dari path dan brief, bukan dari format yang kebetulan dipakai file: `video_short/` adalah Shorts mandiri; `video_panjang/` adalah video panjang legacy.
+2. Untuk `video_short/`, pastikan `naskah.md` memakai satu bagian utama `## Naskah Berstruktur`. Setiap segmen narasi harus diawali label fungsi dalam tanda kurung siku pada baris tersendiri, misalnya `[HOOK]`, `[KONTEKS]`, `[RE-HOOK]`, `[REVEAL]`, `[MINI PAYOFF]`, `[ESKALASI]`, `[BUKTI]`, `[BATAS KEPASTIAN]`, `[PAYOFF UTAMA]`, atau `[PENUTUP]` hanya bila fungsinya memang dipakai. Daftar label bukan checklist; jumlah, pilihan, dan urutannya harus mengikuti kebutuhan cerita.
+3. Format `## Peta Struktur Cerita` + `## Naskah TTS` adalah format video panjang legacy, bukan format Shorts aktif. Jika ditemukan pada `video_short/`, catat sebagai temuan format `GAGAL` meskipun isi narasinya menarik atau faktanya benar.
+4. Untuk `video_panjang/`, gunakan `## Peta Struktur Cerita` dan `## Naskah TTS` sesuai skill; jangan memaksakan label `Naskah Berstruktur` Shorts.
+5. Periksa bahwa label fungsi adalah metadata non-ucapan, ditempatkan sebelum segmen yang ditandai, dan tidak tercampur dalam teks narasi yang akan diturunkan ke provider TTS. Jangan membuat peta terpisah yang menduplikasi narasi Shorts.
+6. Baca dan terapkan keseluruhan kriteria pada `.agents/skills/khusus-repo/naskah/SKILL.md`, bukan sekadar mencantumkan bahwa skill telah dimuat. Catat setiap pelanggaran dengan path, heading/paragraf/kalimat, aturan skill yang dilanggar, dampak, dan usulan koreksi.
 
 **A. Akurasi dan konteks**
 
@@ -224,7 +237,7 @@ Periksa strategi T19 di `task.md` dan kesesuaiannya dengan naskah serta isi vide
 
 **Pelaporan temuan naskah:** untuk setiap masalah, cantumkan lokasi, kutipan asli, kategori, tingkat keparahan, alasan, dampak, usulan perbaikan, dan status `WAJIB` atau `OPSIONAL`.
 
-**Kriteria `LULUS`:** seluruh klaim inti didukung, narasi mengalir dan menarik saat didengar, tidak ada typo/ejaan yang masih dapat diperbaiki, tanda baca dan struktur suara tidak menimbulkan salah makna, serta T19 selaras dengan nilai cerita dan janji channel tanpa CTA paksa. Jika masalah mendasar ditemukan, beri `GAGAL`, tampilkan temuan, dan hentikan tahap berikutnya. Jangan mengedit naskah secara diam-diam.
+**Kriteria `LULUS`:** format file sesuai jenis konten; seluruh ketentuan skill `naskah` yang relevan terpenuhi; semua klaim inti didukung; narasi mengalir dan menarik saat didengar; tidak ada typo/ejaan yang masih dapat diperbaiki; tanda baca dan struktur suara tidak menimbulkan salah makna; serta T19 selaras dengan nilai cerita dan janji channel tanpa CTA paksa. Catat hasil subpemeriksaan format, faktual, narasi, bahasa, dan suara secara terpisah. Bila T02 GAGAL, T04 tidak boleh LULUS pada bagian faktual, tetapi bagian independen tetap harus diaudit. Jika masalah mendasar ditemukan, beri `GAGAL`, tampilkan temuan, dan hentikan hanya tahap berikutnya yang bergantung pada hasil tersebut. Jangan mengedit naskah secara diam-diam.
 
 ### Tahap 3 — Kerangka: `kerangka.md`
 
