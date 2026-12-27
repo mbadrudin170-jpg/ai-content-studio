@@ -12,6 +12,7 @@
 - **Task terhambat:** T03–T04 menunggu T02; tahap selanjutnya mengikuti dependensi. Generate menunggu T09 LULUS.
 - **Dibuat:** 2026-12-28
 - **Terakhir diperbarui:** 2026-12-28 (Asia/Jakarta)
+- **Audit terakhir:** `/audit-konten` selesai pada 2026-12-28 (Asia/Jakarta); tidak ada dokumen riset, naskah, kerangka, atau metadata yang tersedia selain task.md; lima artefak awal telah dibuat (BELUM DIISI/kosong).
 
 ## Brief Singkat
 
@@ -27,16 +28,16 @@
 
 | ID  | Task                               | Status            | Bukti / pekerjaan berikutnya                                                                                                   |
 | --- | ---------------------------------- | ----------------- | ------------------------------------------------------------------------------------------------------------------------------ |
-| T00 | Persiapan folder dan task          | **SELESAI**       | Folder dan `task.md` dibuat pada branch `main`; keberadaan diverifikasi setelah commit.                                        |
+| T00 | Persiapan folder dan task          | **SELESAI**       | Folder dan `task.md` dibuat pada branch `main`; keberadaan diverifikasi setelah commit. Lima artefak awal dibuat oleh `/audit-konten`: `generate-video/arahan-video.md`, `generate-video/arahan-animasi.md`, `naskah-generate-audio/generate-aistudio.md` (0 byte), `naskah-generate-audio/generate-elevenlabs.md` (0 byte), `konsep-audio.md` — semua status BELUM DIISI. |
 | T01 | Brief, audiens, dan sudut cerita   | **SELESAI**       | Format Shorts, sudut perdagangan Banten–Manila, pesan utama, hook kerja, dan payoff dicatat di atas.                           |
-| T02 | Riset dan verifikasi fakta         | **BELUM DIMULAI** | Periksa artikel Mufti Ali dan telusuri bukti primer yang dirujuk, termasuk arsip VOC (_Dagh Register_) dan catatan misionaris. |
-| T03 | Kerangka cerita                    | **TERTUNDA**      | Menunggu hasil T02.                                                                                                            |
-| T04 | Naskah master                      | **TERTUNDA**      | Menunggu T02 dan T03.                                                                                                          |
-| T05 | Konsep audio dan keputusan voice   | **TERTUNDA**      | Menunggu arah naskah; voice tidak ditetapkan tanpa persetujuan pengguna.                                                       |
-| T06 | Naskah TTS per provider            | **TERTUNDA**      | Menunggu naskah final dan keputusan audio.                                                                                     |
-| T07 | Arahan visual per adegan           | **TERTUNDA**      | Menunggu naskah final.                                                                                                         |
-| T08 | Arahan animasi dan audio pendukung | **TERTUNDA**      | Menunggu naskah dan arahan visual.                                                                                             |
-| T09 | Audit kesiapan sebelum generate    | **TERTUNDA**      | Menunggu riset, naskah, TTS, arahan, konsep audio, dan draft metadata; wajib LULUS sebelum generate.                           |
+| T02 | Riset dan verifikasi fakta         | **BELUM DIMULAI** | `riset-sumber.md` BELUM TERSEDIA. Periksa artikel Mufti Ali dan telusuri bukti primer yang dirujuk, termasuk arsip VOC (_Dagh Register_) dan catatan misionaris. |
+| T03 | Kerangka cerita                    | **TERTUNDA**      | `kerangka.md` BELUM TERSEDIA. Menunggu hasil T02.                                                                               |
+| T04 | Naskah master                      | **TERTUNDA**      | `naskah.md` BELUM TERSEDIA. Menunggu T02 dan T03.                                                                              |
+| T05 | Konsep audio dan keputusan voice   | **TERTUNDA**      | `konsep-audio.md` tersedia tetapi BELUM DIISI; voice tidak ditetapkan tanpa persetujuan pengguna.                               |
+| T06 | Naskah TTS per provider            | **TERTUNDA**      | Kedua file provider tersedia tetapi kosong (0 byte, BELUM DIISI). Menunggu naskah final dan keputusan audio.                    |
+| T07 | Arahan visual per adegan           | **TERTUNDA**      | `generate-video/arahan-video.md` tersedia tetapi BELUM DIISI. Menunggu naskah final.                                           |
+| T08 | Arahan animasi dan audio pendukung | **TERTUNDA**      | `generate-video/arahan-animasi.md` tersedia tetapi BELUM DIISI. Menunggu naskah dan arahan visual.                              |
+| T09 | Audit kesiapan sebelum generate    | **GAGAL**         | Audit dilakukan; semua dokumen wajib di luar `task.md` belum tersedia atau BELUM DIISI. Wajib LULUS sebelum generate.           |
 | T10 | Generate audio voice-over          | **TERTUNDA**      | Menunggu T09 LULUS dan instruksi; status hanya berdasarkan konfirmasi pengguna.                                                |
 | T11 | Pemeriksaan audio oleh Kilo        | **TIDAK BERLAKU** | Kilo tidak membuka atau memutar audio.                                                                                         |
 | T12 | Generate visual dan animasi        | **TERTUNDA**      | Menunggu T09 LULUS dan instruksi; status hanya berdasarkan konfirmasi pengguna.                                                |
@@ -68,10 +69,11 @@ Catatan berikut adalah petunjuk untuk T02, bukan fakta yang sudah disahkan untuk
 
 ## Catatan Progres
 
-- **Penghambat saat ini:** T03–T04 menunggu hasil T02; task berikutnya mengikuti dependensi masing-masing.
-- **Keputusan yang ditunggu:** Tidak ada keputusan editorial tambahan untuk memulai T02.
+- **Penghambat saat ini:** T03–T04 menunggu hasil T02; T05–T19 menunggu dependensi sebelumnya. Generate menunggu T09 LULUS.
+- **Keputusan yang ditunggu:** Tidak ada keputusan editorial tambahan untuk memulai T02. Voice belum dipilih/disetujui (T05).
 - **Lokasi aset produksi lokal:** Belum ada. Semua media nantinya disimpan di luar repository.
-- **Catatan perubahan:** Folder saat ini hanya berisi `task.md`. Riset lengkap, kerangka, naskah, TTS, arahan visual/animasi, dan metadata belum dibuat sesuai batas command `/siapkan-task-konten`.
+- **Catatan perubahan:** Folder saat ini hanya berisi `task.md` sebelum audit. Setelah audit, lima artefak awal telah dibuat: `generate-video/arahan-video.md` (BELUM DIISI), `generate-video/arahan-animasi.md` (BELUM DIISI), `naskah-generate-audio/generate-aistudio.md` (0 byte, BELUM DIISI), `naskah-generate-audio/generate-elevenlabs.md` (0 byte, BELUM DIISI), `konsep-audio.md` (BELUM DIISI). Riset lengkap, kerangka, naskah, dan metadata belum dibuat — audit menolak untuk membuatnya otomatis.
+- **Hasil audit T09:** GAGAL / BELUM SIAP GENERATE — semua dokumen wajib di luar task.md belum tersedia atau BELUM DIISI.
 
 ## Aturan Penggunaan
 
