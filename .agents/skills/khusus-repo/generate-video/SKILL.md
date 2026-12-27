@@ -42,7 +42,7 @@ Menjalankan tahap produksi/media: mengubah naskah final, arahan visual/audio, da
 - Ada alat generate (TTS, generator visual/video, renderer, editor) yang perlu dipakai/diverifikasi.
 - Ada permintaan clipping Shorts dari master, regenerasi segmen, atau reparasi output.
 
-Jangan gunakan untuk: menulis/merevisi naskah voice (`naskah`); menyusun storyboard/arahan visual (`arahan-animasi`); menyiapkan/memperbaiki file TTS final dan tag (`audio-voice-over`); riset/fakta (`verifikasi-fakta-dan-sumber`); membuat/edit skill (`membuat-dan-edit-skill`).
+Jangan gunakan untuk: menulis/merevisi naskah voice (`naskah`); menyusun storyboard/arahan visual (`arahan-animasi`); menyiapkan/memperbaiki file TTS final dan tag (`audio-voice-over`); riset/fakta (`verifikasi-fakta-dan-sumber`); membuat/edit skill (`panduan-pembuatan-skill`).
 
 ## Prasyarat dan gerbang
 

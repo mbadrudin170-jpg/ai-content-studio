@@ -58,7 +58,7 @@ Koordinator produksi dan penjamin kualitas: baca konteks repositori + skill rele
 - ada permintaan edit/meninjau file topik yang memuat produksi video;
 - ada permintaan membuat Shorts dari master panjang atau dari topik baru.
 
-Jika tugas hanya membuat/edit skill, gunakan juga `membuat-dan-edit-skill`. Jika fakta, gunakan `verifikasi-fakta-dan-sumber`. Jika naskah voice, gunakan `naskah`. Jika generate setelah audit lulus, gunakan `generate-video`. Jika arahan visual, gunakan skill arahan video sesuai. Skill ini tetap lapisan gerbang di atasnya.
+Jika tugas hanya membuat/edit skill, gunakan juga `panduan-pembuatan-skill`. Jika fakta, gunakan `verifikasi-fakta-dan-sumber`. Jika naskah voice, gunakan `naskah`. Jika generate setelah audit lulus, gunakan `generate-video`. Jika arahan visual, gunakan skill arahan video sesuai. Skill ini tetap lapisan gerbang di atasnya.
 
 ## Sumber dan prioritas
 
@@ -228,7 +228,7 @@ Video panjang adalah materi legacy dan bukan master default untuk Shorts. Produk
 | Merevisi               | Identifikasi file yang berubah; terapkan kaskade; audit ulang bila perlu                                                                                            | Jangan menulis ulang bagian yang tidak terdampak          |
 | Memeriksa/audisi       | Hasil `LULUS`/`GAGAL` dengan temuan spesifik                                                                                                                        | Jangan mengedit diam-diam bila hanya diminta memeriksa    |
 | Membuat Shorts         | Naskah Shorts mandiri dari topik baru secara default; clipping materi lama hanya bila diminta eksplisit                                                             | Tanpa folder `shorts/`; media di luar repo                |
-| Membuat/edit skill     | Ikuti `membuat-dan-edit-skill` dan perbarui `SKILL_INDEX.md`                                                                                                        | Skill baru tanpa index dianggap tidak lengkap             |
+| Membuat/edit skill     | Ikuti `panduan-pembuatan-skill` dan perbarui `SKILL_INDEX.md`                                                                                                        | Skill baru tanpa index dianggap tidak lengkap             |
 
 ## Catatan revisi per konten
 

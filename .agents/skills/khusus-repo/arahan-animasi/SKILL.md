@@ -1,5 +1,5 @@
 ---
-name: video-panjang-arahan-video
+name: arahan-animasi
 description: Wajib digunakan saat menyusun storyboard, arahan visual, animasi, serta arahan musik, ambience, SFX, sinkronisasi, dan mixing per adegan video panjang.
 metadata:
   scope: khusus-repo
