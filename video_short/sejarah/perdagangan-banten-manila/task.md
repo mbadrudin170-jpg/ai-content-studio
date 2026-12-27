@@ -8,11 +8,11 @@
 - **Playlist:** Sejarah Nusantara
 - **Folder:** `video_short/sejarah/perdagangan-banten-manila/`
 - **Status keseluruhan:** BERJALAN
-- **Task berikutnya:** T02 — verifikasi klaim dari artikel Mufti Ali dan telusuri arsip primer yang dirujuk; catat bukti serta batasannya di `riset-sumber.md`.
+- **Task berikutnya:** T02 — mendapatkan akses full text PDF artikel (https://ejournal.brin.go.id/jmb/article/download/10399/8050/29259) atau mencari sumber independen alternatif untuk memverifikasi klaim spesifik: kapal "Salamat" 1678 (80.000 real + 90 ton beras), pelayaran 3 Maret 1681 (80.000 real), dan muatan 12,5 ton lada pada 18 Maret 1663. Catat hasil ke `riset-sumber.md`.
 - **Task terhambat:** T03–T04 menunggu T02; tahap selanjutnya mengikuti dependensi. Generate menunggu T09 LULUS.
 - **Dibuat:** 2026-12-28
 - **Terakhir diperbarui:** 2026-12-28 (Asia/Jakarta)
-- **Audit terakhir:** `/audit-konten` selesai pada 2026-12-28 (Asia/Jakarta); tidak ada dokumen riset, naskah, kerangka, atau metadata yang tersedia selain task.md; lima artefak awal telah dibuat (BELUM DIISI/kosong).
+- **Audit terakhir:** `/audit-konten` selesai pada 2026-12-28 (Asia/Jakarta); lima artefak awal dibuat (BELUM DIISI/kosong). T02 riset dilakukan: `riset-sumber.md` dibuat, 6 klaim terverifikasi, 4 klaim BELUM TERVERIFIKASI (butuh full text PDF atau Dagh Register VOC asli).
 
 ## Brief Singkat
 
@@ -30,7 +30,7 @@
 | --- | ---------------------------------- | ----------------- | ------------------------------------------------------------------------------------------------------------------------------ |
 | T00 | Persiapan folder dan task          | **SELESAI**       | Folder dan `task.md` dibuat pada branch `main`; keberadaan diverifikasi setelah commit. Lima artefak awal dibuat oleh `/audit-konten`: `generate-video/arahan-video.md`, `generate-video/arahan-animasi.md`, `naskah-generate-audio/generate-aistudio.md` (0 byte), `naskah-generate-audio/generate-elevenlabs.md` (0 byte), `konsep-audio.md` — semua status BELUM DIISI. |
 | T01 | Brief, audiens, dan sudut cerita   | **SELESAI**       | Format Shorts, sudut perdagangan Banten–Manila, pesan utama, hook kerja, dan payoff dicatat di atas.                           |
-| T02 | Riset dan verifikasi fakta         | **BELUM DIMULAI** | `riset-sumber.md` BELUM TERSEDIA. Periksa artikel Mufti Ali dan telusuri bukti primer yang dirujuk, termasuk arsip VOC (_Dagh Register_) dan catatan misionaris. |
+| T02 | Riset dan verifikasi fakta         | **SEDANG DIKERJAKAN** | `riset-sumber.md` dibuat. Klaim terverifikasi: periode 1663–1682, keberangkatan 18 Maret 1663, komoditas (kain, besi, lada, beras, tembaga Jepang, kayu sapang), real Spanyol, sumber primer (Dagh Register, misionaris Katholik). Klaim BELUM TERVERIFIKASI: kapal "Salamat" 1678 (80.000 real + 90 ton beras), pelayaran 3 Maret 1681 (80.000 real), 18 Maret 1663 dengan 12,5 ton lada. PDF artikel tidak dapat dibuka; perlu akses full text atau Dagh Register VOC asli. |
 | T03 | Kerangka cerita                    | **TERTUNDA**      | `kerangka.md` BELUM TERSEDIA. Menunggu hasil T02.                                                                               |
 | T04 | Naskah master                      | **TERTUNDA**      | `naskah.md` BELUM TERSEDIA. Menunggu T02 dan T03.                                                                              |
 | T05 | Konsep audio dan keputusan voice   | **TERTUNDA**      | `konsep-audio.md` tersedia tetapi BELUM DIISI; voice tidak ditetapkan tanpa persetujuan pengguna.                               |
@@ -69,10 +69,10 @@ Catatan berikut adalah petunjuk untuk T02, bukan fakta yang sudah disahkan untuk
 
 ## Catatan Progres
 
-- **Penghambat saat ini:** T03–T04 menunggu hasil T02; T05–T19 menunggu dependensi sebelumnya. Generate menunggu T09 LULUS.
+- **Penghambat saat ini:** T02 perlu akses full text PDF artikel (https://ejournal.brin.go.id/jmb/article/download/10399/8050/29259) atau Dagh Register VOC asli untuk memverifikasi klaim spesifik (kapal "Salamat", 80.000 real, 90 ton beras, 3 Maret 1681, 12,5 ton lada pada 18 Maret 1663). T03–T04 menunggu T02 selesai. T05–T19 menunggu dependensi sebelumnya. Generate menunggu T09 LULUS.
 - **Keputusan yang ditunggu:** Tidak ada keputusan editorial tambahan untuk memulai T02. Voice belum dipilih/disetujui (T05).
 - **Lokasi aset produksi lokal:** Belum ada. Semua media nantinya disimpan di luar repository.
-- **Catatan perubahan:** Folder saat ini hanya berisi `task.md` sebelum audit. Setelah audit, lima artefak awal telah dibuat: `generate-video/arahan-video.md` (BELUM DIISI), `generate-video/arahan-animasi.md` (BELUM DIISI), `naskah-generate-audio/generate-aistudio.md` (0 byte, BELUM DIISI), `naskah-generate-audio/generate-elevenlabs.md` (0 byte, BELUM DIISI), `konsep-audio.md` (BELUM DIISI). Riset lengkap, kerangka, naskah, dan metadata belum dibuat — audit menolak untuk membuatnya otomatis.
+- **Catatan perubahan:** `riset-sumber.md` dibuat pada 2026-12-28. Klaim terverifikasi: periode 1663–1682, keberangkatan 18 Maret 1663, komoditas (kain, besi, lada, beras, tembaga Jepang, kayu sapang), real Spanyol, sumber primer (Dagh Register, misionaris Katholik), konflik Sultan Haji vs Sultan Ageng Tirtayasa. Klaim BELUM TERVERIFIKASI: kapal "Salamat" 1678, pelayaran 3 Maret 1681, 12,5 ton lada pada 18 Maret 1663.
 - **Hasil audit T09:** GAGAL / BELUM SIAP GENERATE — semua dokumen wajib di luar task.md belum tersedia atau BELUM DIISI.
 
 ## Aturan Penggunaan
