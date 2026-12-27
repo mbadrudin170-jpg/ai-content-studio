@@ -13,6 +13,23 @@ Command ini hanya melakukan penemuan ide, riset kelayakan, dan penyusunan shortl
 3. Gunakan tema, kategori, periode, wilayah, atau batasan yang sudah diberikan pengguna. Jika tidak ada, jelajahi beberapa kategori; jangan membuat asumsi seolah-olah pengguna telah memilih bidang tertentu.
 4. Jika permintaan memang ambigu dan hasil pencarian akan berbeda secara material, ajukan satu pertanyaan yang paling penting. Jangan meminta pengguna memilih video panjang atau pendek.
 
+## Data Analytics kanal sebagai konteks pencarian
+
+Sebelum menetapkan shortlist, baca seluruh file `standar-konten-per-kategori.md` pada root repository. Gunakan versi terbaru yang tersedia. Dokumen tersebut adalah sumber data internal untuk memahami pola performa kanal, bukan sumber untuk membuktikan fakta eksternal.
+
+1. Catat versi/status standar, waktu snapshot Analytics, periode data, jumlah dan jenis video yang dianalisis, serta keterbatasan atau konflik angka yang disebutkan. Bedakan tanggal snapshot, jendela pengukuran, dan umur publikasi setiap video.
+2. Tentukan satu kategori utama untuk setiap kandidat berdasarkan fokus ceritanya. Baca bagian standar dan benchmark kategori yang relevan; jangan mencampur benchmark beberapa kategori hanya karena angkanya berdekatan.
+3. Bandingkan data hanya jika format video, kategori, umur publikasi, dan jendela pengukurannya sepadan. Bedakan data sejak publikasi, 2 jam, 14 jam, 28 hari, atau jendela lain. Jangan menafsirkan `Belum masuk` sebagai nol atau menjumlahkan periode yang berbeda.
+4. Gunakan metrik yang tersedia sesuai nama dan definisi dalam dokumen, misalnya views/penayangan, engaged views atau penayangan tak dilewati, stayed to watch/tetap menonton, average view duration/rata-rata durasi tonton, average percentage viewed/rata-rata persentase ditonton, likes, komentar, shares, subscriber, dan sumber traffic. Jangan menyamakan dua metrik jika definisinya tidak dipastikan.
+5. Baca performa sebagai beberapa sinyal yang berbeda: jangkauan, keputusan awal untuk menonton, retensi setelah menonton dimulai, dan respons/konversi penonton. Views tinggi tidak otomatis berarti retensi atau respons baik; retensi tinggi tidak otomatis berarti jangkauan tinggi.
+6. Gunakan hasilnya untuk menemukan pola, peluang, dan hipotesis yang layak diuji. Jangan menyimpulkan sebab-akibat dari satu video, satu metrik, atau snapshot yang belum sebanding. Jangan membuat skor numerik atau peringkat statistik baru tanpa metode yang dapat dipertanggungjawabkan.
+7. Setelah kategori kandidat diketahui, gunakan katalog benchmark pada bagian 8.2 dokumen standar untuk menemukan rujukan produksi kategori terkait. Ikuti skill `video-pendek-produksi` untuk memeriksa materi benchmark yang relevan dan tersedia. Jangan menebak path, memindai seluruh arsip tanpa kebutuhan, atau mengaku telah memeriksa folder yang tidak dapat ditemukan/dibaca. Catat keterbatasannya.
+8. Jika kategori belum memiliki benchmark yang memadai, tetap pertimbangkan kandidat berdasarkan kekuatan cerita, bukti, dan relevansinya. Tandai bahwa data internal belum cukup; jangan menghukum kandidat hanya karena belum ada pembanding.
+9. Jangan memakai demografi tingkat kanal sebagai demografi kandidat atau video tertentu, dan jangan membuat stereotip audiens. Jangan menganggap views rendah sebagai bukti topik tidak diminati bila distribusi dan konteks metrik tidak diketahui.
+10. Jika file standar tidak tersedia atau tidak dapat dibaca lengkap, ungkapkan keterbatasan tersebut. Jangan menggantinya diam-diam dengan ingatan, angka lama, atau asumsi.
+
+Statistik kanal adalah konteks pendukung keputusan editorial. Statistik tidak menggantikan riset eksternal, verifikasi fakta, independensi sumber, atau penilaian kelayakan cerita. Ide yang menarik secara statistik tetap harus lolos pemeriksaan fakta dan standar Shorts.
+
 ## 1. Temukan kandidat
 
 Cari 3–5 kandidat awal dari variasi kategori dan sudut cerita. Pertimbangkan berita dan peristiwa terkini, sejarah dan kisah nyata, sains, teknologi, alam, budaya, pengetahuan umum, fenomena atau pertanyaan yang membuat orang penasaran, serta perkembangan yang memiliki dampak nyata bagi masyarakat.
@@ -43,11 +60,11 @@ Jangan memecah satu peristiwa menjadi banyak video hanya untuk memperbanyak kont
 
 ## 4. Nilai kelayakan setiap kandidat
 
-Nilai secara kualitatif berdasarkan kekuatan dan independensi bukti, kejelasan satu pesan utama, daya tarik rasa ingin tahu/konflik/kejutan/dampak, kekhasan sudut cerita, kemudahan dipahami, potensi visual, risiko hoaks/konteks hilang/sensasionalisme, dan kelayakan dijelaskan dalam durasi Shorts. Jangan membuat skor numerik tanpa metode dan data yang dapat dipertanggungjawabkan. Jangan merekomendasikan topik hanya karena viral.
+Nilai secara kualitatif berdasarkan kekuatan dan independensi bukti, kejelasan satu pesan utama, daya tarik rasa ingin tahu/konflik/kejutan/dampak, kekhasan sudut cerita, kemudahan dipahami, potensi visual, risiko hoaks/konteks hilang/sensasionalisme, kelayakan dijelaskan dalam durasi Shorts, serta relevansi pola benchmark kanal bila tersedia. Jangan membuat skor numerik tanpa metode dan data yang dapat dipertanggungjawabkan. Jangan merekomendasikan topik hanya karena viral.
 
 ## 5. Format shortlist
 
-Untuk setiap kandidat, tampilkan judul sementara, kategori dan status verifikasi, peristiwa serta sudut cerita, alasan penonton perlu menonton, contoh hook, pesan utama dan alur singkat, fakta yang terverifikasi serta hal yang belum diketahui, potensi visual dan estimasi durasi, serta sumber yang benar-benar dibuka. Untuk berita, tampilkan beberapa media independen dan sumber primer.
+Untuk setiap kandidat, tampilkan judul sementara, kategori dan status verifikasi, peristiwa serta sudut cerita, alasan penonton perlu menonton, contoh hook, pesan utama dan alur singkat, fakta yang terverifikasi serta hal yang belum diketahui, potensi visual dan estimasi durasi, serta sumber yang benar-benar dibuka. Tambahkan benchmark kanal yang relevan bila tersedia: metrik dan jendela pembanding, pola yang terlihat, peluang yang hendak diuji, serta keterbatasan atau tingkat keyakinan interpretasinya. Pisahkan data Analytics yang terukur dari hipotesis tentang penyebab performa. Untuk berita, tampilkan beberapa media independen dan sumber primer.
 
 Pisahkan fakta terverifikasi dari interpretasi dan dugaan tentang minat penonton. Sertakan tautan sumber yang benar-benar dibuka.
 
