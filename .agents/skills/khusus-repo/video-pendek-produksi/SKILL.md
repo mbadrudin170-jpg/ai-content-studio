@@ -15,6 +15,10 @@ Sumber proyek adalah `mbadrudin170-jpg/ai-content-studio`, branch `main`. Sebelu
 
 Gunakan repository hanya untuk materi teks. Semua audio, gambar, animasi, video render, dan Shorts disimpan lokal di luar repository. Jangan commit tanpa permintaan eksplisit.
 
+## Pemeliharaan template wajib
+
+Muat dan terapkan skill global pemeliharaan-template sebelum menyalin template, membuat folder topik, atau memulai produksi Shorts yang memakai struktur template. Periksa seluruh paket template Shorts aktif terhadap preferensi pengguna yang disetujui, standar-konten-per-kategori.md, README, skill pemilik, dan ketentuan resmi YouTube yang relevan. Jika sumber kanonik berubah dan dampaknya jelas, sinkronkan sumber pemilik lalu template sebelum membuat folder baru; prinsip editorial baru yang belum disetujui tetap harus diajukan kepada pengguna. Jangan mengubah folder konten lama sebagai efek samping.
+
 ## Pola standar wajib
 
 Folder `pola standar/` dan struktur di `video_panjang/` adalah standar kompatibilitas untuk materi video panjang lama. Keduanya bukan jalur produksi aktif dan tidak boleh dijadikan alasan untuk memulai video panjang baru. Untuk produksi aktif, ikuti struktur Shorts pada skill ini.
@@ -94,10 +98,10 @@ Strategi ini adalah hipotesis editorial, bukan jaminan peningkatan metrik. Nilai
 
 ## Fleksibilitas Durasi dan Pembagian Konten Shorts
 
-Durasi Shorts wajib tetap di bawah batas platform: kurang dari 2,5 menit pada platform batas 2,5 menit, atau kurang dari 3 menit pada platform batas 3 menit. Batas itu wajib dan tidak boleh dilewati; isi dan pacing mengikuti kebutuhan materi, bukan target durasi yang dipaksakan.
+Untuk YouTube Shorts, durasi maksimum adalah 3 menit (180 detik) untuk video persegi atau vertikal yang memenuhi ketentuan platform. Durasi tepat 3 menit masih berada dalam batas; jangan membuat video melebihinya. Periksa dokumentasi resmi sebelum menetapkan aturan platform yang dapat berubah. Isi dan pacing mengikuti kebutuhan materi, bukan target durasi yang dipaksakan.
 
 1. Utamakan penyampaian informasi yang lengkap, jelas, dan menarik.
-2. Jika naskah melebihi batas 2,5/3 menit, evaluasi apakah materi sebaiknya dibagi menjadi beberapa Shorts.
+2. Jika naskah melebihi batas 3 menit (180 detik), evaluasi apakah materi sebaiknya dibagi menjadi beberapa Shorts.
 3. Pembagian harus berdasarkan kelompok informasi atau alur cerita yang logis, bukan sekadar memotong naskah berdasarkan jumlah kata atau durasi.
 4. Setiap bagian harus memiliki konteks yang cukup, hook yang kuat, dan penutup yang sesuai.
 5. Hindari pengulangan pembukaan atau informasi yang tidak diperlukan pada setiap bagian.
@@ -183,7 +187,7 @@ Saat mengevaluasi konten berikutnya, gunakan hasil baru untuk menguji kembali pe
 
 ### 1. Tetapkan brief pendek
 
-Tentukan tujuan, audiens, topik, satu pesan utama, format YouTube Shorts, dan batas durasi platform (kurang dari 2,5 menit atau kurang dari 3 menit). Durasi wajib mematuhi batas itu; detail lain mengikuti kebutuhan materi. Jika detail belum cukup, tetapkan asumsi wajar dan ajukan satu klarifikasi jika perlu.
+Tentukan tujuan, audiens, topik, satu pesan utama, format YouTube Shorts, dan batas durasi YouTube Shorts maksimal 3 menit (180 detik) untuk video persegi atau vertikal. Durasi wajib mematuhi batas itu; detail lain mengikuti kebutuhan materi. Jika detail belum cukup, tetapkan asumsi wajar dan ajukan satu klarifikasi jika perlu.
 
 ### 2. Pilih sumber materi
 
@@ -259,7 +263,7 @@ Task yang sudah SELESAI harus dibuka kembali sebagai PERLU AUDIT bila artefak su
 - Alasan Subscribe sesuai janji dan konsistensi channel, bukan janji konten yang belum pasti.
 - Pemicu komentar relevan dan bermakna, atau dicatat tidak diperlukan; pertanyaan dapat ditempatkan di komentar tersemat.
 - Tidak ada CTA lisan paksa, engagement bait, kontroversi palsu, atau pertanyaan generik yang mengganggu cerita.
-- Durasi wajib di bawah batas 2,5/3 menit platform; isi tidak dipaksa mengisi waktu.
+- Durasi YouTube Shorts maksimal 3 menit (180 detik); isi tidak dipaksa mengisi waktu.
 - Data viewed vs swiped away dan grafik retensi digunakan setelah tersedia, dengan mempertimbangkan konteks dan keterbatasannya.
 - Visual dan voice tersinkron, satu aksi utama per klip.
 - Klaim faktual dapat ditelusuri ke sumber.
