@@ -16,7 +16,7 @@ Folder `pola standar/` adalah model rujukan WAJIB untuk **semua konten di folder
 Pola file yang harus diikuti di setiap topik `video_panjang/`:
 
 - `brief.md` — frontmatter (`topic`, `format`, `stance`, `output_pair`), Standar Istilah & Batas Format, Aturan Wajib untuk Kilo Code (tag klaim `[FAKTA]` / `[KLAIM CATATAN]` / `[BELUM TERKONFIRMASI]`, larangan mengarang detail biografi, penanda `[ILUSTRASI AI]` untuk rekonstruksi);
-- `naskah.md` — sumber kebenaran semua ucapan, teks murni tanpa heading/metadata/timestamp/label pembicara/arahan emosi/visual/kamera/musik/efek suara/tag audio;
+- `naskah.md` — sumber kebenaran narasi dengan `Peta Struktur Cerita` non-ucapan dan `Naskah TTS` berisi ucapan murni; bagian TTS tanpa heading/metadata/timestamp/label pembicara/arahan emosi/visual/kamera/musik/efek suara/tag audio;
 - `kerangka.md` — Brief (asumsi) dengan tujuan/audiens/topik/sudut pembahasan/cakupan/format/asumsi, Struktur bagian (tiap bagian: Tujuan + isi + sumber/klaim), Catatan verifikasi dan batasan, Estimasi durasi parsial;
 - `riset-sumber.md` — Topik dan asumsi, Klaim yang akan digunakan (setiap klaim: status/bukti/batasan/sumber yang dibuka langsung), Klaim yang sengaja TIDAK digunakan, Sumber yang dibuka langsung (tabel), Catatan metode, Status pencarian pertanyaan Q01–Q15;
 - `metadata.md` — metadata publikasi (judul, deskripsi, tag, kategori, playlist, caption);
@@ -68,7 +68,7 @@ Gunakan masukan pengguna sebagai bahan untuk memahami gagasan, bukan teks yang h
 
 Gunakan skill `naskah`. Riset dan verifikasi klaim, susun kerangka, tulis, revisi, lalu periksa alur, konteks, pengulangan, transisi, istilah, angka, pengucapan TTS, dan kenyamanan saat didengar. Finalkan `naskah.md` sebelum membuat arahan visual. Jangan bolak-balik memperbarui dua file selama naskah masih dalam proses revisi.
 
-File `naskah.md` hanya berisi ucapan final dan memakai paragraf terpisah (baris kosong antarparagraf) agar mudah dibaca. Simpan judul, kerangka, timestamp, arahan suara, dan catatan produksi di luar file tersebut. Jika ada dialog multi-karakter atau kebutuhan TTS, siapkan file siap-generate di `naskah-generate-audio/` sesuai provider menggunakan skill `audio-voice-over`. `generate-aistudio.md` memakai `Style instructions:` + `Text:` (narasi pada bagian `Text:`); `generate-elevenlabs.md` memakai narasi final ditambah tag resmi inline bila perlu, satu blok teks tanpa baris kosong; tidak ada heading, metadata, instruksi pemilihan suara, JSON, contoh, atau arahan visual/musik/editing. Jangan masukkan label pembicara, instruksi pemilihan suara, atau tag audio ke `naskah.md`.
+File `naskah.md` memiliki `Peta Struktur Cerita` berisi label dan rentang paragraf non-ucapan, lalu `Naskah TTS` berisi ucapan final dalam paragraf terpisah. Simpan timestamp, arahan suara, dan catatan produksi di luar bagian TTS. Jika ada dialog multi-karakter atau kebutuhan TTS, siapkan file siap-generate di `naskah-generate-audio/` sesuai provider menggunakan skill `audio-voice-over`. `generate-aistudio.md` memakai `Style instructions:` + `Text:` (narasi pada bagian `Text:`); `generate-elevenlabs.md` memakai narasi final ditambah tag resmi inline bila perlu, satu blok teks tanpa baris kosong; tidak ada heading, metadata, instruksi pemilihan suara, JSON, contoh, atau arahan visual/musik/editing. Jangan masukkan label pembicara, instruksi pemilihan suara, atau tag audio ke `naskah.md`.
 
 ### 5. Tahap 2 — Pembuatan arahan video
 
@@ -95,7 +95,7 @@ Jalankan bagian ini hanya bila pengguna secara khusus meminta mengambil Shorts d
 Untuk setiap topik video panjang, siapkan semua file sesuai pola `pola standar/`:
 
 - `brief.md`: standar istilah, batas format, aturan wajib Kilo Code;
-- `naskah.md`: teks ucapan final saja;
+- `naskah.md`: peta struktur non-ucapan dan bagian `Naskah TTS` yang memuat teks ucapan final saja;
 - `kerangka.md`: outline pembahasan dengan struktur bagian;
 - `riset-sumber.md`: sumber dan verifikasi klaim bila ada klaim faktual;
 - `generate-video/arahan-video.md`: panduan visual yang tersinkron dengan naskah;

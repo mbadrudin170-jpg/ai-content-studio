@@ -40,7 +40,7 @@ Setiap topik memiliki folder sendiri dengan nama huruf kecil dan tanda hubung. J
 - task.md: peta kerja SOP per konten; melacak T00–T19, tujuan, fungsi, status, bukti, dependensi, hambatan, dan langkah berikutnya.
 - kerangka.md: pesan utama, sudut cerita, urutan informasi, hook, perkembangan cerita, dan payoff.
 - riset-sumber.md: catatan bukti untuk semua klaim faktual; wajib untuk berita dan konten faktual.
-- naskah.md: sumber kebenaran narasi, konteks, urutan, dan fakta. Gunakan paragraf terpisah agar mudah dibaca.
+- naskah.md: sumber kebenaran narasi dengan `Peta Struktur Cerita` sebagai penanda non-ucapan untuk penulis/Claude dan `Naskah TTS` sebagai teks ucapan bersih; gunakan paragraf terpisah agar mudah dibaca.
 - konsep-audio.md: kebutuhan suara, kandidat voice, dan keputusan pemilihan voice.
 - naskah-generate-audio/: teks input TTS per provider. File provider tidak mencampur arahan teknis yang akan ikut dibacakan.
 - generate-video/arahan-video.md: arahan visual per adegan yang tersinkron dengan narasi.

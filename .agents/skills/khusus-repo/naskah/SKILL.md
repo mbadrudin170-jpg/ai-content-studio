@@ -1,6 +1,10 @@
 ---
 name: naskah
-description: Wajib digunakan saat menyusun, menulis, merevisi, atau memeriksa naskah voice untuk video panjang/pendek, termasuk menambahkan informasi atau kalimat yang diberikan pengguna; naskah ditulis untuk didengar, bukan dibaca, dengan tanda baca ekspresif untuk ritme, intonasi, dan penekanan, serta pemeriksaan kenyamanan narasi berdasarkan teks.
+description: >-
+  Gunakan saat menyusun, menulis, merevisi, atau memeriksa naskah voice-over untuk video panjang dan pendek, termasuk meracik bahan mentah, menambahkan informasi, serta menilai hook, alur, payoff, ritme, dan kelayakan narasi berdasarkan teks.
+  Skill ini mengatur akurasi klaim, gaya tutur, tanda baca, durasi, struktur cerita, dan konsistensi naskah dengan kerangka serta riset.
+  Skill ini menetapkan format `naskah.md` dengan peta struktur berlabel untuk penulis dan Claude serta bagian `Naskah TTS` yang bersih tanpa label agar dapat diolah menjadi audio.
+  Gunakan juga saat menyiapkan, meninjau, atau memperbarui `naskah.md` sebelum membuat arahan visual atau berkas TTS; pengaturan voice/provider dan tag audio mengikuti skill `audio-voice-over`.
 metadata:
   scope: khusus-repo
   category: audio-production
@@ -16,7 +20,7 @@ Pola file yang harus diikuti di setiap topik `video_panjang/`:
 
 - `brief.md` — frontmatter (`topic`, `format`, `stance`, `output_pair`), Standar Istilah & Batas Format, Aturan Wajib untuk Kilo Code;
 - `metadata.md` — metadata publikasi (judul, deskripsi, tag, kategori, playlist, caption);
-- `naskah.md` — sumber kebenaran semua ucapan, teks murni tanpa judul/heading/metadata/timestamp/label pembicara/arahan emosi/visual/kamera/musik/efek suara/prompt/catatan produksi/tag audio;
+- `naskah.md` — sumber kebenaran narasi dengan `Peta Struktur Cerita` untuk penanda non-ucapan dan `Naskah TTS` untuk teks ucapan murni; bagian `Naskah TTS` tidak berisi heading/metadata/timestamp/label pembicara/arahan/visual/kamera/musik/efek suara/prompt/catatan produksi/tag audio;
 - `kerangka.md` — Brief (asumsi) dan Struktur bagian dengan tujuan, durasi perkiraan, dan sumber klaim;
 - `riset-sumber.md` — klaim terverifikasi dengan status, bukti, batasan, dan sumber yang dibuka langsung;
 - `generate-video/arahan-video.md` — panduan kontinuitas dan struktur per adegan (jika ada arahan visual);
@@ -29,6 +33,17 @@ Topik yang sudah ada (`gajah-mada`) yang belum lengkap terhadap pola di atas waj
 ## Tujuan
 
 Menghasilkan naskah voice utuh, akurat, runtut, terdengar seperti seseorang berbicara langsung ke pendengar. Berlaku untuk video panjang (pembahasan bertahap) dan pendek (satu pesan utama + hook cepat). Naskah ditulis untuk didengar, bukan dibaca: dirancang berdasarkan bagaimana kalimat terdengar diucapkan, bukan tampilannya. Termasuk peracikan final dan pemeriksaan ritme suara berdasarkan teks.
+
+## Format wajib `naskah.md` untuk penulis dan Claude
+
+Setiap `naskah.md` memiliki dua bagian:
+
+1. **`## Peta Struktur Cerita`** — penanda non-ucapan yang memberi nama fungsi tiap bagian, misalnya Hook, Konteks/Setup, Perkembangan/Value-Beats, Konflik/Pendalaman, Puncak, Payoff, Penutup, atau Next/Loop. Setiap penanda menyebut rentang paragraf pada bagian TTS atau kalimat awal sebagai jangkar jika beberapa bagian berada dalam satu paragraf. Tambahkan keterangan singkat; jangan menyalin ulang seluruh narasi ke peta.
+2. **`## Naskah TTS`** — seluruh kata yang benar-benar diucapkan, disusun dalam paragraf terpisah. Bagian ini menjadi sumber teks berkas TTS, kutipan voice, dan sinkronisasi arahan video. Jangan masukkan label struktur, nomor paragraf, timestamp, catatan, atau arahan ke bagian ini.
+
+Untuk Shorts, struktur yang lazim adalah Hook → Konteks/Setup → Perkembangan/Value-Beats → Payoff; Next/Loop hanya dipakai jika muncul alami dan tidak menggantikan payoff. Untuk video panjang, gunakan Hook/Pembuka → Konteks → satu atau beberapa bagian Perkembangan/Pendalaman → Puncak atau Penjelasan Utama → Payoff/Penutup. Ini pola bantu, bukan urutan kaku: sesuaikan label dan jumlah bagian dengan cerita, jangan memaksakan konflik, CTA, atau loop yang tidak ada.
+
+Peta struktur bukan caption/subtitle dan tidak perlu dibuat sebagai file terpisah untuk diberikan kepada Claude. Berikan `naskah.md` lengkap; Claude menggunakan peta untuk memahami alur dan hanya mengambil bagian `Naskah TTS` sebagai teks ucapan. Saat urutan atau batas paragraf berubah, perbarui peta. Jangan membuat salinan narasi kedua di dalam peta karena dapat menyebabkan dua versi teks tidak sinkron.
 
 ## Standar naskah yang wajib diterapkan
 
@@ -71,7 +86,7 @@ Berlaku saat pengguna memberi kata/istilah/kalimat/fakta/angka/peristiwa/kutipan
 1. Tulis kalimat menyatu dengan alur, gaya tutur, panjang sehat. Pertahankan makna, jangan melampaui bukti.
 2. Tambah transisi bila perlu; hindari pengulangan informasi yang sudah ada.
 3. Jangan ubah bagian lain yang tidak berkaitan. Jika informasi baru bertentangan dengan naskah lama, jelaskan pertentangan sebelum mengubah kesimpulan.
-4. Simpan usulan sebagai teks ucapan, bukan catatan produksi; `naskah.md` tetap hanya kata-kata yang diucapkan.
+4. Simpan usulan sebagai teks ucapan, bukan catatan produksi; masukkan kata yang dibacakan ke bagian `Naskah TTS`, lalu pastikan `Peta Struktur Cerita` tetap sesuai.
 
 ### Persetujuan sebelum mengedit
 
@@ -94,7 +109,7 @@ Jika pengguna hanya meminta informasi ditambah/diperiksa, jangan langsung ubah f
 - Ikuti alur empat tahap di `AGENTS.md`: finalkan naskah sebelum arahan video. Jika naskah direvisi setelah arahan tersedia, batalkan status audit lulus, perbarui bagian visual terdampak, audit ulang sebelum generate.
 - Peracikan final termasuk dalam skill ini; jangan pakai skill terpisah untuk hal sama.
 - Ikuti `AGENTS.md` dan struktur topik. Default Bahasa Indonesia, satu pembicara, audiens umum, gaya tutur alami, kecuali pengguna menentukan lain. Jika banyak karakter, identitas pembicara jelas di arahan visual/dokumen produksi, bukan di file naskah voice.
-- Model rujukan naskah voice video panjang: `pola standar/naskah.md` — satu pembicara, Bahasa Indonesia, gaya percakapan, hanya teks ucapan tanpa judul/heading/metadata/timestamp/label pembicara/arahan emosi/visual/kamera/musik/efek suara/prompt/catatan produksi/tag audio; struktur pembuka–pengembangan–penutup proporsional.
+- Model rujukan naskah voice video panjang: `pola standar/naskah.md` — satu pembicara, Bahasa Indonesia, gaya percakapan, `Peta Struktur Cerita` berisi penanda dan rentang bagian non-ucapan, sedangkan `Naskah TTS` hanya kata-kata yang diucapkan tanpa label/metadata/timestamp/arahan/visual/sumber/catatan produksi/tag audio; struktur pembuka–pengembangan–penutup proporsional.
 
 ## Prinsip dasar
 
@@ -141,7 +156,7 @@ Tanda baca berfungsi sebagai arahan pembacaan: jeda, intonasi, penekanan, arah p
 
 **Akurasi dan kejelasan:** jangan tambah klaim tidak didukung sumber; bedakan fakta/opini/interpretasi/hipotesis/prediksi; jelaskan periode/konteks angka/data; jangan sederhanakan hingga makna salah; jika bukti belum cukup, hapus klaim atau nyatakan ketidakpastian; analogi alat bantu, bukan pengganti fakta.
 
-**File voice:** `naskah.md` hanya kata-kata yang diucapkan: tanpa judul/heading/metadata/timestamp/label adegan; tanpa label pembicara; tanpa arahan emosi/tempo/jeda dalam kurung atau visual; tanpa sumber/komentar penulis/musik/efek suara/catatan editing; tanpa tag audio. Angka pada `naskah.md` boleh ditulis dalam bentuk digit; tidak wajib diubah ke kata, kecuali aturan provider pada file siap-generate TTS. Sebelum menandai `NASKAH_FINAL`, periksa file tidak memuat tag ekspresi/tempo/jeda dalam kurung. Bila perlu arahan delivery atau tag suara, taruh di file siap-generate di `naskah-generate-audio/` sesuai provider: Google AI Studio memakai `Style instructions:` + `Text:`, ElevenLabs memakai narasi + tag resmi inline. Gunakan paragraf dan tanda baca untuk ritme/kenyamanan pembacaan, bukan tata bahasa artikel. Simpan kerangka/timestamp/catatan produksi di dokumen terpisah.
+**File voice:** `naskah.md` memuat `Peta Struktur Cerita` dan `Naskah TTS`. Peta boleh memiliki heading label seperti Hook, Konteks, Perkembangan, dan Payoff serta rentang paragraf; peta tidak dibacakan. Bagian `Naskah TTS` hanya kata-kata yang diucapkan, tanpa judul/heading/metadata/timestamp/label adegan/pembicara/arahan emosi/tempo/jeda/visual/sumber/catatan produksi/tag audio. Angka pada bagian `Naskah TTS` boleh ditulis dalam bentuk digit, kecuali aturan provider pada file siap-generate TTS. Sebelum menandai `NASKAH_FINAL`, periksa bagian TTS tidak memuat tag ekspresi/tempo/jeda dalam kurung. Gunakan paragraf dan tanda baca untuk ritme/kenyamanan pembacaan, bukan tata bahasa artikel.
 
 ## Naskah video pendek
 
@@ -169,7 +184,7 @@ Tanda baca berfungsi sebagai arahan pembacaan: jeda, intonasi, penekanan, arah p
 
 **Format `naskah.md` dan file TTS:** `naskah.md` (panjang maupun pendek) memakai paragraf terpisah dengan baris kosong antarparagraf agar mudah dibaca; perpindahan gagasan diatur pada batas paragraf, bukan dengan menggabungkan gagasan yang tidak berkaitan. `generate-aistudio.md` memakai dua bagian berlabel `Style instructions:` dan `Text:`; bagian `Text:` dan file ElevenLabs tidak memakai baris kosong dan ditulis satu blok teks berkesinambungan, dengan tag jeda resmi provider bila jeda diperlukan. Setiap kalimat tetap harus mudah dipahami dan nyaman diucapkan. Ketentuan ini berlaku untuk isi `naskah.md` dan file TTS, bukan untuk dokumen skill, kerangka, riset, atau catatan produksi.
 
-**File voice:** prinsip sama seperti panjang: `naskah.md` hanya teks ucapan, tanpa metadata/label/arahan/visual/sumber/catatan editing/tag audio. Simpan kerangka/timestamp/catatan produksi terpisah. Jika perlu arahan delivery atau tag suara, taruh di file siap-generate di `naskah-generate-audio/` sesuai provider: Google AI Studio memakai `Style instructions:` + `Text:`, ElevenLabs memakai narasi + tag resmi inline. Bagian `Text:`/narasi ElevenLabs satu blok teks tanpa baris kosong dan tanpa elipsis. `naskah.md` tetap memakai paragraf terpisah.
+**File voice:** `naskah.md` memuat peta penanda struktur yang tidak dibacakan dan bagian `Naskah TTS` yang hanya berisi ucapan. Penanda Hook/Setup/Value-Beats/Payoff/Next-Loop berada di peta, bukan di dalam teks TTS; Next/Loop tidak wajib bila tidak alami. Bagian `Naskah TTS` tetap memakai paragraf terpisah dan tidak memuat metadata/label/arahan/visual/sumber/catatan editing/tag audio. File provider tetap mengikuti formatnya sendiri; bagian `Text:`/narasi ElevenLabs satu blok tanpa baris kosong dan tanpa elipsis.
 
 ## Peracikan final
 
@@ -185,7 +200,7 @@ Berlaku untuk naskah panjang dan pendek, serta bahan mentah/dialog yang perlu di
 
 **Penyesuaian durasi:** sesuaikan panjang ucapan dengan waktu tersedia, termasuk perkiraan kecepatan bicara, jeda, dan perubahan emosi. Jangan memenuhi seluruh durasi dengan suara; beri ruang aksi/ekspresi/momen visual. Jika terlalu panjang, padatkan tanpa hilangkan inti. Jangan percepat secara tidak wajar agar seluruh teks masuk durasi.
 
-**Format hasil:** jika pengguna memberi bahan mentah, tampilkan hasil ucapan yang sudah diracik. Jika memberi naskah lengkap, tampilkan naskah hasil perbaikan secara utuh sesuai cakupan. Untuk kerja, boleh sertakan catatan terpisah: ucapan final, emosi, tempo, jeda, penekanan, catatan pengucapan. Namun `naskah.md` final hanya teks ucapan; catatan seperti itu tidak boleh masuk ke file tersebut. Kontrol audio ditempatkan di `naskah-generate-audio/` pada file sesuai tool: Google AI Studio memakai `Style instructions:` + `Text:`, ElevenLabs memakai narasi + tag resmi inline. Jangan tambah penjelasan panjang untuk perubahan sederhana.
+**Format hasil:** jika pengguna memberi bahan mentah, tampilkan hasil ucapan yang sudah diracik. Jika memberi naskah lengkap, tampilkan naskah hasil perbaikan secara utuh sesuai cakupan. Untuk kerja, `naskah.md` memuat peta struktur non-ucapan dan bagian `Naskah TTS` yang berisi teks narasi final; catatan emosi, tempo, jeda, penekanan, serta pengucapan tidak dimasukkan ke bagian TTS dan hanya dicatat terpisah bila diperlukan. Kontrol audio ditempatkan di `naskah-generate-audio/` sesuai tool/provider.
 
 **Aturan penting:** jangan ubah maksud demi kalimat terdengar indah; jangan buat ucapan terlalu puitis jika konteks percakapan biasa; jangan gunakan ungkapan dramatis berlebihan; jangan buat setiap kalimat seperti slogan; jangan ulang informasi hanya perpanjang durasi; jangan anggap kalimat benar tata bahasa otomatis nyaman didengar; jangan ubah karakter pembicara tanpa alasan; utamakan kejelasan dan kenyamanan pendengar daripada keindahan tulisan.
 
@@ -241,7 +256,7 @@ Format entri yang disarankan:
 
 ## Pemeriksaan akhir
 
-Naskah harus mudah diikuti tanpa melihat layar, cakupan cukup, tidak mengulang, tidak terasa artikel, tidak menyampaikan klaim melampaui bukti. Setiap kalimat wajib membuat penasaran hingga akhir; tidak ada kalimat datar tanpa pemicu ketertarikan lanjutan. Untuk pendek: satu pesan utama, hook 3–5 detik, tanpa pengisi, dan tanpa elipsis. `naskah.md` memakai paragraf terpisah; `generate-aistudio.md` memakai dua bagian berlabel `Style instructions:` + `Text:`, sedangkan bagian `Text:`/`generate-elevenlabs.md` satu blok berkesinambungan tanpa baris kosong. Untuk panjang: alur pembahasan utuh dan proporsional. Periksa ritme suara dari sudut pendengar: variasi kalimat, jeda, intonasi, penekanan, tanda baca tidak berlebihan/monoton. Pastikan tidak ada aturan/kebiasaan menjadikan naskah terasa tulisan artikel yang harus dibaca. Pastikan `naskah.md` hanya berisi teks ucapan; bagian `Text:`/`generate-elevenlabs.md` hanya berisi narasi, tanpa metadata/label/arahan/visual/sumber/catatan editing/tag audio.
+Naskah harus mudah diikuti tanpa melihat layar, cakupan cukup, tidak mengulang, tidak terasa artikel, tidak menyampaikan klaim melampaui bukti. Setiap kalimat wajib membuat penasaran hingga akhir; tidak ada kalimat datar tanpa pemicu ketertarikan lanjutan. Untuk pendek: satu pesan utama, hook 3–5 detik, tanpa pengisi, dan tanpa elipsis. `naskah.md` memakai paragraf terpisah; `generate-aistudio.md` memakai dua bagian berlabel `Style instructions:` + `Text:`, sedangkan bagian `Text:`/`generate-elevenlabs.md` satu blok berkesinambungan tanpa baris kosong. Untuk panjang: alur pembahasan utuh dan proporsional. Periksa ritme suara dari sudut pendengar: variasi kalimat, jeda, intonasi, penekanan, tanda baca tidak berlebihan/monoton. Pastikan tidak ada aturan/kebiasaan menjadikan naskah terasa tulisan artikel yang harus dibaca. Pastikan `naskah.md` memiliki peta struktur yang sesuai dan bagian `Naskah TTS` hanya berisi teks ucapan; bagian `Text:`/`generate-elevenlabs.md` hanya berisi narasi, tanpa metadata/label/arahan/visual/sumber/catatan editing/tag audio.
 
 ## Batas repository
 
@@ -252,7 +267,7 @@ Naskah harus mudah diikuti tanpa melihat layar, cakupan cukup, tidak mengulang, 
 
 ## Gotchas
 
-- Menaruh judul/heading/metadata/timestamp/label pembicara/arahan emosi/visual/musik/efek suara/prompt/catatan produksi/tag audio di `naskah.md`.
+- Menaruh metadata/timestamp/label pembicara/arahan emosi/visual/musik/efek suara/prompt/catatan produksi/tag audio di `Naskah TTS`; heading dan label struktur hanya boleh berada di `Peta Struktur Cerita`.
 - Memakai tanda baca berlebihan/acak sehingga pembacaan terasa tersendat, atau sebaliknya hanya tata bahasa formal sehingga naskah terasa artikel yang harus dibaca.
 - Membuat semua kalimat dramatis dengan elipsis/seru/tanya, sehingga narasi kehilangan ketenangan, kredibilitas, ritme alami. **Khusus video pendek, elipsis tidak boleh digunakan sama sekali.**
 - Menggunakan elipsis dalam naskah video pendek sehingga menghasilkan jeda panjang dan mengganggu kesinambungan narasi.
