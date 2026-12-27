@@ -6,7 +6,7 @@ description: Audit dokumen teks produksi, fakta, naskah, TTS, storyboard/arahan 
 
 ## 1. Tujuan dan batas tugas
 
-Audit dokumen teks dalam satu folder topik untuk memastikan riset, naskah, kerangka, teks TTS, storyboard/arahan visual tertulis, arahan animasi tertulis, dan metadata saling konsisten sebelum generate. Command ini tidak memeriksa berkas audio, gambar, animasi, subtitle hasil render, thumbnail, atau video final.
+Audit akhir dokumen teks dalam satu folder topik setelah riset tambahan pascadraf, rekomendasi pengayaan, audit skill naskah, keputusan voice, audit TTS, dan audit arahan video/animasi diselesaikan. Command memeriksa keselarasan riset, naskah, kerangka, teks TTS, storyboard/arahan visual, arahan animasi/audio, dan metadata sebelum generate. Command ini tidak memeriksa berkas audio, gambar, animasi, subtitle hasil render, thumbnail, atau video final.
 
 Contoh pemanggilan:
 
@@ -162,6 +162,21 @@ Setelah audit selesai atau terhenti, selalu perbarui bagian identitas/ringkasan 
 5. Pertahankan status/bukti task yang tidak diperiksa dan jangan menafsirkan task hilir yang belum diaudit sebagai GAGAL hanya karena audit berhenti lebih awal.
 6. Sebelum laporan akhir, pastikan ringkasan atas, tabel T00–T19, bukti, dan rekomendasi satu pekerjaan berikutnya saling cocok. Jika task.md gagal diperbarui, laporkan path dan penyebabnya secara eksplisit.
 
+## Prasyarat alur sebelum audit akhir
+
+Alur produksi Shorts melakukan dua putaran T02: riset awal sebelum kerangka/draf dan riset tambahan setelah draf tersedia. /audit-konten adalah audit silang akhir, bukan pengganti riset tambahan atau rekomendasi pengayaan.
+
+Sebelum Tahap 1, baca catatan T02/T04 di task.md dan pastikan:
+1. Draf naskah.md sudah tersedia.
+2. Putaran riset tambahan setelah draf sudah dilakukan. Sumber baru yang benar-benar dibuka dan temuan yang ditemukan sudah ditambahkan ke file riset-sumber.md yang sama; rujukan sumber di kerangka.md sudah diselaraskan.
+3. Rekomendasi apakah temuan baru layak ditambahkan, diperjelas, atau dikoreksi ke naskah sudah disampaikan kepada pengguna, lengkap dengan bukti, batasan, dan contoh kalimat. Keputusan pengguna (disetujui, ditolak, atau tidak ada tambahan layak) sudah dicatat.
+4. Setelah keputusan itu, naskah sudah diaudit terhadap skill naskah dan status finalnya dicatat.
+5. Keputusan voice T05 sudah disetujui sebelum T06 dianggap siap.
+
+Jika riset tambahan atau rekomendasi belum selesai, catat T02 sebagai PERLU AUDIT/belum selesai dan T04 sebagai TERTUNDA bila finalisasi naskah bergantung pada keputusan itu. Jangan menyatakan T09 LULUS. Pemeriksaan independen tetap boleh dilanjutkan sesuai aturan gerbang, tetapi laporan harus menyebut kesiapan generate belum tercapai.
+
+Command ini tidak melakukan putaran riset tambahan, tidak membuat rekomendasi pengayaan baru, dan tidak mengubah naskah secara diam-diam. Pekerjaan itu dilakukan sebelum command dipanggil.
+
 ## 7. Urutan audit
 
 ### Tahap 1 — Riset dan sumber: `riset-sumber.md`
@@ -251,6 +266,17 @@ Periksa strategi T19 di `task.md` dan kesesuaiannya dengan naskah serta isi vide
 
 **Kriteria `LULUS`:** kerangka mewakili struktur dan urutan naskah terbaru secara akurat.
 
+### Gerbang T05 — Konsep audio dan keputusan voice (sebelum Tahap 4)
+
+Selesaikan keputusan voice setelah audit naskah/kerangka dan sebelum audit teks TTS:
+1. Baca konsep-audio.md pada folder topik. Gunakan referensi-voice.md di root repository sebelum menyebut atau merekomendasikan kandidat dari katalog.
+2. Periksa provider/model, identitas voice, bahasa/aksen, status persetujuan, dan kesesuaiannya dengan kebutuhan cerita. Jangan mengarang atribut voice atau menganggap rekomendasi lama sudah disetujui.
+3. Jika voice belum diputuskan, gunakan skill audio untuk menyusun shortlist 3–5 kandidat yang benar-benar didukung data katalog dan relevan dengan narasi. Tampilkan dasar pemilihan dan minta keputusan pengguna.
+4. Rekomendasikan delivery berdasarkan perkembangan cerita dan tujuan narasi; jangan memaksakan daftar segmen atau arahan per kalimat.
+5. Untuk Google AI Studio, pisahkan arahan Style instructions dari teks Text. Untuk provider lain, gunakan kontrol dan tag resmi yang benar-benar tersedia.
+6. Jangan mulai atau menyatakan T06 LULUS sebelum voice disetujui. Jika keputusan belum ada, catat T05 dan T06 sebagai TERTUNDA.
+7. Jangan mengubah konsep-audio.md, menetapkan voice sebagai final, atau menyatakan arahan audio disetujui tanpa keputusan pengguna.
+
 ### Tahap 4 — Teks dan arahan TTS: `naskah-generate-audio/`
 
 Tujuan: memeriksa hubungan antara naskah master, adaptasi lisan, arahan delivery, dan input setiap provider.
@@ -315,19 +341,8 @@ Gunakan `.agents/skills/khusus-repo/metadata-publikasi-video/SKILL.md`. Pilih fi
 
 **Kriteria `LULUS`:** metadata lengkap untuk platform yang dituju, akurat, menarik tanpa menyesatkan, dan mengikuti format tiap platform.
 
-## 8. Tahap akhir — Diskusi konsep dan arahan audio
 
-Mulai setelah audit dokumen selesai sejauh tidak ada gerbang `GAGAL` atau `PERLU KEPUTUSAN` yang menghalangi pembahasan.
-
-1. Baca `konsep-audio.md` pada folder topik. Gunakan `referensi-voice.md` di root repository sebelum menyebut atau merekomendasikan kandidat dari katalog.
-2. Periksa voice yang sudah dipilih, provider/model, identitas voice, bahasa/aksen, status persetujuan, serta konsistensinya dengan kebutuhan cerita. Jangan mengarang atribut voice atau menganggap rekomendasi lama sudah disetujui.
-3. Jika voice belum diputuskan, gunakan skill audio untuk menyusun shortlist 3–5 kandidat yang benar-benar didukung data katalog dan relevan dengan narasi. Tampilkan dasar pemilihan dan minta keputusan pengguna.
-4. Rekomendasikan delivery berdasarkan perkembangan cerita dan tujuan narasi: hook, konteks, penjelasan, konflik, klimaks, refleksi, atau penutup bila bagian tersebut ada. Jangan memaksakan daftar segmen atau arahan per kalimat.
-5. Untuk Google AI Studio, jelaskan arahan pada `Style instructions` secara terpisah dari teks pada `Text`. Untuk provider lain, gunakan kontrol dan tag resmi yang benar-benar tersedia.
-6. Pastikan maksud penyampaian antarprovider sejalan; perbedaan hanya pada sintaks atau kontrol teknis yang memang berbeda.
-7. Tampilkan rancangan sebagai bahan diskusi. Jangan mengubah `konsep-audio.md`, menetapkan voice sebagai final, atau menyatakan arahan audio disetujui tanpa keputusan pengguna.
-
-## 9. Batas perubahan dan tindakan
+## 8. Batas perubahan dan tindakan
 
 - Perubahan file yang diizinkan: membuat lima artefak awal yang belum tersedia sesuai Bagian 4; memperbarui status, bukti, dan catatan task terkait pada `task.md`; serta memperbaiki langsung temuan yang dapat diperbaiki secara aman dan deterministik tanpa mengubah fakta/makna atau membutuhkan keputusan pengguna.
 - Dilarang menimpa, mengosongkan, menggabungkan, memindahkan, mengganti nama, atau menghapus file/folder yang sudah ada, kecuali perbaikan langsung yang jelas dan dapat ditelusuri.
@@ -338,7 +353,7 @@ Mulai setelah audit dokumen selesai sejauh tidak ada gerbang `GAGAL` atau `PERLU
 - Dilarang commit, push, merge, membuat release, atau memicu workflow GitHub Actions.
 - Jika file, sumber, skill, atau alat tidak dapat diakses, laporkan keterbatasan dan jangan mengarang hasil.
 
-## 10. Format laporan audit
+## 9. Format laporan audit
 
 Mulai laporan dengan identitas target: path folder, jenis konten, jalur produksi (master panjang, clipping, atau Shorts mandiri), tanggal audit, dan cakupan file yang diperiksa.
 
@@ -357,7 +372,7 @@ Mulai laporan dengan identitas target: path folder, jenis konten, jalur produksi
 | 5            | T07     | Arahan video                     | ...    | ...                                                                          |
 | 6            | T08     | Arahan animasi/audio adegan      | ...    | ...                                                                          |
 | 7            | T16     | Metadata publikasi               | ...    | ...                                                                          |
-| Akhir        | T05     | Konsep/arahan audio              | ...    | ...                                                                          |
+| Pra-4        | T05     | Konsep audio dan keputusan voice | ...    | Voice harus disetujui sebelum teks TTS diaudit sebagai siap-generate          |
 | Keseluruhan  | T09     | Audit kesiapan pra-generate      | ...    | ...                                                                          |
 
 ### 10.2 Detail temuan
@@ -386,7 +401,7 @@ Pilih satu kesimpulan dan jelaskan alasannya:
 
 Perintah ini hanya menilai kesiapan. **Jangan mulai proses generate** meskipun kesimpulan menyatakan `Siap masuk tahap generate`; generate memerlukan instruksi terpisah dari pengguna.
 
-## 11. Rekomendasi satu pekerjaan berikutnya
+## 10. Rekomendasi satu pekerjaan berikutnya
 
 Berikan tepat satu rekomendasi pekerjaan konkret yang harus dikerjakan pengguna setelah audit, disesuaikan dengan kesimpulan akhir pada Bagian 10.3:
 
