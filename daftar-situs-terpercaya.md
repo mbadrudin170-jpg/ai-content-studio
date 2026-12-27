@@ -67,6 +67,8 @@ Berikut situs yang terdaftar di `riset-sumber.md` pada salah satu topik namun be
 42. James Clear (jamesclear.com)
 43. U.S. Energy Information Administration (eia.gov)
 44. U.S. Department of Energy (energy.gov)
+45. OpenStax (openstax.org)
+46. Integrated Publishing / NEETS Module 05 (electriciantraining.tpub.com)
 
 ## Aturan
 
