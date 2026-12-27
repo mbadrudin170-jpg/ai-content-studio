@@ -1,5 +1,5 @@
 ---
-description: Jalankan audit kanal YouTube berdasarkan analisa-konten-sendiri.md dan perbarui standar-konten-per-kategori.md dengan hasilnya, termasuk statistik gender dan usia penonton.
+description: Audit performa kanal YouTube, perbarui standar kategori, lalu terapkan pembelajaran terverifikasi pada skill, command, atau aturan yang relevan.
 agent: code
 ---
 
@@ -16,7 +16,7 @@ Command ini adalah **orquestasi audit dan penulisan dokumentasi standar**, bukan
 Sebelum bekerja:
 
 1. Baca `AGENTS.md`, `README.md`, `MEMORI.md` di root repository.
-2. Baca seluruh `analisa-konten-sendiri.md` sebagai spesifikasi audit yang mengikat.
+2. Baca seluruh `prompt-gemini/analisa-konten-sendiri.md` sebagai spesifikasi audit yang mengikat. Path ini adalah lokasi aktual prompt audit pada repository.
 3. Baca seluruh `standar-konten-per-kategori.md` untuk memahami struktur target yang akan diperbarui.
 4. Pastikan data YouTube Analytics (ekspor atau akses Studio) tersedia dari pengguna. Jika tidak, hentikan dan minta file ekspor atau akses resmi. Jangan mengganti dengan data kanal lain.
 
@@ -38,15 +38,16 @@ Baca `analisa-konten-sendiri.md` dari baris 1 hingga akhir. Catat semua bagian w
 
 - Aturan utama (hanya video milik pengguna, sumber YouTube Analytics, tidak mengarang).
 - Pengumpulan data seluruh video (identitas, penayangan, interaksi, waktu tonton, retensi, sumber traffic, audiens).
-- Daftar konten terpopuler tanpa batas jumlah.
-- Maksimal 5 konten paling tidak populer.
-- Statistik lengkap per video bagian A–G, termasuk audiens (negara, usia, jenis kelamin, baru/kembali, perangkat, waktu aktif).
-- Perhitungan performa dengan rumus konsisten.
-- Analisis setiap video (9 pertanyaan).
-- Perbandingan seluruh konten (fakta statistik vs hipotesis).
-- Rekomendasi pengembangan konten.
-- Aturan akurasi (tanggal pengambilan data, "Tidak tersedia" jika metrik tidak ada, pisahkan data aktual/perhitungan/kesimpulan).
-- Format laporan akhir (9 urutan bagian).
+- Inventaris seluruh video dan statistik pada seluruh periode yang tersedia, termasuk jendela 28 dan 90 hari.
+- Daftar seluruh video terpopuler tanpa batas jumlah dan maksimal 5 video paling tidak populer.
+- Statistik lengkap per video, termasuk metrik Shorts/video panjang, retensi, traffic, dan audiens.
+- Perhitungan performa dengan rumus konsisten serta pemisahan data aktual dan metrik turunan.
+- Analisis mendalam setiap video terpilih dengan 11 pertanyaan.
+- Perbandingan seluruh konten, analisis audiens, serta pemisahan fakta statistik, interpretasi, dan hipotesis.
+- Pemeriksaan materi produksi: naskah, audio final, subtitle, visual, adegan, judul, deskripsi, dan thumbnail jika tersedia.
+- Rekomendasi strategi dan saran ringkas peningkatan kualitas konten.
+- Validasi kelengkapan, tanggal/periode pengambilan data, status setiap metrik, dan keterbatasan.
+- Format laporan akhir (15 bagian).
 
 ### Langkah 2 — Verifikasi data audiens (gender dan usia)
 
@@ -77,16 +78,27 @@ Pisahkan dengan tegas: data aktual YouTube Analytics, hasil perhitungan, dan kes
 
 Tulis atau perbarui `/home/mbadrudin170/ai-content-studio/standar-konten-per-kategori.md` dengan hasil audit. Pertahankan struktur dan heading yang ada di file target, sisipkan atau perbarui bagian statistik per kategori dengan data baru dari audit, termasuk kolom gender dan usia penonton pada setiap entri benchmark.
 
-### Langkah 4b — Identifikasi skill/command yang perlu diperbarui
+### Langkah 4b — Terapkan pembelajaran pada instruksi yang relevan
 
-Berdasarkan temuan audit dan standar yang diperbarui, tentukan skill atau command mana yang harus diperbarui agar konsisten dengan standar baru. Minimal petakan:
+Setelah laporan audit dan pembaruan `standar-konten-per-kategori.md` selesai, lakukan tahap sintesis terpisah. Tahap ini adalah writeback dokumentasi pasca-audit, bukan bagian dari pengumpulan atau analisis statistik. Tujuannya agar temuan yang cukup kuat langsung memperbaiki cara kerja konten berikutnya.
 
-- Hook dan storytelling → `.agents/skills/khusus-repo/naskah/SKILL.md` serta `.kilo2/commands/audit-konten.md`.
-- Visual dan arahan adegan → `.agents/skills/khusus-repo/arahan-video/SKILL.md` dan `.agents/skills/khusus-repo/arahan-animasi/SKILL.md`.
-- Metadata publikasi → `.agents/skills/khusus-repo/metadata-publikasi-video/SKILL.md`.
-- Respons penonton (Like/Subscribe/Komentar) → `.agents/skills/khusus-repo/video-pendek-produksi/SKILL.md` dan `.agents/skills/khusus-repo/video-panjang-produksi/SKILL.md` bila relevan.
-
-Catat daftar skill/command yang perlu diperbarui pada laporan akhir; jangan mengubahnya otomatis kecuali pengguna meminta.
+1. Petakan setiap temuan ke pemilik instruksi yang benar-benar mengatur perilaku tersebut:
+   - Ide, hook, struktur, pacing, dan payoff Shorts → `.agents/skills/khusus-repo/video-pendek-produksi/SKILL.md` dan/atau `.agents/skills/khusus-repo/naskah/SKILL.md`.
+   - Evaluasi performa pascapublikasi, T18, dan alur pembelajaran → `.agents/skills/video-production/manajemen-task-konten/SKILL.md`.
+   - Gerbang dan konsistensi alur produksi → `.agents/skills/khusus-repo/produksi-video-konsisten/SKILL.md`.
+   - Kualitas audio/voice → `.agents/skills/khusus-repo/audio-voice-over/SKILL.md`, hanya jika pemeriksaan audio menunjukkan pola yang relevan.
+   - Visual/adegan/animasi → `.agents/skills/khusus-repo/arahan-video/SKILL.md` dan/atau `.agents/skills/khusus-repo/arahan-animasi/SKILL.md`, hanya jika materi produksi mendukung temuan tersebut.
+   - Judul, deskripsi, dan metadata → `.agents/skills/khusus-repo/metadata-publikasi-video/SKILL.md`, hanya jika data yang relevan cukup untuk menilai metadata.
+   - Checklist audit pra-produksi → `.kilo2/commands/audit-konten.md`, hanya jika temuan mengungkap pemeriksaan yang memang perlu ditambahkan.
+   - Aturan proyek → `.agents/rules/` yang sudah ada, hanya jika kewajiban tersebut berlaku lintas pekerjaan proyek dan bukan sekadar prosedur sesaat.
+2. Baca file pemilik dan referensi indeksnya sebelum mengubah. Jangan memilih file hanya berdasarkan nama; pastikan instruksi itu memang mengatur perilaku yang menjadi temuan.
+3. **Perbarui langsung** skill, command, atau aturan yang relevan bila temuan didukung data yang cukup, berulang atau mempunyai dasar kuat, dan dapat diterjemahkan menjadi instruksi operasional yang jelas. Jangan berhenti pada daftar usulan.
+4. Temuan satu video, sampel kecil, jendela waktu tidak sebanding, metrik yang belum matang, atau korelasi yang belum diuji hanya dicatat sebagai hipotesis/pelajaran sementara. Jangan mengubahnya menjadi aturan wajib atau formula universal.
+5. Jangan memasukkan angka statistik snapshot ke skill/aturan sebagai standar permanen. Angka dan benchmark tetap berada di `standar-konten-per-kategori.md`; skill/command memuat metode, pola yang tervalidasi, batas penerapan, serta langkah pemeriksaan.
+6. Jangan memaksakan perubahan pada semua area. Jika data tidak menjelaskan penyebab visual, audio, metadata, atau perilaku penonton, jangan mengubah skill area tersebut.
+7. Jika skill berubah, periksa dan sinkronkan deskripsi di `skill_index` hanya bila metadata/deskripsinya ikut berubah. Jangan membuat skill baru atau aturan baru bila pemilik yang tepat sudah ada.
+8. Pertahankan aturan lama yang masih benar. Perubahan harus spesifik, minimal, tidak duplikatif, dan menyertakan rujukan ke standar kategori atau metode evaluasi yang relevan.
+9. Catat setiap file yang diubah, temuan pemicu, data pendukung, status bukti (terverifikasi/hipotesis), dan alasan perubahan pada laporan akhir.
 
 Jangan menghapus data lama yang masih valid tanpa alasan. Tandai tanggal pengambilan data baru pada header file.
 
@@ -95,8 +107,8 @@ Jangan menghapus data lama yang masih valid tanpa alasan. Tandai tanggal pengamb
 - Dilarang mengakses YouTube Studio/Analytics secara langsung milik agent.
 - Dilarang mengarang, memperkirakan, atau menyelisiakan statistik yang tidak tersedia.
 - Dilarang commit, push, merge, rebase, atau memicu GitHub Actions.
-- Dilarang mengubah file selain `standar-konten-per-kategori.md` kecuali instruksi eksplisit pengguna.
-- Dilarang menimpa perubahan pengguna yang belum disimpan.
+- Perubahan pasca-audit hanya boleh menyentuh `standar-konten-per-kategori.md` dan skill, command, atau aturan yang terbukti relevan menurut Langkah 4b. Jangan mengubah naskah, folder produksi, atau media.
+- Jangan menimpa perubahan pengguna yang belum disimpan. Jika perubahan bersamaan atau kondisi file tidak dapat dipastikan, hentikan penulisan file terkait dan laporkan konflik.
 - Jika data tidak cukup untuk bagian tertentu, tandai sebagai belum tersedia dan lanjutkan bagian lain yang dapat diisi.
 
 ## 6. Verifikasi setelah perubahan
@@ -104,8 +116,10 @@ Jangan menghapus data lama yang masih valid tanpa alasan. Tandai tanggal pengamb
 1. Baca ulang `standar-konten-per-kategori.md` setelah ditulis.
 2. Pastikan setiap entri benchmark yang diupdate mencantumkan statistik gender dan usia, atau "Tidak tersedia".
 3. Pastikan tanggal pengambilan data tercantum.
-4. Periksa diff untuk memastikan hanya file target yang berubah.
-5. Pastikan tidak ada angka statistik yang dibuat-buat.
+4. Periksa diff untuk memastikan hanya standar kategori dan instruksi yang dipetakan pada Langkah 4b yang berubah.
+5. Pastikan setiap pembaruan instruksi memiliki bukti statistik/materi produksi dan tidak mengubah hipotesis menjadi aturan.
+6. Pastikan indeks skill tetap sinkron bila metadata skill berubah.
+7. Pastikan tidak ada angka statistik yang dibuat-buat.
 
 ## 7. Format laporan akhir
 
@@ -117,5 +131,6 @@ Tampilkan:
 - Sumber data YouTube Analytics yang digunakan (atau keterbatasan jika tidak tersedia).
 - Jumlah video yang dianalisis.
 - Daftar perubahan pada `standar-konten-per-kategori.md`.
+- Daftar skill, command, atau aturan yang benar-benar diperbarui beserta temuan dan bukti pemicunya; sebutkan juga area yang tidak diubah karena bukti belum cukup.
 - Kendala atau data yang tidak tersedia.
 - Konfirmasi bahwa tidak ada commit/push dilakukan.

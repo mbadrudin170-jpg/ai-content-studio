@@ -44,6 +44,14 @@ Shorts mandiri dari topik baru adalah jalur produksi aktif. Satu peristiwa dapat
 - **Clipping materi lama:** gunakan hanya bila pengguna secara khusus meminta mengambil potongan dari video panjang atau materi yang telah tersedia. Pertahankan konteks dan kutipan; jangan mengarang timestamp.
 - Jangan membuat video panjang baru hanya agar dapat menghasilkan Shorts.
 
+## Standar benchmark kanal dan pembelajaran dari Analytics
+
+Sebelum memilih sudut, menulis, atau merevisi Shorts, baca `standar-konten-per-kategori.md` pada root repository. Tentukan satu kategori utama, periksa benchmark kategori yang paling relevan, serta catat pola yang akan dipertahankan atau diuji. Bila katalog benchmark menunjuk ke folder produksi, periksa materi aslinya bila tersedia; jangan menyimpulkan penyebab dari statistik saja. Jika kategori belum memiliki benchmark atau materi rujukan tidak dapat ditemukan, nyatakan keterbatasannya dan gunakan standar umum tanpa mengarang pembanding.
+
+Gunakan benchmark sebagai konteks pengambilan keputusan, bukan resep untuk menyalin video yang berhasil. Pilih pola berdasarkan kesamaan fokus cerita, jenis audiens, umur publikasi, jendela pengukuran, dan metrik yang dinilai. Statistik usia/gender tingkat kanal hanya konteks umum; jangan menebak demografi penonton video individual atau membentuk stereotip. Jangan menjadikan satu video, satu metrik, atau satu snapshot sebagai standar mutlak.
+
+Setelah publikasi, evaluasi melalui T18 dan catat pelajaran pada `catatan-revisi.md`. Hanya temuan yang berulang dan tervalidasi yang dinaikkan menjadi instruksi permanen pada skill ini; angka terbaru dan benchmark tetap disimpan pada `standar-konten-per-kategori.md`.
+
 ## Standar hook dan retensi audiens
 
 Hook adalah prioritas utama pembuka Shorts. Tujuannya membuat penonton segera memahami mengapa topik ini layak ditonton, bukan sekadar memberi pengantar tentang siapa atau apa yang sedang dibahas.
@@ -126,9 +134,12 @@ Gunakan data performa setelah tersedia untuk mendiagnosis naskah, bukan untuk me
 - Jika banyak penonton menggeser, periksa terlebih dahulu kekuatan, kejelasan, dan relevansi hook pada detik awal.
 - Jika grafik turun tajam setelah pembuka, periksa apakah isi terlambat membayar rasa penasaran, bertele-tele, mengulang informasi, atau berpindah topik.
 - Jika ada lonjakan atau bagian yang diputar ulang, periksa fakta, adegan, atau penyampaian pada bagian tersebut untuk menemukan pola yang dapat dipakai lagi.
-- Bandingkan performa dengan konteks umur video, jumlah penayangan, sumber traffic, dan ketersediaan data. Jangan menyebut angka sebagai “bagus” atau “buruk” tanpa konteks atau pembanding yang memadai.
-- Ubah temuan menjadi tindakan spesifik untuk naskah berikutnya: pindahkan fakta utama, tulis ulang hook, ringkas bagian yang turun, atau kembangkan bagian yang terbukti menarik.
-- Jangan mengklaim sebab-akibat hanya dari satu grafik. Perlakukan data sebagai petunjuk untuk diuji pada konten berikutnya.
+- Bandingkan performa dengan benchmark kategori yang sama, umur video, jumlah penayangan, sumber traffic, dan jendela pengukuran yang sepadan. Jangan menyebut angka sebagai “bagus” atau “buruk” tanpa konteks atau pembanding yang memadai.
+- Pisahkan masalah pembuka dari masalah isi: viewed vs swiped away memberi petunjuk tentang keputusan awal untuk menonton, sedangkan grafik retensi menunjukkan bagian setelah penayangan dimulai. Jangan gunakan salah satunya sebagai pengganti metrik lain.
+- Periksa materi produksi pada titik waktu yang bermasalah sebelum mengaitkan penurunan dengan kalimat, audio, subtitle, atau visual tertentu. Jika materi tidak tersedia, tulis bahwa penyebab belum dapat diperiksa.
+- Ubah temuan yang didukung bukti menjadi tindakan spesifik untuk naskah berikutnya: pindahkan fakta utama, tulis ulang hook, ringkas bagian yang turun, atau kembangkan bagian yang terbukti menarik.
+- Jangan mengklaim sebab-akibat hanya dari satu grafik. Perlakukan data sebagai petunjuk untuk diuji pada konten berikutnya dan catat hasilnya di `catatan-revisi.md`.
+- Jangan menetapkan target angka hook, retensi, durasi, atau engagement dari satu video. Benchmark hanya berubah setelah data sebanding menunjukkan pola yang konsisten.
 
 ## Standar pengambilan keputusan
 
