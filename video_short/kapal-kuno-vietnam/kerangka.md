@@ -125,4 +125,4 @@
 
 ## Status sinkronisasi
 
-Kerangka ini sudah diselaraskan dengan bukti riset terbaru. **naskah.md sengaja belum diubah** sesuai batas persetujuan pengguna; naskah master yang ada masih memuat klaim lama tentang kapal double-hulled/ponton dan perlu diaudit serta diselaraskan pada T04 sebelum dianggap final. File TTS, metadata, dan arahan visual juga perlu diaudit ulang setelah naskah master diputuskan. Jangan melakukan generate sebelum seluruh gerbang pra-produksi LULUS.
+Kerangka ini sudah diselaraskan dengan bukti riset terbaru dan naskah.md telah diaudit serta difinalkan pada 28 Desember 2026. Naskah mempertahankan sudut misteri hubungan dua lambung, mengatribusikan penanggalan abad II–III M sebagai hasil radiokarbon yang dilaporkan pada konferensi 22 Desember 2026, membedakan klasifikasi sementara VASS dari interpretasi ahli, dan tidak menyimpulkan fungsi atau muatan kapal. Teks TTS, metadata, serta arahan visual masih memakai versi narasi lama dan harus diperbarui/audit pada task berikutnya sesuai urutan dependensi. Jangan melakukan generate sebelum seluruh gerbang pra-produksi LULUS.
