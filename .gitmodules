@@ -1,4 +1,16 @@
 [submodule "docs"]
 	path = docs
 	url = https://github.com/mbadrudin170-jpg/docs.git
-    branch = main
+	branch = main
+[submodule "referensi_github/blender-film-making"]
+	path = referensi_github/blender-film-making
+	url = https://github.com/manfye/blender-film-making.git
+	branch = main
+[submodule "referensi_github/blender-skills"]
+	path = referensi_github/blender-skills
+	url = https://github.com/arjun988/blender-skills.git
+	branch = main
+[submodule "referensi_github/blender-skills-el4teodo"]
+	path = referensi_github/blender-skills-el4teodo
+	url = https://github.com/EL4CTEO/blender-skills.git
+	branch = main
