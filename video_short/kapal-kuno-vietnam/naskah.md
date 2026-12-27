@@ -1,16 +1,25 @@
 ## Naskah Berstruktur
 
 [HOOK]
-Di Vietnam, ditemukan kapal berusia hampir 2.000 tahun — tapi bukan di laut, melainkan di daratan.
+Di bawah sebuah kolam ikan di Vietnam, ditemukan dua struktur lambung kayu kuno. Masing-masing panjangnya lebih dari 16 meter. Tapi, sebenarnya keduanya membentuk kapal seperti apa?
+
 [KONTEKS]
-Kapal ini ditemukan di Bac Ninh, Vietnam Utara, di dasar sebuah kolam ikan. Lokasinya dekat benteng kuno Luy Lau, yang pada abad ke-2 hingga ke-3 Masehi menjadi pusat politik, perdagangan, dan budaya di Delta Sungai Merah—jauh dari garis pantai.
+Penemuan ini berada di Bac Ninh, kawasan pedalaman Delta Sungai Merah. Penanggalan radiokarbon dari dua laboratorium independen di Australia dan Jepang memperkirakan kayu lambungnya berasal dari abad kedua hingga ketiga Masehi. Hasil ini dipaparkan dalam konferensi arkeologi pada 22 Desember 2026.
+
 [REVEAL]
-Bentuknya sangat unik: kapal berlambung ganda (double-hulled), di mana dua lambung kapal sejajar dihubungkan balok kayu dan berfungsi seperti ponton. Kapal ini dibuat tanpa paku logam, melainkan memakai teknik kayu canggih berupa sambungan purus-dan-lubang (mortise-and-tenon) yang dikunci pasak kayu. Setiap lambungnya memiliki panjang lebih dari 16 meter.
+Institut Arkeologi Vietnam sementara mengklasifikasikannya sebagai perahu lesung, yaitu perahu dengan dasar dari batang kayu yang dikeruk dan sisi yang diperlebar dengan papan. Papan-papannya disambung menggunakan teknik lubang dan purus, lalu dikunci dengan pasak kayu.
+
+[RE-HOOK]
+Namun, teknik itu belum menjawab bentuk kapal sebenarnya. Ada ahli yang menafsirkan susunan kedua lambung sebagai ponton, sementara ahli lain menyebut kemungkinan kapal berlambung ganda. Hubungan tepat antara keduanya belum dipastikan, dan struktur bagian atasnya sudah hilang.
+
 [BUKTI]
-Di dalam kompartemen lambung kapal ditemukan lebih dari 5.000 fragmen biji-bijian, buah, dan sisa tumbuhan yang terawetkan di dalam lumpur.
-[BATAS_KEPASTIAN]
-Meski fungsi pastinya serta alasan kapal ini ditinggalkan masih terus diteliti, tingginya konsentrasi biji buah di bagian ujung kompartemen ditemukan. Fungsi pastinya masih diteliti; kemungkinan digunakan untuk upacara atau kegiatan agama, bukan transportasi rutin.
-[PAYOFF_UTAMA]
-Temuan ini kini diajukan untuk status warisan nasional, bahkan menuju nominasi UNESCO. Yang jelas, ini bukti langka bahwa hampir dua milenium lalu, masyarakat di Vietnam sudah menguasai teknik rancang bangun kapal yang luar biasa.
+Di dalam kedua lambung ditemukan lebih dari 5.000 fragmen biji, buah, dan bahan tumbuhan. Temuan ini belum membuktikan bahwa kapal tersebut digunakan untuk mengangkut barang; konteksnya masih diteliti.
+
+[BATAS KEPASTIAN]
+Fungsi kapal juga belum diketahui. Penggunaan untuk kegiatan seremonial atau keagamaan menjadi salah satu hipotesis, bukan kesimpulan penelitian.
+
+[PAYOFF UTAMA]
+Tim peneliti mengusulkan situs ini dilindungi sebagai peninggalan arkeologi nasional, dan penelitian lanjutan dapat mendukung persiapan nominasi UNESCO. Namun, pengakuan tersebut belum diberikan.
+
 [PENUTUP]
-Perahu kuno ini bukan sekadar kayu tua, melainkan petunjuk bahwa sejarah pelayaran sungai dan perdagangan Asia kuno jauh lebih maju dari yang kita bayangkan.
+Jadi, teknik konstruksinya mulai terungkap, tetapi identitas susunan kapal dan fungsi aslinya masih menjadi pertanyaan besar.
