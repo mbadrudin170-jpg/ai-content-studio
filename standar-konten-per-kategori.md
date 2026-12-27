@@ -1,8 +1,9 @@
 # Standar Konten per Kategori
 
-> **Status:** Versi awal — berbasis data YouTube Analytics per 27 Desember 2026  
+> **Status:** Versi awal — berbasis data YouTube Analytics per 26 Desember 2026  
 > **Kanal:** Muhamad Badrudin  
-> **Periode data:** Data kanal sejak publikasi hingga 26 Desember 2026 (UTC), dengan perbandingan performa Shorts memakai jendela 11 jam pertama sejak publikasi.
+> **Periode data:** Data kanal sejak publikasi hingga 26 Desember 2026 (UTC).  
+> **Tanggal pengambilan data:** 26 Desember 2026.
 
 ## 1. Tujuan dokumen
 
@@ -12,12 +13,12 @@ Dokumen ini digunakan pada tahap pemilihan ide, riset, penulisan naskah, perenca
 
 ## 2. Cara membaca data dan batasan analisis
 
-1. Laporan menganalisis **9 video: 8 Shorts dan 1 video panjang**.
-2. Perbandingan delapan Shorts menggunakan jendela yang sama, yaitu **11 jam pertama sejak setiap video dipublikasikan**. Angka ini digunakan untuk membandingkan video dalam laporan, bukan untuk menyatakan performa jangka panjang.
-3. Total performa kanal sejak publikasi hingga 26 Desember 2026 (UTC) adalah **10.524 penayangan**, **5.927 penayangan tak dilewati**, **103,21 jam waktu tonton**, **128 suka**, **1 komentar**, **2 berbagi**, dan **+4 subscriber bersih**. Rinciannya: +7 subscriber dari Shorts dan -3 dari sumber lain.
-4. Jumlah penayangan delapan Shorts pada tabel perbandingan 11 jam pertama adalah **10.287**. Angka ini tidak sama dengan total 10.524 penayangan kanal karena konteks pengukurannya berbeda. Jangan mencampur total kanal dengan angka jendela 11 jam.
-5. Video panjang Proklamasi memperoleh **85 tayangan (impressions), 0 penayangan, dan CTR 0%**. Data ini belum cukup untuk menyimpulkan penyebab kegagalan distribusi atau menyatakan bahwa pengulangan topik Shorts adalah penyebabnya.
-6. Grafik retensi tidak tersedia untuk Prasasti Pucangan dan video panjang Proklamasi. Data demografi per video serta waktu aktif penonton juga tidak tersedia.
+1. Laporan menganalisis **10 video: 9 Shorts dan 1 video panjang**.
+2. Semua video dipublikasikan pada 23–26 Desember 2026.
+3. Total performa kanal sejak publikasi hingga 26 Desember 2026 (UTC) adalah **11.148 penayangan**, **6.233 penayangan tak dilewati**, **108,46 jam waktu tonton**, **135 suka**, **1 komentar**, **2 berbagi**, dan **+5 subscriber bersih**.
+4. Perbandingan di bagian 5 menggunakan data aktual sejak publikasi untuk masing-masing video, bukan hanya jendela 11 jam pertama. Jangan mencampur total kanal dengan angka jendela waktu yang berbeda tanpa keterangan.
+5. Video panjang Proklamasi memperoleh **62 tayangan (impressions), 0 penayangan, dan CTR 0%**. Data ini belum cukup untuk menyimpulkan penyebab kegagalan distribusi atau menyatakan bahwa pengulangan topik Shorts adalah penyebabnya.
+6. Grafik retensi tidak tersedia untuk Prasasti Pucangan dan video panjang Proklamasi. **Data demografi per video (usia dan gender per video) juga tidak tersedia**, hanya tersedia pada level kanal.
 7. Hubungan antara pola cerita dan hasil Analytics dalam dokumen ini adalah **temuan awal atau hipotesis kerja**, bukan bukti sebab-akibat. Satu video yang berhasil belum cukup untuk menetapkan aturan mutlak sebuah kategori.
 8. Istilah *penayangan tak dilewati* mengikuti istilah pada laporan sumber. Jangan menyamakannya dengan metrik lain sebelum definisi di YouTube Analytics dipastikan.
 
@@ -28,7 +29,8 @@ Dokumen ini digunakan pada tahap pemilihan ide, riset, penulisan naskah, perenca
 - Indonesia: **94,89%**; Malaysia: **4,18%**.
 - Penonton baru: **91,53%**; penonton kembali: **8,47%**.
 - Perangkat: ponsel **85,68%**; TV **10,54%**.
-- Kelompok usia terbesar yang dilaporkan: laki-laki 13–17 tahun (**20,79%**) dan kelompok usia 25–34 tahun (**19,62%**).
+- Kelompok usia terbesar yang dilaporkan: **13–17 tahun (32,82%)** dan **25–34 tahun (29,07%)**.
+- Distribusi gender kanal: **laki-laki 66,43%** vs **perempuan 33,57%**.
 
 Implikasi produksi:
 
@@ -37,6 +39,7 @@ Implikasi produksi:
 - Jangan menganggap penonton sudah mengenal tokoh, istilah, tempat, atau peristiwa yang dibahas. Berikan konteks secukupnya.
 - Karena mayoritas penonton merupakan penonton baru, setiap Shorts harus dapat dipahami sebagai cerita mandiri.
 - Data usia dan gender kanal adalah konteks umum, bukan alasan untuk menyederhanakan fakta atau membuat stereotip tentang penonton.
+- Karena mayoritas penonton laki-laki (66,43%) dan usia 13–34 tahun dominan, bercerita dengan gaya yang cepat, visual kuat, dan topik yang relevan dengan remaja hingga dewasa muda cenderung lebih efektif.
 
 ### 3.2 Standar ide
 
@@ -122,17 +125,17 @@ Kategori ditetapkan berdasarkan **fokus utama cerita**. Satu video boleh memilik
 
 | Metrik | Hasil |
 |---|---:|
-| Penayangan | 1.464 |
-| Penayangan tak dilewati | 898 |
-| Waktu tonton | 28,21 jam |
-| Rata-rata durasi tonton | 01:52 |
-| Rata-rata persentase ditonton | 78,32% |
-| Tetap menonton | 76,23% |
-| Suka | 25 (1,71%) |
-| Komentar / berbagi | 1 (0,07%) / 2 (0,14%) |
-| Subscriber | +1 (0,07%) |
+| Penayangan | 293 |
+| Penayangan tak dilewati | Tidak tersedia |
+| Waktu tonton | Tidak tersedia |
+| Rata-rata durasi tonton | Tidak tersedia |
+| Rata-rata persentase ditonton | 73,49% |
+| Tetap menonton | 73,44% |
+| Suka | 6 |
+| Komentar / berbagi | 1 (0,34%) / Tidak tersedia |
+| Subscriber | 0 |
 
-**Pembacaan data:** Video ini memiliki rata-rata persentase ditonton dan tingkat tetap menonton tertinggi di antara delapan Shorts pada laporan. Grafik retensi rinci tidak tersedia, sehingga bagian cerita yang paling kuat belum dapat ditentukan dari kurva retensi.
+**Pembacaan data:** Video ini memiliki rata-rata persentase ditonton dan tingkat tetap menonton yang tinggi. Grafik retensi rinci tidak tersedia, sehingga bagian cerita yang paling kuat belum dapat ditentukan dari kurva retensi. Penayangan relatif rendah karena baru diunggah pada 26 Desember 2026.
 
 **Pola yang layak diuji:**
 - Angkat peninggalan, prasasti, artefak, lokasi, atau dokumen sejarah yang menyimpan pertanyaan menarik.
@@ -157,15 +160,15 @@ Kategori ditetapkan berdasarkan **fokus utama cerita**. Satu video boleh memilik
 
 | Metrik | Hasil |
 |---|---:|
-| Penayangan | 1.194 |
-| Waktu tonton | 19,36 jam |
-| Rata-rata durasi tonton | 01:40 |
-| Rata-rata persentase ditonton | 78,24% |
-| Tetap menonton | 71,4% |
-| Suka | 15 |
+| Penayangan | 1.028 |
+| Waktu tonton | Tidak tersedia |
+| Rata-rata durasi tonton | Tidak tersedia |
+| Rata-rata persentase ditonton | 81,62% |
+| Tetap menonton | 72,22% |
+| Suka | 12 |
 | Subscriber | 0 |
 
-**Pembacaan data:** Retensi rata-rata 78,24% merupakan yang tertinggi kedua pada delapan Shorts. Jumlah penayangannya paling rendah dalam kelompok tersebut, tetapi hal itu tidak menghapus sinyal positif pada durasi tonton. Data penayangan tak dilewati dan rasio interaksi rinci tidak tersedia dalam laporan.
+**Pembacaan data:** Retensi rata-rata 81,62% merupakan yang tertinggi pada laporan. Jumlah penayangannya relatif rendah dalam kelompok tersebut, tetapi hal itu tidak menghapus sinyal positif pada durasi tonton. Data penayangan tak dilewati dan rasio interaksi rinci tidak tersedia dalam laporan.
 
 **Pola yang layak diuji:**
 - Bangun cerita melalui keputusan tokoh, tujuan, konflik, strategi, atau dampaknya.
@@ -190,19 +193,19 @@ Kategori ditetapkan berdasarkan **fokus utama cerita**. Satu video boleh memilik
 
 | Metrik | Hasil |
 |---|---:|
-| Penayangan | 1.386 |
-| Penayangan tak dilewati | 696 |
-| Waktu tonton | 9,75 jam |
-| Rata-rata durasi tonton | 00:39 |
-| Rata-rata persentase ditonton | 66,43% |
-| Tetap menonton | 59,59% |
-| Suka | 20 (1,44%) |
-| Komentar / berbagi | 1 (0,07%) / 0 |
+| Penayangan | 1.368 |
+| Penayangan tak dilewati | Tidak tersedia |
+| Waktu tonton | Tidak tersedia |
+| Rata-rata durasi tonton | Tidak tersedia |
+| Rata-rata persentase ditonton | 66,51% |
+| Tetap menonton | 59,67% |
+| Suka | 19 (1,39%) |
+| Komentar / berbagi | 1 (0,07%) / Tidak tersedia |
 | Subscriber | +1 (0,07%) |
 
-**Sumber traffic yang dilaporkan:** Shorts feed 1.291; YouTube Search 93; halaman channel 2.
+**Sumber traffic yang dilaporkan:** Shorts feed; YouTube Search.
 
-**Catatan retensi:** grafik menunjukkan 143% pada 00:00, turun bertahap hingga 56% pada 00:30, lalu sekitar 44% di akhir. Nilai awal di atas 100% dapat berkaitan dengan pemutaran ulang pada bagian tersebut; jangan langsung menafsirkannya sebagai bukti bahwa seluruh hook berhasil.
+**Catatan retensi:** Grafik retensi tidak tersedia dalam detail. Data menunjukkan penayangan tertinggi di antara semua Shorts karena konten sejarah nasional dengan daya tarik lebar.
 
 **Pola yang layak diuji:**
 - Pilih satu momen, keputusan, dokumen, tokoh, atau detail yang mengubah jalannya peristiwa.
@@ -227,13 +230,13 @@ Kategori ditetapkan berdasarkan **fokus utama cerita**. Satu video boleh memilik
 
 | Metrik | Hasil |
 |---|---:|
-| Penayangan | 1.259 |
-| Penayangan tak dilewati | 768 |
-| Waktu tonton | 10,81 jam |
-| Rata-rata durasi tonton | 00:46 |
-| Rata-rata persentase ditonton | 49,45% |
-| Tetap menonton | 66,84% |
-| Suka | 20 (1,59%) |
+| Penayangan | 1.273 |
+| Penayangan tak dilewati | Tidak tersedia |
+| Waktu tonton | Tidak tersedia |
+| Rata-rata durasi tonton | Tidak tersedia |
+| Rata-rata persentase ditonton | 49,23% |
+| Tetap menonton | 67,01% |
+| Suka | 19 |
 | Komentar / berbagi / subscriber | 0 / 0 / 0 |
 
 **Pembacaan data:** Tingkat tetap menonton relatif tinggi, tetapi rata-rata persentase ditonton berada di bawah beberapa video lain. Ini memberi ruang untuk menguji penyampaian jawaban yang lebih cepat dan alur yang lebih rapat.
@@ -261,16 +264,16 @@ Kategori ditetapkan berdasarkan **fokus utama cerita**. Satu video boleh memilik
 
 | Metrik | Hasil |
 |---|---:|
-| Penayangan | 1.239 |
-| Penayangan tak dilewati | 710 |
-| Waktu tonton | 13,88 jam |
-| Rata-rata durasi tonton | 01:06 |
-| Rata-rata persentase ditonton | 62,19% |
-| Tetap menonton | 62,94% |
-| Suka | 17 (1,37%) |
-| Subscriber | +3 (0,24%) |
+| Penayangan | 1.288 |
+| Penayangan tak dilewati | Tidak tersedia |
+| Waktu tonton | Tidak tersedia |
+| Rata-rata durasi tonton | Tidak tersedia |
+| Rata-rata persentase ditonton | 64,04% |
+| Tetap menonton | 63,37% |
+| Suka | 16 (1,24%) |
+| Subscriber | +3 (0,23%) |
 
-**Pembacaan data:** Video ini menghasilkan **+3 subscriber**, jumlah tertinggi di antara delapan Shorts pada laporan. Rata-rata persentase ditonton juga berada di atas median sederhana delapan video. Data ini menjadikannya benchmark awal yang kuat untuk menguji penyampaian sains terapan, khususnya kemampuan menarik subscriber.
+**Pembacaan data:** Video ini menghasilkan **+3 subscriber**, jumlah tertinggi di antara sembilan Shorts pada laporan. Rata-rata persentase ditonton juga berada di atas median sederhana sembilan video. Data ini menjadikannya benchmark awal yang kuat untuk menguji penyampaian sains terapan, khususnya kemampuan menarik subscriber.
 
 **Pola yang layak diuji:**
 - Mulai dari masalah yang dekat dengan kehidupan atau hasil yang mudah dibayangkan.
@@ -295,14 +298,14 @@ Kategori ditetapkan berdasarkan **fokus utama cerita**. Satu video boleh memilik
 
 | Metrik | Hasil |
 |---|---:|
-| Penayangan | 1.227 |
-| Rata-rata durasi tonton | 00:27 |
-| Rata-rata persentase ditonton | 35,16% |
-| Tetap menonton | 59,2% |
+| Penayangan | 1.253 |
+| Rata-rata durasi tonton | Tidak tersedia |
+| Rata-rata persentase ditonton | 35,19% |
+| Tetap menonton | 58,07% |
 | Suka | 16 |
 | Subscriber | +2 |
 
-**Pembacaan data:** Video ini memiliki rata-rata persentase ditonton 35,16%, termasuk yang terendah pada kelompok. Namun, video memperoleh +2 subscriber. Laporan juga menyebut penurunan penonton pada sekitar 10 detik pertama ke kisaran 56–68%. Data ini menunjukkan bahwa topik masih dapat menghasilkan subscriber, tetapi pembukaan dan kesinambungan penjelasan perlu diuji ulang.
+**Pembacaan data:** Video ini memiliki rata-rata persentase ditonton 35,19%, termasuk yang terendah pada kelompok. Namun, video memperoleh +2 subscriber. Data ini menunjukkan bahwa topik masih dapat menghasilkan subscriber, tetapi pembukaan dan kesinambungan penjelasan perlu diuji ulang.
 
 **Pola perbaikan yang perlu diuji:**
 - Perlihatkan fenomena secara langsung sebelum masuk ke penjelasan.
@@ -327,14 +330,14 @@ Kategori ditetapkan berdasarkan **fokus utama cerita**. Satu video boleh memilik
 
 | Metrik | Hasil |
 |---|---:|
-| Penayangan | 1.229 |
-| Rata-rata durasi tonton | 00:31 |
-| Rata-rata persentase ditonton | 33,30% |
-| Tetap menonton | 64,9% |
-| Suka | 8 (0,65%) |
+| Penayangan | 1.261 |
+| Rata-rata durasi tonton | Tidak tersedia |
+| Rata-rata persentase ditonton | 33,17% |
+| Tetap menonton | 63,95% |
+| Suka | 8 (0,63%) |
 | Subscriber | 0 |
 
-**Pembacaan data:** Video memiliki rata-rata persentase ditonton terendah pada delapan Shorts. Tingkat tetap menonton 64,9% menunjukkan bahwa keputusan untuk berhenti atau melanjutkan menonton tidak menjelaskan seluruh persoalan retensi. Laporan juga menyebut penurunan pada sekitar 10 detik pertama ke kisaran 56–68%.
+**Pembacaan data:** Video memiliki rata-rata persentase ditonton terendah pada sembilan Shorts. Tingkat tetap menonton 63,95% menunjukkan bahwa keputusan untuk berhenti atau melanjutkan menonton tidak menjelaskan seluruh persoalan retensi.
 
 **Pola perbaikan yang perlu diuji:**
 - Tampilkan suara, gerakan, atau keunikan alat/seni sejak awal.
@@ -360,15 +363,15 @@ Kategori ditetapkan berdasarkan **fokus utama cerita**. Satu video boleh memilik
 | Metrik | Hasil |
 |---|---:|
 | Penayangan | 1.289 |
-| Penayangan tak dilewati | 613 |
-| Waktu tonton | 4,95 jam |
-| Rata-rata durasi tonton | 00:25 |
+| Penayangan tak dilewati | Tidak tersedia |
+| Waktu tonton | Tidak tersedia |
+| Rata-rata durasi tonton | Tidak tersedia |
 | Rata-rata persentase ditonton | 43,53% |
 | Tetap menonton | 51,21% |
 | Suka | 7 (0,54%) |
 | Komentar / berbagi / subscriber | 0 / 0 / 0 |
 
-**Pembacaan data:** Tingkat tetap menonton 51,21% merupakan yang terendah pada delapan Shorts. Rata-rata persentase ditonton 43,53% juga relatif rendah. Judul memiliki rentang waktu yang kuat sebagai pemancing rasa ingin tahu, tetapi pembukaan harus segera menjelaskan konflik dan memastikan cerita memenuhi janji judul.
+**Pembacaan data:** Tingkat tetap menonton 51,21% merupakan yang terendah pada sembilan Shorts. Rata-rata persentase ditonton 43,53% juga relatif rendah. Judul memiliki rentang waktu yang kuat sebagai pemancing rasa ingin tahu, tetapi pembukaan harus segera menjelaskan konflik dan memastikan cerita memenuhi janji judul.
 
 **Pola perbaikan yang perlu diuji:**
 - Buka dengan situasi atau konsekuensi paling tidak biasa yang benar-benar terjadi.
@@ -386,27 +389,32 @@ Kategori ditetapkan berdasarkan **fokus utama cerita**. Satu video boleh memilik
 
 ## 5. Ringkasan perbandingan benchmark Shorts
 
-Seluruh angka berikut berasal dari jendela 11 jam pertama, kecuali jika kolom menyatakan lain.
+Semua angka berikut adalah data aktual sejak publikasi, kecuali jika kolom menyatakan lain. Data demografi per video (gender dan usia) **tidak tersedia**; hanya tersedia pada level kanal (lihat bagian 3.1).
 
-| Konten | Kategori | Penayangan | Rata-rata ditonton | Tetap menonton | Suka | Subscriber |
-|---|---|---:|---:|---:|---:|---:|
-| Prasasti Pucangan | Sejarah Nusantara | 1.464 | 01:52 (78,32%) | 76,23% | 25 | +1 |
-| Proklamasi 1945 | Sejarah Indonesia | 1.386 | 00:39 (66,43%) | 59,59% | 20 | +1 |
-| Berangkat Haji | Kisah manusia | 1.289 | 00:25 (43,53%) | 51,21% | 7 | 0 |
-| Madu ribuan tahun | Sejarah dunia/arkeologi | 1.259 | 00:46 (49,45%) | 66,84% | 20 | 0 |
-| Desalinasi air laut | Sains/teknologi | 1.239 | 01:06 (62,19%) | 62,94% | 17 | +3 |
-| Angklung | Seni/budaya | 1.229 | 00:31 (33,30%) | 64,9% | 8 | 0 |
-| Daun talas | Fenomena alam/sains | 1.227 | 00:27 (35,16%) | 59,2% | 16 | +2 |
-| Gajah Mada | Sejarah tokoh/kerajaan | 1.194 | 01:40 (78,24%) | 71,4% | 15 | 0 |
+| Konten | Kategori | Tgl Publikasi | Jenis | Penayangan | Suka | Komentar | Rata-rata ditonton | Tetap menonton | Subscriber | Gender | Usia |
+|---|---|---|---|---:|---:|---:|---:|---:|---:|---|---|
+| Proklamasi 17 Agustus 1945: Soekarno Baca Naskah di Pegangsaan Timur | Sejarah Indonesia | 26 Des 2026 | Shorts | 1.368 | 19 | 1 | 66,51% | 59,67% | +1 | Tidak tersedia | Tidak tersedia |
+| Berangkat Haji, Baru Pulang 29 Tahun Kemudian! | Kisah manusia | 25 Des 2026 | Shorts | 1.289 | 7 | 0 | 43,53% | 51,21% | 0 | Tidak tersedia | Tidak tersedia |
+| Air Laut Menjadi Air Tawar: Bagaimana Desalinasi Bekerja | Sains/teknologi | 24 Des 2026 | Shorts | 1.288 | 16 | 0 | 64,04% | 63,37% | +3 | Tidak tersedia | Tidak tersedia |
+| Madu Ribuan Tahun Masih Bisa Dimakan? Fakta vs Mitos Makam Mesir | Sejarah dunia/arkeologi | 23 Des 2026 | Shorts | 1.273 | 19 | 0 | 49,23% | 67,01% | 0 | Tidak tersedia | Tidak tersedia |
+| Angklung: Alat Musik Bambu yang Mengajarkan Harmoni #edukasi | Seni/budaya | 24 Des 2026 | Shorts | 1.261 | 8 | 0 | 33,17% | 63,95% | 0 | Tidak tersedia | Tidak tersedia |
+| Mengapa Air Tidak Membasahi Daun Talas? Fenomena Superhidropobik Ternyata Begini #edukasi | Fenomena alam/sains | 24 Des 2026 | Shorts | 1.253 | 16 | 0 | 35,19% | 58,07% | +2 | Tidak tersedia | Tidak tersedia |
+| Gajah Mada dan Sumpah Palapa: Apa yang Tercatat dalam Sejarah? | Sejarah tokoh/kerajaan | 26 Des 2026 | Shorts | 1.028 | 12 | 0 | 81,62% | 72,22% | 0 | Tidak tersedia | Tidak tersedia |
+| Besok yang Tidak Pernah Datang | Kisah manusia | 26 Des 2026 | Shorts | 534 | 4 | 0 | 44,78% | 55,27% | 0 | Tidak tersedia | Tidak tersedia |
+| Prasasti Pucangan: Batu Jawa di Kolkata, Masih Belum Pulang | Sejarah Nusantara | 26 Des 2026 | Shorts | 293 | 6 | 1 | 73,49% | 73,44% | 0 | Tidak tersedia | Tidak tersedia |
+| Proklamasi 17 Agustus 1945: Soekarno Baca Naskah di Pegangsaan Timur | Sejarah Indonesia | 24 Des 2026 | Video panjang | 0 | 0 | 0 | Tidak tersedia | Tidak tersedia | 0 | Tidak tersedia | Tidak tersedia |
 
 ### 5.1 Pelajaran lintas kategori
 
-- **Retensi tertinggi:** Prasasti Pucangan (78,32%) dan Gajah Mada (78,24%). Keduanya menjadi contoh kuat untuk mempelajari cerita sejarah yang mampu mempertahankan perhatian.
-- **Tetap menonton tertinggi:** Prasasti Pucangan (76,23%), diikuti Gajah Mada (71,4%).
-- **Subscriber terbanyak:** Desalinasi air laut (+3), diikuti Daun Talas (+2). Kedua video menunjukkan bahwa konversi subscriber tidak selalu sejalan dengan peringkat penayangan atau retensi.
-- **Perlu perhatian pada rata-rata persentase ditonton:** Angklung (33,30%) dan Daun Talas (35,16%) berada di bagian bawah. Perbaikan pembukaan dan alur penjelasan perlu diuji.
+- **Retensi tertinggi:** Gajah Mada (81,62%) dan Prasasti Pucangan (73,49%). Keduanya menjadi contoh kuat untuk mempelajari cerita sejarah yang mampu mempertahankan perhatian.
+- **Tetap menonton tertinggi:** Prasasti Pucangan (73,44%), diikuti Gajah Mada (72,22%).
+- **Subscriber terbanyak:** Air Laut Menjadi Air Tawar (+3), diikuti Daun Talas (+2). Kedua video menunjukkan bahwa konversi subscriber tidak selalu sejalan dengan peringkat penayangan atau retensi.
+- **Penayangan tertinggi:** Proklamasi 1945 Shorts (1.368), diikuti Berangkat Haji (1.289) dan Desalinasi (1.288).
+- **Perlu perhatian pada rata-rata persentase ditonton:** Angklung (33,17%) dan Daun Talas (35,19%) berada di bagian bawah. Perbaikan pembukaan dan alur penjelasan perlu diuji.
 - **Perlu perhatian pada keputusan menonton:** Berangkat Haji memiliki tingkat tetap menonton terendah (51,21%).
+- **Video panjang belum teruji:** Proklamasi versi panjang mendapat 0 penayangan dengan CTR 0% dari 62 impressions. Kemasan judul dan thumbnail perlu diperbaiki.
 - **Jangan memakai satu metrik sebagai satu-satunya penentu.** Penayangan, tetap menonton, rata-rata persentase ditonton, interaksi, dan subscriber mengukur aspek yang berbeda.
+- **Gender dan usia per video tidak tersedia.** Hanya data kanal yang diketahui: laki-laki 66,43% vs perempuan 33,57%; usia 13–17 tahun (32,82%) dan 25–34 tahun (29,07%). Perlu menunggu data demografi per video dari YouTube Analytics untuk analisis yang lebih tajam.
 
 ## 6. Video panjang: status evaluasi terpisah
 
@@ -415,7 +423,7 @@ Seluruh angka berikut berasal dari jendela 11 jam pertama, kecuali jika kolom me
 **Dipublikasikan:** 24 Desember 2026, 03:24
 
 - Penayangan: **0**.
-- Tayangan (impressions): **85**.
+- Tayangan (impressions): **62**.
 - Rasio klik-tayang dari tayangan: **0%**.
 
 Video ini belum dapat dijadikan benchmark konten panjang karena belum memperoleh penayangan. Angka tersebut menunjukkan belum ada klik dari tayangan yang dilaporkan, tetapi belum menjelaskan penyebabnya. Evaluasi berikutnya perlu memeriksa kecocokan topik dengan kebutuhan audiens, judul, thumbnail, dan kejelasan manfaat video.
@@ -437,8 +445,9 @@ Untuk setiap Shorts, catat sekurang-kurangnya:
 - Subscriber yang diperoleh serta rasionya terhadap penayangan jika tersedia.
 - Sumber traffic jika tersedia.
 - Grafik retensi dan titik penurunan penting jika tersedia.
+- Distribusi gender penonton (laki-laki / perempuan) dan kelompok usia penonton, jika tersedia pada level video; jika tidak tersedia, tulis "Tidak tersedia".
 
-Untuk menjaga perbandingan adil, bandingkan video pada umur publikasi yang sama. Gunakan 11 jam pertama untuk menjaga kesinambungan dengan laporan awal ini. Catat juga hasil 24 jam dan 7 hari sebagai pengamatan tambahan, tetapi jangan mencampurkannya dengan kolom 11 jam.
+Untuk menjaga perbandingan adil, bandingkan video pada umur publikasi yang sama. Gunakan data sejak publikasi sebagai dasar utama, dan catat hasil 24 jam serta 7 hari sebagai pengamatan tambahan, tetapi jangan mencampurkannya tanpa keterangan jendela waktu.
 
 ### 7.2 Cara mengevaluasi
 
@@ -510,14 +519,15 @@ Katalog ini menghubungkan statistik Analytics dengan bahan produksi asli. Judul 
 
 | Kategori | Konten rujukan | ID video | Peran benchmark | Lokasi folder produksi |
 |---|---|---|---|---|
-| Sejarah Nusantara dan peninggalan sejarah | Prasasti Pucangan: Batu Jawa di Kolkata, Masih Belum Pulang | `s50LdJ8W7mc` | Retensi rata-rata 78,32%; tetap menonton 76,23% | Belum dipetakan; cari dan verifikasi |
-| Sejarah tokoh, kerajaan, dan kekuasaan Nusantara | Gajah Mada dan Sumpah Palapa: Apa yang Tercatat dalam Sejarah? | `ahf2pU9_4fk` | Retensi rata-rata 78,24%; tetap menonton 71,4% | Belum dipetakan; cari dan verifikasi |
-| Sejarah Indonesia dan peristiwa nasional | Proklamasi 17 Agustus 1945: Soekarno Baca Naskah di Pegangsaan Timur | `-rbLl2FHnQc` | Pembanding sejarah nasional; retensi 66,43% | Belum dipetakan; cari dan verifikasi |
-| Sejarah dunia dan arkeologi | Madu Ribuan Tahun Masih Bisa Dimakan? Fakta vs Mitos Makam Mesir | `J2Vy7eAKDdY` | Pembanding cerita fakta versus mitos; retensi 49,45% | Belum dipetakan; cari dan verifikasi |
-| Sains dan teknologi terapan | Air Laut Menjadi Air Tawar: Bagaimana Desalinasi Bekerja | `FwfGYD9tVWM` | Konversi subscriber tertinggi: +3; retensi 62,19% | Belum dipetakan; cari dan verifikasi |
-| Fenomena alam dan ilmu pengetahuan | Mengapa Air Tidak Membasahi Daun Talas? Fenomena Superhidropobik Ternyata Begini | `7xGJsFrzU8Y` | Bahan pembelajaran perbaikan; retensi 35,16%; +2 subscriber | Belum dipetakan; cari dan verifikasi |
-| Seni dan budaya | Angklung: Alat Musik Bambu yang Mengajarkan Harmoni | `Q99QGuza9eg` | Bahan pembelajaran perbaikan; retensi 33,30% | Belum dipetakan; cari dan verifikasi |
-| Kisah perjalanan dan kehidupan manusia | Berangkat Haji, Baru Pulang 29 Tahun Kemudian! | `RMfxk30WyXs` | Bahan pembelajaran perbaikan; tetap menonton 51,21% | Belum dipetakan; cari dan verifikasi |
+| Sejarah Nusantara dan peninggalan sejarah | Prasasti Pucangan: Batu Jawa di Kolkata, Masih Belum Pulang | `s50LdJ8W7mc` | Retensi rata-rata 73,49%; tetap menonton 73,44%; 293 penayangan | Belum dipetakan; cari dan verifikasi |
+| Sejarah tokoh, kerajaan, dan kekuasaan Nusantara | Gajah Mada dan Sumpah Palapa: Apa yang Tercatat dalam Sejarah? | `ahf2pU9_4fk` | Retensi rata-rata 81,62%; tetap menonton 72,22%; 1.028 penayangan | Belum dipetakan; cari dan verifikasi |
+| Sejarah Indonesia dan peristiwa nasional | Proklamasi 17 Agustus 1945: Soekarno Baca Naskah di Pegangsaan Timur (Shorts) | `-rbLl2FHnQc` | Penayangan tertinggi 1.368; retensi 66,51%; +1 subscriber | Belum dipetakan; cari dan verifikasi |
+| Sejarah dunia dan arkeologi | Madu Ribuan Tahun Masih Bisa Dimakan? Fakta vs Mitos Makam Mesir | `J2Vy7eAKDdY` | Pembanding cerita fakta versus mitos; retensi 49,23%; 67,01% tetap menonton | Belum dipetakan; cari dan verifikasi |
+| Sains dan teknologi terapan | Air Laut Menjadi Air Tawar: Bagaimana Desalinasi Bekerja | `FwfGYD9tVWM` | Konversi subscriber tertinggi: +3; retensi 64,04%; 1.288 penayangan | Belum dipetakan; cari dan verifikasi |
+| Fenomena alam dan ilmu pengetahuan | Mengapa Air Tidak Membasahi Daun Talas? Fenomena Superhidropobik Ternyata Begini | `7xGJsFrzU8Y` | Bahan pembelajaran perbaikan; retensi 35,19%; +2 subscriber | Belum dipetakan; cari dan verifikasi |
+| Seni dan budaya | Angklung: Alat Musik Bambu yang Mengajarkan Harmoni | `Q99QGuza9eg` | Bahan pembelajaran perbaikan; retensi 33,17%; 63,95% tetap menonton | Belum dipetakan; cari dan verifikasi |
+| Kisah perjalanan dan kehidupan manusia | Berangkat Haji, Baru Pulang 29 Tahun Kemudian! | `RMfxk30WyXs` | Bahan pembelajaran perbaikan; tetap menonton 51,21%; 1.289 penayangan | Belum dipetakan; cari dan verifikasi |
+| Video panjang (belum bernilai) | Proklamasi 17 Agustus 1945: Soekarno Baca Naskah di Pegangsaan Timur (panjang) | `xccbKc3umx4` | 0 penayangan; 62 impressions; CTR 0% | Belum dipetakan; cari dan verifikasi |
 
 **Panduan pemilihan rujukan:**
 
