@@ -3,18 +3,23 @@
 Penanda ini menjelaskan fungsi dan batas bagian untuk penulis serta Claude. Rentang mengacu pada urutan paragraf di bagian **Naskah TTS**; pada satu paragraf yang memuat beberapa bagian, gunakan kalimat awal sebagai penunjuk. Peta ini bukan teks yang dibacakan.
 
 ### Hook
+
 Paragraf 1–3 — kebiasaan Raka terus menunda karena merasa masih punya hari esok.
 
 ### Konteks dan pemicu perubahan
+
 Paragraf 4–5 — ajakan mendaki memperlihatkan dampak kebiasaan menunda.
 
 ### Kesadaran
+
 Paragraf 6–11 — pengalaman membuat Raka melihat rencana yang tidak pernah dijalankan dan memahami sumber masalahnya.
 
 ### Perubahan tindakan
+
 Paragraf 12–15 — Raka memulai dari langkah kecil yang bisa diulang.
 
 ### Payoff dan penutup
+
 Paragraf 16–18 — perubahan dimulai ketika ia berhenti menunggu waktu yang tepat dan mulai melangkah.
 
 ## Naskah TTS

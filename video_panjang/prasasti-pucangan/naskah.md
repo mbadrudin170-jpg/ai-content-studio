@@ -3,18 +3,23 @@
 Penanda ini menjelaskan fungsi dan batas bagian untuk penulis serta Claude. Rentang mengacu pada urutan paragraf di bagian **Naskah TTS**; pada satu paragraf yang memuat beberapa bagian, gunakan kalimat awal sebagai penunjuk. Peta ini bukan teks yang dibacakan.
 
 ### Hook dan pertanyaan
+
 Paragraf 1–3 — memperkenalkan prasasti di Kolkata dan pertanyaan bagaimana artefak itu berada di India.
 
 ### Identitas dan nilai sejarah
+
 Paragraf 4–9 — nama, isi, tanggal, bahasa, informasi tentang Airlangga, serta batas pembacaan prasasti sebagai dokumen kerajaan.
 
 ### Perjalanan ke India
+
 Paragraf 10–14 — pengumpulan oleh Colin Mackenzie dan hal yang belum diketahui tentang pemindahan prasasti.
 
 ### Upaya pemulangan
+
 Paragraf 15–18 — permintaan resmi Indonesia dan status proses diplomasi hingga tanggal dalam naskah.
 
 ### Payoff dan penutup
+
 Paragraf 19–21 — menjawab pertanyaan awal, menyebut batas kepastian, lalu penutup.
 
 ## Naskah TTS

@@ -3,33 +3,43 @@
 Penanda ini menjelaskan fungsi dan batas bagian untuk penulis serta Claude. Rentang mengacu pada urutan paragraf di bagian **Naskah TTS**; pada satu paragraf yang memuat beberapa bagian, gunakan kalimat awal sebagai penunjuk. Peta ini bukan teks yang dibacakan.
 
 ### Hook dan janji yang tertunda
+
 Paragraf 1–18 — peta bintang Naya dan janji Damar untuk melihat hujan meteor yang terus ditunda.
 
 ### Konteks dan ancaman waktu
+
 Paragraf 19–35 — alasan Damar bekerja, diagnosis yang membatasi waktu, dan janji yang kini terasa tidak pasti.
 
 ### Aturan Bank Waktu dan transaksi pertama
+
 Paragraf 36–50 — mekanisme pertukaran kenangan dengan tambahan masa hidup dan harga dari pilihan pertama.
 
 ### Konsekuensi awal
+
 Paragraf 51–66 — janji kembali terlewat dan Naya menyuarakan bahwa masa kini juga penting.
 
 ### Transaksi kedua dan kehilangan lagu
+
 Paragraf 67–75 — Damar menukar kenangan lagu dan kehilangan bagian penting dari hubungan mereka.
 
 ### Transaksi berikutnya dan jarak emosional
+
 Paragraf 76–89 — kenangan langkah pertama hilang, sementara Naya masih mengingatnya.
 
 ### Peta bintang dan kesadaran
+
 Paragraf 90–102 — peta lama mengembalikan perhatian Damar pada janji dan kenangan yang dikorbankan.
 
 ### Pilihan terakhir dan klimaks
+
 Paragraf 103–122 — kenangan paling berharga ditawarkan; Damar memahami harga sebenarnya dan menolak transaksi.
 
 ### Rekonsiliasi
+
 Paragraf 123–138 — Damar dan Naya membicarakan kenangan yang hilang lalu memutuskan menepati janji.
 
 ### Payoff dan penutup
+
 Paragraf 139–147 — mereka melihat hujan meteor bersama; Damar hadir pada waktu yang masih dimilikinya.
 
 ## Naskah TTS

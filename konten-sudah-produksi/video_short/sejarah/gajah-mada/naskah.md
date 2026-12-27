@@ -3,18 +3,23 @@
 Penanda ini menjelaskan fungsi dan batas bagian untuk penulis serta Claude. Rentang mengacu pada urutan paragraf di bagian **Naskah TTS**; pada satu paragraf yang memuat beberapa bagian, gunakan kalimat awal sebagai penunjuk. Peta ini bukan teks yang dibacakan.
 
 ### Hook
+
 Paragraf 1, mulai “Pada 1319” — pemberontakan Ra Kuti dan penyelamatan Raja Jayanagara.
 
 ### Konteks
+
 Paragraf 1, mulai “Setelah raja aman” — tindakan Gajah Mada setelah raja diselamatkan dan kenaikan jabatannya.
 
 ### Perkembangan
+
 Paragraf 1, mulai “Lokasi Badander” — ketidakpastian lokasi, perjalanan karier, dan konteks ikrar Sumpah Palapa.
 
 ### Konflik
+
 Paragraf 1, mulai “Ikrar tersebut tercatat” — perbedaan tafsir dan reaksi sebagian pejabat istana.
 
 ### Payoff
+
 Paragraf 1, mulai “Lalu apa isi daftar sumpahnya?” — daftar wilayah, batas pembuktiannya, dan makna politik ikrar.
 
 ## Naskah TTS

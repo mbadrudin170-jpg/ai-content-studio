@@ -3,15 +3,19 @@
 Penanda ini menjelaskan fungsi dan batas bagian untuk penulis serta Claude. Rentang mengacu pada urutan paragraf di bagian **Naskah TTS**; pada satu paragraf yang memuat beberapa bagian, gunakan kalimat awal sebagai penunjuk. Peta ini bukan teks yang dibacakan.
 
 ### Hook
+
 Paragraf 1 — memperkenalkan batu berusia hampir seribu tahun di India dan mengajukan pertanyaan tentang keberadaannya di sana.
 
 ### Konteks
+
 Paragraf 2–4 — identitas prasasti, tanggal, bahasa, dan informasi sejarah Airlangga.
 
 ### Perkembangan
+
 Paragraf 5–6 — perjalanan prasasti pada masa kolonial dan upaya pemulangan Indonesia.
 
 ### Payoff dan penutup
+
 Paragraf 7 — menjawab pertanyaan awal secara proporsional serta menjelaskan proses pemulangan yang belum pasti.
 
 ## Naskah TTS

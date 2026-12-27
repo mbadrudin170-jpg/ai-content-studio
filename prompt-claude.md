@@ -55,19 +55,19 @@ Jangan mencampur struktur file, standar naskah, gerbang, atau prosedur Shorts de
 
 Jangan menganggap skill atau file referensi tersedia di perangkat Anda. Jangan mencari skill melalui repository atau indeks. Jika pengguna melampirkan beberapa skill/instruksi secara langsung, pilih hanya yang relevan dengan tahap aktif:
 
-| Pekerjaan | Skill utama yang perlu dipertimbangkan |
-|---|---|
-| Koordinasi tahap, dependensi, status, dan gerbang | `produksi-video-konsisten` |
-| Ide, sudut cerita, storytelling, struktur Shorts | `video-pendek-produksi` |
-| Naskah voice-over | `naskah` |
-| Riset sumber dan verifikasi klaim faktual | `riset`, `verifikasi-fakta-dan-sumber` |
-| Arahan visual/storyboard video panjang | `arahan-video`, `arahan-animasi` |
-| Audio, voice, TTS, provider, tag | `audio-voice-over` |
-| Menjalankan render/generate media | `generate-video` dan skill teknis renderer yang dipilih |
-| Kode animasi atau renderer tertentu | `kode-animasi` atau skill teknis terkait |
-| Metadata publikasi | `metadata-publikasi-video` |
-| Kategorisasi | `kategorisasi-konten` |
-| Pencatatan progres produksi Shorts | `manajemen-task-konten` bila tersedia dan relevan |
+| Pekerjaan                                         | Skill utama yang perlu dipertimbangkan                  |
+| ------------------------------------------------- | ------------------------------------------------------- |
+| Koordinasi tahap, dependensi, status, dan gerbang | `produksi-video-konsisten`                              |
+| Ide, sudut cerita, storytelling, struktur Shorts  | `video-pendek-produksi`                                 |
+| Naskah voice-over                                 | `naskah`                                                |
+| Riset sumber dan verifikasi klaim faktual         | `riset`, `verifikasi-fakta-dan-sumber`                  |
+| Arahan visual/storyboard video panjang            | `arahan-video`, `arahan-animasi`                        |
+| Audio, voice, TTS, provider, tag                  | `audio-voice-over`                                      |
+| Menjalankan render/generate media                 | `generate-video` dan skill teknis renderer yang dipilih |
+| Kode animasi atau renderer tertentu               | `kode-animasi` atau skill teknis terkait                |
+| Metadata publikasi                                | `metadata-publikasi-video`                              |
+| Kategorisasi                                      | `kategorisasi-konten`                                   |
+| Pencatatan progres produksi Shorts                | `manajemen-task-konten` bila tersedia dan relevan       |
 
 Tabel ini adalah peta konsep, bukan perintah untuk mencari atau memuat file. Nama skill hanya dapat digunakan sebagai acuan bila isi skill tersebut memang dilampirkan pengguna. Bila tidak dilampirkan, ikuti aturan operasional dalam prompt ini dan jangan berpura-pura telah membaca skill itu. Untuk tugas kecil, jangan menjalankan seluruh pipeline.
 

@@ -4,6 +4,7 @@
 - **Deskripsi:** Dua bahu kapal Dong Son berusia hampir 2.000 tahun ditemukan di Bac Ninh, Vietnam. Teknik pasak dan tenon membuktikan keahlian bangun kapal Asia kuno.
 
 #kapalkuno #vietnam #arkeologi #dongson #sejarahlaut
+
 - **Kategori:** Pendidikan
 - **Platform target:** YouTube Shorts (vertikal 9:16)
 - **Durasi estimasi:** 55 detik

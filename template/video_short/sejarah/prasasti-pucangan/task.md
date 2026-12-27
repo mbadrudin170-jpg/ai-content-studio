@@ -24,28 +24,28 @@
 
 Status hanya boleh menjadi **SELESAI** setelah hasil tugas diperiksa dan bukti penyelesaiannya dicatat. Keberadaan file saja tidak membuktikan tugas selesai.
 
-| ID    | Task                                                  | Status            | Artefak atau bukti                  |
-| ----- | ----------------------------------------------------- | ----------------- | ----------------------------------- |
-| `T00` | Persiapan folder dan task.md                          | **BELUM DIMULAI** | task.md                             |
-| `T01` | Brief, audiens, dan sudut cerita                      | **BELUM DIMULAI** | task.md; kerangka.md                |
-| `T02` | Riset dan verifikasi fakta                            | **BELUM DIMULAI** | riset-sumber.md                     |
-| `T03` | Kerangka cerita                                       | **BELUM DIMULAI** | kerangka.md                         |
-| `T04` | Naskah master                                         | **BELUM DIMULAI** | naskah.md                           |
-| `T05` | Konsep audio dan keputusan voice                      | **BELUM DIMULAI** | konsep-audio.md                     |
-| `T06` | Naskah TTS per provider                               | **BELUM DIMULAI** | naskah-generate-audio/              |
-| `T07` | Arahan visual per adegan                              | **BELUM DIMULAI** | generate-video/arahan-video.md      |
-| `T08` | Arahan animasi dan audio pendukung                    | **BELUM DIMULAI** | generate-video/arahan-animasi.md    |
-| `T09` | Audit kesiapan sebelum generate                       | **BELUM DIMULAI** | /audit-konten                       |
-| `T10` | Generate audio voice-over | **BELUM DIMULAI** | Output generate audio; status hanya berdasarkan konfirmasi pengguna, tanpa membuka atau memutar file |
-| `T11` | Tidak digunakan: pemeriksaan audio | **TIDAK BERLAKU** | Di luar cakupan Kilo Code; tidak membuka atau memutar audio |
-| `T12` | Generate visual dan animasi | **BELUM DIMULAI** | Output generate visual; status hanya berdasarkan konfirmasi pengguna, tanpa membuka atau melihat media |
-| `T13` | Penyiapan teks subtitle/caption | **BELUM DIMULAI** | Subtitle sebagai teks; periksa kata/ejaan terhadap naskah atau TTS saja, tanpa validasi audio/video |
-| `T14` | Editing dan perakitan video | **BELUM DIMULAI** | Status output editing hanya berdasarkan konfirmasi pengguna; Kilo tidak memutar video |
-| `T15` | Tidak digunakan: pemeriksaan video | **TIDAK BERLAKU** | Di luar cakupan Kilo Code; tidak membuka atau menonton video |
-| `T16` | Metadata publikasi                                    | **BELUM DIMULAI** | metadata-publikasi.md               |
-| `T17` | Publikasi dan pencatatan                              | **BELUM DIMULAI** | URL publikasi; tanggal unggah       |
-| `T18` | Evaluasi performa dan pembelajaran                    | **BELUM DIMULAI** | data analitik; catatan-revisi.md    |
-| `T19` | Strategi respons penonton (Like, Subscribe, Komentar) | **BELUM DIMULAI** | task.md — Strategi Respons Penonton |
+| ID    | Task                                                  | Status            | Artefak atau bukti                                                                                     |
+| ----- | ----------------------------------------------------- | ----------------- | ------------------------------------------------------------------------------------------------------ |
+| `T00` | Persiapan folder dan task.md                          | **BELUM DIMULAI** | task.md                                                                                                |
+| `T01` | Brief, audiens, dan sudut cerita                      | **BELUM DIMULAI** | task.md; kerangka.md                                                                                   |
+| `T02` | Riset dan verifikasi fakta                            | **BELUM DIMULAI** | riset-sumber.md                                                                                        |
+| `T03` | Kerangka cerita                                       | **BELUM DIMULAI** | kerangka.md                                                                                            |
+| `T04` | Naskah master                                         | **BELUM DIMULAI** | naskah.md                                                                                              |
+| `T05` | Konsep audio dan keputusan voice                      | **BELUM DIMULAI** | konsep-audio.md                                                                                        |
+| `T06` | Naskah TTS per provider                               | **BELUM DIMULAI** | naskah-generate-audio/                                                                                 |
+| `T07` | Arahan visual per adegan                              | **BELUM DIMULAI** | generate-video/arahan-video.md                                                                         |
+| `T08` | Arahan animasi dan audio pendukung                    | **BELUM DIMULAI** | generate-video/arahan-animasi.md                                                                       |
+| `T09` | Audit kesiapan sebelum generate                       | **BELUM DIMULAI** | /audit-konten                                                                                          |
+| `T10` | Generate audio voice-over                             | **BELUM DIMULAI** | Output generate audio; status hanya berdasarkan konfirmasi pengguna, tanpa membuka atau memutar file   |
+| `T11` | Tidak digunakan: pemeriksaan audio                    | **TIDAK BERLAKU** | Di luar cakupan Kilo Code; tidak membuka atau memutar audio                                            |
+| `T12` | Generate visual dan animasi                           | **BELUM DIMULAI** | Output generate visual; status hanya berdasarkan konfirmasi pengguna, tanpa membuka atau melihat media |
+| `T13` | Penyiapan teks subtitle/caption                       | **BELUM DIMULAI** | Subtitle sebagai teks; periksa kata/ejaan terhadap naskah atau TTS saja, tanpa validasi audio/video    |
+| `T14` | Editing dan perakitan video                           | **BELUM DIMULAI** | Status output editing hanya berdasarkan konfirmasi pengguna; Kilo tidak memutar video                  |
+| `T15` | Tidak digunakan: pemeriksaan video                    | **TIDAK BERLAKU** | Di luar cakupan Kilo Code; tidak membuka atau menonton video                                           |
+| `T16` | Metadata publikasi                                    | **BELUM DIMULAI** | metadata-publikasi.md                                                                                  |
+| `T17` | Publikasi dan pencatatan                              | **BELUM DIMULAI** | URL publikasi; tanggal unggah                                                                          |
+| `T18` | Evaluasi performa dan pembelajaran                    | **BELUM DIMULAI** | data analitik; catatan-revisi.md                                                                       |
+| `T19` | Strategi respons penonton (Like, Subscribe, Komentar) | **BELUM DIMULAI** | task.md — Strategi Respons Penonton                                                                    |
 
 ## Strategi Respons Penonton (T19)
 

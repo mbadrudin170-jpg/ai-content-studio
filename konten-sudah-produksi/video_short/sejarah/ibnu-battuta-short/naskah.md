@@ -3,18 +3,23 @@
 Penanda ini menjelaskan fungsi dan batas bagian untuk penulis serta Claude. Rentang mengacu pada urutan paragraf di bagian **Naskah TTS**; pada satu paragraf yang memuat beberapa bagian, gunakan kalimat awal sebagai penunjuk. Peta ini bukan teks yang dibacakan.
 
 ### Hook
+
 Paragraf 1, mulai “Sekitar 700 tahun yang lalu” — perjalanan haji yang berubah menjadi perjalanan puluhan tahun.
 
 ### Konteks
+
 Paragraf 1, mulai “Saat kembali ke tanah airnya” — gambaran jarak dan luas perjalanan.
 
 ### Pertanyaan utama
+
 Paragraf 1, mulai “Tapi ada satu pertanyaan” — menguji seberapa banyak catatan merupakan pengalaman pribadi.
 
 ### Koreksi sejarah
+
 Paragraf 1, mulai “Ingat: Ibnu Battuta” — meluruskan bahwa ia tidak bertemu Mansa Musa dan menyebut tokoh yang ditemuinya.
 
 ### Payoff
+
 Paragraf 1, mulai “Hal yang lebih mengagumkan” — nilai catatan perjalanan dan proses pelestariannya.
 
 ## Naskah TTS

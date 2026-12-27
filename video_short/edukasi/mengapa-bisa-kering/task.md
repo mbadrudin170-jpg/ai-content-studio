@@ -36,12 +36,12 @@ Status hanya boleh menjadi **SELESAI** setelah hasil tugas diperiksa dan bukti p
 | `T07` | Arahan visual per adegan                              | **BELUM DIMULAI**      | generate-video/arahan-video.md                                                                                           |
 | `T08` | Arahan animasi dan audio pendukung                    | **BELUM DIMULAI**      | generate-video/arahan-animasi.md                                                                                         |
 | `T09` | Audit kesiapan sebelum generate                       | **GAGAL**              | /audit-konten — gerbang Tahap 1 riset GAGAL, audit dihentikan. Detail lihat laporan audit.                               |
-| `T10` | Generate audio voice-over | **BELUM DIVERIFIKASI** | Output generate audio; status hanya berdasarkan konfirmasi pengguna, tanpa membuka atau memutar file |
-| `T11` | Tidak digunakan: pemeriksaan audio | **TIDAK BERLAKU** | Di luar cakupan Kilo Code; tidak membuka atau memutar audio |
-| `T12` | Generate visual dan animasi | **BELUM DIVERIFIKASI** | Output generate visual; status hanya berdasarkan konfirmasi pengguna, tanpa membuka atau melihat media |
-| `T13` | Penyiapan teks subtitle/caption | **BELUM DIVERIFIKASI** | Subtitle sebagai teks; periksa kata/ejaan terhadap naskah atau TTS saja, tanpa validasi audio/video |
-| `T14` | Editing dan perakitan video | **BELUM DIVERIFIKASI** | Status output editing hanya berdasarkan konfirmasi pengguna; Kilo tidak memutar video |
-| `T15` | Tidak digunakan: pemeriksaan video | **TIDAK BERLAKU** | Di luar cakupan Kilo Code; tidak membuka atau menonton video |
+| `T10` | Generate audio voice-over                             | **BELUM DIVERIFIKASI** | Output generate audio; status hanya berdasarkan konfirmasi pengguna, tanpa membuka atau memutar file                     |
+| `T11` | Tidak digunakan: pemeriksaan audio                    | **TIDAK BERLAKU**      | Di luar cakupan Kilo Code; tidak membuka atau memutar audio                                                              |
+| `T12` | Generate visual dan animasi                           | **BELUM DIVERIFIKASI** | Output generate visual; status hanya berdasarkan konfirmasi pengguna, tanpa membuka atau melihat media                   |
+| `T13` | Penyiapan teks subtitle/caption                       | **BELUM DIVERIFIKASI** | Subtitle sebagai teks; periksa kata/ejaan terhadap naskah atau TTS saja, tanpa validasi audio/video                      |
+| `T14` | Editing dan perakitan video                           | **BELUM DIVERIFIKASI** | Status output editing hanya berdasarkan konfirmasi pengguna; Kilo tidak memutar video                                    |
+| `T15` | Tidak digunakan: pemeriksaan video                    | **TIDAK BERLAKU**      | Di luar cakupan Kilo Code; tidak membuka atau menonton video                                                             |
 | `T16` | Metadata publikasi                                    | **BELUM DIMULAI**      | metadata-publikasi.md                                                                                                    |
 | `T17` | Publikasi dan pencatatan                              | **BELUM DIMULAI**      | URL publikasi; tanggal unggah                                                                                            |
 | `T18` | Evaluasi performa dan pembelajaran                    | **BELUM DIMULAI**      | data analitik; catatan-revisi.md                                                                                         |

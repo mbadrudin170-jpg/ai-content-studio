@@ -3,18 +3,23 @@
 Penanda ini menjelaskan fungsi dan batas bagian untuk penulis serta Claude. Rentang mengacu pada urutan paragraf di bagian **Naskah TTS**; pada satu paragraf yang memuat beberapa bagian, gunakan kalimat awal sebagai penunjuk. Peta ini bukan teks yang dibacakan.
 
 ### Hook
+
 Paragraf 1 — kapal hampir berusia 2.000 tahun ditemukan di pedalaman, bukan di laut.
 
 ### Konteks penemuan
+
 Paragraf 2 — lokasi Bac Ninh, kedekatan dengan Luy Lau, dan konteks perdagangan.
 
 ### Perkembangan bentuk dan teknik
+
 Paragraf 3 — desain dua badan kapal dan teknik konstruksi kayu.
 
 ### Bukti dan batas kepastian
+
 Paragraf 4 — fragmen tumbuhan ditemukan, tetapi fungsi kapal belum dipastikan.
 
 ### Payoff dan penutup
+
 Paragraf 5 — signifikansi temuan bagi pemahaman sejarah kapal dan sungai di Asia.
 
 ## Naskah TTS

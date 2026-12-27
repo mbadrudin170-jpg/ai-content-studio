@@ -3,18 +3,23 @@
 Penanda ini menjelaskan fungsi dan batas bagian untuk penulis serta Claude. Rentang mengacu pada urutan paragraf di bagian **Naskah TTS**; pada satu paragraf yang memuat beberapa bagian, gunakan kalimat awal sebagai penunjuk. Peta ini bukan teks yang dibacakan.
 
 ### Hook
+
 Paragraf 1 — pertanyaan mengapa sumur tetap kering meskipun air dikembalikan ke tanah.
 
 ### Konteks
+
 Paragraf 2 — penggunaan air sehari-hari dan kesalahpahaman bahwa air langsung tersedia kembali.
 
 ### Perkembangan sebab
+
 Paragraf 3–4 — penguapan, peresapan, aliran ke laut, waktu pemulihan, dan peran pepohonan.
 
 ### Payoff
+
 Paragraf 5 — kekeringan sebagai masalah ketersediaan, kelayakan, dan lokasi air.
 
 ### Penutup
+
 Paragraf 6 — pesan tentang nilai air dan peran pohon.
 
 ## Naskah TTS
