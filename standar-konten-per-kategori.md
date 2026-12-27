@@ -16,9 +16,9 @@ Dokumen ini digunakan pada tahap pemilihan ide, riset, penulisan naskah, perenca
 
 1. Laporan menganalisis **10 video: 9 Shorts dan 1 video panjang**.
 2. Semua video dipublikasikan pada 23–26 Desember 2026.
-3. Total performa kanal sejak publikasi hingga 27 Desember 2026 pukul 18.54 WIB adalah **12.690 penayangan**, **7.119 penayangan tak dilewati**, **126,14 jam waktu tonton**, **163 suka**, **1 komentar**, **4 berbagi**, dan **+5 subscriber bersih** (3 subscriber hilang). Rata-rata durasi tonton per video: **01:00 (60,11%)**. Snapshot sebelumnya (08.20 WIB) melaporkan 12.162 penayangan, 6.783 engaged views, 117,48 jam, 146 suka, 1 komentar, 3 berbagi, +5 subscriber bersih.
-4. Angka versi awal dokumen (11.528 penayangan, 6.433 engaged views, 111,71 jam, 139 suka, 2 berbagi, +5 subscriber bersih) dipertahankan sebagai pembanding historis. Selisihnya: +634 penayangan, +350 engaged views, +5,77 jam, +7 suka, +1 berbagi, dan netto subscriber tetap +5. Snapshot baru tidak melaporkan total tayangan (impressions) kanal.
-5. Tayangan (impressions) total pada versi awal: **692** dengan CTR **2,75%**. Snapshot baru hanya melaporkan **87 impressions** untuk video panjang Proklamasi, dengan **0 penayangan** dan CTR **0,00%**; total impressions kanal tidak tersedia.
+3. Total performa kanal (28 hari terakhir: 29 Nov – 26 Des 2026) adalah **12.583 penayangan**, **7.057 penayangan tak dilewati**, **124,78 jam waktu tonton**, **163 suka**, **1 komentar**, **4 berbagi**, dan **+5 subscriber bersih**. Rata-rata durasi tonton per video: **00:59 (60,11%)**. Total tayangan (impressions): **919** dengan CTR **2,29%**. Snapshot sebelumnya (08.20 WIB) melaporkan 12.162 penayangan, 6.783 engaged views, 117,48 jam, 146 suka, 1 komentar, 3 berbagi, +5 subscriber bersih.
+4. Angka versi awal dokumen (11.528 penayangan, 6.433 engaged views, 111,71 jam, 139 suka, 2 berbagi, +5 subscriber bersih) dipertahankan sebagai pembanding historis. Selisihnya: +634 penayangan, +350 engaged views, +5,77 jam, +7 suka, +1 berbagi, dan netto subscriber tetap +5. Snapshot baru tidak melaporkan total tayangan (impressions) kanal selain 919 tayangan dengan CTR 2,29%.
+5. Tayangan (impressions) total pada versi awal: **692** dengan CTR **2,75%**. Snapshot baru hanya melaporkan **87 impressions** untuk video panjang Proklamasi, dengan **0 penayangan** dan CTR **0,00%**; total impressions kanal tidak tersedia di laporan versi awal.
 6. Perbandingan di bagian 5 memakai dua jendela: **28 hari terakhir** untuk tujuh Shorts yang memakai data 28 hari dalam laporan, dan **2 jam pertama** untuk video yang data 2 jamnya dilaporkan. Data 28 hari untuk Besok dan Prasasti masih **Belum masuk**. Jangan menjumlahkan kolom dengan jendela berbeda tanpa keterangan; total kanal 12.162 adalah total sepanjang waktu, bukan hasil penjumlahan satu kolom.
 7. Hasil perhitungan jendela: 8.760 penayangan pada 28 hari (tujuh Shorts) + 2.028 penayangan pada 2 jam pertama (Besok dan Prasasti) = 10.788. Selisih dengan total kanal 12.162 adalah 1.374; snapshot ini tidak memuat rincian per jam tersebut, sehingga angka itu tidak diklaim sebagai data per video. Kemungkinan besar merupakan penayangan setelah 2 jam pertama pada video terbaru dan/atau periode di luar jendela 28 hari; ini hipotesis, bukan data.
 8. Video panjang Proklamasi memperoleh **87 tayangan (impressions), 0 penayangan, dan CTR 0,00%**. Data ini belum cukup untuk menyimpulkan penyebab kegagalan distribusi.
@@ -35,11 +35,11 @@ Dokumen ini digunakan pada tahap pemilihan ide, riset, penulisan naskah, perenca
 - Indonesia: **66,06%** (8.312 views); Malaysia: **2,91%** (366 views).
 - Penonton baru: **99,93%** (2.715); penonton kembali: **0,07%** (2). Catatan: data ini mengecualikan 2 hari terakhir.
 - Perangkat: ponsel **87,75%**; TV **8,59%**; tablet **2,57%**; komputer **1,00%**.
-- Distribusi gender kanal: **laki-laki 65,93%** vs **perempuan 34,07%** (estimasi dari snapshot sebelumnya; snapshot baru tidak memperbarui gender).
+- Distribusi gender kanal: **laki-laki 65,93%** vs **perempuan 34,07%** (estimasi dari snapshot sebelumnya).
 - Kelompok usia terbesar yang dilaporkan: **laki-laki 13–17 tahun (20,79%)**, **25–34 tahun (19,62%)**, **35–44 tahun (12,89%)**; perempuan terbesar di usia **13–17 tahun (12,03%)** dan **25–34 tahun (9,45%)**.
 - Waktu aktif penonton: **Tidak tersedia** karena data penonton belum mencukupi.
 - Sumber traffic utama (12.583 views terdata): Shorts feed **96,03%**, YouTube search **3,44%**, halaman channel **0,15%**, fitur jelajah **0,11%**.
-- Tayangan (impressions) total: **1.034** dengan CTR **2,22%**.
+- Tayangan (impressions) total: **919** dengan CTR **2,29%**.
 - Data demografi per video (usia dan gender per video): **Tidak tersedia**; semua angka di bagian ini adalah statistik tingkat kanal.
 
 Implikasi produksi:
