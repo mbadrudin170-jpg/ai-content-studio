@@ -344,21 +344,21 @@ Mulai laporan dengan identitas target: path folder, jenis konten, jalur produksi
 
 ### 10.1 Ringkasan status
 
-| Tahap audit | ID task | Artefak/area                           | Status | Temuan utama                                    |
-| ----------- | ------- | -------------------------------------- | ------ | ----------------------------------------------- |
-| Persiapan   | T00     | Struktur lima file awal                | ...    | File baru, file lama, dan hasil verifikasi      |
-| Brief       | T01     | Brief dan sudut cerita                  | ...    | ...                                             |
-| Sinkronisasi | T00–T19 | task.md                                | ...    | Status, bukti, hambatan, task berikutnya, dan tanggal pembaruan disinkronkan |
-| 1           | T02     | Riset dan sumber                       | ...    | ...                                             |
-| 2           | T04     | Naskah master                          | ...    | ...                                             |
-| —           | T19     | Strategi Like/Subscribe/komentar       | ...    | Nilai konten, janji channel, pertanyaan diskusi |
-| 3           | T03     | Kerangka                               | ...    | ...                                             |
-| 4           | T06     | TTS dan delivery provider              | ...    | ...                                             |
-| 5           | T07     | Arahan video                           | ...    | ...                                             |
-| 6           | T08     | Arahan animasi/audio adegan            | ...    | ...                                             |
-| 7           | T16     | Metadata publikasi                     | ...    | ...                                             |
-| Akhir       | T05     | Konsep/arahan audio                    | ...    | ...                                             |
-| Keseluruhan | T09     | Audit kesiapan pra-generate            | ...    | ...                                             |
+| Tahap audit  | ID task | Artefak/area                     | Status | Temuan utama                                                                 |
+| ------------ | ------- | -------------------------------- | ------ | ---------------------------------------------------------------------------- |
+| Persiapan    | T00     | Struktur lima file awal          | ...    | File baru, file lama, dan hasil verifikasi                                   |
+| Brief        | T01     | Brief dan sudut cerita           | ...    | ...                                                                          |
+| Sinkronisasi | T00–T19 | task.md                          | ...    | Status, bukti, hambatan, task berikutnya, dan tanggal pembaruan disinkronkan |
+| 1            | T02     | Riset dan sumber                 | ...    | ...                                                                          |
+| 2            | T04     | Naskah master                    | ...    | ...                                                                          |
+| —            | T19     | Strategi Like/Subscribe/komentar | ...    | Nilai konten, janji channel, pertanyaan diskusi                              |
+| 3            | T03     | Kerangka                         | ...    | ...                                                                          |
+| 4            | T06     | TTS dan delivery provider        | ...    | ...                                                                          |
+| 5            | T07     | Arahan video                     | ...    | ...                                                                          |
+| 6            | T08     | Arahan animasi/audio adegan      | ...    | ...                                                                          |
+| 7            | T16     | Metadata publikasi               | ...    | ...                                                                          |
+| Akhir        | T05     | Konsep/arahan audio              | ...    | ...                                                                          |
+| Keseluruhan  | T09     | Audit kesiapan pra-generate      | ...    | ...                                                                          |
 
 ### 10.2 Detail temuan
 

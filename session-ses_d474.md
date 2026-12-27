@@ -432,7 +432,6 @@ video_short/kapal-kuno-vietnam
 
 Saya sudah membaca semua dokumen utama di folder target. Sekarang saya perlu memuat dan membaca skill yang wajib sesuai prasyarat Bagian 3.
 
-
 **Tool: skill**
 
 **Tool: skill**
@@ -457,7 +456,6 @@ Saya sudah membaca semua dokumen utama di folder target. Sekarang saya perlu mem
 
 Saya sudah memuat semua skill inti. Sekarang saya perlu membaca referensi pendukung: `referensi-voice.md`, file tag provider, dan `daftar-playlist.md`.
 
-
 **Tool: read**
 
 **Tool: read**
@@ -471,7 +469,6 @@ Saya sudah memuat semua skill inti. Sekarang saya perlu membaca referensi penduk
 ## Assistant
 
 Saya sudah membaca semua dokumen target dan skill yang wajib. Sekarang saya perlu verifikasi sumber riset melalui `webfetch` seperti yang diwajibkan skill `verifikasi-fakta-dan-sumber`. Mari saya buka 5 sumber utama dari `riset-sumber.md`.
-
 
 **Tool: webfetch**
 
@@ -488,7 +485,6 @@ Saya sudah membaca semua dokumen target dan skill yang wajib. Sekarang saya perl
 ## Assistant
 
 Semua 5 sumber riset berhasil dibuka dan isinya mendukung klaim dalam `riset-sumber.md`. Saya telah memiliki gambaran lengkap. Sekarang saya akan melakukan satu perbaikan langsung yang aman dan deterministik: kutipan voice di Adegan 5 `arahan-video.md` saat ini adalah parafrase (bukan identik dengan naskah), yang melanggar aturan kutipan persis. Saya akan menggantinya dengan teks identik dari paragraf 5 `naskah.md`.
-
 
 **Tool: edit**
 
@@ -513,23 +509,24 @@ Perbaikan langsung selesai. Sekarang saya menyusun laporan audit lengkap.
 
 ## 10.1 Ringkasan Status
 
-| Tahap     | Artefak/area                           | Status     | Temuan utama                                                                 |
-| --------- | -------------------------------------- | ---------- | ---------------------------------------------------------------------------- |
-| Persiapan | Struktur lima file awal                | LULUS      | Semua 5 path sudah ada; tidak ada file baru dibuat; kedua file TTS berisi materi |
-| Task      | task.md                                | PERLU AUDIT | Status T03/T04/T07 GAGAL, T05 TERTUNDA, T16 PERLU AUDIT — perlu disinkronkan ulang |
-| 1         | Riset dan sumber                       | LULUS      | Semua klaim inti didukung 5 sumber yang dibuka langsung via webfetch         |
-| 2         | Naskah master                          | GAGAL      | Format masih legacy (`Peta Struktur Cerita` + `Naskah TTS`), bukan `Naskah Berstruktur` untuk Shorts |
-| Respons   | Strategi Like/Subscribe/komentar (T19) | LULUS      | Sudah terdefinisi di task.md: nilai konten, janji channel, komentar tersemat, tanpa CTA paksa |
-| 3         | Kerangka                               | GAGAL      | Klaim "tanpa besi" (belum terverifikasi) dan "transportasi barang" (bertentangan) masih ada; sumber tidak terdaftar di riset-sumber.md |
-| 4         | TTS dan delivery provider              | LULUS      | Kedua file provider terisi, teks sesuai adaptasi lisan, tag ElevenLabs `[curious]` resmi |
-| 5         | Arahan video                           | GAGAL      | Adegan 5 kutipan parafrase (diperbaiki jadi identik); Adegan 4 dan 5 duplikasi paragraf 5; urutan bergeser |
-| 6         | Arahan animasi/audio adegan            | LULUS      | Lengkap, tidak menduplikasi arahan-video.md, SFX tidak terikat kata narator |
-| 7         | Metadata publikasi                     | PERLU AUDIT | Playlist dan Caption kosong; durasi estimasi 55 detik belum dikonfirmasi; kategori "Pendidikan" tidak ada di daftar-playlist.md |
-| Akhir     | Konsep/arahan audio                    | TERTUNDA   | Voice belum dipilih/disetujui; shortlist 5 kandidat sudah ada di konsep-audio.md |
+| Tahap     | Artefak/area                           | Status      | Temuan utama                                                                                                                           |
+| --------- | -------------------------------------- | ----------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| Persiapan | Struktur lima file awal                | LULUS       | Semua 5 path sudah ada; tidak ada file baru dibuat; kedua file TTS berisi materi                                                       |
+| Task      | task.md                                | PERLU AUDIT | Status T03/T04/T07 GAGAL, T05 TERTUNDA, T16 PERLU AUDIT — perlu disinkronkan ulang                                                     |
+| 1         | Riset dan sumber                       | LULUS       | Semua klaim inti didukung 5 sumber yang dibuka langsung via webfetch                                                                   |
+| 2         | Naskah master                          | GAGAL       | Format masih legacy (`Peta Struktur Cerita` + `Naskah TTS`), bukan `Naskah Berstruktur` untuk Shorts                                   |
+| Respons   | Strategi Like/Subscribe/komentar (T19) | LULUS       | Sudah terdefinisi di task.md: nilai konten, janji channel, komentar tersemat, tanpa CTA paksa                                          |
+| 3         | Kerangka                               | GAGAL       | Klaim "tanpa besi" (belum terverifikasi) dan "transportasi barang" (bertentangan) masih ada; sumber tidak terdaftar di riset-sumber.md |
+| 4         | TTS dan delivery provider              | LULUS       | Kedua file provider terisi, teks sesuai adaptasi lisan, tag ElevenLabs `[curious]` resmi                                               |
+| 5         | Arahan video                           | GAGAL       | Adegan 5 kutipan parafrase (diperbaiki jadi identik); Adegan 4 dan 5 duplikasi paragraf 5; urutan bergeser                             |
+| 6         | Arahan animasi/audio adegan            | LULUS       | Lengkap, tidak menduplikasi arahan-video.md, SFX tidak terikat kata narator                                                            |
+| 7         | Metadata publikasi                     | PERLU AUDIT | Playlist dan Caption kosong; durasi estimasi 55 detik belum dikonfirmasi; kategori "Pendidikan" tidak ada di daftar-playlist.md        |
+| Akhir     | Konsep/arahan audio                    | TERTUNDA    | Voice belum dipilih/disetujui; shortlist 5 kandidat sudah ada di konsep-audio.md                                                       |
 
 ## 10.2 Detail Temuan
 
 ### Temuan F-001 (KRITIS) — Format naskah legacy
+
 - **Path:** `video_short/kapal-kuno-vietnam/naskah.md:1–20`
 - **Kutipan:** File memakai `## Peta Struktur Cerita` dan `## Naskah TTS`, bukan `## Naskah Berstruktur` dengan label fungsi non-ucapan sebelum setiap segmen.
 - **Bukti pembanding:** Skill `naskah` dan `produksi-video-konsisten` mewajibkan `Naskah Berstruktur` untuk YouTube Shorts aktif. Folder berada di `video_short/`.
@@ -538,6 +535,7 @@ Perbaikan langsung selesai. Sekarang saya menyusun laporan audit lengkap.
 - **Status tindakan:** WAJIB — memerlukan keputusan pengguna untuk konversi format.
 
 ### Temuan F-002 (KRITIS) — Klaim usang di kerangka
+
 - **Path:** `video_short/kapal-kuno-vietnam/kerangka.md:27` dan `:33`
 - **Kutipan:** Baris 27: "terbuat sepenuhnya dari kayu tanpa besi"; baris 33: "kapal untuk transportasi barang bukan kapal tempur".
 - **Bukti pembanding:** `riset-sumber.md:17` — klaim "tanpa besi" status **Belum terverifikasi** (tidak ada sumber eksplisit). `riset-sumber.md:22` — klaim transportasi barang status **Bertentangan** (fungsi belum dipastikan, kemungkinan upacara/agama).
@@ -546,6 +544,7 @@ Perbaikan langsung selesai. Sekarang saya menyusun laporan audit lengkap.
 - **Status tindakan:** WAJIB.
 
 ### Temuan F-003 (KRITIS) — Kutipan parafrase dan duplikasi di arahan video
+
 - **Path:** `video_short/kapal-kuno-vietnam/generate-video/arahan-video.md:120` (Adegan 5), `:100–104` (Adegan 4)
 - **Kutipan:** Adegan 5 sebelumnya memakai parafrase paragraf 5 (sudah diperbaiki jadi identik pada baris 120). Adegan 4 dan Adegan 5 keduanya memakai paragraf 5 naskah — duplikasi payoff, tidak ada narasi unik untuk adegan penutup.
 - **Bukti pembanding:** `naskah.md:23–35` — paragraf 4 (bukti/fungsi) dan paragraf 5 (payoff) adalah dua bagian berbeda. Skill `arahan-video` mewajibkan kutipan identik dan cakupan seluruh naskah tanpa duplikasi.
@@ -554,6 +553,7 @@ Perbaikan langsung selesai. Sekarang saya menyusun laporan audit lengkap.
 - **Status tindakan:** WAJIB (bagian duplikasi dan urutan memerlukan keputusan pengguna tentang narasi unik adegan penutup).
 
 ### Temuan F-004 (TINGGI) — Metadata belum lengkap
+
 - **Path:** `video_short/kapal-kuno-vietnam/metadata-publikasi.md:12–13`
 - **Kutipan:** `Playlist: (kosong)` dan `Caption: (kosong)`.
 - **Bukti pembanding:** Skill `metadata-publikasi-video` mewajibkan playlist dan caption. `daftar-playlist.md:5–9` tidak mengandung kategori "Pendidikan" (hanya "Edukasi" dan kategori lain).
@@ -562,6 +562,7 @@ Perbaikan langsung selesai. Sekarang saya menyusun laporan audit lengkap.
 - **Status tindakan:** WAJIB — memerlukan keputusan pengguna untuk isi playlist/caption.
 
 ### Temuan F-005 (TINGGI) — Voice belum dipilih/disetujui
+
 - **Path:** `video_short/kapal-kuno-vietnam/konsep-audio.md:28–30`
 - **Kutipan:** `Voice terpilih: Belum dipilih`, `Disetujui pengguna: Belum`.
 - **Bukti pembanding:** `referensi-voice.md:41` — Riko (Confident and clear, Deep) tersedia di katalog Masculine. `konsep-audio.md:18–22` — shortlist 5 kandidat (Riko, Charon, Orus, Tari, Gacrux) sudah sesuai katalog.
@@ -574,6 +575,7 @@ Perbaikan langsung selesai. Sekarang saya menyusun laporan audit lengkap.
 **Audit terhenti.**
 
 Terdapat beberapa tahap yang berstatus `GAGAL` dan `PERLU AUDIT` yang menghalangi kelanjutan ke generate:
+
 - **Tahap 2 (Naskah master): GAGAL** — format legacy, bukan `Naskah Berstruktur` untuk Shorts.
 - **Tahap 3 (Kerangka): GAGAL** — klaim usang "tanpa besi" dan "transportasi barang" yang bertentangan dengan riset.
 - **Tahap 5 (Arahan video): GAGAL** — duplikasi paragraf 5 pada Adegan 4 dan 5, urutan bergeser, narasi penutup tidak unik.
@@ -601,6 +603,7 @@ mana lagi
 Audit terhenti di beberapa gerbang `GAGAL` dan `PERLU AUDIT`. Berikut yang masih memblokir generate, dan yang perlu keputusan Anda sebelum saya lanjutkan:
 
 **Pemblokir yang memerlukan keputusan Anda:**
+
 1. **Konversi `naskah.md`** dari format legacy (`Peta Struktur Cerita` + `Naskah TTS`) ke `Naskah Berstruktur` dengan label fungsi untuk Shorts — perlu persetujuan Anda.
 2. **Perbaikan `kerangka.md`** — hapus klaim "tanpa besi" dan "transportasi barang bukan kapal tempur", ganti dengan "fungsi belum dipastikan, kemungkinan upacara/agama" sesuai `riset-sumber.md`.
 3. **Perbaikan `arahan-video.md`** — Adegan 4 dan 5 masih duplikasi paragraf 5; perlu keputusan Anda narasi unik untuk Adegan 5 (penutup).
@@ -901,6 +904,7 @@ Saya telah menyelesaikan pemuatan semua skill yang relevan untuk tugas audit kon
 ## Cakupan Inventaris
 
 Sumber skill yang diperiksa:
+
 - `.agents/rules/skill_index/` (semua indeks yang tersedia)
 - `.agents/skills/khusus-repo/` (skill khusus proyek)
 - `.agents/skills/global/` (skill global)
@@ -912,19 +916,20 @@ Jumlah `SKILL.md` yang ditemukan dan diperiksa: 9 skill relevan untuk tugas ini.
 
 ## Skill Berhasil Dimuat
 
-| Nama skill | Path `SKILL.md` | Alasan relevansi | Metode |
-|---|---|---|---|
-| produksi-video-konsisten | `.agents/skills/khusus-repo/produksi-video-konsisten/SKILL.md` | Gerbang umum produksi video, format `Naskah Berstruktur` untuk Shorts, aturan sinkronisasi naskah-arahan-TTS | Skill Tool |
-| verifikasi-fakta-dan-sumber | `.agents/skills/khusus-repo/verifikasi-fakta-dan-sumber/SKILL.md` | Audit klaim faktual, verifikasi sumber via `webfetch`, matriks klaim | Skill Tool |
-| naskah | `.agents/skills/khusus-repo/naskah/SKILL.md` | Kualitas narasi, format `Naskah Berstruktur` Shorts, tanda baca, kelayakan suara, T19 | Skill Tool |
-| audio-voice-over | `.agents/skills/khusus-repo/audio-voice-over/SKILL.md` | Adaptasi lisan, format file TTS per provider, tag resmi Google/ElevenLabs, `konsep-audio.md` | Skill Tool |
-| arahan-video | `.agents/skills/khusus-repo/arahan-video/SKILL.md` | Keselarasan naskah dengan storyboard, kutipan voice persis, pemicu SFX | Skill Tool |
-| arahan-animasi | `.agents/skills/khusus-repo/arahan-animasi/SKILL.md` | Gerak, musik, ambience, SFX, sinkronisasi, mixing, tidak menduplikasi arahan-video | Skill Tool |
-| metadata-publikasi-video | `.agents/skills/khusus-repo/metadata-publikasi-video/SKILL.md` | Metadata YouTube Shorts, judul, deskripsi, hashtag, tag, kategori, playlist, caption | Skill Tool |
-| video-pendek-produksi | `.agents/skills/khusus-repo/video-pendek-produksi/SKILL.md` | Jalur aktif Shorts mandiri, hook 0–3 detik, retensi, T19, metadata format pendek | Skill Tool |
-| manajemen-task-konten | `.agents/skills/video-production/manajemen-task-konten/SKILL.md` | Definisi T00–T19, status, dependensi, sinkronisasi progres `task.md` | Skill Tool |
+| Nama skill                  | Path `SKILL.md`                                                   | Alasan relevansi                                                                                             | Metode     |
+| --------------------------- | ----------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ | ---------- |
+| produksi-video-konsisten    | `.agents/skills/khusus-repo/produksi-video-konsisten/SKILL.md`    | Gerbang umum produksi video, format `Naskah Berstruktur` untuk Shorts, aturan sinkronisasi naskah-arahan-TTS | Skill Tool |
+| verifikasi-fakta-dan-sumber | `.agents/skills/khusus-repo/verifikasi-fakta-dan-sumber/SKILL.md` | Audit klaim faktual, verifikasi sumber via `webfetch`, matriks klaim                                         | Skill Tool |
+| naskah                      | `.agents/skills/khusus-repo/naskah/SKILL.md`                      | Kualitas narasi, format `Naskah Berstruktur` Shorts, tanda baca, kelayakan suara, T19                        | Skill Tool |
+| audio-voice-over            | `.agents/skills/khusus-repo/audio-voice-over/SKILL.md`            | Adaptasi lisan, format file TTS per provider, tag resmi Google/ElevenLabs, `konsep-audio.md`                 | Skill Tool |
+| arahan-video                | `.agents/skills/khusus-repo/arahan-video/SKILL.md`                | Keselarasan naskah dengan storyboard, kutipan voice persis, pemicu SFX                                       | Skill Tool |
+| arahan-animasi              | `.agents/skills/khusus-repo/arahan-animasi/SKILL.md`              | Gerak, musik, ambience, SFX, sinkronisasi, mixing, tidak menduplikasi arahan-video                           | Skill Tool |
+| metadata-publikasi-video    | `.agents/skills/khusus-repo/metadata-publikasi-video/SKILL.md`    | Metadata YouTube Shorts, judul, deskripsi, hashtag, tag, kategori, playlist, caption                         | Skill Tool |
+| video-pendek-produksi       | `.agents/skills/khusus-repo/video-pendek-produksi/SKILL.md`       | Jalur aktif Shorts mandiri, hook 0–3 detik, retensi, T19, metadata format pendek                             | Skill Tool |
+| manajemen-task-konten       | `.agents/skills/video-production/manajemen-task-konten/SKILL.md`  | Definisi T00–T19, status, dependensi, sinkronisasi progres `task.md`                                         | Skill Tool |
 
 Referensi pendukung yang dibaca lengkap:
+
 - `referensi-voice.md` (katalog kandidat voice Google AI Studio)
 - `tag/tag_google.md` (dokumentasi tag Gemini TTS)
 - `tag/tag_elevenLabs.md` (dokumentasi tag ElevenLabs Audio Tags v4)
@@ -934,55 +939,55 @@ Referensi pendukung yang dibaca lengkap:
 
 Berikut skill dari `available_skills` yang dievaluasi dan ditetapkan tidak relevan untuk audit konten ini:
 
-| Nama skill | Alasan tidak relevan |
-|---|---|
-| browser-automation | Tidak ada interaksi browser dalam audit teks |
-| chart | Tidak ada visualisasi data yang diminta |
-| data-dummy | Bukan proyek Flutter, tidak ada pembuatan data mock |
-| expo-modules-native-integration | Tidak ada integrasi native module Expo/Kotlin |
-| generate-video | Audit hanya memeriksa dokumen teks, tidak generate media |
-| git-submodule | Tidak ada operasi submodule git |
-| kategorisasi-konten | Tidak ada pemindahan file ke folder kategori |
-| kerapian-kode | Tidak ada perubahan kode aplikasi yang perlu dirapikan |
-| kilo-config | Tidak ada pengaturan konfigurasi Kilo yang diminta |
-| kode-animasi | Tidak ada kode animasi TypeScript/React/Three.js/Remotion |
-| memori | Tidak diperlukan untuk audit tunggal; tidak ada pengetahuan lintas sesi yang perlu disimpan di sini |
-| musik-artwork | Tidak ada cover album atau pemutar musik React Native Expo |
-| panduan-eslint | Tidak ada file TS/JS yang perlu dikonfigurasi ESLint |
-| panduan-log | Tidak ada perubahan perilaku kode runtime yang memerlukan log debug |
-| panduan-pembuatan-aturan | Tidak ada pembuatan atau perubahan aturan AGENTS.md/rules |
-| panduan-pembuatan-command | Tidak ada pembuatan command Kilo Code |
-| panduan-pembuatan-skill | Tidak ada pembuatan skill baru |
-| patch-package | Tidak ada patch dependency node_modules |
-| pemadatan-informasi | Tidak ada permintaan pemadatan teks dokumentasi |
-| pembuatan-snippet | Tidak ada pembuatan snippet editor VS Code |
-| pemeliharaan-template | Tidak ada pembuatan folder dari template dalam audit (hanya 5 file skeletons per Section 4) |
-| pemeriksaan-referensi-repo | Tidak ada folder `referensi_github` yang perlu diinventarisasi untuk tugas ini |
-| penanganan-data-null-expo | Tidak ada aplikasi Expo dengan data null yang ditangani |
-| penanganan-linter | Tidak ada diagnostic linter/analyzer yang perlu ditangani |
-| pencari-apk-referensi | Tidak ada pencarian APK referensi |
-| pencari-paket | Tidak ada penambahan dependensi npm/paket |
-| pengaturan-vscode | Tidak ada pengaturan workspace VS Code |
-| pengelolaan-boilerplate | Tidak ada pengurangan boilerplate kode |
-| pengelolaan-dependensi | Tidak ada manajemen dependensi paket |
-| pengelolaan-keluhan | Tidak ada file `keluhan.md` yang diproses |
-| penyiapan-workflow-android | Tidak ada GitHub Actions build APK Android |
-| pertanyaan | Tidak ada berkas pertanyaan riset yang disusun/revisi |
-| proguard-r8-android | Tidak ada build Android ProGuard/R8 |
-| render-animasi-cairo | Tidak ada renderer Python Cairo dalam materi ini |
-| riset | Sudah tertangkap oleh `verifikasi-fakta-dan-sumber`; bukan file `riset/` yang perlu disusun ulang |
-| scrollview-layout | Tidak ada layout ScrollView/FlatList Expo |
-| setup-tabs-expo-router | Tidak ada setup tab navigation Expo Router |
-| setup-tema-expo | Tidak ada setup tema mode Expo |
-| skill-index | Tidak ada pendaftaran skill baru di indeks |
-| sqlite-expo | Tidak ada penyimpanan SQLite Expo |
-| struktur-pohon | Tidak ada dokumentasi struktur folder pohon yang diminta |
-| supabase-expo | Tidak ada integrasi Supabase Expo |
-| unduh-folder-cloud-shell | Tidak ada unduhan folder dari Cloud Shell |
-| urutan-metode-siklus-hidup | Tidak ada kelas State Flutter yang dirapikan |
-| ux-engineering | Tidak ada desain UX lintas framework |
-| ux-engineering-expo | Tidak ada implementasi UX komponen Expo |
-| video-panjang-produksi | Target adalah `video_short/` (Shorts mandiri), bukan `video_panjang/` legacy |
+| Nama skill                      | Alasan tidak relevan                                                                                |
+| ------------------------------- | --------------------------------------------------------------------------------------------------- |
+| browser-automation              | Tidak ada interaksi browser dalam audit teks                                                        |
+| chart                           | Tidak ada visualisasi data yang diminta                                                             |
+| data-dummy                      | Bukan proyek Flutter, tidak ada pembuatan data mock                                                 |
+| expo-modules-native-integration | Tidak ada integrasi native module Expo/Kotlin                                                       |
+| generate-video                  | Audit hanya memeriksa dokumen teks, tidak generate media                                            |
+| git-submodule                   | Tidak ada operasi submodule git                                                                     |
+| kategorisasi-konten             | Tidak ada pemindahan file ke folder kategori                                                        |
+| kerapian-kode                   | Tidak ada perubahan kode aplikasi yang perlu dirapikan                                              |
+| kilo-config                     | Tidak ada pengaturan konfigurasi Kilo yang diminta                                                  |
+| kode-animasi                    | Tidak ada kode animasi TypeScript/React/Three.js/Remotion                                           |
+| memori                          | Tidak diperlukan untuk audit tunggal; tidak ada pengetahuan lintas sesi yang perlu disimpan di sini |
+| musik-artwork                   | Tidak ada cover album atau pemutar musik React Native Expo                                          |
+| panduan-eslint                  | Tidak ada file TS/JS yang perlu dikonfigurasi ESLint                                                |
+| panduan-log                     | Tidak ada perubahan perilaku kode runtime yang memerlukan log debug                                 |
+| panduan-pembuatan-aturan        | Tidak ada pembuatan atau perubahan aturan AGENTS.md/rules                                           |
+| panduan-pembuatan-command       | Tidak ada pembuatan command Kilo Code                                                               |
+| panduan-pembuatan-skill         | Tidak ada pembuatan skill baru                                                                      |
+| patch-package                   | Tidak ada patch dependency node_modules                                                             |
+| pemadatan-informasi             | Tidak ada permintaan pemadatan teks dokumentasi                                                     |
+| pembuatan-snippet               | Tidak ada pembuatan snippet editor VS Code                                                          |
+| pemeliharaan-template           | Tidak ada pembuatan folder dari template dalam audit (hanya 5 file skeletons per Section 4)         |
+| pemeriksaan-referensi-repo      | Tidak ada folder `referensi_github` yang perlu diinventarisasi untuk tugas ini                      |
+| penanganan-data-null-expo       | Tidak ada aplikasi Expo dengan data null yang ditangani                                             |
+| penanganan-linter               | Tidak ada diagnostic linter/analyzer yang perlu ditangani                                           |
+| pencari-apk-referensi           | Tidak ada pencarian APK referensi                                                                   |
+| pencari-paket                   | Tidak ada penambahan dependensi npm/paket                                                           |
+| pengaturan-vscode               | Tidak ada pengaturan workspace VS Code                                                              |
+| pengelolaan-boilerplate         | Tidak ada pengurangan boilerplate kode                                                              |
+| pengelolaan-dependensi          | Tidak ada manajemen dependensi paket                                                                |
+| pengelolaan-keluhan             | Tidak ada file `keluhan.md` yang diproses                                                           |
+| penyiapan-workflow-android      | Tidak ada GitHub Actions build APK Android                                                          |
+| pertanyaan                      | Tidak ada berkas pertanyaan riset yang disusun/revisi                                               |
+| proguard-r8-android             | Tidak ada build Android ProGuard/R8                                                                 |
+| render-animasi-cairo            | Tidak ada renderer Python Cairo dalam materi ini                                                    |
+| riset                           | Sudah tertangkap oleh `verifikasi-fakta-dan-sumber`; bukan file `riset/` yang perlu disusun ulang   |
+| scrollview-layout               | Tidak ada layout ScrollView/FlatList Expo                                                           |
+| setup-tabs-expo-router          | Tidak ada setup tab navigation Expo Router                                                          |
+| setup-tema-expo                 | Tidak ada setup tema mode Expo                                                                      |
+| skill-index                     | Tidak ada pendaftaran skill baru di indeks                                                          |
+| sqlite-expo                     | Tidak ada penyimpanan SQLite Expo                                                                   |
+| struktur-pohon                  | Tidak ada dokumentasi struktur folder pohon yang diminta                                            |
+| supabase-expo                   | Tidak ada integrasi Supabase Expo                                                                   |
+| unduh-folder-cloud-shell        | Tidak ada unduhan folder dari Cloud Shell                                                           |
+| urutan-metode-siklus-hidup      | Tidak ada kelas State Flutter yang dirapikan                                                        |
+| ux-engineering                  | Tidak ada desain UX lintas framework                                                                |
+| ux-engineering-expo             | Tidak ada implementasi UX komponen Expo                                                             |
+| video-panjang-produksi          | Target adalah `video_short/` (Shorts mandiri), bukan `video_panjang/` legacy                        |
 
 ## Status Akhir
 
@@ -993,4 +998,3 @@ Semua skill yang relevan untuk tugas audit konten `video_short/kapal-kuno-vietna
 Hasil audit sebelumnya telah saya sampaikan: audit **terhenti** karena beberapa tahap berstatus `GAGAL` (T02 naskah format legacy, T03 kerangka klaim usang, T05 arahan video duplikasi/urutan) dan `PERLU AUDIT` (T16 metadata, T05 voice belum disetujui). Saya siap melanjutkan setelah Anda memberikan keputusan pada pemblokir yang disebutkan.
 
 ---
-
