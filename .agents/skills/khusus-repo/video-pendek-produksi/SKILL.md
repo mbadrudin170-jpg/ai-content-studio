@@ -226,7 +226,7 @@ Hasilkan voice dan visual sesuai arahan final. Potong dari master bila menggunak
 
 Untuk setiap topik pendek, siapkan:
 
-- `naskah.md`: teks ucapan final saja, memakai paragraf terpisah dengan baris kosong agar mudah dibaca.
+- `naskah.md`: `Peta Struktur Cerita` berisi penanda dan rentang bagian non-ucapan; `Naskah TTS` memuat teks ucapan final saja, dengan paragraf terpisah agar mudah dibaca.
 - `metadata-publikasi.md`: judul utama dan alternatif, deskripsi, hashtag/tag, kategori, playlist, dan caption sesuai skill metadata.
 - `naskah-generate-audio/generate-aistudio.md`: dua bagian berlabel `Style instructions:` + `Text:`; `Text:` memuat narasi final satu blok tanpa baris kosong dan tanpa elipsis.
 - `naskah-generate-audio/generate-elevenlabs.md`: narasi final satu blok + tag resmi inline, tanpa baris kosong dan tanpa elipsis.

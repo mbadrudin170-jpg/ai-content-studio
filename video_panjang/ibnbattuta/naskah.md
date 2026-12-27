@@ -1,3 +1,33 @@
+## Peta Struktur Cerita
+
+Penanda ini menjelaskan fungsi dan batas bagian untuk penulis serta Claude. Rentang mengacu pada urutan paragraf di bagian **Naskah TTS**; pada satu paragraf yang memuat beberapa bagian, gunakan kalimat awal sebagai penunjuk. Peta ini bukan teks yang dibacakan.
+
+### Hook dan pertanyaan utama
+Paragraf 1–5 — perjalanan luar biasa Ibnu Battuta dan pertanyaan tentang keandalan catatan pribadinya.
+
+### Latar dan awal perjalanan
+Paragraf 6–7 — asal-usul, pendidikan, dan keberangkatan untuk haji.
+
+### Delhi dan bahaya perjalanan
+Paragraf 8–16 — pekerjaan di istana, ancaman politik, penugasan, kapal karam, dan kehilangan harta.
+
+### Maladewa, Sri Lanka, dan Tiongkok
+Paragraf 17–26 — pengalaman lintas wilayah, praktik sosial, pengamatan, dan bagian perjalanan yang diperdebatkan.
+
+### Sahara dan Mali
+Paragraf 27–34 — perjalanan melintasi gurun, kunjungan ke istana Mansa Sulayman, dan kepulangan.
+
+### Penyusunan catatan
+Paragraf 35–40 — peran Ibnu Juzayy, bentuk rihla, tambahan sastra, dan masalah sumber pengalaman.
+
+### Koreksi dan warisan
+Paragraf 41–44 — pelurusan soal Mansa Musa, ketidakpastian wafat, keterbatasan catatan, dan warisan nama Ibnu Battuta.
+
+### Payoff dan penutup
+Paragraf 45 — kembali ke gagasan utama tentang catatan perjalanan dan pelestariannya.
+
+## Naskah TTS
+
 Kira-kira 750 tahun yang lalu, seorang hakim muda dari Tangier, di Maroko, meninggalkan rumahnya untuk haji.
 
 Ia tidak pulang sampai kira-kira 29 tahun kemudian.
