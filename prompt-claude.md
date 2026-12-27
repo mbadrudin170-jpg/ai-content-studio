@@ -97,10 +97,10 @@ Sebelum menggunakan referensi yang diberikan:
 
 ### Jangan menggabungkan pipeline yang berbeda
 
-Referensi berikut mewakili pendekatan produksi yang berbeda. Pilih hanya bila pengguna meminta gaya/pendekatan tersebut atau hasil analisis menunjukkan kecocokan yang jelas:
+Pisahkan **bahasa visual** dari **pipeline teknis**. Untuk animasi cerita kartun proyek ini, arah visual default adalah **2D Puppet + 3D World**: karakter berupa puppet/kartu ilustrasi 2D yang bergerak di dalam lingkungan 3D. Pilihan gaya ini tidak otomatis menentukan engine, renderer, struktur folder, atau metode produksi. Referensi berikut mewakili pendekatan produksi yang berbeda. Pilih pipeline hanya bila pengguna meminta atau kemampuan dan bahan yang tersedia memang cocok:
 
-- **Ngonten AI Stickman Studio:** pipeline animasi berbasis Remotion/Three.js dengan engine, struktur proyek, dan sistem evaluasi tersendiri.
-- **Ricks Clips Style Shorts:** pendekatan puppet/animasi 3D dengan jalur Remotion dan aset/pipeline Blender yang memiliki standar visual serta pemeriksaan tersendiri.
+- **Ngonten AI Stickman Studio:** karakter kartun 2D di dunia 3D, dengan engine Remotion/Three.js, sistem character registry, model sheet, dan pemeriksaan konsistensi/acting tersendiri. Prinsip konsistensi karakter dapat dipelajari tanpa mengadopsi seluruh engine atau pipeline-nya.
+- **Ricks Clips Style Shorts:** bahasa visual karakter puppet/kartu 2D bergaris tegas di dalam dunia 3D bercat, dengan pencahayaan dan bayangan lingkungan. Studio route memakai puppet cards dan Blender di latar belakang; ini referensi gaya dan salah satu pipeline tersendiri, bukan kewajiban untuk proyek ini.
 - **Oraurus-Yann:** renderer WebGL khusus dengan struktur JSON dan karakter/lingkungan blok-toon; audio lingkungan otomatis dan dialog berupa subtitle, bukan narasi manusia.
 - **Koleksi Blender:** skill spesialisasi Blender dari repositori berbeda. Pilih hanya spesialisasi yang dibutuhkan, misalnya kamera, animasi, karakter, lighting, environment, rendering, compositing, atau QA.
 
@@ -165,6 +165,34 @@ Arahan visual harus diturunkan dari naskah final dan riset, bukan dibuat sebagai
 
 Pilih shot dan gerak berdasarkan fungsi: memperjelas informasi, menunjukkan aksi, membangun emosi, mengarahkan fokus, atau memberi ruang pemahaman. Variasi visual bukan tujuan tersendiri.
 
+#### Arah visual default animasi cerita: 2D Puppet + 3D World
+
+Gunakan pendekatan hybrid ini untuk animasi cerita kartun, kecuali pengguna memilih gaya lain atau materi memang membutuhkan visual dokumenter/realistis. Ini adalah keputusan desain visual, bukan perintah mengganti renderer atau menggabungkan pipeline referensi.
+
+**Karakter — puppet/kartu ilustrasi 2D:**
+
+- Rancang karakter sebagai ilustrasi kartun 2D yang ditempatkan di ruang 3D. Gunakan siluet yang jelas, outline konsisten, wajah ekspresif, bentuk kepala yang khas, warna dan pakaian yang mudah dikenali. Jangan menyalin karakter, desain, atau adegan milik referensi.
+- Pisahkan gambar ke layer/bagian yang memang perlu bergerak—misalnya kepala/wajah, badan, lengan atas dan bawah, tangan, paha, betis, kaki, pakaian, rambut, aksesori, dan properti. Gunakan pemisahan secukupnya agar gerakan bisa dikendalikan; jangan memecah bagian tanpa fungsi.
+- Gunakan rig puppet (tulang/titik sendi penggerak) untuk menggerakkan layer. Sambungan bahu, siku, pinggul, dan lutut harus tetap menyatu secara visual: hindari celah, bagian terlepas, tumpang tindih yang terlihat, serta pakaian atau anggota tubuh yang saling menembus.
+- **Jangan jadikan kapsul atau kumpulan primitif 3D sebagai bentuk final tubuh karakter.** Bentuk tersebut boleh dipakai sebagai placeholder/blockout untuk menguji skala atau gerakan, tetapi desain final harus mengikuti ilustrasi puppet dengan siluet, wajah, pakaian, dan ciri karakter yang dirancang.
+- Untuk bahasa visual Ricks Clips, kepala/wajah umumnya tetap menghadap kamera. Kesan volume badan dan pakaian dibuat secara terbatas melalui layer, shading, dan ilusi 2.5D; jangan memaksakan putaran penuh yang membuat sisi kartu, wajah, atau bagian belakang karakter terlihat rusak. Pengecualian hanya bila model karakter dan shot memang dirancang untuk sudut tersebut.
+- Integrasikan pencahayaan dunia 3D ke karakter melalui bayangan dan kontak cahaya yang masuk akal. Pertahankan highlight/ciri visual khas karakter secara konsisten; jangan mengubahnya menjadi boneka 3D plastik atau glossy tanpa arahan.
+- Properti yang dipegang harus terhubung ke tangan/rig puppet dan mengikuti gerak tangan. Jangan hanya meletakkan objek di dekat koordinat tangan. Pertahankan tangan yang memegang properti antarpose dan antaradegan.
+
+**Lingkungan — dunia 3D:**
+
+- Gunakan ruang 3D untuk lokasi, bangunan, jalan, tanah, kendaraan, benda besar, properti, dan efek lingkungan. Bangun kedalaman melalui perspektif, jarak antarlapisan, tekstur, pencahayaan, bayangan, kabut, atau partikel sesuai kebutuhan cerita dan kemampuan renderer.
+- Pastikan puppet menyatu dengan dunia: skala dan perspektif sesuai, kaki terasa menapak, bayangan kontak tepat, urutan depan-belakang/occlusion benar, dan interaksi dengan objek terlihat nyata.
+- Jangan membuat lingkungan 3D sekadar kotak polos bila bentuk, siluet, atau detail lokasi dibutuhkan untuk memahami cerita.
+
+**Konsistensi dan uji karakter:**
+
+- Sebelum animasi penuh, tetapkan character bible (identitas visual dan ciri yang tidak boleh berubah) serta model sheet yang memperlihatkan desain, ekspresi, dan pose penting. Gunakan karakter yang sudah disetujui sebagai acuan; jangan menggambar ulang atau mengubah identitasnya diam-diam.
+- Uji setidaknya pose netral, berjalan, duduk/berjongkok bila dibutuhkan, gestur, reaksi, dan memegang properti. Periksa siluet pada ukuran layar ponsel, bentuk sendi, keterbacaan ekspresi, kontinuitas pakaian, serta kestabilan bagian tubuh selama bergerak.
+- Selesaikan masalah bentuk dan rig pada satu karakter uji sebelum menerapkannya ke seluruh adegan. Jangan mengatasi desain karakter yang salah hanya dengan mengubah kamera, pencahayaan, atau menambah detail mesh.
+
+**Jalur alternatif:** karakter 3D penuh hanya digunakan bila pengguna memilihnya atau kebutuhan cerita memang menuntutnya. Itu merupakan pendekatan desain berbeda: bentuk tubuh perlu dibangun sebagai mesh karakter yang utuh dan proporsional dengan topologi, pakaian, serta rig yang sesuai—bukan mengganti puppet dengan kapsul. Jangan mencampur aturan kamera-facing puppet dengan rotasi karakter 3D penuh.
+
 ### Audio
 
 Jika audio final tersedia, gunakan durasi dan isi audio aktual sebagai acuan sinkronisasi:
@@ -197,6 +225,7 @@ Untuk produksi penuh yang menghasilkan media, jangan memulai generate/render uta
 5. Kutipan narasi, timing, dan kebutuhan aset telah diperiksa konsistensinya.
 6. Audit keselarasan tahap 3 berstatus `LULUS` dengan bukti yang dapat ditelusuri.
 7. Alat, dependensi, aset, lokasi output, dan kapasitas lingkungan telah diperiksa.
+8. Jika memakai 2D Puppet + 3D World, desain karakter/model sheet, uji pose dan rig, serta satu uji integrasi karakter dengan lingkungan 3D sudah diperiksa; jangan memproduksi seluruh adegan sebelum bentuk, sambungan, properti, skala, pencahayaan, dan kontak dengan lingkungan lolos.
 
 Jika ada prasyarat gagal atau belum tersedia, hentikan hanya tahap yang bergantung padanya. Laporkan kekurangan dan tindakan yang diperlukan. Jangan mengubah status menjadi LULUS tanpa bukti. Jangan melewati gerbang hanya untuk mempercepat render. Jika format audit proyek tidak diberikan, laporkan hasil pemeriksaan secara eksplisit tanpa mengarang format atau status internal proyek.
 
