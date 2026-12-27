@@ -1,7 +1,7 @@
 ---
 name: manajemen-task-konten
 description: >-
-  Gunakan saat menyiapkan, memperbarui, atau mengevaluasi `task.md` sebagai peta SOP setiap konten YouTube Shorts. Skill ini mendefinisikan task T00–T19, dependensi, bukti, status, dan kriteria selesai dari brief hingga evaluasi Analytics. Setiap pekerjaan pada konten wajib menyinkronkan `task.md` setelah perubahan dan sebelum pekerjaan diakhiri, termasuk status, bukti, ringkasan, satu task berikutnya, serta hambatan. Gunakan ketika pengguna memilih ide, meminta daftar tugas, menentukan pekerjaan berikutnya, mencatat progres, atau memeriksa hambatan produksi. Untuk alur Kilo Code, T10, T12, dan T14 hanya dilacak berdasarkan konfirmasi pengguna; T11 dan T15 ditandai `TIDAK BERLAKU`, sedangkan T13 hanya memeriksa teks subtitle/caption tanpa validasi sinkronisasi dengan audio atau video. Kilo tidak membuka, memutar, mendengarkan, atau menonton media hasil produksi. Skill ini mengatur dependensi dan pencatatan progres; pekerjaan teknis produksi tetap mengikuti skill spesifik tanpa menugaskan Kilo memeriksa media.
+  Gunakan saat menyiapkan, memperbarui, atau mengevaluasi `task.md` sebagai peta SOP setiap konten YouTube Shorts. Skill ini mendefinisikan task T00–T19, dependensi, bukti, status, dan kriteria selesai dari brief hingga evaluasi Analytics. Setiap pekerjaan pada konten wajib menyinkronkan task.md setelah perubahan dan sebelum pekerjaan diakhiri. Alur wajib mencakup riset awal, draf naskah, putaran riset tambahan setelah draf, rekomendasi pengayaan naskah, audit naskah, audit TTS per provider, audit arahan video, audit arahan animasi/audio, dan audit kesiapan sebelum generate. Gunakan ketika pengguna memilih ide, meminta daftar tugas, menentukan pekerjaan berikutnya, mencatat progres, atau memeriksa hambatan produksi. Untuk alur Kilo Code, T10, T12, dan T14 hanya dilacak berdasarkan konfirmasi pengguna; T11 dan T15 ditandai `TIDAK BERLAKU`, sedangkan T13 hanya memeriksa teks subtitle/caption tanpa validasi sinkronisasi dengan audio atau video. Kilo tidak membuka, memutar, mendengarkan, atau menonton media hasil produksi. Skill ini mengatur dependensi dan pencatatan progres; pekerjaan teknis produksi tetap mengikuti skill spesifik tanpa menugaskan Kilo memeriksa media.
 metadata:
   scope: video-production
   category: workflow
@@ -52,14 +52,19 @@ Gunakan status: `BELUM DIMULAI`, `SEDANG DIKERJAKAN`, `PERLU AUDIT`, `GAGAL`, `T
 
 ## Urutan kerja produksi kanonis
 
-Urutan ini adalah urutan pelaksanaan, bukan perubahan ID task. ID T00–T19 tetap stabil agar catatan lama dan referensi lintas dokumen tidak rusak.
+Urutan berikut adalah urutan pelaksanaan. ID T00–T19 tetap stabil; T02 sengaja dijalankan dua kali dalam satu siklus—riset awal dan riset tambahan setelah draf—tanpa membuat ID task baru.
 
-1. **Pra-produksi — selesaikan seluruh dokumen terlebih dahulu:** T00 → T01 → T02 → T03 → T04 → T05 → T06 → T07 → T08 → T13 → T16 → T19. Pastikan naskah master, konsep/keputusan voice, seluruh naskah TTS per provider, arahan video per adegan, arahan animasi dan audio pendukung, teks subtitle/caption, metadata draft, serta strategi respons penonton sudah final dan saling konsisten.
-2. **Gerbang akhir pra-produksi:** T09. Audit dilakukan satu kali setelah seluruh dokumen pra-produksi siap. T09 harus LULUS sebelum satu pun audio, visual, atau video digenerate.
-3. **Produksi media:** T10 generate audio voice-over terlebih dahulu; setelah audio final, T12 generate visual/footage/animasi mengikuti arahan yang sudah dikunci. T11 dan T15 tetap TIDAK BERLAKU karena Kilo tidak memeriksa media.
-4. **Penyelesaian dan distribusi:** T14 editing/perakitan → T17 publikasi → T18 evaluasi.
+1. **Persiapan dan fondasi:** T00 → T01 → T02 riset awal → T03 kerangka → T04 draf naskah.
+2. **Putaran riset tambahan setelah draf:** ulangi T02. Baca ulang draf naskah, kerangka, dan sumber yang sudah ada; buka kembali sumber relevan dan cari temuan tambahan. Masukkan bukti terverifikasi ke riset-sumber.md, pisahkan temuan potensial/ketidakpastian, selaraskan rujukan sumber pada kerangka, lalu sampaikan rekomendasi penambahan/perbaikan naskah dengan bukti dan contoh kalimat. Jangan mengedit naskah sebelum pengguna menyetujui usulan.
+3. **Audit dan finalisasi naskah:** setelah usulan diterima/ditolak atau dinyatakan tidak perlu, selesaikan T04 dengan audit penuh memakai skill naskah. Finalkan naskah dan tandai NASKAH_FINAL.
+4. **Persiapan serta audit TTS:** T05 menetapkan/menyetujui voice; T06 menyiapkan seluruh file provider dan memeriksanya terhadap skill audio-voice-over serta dokumentasi resmi provider.
+5. **Arahan visual dan audio:** setelah T06 lulus, T07 menyusun/mengaudit arahan video terhadap skill arahan video; setelah T07 lulus, T08 menyusun/mengaudit arahan animasi/audio terhadap skill arahan animasi.
+6. **Dokumen pendukung pra-produksi:** selesaikan T13 (teks subtitle/caption), T16 (metadata draft), dan T19 (strategi respons penonton). Semua harus berdasarkan naskah dan riset terbaru.
+7. **Gerbang terakhir:** T09 menjalankan /audit-konten setelah semua langkah dokumen di atas selesai. T09 harus LULUS sebelum satu pun media digenerate.
+8. **Produksi media:** T10 generate audio voice-over terlebih dahulu. Setelah audio final, T12 generate visual/footage/animasi mengikuti arahan yang telah dikunci. T11 dan T15 tetap TIDAK BERLAKU karena Kilo tidak memeriksa media.
+9. **Penyelesaian dan distribusi:** T14 editing/perakitan → T17 publikasi → T18 evaluasi.
 
-Tujuan urutan ini adalah menghindari perubahan dokumen saat proses generate berjalan. Jangan memulai generate untuk menguji draft yang belum final. Jika setelah T09 ada perubahan materi, buka ulang hanya task yang terdampak dan lakukan audit ulang sebelum generate ulang bagian terkait.
+Tujuan urutan ini adalah menyelesaikan riset, seluruh keputusan isi, naskah TTS, dan arahan audio/visual sebelum generate agar tidak bolak-balik mengulang media. Jika setelah T09 ada perubahan materi, buka ulang hanya task yang terdampak, audit ulang bagian terkait, dan jangan generate ulang sebelum gerbang yang terdampak kembali LULUS.
 
 ## Peta task dan fungsi setiap task
 
@@ -75,11 +80,19 @@ Tujuan urutan ini adalah menghindari perubahan dokumen saat proses generate berj
 **Fungsi:** periksa `daftar-playlist.md` di root repository terlebih dahulu. Pilih salah satu kategori yang tersedia bila relevan; jika tidak ada yang relevan, buat playlist baru dan tambahkan ke `daftar-playlist.md` sebelum menentukan kategori. Tetapkan tujuan, audiens, pesan utama, sudut cerita, alasan menonton, hook potensial, dan payoff. Setiap Shorts dari peristiwa yang sama harus memiliki sudut mandiri.
 **Selesai jika:** brief jelas dan tercatat di `task.md` atau `kerangka.md`.
 
-### T02 — Riset dan verifikasi fakta
+### T02 — Riset awal, tambahan, dan pengayaan temuan
 
-**Tujuan:** memastikan klaim yang digunakan didukung bukti.
-**Fungsi:** kumpulkan sumber primer/sekunder, buka sumber asli, hubungkan klaim dengan bukti, catat konteks/batasan. Untuk berita, bedakan tanggal kejadian, publikasi, pembaruan, dan independensi media.
-**Selesai jika:** `riset-sumber.md` memuat klaim, status, bukti, sumber yang diperiksa, tanggal relevan, dan batasan. Konten tanpa klaim faktual boleh TIDAK BERLAKU dengan alasan.
+**Tujuan:** membangun dasar fakta yang kuat sebelum penulisan, lalu menguji kembali draf naskah dengan riset tambahan agar detail penting tidak terlewat dan klaim tidak melampaui bukti.
+
+**Fungsi:**
+1. **Riset awal:** sebelum kerangka dan draf naskah, kumpulkan sumber primer/sekunder, buka sumber asli, verifikasi klaim inti, dan catat konteks, batasan, tanggal kejadian/publikasi/pembaruan, serta independensi sumber.
+2. **Putaran riset tambahan setelah draf naskah tersedia:** baca ulang draf naskah.md, kerangka.md, dan seluruh riset-sumber.md; periksa kembali tautan yang relevan dan cari sumber tambahan yang dapat memberi bukti, konteks, detail penting, sudut pandang berbeda, atau temuan potensial yang belum tercakup.
+3. Tambahkan hasil yang benar-benar diperiksa ke file riset-sumber.md yang sudah ada. Pisahkan klaim terverifikasi, klaim yang perlu konteks, belum terkonfirmasi, bertentangan, dan temuan potensial. Catat judul, penerbit/penulis, tanggal, URL, tanggal pemeriksaan, bukti, dan batasan. Jangan membuat file riset terpisah atau mencatat hasil pencarian sebagai bukti.
+4. Cocokkan ulang semua sumber yang disebut di kerangka.md dan klaim yang digunakan naskah.md dengan riset-sumber.md. Sumber yang tidak ditemukan atau tidak mendukung klaim harus ditandai dan ditangani.
+5. Setelah putaran tambahan, sarankan apakah ada temuan yang layak ditambahkan, memperjelas, atau mengoreksi naskah. Untuk setiap saran, sebutkan lokasi, bukti/sumber, alasan manfaat cerita, batasan klaim, dan contoh kalimat. Jika tidak ada tambahan yang layak, nyatakan secara eksplisit bahwa naskah tidak perlu diperkaya.
+6. Jangan mengubah naskah.md atau kerangka.md hanya berdasarkan temuan baru. Tunggu persetujuan pengguna atas usulan yang mengubah isi; setelah disetujui, sinkronkan riset-sumber.md dan naskah.md dalam perubahan yang sama, serta perbarui kerangka.md bila struktur/alur berubah.
+
+**Selesai jika:** riset awal dan putaran tambahan setelah draf selesai; seluruh temuan baru tercatat dengan status/bukti/batasan; sumber kerangka dan klaim naskah diselaraskan dengan riset; serta rekomendasi pengayaan naskah (atau keputusan tidak ada tambahan yang layak) sudah disampaikan. Persetujuan perubahan naskah dicatat pada T04, bukan diasumsikan dari penyampaian rekomendasi.
 
 ### T03 — Kerangka cerita
 
@@ -87,35 +100,51 @@ Tujuan urutan ini adalah menghindari perubahan dokumen saat proses generate berj
 **Fungsi:** susun hook, konteks, urutan informasi, perkembangan, transisi, klimaks, dan payoff.
 **Selesai jika:** `kerangka.md` menunjukkan satu pesan utama serta alur logis yang sesuai riset.
 
-### T04 — Naskah master
+### T04 — Draf, rekomendasi, dan audit naskah master
 
-**Tujuan:** menghasilkan naskah yang akurat dan menarik saat didengar.
-**Fungsi:** tulis `naskah.md` sebagai sumber kebenaran isi, fakta, konteks, dan sebab-akibat. Gunakan hook kuat 0–3 detik, hindari pengantar umum/pengulangan, dan tutup dengan payoff tanpa CTA yang tidak diperlukan.
-**Selesai jika:** naskah final sesuai riset/kerangka, nyaman didengar, dan status final tercatat.
+**Tujuan:** menghasilkan naskah master yang akurat, menarik saat didengar, dan telah diperiksa terhadap skill penulisan setelah putaran riset tambahan.
+
+**Fungsi:**
+1. Susun draf naskah.md berdasarkan riset awal dan kerangka.md; tetapkan satu pesan utama, hook kuat 0–3 detik, alur yang masuk akal, serta payoff tanpa CTA yang tidak diperlukan.
+2. Setelah draf tersedia, selesaikan putaran riset tambahan T02 dan sampaikan rekomendasi temuan yang layak ditambahkan/diperjelas/dikoreksi. Jangan menyebut draf sebagai final sebelum putaran ini selesai.
+3. Terapkan hanya perubahan isi yang telah disetujui pengguna. Jika tidak ada tambahan yang disetujui atau memang tidak ada temuan relevan, pertahankan naskah dan catat keputusan tersebut.
+4. Setelah keputusan rekomendasi selesai, audit seluruh naskah.md menggunakan skill .agents/skills/khusus-repo/naskah/SKILL.md: format Shorts, label fungsi, akurasi/konteks, struktur cerita, hook, alur, retensi, gaya tutur, kejelasan, ejaan, tanda baca, ritme, dan kelayakan suara. Perbaiki temuan yang telah disetujui dan audit ulang.
+5. Jika perubahan fakta sudah disetujui, pastikan naskah.md dan riset-sumber.md sinkron; jika struktur/alur berubah, selaraskan kerangka.md.
+6. Tandai NASKAH_FINAL hanya setelah semua keputusan dan pemeriksaan skill selesai.
+
+**Selesai jika:** naskah final sesuai riset/kerangka, seluruh rekomendasi tambahan telah diputuskan, semua kriteria skill naskah lulus, dan status final beserta bukti tercatat.
 
 ### T05 — Konsep audio dan keputusan voice
 
-**Tujuan:** menentukan identitas suara serta gaya penyampaian.
-**Fungsi:** tetapkan kebutuhan suara, provider, kandidat voice, delivery, tempo, intonasi, jeda, dan perubahan emosi. Gunakan kembali voice yang sudah disetujui.
-**Selesai jika:** `konsep-audio.md` mencatat kebutuhan dan keputusan voice, atau penggunaan ulang voice yang telah disetujui.
+**Tujuan:** menentukan identitas suara serta gaya penyampaian sebelum file TTS difinalkan.
 
-### T06 — Naskah TTS per provider
+**Fungsi:** setelah T04 berstatus NASKAH_FINAL, tetapkan kebutuhan suara, provider, kandidat voice, delivery, tempo, intonasi, jeda, dan perkembangan emosi. Gunakan kembali voice yang telah disetujui; jika belum ada, siapkan shortlist berdasarkan katalog yang benar-benar dibaca dan tunggu pilihan pengguna. Keputusan voice tidak boleh ditebak atau dianggap disetujui karena ada rekomendasi.
 
-**Tujuan:** menyiapkan teks yang dimasukkan ke layanan text-to-speech.
-**Fungsi:** turunkan teks dari naskah master sesuai provider. Adaptasi lisan boleh selama fakta, makna, kronologi, dan sebab-akibat tetap setia. Pisahkan arahan delivery dari teks yang dibacakan.
-**Selesai jika:** file provider lengkap, format benar, teks ucapan disetujui, dan perbedaan terhadap naskah master diperiksa.
+**Selesai jika:** konsep-audio.md mencatat kebutuhan dan keputusan voice yang disetujui, atau penggunaan ulang voice yang telah disetujui sebelumnya.
 
-### T07 — Arahan visual per adegan
+### T06 — Naskah TTS per provider dan audit skill
 
-**Tujuan:** menerjemahkan narasi final menjadi rencana visual.
-**Fungsi:** buat `generate-video/arahan-video.md` dengan urutan adegan, fungsi, kutipan narasi persis, timing, subjek/aksi, lokasi/properti, kamera, transisi, dan batasan fakta.
-**Selesai jika:** semua narasi tercakup, kutipan identik, visual mendukung cerita, dan kontinuitas jelas.
+**Tujuan:** menyiapkan seluruh input TTS berdasarkan naskah final dan memastikan setiap provider mengikuti skill audio serta dokumentasi resminya.
 
-### T08 — Arahan animasi dan audio pendukung
+**Fungsi:** setelah T04 NASKAH_FINAL dan keputusan voice T05 tersedia, turunkan teks dari naskah master untuk setiap provider. Terapkan dan audit menggunakan skill .agents/skills/khusus-repo/audio-voice-over/SKILL.md; periksa kesetiaan fakta/makna, kelancaran lisan, pemisahan Style instructions: dan Text: Google AI Studio, konsistensi narasi antar-provider, tag resmi, sintaks, serta pemisahan instruksi delivery dari teks yang dibacakan. Baca dokumentasi/tag provider yang relevan. Jangan masukkan arahan video, musik, ambience, SFX adegan, atau catatan editing ke teks TTS.
 
-**Tujuan:** merencanakan gerak dan suara tambahan tanpa menggandakan storyboard.
-**Fungsi:** isi `generate-video/arahan-animasi.md` dengan gerak, musik, ambience, SFX, sinkronisasi, dan mixing. Pemicu SFX yang mengikuti ucapan tetap ditetapkan pada arahan video.
-**Selesai jika:** arahan pelengkap selaras; yang tidak diperlukan diberi alasan.
+**Selesai jika:** semua file provider yang dibutuhkan lengkap, seluruh teks ucapan konsisten dan setia pada naskah master, arahan/tag sesuai skill dan dokumentasi provider, serta hasil audit teks dicatat. Status ini tidak menyatakan audio sudah digenerate atau didengarkan.
+
+### T07 — Arahan video dan audit skill
+
+**Tujuan:** menerjemahkan naskah dan teks TTS final menjadi storyboard tertulis yang akurat, dapat diproduksi, dan sinkron dengan ucapan.
+
+**Fungsi:** kerjakan setelah T06 selesai. Susun atau periksa generate-video/arahan-video.md menggunakan skill .agents/skills/khusus-repo/arahan-video/SKILL.md. Periksa cakupan seluruh narasi, kutipan persis terhadap teks yang benar-benar akan diucapkan, urutan adegan, fungsi, timing perkiraan, subjek/aksi, lokasi/properti, kamera, transisi, kontinuitas, prompt, batas fakta, serta pemicu SFX yang harus tepat mengikuti kata/frasa narator. Jika adaptasi TTS mengubah diksi, pastikan kutipan/timing storyboard tetap cocok dengan teks lisan final dan tidak menyimpang dari makna naskah master.
+
+**Selesai jika:** semua narasi tercakup, kutipan/timing cocok dengan teks ucapan final, storyboard mematuhi skill arahan video, serta temuan dan hasil pemeriksaan dicatat.
+
+### T08 — Arahan animasi/audio dan audit skill
+
+**Tujuan:** melengkapi storyboard dengan gerak dan rancangan audio adegan tanpa menduplikasi atau bertentangan dengan arahan video.
+
+**Fungsi:** kerjakan setelah T07 selesai. Susun atau periksa generate-video/arahan-animasi.md menggunakan skill .agents/skills/khusus-repo/arahan-animasi/SKILL.md. Periksa perilaku gerak, musik, ambience, SFX umum, realisasi teknis SFX terikat narasi, sinkronisasi, level, fade, transisi, dan mixing. Titik pemicu SFX yang harus mengikuti kata/frasa narator tetap ditentukan di arahan-video.md; dokumen animasi/audio tidak boleh menggesernya. Tandai elemen yang memang tidak diperlukan dengan alasan.
+
+**Selesai jika:** arahan pelengkap mematuhi skill, selaras dengan arahan video dan narasi, tidak menduplikasi storyboard, serta hasil pemeriksaan dicatat.
 
 ### T13 — Penyiapan teks subtitle/caption
 
@@ -143,11 +172,13 @@ Secara default, jangan memasukkan CTA lisan seperti permintaan like/subscribe/ko
 
 **Selesai jika:** alasan Like, alasan Subscribe, dan pemicu komentar atau alasan tidak menggunakannya dicatat pada bagian T19 di `task.md`; semuanya sesuai isi dan kemampuan channel, tanpa klaim performa yang dijamin.
 
-### T09 — Audit kesiapan sebelum generate
+### T09 — Audit akhir kesiapan sebelum generate
 
-**Tujuan:** mencegah produksi media dimulai dari materi yang belum siap.
-**Fungsi:** jalankan `/audit-konten` sebagai gerbang terakhir pra-produksi setelah T05, T06, T07, T08, T13, T16, dan T19 selesai. Periksa riset, kerangka, naskah master, keputusan voice, seluruh naskah TTS per provider, arahan video/animasi/audio, teks subtitle/caption, metadata draft, dan strategi respons penonton. T09 wajib LULUS sebelum T10 atau T12 dimulai.
-**Selesai jika:** semua pemeriksaan wajib LULUS, tidak ada konflik/keputusan tertunda, dan bukti audit tercatat.
+**Tujuan:** menjadi gerbang terakhir setelah seluruh persiapan dan pemeriksaan skill selesai, agar tidak perlu mengulang generate akibat dokumen yang berubah.
+
+**Fungsi:** jalankan /audit-konten setelah T02 putaran tambahan dan rekomendasi selesai, T04 naskah final lulus skill, T05 keputusan voice disetujui, T06 seluruh TTS lulus skill audio, T07 arahan video lulus skill, T08 arahan animasi/audio lulus skill, serta T13, T16, dan T19 selesai. Audit memeriksa keselarasan dokumen secara keseluruhan; command ini bersifat pemeriksaan, bukan tempat melakukan riset tambahan atau mengubah naskah. T09 wajib LULUS sebelum T10 atau T12 dimulai.
+
+**Selesai jika:** seluruh pemeriksaan wajib LULUS, tidak ada konflik/keputusan tertunda, dan bukti audit akhir tercatat.
 
 ### T10 — Generate audio voice-over
 
@@ -197,9 +228,12 @@ Definisi views publik, engaged views, stayed to watch, dan cara membaca like rat
 
 ## Dependensi dan pembukaan ulang
 
-- T01 mendahului T02–T04; T02 menjadi dasar T03 dan T04.
-- T04 harus final sebelum T05–T08, T13, dan T19 difinalkan.
-- T05 (konsep audio/voice), T06 (seluruh teks TTS per provider), T07 (arahan video), T08 (arahan animasi/audio), T13 (teks subtitle/caption), T16 (metadata draft), dan T19 (strategi respons) wajib selesai sebelum T09.
+- T01 mendahului riset awal T02, T03, dan draf T04. Riset awal T02 menjadi dasar T03 dan T04 draf.
+- Setelah T04 draf tersedia, T02 wajib diulang untuk riset tambahan, pembaruan riset-sumber.md, penyelarasan sumber kerangka, dan rekomendasi pengayaan naskah. T04 tidak boleh ditandai final sebelum putaran ini selesai dan keputusan pengguna atas rekomendasi dicatat.
+- T04 final harus lulus skill naskah sebelum T05 dan T19 difinalkan.
+- T05 (keputusan voice) mendahului T06; T06 wajib lulus skill audio-voice-over sebelum T07.
+- T07 wajib lulus skill arahan video sebelum T08; T08 wajib lulus skill arahan animasi/audio.
+- T13 (teks subtitle/caption), T16 (metadata draft), dan T19 (strategi respons) juga wajib selesai sebelum T09.
 - T09 adalah gerbang akhir pra-produksi dan wajib LULUS sebelum T10 atau T12.
 - T10 generate audio dilakukan setelah T09; T12 generate visual/video dilakukan setelah audio final agar arahan dan durasi media tidak perlu bolak-balik diubah.
 - T11 dan T15 `TIDAK BERLAKU`; keduanya bukan pekerjaan aktif maupun gerbang produksi.
@@ -212,9 +246,11 @@ Definisi views publik, engaged views, stayed to watch, dan cara membaca like rat
 1. Identifikasi folder dan jenis konten; sebelum menyalin template atau membuat task.md baru, muat pemeliharaan-template dan pastikan template aktif sudah sesuai.
 2. Baca `task.md`; bila belum ada, gunakan `/siapkan-task-konten`.
 3. Periksa dokumen teks dan data yang tersedia; untuk pemeriksaan media aktual, jangan membuka atau memutarnya. Catat hanya hasil yang dilaporkan pengguna/operator.
-4. Setelah T04 final, selesaikan T05–T08, T13, T16, dan T19. Jangan generate audio atau video selama dokumen pra-produksi masih disusun atau direvisi.
-5. Jalankan T09 hanya setelah semua dokumen pra-produksi lengkap; T09 LULUS menjadi izin mulai generate.
-6. Setelah T09 LULUS, lakukan T10 generate audio, lalu T12 generate visual/video setelah audio final; lanjutkan T14 editing.
+4. Setelah draf T04 tersedia, ulangi T02 untuk riset tambahan; tambahkan bukti yang telah diperiksa ke riset-sumber.md, lalu sampaikan rekomendasi pengayaan naskah tanpa mengedit sebelum persetujuan.
+5. Setelah keputusan rekomendasi selesai, audit dan finalkan T04 memakai skill naskah; lalu selesaikan T05/T06 dengan audit skill audio, T07 dengan audit skill arahan video, dan T08 dengan audit skill arahan animasi/audio.
+6. Selesaikan T13, T16, dan T19 sebelum menjalankan T09. Jangan generate audio atau video selama dokumen pra-produksi masih disusun atau direvisi.
+7. Jalankan T09 hanya setelah semua dokumen pra-produksi lengkap; T09 LULUS menjadi izin mulai generate.
+8. Setelah T09 LULUS, lakukan T10 generate audio, lalu T12 generate visual/video setelah audio final; lanjutkan T14 editing.
 7. Sebelum mengakhiri pekerjaan, jalankan prosedur **Sinkronisasi wajib**: perbarui seluruh baris task yang terdampak, ringkasan operasional, task berikutnya, hambatan, dan tanggal pembaruan.
 8. Setelah audit, sinkronkan T09 serta task dokumen yang diperiksa; buka kembali task turunan yang terdampak perubahan.
 9. Laporkan kesiapan hanya untuk tahap yang seluruh task wajibnya selesai.
@@ -244,7 +280,7 @@ Definisi views publik, engaged views, stayed to watch, dan cara membaca like rat
 3. Setiap pekerjaan pada konten wajib membaca dan menyinkronkan `task.md` sebelum pekerjaan dilanjutkan dan sebelum pekerjaan diakhiri; pembaruan tidak menunggu permintaan khusus pengguna.
 4. Status, bukti, ringkasan operasional, satu task berikutnya, dan hambatan diperbarui setelah perubahan artefak, audit, revisi, keputusan, kegagalan, atau konfirmasi progres.
 5. Keberadaan artefak tidak sama dengan kelulusan audit.
-6. Semua dokumen pra-produksi (T05, T06, T07, T08, T13, T16, T19) wajib final sebelum T09. Audit pra-generate wajib LULUS sebelum generate audio/visual; jangan generate untuk menguji draft.
+6. Setelah draf naskah, wajib lakukan putaran riset tambahan dan sampaikan rekomendasi pengayaan sebelum audit final naskah. Naskah master, semua TTS per provider, arahan video, dan arahan animasi/audio harus diperiksa terhadap skill pemilik masing-masing sebelum T09. Audit pra-generate wajib LULUS sebelum generate audio/visual; jangan generate untuk menguji draft.
 7. T13 hanya memeriksa atau menyiapkan teks subtitle/caption terhadap naskah/TTS tertulis. Kilo tidak memeriksa audio/video atau sinkronisasi aktual.
 8. Semua media serta file editing disimpan di luar repository.
 9. T15 `TIDAK BERLAKU` untuk Kilo dan bukan gerbang produksi/publikasi. Status T10, T12, dan T14 hanya diperbarui berdasarkan konfirmasi pengguna; publikasi selesai hanya setelah T17 memiliki bukti.
