@@ -1,7 +1,11 @@
 ---
 name: naskah
 description: >-
-  Gunakan saat menyusun, menulis, merevisi, atau memeriksa naskah voice-over YouTube Shorts maupun video panjang, termasuk meracik bahan mentah, menyusun hook, perkembangan, payoff, ritme, dan kelayakan narasi saat didengar. Skill ini mengatur akurasi klaim, gaya tutur, tanda baca, durasi, struktur cerita, dan konsistensi naskah dengan kerangka serta riset. Untuk Shorts, naskah memakai komposisi mikro dengan label fungsi seperti [HOOK], [OPEN LOOP], [RE-HOOK], [MINI PAYOFF], dan [PAYOFF UTAMA] yang diletakkan tepat sebelum segmen terkait; label bukan bagian ucapan dan harus dibuang saat menyiapkan teks provider TTS. Untuk video panjang, skill ini mempertahankan struktur pembahasan bertahap serta format arsip yang sudah berlaku; pengaturan voice/provider dan tag audio mengikuti skill `audio-voice-over`.
+  Gunakan saat menyusun, menulis, meracik, merevisi, mengaudit, atau memeriksa naskah voice-over YouTube Shorts maupun video panjang legacy, termasuk mengolah bahan riset dan kerangka menjadi narasi serta menyiapkan naskah.md.
+  Skill ini mengatur workflow dari pemilihan poin penting, penentuan inti dan urutan cerita, pemilihan hook utama, evaluasi kebutuhan re-hook, perencanaan payoff, hingga audit hubungan rasa penasaran dengan jawabannya.
+  Untuk Shorts, komposisi micro-storytelling dan label fungsi mengikuti kebutuhan cerita, bukan jumlah atau urutan tetap; label non-ucapan dihapus saat menyiapkan teks TTS.
+  Skill ini juga menjaga akurasi klaim, gaya tutur, ritme, tanda baca, durasi, serta konsistensi naskah dengan kerangka dan riset.
+  Pengaturan voice, provider, dan tag audio mengikuti skill audio-voice-over.
 metadata:
   scope: khusus-repo
   category: audio-production
@@ -45,7 +49,7 @@ Pada kedua format, jangan masukkan label struktur ke teks yang dikirim ke provid
 
 - Pilih satu gagasan utama untuk satu video; tentukan sudut cerita sebelum menulis.
 - Hook: mulai dengan fakta paling menarik, konflik, konsekuensi, kejanggalan, atau pertanyaan spesifik; dalam 1–3 detik penonton harus tahu alasan terus menonton; hindari salam, perkenalan kanal, dan pengantar umum; pastikan janji hook dibayar oleh isi dan penutup.
-- Komposisi cerita: susun bagian-bagian kecil berdasarkan fungsi dan kebutuhan cerita. Untuk Shorts, gunakan micro-storytelling: hook membuka perhatian; open loop dapat menanam pertanyaan; konteks memberi bekal minimum; reveal/bukti menambah informasi; re-hook membuka alasan baru untuk menyimak; mini payoff memberi kepuasan parsial; eskalasi menambah bobot; payoff utama membayar janji atau pertanyaan utama; penutup memberi kesan bila diperlukan. Ini pilihan fungsi, bukan urutan atau daftar wajib.
+- Komposisi cerita: susun bagian-bagian kecil berdasarkan fungsi dan kebutuhan cerita. Untuk Shorts, gunakan micro-storytelling: hook membuka perhatian; open loop dapat menanam pertanyaan; konteks memberi bekal minimum; reveal/bukti menambah informasi; re-hook memperbarui atau memperkuat rasa penasaran agar penonton mengikuti tahap berikutnya; mini payoff memberi kepuasan parsial; eskalasi menambah bobot; payoff utama membayar janji atau pertanyaan utama; penutup memberi kesan bila diperlukan. Ini pilihan fungsi, bukan urutan atau daftar wajib.
 - Naskah padat tetapi tidak terasa daftar fakta; setiap kalimat membantu alur, memperjelas fakta, membangun ketegangan wajar, atau mengantar payoff; hindari pengulangan dan kalimat pengisi; biarkan cerita mengalir alami; hindari CTA lisan yang memutus alur.
 - Pisahkan fakta terverifikasi, interpretasi, dugaan, legenda, dan informasi yang diperdebatkan; gunakan sumber primer bila tersedia dan bandingkan beberapa sumber independen yang kredibel; periksa tanggal, nama, lokasi, istilah, angka, kutipan, dan konteks sumber; jangan ubah dugaan menjadi kepastian demi dramatisasi; jika sumber berbeda, jelaskan proporsional atau hindari klaim yang tidak dapat dipastikan.
 - Ejaan dan bahasa: periksa typo, kata terduplikasi/tertinggal, ejaan, imbuhan, kata depan, bentuk kata, tata bahasa, rujukan kata ganti, kejelasan kalimat, kapitalisasi, dan konsistensi istilah; jangan membakukan nama atau istilah resmi tanpa verifikasi.
@@ -163,7 +167,7 @@ Tanda baca berfungsi sebagai arahan pembacaan: jeda, intonasi, penekanan, arah p
 - `[HOOK]` — pembuka spesifik yang segera memberi alasan untuk menonton.
 - `[OPEN LOOP]` — pertanyaan atau informasi yang sengaja belum lengkap dan akan dibayar kemudian.
 - `[KONTEKS]` — latar minimum agar penonton memahami cerita.
-- `[RE-HOOK]` — fakta, kontras, perubahan, atau pertanyaan baru yang membuka alasan lanjutan untuk menyimak.
+- `[RE-HOOK]` — bagian yang memperbarui atau memperkuat rasa penasaran agar penonton ingin mengikuti tahap cerita berikutnya; dapat memakai fakta, kontras, perubahan, konsekuensi, atau pertanyaan yang relevan dan tidak harus membuka misteri baru.
 - `[REVEAL]` / `[BUKTI]` — pengungkapan atau bukti yang mengembangkan pemahaman.
 - `[MINI PAYOFF]` — jawaban atau kepuasan parsial sebelum bagian cerita berikutnya.
 - `[ESKALASI]` — perkembangan yang menambah bobot, konsekuensi, atau kompleksitas.
@@ -207,18 +211,101 @@ Berlaku untuk naskah panjang dan pendek, serta bahan mentah/dialog yang perlu di
 
 ## Alur kerja
 
-1. Pahami brief, audiens, tujuan, satu pesan utama (untuk pendek), batas cakupan.
-2. Riset & verifikasi klaim faktual via `verifikasi-fakta-dan-sumber`. Bila pengguna memberi info untuk ditambah, ikuti **Menambahkan informasi dari pengguna**; jangan menulis ulang naskah sebelum bukti dan persetujuan. Setelah persetujuan, perbarui naskah dan riset bersamaan; perbarui `kerangka.md` bila struktur/alur berubah.
-3. Tentukan apakah naskah panjang atau pendek; susun kerangka dan urutan pembahasan.
-4. Susun naskah dari pembuka hingga kesimpulan (panjang) atau hook hingga inti/kesimpulan (pendek).
-5. Periksa transisi dan hubungan antarbagian/antarkalimat.
-6. Periksa setiap paragraf/bagian dari perspektif pendengar audio.
-7. Periksa ritme suara: variasi panjang kalimat, jeda, intonasi, dan penekanan berdasarkan susunan kata serta tanda baca.
-8. Periksa durasi, pengulangan, istilah, angka, pengucapan, dan potensi kesalahan pembacaan.
-9. Lakukan peracikan final: rapikan kata, susunan, transisi, emosi, tempo, jeda, penekanan tanpa mengubah maksud.
-10. Periksa tanda baca ekspresif satu per satu: apakah setiap tanda baca membantu pembacaan, apakah berlebihan, apakah pola monoton. Untuk video pendek, pastikan tidak ada elipsis.
-11. Finalkan teks ucapan saja dan tandai status `NASKAH_FINAL` di catatan kerja di luar file voice.
-12. Jangan membuat/memperbarui arahan video selama naskah masih direvisi. Setelah arahan video dibuat, setiap revisi naskah membatalkan kelulusan analisis keselarasan; perbarui bagian visual terdampak dan audit ulang sebelum generate.
+### Workflow penyusunan naskah Shorts (jalur aktif)
+
+Ikuti urutan keputusan berikut. Mulailah dari memahami materi dan membangun alur cerita; jangan mulai dengan memaksakan hook, re-hook, jumlah segmen, atau pola yang sama pada setiap video. Tujuan workflow ini adalah menghasilkan cerita yang jelas dan menjaga perhatian melalui perkembangan yang benar-benar terjadi.
+
+1. **Periksa masukan dan bahan yang tersedia.**
+   - Baca brief, kerangka, riset-sumber, task, dan catatan revisi yang tersedia pada folder konten.
+   - Terapkan pelajaran terdahulu yang relevan; jangan memaksakan catatan yang tidak sesuai.
+   - Pastikan klaim faktual telah ditangani melalui skill verifikasi-fakta-dan-sumber. Jangan memakai klaim yang belum didukung hanya karena berpotensi menjadi hook.
+   - Pastikan tujuan, audiens, satu pesan utama, batas cakupan, dan batas durasi dipahami.
+   - Hasil tahap ini: kumpulan bahan yang dapat dipakai dan batas cerita yang jelas.
+
+2. **Identifikasi dan seleksi poin penting.**
+   - Ekstrak peristiwa, fakta, tokoh, perubahan, sebab-akibat, konflik, konsekuensi, dan bukti yang membentuk cerita.
+   - Pisahkan poin utama yang diperlukan untuk memahami cerita dari poin pendukung yang memperkuatnya.
+   - Singkirkan pengulangan, detail yang tidak mendukung sudut cerita, dan informasi yang belum layak disajikan sebagai fakta.
+   - Jangan menulis hook dulu pada tahap ini.
+   - Hasil tahap ini: daftar poin penting yang sudah dipilih dan memiliki dasar informasi.
+
+3. **Tentukan inti dan sudut cerita.**
+   - Rumuskan apa yang sebenarnya diceritakan dalam satu pesan utama.
+   - Tentukan perubahan, persoalan, kejanggalan, konflik, konsekuensi, atau hal paling bernilai yang membuat cerita layak diikuti.
+   - Pastikan semua poin utama mendukung inti tersebut. Bila materi mengandung beberapa cerita yang berdiri sendiri, pertimbangkan pemisahan sudut sesuai aturan produksi; jangan mencampur banyak pesan ke satu Shorts.
+   - Hasil tahap ini: inti cerita dan arah penyampaiannya.
+
+4. **Susun urutan alur dari poin penting.**
+   - Atur poin agar hubungan antarbagiannya dapat diikuti: kronologi, sebab-akibat, perubahan situasi, pengungkapan bertahap, atau susunan lain yang paling jelas dan tetap akurat.
+   - Tentukan konteks minimum yang perlu diketahui penonton sebelum memahami perkembangan berikutnya.
+   - Pastikan setiap tahap membawa informasi, bukti, konsekuensi, perubahan pemahaman, atau perkembangan yang diperlukan.
+   - Jangan menahan fakta penting hanya demi dramatisasi; penundaan pengungkapan harus memiliki alasan cerita.
+   - Hasil tahap ini: perjalanan cerita dari pembuka sampai penyelesaian, sebelum kalimat narasi ditulis.
+
+5. **Pilih hook utama setelah keseluruhan alur terlihat.**
+   - Tinjau inti dan urutan cerita, lalu pilih fakta, konflik, konsekuensi, kejanggalan, kontras, atau pertanyaan paling kuat yang benar-benar didukung materi.
+   - Hook harus mewakili janji utama cerita dan memberi alasan yang jelas untuk terus menonton.
+   - Pastikan bagian akhir cerita memiliki informasi yang dapat memenuhi janji tersebut. Hindari pembuka yang lebih besar daripada bukti atau isi sebenarnya.
+   - Untuk Shorts, perhatikan standar pembuka 0–3 detik tanpa memaksa semua hook berbentuk pertanyaan.
+   - Hasil tahap ini: hook utama yang terhubung dengan inti dan penyelesaian cerita.
+
+6. **Evaluasi kebutuhan re-hook di sepanjang alur.**
+   - Telusuri narasi dari satu tahap ke tahap berikutnya. Nilai apakah perkembangan cerita yang sedang disampaikan sudah cukup membuat penonton ingin mengikuti kelanjutannya.
+   - Tambahkan re-hook hanya ketika diperlukan untuk memperbarui atau memperkuat rasa penasaran dan mendorong penonton mengikuti tahap cerita berikutnya.
+   - Re-hook harus terhubung dengan hook utama atau perkembangan cerita yang relevan. Bentuknya dapat berupa fakta baru, kontras, perubahan, konsekuensi, pengungkapan sebagian, atau pertanyaan; tidak harus selalu membuka misteri baru.
+   - Setelah re-hook, narasi berikutnya harus benar-benar mengembangkan hal yang dijanjikan atau diarahkan oleh re-hook tersebut.
+   - Jangan membuat re-hook hanya sebagai kalimat dramatis, pertanyaan kosong, atau transisi yang tidak menambah alasan untuk menyimak.
+   - Jumlah dan posisi re-hook tidak ditetapkan. Boleh berulang, hanya sekali, atau tidak diperlukan jika perkembangan cerita sudah cukup kuat. Jangan memasang re-hook pada setiap paragraf atau pada jarak yang seragam.
+   - Hasil tahap ini: titik re-hook yang memang diperlukan, beserta alasan dan perkembangan cerita yang mengikutinya.
+
+7. **Rencanakan payoff dan penyelesaian rasa penasaran.**
+   - Periksa janji hook utama serta rasa penasaran yang sengaja dibangun oleh re-hook atau open loop.
+   - Untuk setiap rasa penasaran yang bermakna, tentukan bagian cerita yang akan memberi jawaban, pengungkapan, akibat, atau penyelesaian yang sesuai.
+   - Beberapa rasa penasaran boleh tetap terbuka bersamaan dan dijawab pada tahap berbeda. Jawaban juga boleh diberikan bertahap; satu payoff dapat menyelesaikan lebih dari satu rasa penasaran.
+   - Selama jawaban ditunda, narasi tetap harus memberi perkembangan yang bernilai. Jangan menumpuk pertanyaan tanpa informasi baru atau menunda jawaban hanya untuk memperpanjang video.
+   - Pastikan payoff utama memenuhi janji utama cerita. Jika suatu rasa penasaran tidak memiliki jawaban yang didukung bukti, ubah cara membukanya, berikan batas kepastian, atau hilangkan janji tersebut.
+   - Catat hubungan pembuka dan penyelesaiannya seperlunya pada kerangka atau catatan kerja yang sudah tersedia. Jangan membuat file baru hanya untuk memetakan hook-payoff.
+   - Hasil tahap ini: jalur penyelesaian yang jelas untuk rasa penasaran utama dan pendukung.
+
+8. **Tulis narasi lengkap mengikuti alur yang sudah dirancang.**
+   - Rangkai poin penting menjadi ucapan yang alami, runtut, dan nyaman didengar.
+   - Bangun transisi yang membuat hubungan antartahap terasa wajar. Narasi tidak harus selalu dramatis; bagian penjelas tetap perlu memberi informasi yang jelas.
+   - Setiap segmen harus mendukung inti cerita, memberi nilai, mengembangkan perkembangan sebelumnya, atau membawa penonton menuju tahap berikutnya.
+   - Gunakan label fungsi yang sudah tersedia pada Naskah Berstruktur hanya ketika label tersebut membantu memahami fungsi segmen. Jangan menganggap seluruh daftar label wajib dipakai.
+   - Jangan menambahkan istilah, label, urutan, atau definisi elemen narasi baru sebagai standar tanpa membahas dan menyepakatinya terlebih dahulu.
+   - Hasil tahap ini: draf Naskah Berstruktur yang utuh.
+
+9. **Audit hubungan hook, perkembangan narasi, dan payoff.**
+   - Baca naskah dari awal sampai akhir seolah-olah pendengar belum mengetahui ceritanya.
+   - Telusuri setiap hook, re-hook, dan open loop yang benar-benar membangun rasa penasaran: di bagian mana dibuka, bagaimana narasi mengembangkannya, dan di bagian mana diselesaikan.
+   - Tandai dan perbaiki masalah berikut:
+     - rasa penasaran yang tidak mendapatkan jawaban atau penyelesaian;
+     - jawaban ada, tetapi tidak memenuhi janji yang dibangun;
+     - jawaban terlalu lama ditunda tanpa perkembangan yang bernilai;
+     - re-hook menjanjikan sesuatu yang tidak dikembangkan oleh narasi berikutnya;
+     - hook tidak sesuai dengan inti atau bukti cerita;
+     - beberapa rasa penasaran membuat cerita kehilangan arah utama.
+   - Periksa juga akurasi, kelogisan urutan, kecukupan konteks, transisi, pengulangan, kepadatan, durasi, gaya tutur, dan kenyamanan saat dibacakan.
+   - Jika masalah berada pada alur, perbaiki urutan atau pemilihan poin; jangan otomatis menambah hook baru sebagai solusi.
+   - Hasil tahap ini: naskah yang alurnya jelas, rasa penasarannya terjaga, dan janji ceritanya dibayar.
+
+10. **Finalisasi naskah.**
+    - Periksa kembali label non-ucapan dan pastikan format Naskah Berstruktur sesuai aturan.
+    - Jika perubahan naskah mengubah struktur atau urutan cerita, perbarui kerangka.md agar tetap sesuai.
+    - Siapkan teks provider TTS dengan membuang label dan mempertahankan kata, urutan, serta tanda baca narasi secara persis, mengikuti skill audio-voice-over.
+    - Tandai status NASKAH_FINAL di catatan kerja di luar file voice.
+    - Jangan mulai membuat atau memperbarui arahan video selama naskah masih direvisi. Jika naskah berubah setelah arahan tersedia atau audit keselarasan lulus, ikuti aturan pembatalan status dan audit ulang.
+
+### Video panjang legacy
+
+Untuk materi video panjang yang memang diminta secara eksplisit, pertahankan format Peta Struktur Cerita dan Naskah TTS. Baca brief, kerangka, serta riset; susun perkembangan pembahasan secara bertahap; tentukan pembuka, konteks, pendalaman, penjelasan atau puncak utama, dan penyelesaian secara proporsional; lalu tulis dan audit naskah sebagai satu alur utuh. Jangan menerapkan batas hook 0–3 detik, label Shorts, atau pola mikro Shorts secara otomatis pada video panjang. Pertahankan model arsip dan ketentuan video panjang yang sudah berlaku.
+
+### Batas workflow
+
+- Workflow ini mengatur proses penyusunan narasi, bukan menggantikan workflow produksi Shorts secara keseluruhan.
+- Definisi formal, daftar label, dan taksonomi elemen narasi tidak diperluas atau diubah hanya melalui workflow ini. Pembaruan definisi atau istilah harus dibahas dan disepakati terlebih dahulu.
+- Tidak ada jumlah hook, re-hook, open loop, mini payoff, atau jarak kemunculan yang diwajibkan.
+- Jangan membuat file tambahan untuk workflow ini. Gunakan kerangka dan catatan kerja yang sudah menjadi bagian proses produksi.
 
 ## Catatan revisi dan pembelajaran per konten
 
@@ -257,7 +344,7 @@ Format entri yang disarankan:
 
 ## Pemeriksaan akhir
 
-Naskah harus mudah diikuti tanpa melihat layar, cakupan cukup, tidak mengulang, tidak terasa artikel, dan tidak menyampaikan klaim melampaui bukti. Untuk Shorts, periksa satu pesan utama, hook 0–3 detik, komposisi segmen mikro yang fungsional, variasi re-hook/mini payoff hanya bila relevan, payoff utama yang membayar janji cerita, serta tidak ada pengisi atau elipsis. Setiap segmen harus menambah nilai atau mengantar perkembangan berikutnya; tidak semua kalimat harus dramatis. `naskah.md` Shorts memakai `Naskah Berstruktur` dengan label non-ucapan sebelum segmen; teks provider dibuat dengan membuang label dan mempertahankan narasi persis dalam satu blok tanpa baris kosong. `generate-aistudio.md` memakai `Style instructions:` + `Text:`, sedangkan `generate-elevenlabs.md` memakai narasi dan tag resmi inline. Untuk video panjang legacy, pertahankan `Peta Struktur Cerita` dan `Naskah TTS`. Periksa ritme dari sudut pendengar: variasi kalimat, jeda, intonasi, penekanan, serta tanda baca yang tidak berlebihan atau monoton.
+Naskah harus mudah diikuti tanpa melihat layar, cakupan cukup, tidak mengulang, tidak terasa artikel, dan tidak menyampaikan klaim melampaui bukti. Untuk Shorts, periksa satu pesan utama, hook 0–3 detik, komposisi segmen mikro yang fungsional, variasi re-hook/mini payoff hanya bila relevan, serta payoff utama yang membayar janji cerita. Telusuri setiap hook, re-hook, dan open loop yang bermakna ke bagian pengembangan dan penyelesaiannya; perbaiki rasa penasaran yang tidak terjawab, payoff yang tidak memadai, penundaan tanpa perkembangan, atau re-hook yang tidak diikuti narasi sesuai janjinya. Tidak ada pengisi atau elipsis. Setiap segmen harus menambah nilai atau mengantar perkembangan berikutnya; tidak semua kalimat harus dramatis. `naskah.md` Shorts memakai `Naskah Berstruktur` dengan label non-ucapan sebelum segmen; teks provider dibuat dengan membuang label dan mempertahankan narasi persis dalam satu blok tanpa baris kosong. `generate-aistudio.md` memakai `Style instructions:` + `Text:`, sedangkan `generate-elevenlabs.md` memakai narasi dan tag resmi inline. Untuk video panjang legacy, pertahankan `Peta Struktur Cerita` dan `Naskah TTS`. Periksa ritme dari sudut pendengar: variasi kalimat, jeda, intonasi, penekanan, serta tanda baca yang tidak berlebihan atau monoton.
 
 ## Batas repository
 
