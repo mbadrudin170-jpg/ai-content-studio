@@ -91,16 +91,17 @@ Jangan mengklaim telah memeriksa aset lokal yang tidak dapat diakses. Catat kete
 
 1. T00 menyiapkan target dan task.
 2. T01 menetapkan brief dan sudut.
-3. T02 memverifikasi fakta; T03 menyusun kerangka; T04 memfinalkan naskah.
-4. Setelah T04 final, selesaikan T19: rancang alasan Like, alasan Subscribe yang realistis, dan pemicu komentar yang relevan tanpa CTA paksa.
-5. T05–T08 menyiapkan konsep/TTS dan arahan visual.
-6. T16 menyiapkan draft metadata sebelum T09 karena audit memeriksa metadata; konfirmasi ulang setelah video final.
-7. T09 menjalankan audit. T10 dan T12 tidak boleh dimulai sebelum audit wajib LULUS.
-8. T10 mencatat generate audio berdasarkan konfirmasi pengguna; T11 `TIDAK BERLAKU` dan tidak ada pemeriksaan file audio.
-9. T12 mencatat generate visual berdasarkan konfirmasi pengguna; T13 hanya menyiapkan atau memeriksa teks subtitle/caption terhadap naskah/TTS, tanpa sinkronisasi media; T14 mencatat editing/perakitan berdasarkan konfirmasi pengguna.
-10. T15 `TIDAK BERLAKU` dan tidak ada pemeriksaan video; T17 publikasi berdasarkan instruksi pengguna; T18 evaluasi setelah data Analytics tersedia.
+3. T02 melakukan riset awal; T03 menyusun kerangka; T04 membuat draf naskah.
+4. Setelah draf tersedia, T02 diulang untuk riset tambahan. Tambahkan bukti/temuan yang benar-benar diperiksa ke riset-sumber.md yang sama, cocokkan sumber pada kerangka, dan sampaikan rekomendasi apakah naskah perlu ditambah/diperjelas/dikoreksi. Jangan mengubah naskah sebelum pengguna menyetujui usulan.
+5. Setelah keputusan rekomendasi selesai, T04 mengaudit dan memfinalkan naskah memakai skill naskah.
+6. T05 menetapkan voice; T06 menyiapkan seluruh teks TTS dan mengauditnya dengan skill audio-voice-over.
+7. Setelah T06 lulus, T07 menyusun/mengaudit arahan video; setelah T07 lulus, T08 menyusun/mengaudit arahan animasi/audio.
+8. T13 menyiapkan teks subtitle/caption, T16 menyiapkan metadata draft, dan T19 mencatat strategi respons penonton. Selesaikan semuanya sebelum T09.
+9. T09 menjalankan /audit-konten sebagai gerbang terakhir. T10 dan T12 tidak boleh dimulai sebelum audit wajib LULUS.
+10. T10 mencatat generate audio berdasarkan konfirmasi pengguna; T11 TIDAK BERLAKU. T12 mencatat generate visual setelah audio final; T13 tetap hanya mencakup teks; T14 mencatat editing/perakitan berdasarkan konfirmasi pengguna.
+11. T15 TIDAK BERLAKU; T17 publikasi berdasarkan instruksi pengguna; T18 evaluasi setelah data Analytics tersedia.
 
-Subtitle tidak boleh disalin langsung dari naskah master atau teks TTS tanpa mendengarkan audio final. Detailnya diatur skill manajemen task.
+Subtitle tidak boleh disalin langsung dari naskah master atau teks TTS tanpa mendengarkan audio final. Detail pemeriksaan media aktual dilakukan pengguna/operator; Kilo hanya memeriksa kata/ejaan sebagai teks.
 
 ## Format laporan
 
