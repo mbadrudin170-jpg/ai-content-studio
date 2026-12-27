@@ -30,13 +30,13 @@ Saat command `/audit-konten` dijalankan, sebelum audit isi dimulai wajib disiapk
 
 ## Tujuan
 
-File di dalam `naskah-generate-audio/` adalah **input generate TTS**. Untuk Google AI Studio, file `generate-aistudio.md` memisahkan arahan style/delivery dari teks yang dibacakan melalui dua bagian berlabel: `Style instructions:` dan `Text:`. Arahan dipilih berdasarkan situasi, konteks, tujuan narasi, suasana adegan, dan perkembangan emosi cerita. Jangan membuat arahan baru untuk setiap kalimat atau membagi naskah menjadi segmen tetap. Untuk provider lain, gunakan kontrol style global/arahan resmi atau tag inline sesuai mekanisme masing-masing.
+File di dalam `naskah-generate-audio/` adalah **input generate TTS**. Untuk Google AI Studio, `generate-aistudio.md` memisahkan arahan style dari teks yang dibacakan menggunakan pasangan `Style instructions:` dan `Text:`. Pasangan ini boleh diulang untuk beberapa potongan narasi agar delivery berubah sesuai konteks, termasuk pada tingkat kalimat, frasa, atau kata tertentu. Jangan menganggap semua model atau tampilan AI Studio menerima beberapa pasangan dalam satu generasi: uji format pada model/antarmuka aktif; bila hanya satu pasangan yang didukung, hasilkan tiap potongan sebagai generasi terpisah dengan voice dan pengaturan dasar yang sama, lalu gabungkan secara berurutan. Untuk provider lain, gunakan kontrol resmi yang sesuai.
 
-`naskah.md` adalah naskah master yang memiliki `Peta Struktur Cerita` dan bagian `Naskah TTS`. Bagian `Text:` pada `generate-aistudio.md` diturunkan hanya dari `Naskah TTS`, dengan penyesuaian diksi, susunan, panjang kalimat, dan tanda baca agar alami saat diucapkan; peta struktur tidak boleh ikut dibacakan. Teks yang dibacakan pada file provider harus identik dengan bagian `Text:` dari `generate-aistudio.md`; arahan style tidak ikut dibacakan dan ditentukan dari situasi narasi secara utuh. Tag resmi hanya digunakan sesuai kebutuhan serta dukungan provider. Folder `tag/` adalah dokumentasi referensi resmi, bukan teks yang dibacakan.
+`naskah.md` adalah naskah master yang memiliki `Peta Struktur Cerita` dan bagian `Naskah TTS`. Seluruh bagian `Text:` dalam `generate-aistudio.md` diturunkan berurutan hanya dari `Naskah TTS`, dengan penyesuaian diksi, susunan, panjang kalimat, dan tanda baca agar alami saat diucapkan; peta struktur tidak boleh ikut dibacakan. Gabungan seluruh bagian `Text:` harus mempertahankan narasi lengkap tanpa perubahan fakta, makna, atau urutan. Arahan `Style instructions:` tidak ikut dibacakan. Untuk AI Studio, utamakan pasangan style-teks per bagian dan jangan memakai tag inline sebagai keharusan. Folder `tag/` tetap menjadi dokumentasi referensi resmi jika suatu provider/model memang memerlukan atau pengguna meminta tag.
 
 ## Peran AI
 
-Bertindak sebagai penghubung antara naskah final, situasi cerita, dokumentasi resmi provider, dan generator TTS. Jangan mengubah fakta atau makna naskah master; adaptasi lisan hanya dilakukan di bagian `Text:` `naskah-generate-audio/generate-aistudio.md`; jangan mengarang tag atau mencampur format antarprovider. Pilih arahan style yang membuat penyampaian mengikuti situasi dan perkembangan cerita secara alami, tanpa pemenggalan mekanis. Pastikan teks ucapan terpisah dari arahan style; JSON/API, metadata teknis, dan arahan visual tidak boleh masuk ke bagian `Text:` yang dibacakan.
+Bertindak sebagai penghubung antara naskah final, situasi cerita, dokumentasi resmi provider, dan generator TTS. Jangan mengubah fakta atau makna naskah master; adaptasi lisan hanya dilakukan pada bagian `Text:`; jangan mengarang tag atau mencampur format antarprovider. Susun arahan style secara detail dan arahkan perubahan delivery pada bagian kalimat/frasa/kata yang benar-benar membutuhkannya. Untuk AI Studio, gunakan pasangan `Style instructions:` + `Text:` yang berulang sebagai pendekatan utama tanpa tag inline; uji dukungan format pada antarmuka/model aktif dan gunakan generasi terpisah bila perlu. JSON/API, metadata teknis, dan arahan visual tidak boleh masuk ke teks yang dibacakan.
 
 ## Kapan wajib digunakan
 
@@ -45,7 +45,7 @@ Wajib dibaca dan diterapkan ketika:
 - menyusun, memindahkan, atau memeriksa file di `naskah-generate-audio/` untuk video panjang/pendek dan provider tertentu;
 - memeriksa apakah narasi file cocok dengan `naskah.md`;
 - memeriksa atau merevisi tag TTS ekspresi, vokalisasi, delivery, pacing, karakter, atau efek suara;
-- memastikan arahan style/delivery sesuai situasi, konteks, dan perkembangan cerita, tanpa kewajiban membuat arahan baru untuk setiap kalimat atau segmen;
+- memastikan arahan style/delivery cukup detail dan dapat diterapkan pada tingkat narasi, kalimat, frasa, atau kata sesuai perubahan performa yang diperlukan;
 - memastikan tidak ada heading, metadata, instruksi pemilihan suara, atau catatan teknis di file tersebut;
 - membuat atau membandingkan lebih dari satu file `naskah-generate-audio/` untuk penyedia berbeda dan memastikan semuanya memakai arahan universal yang sama;
 - menentukan tag atau mekanisme untuk provider tertentu setelah membaca dokumentasi resminya;
@@ -54,8 +54,8 @@ Wajib dibaca dan diterapkan ketika:
 ## Sumber dan batas file
 
 - `naskah.md`: naskah master/faktual berisi `Peta Struktur Cerita` non-ucapan dan `Naskah TTS`; hanya bagian `Naskah TTS` yang menjadi sumber teks untuk adaptasi provider.
-- `naskah-generate-audio/generate-aistudio.md`: input siap-generate Google AI Studio. Berisi dua bagian berlabel: `Style instructions:` (arahan delivery kontekstual untuk seluruh narasi, tidak dibacakan) dan `Text:` (adaptasi lisan dari bagian `Naskah TTS` pada `naskah.md`). Pada bagian `Text:`, boleh menyesuaikan diksi, susunan, panjang kalimat, pengulangan yang membantu pendengaran, dan tanda baca, tetapi tidak boleh mengubah fakta, makna, kronologi, atau menambahkan klaim. Jangan menaruh label emosi, tag nonresmi, judul, metadata, atau catatan produksi di `Text:`; tag event vokal/jeda resmi Gemini hanya bila didukung dan benar-benar diperlukan.
-- `naskah-generate-audio/generate-<provider>.md`: input TTS untuk provider lain. Narasi harus identik dengan bagian `Text:` dari `generate-aistudio.md`; yang berbeda hanya mekanisme resmi provider. Google AI Studio sudah memakai `generate-aistudio.md` dengan `Style instructions:` + `Text:`. ElevenLabs memakai narasi satu blok + tag inline resmi bila diperlukan, tanpa label `Style instructions`. Provider lain memakai kontrol style global/arahan resmi atau tag resmi sesuai dokumentasinya. Jangan memaksa style per kalimat atau membagi naskah menjadi segmen tetap. Hindari judul, metadata, timestamp, nomor segmen yang tidak diperlukan, JSON/API request, arahan visual, musik, ambience, SFX adegan, dan catatan editing.
+- `naskah-generate-audio/generate-aistudio.md`: input siap-generate Google AI Studio. Gunakan satu atau beberapa pasangan `Style instructions:` dan `Text:`; setiap pasangan mengarahkan satu potongan narasi dan urutannya harus sama dengan naskah. Arahan style menjelaskan delivery potongan tersebut secara spesifik; `Text:` berisi adaptasi lisan dari `Naskah TTS`. Diksi, susunan, panjang kalimat, pengulangan yang membantu pendengaran, dan tanda baca boleh disesuaikan tanpa mengubah fakta, makna, kronologi, atau menambahkan klaim. Jangan masukkan label produksi, metadata, atau instruksi teknis ke dalam teks yang harus diucapkan. Tag inline bukan keharusan dan tidak digunakan sebagai pilihan default untuk workflow AI Studio ini.
+- `naskah-generate-audio/generate-<provider>.md`: input TTS untuk provider lain. Narasi harus mempertahankan gabungan seluruh bagian `Text:` dari `generate-aistudio.md`; sesuaikan hanya mekanisme resmi provider. ElevenLabs memakai narasi satu blok + tag inline resmi bila diperlukan, tanpa label `Style instructions`. Provider lain memakai kontrol style resmi sesuai dokumentasinya. Jangan menerapkan metode pasangan style-teks AI Studio ke provider lain tanpa dukungan nyata. Hindari judul, metadata, timestamp, nomor segmen yang tidak diperlukan, JSON/API request, arahan visual, musik, ambience, SFX adegan, dan catatan editing.
 - `tag/`: dokumentasi referensi tag resmi masing-masing provider. Dokumentasi tag tidak boleh disalin ke file siap-generate. Jangan mencampur tag antarprovider.
 - `referensi-voice.md` di root repository: katalog kandidat voice Google AI Studio yang telah dikumpulkan. Wajib dibaca sebelum merekomendasikan nama voice dari katalog tersebut. Gunakan hanya nama dan atribut yang benar-benar tercantum; jika gender, karakter, atau pitch tidak tersedia/ambigu, tandai belum terverifikasi dan jangan menebaknya.
 - `konsep-audio.md` di root folder setiap topik video panjang maupun pendek: catatan perencanaan identitas suara, shortlist kandidat yang menunggu pilihan pengguna, dan keputusan voice final. File ini bukan input TTS dan tidak ditempatkan di dalam `naskah-generate-audio/`.
@@ -71,10 +71,11 @@ Catatan: jangan memakai referensi `tag_voice.md` di root; file itu sudah tidak a
 
 - Simpan satu file per provider/situs di `<topik>/naskah-generate-audio/`. Nama baku provider utama proyek ini adalah `generate-aistudio.md` untuk Google AI Studio dan `generate-elevenlabs.md` untuk ElevenLabs. Provider tambahan menggunakan `generate-<provider>.md`.
 - Semua provider memakai teks narasi dan maksud performa yang sama; yang berbeda hanya cara memasukkan arahan ke kontrol resmi provider.
-- Tentukan style berdasarkan situasi secara menyeluruh: siapa yang berbicara, kepada siapa, tujuan penyampaian, suasana adegan, bobot informasi, dan perkembangan emosi cerita dari awal hingga akhir. Arahan harus membuat narator terdengar merespons konteks, bukan membacakan seluruh naskah dengan nada datar.
-- **Jangan membuat style wajib per kalimat dan jangan membagi naskah menjadi segmen tetap.** Berikan arahan yang sesuai dengan situasi narasi. Jelaskan perjalanan delivery secara alami, misalnya tenang ketika memberi konteks, lebih tegang ketika konflik meningkat, lebih cepat saat aksi memuncak, lalu lebih lembut ketika refleksi atau penutup—hanya bila sesuai isi cerita.
-- Arahan style boleh mencakup perubahan suasana sepanjang naskah, tetapi tidak perlu memetakan setiap kalimat, menetapkan batas segmen, atau mengulang instruksi yang sama berkali-kali. Pertahankan kesinambungan karakter suara dan biarkan teks serta tanda baca membantu model memahami konteks.
-- Untuk Google AI Studio/Gemini, gunakan `Style instructions` yang ringkas tetapi cukup kontekstual untuk teks yang digenerate, lalu masukkan seluruh naskah pada kolom `Text`. Di `generate-aistudio.md`, simpan keduanya sebagai dua bagian berlabel `Style instructions:` dan `Text:`. Arahan dapat menjelaskan bagaimana delivery berkembang mengikuti situasi cerita. Jangan menyisipkan instruksi style ke dalam teks yang dibacakan dan jangan otomatis memecah naskah menjadi beberapa generasi. Pisahkan generasi hanya bila ada batas teknis nyata, perubahan pembicara, atau kebutuhan produksi yang memang tidak dapat ditangani dalam satu generasi.
+- Tentukan style berdasarkan situasi secara menyeluruh: siapa yang berbicara, kepada siapa, tujuan penyampaian, suasana adegan, bobot informasi, karakter dasar, artikulasi, tempo, prosodi, jeda, dan perkembangan emosi dari awal hingga akhir.
+- **Arahan style wajib ditulis detail dan operasional.** Jelaskan perilaku yang dapat didengar: karakter pembawaan, kehangatan/ketegasan, energi, kejelasan artikulasi, cara menyampaikan angka/istilah, kecepatan, intonasi, penekanan, jeda, serta perubahan delivery yang relevan. Jangan hanya menulis kata sifat umum seperti "hangat", "natural", atau "santai" tanpa menjelaskan bagaimana suara harus terdengar. Detail bukan berarti membuat prompt sepanjang mungkin; hindari pengulangan dan instruksi yang bertentangan.
+- **Untuk Google AI Studio, gunakan style per bagian.** Ulangi pasangan `Style instructions:` dan `Text:` setiap kali kebutuhan delivery berubah. Perubahan boleh dirancang pada tingkat kalimat, frasa, bahkan kata, selama ada alasan naratif/performa. Setiap `Text:` harus berupa potongan ucapan yang tetap menyambung secara wajar dengan potongan sebelum dan sesudahnya.
+- **Utamakan pasangan style-teks tanpa tag inline.** Jangan mengharuskan tag untuk mengubah gaya per bagian. Bila antarmuka/model dapat menerima beberapa pasangan dalam satu generasi, susun berurutan dalam satu file. Bila hanya menerima satu pasangan per generasi, hasilkan bagian-bagian itu secara terpisah dengan voice, bahasa, dan pengaturan dasar yang sama, lalu gabungkan sesuai urutan naskah. Jika model hanya memberi satu kolom style untuk seluruh teks, uji instruksi natural-language yang merujuk ke bagian kalimat/frasa secara eksplisit; jangan mengklaim perubahan lokal akurat sebelum hasilnya diuji.
+- Untuk penekanan tingkat kata, usahakan kata target tetap berada dalam frasa pendek yang utuh. Generate satu kata sebagai audio terpisah hanya bila memang diperlukan dan hasil sambungannya sudah diuji; terlalu banyak potongan kecil dapat membuat ritme patah atau karakter suara berubah.
 - Untuk ElevenLabs atau provider lain, gunakan kontrol style global atau arahan performa yang tersedia secara resmi. Tambahkan tag inline hanya pada titik perubahan atau vokalisasi sesaat yang memang perlu dan didukung; jangan memberi tag baru pada setiap kalimat.
 - Teks ucapan harus sama dengan bagian `Text:` dari `generate-aistudio.md`, berurutan tanpa penambahan, penghilangan, atau perubahan makna. Bagian `Style instructions:` adalah instruksi produksi dan tidak boleh ikut dibacakan.
 - Jangan gunakan JSON sebagai pengganti kontrol antarmuka AI Studio. JSON hanya digunakan bila memang membuat request melalui API dan diminta dalam alur kerja; bukan untuk ditempel sebagai naskah ke kolom teks.
@@ -94,8 +95,8 @@ Catatan: jangan memakai referensi `tag_voice.md` di root; file itu sudah tidak a
 
 ## Aturan penempatan tag
 
-- Arahan style/delivery ditentukan berdasarkan situasi dan konteks narasi. Arahan dapat berlaku untuk keseluruhan naskah dan berubah secara alami ketika suasana, tujuan, atau emosi cerita berubah.
-- Jangan membuat arahan style wajib untuk setiap kalimat dan jangan menetapkan pembagian segmen tetap. Pilih titik perubahan hanya ketika konteks memang membutuhkan perubahan delivery.
+- Arahan style/delivery ditentukan berdasarkan situasi dan konteks narasi. Gunakan baseline untuk keseluruhan cerita, lalu arahkan bagian yang membutuhkan pembawaan berbeda melalui pasangan style-teks per bagian pada AI Studio.
+- Perubahan boleh terjadi pada tingkat kalimat, frasa, atau kata; jangan membuat perubahan mekanis pada setiap kalimat atau menandai semua kata. Pilih titik perubahan hanya saat konteks dan hasil suara memang membutuhkan delivery berbeda.
 - Untuk provider yang memakai tag inline, tempatkan tag performa resmi pada bagian yang dipengaruhi. Gunakan tag hanya untuk fungsi yang benar-benar didukung provider; jangan menumpuk tag tanpa alasan atau mengulangnya pada setiap kalimat.
 - Tag vokalisasi sesaat berbeda dari arahan style. Gunakan napas, tawa, desah, batuk, dan sejenisnya hanya ketika peristiwa suara tersebut memang terjadi.
 - Jika beberapa tag diperlukan pada bagian yang sama, pastikan tidak saling bertentangan dan ikuti format resmi provider.
@@ -140,14 +141,25 @@ Arahan universal adalah artefak perencanaan/audit, bukan isi `naskah.md`. Di `ge
 
 ### Google AI Studio / Gemini
 
-- Rujuk `tag/tag_google.md` untuk aturan inline vocal tags dan dokumentasi resmi Gemini TTS untuk kontrol style terkini.
-- Gunakan `Style instructions` untuk memberi arahan kontekstual tentang cara keseluruhan teks disampaikan; kolom `Text` hanya berisi naskah yang diucapkan.
-- Arahan style harus menjelaskan suasana utama dan perkembangan delivery yang relevan dengan isi, misalnya mulai dengan rasa ingin tahu, menjadi lebih intens ketika konflik muncul, lalu melunak saat refleksi. Pilih perubahan hanya bila didukung situasi cerita.
-- Jangan membuat style wajib per kalimat atau membagi naskah menjadi segmen tetap. Jangan memecah satu naskah menjadi banyak generasi hanya untuk mengganti style; lakukan hanya bila ada kebutuhan produksi atau batas teknis nyata.
-- Untuk API, padanan style turn-level berada di `speech_metadata.style`; JSON/API request bukan format yang ditempel ke kolom naskah AI Studio. Antarmuka Studio dan API adalah dua jalur input berbeda; jangan mencampur sintaksnya.
-- Inline tags Gemini hanya untuk event vokal sesaat dan jeda yang didukung, bukan label emosi umum. Gunakan tag resmi dari dokumentasi yang berlaku; jangan mengarang tag seperti `<angry>` atau menganggap tag ElevenLabs `[...]` berlaku di Gemini.
-- `<short pause>` dan `<long pause>` hanya digunakan bila didukung model/antarmuka target dan memang diperlukan. Jangan menganggap tag tersebut otomatis tersedia untuk provider lain.
+- Rujuk dokumentasi resmi untuk model TTS yang benar-benar dipilih. `tag/tag_google.md` adalah referensi teknis tag, bukan kewajiban menggunakan tag.
+- Tulis `Style instructions:` secara detail dan spesifik. Jelaskan karakter delivery, bahasa/artikulasi, tempo, prosodi, jeda, penekanan, dan perubahan emosi yang diperlukan pada potongan teks terkait.
+- Gunakan pasangan `Style instructions:` + `Text:` berulang untuk membedakan delivery antarbagian. Style boleh berubah pada tingkat kalimat, frasa, atau kata. Jangan memasukkan arahan style sebagai kata-kata yang akan dibacakan.
+- Contoh format yang diinginkan:
+  ```text
+  Style instructions:
+  Bawakan dengan hangat dan akrab, intonasi lembut, artikulasi jelas, serta tempo percakapan yang tenang.
+  Text:
+  Aku suka kopi.
 
+  Style instructions:
+  Bawakan bagian ini lebih santai dan ringan, dengan ritme lebih lepas tetapi tetap jelas dan natural.
+  Text:
+  dengan sebuah roti.
+  ```
+- Utamakan metode tanpa tag inline. Jika AI Studio/model aktif mendukung beberapa pasangan style-teks dalam satu generasi, gunakan itu. Jika tidak, buat satu generasi untuk setiap pasangan dengan voice dan pengaturan dasar yang sama, lalu gabungkan hasil audio sesuai urutan. Jika antarmuka hanya menyediakan satu style untuk seluruh teks, uji arahan yang menunjuk kalimat/frasa tertentu dan verifikasi hasil sebelum menerapkan ke seluruh naskah.
+- Untuk perubahan tingkat kata, pertahankan kata tersebut di dalam frasa singkat agar hasil tetap alami. Jangan memecah setiap kata menjadi file audio tersendiri kecuali benar-benar dibutuhkan dan sambungan hasilnya telah diuji.
+- Tag inline Gemini 3.1 (`[...]`) dan tag vokal/jeda Gemini 3.8 (`<...>`) adalah opsi teknis yang berbeda menurut model; jangan mencampur sintaks. Dalam workflow ini, jangan gunakan tag sebagai default. Gunakan hanya bila pengguna secara khusus meminta atau metode pasangan style-teks tidak dapat memenuhi kebutuhan dan pengguna menyetujui alternatifnya.
+- Untuk API, padanan style turn-level berada di `speech_metadata.style`; JSON/API request bukan format yang ditempel ke kolom naskah AI Studio. Antarmuka Studio dan API adalah dua jalur input berbeda; jangan mencampur sintaksnya.
 ### Umum
 
 - Pastikan tag sesuai provider yang dipakai. Jangan mencampur tag ElevenLabs dan Gemini dalam satu file/voice.
@@ -158,10 +170,10 @@ Arahan universal adalah artefak perencanaan/audit, bukan isi `naskah.md`. Di `ge
 ### Sinkronisasi naskah master, TTS, dan provider
 
 - `naskah.md` adalah sumber kebenaran fakta, konteks, dan alur cerita.
-- `naskah-generate-audio/generate-aistudio.md` diturunkan dari `naskah.md` untuk kebutuhan lisan; bagian `Text:` memuat naskah lisan dan bagian `Style instructions:` memuat arahan delivery. Penyesuaian diksi, susunan, pemenggalan, dan tanda baca pada `Text:` diperbolehkan selama fakta, makna, kronologi, dan maksud tetap sama.
+- `naskah-generate-audio/generate-aistudio.md` diturunkan dari `naskah.md` untuk kebutuhan lisan; satu atau beberapa pasangan `Style instructions:` + `Text:` memuat arahan dan potongan narasi secara berurutan. Gabungan semua bagian `Text:` harus menjaga fakta, makna, kronologi, dan maksud. Penyesuaian diksi, susunan, pemenggalan, dan tanda baca diperbolehkan selama tidak mengubah substansi.
 - Jika ditemukan kesalahan fakta atau perubahan isi, koreksi `naskah.md` terlebih dahulu, lalu selaraskan bagian `Text:` `generate-aistudio.md`.
 - File provider harus mempertahankan kata-kata dan urutan bagian `Text:` dari `generate-aistudio.md`; hanya tag resmi dan sintaks provider yang boleh ditambahkan. Bagian `Style instructions:` hanya untuk Google AI Studio dan tidak dibacakan.
-- Tag TTS tidak boleh masuk ke `naskah.md` atau bagian `Text:` `generate-aistudio.md`; tag event vokal/jeda resmi Gemini hanya bila didukung dan benar-benar diperlukan.
+- Tag TTS tidak boleh masuk ke `naskah.md`. Bagian `Text:` AI Studio secara default memakai teks ucapan polos tanpa tag inline; tag hanya dipakai bila pengguna meminta dan model target mendukungnya.
 - Jika salah satu naskah berubah, periksa keterkaitannya lalu perbarui semua file turunan yang terdampak.
 - Periksa juga `kerangka.md` bila naskah master berubah struktur/alur.
 
@@ -283,8 +295,8 @@ Rekomendasi gender, shortlist kandidat, dan keputusan voice adalah catatan peren
 1. Tentukan provider target dan model TTS; baca seluruh dokumentasi resmi provider yang relevan, termasuk `tag_elevenLabs.md`, `tag_google.md`, atau dokumentasi penyedia lain.
 2. Baca `naskah-generate-audio/generate-aistudio.md` secara lengkap: bagian `Style instructions` untuk arahan delivery dan bagian `Text:` sebagai sumber teks yang akan dibacakan.
 3. Pahami konteks naskah secara utuh: tujuan, audiens, suasana, alur, perubahan emosi, dan bagian yang membutuhkan penekanan atau perubahan tempo.
-4. Tentukan style utama dan perubahan delivery yang memang diperlukan berdasarkan situasi. Jangan membuat peta per kalimat, format segmen tetap, atau perubahan emosi mekanis.
-5. Terapkan arahan melalui kontrol resmi provider. Untuk Google AI Studio, isi `Style instructions` dengan arahan kontekstual yang koheren dan `Text` dengan seluruh naskah; jangan letakkan arahan style di bagian teks yang dibacakan. Provider lain mengikuti mekanisme resminya.
+4. Tulis arahan style secara detail dan operasional: karakter suara, artikulasi, tempo, prosodi, jeda, penekanan, dan perubahan delivery yang memang dibutuhkan. Petakan kebutuhan pada tingkat narasi, kalimat, frasa, atau kata tanpa membuat perubahan mekanis.
+5. Untuk Google AI Studio, susun pasangan `Style instructions:` + `Text:` per bagian yang membutuhkan delivery berbeda. Uji apakah UI/model menerima beberapa pasangan dalam satu generasi; bila tidak, generate setiap pasangan secara terpisah dengan voice/pengaturan dasar yang sama dan gabungkan berurutan. Jangan gunakan tag inline sebagai default. Provider lain mengikuti mekanisme resmi masing-masing.
 6. Pastikan teks ucapan identik dengan bagian `Text:` dari `generate-aistudio.md` dan tidak ada arahan style yang ikut dibacakan. Jangan memasukkan JSON/konfigurasi API, instruksi pemilihan voice, arahan visual, musik, ambience, SFX adegan, atau catatan editing pada bagian `Text:` yang dibacakan.
 7. Periksa apakah arahan style cocok dengan isi, tidak monoton, tidak berlebihan, dan berubah hanya ketika situasi narasi memerlukannya.
 8. Verifikasi setiap tag atau mekanisme style terhadap dokumentasi provider. Jika tidak didukung, jangan mengarang pengganti; laporkan keterbatasannya.
@@ -296,18 +308,18 @@ Rekomendasi gender, shortlist kandidat, dan keputusan voice adalah catatan peren
 - `naskah-generate-audio/generate-aistudio.md` harus setia pada fakta, makna, dan alur `naskah.md` pada bagian `Text:`; penyesuaian hanya untuk kelancaran lisan.
 - Narasi file provider identik dengan bagian `Text:` dari `generate-aistudio.md`: kata, urutan, dan tanda baca sama; tag tidak dihitung sebagai narasi.
 - Tidak ada heading, judul, metadata, nama provider/model, instruksi pemilihan suara, penjelasan teknis, timestamp, nomor segmen yang tidak diperlukan, label pembicara, tabel/daftar tag, contoh, JSON/konfigurasi, arahan visual, musik, atau editing di bagian `Text:` yang dibacakan.
-- Arahan style/delivery sesuai situasi, konteks, tujuan narasi, dan perkembangan cerita; tidak diterapkan sebagai template wajib per kalimat atau pembagian segmen tetap.
+- Arahan style/delivery ditulis detail, spesifik, dan dapat didengar; perubahan pada tingkat kalimat/frasa/kata digunakan selektif sesuai kebutuhan, bukan secara mekanis.
 - Jika voice belum ditetapkan, shortlist 3–5 kandidat disusun berdasarkan `referensi-voice.md` atau katalog resmi provider, memuat atribut yang dapat diverifikasi, dan dicatat di `konsep-audio.md` dengan status menunggu pilihan pengguna.
 - Rekomendasi gender dan karakter suara narator memiliki alasan yang terkait dengan naskah; rekomendasi utama tidak dianggap sebagai keputusan final sebelum pengguna memilih/menyetujui voice.
 - Jika voice utama kanal sudah disetujui dan masih sesuai, identitas suara dipertahankan tanpa meminta pengguna memilih ulang pada setiap konten.
 - Semua tag vokalisasi berasal dari dokumentasi resmi provider yang sesuai dan hanya digunakan ketika memang diperlukan.
-- Format tag benar untuk provider (`[...]` untuk ElevenLabs, `<...>` untuk Gemini); tidak ada campuran format atau tag antarprovider.
+- Format tag mengikuti dokumentasi provider dan model aktual; jangan menganggap sintaks, daftar tag, atau fungsi tag dari satu model otomatis berlaku pada model lain.
 - Semua file provider pada satu topik menyampaikan maksud performa yang sama; perbedaan hanya sintaks, format, atau mekanisme yang diwajibkan provider.
 - Perubahan emosi, penekanan, jeda, dan vokalisasi sesuai konteks; tidak ada arahan tambahan yang mengubah maksud naskah.
 - `naskah.md` memakai paragraf dan jeda pada alur wajar; bagian `Text:` dan file ElevenLabs satu blok tanpa paragraf, sedangkan `generate-aistudio.md` memakai dua bagian berlabel. Jangan membuat paragraf berlebihan pada naskah hanya untuk memperpanjang jeda.
 - Setiap elemen yang tidak didukung provider dilaporkan sebagai keterbatasan, bukan diganti dengan emosi atau efek lain.
 - Pemeriksaan teks hanya boleh mengklaim konsistensi maksud dan penempatan arahan; jangan menyatakan audio identik tanpa generate dan mendengarkan.
-- Untuk Google AI Studio, `generate-aistudio.md` memakai `Style instructions:` untuk arahan kontekstual dan `Text:` untuk naskah ucapan; arahan style tidak ikut dibacakan.
+- Untuk Google AI Studio, `generate-aistudio.md` boleh memuat beberapa pasangan `Style instructions:` + `Text:` secara berurutan; seluruh bagian `Text:` membentuk narasi lengkap dan tidak ada arahan style yang ikut dibacakan. Workflow default tidak memakai tag inline.
 - Dokumentasi teknis dan panduan penggunaan tag tetap di `tag/` atau skill ini.
 - Audio tidak terpotong, tidak tumpang tindih, dan sinkron dengan aksi/ekspresi visual.
 - Performa voice-over tetap jelas dan sesuai naskah. Musik, ambience, dan SFX adegan diperiksa serta diatur melalui `arahan-animasi.md`, bukan file TTS.
@@ -315,7 +327,7 @@ Rekomendasi gender, shortlist kandidat, dan keputusan voice adalah catatan peren
 ## Penerapan untuk video panjang dan pendek
 
 - **Panjang:** pilih style yang mampu mengikuti perkembangan cerita dari pembukaan hingga penutup. Atur perubahan delivery hanya ketika situasi membutuhkan perubahan suasana dan jaga kesinambungan karakter suara.
-- **Pendek:** sesuaikan style dengan tujuan video, seperti hook, penjelasan, kejutan, atau penutup. Jangan memberi label pada setiap kalimat; pastikan keseluruhan penyampaian tetap hidup dan tidak monoton.
+- **Pendek:** sesuaikan style dengan fungsi hook, konteks, reveal, bukti, payoff, dan penutup. Gunakan beberapa pasangan style-teks ketika perubahan delivery membuat audio lebih hidup; hindari perubahan yang tidak punya fungsi naratif.
 - Untuk kedua format, hindari delivery datar dan hindari perubahan emosi yang tidak didukung isi cerita.
 
 ## Batas repository
@@ -327,24 +339,24 @@ Rekomendasi gender, shortlist kandidat, dan keputusan voice adalah catatan peren
 ## Gotchas
 
 - Menaruh heading, judul, metadata, nama provider/model, instruksi pemilihan suara, penjelasan teknis, timestamp, nomor segmen yang tidak diperlukan, label pembicara, tabel/daftar tag, contoh, JSON/konfigurasi, arahan visual, musik, atau editing di kolom teks yang dibacakan.
-- Menaruh tag TTS di `naskah.md`, atau menaruh label emosi/tag nonresmi di bagian `Text:` `generate-aistudio.md`; gunakan hanya tag event vokal/jeda resmi Gemini yang didukung.
+- Menaruh tag TTS di `naskah.md`, atau mencampur arahan style berbentuk kalimat ke dalam teks ucapan. Workflow AI Studio default memakai pasangan `Style instructions:` + `Text:` tanpa tag inline.
 - Mengubah fakta atau makna ketika mengadaptasi `naskah.md` menjadi `naskah-generate-audio/generate-aistudio.md`.
 - Menganggap kedua naskah harus identik kata demi kata.
 - Membuat tag baru, menerjemahkan tag, atau mengubah ejaan/kurung tag.
 - Memakai tag dari provider yang tidak dipakai atau mencampur ElevenLabs/Gemini tanpa pemisahan.
-- Menganggap `<short pause>` atau tag `<...>` otomatis tersedia di semua provider; memakai `[...]` di Gemini atau `<...>` di ElevenLabs.
+- Menganggap tag dari satu model otomatis tersedia di model lain; mencampur daftar/fungsi tag ElevenLabs dan Gemini atau memakai tag Gemini pada model yang tidak mendukungnya.
 - Menggunakan satu delivery datar untuk seluruh narasi ketika situasi cerita sebenarnya berubah.
 - Memilih gender narator hanya berdasarkan genre atau stereotip, menganggap satu gender selalu lebih cocok, atau memutuskan tanpa membandingkan sampel ketika kecocokan belum jelas.
 - Hanya menyebut satu voice tanpa memberikan shortlist 3–5 kandidat ketika voice utama belum ditetapkan atau pengguna meminta pemilihan voice.
 - Merekomendasikan nama/atribut voice tanpa membaca `referensi-voice.md`, menebak gender/pitch yang belum tercantum, atau menganggap rekomendasi AI sebagai persetujuan pengguna.
 - Tidak mencatat kandidat dan status pilihan di `konsep-audio.md`, atau memasukkan catatan pemilihan voice ke teks yang dibacakan.
-- Memaksakan perubahan style, label per kalimat, atau pembagian segmen tetap tanpa kebutuhan naratif.
+- Membuat arahan style terlalu umum, memaksakan perubahan tanpa kebutuhan naratif, atau memotong audio menjadi klip kata/kalimat terlalu kecil hingga ritmenya patah.
 - Menambah vokalisasi atau tag hanya agar dialog terdengar dramatis.
 - Memasukkan musik, ambience, atau SFX eksternal ke dalam file TTS. SFX eksternal yang terikat tepat pada ucapan harus ditandai di `arahan-video.md` dan direalisasikan melalui `arahan-animasi.md`; SFX umum, musik, dan ambience dikelola di `arahan-animasi.md`.
 - Mengandalkan `tag_voice.md` yang sudah tidak ada.
 - Membiarkan tag mengubah kata-kata naskah atau membuat audio tumpang tindih/potongan.
 - Membuat interpretasi emosi atau intensitas yang berbeda antarprovider hanya karena format tag berbeda.
-- Mengarang tag/mekanisme yang tidak didokumentasikan, memakai tag emosi inline seperti `<angry>` di Gemini, menukar style level-turn dengan tag inline, atau memasukkan arahan style ke bagian `Text:` yang dibacakan.
+- Mengarang tag/mekanisme yang tidak didokumentasikan, mencampur sintaks antarversi/model Gemini, menganggap semua UI mendukung beberapa pasangan style-teks dalam satu generasi tanpa pengujian, atau memasukkan arahan style ke kata-kata yang dibacakan.
 - Menyusun file provider secara independen tanpa membandingkan maksud performa dan konsistensi narasinya.
 - Menganggap elemen tidak didukung otomatis bisa ditiru dengan vokalisasi/efek tambahan; atau mengganti emosi dengan emosi lain.
 - Mengklaim audio identik antarprovider tanpa generate dan dengarkan; pemeriksaan teks hanya membuktikan konsistensi maksud dan penempatan arahan.
