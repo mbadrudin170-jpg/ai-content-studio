@@ -1,5 +1,5 @@
 ---
-description: Audit struktur, fakta, naskah, TTS, visual, animasi, dan metadata konten; verifikasi kesiapan produksi tanpa mengubah materi atau men-generate media.
+description: Audit struktur, fakta, naskah, TTS, visual, animasi, dan metadata konten; verifikasi kesiapan produksi, langsung memperbaiki masalah yang dapat diperbaiki otomatis, tanpa men-generate media.
 ---
 
 # Perintah: Audit Konten
@@ -14,7 +14,7 @@ Contoh pemanggilan:
 - `/audit-konten video_panjang/sejarah-batik`
 - `/audit-konten video_short/edukasi/angklung`
 
-Perintah ini adalah **audit dan diskusi kesiapan**, bukan perintah produksi. Perintah hanya boleh membuat lima kerangka file awal yang secara khusus diizinkan pada Bagian 4. Perubahan tambahan yang diperbolehkan hanya memperbarui status, bukti, dan catatan pada baris T01–T19 di `task.md` yang sudah ada, berdasarkan hasil audit aktual. Jangan mengedit atau mengisi materi produksi lain, dan jangan men-generate audio, gambar, animasi, atau video. Jika `task.md` belum ada, laporkan dan minta pengguna menjalankan `/siapkan-task-konten`; jangan membuatnya dari command audit.
+Perintah ini adalah **audit dan diskusi kesiapan** sekaligus **perbaikan langsung** untuk masalah yang dapat diperbaiki secara aman dan deterministik. Perintah tetap bukan perintah produksi dan tidak boleh men-generate audio, gambar, animasi, atau video. Perintah boleh membuat lima kerangka file awal pada Bagian 4, memperbarui status, bukti, dan catatan T01–T19 di `task.md` yang sudah ada, serta langsung memperbaiki temuan yang tidak membutuhkan keputusan pengguna, tidak mengubah fakta/makna, dan tidak memerlukan sumber eksternal baru. Masalah yang membutuhkan keputusan pengguna, sumber baru, atau perubahan makna harus dilaporkan sebagai temuan dan tidak boleh diperbaiki otomatis. Jika `task.md` belum ada, laporkan dan minta pengguna menjalankan `/siapkan-task-konten`; jangan membuatnya dari command audit.
 
 YouTube Shorts adalah format produksi aktif dan jalur default untuk topik baru. Shorts dibuat mandiri; clipping dari materi video panjang lama hanya dilakukan bila pengguna secara khusus memintanya. Folder `video_panjang/` merupakan arsip/legacy untuk audit atau pemeliharaan atas permintaan eksplisit, bukan master atau prasyarat produksi Shorts.
 
@@ -303,10 +303,10 @@ Mulai setelah audit dokumen selesai sejauh tidak ada gerbang `GAGAL` atau `PERLU
 
 ## 9. Batas perubahan dan tindakan
 
-- Perubahan file yang diizinkan hanya membuat lima artefak awal yang belum tersedia sesuai Bagian 4, serta memperbarui status, bukti, dan catatan task terkait pada `task.md`. Jangan mengubah bagian task lain atau materi produksi saat audit.
-- Dilarang menimpa, mengosongkan, menggabungkan, memindahkan, mengganti nama, atau menghapus file/folder yang sudah ada.
-- Dilarang memperbaiki atau menulis ulang riset, naskah, kerangka, TTS, metadata, prompt, storyboard, arahan video, arahan animasi, atau konsep audio saat audit.
-- Sajikan bukti, temuan, dampak, dan usulan koreksi. Tunggu instruksi pengguna untuk menerapkan perbaikan.
+- Perubahan file yang diizinkan: membuat lima artefak awal yang belum tersedia sesuai Bagian 4; memperbarui status, bukti, dan catatan task terkait pada `task.md`; serta memperbaiki langsung temuan yang dapat diperbaiki secara aman dan deterministik tanpa mengubah fakta/makna atau membutuhkan keputusan pengguna.
+- Dilarang menimpa, mengosongkan, menggabungkan, memindahkan, mengganti nama, atau menghapus file/folder yang sudah ada, kecuali perbaikan langsung yang jelas dan dapat ditelusuri.
+- Dilarang memperbaiki atau menulis ulang riset, naskah, kerangka, TTS, metadata, prompt, storyboard, arahan video, arahan animasi, atau konsep audio ketika perbaikan memerlukan keputusan pengguna, sumber baru, atau perubahan makna.
+- Sajikan bukti, temuan, dampak, usulan koreksi, serta daftar perbaikan yang langsung diterapkan. Temuan yang tidak diperbaiki otomatis harus menunggu instruksi pengguna.
 - Dilarang men-generate audio, gambar, animasi, atau video.
 - Diperbolehkan memperbarui hanya status, bukti, dan catatan task terkait di `task.md`; jangan mengubah bagian lain dari file tersebut.
 - Dilarang commit, push, merge, membuat release, atau memicu workflow GitHub Actions.
