@@ -16,7 +16,7 @@ Bentuknya unik: kapal double-hulled, yaitu dua bahu kapal yang berfungsi seperti
 
 Dalam bahu kapal ditemukan lebih dari 5.000 fragmen biji-bijian dan bahan tumbuhan.
 
-[BATAS KEPASTIAN]
+[BATAS_KEPASTIAN]
 
 Tapi fungsi pastinya belum ditentukan; kemungkinan kapal ini dipakai untuk upacara atau kegiatan agama, bukan transportasi rutin.
 
