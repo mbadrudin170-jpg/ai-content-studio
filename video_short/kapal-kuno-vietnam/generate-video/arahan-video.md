@@ -53,7 +53,7 @@ Adegan: 5, Tujuan: menyampaikan makna temuan dan status warisan
 
 - Fungsi: hook pembuka
 - Durasi perkiraan: 11 detik
-- Kutipan voice persis: "Di Vietnam, ditemukan kapal berusia hampir 2.000 tahun — dan ini bukan perahu biasa."
+- Kutipan voice persis: "Di Vietnam, ditemukan kapal berusia hampir 2.000 tahun — tapi bukan di laut, melainkan di pedalaman."
 - Subjek dan aksi: Establishing shot sungai purba dengan kabut tipis, kemudian tampak bahu kapal kayu yang terpurun di tanah
 - Ekspresi/bahasa tubuh: Tidak ada
 - Latar dan suasana: Pagi hari, kabut tipis di atas sungai, suasana misteri
@@ -69,7 +69,7 @@ Adegan: 5, Tujuan: menyampaikan makna temuan dan status warisan
 
 - Fungsi: usia dan lokasi penemuan
 - Durasi perkiraan: 11 detik
-- Kutipan voice persis: "Dua bahu kapal kuno dari masa Dong Son ditemukan di Bac Ninh, Vietnam Utara. Setiap bahu panjang lebih dari 16 meter. Kapal ini ditemukan di alas sebuah kolam ikan, tersembunyi tanpa indikasi di permukaan, baru terlihat saat seorang warga lokal menggali kolam itu untuk mengembalikan fungsinya. Lokasi ini berada di pedalaman, di Delta Sungai Merah, bukan di pantai atau laut."
+- Kutipan voice persis: "Kapal ini ditemukan di Bac Ninh, Vietnam Utara, di alas sebuah kolam ikan. Lokasinya dekat benteng kuno Luy Lau, yang pada abad ke-2 hingga ke-3 Masehi menjadi pusat politik, perdagangan, dan budaya, dan berada di Delta Sungai Merah, jauh dari pantai. Bentuknya unik: kapal double-hulled, yaitu dua bahu kapal yang berfungsi seperti pontoon. Kapal dibuat dari kayu dengan teknik canggih memakai mortise dan tenon serta pasak kayu. Setiap bahu kapal panjangnya lebih dari 16 meter."
 - Subjek dan aksi: Ilustrasi dua bahu kapal berdampingan di alas kolam ikan, ukuran perbandingan dengan manusia
 - Ekspresi/bahasa tubuh: Tidak ada
 - Latar dan suasana: Lapang padi/kolam ikan, situs penggalian arkeologi, pedalaman
@@ -85,7 +85,7 @@ Adegan: 5, Tujuan: menyampaikan makna temuan dan status warisan
 
 - Fungsi: teknik pembuatan
 - Durasi perkiraan: 11 detik
-- Kutipan voice persis: "Kapal ini adalah kapal double-hulled, dua badan kapal terpisah yang berfungsi sebagai pontoon. Terbuat sepenuhnya dari kayu. Teknik pembuatannya canggih, menggunakan pasak dan tenon — papan kayu disambung dengan mortise dan tenon, lalu dipaku dengan pasak kayu."
+- Kutipan voice persis: "Dalam bahu kapal ditemukan lebih dari 5.000 fragmen biji-bijian dan bahan tumbuhan. Tapi fungsi pastinya belum ditentukan; kemungkinan kapal ini dipakai untuk upacara atau kegiatan agama, bukan transportasi rutin."
 - Subjek dan aksi: Close-up pasak kayu dan sambungan mortise-tenon pada papan kayu
 - Ekspresi/bahasa tubuh: Tidak ada
 - Latar dan suasana: Detail teknik kayu, up-close
@@ -101,7 +101,7 @@ Adegan: 5, Tujuan: menyampaikan makna temuan dan status warisan
 
 - Fungsi: konteks dan bukti tambahan
 - Durasi perkiraan: 11 detik
-- Kutipan voice persis: "Kapal ditemukan di tepi alur sungai kuno, dekat benteng kuno Luy Lau, pusat perdagangan internasional abad ke-2 hingga ke-3 Masehi. Dalam badan kapal ditemukan lebih dari 5.000 fragmen biji-bijian dan bahan tumbuhan. Peneliti belum menentukan fungsi pasti kapal; kemungkinan digunakan untuk upacara atau kegiatan agama, bukan transportasi rutin."
+- Kutipan voice persis: "Temuan ini diajukan untuk status warisan nasional, bahkan UNESCO. Yang jelas, ini bukti langka bahwa ribuan tahun lalu, orang Vietnam sudah memahami teknik bangun kapal yang luar biasa. Perahu kuno ini bukan sekadar kayu tua, melainkan petunjuk bahwa sejarah laut dan sungai Asia lebih kaya dari yang kita kira."
 - Subjek dan aksi: Ilustrasi alur sungai kuno, biji-bijian di dalam bahu kapal, dekat benteng kuno Luy Lau
 - Ekspresi/bahasa tubuh: Tidak ada
 - Latar dan suasana: Tepi sungai purba, endapan biji-bijian, dekat benteng kuno
