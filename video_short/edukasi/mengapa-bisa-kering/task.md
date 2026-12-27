@@ -13,12 +13,12 @@
 
 ## Brief Singkat
 
-- **Tujuan video:** [isi]
-- **Audiens:** [isi]
-- **Sudut cerita:** [isi]
-- **Satu pesan utama:** [isi]
-- **Payoff yang harus diterima penonton:** [isi]
-- **Batasan atau keputusan penting:** [isi]
+- **Tujuan video:** Menjelaskan mengapa tanah dan sumur tetap kering meski air dikembalikan ke tanah, dan mengedukasi penonton tentang siklus air, infiltrasi, serta peran pohon dan tempat penampung air dalam menyimpan air.
+- **Audiens:** Penonton umum di YouTube Shorts, usia remaja ke atas, yang peduli dengan lingkungan, air, dan kehidupan sehari-hari.
+- **Sudut cerita:** Paradoks air yang dikembalikan ke tanah tetapi sumur tetap kering — fokus pada ketersediaan, kelayakan, dan lokasi air, bukan keberadaan air itu sendiri.
+- **Satu pesan utama:** Air tidak hilang, tapi belum segera bisa dipakai lagi; pohon dan tempat penampung air membantu menyimpan air untuk masa depan.
+- **Payoff yang harus diterima penonton:** Kekeringan bukan artinya air tidak ada sama sekali, melainkan air tidak cukup, tidak bisa dipakai, atau tidak ada di tempat yang tepat saat dibutuhkan.
+- **Batasan atau keputusan penting:** Format YouTube Shorts (maksimal 3 menit/180 detik), hook 0–3 detik, satu pesan utama, tanpa klaim yang melampaui bukti riset, tanpa CTA paksa.
 
 ## Daftar Task
 
