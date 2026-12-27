@@ -47,7 +47,17 @@ Untuk setiap naskah yang ditulis Kilo, gunakan gaya **friendly, natural, dan inf
 
 Friendly bukan berarti memakai bahasa gaul berlebihan, slang, candaan paksa, hiperbola, kalimat sok akrab, atau ungkapan sensasional. Natural juga bukan berarti menghilangkan ketepatan tata bahasa atau membuat kalimat asal-asalan. Hindari dua ekstrem: terlalu formal seperti laporan dan terlalu santai sampai mengurangi kredibilitas.
 
-**Uji sebelum final:** baca naskah seolah-olah sedang menjelaskan topik kepada seorang teman. Pastikan terdengar akrab tanpa dibuat-buat, mengalir saat diucapkan, setiap bagian tetap memberi informasi, dan rasa penasaran tumbuh dari isi cerita. Revisi kalimat yang terasa seperti bahasa laporan, terlalu kaku, terlalu gaul, atau hanya dramatis tanpa menambah informasi.
+**Uji sebelum final:** baca naskah seolah-olah sedang menjelaskan topik kepada seorang teman, bukan sedang membacakan tulisan. Periksa bukan hanya pilihan katanya, tetapi juga bentuk kalimat, transisi, dan cara informasi diperkenalkan. Jika terdengar seperti artikel, laporan, daftar fakta, atau buku pelajaran ketika diucapkan, susun ulang menjadi bahasa tutur yang lebih langsung dan akrab tanpa mengubah fakta. Jangan sekadar menambahkan kata "nah", "kok", "begini", atau penanda santai lain untuk membuatnya tampak friendly.
+
+**Pemeriksaan bahasa tutur untuk penjelasan, terutama topik teknis:**
+- Mulai dari proses atau gambaran yang mudah dibayangkan pendengar; perkenalkan istilah teknis pada saat dibutuhkan dan jelaskan dengan bahasa sederhana. Jangan menumpuk beberapa definisi formal secara berurutan.
+- Utamakan kata kerja yang jelas dan susunan kalimat yang wajar saat diucapkan. Kurangi bentuk nominalisasi, kalimat pasif, atau frasa abstrak jika membuat penjelasan terasa seperti teks pelajaran; ubah hanya bila makna dan ketepatan faktanya tetap terjaga.
+- Hubungkan informasi sebagai alur penjelasan, bukan deretan fakta. Gunakan transisi percakapan seperlunya untuk menunjukkan urutan, sebab-akibat, perbedaan, atau perubahan bahasan; jangan memakai satu frasa transisi berulang di setiap paragraf.
+- Variasikan panjang dan bentuk kalimat. Beri ruang bagi pendengar untuk memahami satu gagasan sebelum masuk ke istilah atau proses berikutnya.
+- Nilai setiap paragraf dengan membacanya keras-keras. Jika terasa wajar hanya saat dibaca dalam hati, atau terdengar seperti sedang mengajar dari buku, tulis ulang bentuk tuturannya lalu periksa lagi akurasi dan hubungan antargagasannya.
+- Kata sehari-hari, sapaan, dan penanda keakraban boleh digunakan saat sesuai karakter narator dan konteks. Tidak ada kata gaul atau ungkapan tertentu yang wajib muncul; jangan memaksakan "nggak", "kok", "nah", atau "ya" pada setiap bagian.
+
+Untuk naskah Shorts, gunakan `template/video_short/referensi-gaya-tutur.md` sebagai contoh rasa bahasa bila file tersedia. Ambil karakter penyampaian yang akrab, percakapan, dan informatif; jangan menyalin kalimat, kata khas, susunan segmen, atau gaya kasualnya secara mekanis. Referensi tersebut bukan sumber fakta dan bukan pola wajib untuk semua topik.
 
 ## Format wajib `naskah.md` untuk penulis dan Claude
 
