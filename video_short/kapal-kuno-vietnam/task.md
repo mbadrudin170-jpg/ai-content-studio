@@ -70,10 +70,10 @@ Lengkapi setelah T04 (naskah master) final dan sebelum T09 (audit pra-generate).
 
 ## Catatan Progres
 
-- **Penghambat saat ini:** T07 Adegan 5 duplikasi kutipan Adegan 4 dan pemetaan paragraf bergeser di arahan-video.md; T16 playlist dan caption kosong di metadata-publikasi.md; T03 kerangka perlu audit ulang setelah naskah final; T05 voice belum dipilih.
-- **Keputusan yang ditunggu:** koreksi pemetaan adegan dan kutipan voice arahan-video (T07); keputusan playlist/caption dan konfirmasi durasi (T16); pilihan voice (T05).
+- **Penghambat saat ini:** T16 playlist dan caption kosong di metadata-publikasi.md; T05 voice belum dipilih/disetujui di konsep-audio.md.
+- **Keputusan yang ditunggu:** isi playlist/caption dan konfirmasi durasi (T16); pilihan voice (T05).
 - **Lokasi aset produksi lokal:** [path folder output di luar repository]
-- **Catatan perubahan:** Audit 2026-12-27 menyinkronkan status T05/T06/T09/T13/T19 dan bukti T03/T04/T07; T04 dikonversi ke Naskah Berstruktur dan berstatus LULUS; T03/T07/T16 tetap menunggu perbaikan teks atau keputusan pengguna.
+- **Catatan perubahan:** Audit 2026-12-27: T03 dan T07 sudah LULUS (kerangka cocok dengan naskah baru; arahan-video kutipan per adegan sudah unik dan sesuai); T04 LULUS (format Naskah Berstruktur); T16 dan T05 masih menunggu keputusan pengguna.
 
 ## Aturan Penggunaan
 
