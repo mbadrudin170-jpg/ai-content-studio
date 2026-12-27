@@ -117,7 +117,7 @@ Adegan: 5, Tujuan: menyampaikan makna temuan dan status warisan
 
 - Fungsi: payoff dan penutup
 - Durasi perkiraan: 11 detik
-- Kutipan voice persis: "Temuan ini diajukan untuk status warisan nasional dan bahkan UNESCO. Bukti langka bahwa ribuan tahun lalu, orang Vietnam sudah memahami teknik bangun kapal yang luar biasa. Perahu kuno ini bukan sekadar kayu tua. Ini adalah petunjuk bahwa sejarah laut dan sungai Asia kaya lebih dari yang kita kira."
+- Kutipan voice persis: "Temuan ini diajukan untuk status warisan nasional, bahkan UNESCO. Yang jelas, ini bukti langka bahwa ribuan tahun lalu, orang Vietnam sudah memahami teknik bangun kapal yang luar biasa. Perahu kuno ini bukan sekadar kayu tua, melainkan petunjuk bahwa sejarah laut dan sungai Asia lebih kaya dari yang kita kira."
 - Subjek dan aksi: Visual situs penggalian arkeologi, bahu kapal kayu di tanah, nuansa sejarah dan penemuan
 - Ekspresi/bahasa tubuh: Tidak ada
 - Latar dan suasana: Situs penggalian, nuansa sejarah dan penemuan
