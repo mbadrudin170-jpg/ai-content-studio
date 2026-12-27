@@ -9,7 +9,7 @@
 - **Folder:** `video_short/sejarah/perdagangan-banten-manila/`
 - **Status keseluruhan:** BERJALAN
 - **Task berikutnya:** T03 — susun kerangka cerita berdasarkan riset awal yang sudah diperbarui. Pusatkan cerita pada arus dagang dua arah (kain/besi/lada ke Manila; real Spanyol dan komoditas lain kembali ke Banten), serta pisahkan catatan Salamat 1678 dari kapal Sultan Ageng dan Royal Occident pada 3 Maret 1681. Bawa batas kepastian tanggal 1663 dan keterbatasan arsip primer ke kerangka.
-- **Task terhambat:** T04 menunggu T03. Putaran riset kedua T02 dilakukan setelah draf naskah tersedia. T05–T08 serta T13/T16/T19 mengikuti dependensi produksi; generate tetap menunggu T09 LULUS.
+- **Task terhambat:** T04 menunggu T03. Putaran riset kedua T02 dilakukan setelah draf naskah tersedia. T06–T08 serta T13/T16/T19 mengikuti dependensi produksi; generate tetap menunggu T09 LULUS.
 - **Dibuat:** 2026-12-28
 - **Terakhir diperbarui:** 2026-12-28 (Asia/Jakarta)
 - **Audit terakhir:** T02 riset awal diperbarui pada 2026-12-28 (Asia/Jakarta) setelah PDF penuh artikel BRIN berhasil dibaca. Klaim Salamat 1678, dua kapal pada 3 Maret 1681, dan 50 bahar/sekitar 12,5 ton lada kini didukung artikel akademik yang merujuk Dagh Register; arah muatan dikoreksi. Entri arsip primer belum dibaca langsung. Pertentangan tanggal 18 Maret vs judul bagian April 1663 dan perbedaan tanggal peristiwa/entri 1678 dicatat. T09 tetap GAGAL karena dokumen produksi wajib belum lengkap.
@@ -33,8 +33,8 @@
 | T02 | Riset dan verifikasi fakta         | **SEDANG DIKERJAKAN** | Riset awal sudah diselaraskan dalam riset-sumber.md berdasarkan PDF penuh artikel BRIN: arah komoditas dikoreksi; Salamat 1677/1678, 80.000 real + 90 ton beras, 3 Maret 1681 (kapal Sultan Ageng 80.000 real; Royal Occident 60.000 real), serta 50 bahar/sekitar 12,5 ton lada didukung artikel yang merujuk edisi Dagh Register. Batasan: arsip primer belum diperiksa langsung; judul bagian artikel menyebut April 1663 sedangkan narasi/kesimpulan menyebut 18 Maret; tanggal peristiwa Salamat (10 Feb) perlu dibedakan dari notasi D.R. 12.2.1678. Putaran riset kedua wajib setelah draf T04 tersedia. |
 | T03 | Kerangka cerita                    | **BELUM DIMULAI** | kerangka.md belum tersedia. Riset awal kini cukup untuk menyusun kerangka; ini pekerjaan berikutnya. Pertahankan catatan arah perdagangan, dua kapal 1681, dan ketidakpastian tanggal 1663. |
 | T04 | Naskah master                      | **TERTUNDA**      | `naskah.md` BELUM TERSEDIA. Menunggu kerangka T03. Setelah draf dibuat, jalankan putaran riset tambahan T02 sebelum audit dan finalisasi naskah. |
-| T05 | Konsep audio dan keputusan voice   | **TERTUNDA**      | `konsep-audio.md` tersedia tetapi BELUM DIISI; voice tidak ditetapkan tanpa persetujuan pengguna.                               |
-| T06 | Naskah TTS per provider            | **TERTUNDA**      | Kedua file provider tersedia tetapi kosong (0 byte, BELUM DIISI). Menunggu naskah final dan keputusan audio.                    |
+| T05 | Konsep audio dan keputusan voice   | **SELESAI**       | `konsep-audio.md` telah diisi. Pengguna menyetujui Riko (Google AI Studio; Confident and clear; Deep). Audio belum digenerate/diuji; arahan delivery final diselaraskan setelah naskah tersedia. |
+| T06 | Naskah TTS per provider            | **TERTUNDA**      | Kedua file provider tersedia tetapi kosong (0 byte, BELUM DIISI). Menunggu naskah final; voice Riko sudah dipilih.               |
 | T07 | Arahan visual per adegan           | **TERTUNDA**      | `generate-video/arahan-video.md` tersedia tetapi BELUM DIISI. Menunggu naskah final.                                           |
 | T08 | Arahan animasi dan audio pendukung | **TERTUNDA**      | `generate-video/arahan-animasi.md` tersedia tetapi BELUM DIISI. Menunggu naskah dan arahan visual.                              |
 | T09 | Audit kesiapan sebelum generate    | **GAGAL**         | Audit dilakukan; semua dokumen wajib di luar `task.md` belum tersedia atau BELUM DIISI. Wajib LULUS sebelum generate.           |
@@ -76,9 +76,9 @@
 - **Task berikutnya:** T03 — menyusun kerangka.md berdasarkan dua arah arus barang, contoh pelayaran Salamat, dua kapal yang tercatat pada 3 Maret 1681, dan dampak ketegangan politik. Tanggal 18 Maret 1663 serta tanggal kepulangan Salamat tetap diberi batas kepastian.
 - **Penghambat riset:** Entri primer Dagh Register belum dibaca langsung. Katalog ANRI menunjukkan nomor inventaris dan edisi yang dapat ditelusuri; viewer HathiTrust untuk jilid 1678/1681 tidak berhasil dibuka. Putaran riset kedua harus kembali memeriksa sumber dan memperkaya temuan setelah naskah draf ada.
 - **Dependensi produksi:** T04 menunggu T03. T05–T08 dan dokumen pendukung mengikuti urutan produksi. T09 masih GAGAL karena dokumen pra-produksi wajib belum lengkap; tidak boleh generate sebelum audit akhir LULUS.
-- **Keputusan yang ditunggu:** Tidak ada keputusan editorial tambahan untuk memulai T03. Voice belum dipilih/disetujui (T05).
+- **Keputusan voice:** Riko (Google AI Studio; Confident and clear; Deep) telah dipilih dan disetujui pengguna pada 2026-12-28. T05 selesai; audio belum digenerate atau diuji. Tidak ada keputusan tambahan yang menghalangi T03.
 - **Lokasi aset produksi lokal:** Belum ada. Semua media nantinya disimpan di luar repository.
-- **Catatan perubahan:** riset-sumber.md diperbarui dengan pembacaan PDF penuh BRIN, koreksi arah perdagangan, pemisahan Salamat dan Royal Occident, tabel real 1681, ketidakkonsistenan tanggal 1663, perbedaan tanggal 10 Februari/entri D.R. 12.2.1678, dan keterbatasan pemeriksaan langsung arsip primer.
+- **Catatan perubahan:** riset-sumber.md diperbarui dengan pembacaan PDF penuh BRIN, koreksi arah perdagangan, pemisahan Salamat dan Royal Occident, tabel real 1681, ketidakkonsistenan tanggal 1663, perbedaan tanggal 10 Februari/entri D.R. 12.2.1678, dan keterbatasan pemeriksaan langsung arsip primer. konsep-audio.md diisi dan Riko ditetapkan sebagai voice setelah persetujuan pengguna.
 - **Hasil audit T09:** GAGAL / BELUM SIAP GENERATE — kerangka, naskah, metadata, konsep audio, file provider, serta arahan video/animasi masih belum diisi atau belum tersedia. Riset yang diperbarui tidak mengubah hasil gerbang produksi.
 
 ## Aturan Penggunaan
