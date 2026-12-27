@@ -1,3 +1,0 @@
-- 2026-12-27
-  - Salahnya: saya ingin membuat file tuntuk task
-  - Harusnya: jadi harus nya tiap konten ada file task nya atau todos nya untuk menjadi peta jalan agar konten video saya konsisten layak nya SOP, untuk SOP nya begini, buatkan task nya, lalu buatkan satu skill baru untuk task ini, jadi di skill menjelaskan task A untuk apa dan fungsi task untuk apa, lalu buat command baru untuk saya panggil sebelum produksi, semua nya ini di repo ai content
