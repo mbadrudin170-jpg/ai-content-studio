@@ -7,9 +7,10 @@
 - **Format:** YouTube Shorts mandiri
 - **Folder:** video_short/edukasi/bagaimana-listrik-dihasilkan
 - **Status keseluruhan:** TERTUNDA
-- **Task berikutnya:** T05 — Pemilihan voice narator melalui konsep-audio.md dan referensi-voice.md (5 kandidat: Charon, Gero, Iapetus, Fola, Enya), menunggu pilihan pengguna
+- **Task berikutnya:** T02 — selesaikan putaran riset tambahan setelah draf, evaluasi temuan R-001/R-002, lalu sampaikan rekomendasi pengayaan atau pernyataan eksplisit bahwa tidak ada tambahan yang layak. Jangan mengubah naskah sebelum keputusan pengguna.
+- **Task terhambat:** T02 (riset tambahan dan rekomendasi belum terdokumentasi); T04 (finalisasi menunggu keputusan T02); T05 (voice belum dipilih/disetujui); T06 (menunggu T04 dan T05); T07 (prompt per adegan belum lengkap); T08 (rencana gerak/audio per adegan belum lengkap); T16 (metadata belum memenuhi standar).
 - **Dibuat:** 2026-12-27
-- **Terakhir diperbarui:** 27 Desember 2026 (WIB)
+- **Terakhir diperbarui:** 28 Desember 2026 (WIB)
 
 ## Brief Singkat
 
@@ -24,28 +25,28 @@
 
 Status hanya boleh menjadi **SELESAI** setelah hasil tugas diperiksa dan bukti penyelesaiannya dicatat. Keberadaan file saja tidak membuktikan tugas selesai.
 
-| ID    | Task                                                  | Status                 | Artefak atau bukti                                                                                     |
-| ----- | ----------------------------------------------------- | ---------------------- | ------------------------------------------------------------------------------------------------------ |
-| `T00` | Persiapan folder dan task.md                          | **SELESAI**            | task.md                                                                                                |
-| `T01` | Brief, audiens, dan sudut cerita                      | **SELESAI**            | kerangka.md (brief baris 3–12: pesan utama, audiens, durasi, sumber)                                   |
-| `T02` | Riset dan verifikasi fakta                            | **SELESAI**            | riset-sumber.md — 8 klaim K1–K8 Terverifikasi; 5 sumber EIA/DOE dibuka langsung via webfetch           |
-| `T03` | Kerangka cerita                                       | **SELESAI**            | kerangka.md — 7 bagian cocok 6 paragraf naskah.md, klaim terkait sesuai riset                          |
-| `T04` | Naskah master                                         | **SELESAI**            | naskah.md — format Naskah Berstruktur (label fungsi per segmen, cocok Shorts aktif), klaim cocok riset EIA/DOE, tanpa elipsis, tanda baca standar, tidak ada CTA lisan; label [PAYOFF_UTAMA] diperbaiki menjadi [PAYOFF UTAMA] untuk konsistensi format label (spasi, tidak dicampur garis bawah) pada audit ini tanpa mengubah isi kata narasi |
-| `T05` | Konsep audio dan keputusan voice                      | **TERTUNDA**           | konsep-audio.md — 5 kandidat tercantum, voice Belum dipilih, menunggu pemilihan pengguna               |
-| `T06` | Naskah TTS per provider                               | **SELESAI**            | generate-aistudio.md + generate-elevenlabs.md — teks identik naskah.md, format sesuai provider         |
-| `T07` | Arahan visual per adegan                              | **PERLU AUDIT**        | arahan-video.md — 7 adegan, kutipan cocok persis naskah, tidak ada narasi tambahan; dokumen berstatus DRAFT dan audit keselarasan BELUM DIAUDIT, perlu audit ulang terhadap skill arahan video |
-| `T08` | Arahan animasi dan audio pendukung                    | **PERLU AUDIT**        | arahan-animasi.md — pelengkap gerak/musik/ambience/SFX/mixing, tidak menduplikasi storyboard; dokumen berstatus DRAFT, perlu audit terhadap skill arahan animasi |
-| `T09` | Audit kesiapan sebelum generate                       | **TERTUNDA**           | /audit-konten selesai — T04 diperbaiki format label, T05 masih TERTUNDA (voice belum dipilih), T07/T08/T16 PERLU AUDIT, T19 SELESAI, generate belum boleh dimulai |
-| `T10` | Generate audio voice-over                             | **BELUM DIVERIFIKASI** | Output generate audio; status hanya berdasarkan konfirmasi pengguna, tanpa membuka atau memutar file   |
-| `T11` | Tidak digunakan: pemeriksaan audio                    | **TIDAK BERLAKU**      | Di luar cakupan Kilo Code; tidak membuka atau memutar audio                                            |
-| `T12` | Generate visual dan animasi                           | **BELUM DIVERIFIKASI** | Output generate visual; status hanya berdasarkan konfirmasi pengguna, tanpa membuka atau melihat media |
-| `T13` | Penyiapan teks subtitle/caption                       | **BELUM DIVERIFIKASI** | Subtitle sebagai teks; periksa kata/ejaan terhadap naskah atau TTS saja, tanpa validasi audio/video    |
-| `T14` | Editing dan perakitan video                           | **BELUM DIVERIFIKASI** | Status output editing hanya berdasarkan konfirmasi pengguna; Kilo tidak memutar video                  |
-| `T15` | Tidak digunakan: pemeriksaan video                    | **TIDAK BERLAKU**      | Di luar cakupan Kilo Code; tidak membuka atau menonton video                                           |
-| `T16` | Metadata publikasi                                    | **PERLU AUDIT**        | metadata-publikasi.md — status DRAFT, judul dan deskripsi belum dipilih final, perlu audit terhadap naskah final dan platform YouTube Shorts |
-| `T17` | Publikasi dan pencatatan                              | **BELUM DIMULAI**      | URL publikasi; tanggal unggah                                                                          |
-| `T18` | Evaluasi performa dan pembelajaran                    | **BELUM DIMULAI**      | data analitik; catatan-revisi.md                                                                       |
-| `T19` | Strategi respons penonton (Like, Subscribe, Komentar) | **SELESAI**            | task.md T19 — alasan Like (wawasan penjelasan listrik mudah dipahami), alasan Subscribe (janji konten edukasi sains konsisten), pemicu komentar (pertanyaan sumber listrik favorit sebagai komentar tersemat), penempatan tanpa CTA lisan paksa, batasan engagement bait |
+| ID    | Task                                                  | Status                   | Artefak atau bukti |
+| ----- | ----------------------------------------------------- | ------------------------ | ----------------- |
+| `T00` | Persiapan folder dan task.md                          | **SELESAI**              | Struktur folder dan task.md tersedia. |
+| `T01` | Brief, audiens, dan sudut cerita                      | **SELESAI**              | kerangka.md memuat topik, format, audiens umum, pesan utama, alasan menonton, target durasi, dan batasan. |
+| `T02` | Riset dan verifikasi fakta                            | **PERLU AUDIT**          | riset-sumber.md memuat 8 klaim K1–K8 dari 5 sumber resmi EIA/DOE. Namun isinya hanya mencatat riset awal; putaran riset tambahan setelah draf, sinkronisasi temuan dari gudang-riset.md, dan rekomendasi pengayaan/keputusan pengguna belum tercatat di riset-sumber.md. |
+| `T03` | Kerangka cerita                                       | **SELESAI**              | kerangka.md — 7 bagian mengikuti 6 paragraf narasi; urutan dan klaim utama selaras dengan draf serta riset awal. |
+| `T04` | Naskah master                                         | **TERTUNDA**             | naskah.md — 144 kata, format Naskah Berstruktur, tanpa elipsis dan CTA lisan. Audit struktur/bahasa sementara baik, tetapi status final menunggu putaran tambahan T02, rekomendasi pengayaan, keputusan pengguna, dan audit final skill naskah. |
+| `T05` | Konsep audio dan keputusan voice                      | **TERTUNDA**             | konsep-audio.md — shortlist 5 kandidat cocok dengan atribut katalog referensi-voice.md; voice utama, provider/model, dan persetujuan pengguna belum ditetapkan. |
+| `T06` | Naskah TTS per provider                               | **TERTUNDA**             | generate-aistudio.md dan generate-elevenlabs.md — teks ucapan cocok persis dengan naskah master setelah label dihapus; format blok provider benar. Belum dapat dianggap siap karena T04 belum final dan T05 belum disetujui. |
+| `T07` | Arahan visual per adegan                              | **GAGAL**                 | arahan-video.md — tujuh adegan dan seluruh kutipan cocok persis dengan narasi; batas fakta visual baik. Namun belum ada prompt gambar/keyframe dan prompt video yang dapat dijalankan untuk tiap adegan sebagaimana diwajibkan skill arahan-video. Status audit internal juga masih BELUM DIAUDIT. |
+| `T08` | Arahan animasi dan audio pendukung                    | **GAGAL**                 | arahan-animasi.md — prinsip gerak dan audio umum tersedia, tetapi belum ada arahan gerak, musik, ambience, SFX, timing, dan mixing yang dipetakan per adegan. Dokumen belum cukup operasional sebagai instruksi produksi. |
+| `T09` | Audit kesiapan sebelum generate                       | **TERTUNDA**              | Audit 28 Desember 2026 — T02 belum menyelesaikan putaran tambahan; T04/T05/T06 tertunda; T07/T08 gagal; T16 gagal. Generate belum boleh dimulai. |
+| `T10` | Generate audio voice-over                             | **BELUM DIVERIFIKASI**    | Output generate audio; status hanya berdasarkan konfirmasi pengguna, tanpa membuka atau memutar file. |
+| `T11` | Tidak digunakan: pemeriksaan audio                    | **TIDAK BERLAKU**         | Di luar cakupan Kilo Code; tidak membuka atau memutar audio. |
+| `T12` | Generate visual dan animasi                           | **BELUM DIVERIFIKASI**    | Output generate visual; status hanya berdasarkan konfirmasi pengguna, tanpa membuka atau melihat media. |
+| `T13` | Penyiapan teks subtitle/caption                       | **BELUM DIVERIFIKASI**    | Subtitle sebagai teks; periksa kata/ejaan terhadap naskah atau TTS saja, tanpa validasi audio/video. Caption belum tersedia pada metadata; status T13 tidak diubah dalam audit ini. |
+| `T14` | Editing dan perakitan video                           | **BELUM DIVERIFIKASI**    | Status output editing hanya berdasarkan konfirmasi pengguna; Kilo tidak memutar video. |
+| `T15` | Tidak digunakan: pemeriksaan video                    | **TIDAK BERLAKU**         | Di luar cakupan Kilo Code; tidak membuka atau menonton video. |
+| `T16` | Metadata publikasi                                    | **GAGAL**                 | metadata-publikasi.md — judul/deskripsi masih DRAFT; 10 Tag YouTube berupa kata kunci generik, bukan variasi ejaan yang memang diperlukan; playlist belum dipilih padahal daftar-playlist.md menyediakan Edukasi. Caption belum tersedia dan tetap perlu diselesaikan melalui T13. |
+| `T17` | Publikasi dan pencatatan                              | **BELUM DIMULAI**         | URL publikasi; tanggal unggah. |
+| `T18` | Evaluasi performa dan pembelajaran                    | **BELUM DIMULAI**         | Data analitik; catatan-revisi.md. |
+| `T19` | Strategi respons penonton (Like, Subscribe, Komentar) | **SELESAI**               | task.md T19 — alasan Like/Subscribe dan pertanyaan komentar tersemat relevan dengan materi; tanpa CTA lisan paksa atau engagement bait. |
 
 ## Strategi Respons Penonton (T19)
 
@@ -70,10 +71,10 @@ Lengkapi setelah T04 (naskah master) final dan sebelum T09 (audit pra-generate).
 
 ## Catatan Progres
 
-- **Penghambat saat ini:** T05 (voice belum dipilih/disetujui pengguna); T07, T08, dan T16 perlu audit terhadap skill masing-masing. T19 sudah diisi.
-- **Keputusan yang ditunggu:** Pemilihan voice narator (konsep-audio.md dan referensi-voice.md) sebelum generate.
+- **Penghambat saat ini:** T02 (putaran riset tambahan dan rekomendasi belum selesai); T04 menunggu T02; T05 menunggu pemilihan voice; T06 menunggu T04/T05; T07 perlu melengkapi prompt gambar/video per adegan; T08 perlu menyusun arahan gerak/audio per adegan; T16 perlu membetulkan Tag YouTube, memilih playlist dan judul/deskripsi final, serta menyiapkan caption melalui T13.
+- **Keputusan yang ditunggu:** Rekomendasi pengayaan hasil putaran riset tambahan; pilihan dan persetujuan voice narator. Jangan menganggap shortlist sebagai persetujuan.
 - **Lokasi aset produksi lokal:** [belum ditentukan]
-- **Catatan perubahan:** Audit /audit-konten selesai 27 Desember 2026 (WIB). Riset (T02) LULUS dengan 8 klaim Terverifikasi dari 5 sumber EIA/DOE dibuka langsung via webfetch. Naskah (T04) format Naskah Berstruktur konsisten; label [PAYOFF_UTAMA] diperbaiki menjadi [PAYOFF UTAMA] tanpa mengubah isi kata. TTS (T06) file provider terisi dan cocok naskah, tetapi voice belum disetujui sehingga T06 belum siap-generate. T19 strategi respons penonton SELESAI. Arahan video (T07), arahan animasi (T08), dan metadata (T16) perlu audit terhadap skill. Voice (T05) masih TERTUNDA menunggu pemilihan pengguna. Generate belum dimulai.
+- **Catatan perubahan:** Audit dokumen 28 Desember 2026. Riset awal K1–K8 dari lima sumber resmi EIA/DOE secara prinsip mendukung klaim naskah dan tidak mencampur statistik kelistrikan AS dengan kondisi Indonesia. Namun riset-sumber.md belum menunjukkan putaran riset tambahan setelah draf. gudang-riset.md menyimpan R-001/R-002 beserta temuan potensial (antara lain generator mengubah energi mekanik, magnet diam tidak menginduksi arus tanpa perubahan/gerakan relatif, serta komponen rotor/stator), tetapi hasil yang relevan belum disinkronkan dan direkomendasikan pada riset-sumber.md. Naskah 144 kata cocok dengan kerangka dan estimasi storyboard 70 detik; teks narasi pada master, AI Studio, ElevenLabs, dan kutipan storyboard cocok setelah label fungsi dihapus. Naskah belum boleh disebut final karena gerbang T02 belum selesai. Konsep audio memuat lima kandidat yang sesuai katalog, tetapi voice belum dipilih/disetujui; akibatnya T05/T06 tertunda. Arahan video memiliki cakupan adegan dan batas fakta yang baik, tetapi gagal kelengkapan prompt per adegan. Arahan animasi/audio masih berupa prinsip umum, belum menjadi rencana per adegan yang dapat dijalankan. Metadata masih DRAFT; tag generik tidak mengikuti standar metadata YouTube, playlist Edukasi tersedia tetapi belum dipilih, dan caption belum dibuat. T19 tetap SELESAI. Tidak ada media audio/visual yang diperiksa atau dihasilkan; status T10–T15 tidak diubah oleh audit ini. Tidak ada file konten selain task.md yang diubah.
 
 ## Aturan Penggunaan
 
@@ -88,4 +89,4 @@ Lengkapi setelah T04 (naskah master) final dan sebelum T09 (audit pra-generate).
 9. Selesaikan T19 setelah T04 final dan sebelum T09; jaga strategi respons tetap alami dan jangan memasukkan CTA lisan secara otomatis.
 10. T11 dan T15 selalu `TIDAK BERLAKU` untuk alur Kilo. T10, T12, dan T14 hanya diperbarui berdasarkan konfirmasi pengguna; T13 hanya mencakup teks subtitle/caption.
 
-> Status awal dibuat dari inventaris file repository pada 27 Desember 2026. File yang sudah ada ditandai PERLU AUDIT; aset lokal yang tidak diperiksa ditandai BELUM DIVERIFIKASI.
+> Status task disinkronkan setelah audit dokumen pada 28 Desember 2026 (WIB). Status file konten lain tidak diubah.
