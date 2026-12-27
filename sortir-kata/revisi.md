@@ -1,2 +1,0 @@
-- Takbenda -> Tak benda
--
