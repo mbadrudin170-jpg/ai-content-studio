@@ -141,54 +141,36 @@ Aturan produksi subtitle: gunakan audio final yang sudah disetujui sebagai acuan
 7. Jika permintaan mencakup generate media nyata, pastikan alat dan jalur output lokal di luar repository tersedia. Jangan klaim file audio/gambar/video dihasilkan hanya karena prompt/kode ditulis.
 8. Baca seluruh file daftar tag di folder `tag/` (`tag_elevenLabs.md` dan `tag_google.md`) sebelum membuat/mengubah file di `naskah-generate-audio/`. Jangan andalkan ingatan tentang daftar tag dan jangan pakai `tag_voice.md` (file sudah tidak ada).
 
-### Fase Produksi A — Naskah
+### Fase Produksi A — Riset, draf, dan finalisasi naskah
 
-1. Tentukan tujuan, audiens, sudut pandang, cakupan topik.
-2. Lakukan riset dan verifikasi seluruh klaim faktual menggunakan `verifikasi-fakta-dan-sumber`.
-3. Susun dan tulis `kerangka.md` dengan pembukaan/hook, urutan pembahasan, poin utama, transisi antarbagian, bagian terpenting/klimaks, penutup.
-4. Tulis, periksa, revisi naskah sebagai ucapan alami menggunakan `naskah`.
-5. Finalkan `naskah.md` setelah alur, akurasi, kelengkapan, gaya tutur disetujui. Tandai status `NASKAH_FINAL` di catatan kerja/metadata produksi di luar file voice.
-6. Jangan mulai membuat `arahan-video.md` sebelum tahap ini selesai.
+1. Tentukan tujuan, audiens, sudut pandang, dan cakupan topik.
+2. Lakukan riset awal dan verifikasi klaim faktual menggunakan skill verifikasi-fakta-dan-sumber; susun riset-sumber.md dan kerangka.md.
+3. Tulis draf naskah.md menggunakan skill naskah. Draf belum berstatus NASKAH_FINAL.
+4. **Lakukan riset tambahan setelah draf tersedia:** baca ulang naskah, kerangka, dan riset-sumber; periksa kembali sumber yang sudah ada dan cari sumber tambahan bila diperlukan. Masukkan bukti yang benar-benar diperiksa ke file riset-sumber.md yang sama, pisahkan fakta terverifikasi dari temuan potensial/ketidakpastian, dan sinkronkan rujukan sumber pada kerangka.
+5. **Sampaikan rekomendasi pengayaan naskah:** sebutkan bagian yang dapat ditambahkan/diperjelas/dikoreksi, bukti, alasan, batasan, dan contoh kalimat. Jika tidak ada tambahan yang layak, nyatakan tidak ada. Jangan mengubah naskah sebelum pengguna menyetujui usulan yang mengubah isi.
+6. Setelah keputusan pengguna dicatat, perbarui naskah.md dan riset-sumber.md bersama-sama untuk perubahan faktual yang disetujui; perbarui kerangka.md jika struktur/alur berubah.
+7. Audit seluruh naskah.md terhadap skill naskah: format Shorts, label fungsi, akurasi, hook, alur, retensi, gaya tutur, ejaan, tanda baca, ritme, dan kelayakan suara. Perbaiki temuan yang disetujui dan audit ulang.
+8. Finalkan naskah.md dan tandai NASKAH_FINAL hanya setelah putaran riset tambahan, keputusan rekomendasi, dan pemeriksaan skill selesai.
 
-Aturan naskah:
+### Fase Produksi B — Naskah TTS, arahan video, dan arahan animasi/audio
 
-- File ini hanya berisi teks ucapan final. Gunakan paragraf terpisah (baris kosong antarparagraf) dan tanda baca untuk ritme/kenyamanan pembacaan, bukan hanya tata bahasa artikel; jangan menambahkan judul/heading/metadata/timestamp/label pembicara/arahan emosi/visual/kamera/musik/efek suara/prompt/catatan produksi/catatan riset/tag audio.
-- File TTS final di `naskah-generate-audio/` disusun sesuai provider. `generate-aistudio.md` untuk Google AI Studio memakai dua bagian berlabel: `Style instructions:` (arahan delivery, tidak dibacakan) dan `Text:` (narasi final satu blok tanpa baris kosong; tag event resmi bila perlu). `generate-elevenlabs.md` memakai narasi final satu blok + tag resmi inline bila diperlukan, tanpa label `Style instructions`. Kedua file tidak boleh memuat heading/metadata/instruksi pemilihan suara/JSON/contoh/arahan visual/musik/editing; tag audio hanya dari folder `tag/` dan tidak dimasukkan ke naskah voice. Bila satu topik punya beberapa file provider, semuanya diturunkan dari naskah dan satu arahan universal yang sama; perbedaan hanya sintaks/format/mekanisme.
-- Jangan memasukkan catatan riset/sumber/penjelasan internal ke naskah voice.
-- Hindari pengulangan dan pengisi durasi. Jangan memadatkan sampai konteks penting hilang. Jangan memaksa durasi atau memperpanjang hanya mengisi waktu.
-- Setiap kalimat harus membangun alur dan menarik pendengar terus mendengar, tanpa sensasi menyesatkan atau klaim melampaui bukti.
-- Jelaskan istilah, asumsi, sebab-akibat, contoh, batasan yang diperlukan. Bedakan fakta/opini/interpretasi/hipotesis/prediksi.
-- Untuk Shorts: satu pesan utama, hook 0–3 detik, komposisi mikro dengan segmen fungsional, re-hook/mini payoff yang dipakai secara selektif, payoff utama yang membayar janji cerita, CTA hanya bila sesuai, dan durasi di bawah batas platform. Tidak ada persentase waktu wajib untuk payoff atau loop wajib. Untuk video panjang: alur pembahasan utuh tanpa batas satu menit.
-
-### Fase Produksi B — Arahan video
-
-1. Baca `naskah.md` final secara lengkap. Untuk Shorts, gunakan narasi di `Naskah Berstruktur` setelah baris label dipisahkan; untuk video panjang legacy, gunakan bagian `Naskah TTS`.
-2. Susun panduan kontinuitas, pembagian bagian/adegan/shot, timing, visual, gerakan, kamera, transisi, prompt.
-3. Salin kutipan voice secara persis dari teks ucapan: narasi Shorts setelah baris label dihapus, atau bagian `Naskah TTS` untuk video panjang legacy.
-4. Finalkan `arahan-video.md` dan tandai `ARAHAN_FINAL` di catatan kerja/metadata produksi di luar file voice.
-5. Susun/perbarui `arahan-animasi.md` sebagai pelengkap: jelaskan prinsip gerak tanpa menyalin storyboard, lalu rancang musik latar, ambience, SFX umum, realisasi teknis SFX terikat narasi, sinkronisasi, mixing sesuai kebutuhan setiap adegan. Pastikan pemicu SFX yang harus tepat mengikuti kata/frasa narator sudah ditetapkan di `arahan-video.md`; jangan menggeser pemicu. Jangan memaksakan elemen audio yang tidak diperlukan.
-6. Jika file TTS final diperlukan, siapkan file di `naskah-generate-audio/` sesuai provider setelah membaca seluruh file daftar tag di folder `tag/`. `generate-aistudio.md` memakai `Style instructions:` + `Text:`; `generate-elevenlabs.md` memakai narasi final + tag resmi inline. Isi `Text:`/narasi hanya dengan teks ucapan yang cocok dengan sumber naskah: narasi Shorts setelah label dihapus atau bagian `Naskah TTS` untuk video panjang, satu blok tanpa baris kosong; tidak ada pemilih model suara/heading/metadata/instruksi/JSON/contoh. Tag hanya untuk bagian yang dipengaruhi dan tidak dimasukkan ke naskah voice. Bila ada lebih dari satu provider, semua file memakai satu arahan universal yang sama; perbedaan hanya sintaks/format/mekanisme.
-
-Aturan arahan video:
-
-- Untuk setiap bagian/adegan relevan: nomor dan urutan, fungsi adegan, estimasi durasi, kutipan voice persis, subjek dan aksi, ekspresi dan bahasa tubuh, perubahan emosi, lokasi/latar/properti/suasana/waktu/pencahayaan, komposisi dan ukuran shot, sudut, gerakan kamera, kondisi awal, urutan gerak, kondisi akhir animasi, transisi, kesinambungan dengan adegan lain, prompt generator dan batasan/negative prompt bila didukung.
-- Jika SFX wajib muncul tepat pada kata/frasa narator, cantumkan pemicu verbatim dan posisi relatifnya pada kutipan voice, karakter suara, durasi/jeda, serta hubungan dengan aksi. `arahan-animasi.md` boleh merinci aset/fade/level/mixing tetapi wajib mengikuti titik pemicu. Tulisan SFX di layar, gerakan tambahan, getaran kamera, efek visual lain bersifat opsional; jangan anggap wajib hanya karena SFX diwajibkan.
-- Satu klip sebaiknya satu aksi utama. Jangan membuat satu shot untuk setiap kalimat otomatis; kelompokkan kalimat bila satu visual dapat menjelaskan beberapa kalimat, dan pecah bila terjadi perubahan lokasi/aksi/informasi/emosi.
-- Variasikan shot, ilustrasi, diagram, demonstrasi, jeda visual sesuai durasi, tetapi konsisten dalam karakter, lokasi, properti, gaya, palet, pencahayaan, transisi.
-- Visual yang menggambarkan fakta harus sesuai sumber dan konteks. Jangan menciptakan detail spesifik yang tidak diketahui, terutama peristiwa nyata, tokoh, lokasi, data. Rekonstruksi/ilustrasi harus diberi batasan dan label agar tidak dianggap rekaman dokumenter asli.
-- Grafik dan diagram memakai angka serta label yang telah diverifikasi. Jangan mengarang angka untuk mengisi visual.
-- Prompt harus dapat dijalankan generator dan tidak mengarang parameter/angka/fakta. Gunakan negative prompt hanya bila generator mendukung.
-- Jika visual dirender dengan Python Cairo/PyCairo, ikuti `render-animasi-cairo`. Baca renderer dan helper aktual sebelum menganggap nama fungsi/parameter/kode contoh tersedia. Potongan kode contoh boleh belum diuji; jangan klaim kode terverifikasi atau render berhasil tanpa hasil nyata.
+1. Setelah naskah.md NASKAH_FINAL, tetapkan konsep dan keputusan voice melalui konsep-audio.md serta skill audio-voice-over.
+2. Siapkan seluruh file provider pada naskah-generate-audio/, lalu audit masing-masing terhadap skill audio-voice-over dan dokumentasi/tag resmi provider. Periksa kesetiaan fakta/makna, kelancaran lisan, pemisahan arahan delivery dari teks ucapan, konsistensi teks antar-provider, serta dukungan tag/sintaks. Semua provider harus memiliki maksud performa universal yang sama.
+3. **Jangan susun/finalkan arahan video sebelum seluruh naskah TTS final dan lulus audit skill.** Setelah TTS final, susun dan audit arahan-video.md menggunakan skill arahan video. Pastikan kutipan, timing, dan pemicu SFX terikat cocok dengan ucapan yang benar-benar akan dihasilkan.
+4. Setelah arahan video lulus, susun dan audit arahan-animasi.md menggunakan skill arahan animasi. Dokumen ini hanya melengkapi gerak, musik, ambience, SFX umum, realisasi teknis SFX terikat narasi, sinkronisasi, dan mixing. Jangan menduplikasi storyboard atau menggeser pemicu SFX di arahan video.
+5. Selesaikan T13 (teks subtitle/caption), T16 (draft metadata), dan T19 (strategi respons penonton) sebelum audit akhir. T19 harus selaras dengan naskah final dan tidak memaksakan CTA.
+6. Tandai T05–T08 sebagai selesai hanya setelah masing-masing artefak diperiksa terhadap skill pemiliknya; keberadaan file saja tidak cukup.
 
 ### Fase Produksi C — Analisis keselarasan
 
-Audit terpisah terhadap kedua file sebelum generate. Pemeriksaan mandiri saat menyusun arahan bukan pengganti audit ini.
+Audit terpisah terhadap semua dokumen pra-produksi sebelum generate. Pemeriksaan mandiri saat menyusun dokumen bukan pengganti audit akhir ini. Pastikan T04 telah lulus skill naskah, seluruh file T06 telah lulus skill audio, T07 telah lulus skill arahan video, dan T08 telah lulus skill arahan animasi/audio.
 
 Periksa minimal:
 
 | Aspek                           | Kriteria lulus                                                                                                                                                                                                                                                                 |
 | ------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | Kutipan                         | Setiap kutipan di `arahan-video.md` identik dengan teks ucapan di sumber naskah: narasi Shorts setelah label dihapus atau bagian `Naskah TTS` untuk video panjang legacy, termasuk ejaan dan tanda baca. Normalisasi spasi hanya untuk pencarian; kutipan asli tetap disimpan. |
+| Naskah TTS                     | Seluruh file provider sudah diperiksa terhadap skill audio-voice-over dan dokumentasi resminya. Teks ucapan setia pada naskah master, arahan delivery terpisah dari teks ucapan, provider konsisten, dan tag/sintaks didukung. Arahan video dibuat setelah TTS final. |
 | Audio adegan                    | `arahan-animasi.md` memuat musik, ambience, SFX umum, realisasi teknis SFX terikat narasi, sinkronisasi, mixing; pemicu SFX yang harus tepat mengikuti ucapan ditetapkan di `arahan-video.md` dan tidak digeser saat implementasi.                                             |
 | Cakupan                         | Seluruh bagian naskah tercakup secara visual. Tidak ada narasi terlewat dan tidak ada narasi tambahan yang hanya ada di arahan.                                                                                                                                                |
 | Makna dan urutan                | Makna, urutan, konteks adegan sesuai ucapan. Perubahan urutan tidak mengubah logika atau menghilangkan transisi.                                                                                                                                                               |
@@ -203,19 +185,19 @@ Keluaran `LULUS` atau `GAGAL` beserta daftar temuan spesifik: lokasi file/adegan
 
 ### Fase Produksi D — Generate dan editing
 
-Hanya setelah Fase Produksi C berstatus `LULUS` dan hanya untuk cakupan yang diminta:
+Hanya setelah Fase Produksi C berstatus LULUS dan hanya untuk cakupan yang diminta:
 
-1. Generate voice dari file provider final di `naskah-generate-audio/`. Untuk Shorts, file provider berisi narasi `Naskah Berstruktur` setelah semua baris label dihapus; untuk video panjang legacy, sumbernya bagian `Naskah TTS`. Periksa pengucapan, tag, pembicara, kecepatan, jeda, dan kenyamanan didengar.
-2. Gunakan `arahan-animasi.md` sebagai panduan produksi/editing musik latar, ambience, SFX. Terapkan titik mulai, durasi, transisi, fade, sinkronisasi sesuai aksi visual dan narasi. Atur mixing agar voice-over tetap paling jelas dan musik/SFX tidak menutupi dialog.
-3. Generate visual dari `arahan-video.md` final. Jika menggunakan renderer/kode, periksa dependensi, helper, koordinat, waktu, kontrak renderer yang benar-benar ada. Jalankan pemeriksaan/render hanya jika alat dan dependensi tersedia.
-4. Sinkronkan voice-over, musik, ambience, SFX, dan visual; edit menjadi output sesuai format yang secara eksplisit dipilih pengguna. Untuk jalur aktif, output adalah YouTube Shorts mandiri atau beberapa Shorts dengan sudut berbeda. Produksi video panjang hanya dilakukan atas permintaan eksplisit. Pemeriksaan kelengkapan narasi, sinkronisasi, kontinuitas, kualitas suara, ritme, potongan, dan narasi tambahan dilakukan pengguna/operator atau alat lain yang mampu memeriksa media; Kilo Code tidak menjalankan pemeriksaan audio/video hasil render dan hanya mencatat laporan pemeriksaan yang diberikan.
+1. **T10 — Generate audio voice-over terlebih dahulu** dari seluruh file provider final di naskah-generate-audio/. Untuk Shorts, teks provider berisi narasi naskah berstruktur setelah label dihapus; untuk video panjang legacy, sumbernya bagian Naskah TTS. Jangan mengubah teks/voice yang sudah disetujui selama generate. Status hasil media dicatat berdasarkan konfirmasi pengguna/operator; Kilo tidak mendengar atau memeriksa file.
+2. **T12 — Generate visual/footage/animasi setelah audio final.** Gunakan arahan-video.md dan arahan-animasi.md yang telah dikunci. Jika menggunakan renderer/kode, periksa dependensi, helper, koordinat, waktu, dan kontrak renderer yang benar-benar ada. Simpan aset di luar repository.
+3. Gunakan arahan animasi/audio untuk musik latar, ambience, SFX, sinkronisasi, dan mixing. Terapkan titik mulai, durasi, transisi, fade, dan level sesuai arahan. Jangan menggeser pemicu SFX yang ditentukan di arahan video.
+4. **T14 — Assemble dan edit** setelah audio dan visual siap. Sinkronkan voice-over, musik, ambience, SFX, dan visual; edit sesuai format yang secara eksplisit dipilih pengguna. Pemeriksaan media aktual dilakukan pengguna/operator atau alat yang mampu; Kilo hanya mencatat laporan pemeriksaan.
 5. Simpan seluruh media hasil generate dan editing secara lokal di luar repository, simpan skrip Python sebagai teks di repository, dan buat skill referensi per video bila media dihasilkan. Laporkan jalur dan bukti output yang benar-benar ada. Jika alat gagal atau dependensi hilang, laporkan apa yang gagal dan apa yang masih dibutuhkan; jangan klaim render/generate berhasil.
 
 "Generate" dalam konteks Claude bisa berarti menghasilkan teks produksi, prompt, atau kode referensi. Itu bukan berarti media biner sudah ada. Bedakan jelas: teks produksi di repository, aset media lokal di luar repository, hasil render final. Jangan samakan ketiganya.
 
 ## Revisi dan kaskade
 
-- Jika naskah berubah setelah Fase Produksi B atau Fase Produksi C, batalkan status kelulusan analisis. Perbarui hanya bagian arahan video yang terdampak—kutipan, timing, visual terkait—pertahankan bagian lain yang masih sesuai, lalu ulangi Fase Produksi C.
+- Jika riset tambahan atau persetujuan pengguna mengubah naskah sebelum NASKAH_FINAL, sinkronkan riset/kerangka dan ulangi audit naskah. Jika naskah atau TTS berubah setelah arahan video/animasi dibuat, batalkan status kelulusan dokumen turunan yang terdampak; perbarui kutipan, timing, visual, dan audio terkait, lalu ulangi audit skill pemilik tahap serta Fase Produksi C.
 - Bila pengguna hanya meminta menambahkan/memeriksa informasi, jangan edit dulu; tunjukkan bukti dan usulan kalimat, lalu tunggu persetujuan. Setelah persetujuan, perbarui naskah dan file riset terkait bersamaan dalam satu perubahan; jangan ubah arahan video/arahan voice/file produksi lain kecuali terdampak dan disepakati. Periksa/perbarui `kerangka.md` bila struktur/alur naskah berubah; perbaikan ejaan/tanda baca tanpa perubahan struktur/alur tidak menuntut perubahan kerangka.
 - Jika perubahan naskah memengaruhi struktur besar/keseluruhan makna, evaluasi ulang seluruh arahan video, bukan hanya satu adegan.
 - Jika hanya arahan visual yang berubah, jangan ubah naskah tanpa alasan. Perbarui arahan dan audit ulang bila ada keselarasan terdampak.
