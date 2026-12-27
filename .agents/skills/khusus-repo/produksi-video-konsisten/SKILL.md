@@ -228,7 +228,7 @@ Video panjang adalah materi legacy dan bukan master default untuk Shorts. Produk
 | Merevisi               | Identifikasi file yang berubah; terapkan kaskade; audit ulang bila perlu                                                                                            | Jangan menulis ulang bagian yang tidak terdampak          |
 | Memeriksa/audisi       | Hasil `LULUS`/`GAGAL` dengan temuan spesifik                                                                                                                        | Jangan mengedit diam-diam bila hanya diminta memeriksa    |
 | Membuat Shorts         | Naskah Shorts mandiri dari topik baru secara default; clipping materi lama hanya bila diminta eksplisit                                                             | Tanpa folder `shorts/`; media di luar repo                |
-| Membuat/edit skill     | Ikuti `panduan-pembuatan-skill` dan perbarui `SKILL_INDEX.md`                                                                                                        | Skill baru tanpa index dianggap tidak lengkap             |
+| Membuat/edit skill     | Ikuti `panduan-pembuatan-skill` dan perbarui `SKILL_INDEX.md`                                                                                                       | Skill baru tanpa index dianggap tidak lengkap             |
 
 ## Catatan revisi per konten
 

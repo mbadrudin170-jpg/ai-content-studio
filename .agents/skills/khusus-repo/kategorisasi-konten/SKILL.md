@@ -47,9 +47,9 @@ Menentukan kategori yang paling sesuai untuk suatu konten `video_short` berdasar
 2. Periksa `daftar-playlist.md` di root repository terlebih dahulu. Jika ada kategori yang relevan, gunakan kategori tersebut. Jika tidak ada yang relevan, buat playlist/kategori baru sesuai nama yang tepat, lalu tambahkan entri baru ke `daftar-playlist.md` sebelum memutuskan kategori.
 3. Tentukan kategori sesuai folder yang ada di `video_short/` (mis. `sejarah`, `edukasi`, `fiksi`, `kisah-nyata`). `angklung` adalah nama topik, bukan kategori.
 4. Sebelum memindah, jalankan `rg` untuk cek semua referensi ke path lama.
-4. Pindahkan folder ke `video_short/<kategori>/<nama-topik>/`.
-5. Perbarui semua referensi path agar tetap sinkron.
-6. Verifikasi tidak ada referensi tersisa ke path lama.
+5. Pindahkan folder ke `video_short/<kategori>/<nama-topik>/`.
+6. Perbarui semua referensi path agar tetap sinkron.
+7. Verifikasi tidak ada referensi tersisa ke path lama.
 
 ## Daftar Situs Terpercaya Master di Root
 

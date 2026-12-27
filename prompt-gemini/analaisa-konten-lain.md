@@ -233,6 +233,7 @@ Metrik likes, comments, shares, dan engagement rate TIDAK dapat digunakan untuk 
 Hitung metrik berikut jika data pendukung publik tersedia.
 
 Tidak ada metrik turunan yang dapat dihitung karena:
+
 - Tanggal publikasi tidak tersedia → rata-rata views per hari tidak dapat dihitung.
 - Likes, comments, shares tidak tersedia → like rate, comment rate, share rate, engagement rate tidak dapat dihitung.
 - Subscribers gained/lost tidak tersedia → subscriber conversion rate, net subscriber rate tidak dapat dihitung.
