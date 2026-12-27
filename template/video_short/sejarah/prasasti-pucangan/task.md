@@ -36,12 +36,12 @@ Status hanya boleh menjadi **SELESAI** setelah hasil tugas diperiksa dan bukti p
 | `T07` | Arahan visual per adegan                              | **BELUM DIMULAI** | generate-video/arahan-video.md      |
 | `T08` | Arahan animasi dan audio pendukung                    | **BELUM DIMULAI** | generate-video/arahan-animasi.md    |
 | `T09` | Audit kesiapan sebelum generate                       | **BELUM DIMULAI** | /audit-konten                       |
-| `T10` | Generate audio voice-over                             | **BELUM DIMULAI** | aset audio lokal                    |
-| `T11` | Pemeriksaan hasil audio                               | **BELUM DIMULAI** | audio final lokal                   |
-| `T12` | Generate visual dan animasi                           | **BELUM DIMULAI** | aset visual lokal                   |
-| `T13` | Subtitle dan caption tersinkron                       | **BELUM DIMULAI** | subtitle.srt lokal; caption video   |
-| `T14` | Editing dan perakitan video                           | **BELUM DIMULAI** | proyek editing lokal                |
-| `T15` | Pemeriksaan akhir video                               | **BELUM DIMULAI** | video final lokal                   |
+| `T10` | Generate audio voice-over | **BELUM DIMULAI** | Output generate audio; status hanya berdasarkan konfirmasi pengguna, tanpa membuka atau memutar file |
+| `T11` | Tidak digunakan: pemeriksaan audio | **TIDAK BERLAKU** | Di luar cakupan Kilo Code; tidak membuka atau memutar audio |
+| `T12` | Generate visual dan animasi | **BELUM DIMULAI** | Output generate visual; status hanya berdasarkan konfirmasi pengguna, tanpa membuka atau melihat media |
+| `T13` | Penyiapan teks subtitle/caption | **BELUM DIMULAI** | Subtitle sebagai teks; periksa kata/ejaan terhadap naskah atau TTS saja, tanpa validasi audio/video |
+| `T14` | Editing dan perakitan video | **BELUM DIMULAI** | Status output editing hanya berdasarkan konfirmasi pengguna; Kilo tidak memutar video |
+| `T15` | Tidak digunakan: pemeriksaan video | **TIDAK BERLAKU** | Di luar cakupan Kilo Code; tidak membuka atau menonton video |
 | `T16` | Metadata publikasi                                    | **BELUM DIMULAI** | metadata-publikasi.md               |
 | `T17` | Publikasi dan pencatatan                              | **BELUM DIMULAI** | URL publikasi; tanggal unggah       |
 | `T18` | Evaluasi performa dan pembelajaran                    | **BELUM DIMULAI** | data analitik; catatan-revisi.md    |
@@ -64,7 +64,7 @@ Lengkapi setelah T04 (naskah master) final dan sebelum T09 (audit pra-generate).
 - **PERLU AUDIT:** file/hasil sudah ada tetapi belum diperiksa terhadap kriteria tugas.
 - **GAGAL:** hasil sudah diperiksa tetapi belum memenuhi kriteria; tulis masalahnya.
 - **TERTUNDA:** tidak dapat dilanjutkan karena dependensi, konflik, atau keputusan yang belum ada.
-- **BELUM DIVERIFIKASI:** hasil mungkin ada di luar repository, tetapi belum dapat diperiksa.
+- **BELUM DIVERIFIKASI:** status hasil media di luar repository belum dikonfirmasi pengguna; Kilo tidak membuka atau memeriksa berkas media.
 - **SELESAI:** kriteria tugas terpenuhi dan bukti dicatat.
 - **TIDAK BERLAKU:** tugas memang tidak dibutuhkan; wajib tulis alasan.
 
@@ -82,9 +82,10 @@ Lengkapi setelah T04 (naskah master) final dan sebelum T09 (audit pra-generate).
 3. Jika file sumber berubah, tandai task turunan yang terdampak sebagai **PERLU AUDIT** dan ulangi pemeriksaan yang diwajibkan.
 4. Semua audio, gambar, animasi, subtitle hasil produksi, proyek editing, dan video final disimpan di luar repository. File ini hanya melacak status serta lokasi/bukti hasilnya.
 5. Jalankan `/audit-konten` sebelum generate. Status audit **LULUS** wajib dicatat pada T09.
-6. Subtitle disusun dan diselaraskan dengan audio final yang telah disetujui, bukan disalin mentah dari `naskah.md` tanpa mendengar hasil audio.
-7. Draft `metadata-publikasi.md` perlu tersedia saat audit pra-generate, lalu periksa kembali setelah video final.
+6. Kilo hanya menyiapkan atau memeriksa teks subtitle/caption terhadap `naskah.md` atau teks TTS. Kilo tidak mendengar audio, memeriksa video, atau menyatakan timing/sinkronisasi media sudah benar.
+7. Draft `metadata-publikasi.md` perlu tersedia saat audit pra-generate. Pembaruan setelah produksi hanya berdasarkan informasi final yang diberikan pengguna; Kilo tidak menonton video.
 8. Jangan menganggap task publikasi selesai sebelum URL dan tanggal publikasi benar-benar tersedia.
 9. Selesaikan T19 setelah T04 final dan sebelum T09; jaga strategi respons tetap alami dan jangan memasukkan CTA lisan secara otomatis.
+10. T11 dan T15 selalu `TIDAK BERLAKU` untuk alur Kilo. T10, T12, dan T14 hanya diperbarui berdasarkan konfirmasi pengguna; T13 hanya mencakup teks subtitle/caption.
 
 > Template ini harus disalin ke folder topik, lalu identitas, brief, status, dan bukti disesuaikan. Jangan mengisi status SELESAI berdasarkan contoh.

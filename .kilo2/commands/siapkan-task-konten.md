@@ -46,13 +46,14 @@ Command ini hanya menyiapkan dan mengelola task. Jangan menulis naskah, memperba
 2. Pertahankan status, brief, keputusan, bukti, dan catatan pengguna.
 3. Jangan mengganti seluruh file dengan template. Tambahkan task yang benar-benar hilang tanpa menghapus catatan lama, termasuk baris T19 dan bagian Strategi Respons Penonton.
 4. Jika struktur berbeda dari T00–T19, petakan informasi terlebih dahulu dan jelaskan perbedaannya.
-5. Ubah status SELESAI hanya setelah pemeriksaan ulang dan bukti baru.
+5. Selalu ubah T11 dan T15 menjadi `TIDAK BERLAKU` dengan alasan Kilo tidak memeriksa audio/video. Ubah T13 menjadi penyiapan/pemeriksaan teks subtitle saja, tanpa sinkronisasi media. Pertahankan status dan catatan task lainnya.
+6. Ubah status SELESAI hanya setelah konfirmasi pengguna atau bukti teks yang memang dapat diperiksa Kilo.
 
 ## Menetapkan status awal
 
 - Artefak ada tetapi belum diperiksa: `PERLU AUDIT`.
 - Artefak wajib belum tersedia: `BELUM DIMULAI`.
-- Hasil di luar repository belum dapat diperiksa: `BELUM DIVERIFIKASI`.
+- Status hasil media di luar repository belum dikonfirmasi pengguna: `BELUM DIVERIFIKASI`; jangan membuka atau memeriksa berkas media.
 - Task tidak relevan: `TIDAK BERLAKU` dengan alasan.
 - Jangan menandai SELESAI hanya karena file/folder ditemukan.
 
@@ -67,7 +68,7 @@ Periksa khusus:
 - T06: file provider di `naskah-generate-audio/`.
 - T07–T08: `generate-video/arahan-video.md` dan `arahan-animasi.md`.
 - T09: hasil audit `/audit-konten` terbaru.
-- T10–T15: audio, visual, subtitle, proyek editing, video final di lokasi lokal yang dapat diakses.
+- T10, T12, T14: catat status hasil generate/edit hanya berdasarkan konfirmasi pengguna; jangan membuka, memutar, melihat, atau memeriksa berkas media. T11 dan T15: `TIDAK BERLAKU` untuk Kilo. T13: hanya teks subtitle/caption; periksa kata/ejaan terhadap naskah atau TTS, tanpa membuka audio/video atau memvalidasi sinkronisasi aktual.
 - T16: `metadata-publikasi.md`.
 - T17–T18: URL publikasi dan data evaluasi yang tersedia.
 
@@ -82,15 +83,15 @@ Jangan mengklaim telah memeriksa aset lokal yang tidak dapat diakses. Catat kete
 5. T05–T08 menyiapkan konsep/TTS dan arahan visual.
 6. T16 menyiapkan draft metadata sebelum T09 karena audit memeriksa metadata; konfirmasi ulang setelah video final.
 7. T09 menjalankan audit. T10 dan T12 tidak boleh dimulai sebelum audit wajib LULUS.
-8. T10 menghasilkan audio; T11 memeriksa audio penuh.
-9. T12 menghasilkan visual; T13 membuat subtitle dari audio final yang disetujui; T14 merakit video.
-10. T15 memeriksa video; T17 publikasi; T18 evaluasi setelah data tersedia.
+8. T10 mencatat generate audio berdasarkan konfirmasi pengguna; T11 `TIDAK BERLAKU` dan tidak ada pemeriksaan file audio.
+9. T12 mencatat generate visual berdasarkan konfirmasi pengguna; T13 hanya menyiapkan atau memeriksa teks subtitle/caption terhadap naskah/TTS, tanpa sinkronisasi media; T14 mencatat editing/perakitan berdasarkan konfirmasi pengguna.
+10. T15 `TIDAK BERLAKU` dan tidak ada pemeriksaan video; T17 publikasi berdasarkan instruksi pengguna; T18 evaluasi setelah data Analytics tersedia.
 
 Subtitle tidak boleh disalin langsung dari naskah master atau teks TTS tanpa mendengarkan audio final. Detailnya diatur skill manajemen task.
 
 ## Format laporan
 
-Tampilkan path task.md, topik/format, jumlah task per status, task berikutnya dan alasannya, artefak yang perlu diaudit atau belum ada, keterbatasan pemeriksaan aset lokal, serta tegaskan bahwa command tidak menjalankan produksi.
+Tampilkan path task.md, topik/format, jumlah task per status, task berikutnya dan alasannya, artefak yang perlu diaudit atau belum ada, keterbatasan pemeriksaan aset lokal, serta tegaskan bahwa command tidak menjalankan produksi dan tidak memeriksa media.
 
 ## Larangan
 
@@ -98,6 +99,7 @@ Tampilkan path task.md, topik/format, jumlah task per status, task berikutnya da
 - Jangan mengubah riset, naskah, TTS, arahan, metadata, atau catatan revisi.
 - Jangan menandai task selesai hanya berdasarkan keberadaan file.
 - Jangan men-generate, mengedit, mengunggah, atau memublikasikan media.
+- Jangan membuka, memutar, mendengarkan, menonton, atau memeriksa file audio, gambar, animasi, subtitle hasil render, proyek editing, maupun video final.
 - Jangan menyimpan media hasil produksi ke repository.
 - Jangan commit, push, merge, atau memicu workflow GitHub Actions.
 - Jangan mengubah path folder lama tanpa instruksi eksplisit.

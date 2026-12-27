@@ -1,7 +1,7 @@
 ---
 name: manajemen-task-konten
 description: >-
-  Gunakan saat menyiapkan, memperbarui, atau mengevaluasi `task.md` sebagai peta SOP setiap konten YouTube Shorts. Skill ini mendefinisikan task T00–T19, termasuk brief, riset, naskah, persiapan audio/visual, pemeriksaan operator, editing, publikasi, evaluasi Analytics, dan strategi respons penonton. Gunakan ketika pengguna memilih ide, meminta daftar tugas, menentukan pekerjaan berikutnya, mencatat progres, atau memeriksa kesiapan dan hambatan produksi. Skill ini mengatur tujuan, dependensi, bukti, status, dan kriteria selesai; cara teknis tiap tahap mengikuti skill produksinya. Dalam audit Kilo Code, objek pemeriksaan dibatasi pada dokumen teks dan data Analytics; Kilo tidak membuka atau memutar media hasil produksi. Pemeriksaan media aktual tetap dapat dilakukan pengguna/operator atau alat lain, lalu statusnya dicatat dari hasil yang dilaporkan. Strategi respons harus berasal dari nilai konten dan diskusi relevan tanpa CTA paksa atau janji performa.
+  Gunakan saat menyiapkan, memperbarui, atau mengevaluasi `task.md` sebagai peta SOP setiap konten YouTube Shorts. Skill ini mendefinisikan task T00–T19, dependensi, bukti, status, dan kriteria selesai dari brief hingga evaluasi Analytics. Gunakan ketika pengguna memilih ide, meminta daftar tugas, menentukan pekerjaan berikutnya, mencatat progres, atau memeriksa hambatan produksi. Untuk alur Kilo Code, T10, T12, dan T14 hanya dilacak berdasarkan konfirmasi pengguna; T11 dan T15 ditandai `TIDAK BERLAKU`, sedangkan T13 hanya memeriksa teks subtitle/caption tanpa validasi sinkronisasi dengan audio atau video. Kilo tidak membuka, memutar, mendengarkan, atau menonton media hasil produksi. Skill ini mengatur dependensi dan pencatatan progres; pekerjaan teknis produksi tetap mengikuti skill spesifik tanpa menugaskan Kilo memeriksa media.
 metadata:
   scope: video-production
   category: workflow
@@ -83,45 +83,45 @@ Gunakan status: `BELUM DIMULAI`, `SEDANG DIKERJAKAN`, `PERLU AUDIT`, `GAGAL`, `T
 
 ### T10 — Generate audio voice-over
 
-**Tujuan:** menghasilkan audio dari teks TTS dan voice yang disetujui.
-**Fungsi:** gunakan provider, voice, teks, dan delivery terpilih; simpan audio di luar repository.
-**Selesai jika:** audio nyata tersedia, dapat diputar, serta versi teks/voice dan lokasi output dicatat.
+**Tujuan:** mencatat tahap pembuatan audio dari teks TTS dan voice yang disetujui.
+**Fungsi:** gunakan provider, voice, teks, dan delivery terpilih; simpan audio di luar repository. Kilo tidak membuka, memutar, atau memeriksa file audio. Status dan lokasi output hanya dicatat berdasarkan konfirmasi pengguna.
+**Selesai jika:** pengguna mengonfirmasi audio berhasil dibuat dan versi teks/voice ditetapkan; Kilo tidak memverifikasi isi file.
 
-### T11 — Pemeriksaan hasil audio
+### T11 — Tidak digunakan: pemeriksaan audio
 
-**Tujuan:** memastikan audio mengucapkan narasi yang dimaksud.
-**Fungsi:** pemeriksaan audio dilakukan pengguna/operator atau alat lain yang mampu memutar audio. Dengarkan audio penuh dan cocokkan kata/urutan, pelafalan, jeda, intonasi, volume, noise, serta potongan awal/akhir dengan teks provider. Kilo Code tidak membuka atau memutar audio; Kilo hanya dapat mencatat temuan yang dilaporkan pengguna/operator.
-**Selesai jika:** hasil pemeriksaan eksternal dilaporkan, semua ucapan diterima atau temuan perbaikan dicatat, dan versi final ditetapkan.
+**Tujuan:** mempertahankan ID task T00–T19 tanpa menugaskan pemeriksaan media kepada Kilo.
+**Fungsi:** tandai `TIDAK BERLAKU` dengan alasan Kilo Code tidak membuka atau memutar audio. Jangan meminta file, tautan, atau lokasi audio untuk diperiksa.
+**Selesai jika:** task dicatat `TIDAK BERLAKU` dengan alasan tersebut.
 
 ### T12 — Generate visual dan animasi
 
-**Tujuan:** menghasilkan aset visual sesuai arahan dan audio final.
-**Fungsi:** buat gambar, video, animasi, karakter, diagram, serta aset sesuai tool yang tersedia. Gunakan audio final sebagai acuan timing; simpan aset di luar repository.
-**Selesai jika:** aset nyata dapat dibuka/diputar, sesuai arahan, dan lokasi output dicatat.
+**Tujuan:** mencatat tahap pembuatan aset visual dan animasi sesuai arahan tertulis.
+**Fungsi:** tahap generate dilakukan di luar audit dokumen Kilo. Kilo tidak membuka, melihat, memutar, atau menilai gambar, footage, keyframe, maupun animasi. Status dan lokasi output hanya dicatat berdasarkan konfirmasi pengguna.
+**Selesai jika:** pengguna mengonfirmasi hasil generate selesai; Kilo tidak memverifikasi isi media.
 
-### T13 — Subtitle dan caption
+### T13 — Penyiapan teks subtitle/caption
 
-**Tujuan:** memastikan teks layar sesuai dengan ucapan final.
-**Fungsi:** pengguna/operator atau alat yang mampu memutar audio menggunakan audio final sebagai sumber transkrip aktual dan timing, lalu mencocokkannya dengan teks TTS serta naskah master. Kilo Code tidak membuka audio atau memverifikasi berkas subtitle final terhadap suara; Kilo hanya mencatat hasil eksternal yang diberikan. Simpan `.srt` di luar repository.
-**Selesai jika:** operator melaporkan kata dan timing cocok dengan audio, tidak ada kata terlewat/duplikat, dan caption memenuhi safe area.
+**Tujuan:** menyiapkan teks subtitle/caption yang konsisten dengan narasi tertulis.
+**Fungsi:** Kilo hanya boleh menyusun atau memeriksa teks subtitle/caption sebagai teks, dengan membandingkan kata dan ejaan terhadap `naskah.md` atau file TTS. Jangan membuka atau mendengar audio/video, jangan memeriksa berkas media, dan jangan menyatakan timestamp atau sinkronisasi aktual sudah benar.
+**Selesai jika:** teks subtitle/caption tersedia dan kesesuaian kata/ejaannya dengan sumber teks dicatat; sinkronisasi media tidak termasuk kriteria Kilo.
 
 ### T14 — Editing dan perakitan video
 
-**Tujuan:** menyatukan suara, visual, animasi, subtitle, musik, dan efek.
-**Fungsi:** pengguna/operator atau alat editing menyusun timeline dari audio final dan menyinkronkan adegan, transisi, subtitle, musik, ambience, serta SFX. Kilo Code tidak membuka atau menilai timeline/video hasil editing; Kilo hanya mencatat hasil yang dilaporkan.
-**Selesai jika:** operator melaporkan seluruh elemen sinkron dan file final tersimpan di luar repository.
+**Tujuan:** mencatat tahap perakitan hasil audio, visual, animasi, subtitle, musik, dan efek oleh proses editing di luar audit Kilo.
+**Fungsi:** Kilo tidak membuka proyek editing, tidak memutar video hasil render, dan tidak memeriksa sinkronisasi media. Status penyelesaian hanya dicatat setelah pengguna mengonfirmasi tahap editing selesai.
+**Selesai jika:** pengguna mengonfirmasi proses editing selesai; Kilo tidak memverifikasi video hasil render.
 
-### T15 — Pemeriksaan akhir video
+### T15 — Tidak digunakan: pemeriksaan video
 
-**Tujuan:** memastikan hasil layak dipublikasikan.
-**Fungsi:** pengguna/operator atau alat yang mampu memutar video menonton hasil penuh dan memeriksa fakta, hook, payoff, alur, visual, suara, subtitle, ejaan, safe area, rasio, durasi, clipping audio, frame kosong, serta gangguan render. Kilo Code tidak menonton atau memeriksa media final; Kilo hanya mencatat hasil pemeriksaan yang dilaporkan.
-**Selesai jika:** operator melaporkan video diperiksa utuh, temuan kritis diperbaiki, dan versi final tercatat.
+**Tujuan:** mempertahankan ID task T00–T19 tanpa menugaskan pemeriksaan media kepada Kilo.
+**Fungsi:** tandai `TIDAK BERLAKU` dengan alasan Kilo Code tidak membuka atau menonton video final. Jangan meminta file, tautan, atau lokasi video untuk diperiksa.
+**Selesai jika:** task dicatat `TIDAK BERLAKU` dengan alasan tersebut.
 
 ### T16 — Metadata publikasi
 
 **Tujuan:** menyiapkan metadata yang akurat dan menarik.
 **Fungsi:** periksa `daftar-playlist.md` di root repository terlebih dahulu untuk kategori/playlist. Pilih salah satu yang tersedia bila relevan; jika tidak ada yang relevan, buat kategori baru dan tambahkan ke `daftar-playlist.md`. Siapkan draft judul/deskripsi, hashtag/tag, kategori, playlist, dan caption dari naskah serta riset sebelum audit pra-generate. Setelah publikasi, sesuaikan metadata dengan hasil akhir hanya berdasarkan perubahan atau konfirmasi yang diberikan pengguna; Kilo Code tidak menonton video final.
-**Selesai jika:** metadata-publikasi.md siap diaudit dan kemudian dikonfirmasi sesuai video final.
+**Selesai jika:** metadata-publikasi.md siap diaudit dan dikonfirmasi berdasarkan informasi publikasi yang diberikan pengguna; Kilo tidak memeriksa video final.
 
 ### T17 — Publikasi dan pencatatan
 
@@ -159,8 +159,9 @@ Secara default, jangan memasukkan CTA lisan seperti permintaan like/subscribe/ko
 - T19 dikerjakan setelah T04 final dan sebelum T09; strategi ini tidak mewajibkan CTA lisan.
 - T16 disiapkan sebagai draft sebelum T09 karena audit memeriksa metadata; konfirmasi kembali setelah T15.
 - T09 wajib LULUS sebelum T10 dan T12.
-- T10 dan T11 harus selesai sebelum T13/T14; T12 harus selesai sebelum T14.
-- T14 selesai sebelum T15; T15 LULUS sebelum T17.
+- T10 dan T12 mendahului T14 sesuai kebutuhan produksi; status tahap media hanya dicatat dari konfirmasi pengguna.
+- T13 berbasis teks dan dapat disiapkan dari naskah/TTS tanpa membuka media.
+- T11 dan T15 `TIDAK BERLAKU`; T14 mendahului T17 dan tidak memerlukan pemeriksaan video oleh Kilo.
 - Perubahan riset, naskah, TTS/audio, atau arahan visual membatalkan status task turunannya sesuai dampak. Tandai PERLU AUDIT dan tulis alasan.
 
 ## Langkah penggunaan
@@ -186,7 +187,9 @@ Secara default, jangan memasukkan CTA lisan seperti permintaan like/subscribe/ko
 - Tidak menggantikan skill riset, naskah, audio, visual, animasi, generate, audit, atau metadata.
 - Tidak otomatis menulis naskah, generate, editing, upload, atau publikasi karena task dibuat.
 - Tidak menyimpan media atau subtitle hasil produksi di repository.
-- Tidak membuka, memutar, atau menilai media hasil produksi; status pemeriksaan T11/T13/T15 hanya dicatat berdasarkan laporan pengguna/operator.
+- Tidak membuka, memutar, mendengarkan, atau menonton media hasil produksi.
+- Tidak menjalankan pemeriksaan audio T11 atau video T15; keduanya `TIDAK BERLAKU` dalam alur Kilo.
+- Tidak memverifikasi sinkronisasi subtitle terhadap audio/video pada T13; T13 hanya menangani teks.
 - Tidak mengubah status SELESAI tanpa kriteria dan bukti.
 - Tidak memindahkan atau mengganti nama folder topik lama hanya untuk mengikuti contoh.
 
@@ -197,7 +200,7 @@ Secara default, jangan memasukkan CTA lisan seperti permintaan like/subscribe/ko
 3. Status dan bukti diperbarui setelah selesai, gagal, tertunda, atau revisi.
 4. Keberadaan artefak tidak sama dengan kelulusan audit.
 5. Audit pra-generate wajib LULUS sebelum generate audio/visual.
-6. Subtitle tetap harus mengikuti audio final yang disetujui. Pemeriksaan kecocokan audio/subtitle dilakukan pengguna/operator atau alat lain yang mampu; Kilo Code hanya mencatat hasil yang diberikan dan tidak menggantikan pemeriksaan tersebut.
+6. T13 hanya memeriksa atau menyiapkan teks subtitle/caption terhadap naskah/TTS tertulis. Kilo tidak memeriksa audio/video atau sinkronisasi aktual.
 7. Semua media serta file editing disimpan di luar repository.
-8. Produksi selesai hanya setelah T15 LULUS; publikasi selesai hanya setelah T17 memiliki bukti.
+8. T15 `TIDAK BERLAKU` untuk Kilo dan bukan gerbang produksi/publikasi. Status T10, T12, dan T14 hanya diperbarui berdasarkan konfirmasi pengguna; publikasi selesai hanya setelah T17 memiliki bukti.
 9. Strategi T19 harus berasal dari nilai cerita dan janji channel yang realistis; jangan memaksakan CTA atau mengakali interaksi.
