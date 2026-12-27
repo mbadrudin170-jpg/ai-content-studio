@@ -24,13 +24,13 @@ Sumber klaim: VietnamPlus, The History Blog, Vietnam Pictorial, Archaeology Maga
 
 ### Bagian 3 — Teknik pembuatan (20–35 detik)
 
-Tujuan: Menerangkan teknik mortise-and-tenon dan pasak kayu, kapal double-hulled dengan dua badan terpisah sebagai pontoon, terbuat sepenuhnya dari kayu tanpa besi.
+Tujuan: Menerangkan teknik mortise-and-tenon dan pasak kayu, kapal double-hulled dengan dua badan terpisah sebagai pontoon.
 Durasi perkiraan: 15 detik
 Sumber klaim: VietnamPlus, Vietnam.vn (Kemenbudpar), Jerusalem Post
 
 ### Bagian 4 — Konteks dan bukti tambahan (35–45 detik)
 
-Tujuan: Sebutkan lokasi tepi sungai kuno, dekat Luy Lau Citadel, lebih dari 5.000 fragmen biji-bijian dalam bahu, kapal untuk transportasi barang bukan kapal tempur.
+Tujuan: Sebutkan lokasi tepi sungai kuno, dekat Luy Lau Citadel, lebih dari 5.000 fragmen biji-bijian dalam bahu, dan fungsi kapal yang belum dipastikan (kemungkinan upacara/agama).
 Durasi perkiraan: 10 detik
 Sumber klaim: VietnamPlus, Jerusalem Post, Tuoi Tre
 

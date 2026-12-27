@@ -6,11 +6,11 @@
 - **Kategori:** edukasi
 - **Format:** YouTube Shorts mandiri
 - **Folder:** video_short/edukasi/mengapa-bisa-kering
-- **Status keseluruhan:** TERHAMBAT — riset belum mendukung klaim inti dan format naskah belum sesuai skill Shorts
-- **Task berikutnya:** T01 — Audit brief, audiens, dan sudut cerita; pastikan kategori/playlist sesuai daftar proyek
-- **Task terhambat:** T02 (riset tidak mendukung klaim inti), T03 (menunggu T02), T04 (format naskah salah dan klaim faktual belum didukung), T09 (audit pra-generate belum lulus)
+- **Status keseluruhan:** TERHAMBAT — T02 riset GAGAL (riset-sumber.md belum tersedia, klaim inti belum didukung), format naskah Shorts belum sesuai skill, dan artefak wajib banyak yang BELUM DIISI / BELUM TERSEDIA
+- **Task berikutnya:** T02 — Susun riset-sumber.md berdasarkan sumber yang sudah ada di gudang-riset.md, verifikasi klaim inti naskah (pohon menahan air, air hujan lari ke laut tanpa pohon/tempat penampung), lalu ajukan koreksi klaim yang tidak didukung
+- **Task terhambat:** T02 (riset-sumber.md belum tersedia dan klaim inti belum terverifikasi), T03 (kerangka.md belum tersedia, menunggu T02 dan revisi naskah), T04 (format naskah salah: Peta Struktur Cerita + Naskah TTS bukan Naskah Berstruktur; klaim faktual belum didukung), T05 (konsep-audio.md BELUM DIISI, voice belum dipilih), T06 (kedua file TTS 0 byte / BELUM DIISI), T07 (arahan-video.md BELUM DIISI), T08 (arahan-animasi.md BELUM DIISI), T09 (audit pra-generate GAGAL), T16 (metadata-publikasi.md BELUM TERSEDIA), T19 (strategi respons penonton belum diisi)
 - **Dibuat:** 2026-12-27
-- **Terakhir diperbarui:** 2026-12-28 (Asia/Jakarta)
+- **Terakhir diperbarui:** 2026-12-27 (Asia/Jakarta)
 
 ## Brief Singkat
 
@@ -28,25 +28,25 @@ Status hanya boleh menjadi **SELESAI** setelah hasil tugas diperiksa dan bukti p
 | ID    | Task                                                  | Status                 | Artefak atau bukti                                                                                                       |
 | ----- | ----------------------------------------------------- | ---------------------- | ------------------------------------------------------------------------------------------------------------------------ |
 | `T00` | Persiapan folder dan task.md                          | **SELESAI**            | task.md                                                                                                                  |
-| `T01` | Brief, audiens, dan sudut cerita                      | **BELUM DIMULAI**      | task.md; kerangka.md                                                                                                     |
-| `T02` | Riset dan verifikasi fakta                            | **GAGAL**              | riset-sumber.md belum terlihat; gudang-riset.md — FAO + AHDB dibaca penuh tetapi belum mendukung klaim inti naskah. Detail lihat laporan audit. |
-| `T03` | Kerangka cerita                                       | **BELUM DIMULAI**      | kerangka.md                                                                                                              |
-| `T04` | Naskah master                                         | **GAGAL**              | naskah.md — format Shorts tidak sesuai: memakai `Peta Struktur Cerita` + `Naskah TTS` (legacy), bukan `Naskah Berstruktur` dengan label fungsi sesuai skill. Klaim faktual inti juga belum didukung riset. Audit penuh aspek narasi, bahasa, tanda baca, dan suara masih harus diselesaikan. |
-| `T05` | Konsep audio dan keputusan voice                      | **BELUM DIMULAI**      | konsep-audio.md                                                                                                          |
-| `T06` | Naskah TTS per provider                               | **BELUM DIMULAI**      | naskah-generate-audio/                                                                                                   |
-| `T07` | Arahan visual per adegan                              | **BELUM DIMULAI**      | generate-video/arahan-video.md                                                                                           |
-| `T08` | Arahan animasi dan audio pendukung                    | **BELUM DIMULAI**      | generate-video/arahan-animasi.md                                                                                         |
-| `T09` | Audit kesiapan sebelum generate                       | **GAGAL**              | /audit-konten — T02 riset GAGAL; audit pra-generate tidak lulus. Pemeriksaan T04 sebelumnya belum menyelesaikan audit penuh terhadap format dan seluruh kriteria skill naskah. Jalankan ulang dengan aturan audit yang sudah diperbaiki. |
+| `T01` | Brief, audiens, dan sudut cerita                      | **SELESAI**            | task.md — brief, audiens, sudut cerita, satu pesan utama, payoff, dan batasan sudah tercatat lengkap                      |
+| `T02` | Riset dan verifikasi fakta                            | **GAGAL**              | riset-sumber.md BELUM TERSEDIA (hanya gudang-riset.md sebagai tambahan). Sumber FAO + AHDB dibaca lengkap di gudang-riset.md tapi belum tersusun dalam riset-sumber.md standar dan belum mendukung klaim inti naskah (pohon menahan air, air hujan lari ke laut tanpa pohon/tempat penampung). Detail lihat laporan audit Tahap 1. |
+| `T03` | Kerangka cerita                                       | **BELUM TERSEDIA**     | kerangka.md tidak ditemukan                                                                                              |
+| `T04` | Naskah master                                         | **GAGAL**              | naskah.md — format video panjang legacy (`Peta Struktur Cerita` + `Naskah TTS`), bukan `Naskah Berstruktur` dengan label fungsi Shorts. Klaim faktual inti belum didukung riset (T02 GAGAL). Aspek narasi, bahasa, tanda baca, dan suara telah diaudit secara independen (lihat laporan audit Tahap 2). |
+| `T05` | Konsep audio dan keputusan voice                      | **BELUM DIISI**        | konsep-audio.md tersedia tetapi Status BELUM DIISI; voice belum dipilih/disetujui                                        |
+| `T06` | Naskah TTS per provider                               | **BELUM DIISI**        | generate-aistudio.md dan generate-elevenlabs.md tersedia tetapi 0 byte (kosong)                                          |
+| `T07` | Arahan visual per adegan                              | **BELUM DIISI**        | generate-video/arahan-video.md tersedia tetapi Status BELUM DIISI, hanya heading kosong                                  |
+| `T08` | Arahan animasi dan audio pendukung                    | **BELUM DIISI**        | generate-video/arahan-animisi.md tersedia tetapi Status BELUM DIISI, hanya heading kosong                                |
+| `T09` | Audit kesiapan sebelum generate                       | **GAGAL**              | /audit-konten — T02 riset GAGAL; T04 format GAGAL; T03/T05/T06/T07/T08/T16 BELUM DIISI/BELUM TERSEDIA; audit pra-generate tidak lulus |
 | `T10` | Generate audio voice-over                             | **BELUM DIVERIFIKASI** | Output generate audio; status hanya berdasarkan konfirmasi pengguna, tanpa membuka atau memutar file                     |
 | `T11` | Tidak digunakan: pemeriksaan audio                    | **TIDAK BERLAKU**      | Di luar cakupan Kilo Code; tidak membuka atau memutar audio                                                              |
 | `T12` | Generate visual dan animasi                           | **BELUM DIVERIFIKASI** | Output generate visual; status hanya berdasarkan konfirmasi pengguna, tanpa membuka atau melihat media                   |
 | `T13` | Penyiapan teks subtitle/caption                       | **BELUM DIVERIFIKASI** | Subtitle sebagai teks; periksa kata/ejaan terhadap naskah atau TTS saja, tanpa validasi audio/video                      |
 | `T14` | Editing dan perakitan video                           | **BELUM DIVERIFIKASI** | Status output editing hanya berdasarkan konfirmasi pengguna; Kilo tidak memutar video                                    |
 | `T15` | Tidak digunakan: pemeriksaan video                    | **TIDAK BERLAKU**      | Di luar cakupan Kilo Code; tidak membuka atau menonton video                                                             |
-| `T16` | Metadata publikasi                                    | **BELUM DIMULAI**      | metadata-publikasi.md                                                                                                    |
+| `T16` | Metadata publikasi                                    | **BELUM TERSEDIA**     | metadata-publikasi.md tidak ditemukan                                                                                    |
 | `T17` | Publikasi dan pencatatan                              | **BELUM DIMULAI**      | URL publikasi; tanggal unggah                                                                                            |
 | `T18` | Evaluasi performa dan pembelajaran                    | **BELUM DIMULAI**      | data analitik; catatan-revisi.md                                                                                         |
-| `T19` | Strategi respons penonton (Like, Subscribe, Komentar) | **BELUM DIMULAI**      | task.md — Strategi Respons Penonton                                                                                      |
+| `T19` | Strategi respons penonton (Like, Subscribe, Komentar) | **BELUM DIISI**        | Bagian T19 sudah ada di task.md tetapi semua field masih dalam kurung kosong `[...]`, belum diisi                        |
 
 ## Strategi Respons Penonton (T19)
 
@@ -71,10 +71,10 @@ Lengkapi setelah T04 (naskah master) final dan sebelum T09 (audit pra-generate).
 
 ## Catatan Progres
 
-- **Penghambat saat ini:** T02 gagal karena bukti riset yang tersedia belum mendukung klaim inti. T04 gagal karena format naskah Shorts masih memakai format video panjang legacy; pemeriksaan penuh aspek narasi, bahasa, tanda baca, dan kelayakan suara belum selesai. T03 dan T09 masih terhambat.
-- **Keputusan yang ditunggu:** Tentukan perbaikan riset/sudut cerita setelah T01 diverifikasi; jangan mengubah klaim faktual sebelum bukti tersedia.
+- **Penghambat saat ini:** T02 GAGAL karena `riset-sumber.md` belum tersedia dan klaim inti naskah belum didukung riset yang diverifikasi. T04 GAGAL karena format naskah masih memakai format video panjang legacy (`Peta Struktur Cerita` + `Naskah TTS`) bukan `Naskah Berstruktur` Shorts; klaim faktual belum didukung. T03, T05, T06, T07, T08, T16, T19 masih BELUM DIISI / BELUM TERSEDIA. T09 GAGAL.
+- **Keputusan yang ditunggu:** Susun `riset-sumber.md` dari sumber yang sudah ada di `gudang-riset.md` (FAO, AHDB), verifikasi klaim "pohon menahan air di tanah" dan "air hujan langsung lari ke laut tanpa pohon/tempat penampung air", lalu koreksi atau hapus klaim yang tidak didukung. Setelah itu revisi `naskah.md` ke format `Naskah Berstruktur` Shorts.
 - **Lokasi aset produksi lokal:** [belum dicatat]
-- **Catatan perubahan:** 2026-12-28 — Ditemukan ketidaksesuaian format naskah Shorts terhadap skill `naskah`; catatan T04/T09 diperjelas agar tidak menganggap pemeriksaan faktual sebagai audit naskah lengkap.
+- **Catatan perubahan:** 2026-12-27 (Asia/Jakarta) — Audit `/audit-konten` selesai. Lima artefak awal sudah tersedia (kedua file TTS 0 byte, arahan video/animasi hanya heading, konsep-audio BELUM DIISI). `riset-sumber.md`, `kerangka.md`, dan `metadata-publikasi.md` belum tersedia. T01 ditetapkan SELESAI karena brief sudah lengkap di task.md.
 
 ## Aturan Penggunaan
 
