@@ -7,7 +7,7 @@ agent: code
 
 ## 1. Tujuan dan batas tugas
 
-Jalankan audit performa seluruh konten YouTube milik pengguna berdasarkan spesifikasi pada `analisa-konten-sendiri.md`, lalu tulis perbarui hasilnya ke `/home/mbadrudin170/ai-content-studio/standar-konten-per-kategori.md`.
+Jalankan audit performa seluruh konten YouTube milik pengguna berdasarkan spesifikasi pada `prompt-gemini/analisa-konten-sendiri.md`, lalu perbarui hasilnya ke `/home/mbadrudin170/ai-content-studio/standar-konten-per-kategori.md`.
 
 Command ini adalah **orquestasi audit dan penulisan dokumentasi standar**, bukan perintah generate media atau publikasi. Command tidak boleh mengakses YouTube Studio/Analytics secara langsung, tidak boleh mengarang statistik, dan tidak boleh commit/push tanpa instruksi eksplisit pengguna.
 
@@ -34,7 +34,7 @@ Jika tidak ada input data, beritahu pengguna secara spesifik dan hentikan comman
 
 ### Langkah 1 — Baca spesifikasi prompt
 
-Baca `analisa-konten-sendiri.md` dari baris 1 hingga akhir. Catat semua bagian wajib:
+Baca `prompt-gemini/analisa-konten-sendiri.md` dari baris 1 hingga akhir. Catat semua bagian wajib:
 
 - Aturan utama (hanya video milik pengguna, sumber YouTube Analytics, tidak mengarang).
 - Pengumpulan data seluruh video (identitas, penayangan, interaksi, waktu tonton, retensi, sumber traffic, audiens).
