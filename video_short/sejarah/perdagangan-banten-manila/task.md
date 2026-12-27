@@ -37,7 +37,7 @@
 | T06 | Naskah TTS per provider            | **TERTUNDA**      | Kedua file provider tersedia tetapi kosong (0 byte, BELUM DIISI). Menunggu naskah final; voice Riko sudah dipilih.               |
 | T07 | Arahan visual per adegan           | **TERTUNDA**      | `generate-video/arahan-video.md` tersedia tetapi BELUM DIISI. Menunggu naskah final.                                           |
 | T08 | Arahan animasi dan audio pendukung | **TERTUNDA**      | `generate-video/arahan-animasi.md` tersedia tetapi BELUM DIISI. Menunggu naskah dan arahan visual.                              |
-| T09 | Audit kesiapan sebelum generate    | **GAGAL**         | Audit dilakukan; semua dokumen wajib di luar `task.md` belum tersedia atau BELUM DIISI. Wajib LULUS sebelum generate.           |
+| T09 | Audit kesiapan sebelum generate    | **GAGAL**         | Kerangka dan konsep audio tersedia, tetapi `naskah.md`, `metadata-publikasi.md`, kedua file provider TTS, arahan video, dan arahan animasi belum tersedia atau masih BELUM DIISI. Audit ulang wajib setelah dokumen lengkap; generate tidak boleh dimulai sebelum LULUS. |
 | T10 | Generate audio voice-over          | **TERTUNDA**      | Menunggu T09 LULUS dan instruksi; status hanya berdasarkan konfirmasi pengguna.                                                |
 | T11 | Pemeriksaan audio oleh Kilo        | **TIDAK BERLAKU** | Kilo tidak membuka atau memutar audio.                                                                                         |
 | T12 | Generate visual dan animasi        | **TERTUNDA**      | Menunggu T09 LULUS dan instruksi; status hanya berdasarkan konfirmasi pengguna.                                                |
