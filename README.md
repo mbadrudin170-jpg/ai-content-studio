@@ -6,7 +6,7 @@ Materi di folder video panjang dipertahankan sebagai arsip/legacy. Materi terseb
 
 ## Struktur materi
 
-Materi Shorts aktif disimpan di video_short/ dengan satu folder untuk setiap topik. Konten yang sudah selesai disimpan di konten-sudah-produksi/. Repository memiliki dua variasi folder arsip lama, yaitu video-short/ dan video_short/; pertahankan path yang sudah ada dan jangan memindahkan atau mengganti nama arsip secara otomatis.
+Materi Shorts aktif disimpan di video_short/ dengan satu folder untuk setiap topik. Konten yang sudah selesai disimpan di konten-sudah-produksi/. Dulu ada variasi folder arsip video-short/; kini arsip Shorts disimpan di video_short/. Jangan memindahkan atau mengganti nama arsip secara otomatis.
 
 Contoh struktur topik baru:
 
@@ -28,8 +28,7 @@ video_short/
         └── metadata-publikasi.md
 
 konten-sudah-produksi/
-├── video_short/   # arsip format folder saat ini
-└── video-short/   # arsip format folder lama; pertahankan
+└── video_short/   # arsip Shorts
 
 video_panjang/     # materi legacy; sumber clipping hanya bila diminta
 ```
@@ -50,7 +49,7 @@ Setiap topik memiliki folder sendiri dengan nama huruf kecil dan tanda hubung. J
 
 ## Task produksi per konten
 
-Setiap folder topik Shorts wajib memiliki satu file `task.md`. File ini menjadi peta jalan produksi, bukan pengganti artefak seperti riset, naskah, TTS, atau arahan visual. Setiap task memiliki tujuan, fungsi, bukti, status, dan dependensi. T19 merancang alasan penonton memberi Like, mengikuti channel, serta berdiskusi melalui komentar yang relevan tanpa CTA paksa. File yang tersedia tidak otomatis berarti task selesai; artefak yang belum diperiksa berstatus PERLU AUDIT dan aset lokal yang belum diperiksa berstatus BELUM DIVERIFIKASI.
+Setiap folder topik Shorts yang sedang diproduksi wajib memiliki satu file `task.md`. File ini menjadi peta jalan produksi, bukan pengganti artefak seperti riset, naskah, TTS, atau arahan visual. Setiap task memiliki tujuan, fungsi, bukti, status, dan dependensi. T19 merancang alasan penonton memberi Like, mengikuti channel, serta berdiskusi melalui komentar yang relevan tanpa CTA paksa. File yang tersedia tidak otomatis berarti task selesai; artefak yang belum diperiksa berstatus PERLU AUDIT dan aset lokal yang belum diperiksa berstatus BELUM DIVERIFIKASI.
 
 Sebelum mulai produksi, jalankan `/siapkan-task-konten`. Perbarui task setelah setiap tahap dan jalankan `/audit-konten` sebelum generate. Subtitle harus mengikuti audio final yang telah disetujui dan diperiksa, bukan sekadar menyalin naskah atau teks TTS.
 
