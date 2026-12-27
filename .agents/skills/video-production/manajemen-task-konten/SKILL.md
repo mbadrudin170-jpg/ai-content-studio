@@ -167,17 +167,17 @@ Secara default, jangan memasukkan CTA lisan seperti permintaan like/subscribe/ko
 **Fungsi:** lakukan setelah T09 LULUS dan audio T10 final, menggunakan `arahan-video.md` serta `arahan-animasi.md` yang sudah dikunci. Tahap generate dilakukan di luar audit dokumen Kilo. Kilo tidak membuka, melihat, memutar, atau menilai gambar, footage, keyframe, maupun animasi. Status dan lokasi output hanya dicatat berdasarkan konfirmasi pengguna. Jangan mengubah arahan saat generate berlangsung kecuali ada masalah yang terbukti.
 **Selesai jika:** pengguna mengonfirmasi hasil generate selesai; Kilo tidak memverifikasi isi media.
 
-### T15 — Tidak digunakan: pemeriksaan video
-
-**Tujuan:** mempertahankan ID task T00–T19 tanpa menugaskan pemeriksaan media kepada Kilo.
-**Fungsi:** tandai `TIDAK BERLAKU` dengan alasan Kilo Code tidak membuka atau menonton video final. Jangan meminta file, tautan, atau lokasi video untuk diperiksa.
-**Selesai jika:** task dicatat `TIDAK BERLAKU` dengan alasan tersebut.
-
 ### T14 — Editing dan perakitan video
 
 **Tujuan:** mencatat tahap perakitan hasil audio, visual, animasi, subtitle, musik, dan efek oleh proses editing di luar audit Kilo.
 **Fungsi:** Kilo tidak membuka proyek editing, tidak memutar video hasil render, dan tidak memeriksa sinkronisasi media. Status penyelesaian hanya dicatat setelah pengguna mengonfirmasi tahap editing selesai.
 **Selesai jika:** pengguna mengonfirmasi proses editing selesai; Kilo tidak memverifikasi video hasil render.
+
+### T15 — Tidak digunakan: pemeriksaan video
+
+**Tujuan:** mempertahankan ID task T00–T19 tanpa menugaskan pemeriksaan media kepada Kilo.
+**Fungsi:** tandai `TIDAK BERLAKU` dengan alasan Kilo Code tidak membuka atau menonton video final. Jangan meminta file, tautan, atau lokasi video untuk diperiksa.
+**Selesai jika:** task dicatat `TIDAK BERLAKU` dengan alasan tersebut.
 
 ### T17 — Publikasi dan pencatatan
 
