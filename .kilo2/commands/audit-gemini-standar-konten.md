@@ -1,5 +1,5 @@
 ---
-description: Jalankan audit kanal YouTube berdasarkan prompt-gemini.md dan perbarui standar-konten-per-kategori.md dengan hasilnya, termasuk statistik gender dan usia penonton.
+description: Jalankan audit kanal YouTube berdasarkan analisa-konten-sendiri.md dan perbarui standar-konten-per-kategori.md dengan hasilnya, termasuk statistik gender dan usia penonton.
 agent: code
 ---
 
@@ -7,7 +7,7 @@ agent: code
 
 ## 1. Tujuan dan batas tugas
 
-Jalankan audit performa seluruh konten YouTube milik pengguna berdasarkan spesifikasi pada `prompt-gemini.md`, lalu tulis perbarui hasilnya ke `/home/mbadrudin170/ai-content-studio/standar-konten-per-kategori.md`.
+Jalankan audit performa seluruh konten YouTube milik pengguna berdasarkan spesifikasi pada `analisa-konten-sendiri.md`, lalu tulis perbarui hasilnya ke `/home/mbadrudin170/ai-content-studio/standar-konten-per-kategori.md`.
 
 Command ini adalah **orquestasi audit dan penulisan dokumentasi standar**, bukan perintah generate media atau publikasi. Command tidak boleh mengakses YouTube Studio/Analytics secara langsung, tidak boleh mengarang statistik, dan tidak boleh commit/push tanpa instruksi eksplisit pengguna.
 
@@ -16,7 +16,7 @@ Command ini adalah **orquestasi audit dan penulisan dokumentasi standar**, bukan
 Sebelum bekerja:
 
 1. Baca `AGENTS.md`, `README.md`, `MEMORI.md` di root repository.
-2. Baca seluruh `prompt-gemini.md` sebagai spesifikasi audit yang mengikat.
+2. Baca seluruh `analisa-konten-sendiri.md` sebagai spesifikasi audit yang mengikat.
 3. Baca seluruh `standar-konten-per-kategori.md` untuk memahami struktur target yang akan diperbarui.
 4. Pastikan data YouTube Analytics (ekspor atau akses Studio) tersedia dari pengguna. Jika tidak, hentikan dan minta file ekspor atau akses resmi. Jangan mengganti dengan data kanal lain.
 
@@ -34,7 +34,7 @@ Jika tidak ada input data, beritahu pengguna secara spesifik dan hentikan comman
 
 ### Langkah 1 — Baca spesifikasi prompt
 
-Baca `prompt-gemini.md` dari baris 1 hingga akhir. Catat semua bagian wajib:
+Baca `analisa-konten-sendiri.md` dari baris 1 hingga akhir. Catat semua bagian wajib:
 
 - Aturan utama (hanya video milik pengguna, sumber YouTube Analytics, tidak mengarang).
 - Pengumpulan data seluruh video (identitas, penayangan, interaksi, waktu tonton, retensi, sumber traffic, audiens).
@@ -55,11 +55,11 @@ Pastikan setiap video yang dianalisis mencantumkan:
 - Kelompok usia penonton, atau "Tidak tersedia" jika data tidak ada.
 - Distribusi jenis kelamin penonton (laki-laki dan perempuan), atau "Tidak tersedia" jika data tidak ada.
 
-Ini berlaku untuk konten terpopuler dan maksimal 5 konten paling tidak populer, sesuai perubahan pada `prompt-gemini.md:102-109`.
+Ini berlaku untuk konten terpopuler dan maksimal 5 konten paling tidak populer, sesuai perubahan pada `analisa-konten-sendiri.md:102-109`.
 
 ### Langkah 3 — Eksekusi audit
 
-Jalankan seluruh 9 bagian laporan dari `prompt-gemini.md`:
+Jalankan seluruh 9 bagian laporan dari `analisa-konten-sendiri.md`:
 
 1. Ringkasan performa kanal.
 2. Jumlah seluruh video yang berhasil dianalisis.
@@ -101,7 +101,7 @@ Jangan menghapus data lama yang masih valid tanpa alasan. Tandai tanggal pengamb
 Tampilkan:
 
 - Path command yang dipanggil: `.kilo2/commands/audit-gemini-standar-konten.md`.
-- File spesifikasi yang digunakan: `prompt-gemini.md`.
+- File spesifikasi yang digunakan: `analisa-konten-sendiri.md`.
 - File target yang diperbarui: `standar-konten-per-kategori.md`.
 - Sumber data YouTube Analytics yang digunakan (atau keterbatasan jika tidak tersedia).
 - Jumlah video yang dianalisis.
