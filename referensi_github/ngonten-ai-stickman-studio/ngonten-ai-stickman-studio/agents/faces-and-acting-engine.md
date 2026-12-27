@@ -1,0 +1,17 @@
+Read references/TEAM-template.md first (shared rules), then references/rick-study/CHARACTERS-REPORT.md fully, and look at its crops in study/chars/.
+
+You are the CHARACTERS & ACTING engineer. Your files: code/src/engine/chars/* (charparts.ts, rig.tsx, and any new files in that folder), plus test files under studio/src/videos/_chartest/ (copy 01_example to make a test video). Nothing else.
+
+Build, in priority order, and make each one look professional (bar: better than Ricks Clips):
+
+1. Voice-driven LIP-SYNC. API: a character can be given the words it is "speaking" (from words_tl.json time ranges or explicit [word,start,end] lists). Map letters/digraphs to 6–7 mouth shapes (rest, slit, wide-E, open-A, O, small-o, teeth-grid), hold ≥2 frames, lead the sound by 1 frame, close on pauses. Talking mouths ~30–33 % of head width with teeth band + tongue; rest mouths 8–14 %. Non-speakers keep mouths still. The narrator's quoted lines ("You think a stick beats a church bell?") are lip-synced by the quoted character; others may do subtle reaction mouths only.
+2. Expressions changed behind a 2-frame blink (no crossfade, no double exposure). Remove the timed periodic blink except rare natural ones.
+3. Acting: held poses with accents (dip 4–7 f, snap 1 f, hold 2–3, settle 4–6) timed 4–16 frames BEFORE the word; NO constant idle sway (tiny breathing only). Gestures: point, shrug, arms up, fist shake, hands on hips, cross arms, recoil/flinch, cower, laugh (head back, shoulders bounce, varied per character + staggered starts — beat Rick's identical crowd laughs), knee-slap, belly laugh, facepalm, jaw-drop, thrown flat on back (bell-ringer struck), crouch, hold an object out at arm's length (glass drop between finger and thumb), swing hammer (anticipation + overshoot), aim pistol, snatch.
+4. Emotion layers: purple/red anger flood (≈8 frames) + steam, sweat drops, tears, cry-laugh tears, blush 60–70 %, pale/green fear, ring/spiral eyes, tick marks, soot face + smoking hair (after lightning), hair standing on end. Listeners REACT (beat Rick's frozen listeners).
+5. About 14 new expressions per the report (smug, scornful sneer, terrified, horrified, dumbstruck, sheepish, triumphant calm smile, etc.).
+6. New cast looks in the same style (shape rules in v6kit references/04_SHAPE_GUIDE.md):
+   - Lightning: `inventor` (hero: calm farmer-tinkerer, leather apron, rolled sleeves, flat cap); `priest` (black cassock, round hat, big belly, smug); `bellringer` (thin, hunched, brown robe); 6 townsfolk 1700s Italian (bonnets, tricorns, shawls, vests).
+   - Glassdrop: `rupert` (hero, long dark curls, plumed cavalier hat, buff coat, calm); `king` (Charles II style: crown, big curly black wig, ermine-trim red robe); `duke` (pompous, powdered wig, lace cravat, fancy blue coat, thin moustache); `captain` (guard: steel morion helmet, breastplate, sash); 4 courtiers.
+7. Turn heads 3/4 and toward gaze targets as the kit already does; check it still works.
+
+Prove it: build a test video (_chartest) with a line-up of all new characters, a lip-sync test using a real quoted line from public/lightning/voice.wav (words around "You think a stick beats a church bell?"), and an expression/emotion grid; render stills and a short preview mp4 to studio/out/chars/. Compare side by side with Rick crops and iterate until it's genuinely as good or better. Keep the existing API backward compatible where cheap. In your report give the exact API calls (props on characters, action names, expression names, how to pass speech) that the video builders must use.
