@@ -489,6 +489,7 @@ Catatan jendela dan sumber: "Views (jendela)" memuat penayangan 28 hari untuk tu
 - **Tetap menonton 2 jam pertama tertinggi:** Madu (81,82%), diikuti Prasasti Pucangan (74,70%) dan Gajah Mada (72,54%). Ini berbeda dari urutan rata-rata 28 hari, sehingga kedua metrik tidak boleh dipertukarkan.
 - **Subscriber terbanyak:** Air Laut Menjadi Air Tawar (+3), diikuti Daun Talas (+2) pada snapshot interaksi sebelumnya. Kedua video menunjukkan bahwa konversi subscriber tidak selalu sejalan dengan peringkat penayangan atau retensi.
 - **Penayangan 28 hari tertinggi:** Proklamasi 1945 Shorts (1.368), diikuti Berangkat Haji (1.289) dan Desalinasi (1.288). **Penayangan 2 jam pertama tertinggi:** Besok (1.410), diikuti Berangkat (705), Prasasti (618), dan Desalinasi (583).
+- **Jendela 14 jam:** Prasasti Pucangan tertinggi (1.677; 79,44% retensi; 77,27% tetap menonton), disusul Besok (1.499; 47,72%) dan Proklamasi Shorts (1.405; 66,04%). Angklung (33,19%) dan Daun Talas (35,21%) tetap terendah; Desalinasi (+3 subscriber) tetap pemuncak konversi.
 - **Perlu perhatian pada rata-rata persentase ditonton 28 hari:** Angklung (33,17%) dan Daun Talas (35,19%) berada di bagian bawah. Perbaikan pembukaan dan alur penjelasan perlu diuji.
 - **Perlu perhatian pada keputusan menonton 2 jam pertama:** Berangkat Haji memiliki tingkat tetap menonton terendah (52,31%), diikuti Daun Talas (57,58%) dan Besok (58,73%).
 - **Video panjang belum teruji:** Proklamasi versi panjang mendapat 0 penayangan dengan CTR 0,00% dari 87 impressions. Kemasan judul dan thumbnail perlu diperbaiki.
