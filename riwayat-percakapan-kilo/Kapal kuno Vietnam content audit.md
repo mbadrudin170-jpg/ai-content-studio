@@ -350,21 +350,21 @@ Mulai laporan dengan identitas target: path folder, jenis konten, jalur produksi
 
 ### 10.1 Ringkasan status
 
-| Tahap audit | ID task | Artefak/area                           | Status | Temuan utama                                    |
-| ----------- | ------- | -------------------------------------- | ------ | ----------------------------------------------- |
-| Persiapan   | T00     | Struktur lima file awal                | ...    | File baru, file lama, dan hasil verifikasi      |
-| Brief       | T01     | Brief dan sudut cerita                  | ...    | ...                                             |
-| Sinkronisasi | T00–T19 | task.md                                | ...    | Status, bukti, hambatan, task berikutnya, dan tanggal pembaruan disinkronkan |
-| 1           | T02     | Riset dan sumber                       | ...    | ...                                             |
-| 2           | T04     | Naskah master                          | ...    | ...                                             |
-| —           | T19     | Strategi Like/Subscribe/komentar       | ...    | Nilai konten, janji channel, pertanyaan diskusi |
-| 3           | T03     | Kerangka                               | ...    | ...                                             |
-| 4           | T06     | TTS dan delivery provider              | ...    | ...                                             |
-| 5           | T07     | Arahan video                           | ...    | ...                                             |
-| 6           | T08     | Arahan animasi/audio adegan            | ...    | ...                                             |
-| 7           | T16     | Metadata publikasi                     | ...    | ...                                             |
-| Akhir       | T05     | Konsep/arahan audio                    | ...    | ...                                             |
-| Keseluruhan | T09     | Audit kesiapan pra-generate            | ...    | ...                                             |
+| Tahap audit  | ID task | Artefak/area                     | Status | Temuan utama                                                                 |
+| ------------ | ------- | -------------------------------- | ------ | ---------------------------------------------------------------------------- |
+| Persiapan    | T00     | Struktur lima file awal          | ...    | File baru, file lama, dan hasil verifikasi                                   |
+| Brief        | T01     | Brief dan sudut cerita           | ...    | ...                                                                          |
+| Sinkronisasi | T00–T19 | task.md                          | ...    | Status, bukti, hambatan, task berikutnya, dan tanggal pembaruan disinkronkan |
+| 1            | T02     | Riset dan sumber                 | ...    | ...                                                                          |
+| 2            | T04     | Naskah master                    | ...    | ...                                                                          |
+| —            | T19     | Strategi Like/Subscribe/komentar | ...    | Nilai konten, janji channel, pertanyaan diskusi                              |
+| 3            | T03     | Kerangka                         | ...    | ...                                                                          |
+| 4            | T06     | TTS dan delivery provider        | ...    | ...                                                                          |
+| 5            | T07     | Arahan video                     | ...    | ...                                                                          |
+| 6            | T08     | Arahan animasi/audio adegan      | ...    | ...                                                                          |
+| 7            | T16     | Metadata publikasi               | ...    | ...                                                                          |
+| Akhir        | T05     | Konsep/arahan audio              | ...    | ...                                                                          |
+| Keseluruhan  | T09     | Audit kesiapan pra-generate      | ...    | ...                                                                          |
 
 ### 10.2 Detail temuan
 
@@ -426,7 +426,6 @@ video_short/kapal-kuno-vietnam
 
 Target ditemukan: `video_short/kapal-kuno-vietnam` (YouTube Shorts mandiri). Sekarang baca seluruh file dalam folder target dan muat skill wajib.
 
-
 **Tool: read**
 
 **Tool: read**
@@ -479,7 +478,6 @@ Target ditemukan: `video_short/kapal-kuno-vietnam` (YouTube Shorts mandiri). Sek
 
 Semua file dibaca dan semua skill wajib dimuat. Target: `video_short/kapal-kuno-vietnam` (YouTube Shorts mandiri). Lima artefak awal sudah ada semuanya, tidak ada yang perlu dibuat. Sekarang saya verifikasi sumber riset dan tag TTS.
 
-
 **Tool: webfetch**
 
 **Tool: webfetch**
@@ -498,7 +496,6 @@ Semua file dibaca dan semua skill wajib dimuat. Target: `video_short/kapal-kuno-
 
 Sumber riset terverifikasi melalui webfetch (VietnamPlus, DTiNews, Tuoi Tre — semua DIBACA PENUH dan konsisten dengan riset-sumber.md). Sekarang baca dokumentasi tag ElevenLabs untuk verifikasi tag TTS.
 
-
 **Tool: read**
 
 **Tool: read**
@@ -510,6 +507,7 @@ Sumber riset terverifikasi melalui webfetch (VietnamPlus, DTiNews, Tuoi Tre — 
 Semua verifikasi selesai. Tag `[curious]` valid per tag_elevenLabs.md:28. Sumber riset (VietnamPlus, DTiNews, Tuoi Tre) semua DIBACA PENUH dan konsisten dengan riset-sumber.md.
 
 Temuan utama:
+
 - **T03 GAGAL**: kerangka.md masih memuat klaim usang "tanpa besi" (baris 27) dan "transportasi barang, bukan kapal tempur" (baris 33) yang sudah ditolak riset-sumber.md.
 - **T04 GAGAL**: naskah.md memakai format legacy `## Peta Struktur Cerita` + `## Naskah TTS` (baris 1, 25), bukan `## Naskah Berstruktur` untuk Shorts.
 - **T07 GAGAL**: arahan-video.md Adegan 5 duplikasi Adegan 4 (kutipan identik paragraf 5), pemetaan paragraf bergeser.
@@ -517,7 +515,6 @@ Temuan utama:
 - **T05**: TERTUNDA (voice belum dipilih).
 
 Saya akan melakukan perbaikan langsung pada kerangka.md (hapus klaim usang yang sudah ditolak riset — aman dan deterministik), lalu perbarui task.md.
-
 
 **Tool: edit**
 
@@ -528,7 +525,6 @@ Saya akan melakukan perbaikan langsung pada kerangka.md (hapus klaim usang yang 
 ## Assistant
 
 Perbaikan kerangka.md berhasil. Sekarang perbarui task.md.
-
 
 **Tool: edit**
 
@@ -564,27 +560,28 @@ Audit selesai. Berikut laporan lengkap.
 
 ## 10.1 Ringkasan Status
 
-| Tahap audit | ID task | Artefak/area | Status | Temuan utama |
-|-------------|---------|--------------|--------|--------------|
-| Persiapan | T00 | Struktur lima file awal | LULUS | 5 artefak sudah ada, tidak ada file baru yang dibuat, verifikasi ukuran TTS OK |
-| Brief | T01 | Brief dan sudut cerita | SELESAI | task.md berisi brief lengkap (tujuan, audiens, sudut, pesan utama, payoff, batasan) |
-| Sinkronisasi | T00–T19 | task.md | DIPERBARUI | Status, bukti, task berikutnya, task terhambat, tanggal diperbarui |
-| 1 | T02 | Riset dan sumber | LULUS | 17 klaim tercatat, 6 sumber dibuka via webfetch (DIBACA PENUH), 3 sumber diverifikasi ulang (VietnamPlus, DTiNews, Tuoi Tre) |
-| 2 | T04 | Naskah master | GAGAL | Format legacy `## Peta Struktur Cerita` + `## Naskah TTS` (baris 1, 25), bukan `## Naskah Berstruktur` untuk Shorts; klaim faktual didukung riset |
-| — | T19 | Strategi Like/Subscribe/komentar | SELESAI | task.md baris 54–58, tanpa CTA paksa, komentar tersemat |
-| 3 | T03 | Kerangka | PERLU AUDIT | Klaim usang "tanpa besi" dan "transportasi barang" sudah dihapus, perlu audit ulang setelah naskah final |
-| 4 | T06 | TTS dan delivery provider | LULUS | generate-aistudio.md (Style instructions + Text) dan generate-elevenlabs.md ([curious] tag valid) sesuai naskah |
-| 5 | T07 | Arahan video | GAGAL | Adegan 5 duplikasi Adegan 4 (kutipan paragraf 5 identik), pemetaan paragraf bergeser |
-| 6 | T08 | Arahan animasi/audio adegan | LULUS | Musik, ambience, SFX, sinkronisasi, mixing konsisten; tidak menduplikasi arahan-video.md |
-| 7 | T16 | Metadata publikasi | BELUM TERSEDIA | Playlist dan caption kosong (baris 11–12), durasi estimasi 55 detik belum dikonfirmasi |
-| Akhir | T05 | Konsep/arahan audio | TERTUNDA | Voice belum dipilih/disetujui, shortlist 5 kandidat ada |
-| Keseluruhan | T09 | Audit kesiapan pra-generate | GAGAL | T04, T07, T16, T05 belum terpenuhi |
+| Tahap audit  | ID task | Artefak/area                     | Status         | Temuan utama                                                                                                                                      |
+| ------------ | ------- | -------------------------------- | -------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Persiapan    | T00     | Struktur lima file awal          | LULUS          | 5 artefak sudah ada, tidak ada file baru yang dibuat, verifikasi ukuran TTS OK                                                                    |
+| Brief        | T01     | Brief dan sudut cerita           | SELESAI        | task.md berisi brief lengkap (tujuan, audiens, sudut, pesan utama, payoff, batasan)                                                               |
+| Sinkronisasi | T00–T19 | task.md                          | DIPERBARUI     | Status, bukti, task berikutnya, task terhambat, tanggal diperbarui                                                                                |
+| 1            | T02     | Riset dan sumber                 | LULUS          | 17 klaim tercatat, 6 sumber dibuka via webfetch (DIBACA PENUH), 3 sumber diverifikasi ulang (VietnamPlus, DTiNews, Tuoi Tre)                      |
+| 2            | T04     | Naskah master                    | GAGAL          | Format legacy `## Peta Struktur Cerita` + `## Naskah TTS` (baris 1, 25), bukan `## Naskah Berstruktur` untuk Shorts; klaim faktual didukung riset |
+| —            | T19     | Strategi Like/Subscribe/komentar | SELESAI        | task.md baris 54–58, tanpa CTA paksa, komentar tersemat                                                                                           |
+| 3            | T03     | Kerangka                         | PERLU AUDIT    | Klaim usang "tanpa besi" dan "transportasi barang" sudah dihapus, perlu audit ulang setelah naskah final                                          |
+| 4            | T06     | TTS dan delivery provider        | LULUS          | generate-aistudio.md (Style instructions + Text) dan generate-elevenlabs.md ([curious] tag valid) sesuai naskah                                   |
+| 5            | T07     | Arahan video                     | GAGAL          | Adegan 5 duplikasi Adegan 4 (kutipan paragraf 5 identik), pemetaan paragraf bergeser                                                              |
+| 6            | T08     | Arahan animasi/audio adegan      | LULUS          | Musik, ambience, SFX, sinkronisasi, mixing konsisten; tidak menduplikasi arahan-video.md                                                          |
+| 7            | T16     | Metadata publikasi               | BELUM TERSEDIA | Playlist dan caption kosong (baris 11–12), durasi estimasi 55 detik belum dikonfirmasi                                                            |
+| Akhir        | T05     | Konsep/arahan audio              | TERTUNDA       | Voice belum dipilih/disetujui, shortlist 5 kandidat ada                                                                                           |
+| Keseluruhan  | T09     | Audit kesiapan pra-generate      | GAGAL          | T04, T07, T16, T05 belum terpenuhi                                                                                                                |
 
 ---
 
 ## 10.2 Detail Temuan
 
 ### Temuan F-001 (KRITIS) — Format naskah tidak sesuai Shorts
+
 - **Path:** `video_short/kapal-kuno-vietnam/naskah.md:1, 25`
 - **Kutipan:** `## Peta Struktur Cerita` (baris 1) dan `## Naskah TTS` (baris 25)
 - **Deskripsi:** Format video panjang legacy, bukan `## Naskah Berstruktur` dengan label fungsi non-ucapan di baris tersendiri sebelum setiap segmen, sebagaimana wajib untuk `video_short/` per skill `naskah` dan `video-pendek-produksi`.
@@ -594,6 +591,7 @@ Audit selesai. Berikut laporan lengkap.
 - **Status tindakan:** WAJIB (keputusan pengguna diperlukan untuk konversi format)
 
 ### Temuan F-002 (KRITIS) — Klaim usang masih ada di kerangka (SUDAH DIPERBAIKI)
+
 - **Path:** `video_short/kapal-kuno-vietnam/kerangka.md:27, 33`
 - **Deskripsi:** Baris 27 memuat "terbuat sepenuhnya dari kayu tanpa besi" (belum terverifikasi, tidak ada sumber eksplisit per riset-sumber.md:17). Baris 33 memuat "kapal untuk transportasi barang bukan kapal tempur" (bertentangan, fungsi belum dipastikan per riset-sumber.md:22).
 - **Tindakan langsung diterapkan:** Keduanya sudah dihapus. Baris 27 menjadi "...kapal double-hulled dengan dua badan terpisah sebagai pontoon." Baris 33 menjadi "...dan fungsi kapal yang belum dipastikan (kemungkinan upacara/agama)."
@@ -602,6 +600,7 @@ Audit selesai. Berikut laporan lengkap.
 - **Status tindakan:** DITINDAK LANJUTI (perbaikan langsung sudah diterapkan, menunggu audit ulang)
 
 ### Temuan F-003 (KRITIS) — Adegan 5 duplikasi Adegan 4 di arahan video
+
 - **Path:** `video_short/kapal-kuno-vietnam/generate-video/arahan-video.md:100–120 dan 116–130`
 - **Kutipan:** Adegan 4 (baris 104) dan Adegan 5 (baris 120) sama-sama: `"Temuan ini diajukan untuk status warisan nasional, bahkan UNESCO. Yang jelas, ini bukti langka..."`
 - **Deskripsi:** Adegan 5 menggunakan kutipan identik dengan Adegan 4 (paragraf 5 naskah), bukan kutipan unik untuk adegan penutup. Pemetaan paragraf juga bergeser: Adegan 3 (teknik) memakai paragraf 4, Adegan 4 (konteks) memakai paragraf 5.
@@ -611,6 +610,7 @@ Audit selesai. Berikut laporan lengkap.
 - **Status tindakan:** WAJIB (keputusan pengguna diperlukan untuk struktur ulang adegan)
 
 ### Temuan F-004 (SEDANG) — Playlist dan caption kosong di metadata
+
 - **Path:** `video_short/kapal-kuno-vietnam/metadata-publikasi.md:11–12`
 - **Kutipan:** `- **Playlist:** (kosong)` dan `- **Caption:** (kosong)`
 - **Deskripsi:** Playlist dan caption belum diisi. Durasi estimasi 55 detik (baris 9) juga belum dikonfirmasi.
@@ -620,6 +620,7 @@ Audit selesai. Berikut laporan lengkap.
 - **Status tindakan:** WAJIB (keputusan pengguna untuk isi playlist/caption)
 
 ### Temuan F-005 (TINGGI) — Voice belum dipilih/disetujui
+
 - **Path:** `video_short/kapal-kuno-vietnam/konsep-audio.md:28–30`
 - **Kutipan:** `- Voice terpilih: Belum dipilih`, `- Disetujui pengguna: Belum`
 - **Deskripsi:** Shortlist 5 kandidat (Riko, Charon, Orus, Tari, Gacrux) sudah tersedia dengan atribut dari referensi-voice.md, tetapi keputusan voice masih menunggu pengguna.
@@ -660,7 +661,6 @@ Saya akan mengonversi `naskah.md` dari format legacy (`## Peta Struktur Cerita` 
 
 Membaca file saat ini terlebih dahulu, lalu menuliskan ulang:
 
-
 **Tool: write**
 
 ---
@@ -668,7 +668,6 @@ Membaca file saat ini terlebih dahulu, lalu menuliskan ulang:
 ## Assistant
 
 File `naskah.md` berhasil dikonversi ke format `Naskah Berstruktur`. Sekarang perbarui `task.md` untuk mencerminkan perubahan T04:
-
 
 **Tool: edit**
 
@@ -689,7 +688,6 @@ File `naskah.md` berhasil dikonversi ke format `Naskah Berstruktur`. Sekarang pe
 ## Assistant
 
 Sekarang perbarui identitas(task berikutnya, penghambat, dan tanggal):
-
 
 **Tool: edit**
 
@@ -729,7 +727,6 @@ Sekarang perbarui identitas(task berikutnya, penghambat, dan tanggal):
 
 Verifikasi hasil konversi dan pembaruan task.md:
 
-
 **Tool: read**
 
 **Tool: read**
@@ -761,6 +758,7 @@ Audit dan perbaikan selesai. Berikut ringkasan hasil:
 Tidak ada fakta yang diubah, tidak ada klaim baru, tidak ada klaim "tanpa besi" di naskah.
 
 **2. `video_short/kapal-kuno-vietnam/task.md`** — Sinkronisasi status:
+
 - `T04` (Naskah master): `GAGAL` → **`LULUS`** — format sekarang sesuai Shorts, semua klaim didukung riset
 - `T03` (Kerangka): tetap `PERLU AUDIT` — klaim usang sudah dihapus, perlu audit ulang kecocokan dengan naskah baru
 - Task berikutnya: `T07` — koreksi pemadaan adegan dan kutipan voice di `arahan-video.md`
@@ -768,12 +766,12 @@ Tidak ada fakta yang diubah, tidak ada klaim baru, tidak ada klaim "tanpa besi" 
 
 ## Temuan yang Masih Memerlukan Keputusan Pengguna (Tidak Diperbaiki Otomatis)
 
-| Temuan | File | Masalah | Keperluan |
-|--------|------|---------|-----------|
-| `T07` GAGAL | `generate-video/arahan-video.md` | Adegan 5 duplikasi kutipan Adegan 4 (baris 104 dan 120 identik); pemetaan paragraf bergeser | Pengguna menentukan struktur ulang adegan dan kutipan unik per adegan |
-| `T16` BELUM TERSEDIA | `metadata-publikasi.md` | Playlist dan caption kosong (baris 11–12) | Pengguna mengisi playlist dan caption |
-| `T05` TERTUNDA | `konsep-audio.md` | Voice belum dipilih/disetujui | Pilih 1 dari 5 kandidat (Riko, Charon, Orus, Tari, Gacrux) |
-| `T03` PERLU AUDIT | `kerangka.md` | Klaim usang sudah dihapus, perlu verifikasi kecocokan dengan naskah baru | Audit ulang setelah naskah final |
+| Temuan               | File                             | Masalah                                                                                     | Keperluan                                                             |
+| -------------------- | -------------------------------- | ------------------------------------------------------------------------------------------- | --------------------------------------------------------------------- |
+| `T07` GAGAL          | `generate-video/arahan-video.md` | Adegan 5 duplikasi kutipan Adegan 4 (baris 104 dan 120 identik); pemetaan paragraf bergeser | Pengguna menentukan struktur ulang adegan dan kutipan unik per adegan |
+| `T16` BELUM TERSEDIA | `metadata-publikasi.md`          | Playlist dan caption kosong (baris 11–12)                                                   | Pengguna mengisi playlist dan caption                                 |
+| `T05` TERTUNDA       | `konsep-audio.md`                | Voice belum dipilih/disetujui                                                               | Pilih 1 dari 5 kandidat (Riko, Charon, Orus, Tari, Gacrux)            |
+| `T03` PERLU AUDIT    | `kerangka.md`                    | Klaim usang sudah dihapus, perlu verifikasi kecocokan dengan naskah baru                    | Audit ulang setelah naskah final                                      |
 
 **Status keseluruhan:** BELUM SIAP PRODUKSI. T04 sekarang LULUS, tetapi T07, T16, T05 masih menghalangi kesiapan generate.
 
@@ -793,7 +791,6 @@ Saya akan memperbaiki `arahan-video.md` — mengubah kutipan voice per adegan ag
 
 Membaca file saat ini untuk verifikasi nomor baris sebelum edit:
 
-
 **Tool: read**
 
 ---
@@ -804,7 +801,6 @@ Sedang memperbaiki `arahan-video.md` — mengubah kutipan voice per adegan agar 
 
 **Adegan 2** — ganti kutipan dari campuran paragraf 2+3 menjadi hanya [KONTEKS]:
 
-
 **Tool: edit**
 
 ---
@@ -812,7 +808,6 @@ Sedang memperbaiki `arahan-video.md` — mengubah kutipan voice per adegan agar 
 ## Assistant
 
 **Adegan 3** — ganti kutipan dari paragraf 4 (bukti+batas kepastian) menjadi [REVEAL] (teknik pembuatan):
-
 
 **Tool: edit**
 
@@ -822,7 +817,6 @@ Sedang memperbaiki `arahan-video.md` — mengubah kutipan voice per adegan agar 
 
 **Adegan 4** — ganti kutipan dari paragraf 5 (payoff+penutup) menjadi [BUKTI] + [BATAS KEPASTIAN]:
 
-
 **Tool: edit**
 
 ---
@@ -831,7 +825,6 @@ Sedang memperbaiki `arahan-video.md` — mengubah kutipan voice per adegan agar 
 
 Ada 2 matches karena Adegan 4 dan 5 sebelumnya identik. Saya tambahkan konteks baris sekitar untuk membuatnya unik — edit Adegan 4:
 
-
 **Tool: edit**
 
 ---
@@ -839,7 +832,6 @@ Ada 2 matches karena Adegan 4 dan 5 sebelumnya identik. Saya tambahkan konteks b
 ## Assistant
 
 **Adegan 5** — ganti kutipan duplikasi menjadi [PAYOFF UTAMA] + [PENUTUP]:
-
 
 **Tool: edit**
 
@@ -852,7 +844,6 @@ Adegan 5 sebenarnya sudah benar — setelah Adegan 4 diubah menjadi [BUKTI]+[BAT
 Sekarang perbarui `task.md` — T07 dari GAGAL menjadi LULUS, dan sinkronisasi catatan progres:
 
 Saya cek terlebih dahulu baris T07 dan catatan progres:
-
 
 **Tool: read**
 
@@ -867,7 +858,6 @@ Saya cek terlebih dahulu baris T07 dan catatan progres:
 ## Assistant
 
 Kerangka.md sekarang sudah cocok dengan naskah terbaru (struktur dan urutan segmen sesuai). Saya auditi ulang T03 dan tandai LULUS, lalu perbarui task berikutnya dan catatan progres:
-
 
 **Tool: edit**
 
@@ -919,7 +909,6 @@ Kerangka.md sekarang sudah cocok dengan naskah terbaru (struktur dan urutan segm
 
 Verifikasi akhir semua file yang diubah:
 
-
 **Tool: read**
 
 **Tool: read**
@@ -943,6 +932,7 @@ Perbaikan T07 selesai. Semua file telah diverifikasi. Berikut ringkasan akhir:
 **1. `video_short/kapal-kuno-vietnam/naskah.md`** — Dikonversi ke format `## Naskah Berstruktur` dengan 7 label fungsi non-ucapan: `[HOOK]`, `[KONTEKS]`, `[REVEAL]`, `[BUKTI]`, `[BATAS KEPASTIAN]`, `[PAYOFF UTAMA]`, `[PENUTUP]`. Tidak ada fakta yang diubah.
 
 **2. `video_short/kapal-kuno-vietnam/generate-video/arahan-video.md`** — Setiap adegan sekarang memiliki kutipan voice yang unik dan cocok dengan `naskah.md`:
+
 - Adegan 1 = `[HOOK]`
 - Adegan 2 = `[KONTEKS]`
 - Adegan 3 = `[REVEAL]`
@@ -952,6 +942,7 @@ Perbaikan T07 selesai. Semua file telah diverifikasi. Berikut ringkasan akhir:
 Duplikasi Adegan 4–5 sudah diperbaiki.
 
 **3. `video_short/kapal-kuno-vietnam/task.md`** — Status diperbarui:
+
 - `T03` (Kerangka): GAGAL → **LULUS** (struktur cocok dengan naskah baru)
 - `T04` (Naskah master): GAGAL → **LULUS** (format Naskah Berstruktur)
 - `T07` (Arahan visual): GAGAL → **LULUS** (kutipan per adegan unik dan sesuai)
@@ -971,6 +962,7 @@ Duplikasi Adegan 4–5 sudah diperbaiki.
 ## Replies to Your Earlier Answers
 
 Quoting your earlier answer:
+
 > Rekomendasi satu pekerjaan berikutnya: Lengkapi playlist dan caption di metadata-publikasi.md (baris 11–12), serta konfirmasi durasi estimasi 55 detik (baris 9). Ini adalah T16, task berikutnya yang tertera di task.md. Jangan mulai generate sebelum T09 LULUS.
 
 kerjakan
@@ -980,7 +972,6 @@ kerjakan
 ## Assistant
 
 Memeriksa `daftar-playlist.md` di root sebelum menentukan playlist/kategori, seperti yang diwajibkan skill T16 dan `manajemen-task-konten`:
-
 
 **Tool: glob**
 
@@ -1006,7 +997,6 @@ Mengedit `metadata-publikasi.md`:
 
 **Durasi estimasi** — baris 9 sudah `55 detik`, ini adalah estimasi berdasarkan jumlah kata naskah (~130 kata pada kecepatan ~150 kata/menit ≈ 52 detik, ditambah jeda ≈ 55–60 detik). Saya tidak boleh mengubah menjadi konfirmasi final karena audio belum digenerate.
 
-
 **Tool: edit**
 
 ---
@@ -1016,7 +1006,6 @@ Mengedit `metadata-publikasi.md`:
 Sekarang memperbarui `task.md` — T16 dari `PERLU AUDIT` menjadi `LULUS`, dan task berikutnya beralih ke T05 (keputusan voice):
 
 Saya cek baris T16 dan catatan progres terlebih dahulu:
-
 
 **Tool: read**
 
@@ -1052,7 +1041,6 @@ Sukses. Sekarang ubah status T16 dari `PERLU AUDIT` ke `LULUS`:
 
 Saya cek baris T16 saat ini:
 
-
 **Tool: read**
 
 ---
@@ -1062,7 +1050,6 @@ Saya cek baris T16 saat ini:
 Ada sisa teks yang malformed ("tePlaylist"). Memperbaiki:
 
 Saya perbaiki potongan yang rusak:
-
 
 **Tool: edit**
 
@@ -1074,7 +1061,6 @@ Sekarang ubah status T16 ke `LULUS`:
 
 Saya ubah status T16:
 
-
 **Tool: edit**
 
 ---
@@ -1084,7 +1070,6 @@ Saya ubah status T16:
 Sekarang perbarui identitas (task berikutnya) dan catatan progres:
 
 Saya cek baris identitas dan catatan progres:
-
 
 **Tool: read**
 
@@ -1126,7 +1111,6 @@ Verifikasi akhir semua file yang diubah:
 
 Saya verifikasi akhir task.md dan metadata-publikasi.md:
 
-
 **Tool: read**
 
 **Tool: read**
@@ -1144,11 +1128,13 @@ T16 selesai. Semua file telah diverifikasi. Berikut ringkasan akhir:
 ## Hasil Perbaikan T16 (Metadata Publikasi)
 
 **`video_short/kapal-kuno-vietnam/metadata-publikasi.md`:**
+
 - **Playlist** (baris 12): diisi `Sejarah dan Penjelajah` — dipilih dari `daftar-playlist.md` (topik sejarah kapal kuno/arqueologi, bukan spesifik Indonesia jadi bukan `Sejarah Nusantara` atau `Warisan Budaya Indonesia`)
 - **Caption** (baris 13): diisi ringkasan berbasis naskah dan riset yang terverifikasi, tanpa klaim di luar bukti (tidak ada klaim "tanpa besi" karena itu belum terverifikasi)
 - **Durasi estimasi** (baris 10): `55 detik` — estimasi berdasarkan ~130 kata naskah pada ~150 kata/menit, ditambah jeda. Belum dikonfirmasi final karena audio belum digenerate (T09 masih menunggu)
 
 **`video_short/kapal-kuno-vietnam/task.md`:**
+
 - `T16` (Metadata publikasi): `PERLU AUDIT` → **`LULUS`**
 - Task berikutnya: **T05** — pilih voice dari 5 kandidat di `konsep-audio.md` (Riko, Charon, Orus, Tari, Gacrux) dan setujui
 - Penghambat saat ini: hanya **T05** (voice belum dipilih/disetujui)
@@ -1194,16 +1180,15 @@ coba cari link artikel yang menyertakan gambar kapal nya
 
 Ditemukan beberapa artikel yang menyeertakan foto/gambar kapal kuno Bac Ninh. Berikut daftar link dan keterangan foto yang tertera dalam teks artikel:
 
-| No | Link Artikel | Keterangan Foto/Gambar |
-|----|-------------|----------------------|
-| 1 | https://news.tuoitre.vn/nearly-2000-year-old-boats-in-vietnam-prompt-call-for-unesco-recognition-103261224154716647.htm | Ảnh 1: Kapal kuno Dong Son ditemukan di Ha Man, Bac Ninh, Maret 2025 (Foto: Supplied); Ảnh 2: Rekonstruksi 3D kapal kuno Dong Son di Ha Man, Bac Ninh |
-| 2 | https://en.vietnamplus.vn/new-archaeological-findings-highlight-unique-value-of-bac-ninhs-ancient-boats-post357799.vnp | Dua bahu kapal kuno di lokasi penggalian Ha Man, kini Song Lieu ward, Bac Ninh (Foto: baovanhoa.vn) |
-| 3 | https://dtinews.dantri.com.vn/culture-and-sport/ancient-boats-found-in-bac-ninh-offer-clues-to-early-river-trade-20261020102920080.htm | Foto 1: Dr Pham Van Trieu dari Institute of Archaeology memfoto detail saat penggalian dimulai (Foto: Tran Thanh Cong); Foto 2: Para ahli menganggap artefak sangat berharga (Foto: Tran Thanh Cong) |
-| 4 | https://culture.aseancoreverage.com/news/researchers-seek-heritage-status-for-ancient-boat-remains-in-vietnam/n10478 | Ilustrasi papan kayu kapal yang disambung dengan teknik mortise-and-tenon (Foto: Tuoi Tre News) |
-| 5 | https://vietnam.vn/en/thuyen-song-co-hai-than-chua-tung-thay-o-bac-ninh | Foto 1: Gambar katamaran di Bac Ninh (FOTO: INSTITUTE OF ARCHAEOLOGY); Foto 2: Pandangan panoramis kapal (FOTO: INSTITUTE OF ARCHAEOLOGY) |
-| 6 | https://en.vietnamplus.vn/unique-ancient-boats-unearthed-in-bac-ninh-post312028.vnp | Sebuah kapal sedang diekskavasi, panjang kira-kira 16 meter dan lebar 2 meter (Foto: VNA) |
+| No  | Link Artikel                                                                                                                           | Keterangan Foto/Gambar                                                                                                                                                                               |
+| --- | -------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1   | https://news.tuoitre.vn/nearly-2000-year-old-boats-in-vietnam-prompt-call-for-unesco-recognition-103261224154716647.htm                | Ảnh 1: Kapal kuno Dong Son ditemukan di Ha Man, Bac Ninh, Maret 2025 (Foto: Supplied); Ảnh 2: Rekonstruksi 3D kapal kuno Dong Son di Ha Man, Bac Ninh                                                |
+| 2   | https://en.vietnamplus.vn/new-archaeological-findings-highlight-unique-value-of-bac-ninhs-ancient-boats-post357799.vnp                 | Dua bahu kapal kuno di lokasi penggalian Ha Man, kini Song Lieu ward, Bac Ninh (Foto: baovanhoa.vn)                                                                                                  |
+| 3   | https://dtinews.dantri.com.vn/culture-and-sport/ancient-boats-found-in-bac-ninh-offer-clues-to-early-river-trade-20261020102920080.htm | Foto 1: Dr Pham Van Trieu dari Institute of Archaeology memfoto detail saat penggalian dimulai (Foto: Tran Thanh Cong); Foto 2: Para ahli menganggap artefak sangat berharga (Foto: Tran Thanh Cong) |
+| 4   | https://culture.aseancoreverage.com/news/researchers-seek-heritage-status-for-ancient-boat-remains-in-vietnam/n10478                   | Ilustrasi papan kayu kapal yang disambung dengan teknik mortise-and-tenon (Foto: Tuoi Tre News)                                                                                                      |
+| 5   | https://vietnam.vn/en/thuyen-song-co-hai-than-chua-tung-thay-o-bac-ninh                                                                | Foto 1: Gambar katamaran di Bac Ninh (FOTO: INSTITUTE OF ARCHAEOLOGY); Foto 2: Pandangan panoramis kapal (FOTO: INSTITUTE OF ARCHAEOLOGY)                                                            |
+| 6   | https://en.vietnamplus.vn/unique-ancient-boats-unearthed-in-bac-ninh-post312028.vnp                                                    | Sebuah kapal sedang diekskavasi, panjang kira-kira 16 meter dan lebar 2 meter (Foto: VNA)                                                                                                            |
 
 **Catatan:** Saya menemukan referensi foto dalam teks artikel melalui websearch, tetapi belum membuka halaman artikel secara langsung untuk mengekstrak URL gambar/binernya langsung. Jika Anda memerlukan URL gambar asli (bukan hanya halaman artikel), silakan beritahu saya dan saya bisa mencoba membuka salah satu artikel di atas untuk mencari tautan gambar langsung.
 
 ---
-
