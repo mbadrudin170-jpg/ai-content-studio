@@ -26,6 +26,7 @@ Dokumen ini digunakan pada tahap pemilihan ide, riset, penulisan naskah, perenca
 10. Hubungan antara pola cerita dan hasil Analytics dalam dokumen ini adalah **temuan awal atau hipotesis kerja**, bukan bukti sebab-akibat. Satu video yang berhasil belum cukup untuk menetapkan aturan mutlak sebuah kategori.
 11. Istilah _penayangan tak dilewati_ mengikuti istilah pada laporan sumber. Jangan menyamakannya dengan metrik lain sebelum definisi di YouTube Analytics dipastikan.
 12. Catatan konsistensi jendela: laporan menyebut periode 28 hari sebagai 28 November–25 Desember 2026, tetapi tabel 28 hari masih memuat Proklamasi dan Gajah Mada yang terbit 26 Desember 2026. Definisi jendela ini perlu dikonfirmasi di YouTube Analytics; angka 8.760 dipertahankan sesuai laporan.
+13. Angka 811 penayangan (Besok) dan 293 penayangan (Prasasti) pada versi awal diganti dengan 1.410 dan 618 pada 2 jam pertama karena snapshot 08.20 WIB lebih mutakhir; nilai rata-rata lama 46,83% (Besok) dan 73,49% (Prasasti) juga diganti dengan 47,20% dan 71,97% untuk 2 jam pertama. Nilai lama tidak dipakai sebagai data utama.
 
 ## 3. Gambaran kanal dan standar umum
 
@@ -463,6 +464,27 @@ Catatan jendela dan sumber: "Views (jendela)" memuat penayangan 28 hari untuk tu
 - **Jangan memakai satu metrik sebagai satu-satunya penentu.** Penayangan, tetap menonton, rata-rata persentase ditonton, interaksi, dan subscriber mengukur aspek yang berbeda.
 - **Gender dan usia per video tidak tersedia.** Hanya data kanal yang diketahui: laki-laki 65,93% vs perempuan 34,07%; usia 13–17 tahun (20,79%), 25–34 tahun (19,62%), dan 35–44 tahun (12,89%). Perlu menunggu data demografi per video dari YouTube Analytics untuk analisis yang lebih tajam.
 
+**Grafik rujukan (teks):**
+
+Rata-rata persentase ditonton 28 hari (tujuh Shorts):
+
+```text
+Gajah Mada          81,62%  ██████████████████████████
+Proklamasi Shorts   66,51%  ████████████████████
+Desalinasi          64,04%  ███████████████████
+Madu                49,23%  ██████████████
+Berangkat Haji      43,53%  █████████████
+Daun Talas          35,19%  ██████████
+Angklung            33,17%  █████████
+```
+
+Rata-rata persentase ditonton 2 jam pertama (dua video terbaru):
+
+```text
+Prasasti            71,97%  ████████████████████
+Besok               47,20%  █████████████
+```
+
 ### 5.2 Tabel kelengkapan data dan keterbatasan audit
 
 | Video | Status analisis | Metrik yang tersedia | Metrik yang tidak tersedia / alasan | Tindakan untuk melengkapi |
@@ -476,7 +498,7 @@ Catatan jendela dan sumber: "Views (jendela)" memuat penayangan 28 hari untuk tu
 | Gajah Mada dan Sumpah Palapa (`ahf2pU9_4fk`) | Dianalisis (28 hari + 2 jam) | Views 1.028/305; rata-rata 81,62% (28 jam); tetap menonton 72,54% (2 jam); suka 12 dan subscriber 0 (snapshot interaksi) | Sama seperti di atas: metrik unik, jangkauan, watch time, retensi rinci, dan demografi per video | Ambil ekspor lengkap setelah pemrosesan |
 | Besok yang Tidak Pernah Datang | Dianalisis sebagian (2 jam; 28 hari belum masuk) | Views 1.410 (2 jam); rata-rata 47,20% (2 jam); tetap menonton 58,73% (2 jam); suka 5 dan subscriber 0 (snapshot interaksi) | Views 28 hari; metrik unik, jangkauan, watch time, retensi rinci, dan demografi per video | Tunggu pemrosesan/jendela 28 hari; ambil ekspor lengkap |
 | Prasasti Pucangan: Batu Jawa di Kolkata (`s50LdJ8W7mc`) | Dianalisis sebagian (2 jam; 28 hari belum masuk) | Views 618 (2 jam); rata-rata 71,97% (2 jam); tetap menonton 74,70% (2 jam); suka 6 dan subscriber 0 (snapshot interaksi) | Views 28 hari; metrik unik, jangkauan, watch time, retensi rinci, dan demografi per video | Tunggu pemrosesan/jendela 28 hari; ambil ekspor lengkap |
-| Proklamasi 17 Agustus 1945: Soekarno Baca Naskah (panjang, `xccbKc3umx4`) | Dianalisis terbatas (0 penayangan; 87 impressions) | Impressions 87; views 0; CTR 0,00%; suka 0 dan subscriber 0 (snapshot interaksi) | Waktu tonton; rata-rata durasi; rata-rata persentase ditonton; retensi; interaksi; end screen/card metrics; demografi per video | Perbaiki judul/thumbnail, lalu evaluasi ulang setelah ada tayangan dan data diproses |
+| Proklamasi 17 Agustus 1945: Soekarno Baca Naskah (panjang, `xccbKc3umx4`) | Dianalisis terbatas (0 penayangan; 87 impressions) | Impressions 87; views 0; CTR 0,00%; suka 0 dan subscriber 0 (snapshot interaksi) | Waktu tonton; rata-rata durasi; rata-rata persentase ditonton; retensi; komentar/berbagi; end screen/card metrics; demografi per video | Perbaiki judul/thumbnail, lalu evaluasi ulang setelah ada tayangan dan data diproses |
 
 **Keterbatasan umum:** data demografi per video, grafik retensi untuk tiga video, dan metrik jangkauan/watch time tidak tersedia dalam snapshot. Video yang baru diterbitkan 0–3 hari belum cukup untuk menyimpulkan pola jangka panjang. Seluruh angka interaksi pada tabel 5 dan bagian kategori berasal dari snapshot sebelumnya dan tidak boleh dijumlahkan dengan total kanal snapshot 27 Des 2026 08.20 WIB tanpa keterangan.
 
