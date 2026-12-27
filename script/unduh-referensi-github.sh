@@ -10,8 +10,6 @@ for dir in "$BASE_DIR"/*/; do
     zip_file="$BASE_DIR/${name}.zip"
     echo "Mengompres folder: $name"
     zip -r "$zip_file" "$dir"
-    echo "Unduh arsip: $zip_file"
-    cloudshell download "$zip_file"
 done
 
 echo "Selesai."
