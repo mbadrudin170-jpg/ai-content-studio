@@ -6,8 +6,8 @@
 - **Kategori:** BELUM DITETAPKAN — folder topik saat ini berada langsung di video_short/
 - **Format:** YouTube Shorts mandiri
 - **Folder:** video_short/kapal-kuno-vietnam
-- **Status keseluruhan:** BELUM SIAP PRODUKSI
-- **Task berikutnya:** T05 — Pilih voice dari 5 kandidat di konsep-audio.md (Riko, Charon, Orus, Tari, Gacrux) dan setujui agar generate audio dapat dimulai
+- **Status keseluruhan:** GAGAL — audit pra-generate belum LULUS (T05 TERTUNDA: voice belum dipilih/disetujui; T09 GAGAL: temuan konsistensi kata dan sumber klaim perlu ditangani)
+- **Task berikutnya:** T05 — Pilih dan setujui voice dari 5 kandidat di konsep-audio.md (Riko, Charon, Orus, Tari, Gacrux) agar generate audio dapat dimulai; setelah itu perbaikan sumber klaim di kerangka.md yang merujuk ke The History Blog, Vietnam Pictorial, Archaeology Magazine yang belum tercantum di riset-sumber.md
 - **Dibuat:** 2026-12-27
 - **Terakhir diperbarui:** 2026-12-27
 

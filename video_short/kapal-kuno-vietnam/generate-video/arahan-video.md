@@ -53,7 +53,7 @@ Adegan: 5, Tujuan: menyampaikan makna temuan dan status warisan
 
 - Fungsi: hook pembuka
 - Durasi perkiraan: 11 detik
-- Kutipan voice persis: "Di Vietnam, ditemukan kapal berusia hampir 2.000 tahun — tapi bukan di laut, melainkan di pedalaman."
+- Kutipan voice persis: "Di Vietnam, ditemukan kapal berusia hampir 2.000 tahun — tapi bukan di laut, melainkan di daratan."
 - Subjek dan aksi: Establishing shot sungai purba dengan kabut tipis, kemudian tampak bahu kapal kayu yang terpurun di tanah
 - Ekspresi/bahasa tubuh: Tidak ada
 - Latar dan suasana: Pagi hari, kabut tipis di atas sungai, suasana misteri

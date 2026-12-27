@@ -1,3 +1,5 @@
+## Naskah Berstruktur
+
 [HOOK]
 Di Vietnam, ditemukan kapal berusia hampir 2.000 tahun — tapi bukan di laut, melainkan di daratan.
 [KONTEKS]
