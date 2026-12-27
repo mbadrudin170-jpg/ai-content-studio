@@ -8,9 +8,7 @@
 
 <!-- Pilih satu judul utama yang janji utamanya langsung dibayar hook 0–3 detik. Buat minimal tiga kandidat dengan sudut yang berbeda, bandingkan daya tarik, kejelasan, relevansi, dan kejujuran, lalu simpan alternatif terbaik. Hindari clickbait dan janji yang tidak dibayar naskah. -->
 
-- **TikTok/Reels:** [Isi judul TikTok/Reels]
-
-<!-- Versi ini biasanya lebih ringkas untuk layar ponsel; tetap bayar janji oleh isi dan jangan menambah fakta. -->
+<!-- Platform selain YouTube hanya disiapkan bila pengguna memintanya secara eksplisit; ikuti ketentuan metadata resmi platform terkait. -->
 
 ## Deskripsi
 
@@ -23,18 +21,12 @@
 
 <!-- YouTube: 3–5 hashtag relevan di akhir deskripsi, dipisah spasi, semuanya diawali #. Pilih berdasarkan topik, tokoh, peristiwa, dan tema yang benar-benar dibahas. -->
 
-- TikTok: [Isi hashtag TikTok]
-
-<!-- TikTok: tag lowercase, tanpa spasi, kata digabung (mis. #prasastipucangan) kecuali pengguna meminta pemisah lain. -->
-
-- Reels: [Isi hashtag Reels]
-
-<!-- Reels: gunakan tag yang relevan dan konsisten dengan kanal/format; sesuaikan dengan mekanisme platform. -->
+<!-- Hashtag/tag platform lain hanya dibuat bila pengguna secara eksplisit meminta platform tersebut. -->
 
 ## Tag
 
-[Isi daftar tag YouTube (kolom Tag), dipisah dari hashtag deskripsi]
-<!-- YouTube: isi sekitar 10 tag relevan, dipisah koma, tanpa tanda #. Ini berbeda dari hashtag deskripsi. Jangan memakai tag yang tidak berkaitan dengan naskah/riset. -->
+[Isi tag YouTube hanya bila ada variasi ejaan/nama/istilah yang umum salah; jika tidak ada, biarkan kosong.]
+<!-- Menurut panduan resmi YouTube, tag berperan minimal dalam penemuan konten dan terutama berguna untuk variasi ejaan yang umum salah. Jangan mengejar jumlah tag atau menjadikannya strategi utama SEO. Kolom Tag berbeda dari hashtag di Deskripsi. -->
 
 ## Kategori
 
@@ -49,17 +41,17 @@
 ## Caption
 
 [Isi caption siap unggah]
-<!-- Teks singkat dan sinkron: batas baris/kata, kata muncul bersamaan, posisi aman dari 40% bagian bawah, tanpa mengubah isi naskah. -->
+<!-- Teks singkat dan sinkron: batas baris/kata, kata muncul bersamaan, dan posisi aman sesuai standar kanonik arahan-video; jangan mengubah isi naskah. Jika sumber internal mencantumkan angka safe-zone yang berbeda, tandai konflik dan minta keputusan. -->
 
 ## Durasi perkiraan
 
 [Isi durasi perkiraan]
-<!-- Perkirakan dari naskah dan kecepatan voice-over, bukan target durasi yang dipaksakan. Shorts harus tetap di bawah batas platform (2,5 atau 3 menit). -->
+<!-- Perkirakan dari naskah dan kecepatan voice-over, bukan target durasi yang dipaksakan. YouTube Shorts dapat berdurasi hingga 3 menit untuk video persegi atau vertikal yang memenuhi syarat. Periksa dokumentasi resmi terbaru sebelum publikasi. Shorts lebih dari 1 menit dengan klaim Content ID aktif dapat diblokir secara global; pastikan hak audio/visual aman. -->
 
 ## Platform target
 
-[Isi platform target]
-<!-- Tulis platform yang benar-benar dituju. Aturan tag TikTok/Reels (lowercase, tanpa spasi) berbeda dari YouTube. -->
+[YouTube Shorts]
+<!-- YouTube Shorts adalah platform default proyek. Platform tambahan hanya dibuat bila pengguna memintanya secara eksplisit; cek pedoman resmi masing-masing platform saat itu. -->
 
 ## Bahasa
 
