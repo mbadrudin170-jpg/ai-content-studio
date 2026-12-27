@@ -2,10 +2,10 @@
 
 ## Status riset
 
-- **Status:** RISET AWAL TERVERIFIKASI.
-- **Tanggal pemeriksaan:** 27 Desember 2026 (Asia/Jakarta).
+- **Status:** RISET AWAL DAN PUTARAN TAMBAHAN PASCA-DRAF SELESAI; rekomendasi pengayaan menunggu keputusan pengguna.
+- **Tanggal pemeriksaan:** 28 Desember 2026 (Asia/Jakarta).
 - **Topik:** Prinsip pembangkitan listrik dan penyalurannya melalui jaringan.
-- **Metode:** Membuka langsung halaman resmi U.S. Energy Information Administration (EIA) dan U.S. Department of Energy (DOE), lalu mencocokkan klaim narasi dengan bagian sumber yang relevan.
+- **Metode:** Meninjau ulang draf naskah, kerangka, seluruh riset-sumber.md dan gudang-riset.md; membuka langsung sumber resmi EIA/DOE serta sumber pendidikan fisika/teknik yang relevan; mencocokkan fakta, konteks, batas klaim, dan temuan potensial.
 - **Batas cakupan:** Penjelasan prinsip teknologi secara umum. Sumber EIA/DOE yang digunakan merupakan sumber Amerika Serikat; dokumen ini tidak mengklaim menjelaskan bauran pembangkit, standar tegangan, atau konfigurasi jaringan listrik Indonesia.
 
 ## Klaim yang digunakan
@@ -29,25 +29,70 @@
 - Klaim bahwa semua pembangkit listrik menggunakan turbin atau generator elektromagnetik berputar. Sistem fotovoltaik bekerja tanpa turbin.
 - Detail teknis desain spesifik pembangkit, rotor, stator, turbin, atau inverter yang tidak diperlukan untuk penjelasan dasar.
 
-## Sumber resmi yang dibuka langsung
+## Sumber yang dibuka langsung
 
 1. **How electricity is generated** — U.S. Energy Information Administration (EIA). URL: https://www.eia.gov/energyexplained/electricity/how-electricity-is-generated.php. Halaman menyebut pembaruan terakhir 31 Oktober 2023 dengan data yang tersedia pada saat pembaruan. Diakses 27 Desember 2026. Digunakan untuk K1–K5 dan batas perbedaan jenis pembangkit.
 2. **Photovoltaics and electricity** — U.S. Energy Information Administration (EIA). URL: https://www.eia.gov/energyexplained/solar/photovoltaics-and-electricity.php. Tanggal pembaruan tidak ditampilkan pada bagian halaman yang diperiksa. Diakses 27 Desember 2026. Digunakan untuk K6–K7.
 3. **Delivery to consumers** — U.S. Energy Information Administration (EIA). URL: https://www.eia.gov/energyexplained/electricity/delivery-to-consumers.php. Tanggal pembaruan tidak ditampilkan pada bagian halaman yang diperiksa. Diakses 27 Desember 2026. Digunakan untuk K8 dan alur transmisi/distribusi.
 4. **PV Cells 101: A Primer on the Solar Photovoltaic Cell** — U.S. Department of Energy (DOE), 3 Desember 2019. URL: https://www.energy.gov/cmei/systems/articles/pv-cells-101-primer-solar-photovoltaic-cell. Diakses 27 Desember 2026. Digunakan sebagai pemeriksaan silang prinsip sel semikonduktor, aliran elektron, dan inverter untuk K6–K7.
 5. **Solar Integration: Inverters and Grid Services Basics** — U.S. Department of Energy (DOE). URL: https://www.energy.gov/cmei/systems/solar-integration-inverters-and-grid-services-basics. Tanggal terbit tidak ditampilkan pada halaman yang diperiksa. Diakses 27 Desember 2026. Digunakan sebagai pemeriksaan silang fungsi inverter untuk K7.
+6. **Magnets and electricity** — U.S. Energy Information Administration (EIA). URL: https://www.eia.gov/energyexplained/electricity/magnets-and-electricity.php. Tanggal pembaruan tidak ditampilkan pada halaman yang diperiksa. Diakses 28 Desember 2026. Digunakan untuk K9–K10 dan penjelasan konversi energi mekanik melalui gerak relatif magnet/kumparan.
+7. **20.3 Electromagnetic Induction** — OpenStax, *Physics* (Rice University). URL: https://openstax.org/books/physics/pages/20-3-electromagnetic-induction. Tanggal publikasi tidak ditampilkan pada bagian halaman yang diperiksa. Diakses 28 Desember 2026. Digunakan untuk K10–K11 dan K13: magnet diam relatif terhadap kumparan, pengaruh kecepatan pada eksperimen sederhana, fluks magnetik, luas loop, orientasi, dan jumlah lilitan.
+8. **Chapter 3 Alternating Current Generators — Rotating-Armature Alternators** — Integrated Publishing, memuat NEETS Module 05 — Introduction to Generators and Motors. URL: https://electriciantraining.tpub.com/14177/css/Rotating-Armature-Alternators-64.htm. Tanggal publikasi tidak ditampilkan pada halaman yang diperiksa. Diakses 28 Desember 2026. Digunakan sebagai sumber pelatihan sekunder untuk K12; halaman ini menyebut armature alternator dapat berada pada rotor atau stator.
 
 ## Catatan metode dan keterbatasan
 
-- Sumber primer yang digunakan adalah lembaga pemerintah yang menjelaskan prinsip dan teknologi kelistrikan. Dua lembaga resmi tersebut saling melengkapi; EIA menjadi rujukan utama untuk generator dan jaringan, sedangkan DOE menjadi pemeriksaan silang untuk fotovoltaik dan inverter.
+- Sumber pemerintah EIA/DOE menjadi rujukan utama untuk proses pembangkitan, fotovoltaik, inverter, dan jaringan. OpenStax menjadi rujukan pendidikan fisika untuk hukum Faraday dan batas eksperimen magnet-kumparan; NEETS/Integrated Publishing menjadi rujukan pelatihan sekunder untuk variasi posisi armature. Sumber sekunder tidak menggantikan rujukan prinsip fisika.
 - Data statistik yang tercantum pada halaman EIA tidak dipakai dalam naskah karena contoh angkanya khusus Amerika Serikat dan terikat tahun data.
 - Tidak ada klaim mengenai komposisi pembangkitan atau rincian jaringan PLN. Tambahkan sumber Indonesia yang sesuai sebelum memasukkan angka atau praktik yang spesifik Indonesia.
-- Fakta teknis pada halaman EIA yang diperbarui pada 2023 tetap perlu diperiksa ulang bila naskah kelak menambahkan angka, teknologi baru, atau kondisi terkini. Prinsip dasar yang digunakan di sini tidak bergantung pada statistik tahun tersebut.
+- Halaman EIA tentang cara pembangkitan mencantumkan pembaruan terakhir 31 Oktober 2023. Prinsip dasar yang dipakai tidak bergantung pada statistik tahun tersebut; jangan mengambil angka bauran listrik AS sebagai gambaran Indonesia.
+- OpenStax menunjukkan fluks magnetik dipengaruhi medan magnet, luas loop, dan orientasi serta emf dipengaruhi jumlah lilitan dan laju perubahan fluks. Karena itu, klaim bahwa ukuran fisik rotor sama sekali tidak berpengaruh tidak dapat disimpulkan dari sumber yang dibuka.
+- Halaman eCampusOntario yang dicatat sebelumnya tidak berhasil diakses pada pemeriksaan tambahan ini; pernyataan P-008 dalam gudang-riset.md tidak dipromosikan sebagai fakta terverifikasi baru.
+
+## Hasil putaran riset tambahan setelah draf
+
+Putaran tambahan dilakukan dengan membaca ulang naskah.md, kerangka.md, riset-sumber.md, dan gudang-riset.md. Pertanyaan R-001 dan R-002 ditinjau sebagai bahan pemeriksaan, bukan otomatis dimasukkan ke naskah.
+
+| ID | Klaim/temuan tambahan | Status | Bukti dan batasan |
+| --- | --- | --- | --- |
+| K9 | Generator elektromagnetik tidak menciptakan energi dari nol; generator mengubah energi gerak/mekanik menjadi energi listrik. | Terverifikasi | EIA menjelaskan generator sebagai perangkat yang mengubah bentuk energi menjadi listrik dan menyebut generator elektromagnetik yang digerakkan energi kinetik/mekanik. Ini merupakan penjelasan konversi energi, bukan klaim bahwa semua jenis pembangkit memakai generator berputar. |
+| K10 | Magnet yang diam relatif terhadap kumparan tidak menginduksi arus; gerakan relatif dapat berasal dari magnet atau kumparan yang bergerak. | Terverifikasi | EIA menjelaskan magnet atau kumparan yang bergerak relatif dapat menimbulkan arus. OpenStax 20.3 menyatakan tidak ada arus induksi ketika magnet diam relatif terhadap kumparan. Klaim dibatasi pada induksi elektromagnetik pada konduktor/kumparan, bukan seluruh cara menghasilkan listrik. |
+| K11 | Pada eksperimen magnet-kumparan sederhana dengan kondisi lain tetap, gerakan relatif yang lebih cepat meningkatkan besar tegangan induksi; arus pada rangkaian contoh juga meningkat. | Perlu konteks | OpenStax 20.3 menjelaskan hubungan kecepatan gerak relatif dengan besar arus pada contoh magnet-kumparan dan menjelaskan bahwa emf sebanding dengan laju perubahan fluks magnetik. Jangan mengubah ini menjadi klaim universal bahwa menaikkan rpm selalu meningkatkan daya atau jumlah listrik pada semua generator; beban, hambatan, desain, eksitasi, batas mesin, dan pengaturan tegangan ikut berpengaruh. |
+| K12 | Rotor adalah bagian yang berputar dan stator bagian yang diam; pada generator elektromagnetik dasar, rotor dapat membawa medan elektromagnet dan stator memuat kumparan. Namun, posisi armature/kumparan yang menerima tegangan tidak sama pada semua alternator. | Terverifikasi | EIA menjelaskan konfigurasi dasar dengan stator berkumparan dan rotor elektromagnetik. NEETS Module 05 menyebut armature pada alternator dapat berada pada rotor atau stator. Karena itu, visual rotor magnet dan stator kumparan harus diperlakukan sebagai satu konfigurasi yang dipilih, bukan gambaran universal setiap generator. |
+| K13 | Tegangan induksi bergantung pada laju perubahan fluks magnetik dan jumlah lilitan; fluks magnetik dipengaruhi medan magnet, luas loop, dan orientasi. Ukuran rotor saja tidak cukup untuk memprediksi keluaran generator. | Perlu konteks | Hukum Faraday pada OpenStax 20.3 menyatakan emf sebanding dengan jumlah lilitan dan laju perubahan fluks; fluks dijelaskan melalui medan magnet, luas loop, dan sudut. Ini tidak mendukung klaim mutlak bahwa ukuran rotor tidak berpengaruh sama sekali: geometri/luas dapat memengaruhi fluks dan ukuran mesin berkaitan dengan desain serta kapasitas. Klaim ukuran rotor harus dinilai berdasarkan rancangan generator tertentu. |
+
+### Evaluasi temuan dari gudang-riset.md
+
+- **R-001/P-001 dan P-005:** sejalan dengan K9 dan sudah didukung oleh EIA. Nilai pengayaannya adalah menegaskan bahwa generator mengubah energi, bukan menciptakan energi dari nol.
+- **R-001/P-006:** inti rotor berputar dan stator diam benar. Namun, bagian armature pada alternator dapat berada pada rotor atau stator; jangan menggeneralisasi kumparan selalu stator.
+- **R-001/P-007/F-006:** bukti lama berupa dua PDF jurnal tidak terbaca penuh dan sebelumnya hanya didukung cuplikan/abstrak. OpenStax menambah dukungan pada prinsip dasar bahwa laju perubahan fluks meningkatkan emf/arus dalam eksperimen sederhana, tetapi tidak membuktikan bahwa semua generator menghasilkan daya lebih besar tanpa batas ketika rpm dinaikkan. Status yang aman tetap **Perlu konteks**.
+- **R-001/P-008/F-007:** pernyataan bahwa tegangan tidak bergantung pada ukuran rotor terlalu mutlak. Sumber eCampusOntario yang pernah dicatat tidak berhasil dibuka pada pemeriksaan ini. Hukum Faraday justru memperlihatkan luas loop sebagai salah satu unsur fluks. Kesimpulan yang aman: ukuran rotor saja tidak cukup untuk memprediksi keluaran; bukan berarti dimensi/geometri sama sekali tidak berpengaruh.
+- **R-002/P-001–P-005:** klaim bahwa magnet diam relatif terhadap kumparan tidak menginduksi arus, gerakan relatif menimbulkan induksi, dan kecepatan relatif memengaruhi emf/arus didukung oleh EIA dan OpenStax. Batasan tentang kondisi eksperimen sederhana tetap harus dipertahankan.
+- Klaim sejarah penemuan induksi pada 1831 merupakan konteks tambahan, tetapi tidak diperlukan untuk menjawab pesan utama naskah ini.
+- Materi AC/DC dari R-001/P-003 tidak direkomendasikan untuk naskah saat ini karena tidak dibutuhkan oleh pesan utama dan akan menambah detail desain yang belum diteliti ulang secara khusus.
+
+## Temuan potensial untuk pengayaan naskah
+
+Naskah saat ini telah menyampaikan bahwa perubahan medan magnet menimbulkan arus. Satu pengayaan yang paling relevan adalah memperjelas bahwa magnet bukan sumber listrik mandiri: gerakan relatif magnet dan kumparanlah yang menyebabkan induksi. Usulan kalimat, belum diterapkan:
+
+> Magnet tidak menciptakan listrik sendiri; gerakan relatif magnet dan kumparanlah yang menimbulkan arus.
+
+Alternatif penyempurnaan untuk membatasi generalisasi desain, juga belum diterapkan:
+
+> Pada generator elektromagnetik jenis ini, rotor memutar medan magnet di dekat kumparan kawat.
+
+Kedua usulan tersebut tidak wajib dipakai bersamaan. Jangan menambahkan penjelasan tentang kecepatan rotor, kapasitas generator, atau ukuran rotor ke naskah ini; detail tersebut lebih cocok menjadi sudut Shorts terpisah bila kelak diriset secara khusus. Tidak ada rekomendasi untuk menambahkan angka, tahun, atau klaim statistik.
+
+### Catatan benchmark kategori
+
+Kategori utama tetap **4.5 — Sains dan teknologi terapan**. Benchmark Desalinasi pada standar kanal menunjukkan pola umum yang relevan untuk diuji: masalah/hasil yang mudah dibayangkan, penjelasan mekanisme secara berurutan, dan visual input–proses–output. Namun, folder produksi asli untuk video benchmark ID `FwfGYD9tVWM` tidak ditemukan pada tree repository; karena itu, audit proses naskah, visual, dan audio benchmark belum dapat dilakukan. Statistik benchmark hanya dipakai sebagai konteks, bukan bukti bahwa satu pola tertentu menyebabkan performa tersebut.
 
 ## Sinkronisasi
 
-- Naskah mengambil K1–K8 dalam bentuk penjelasan dasar dan tanpa angka statistik.
+- Naskah mengambil K1–K8 dalam bentuk penjelasan dasar dan tanpa angka statistik. K9–K13 menjadi batas dan peluang pengayaan; belum ada perubahan pada naskah.
 - Arahan video wajib menggambarkan generator, turbin, panel fotovoltaik, inverter, transformator, dan jaringan sesuai batas K1–K8.
 - Visual pembangkit nuklir harus menunjukkan sumber panas dari reaktor, bukan adegan pembakaran batu bara atau gas.
 - Visual panel fotovoltaik tidak boleh memperlihatkan panel memutar turbin.
+- Batasan konfigurasi generator: storyboard yang menggunakan rotor elektromagnet dan stator berkumparan harus dipahami sebagai konfigurasi dasar yang dipilih, bukan satu-satunya desain alternator.
+- Usulan pengayaan magnet relatif terhadap kumparan belum diterapkan dan menunggu keputusan pengguna.
 - Status audit keselarasan naskah dan arahan visual: BELUM DILAKUKAN.
