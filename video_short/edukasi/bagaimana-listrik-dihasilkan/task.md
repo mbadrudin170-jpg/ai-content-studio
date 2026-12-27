@@ -78,6 +78,8 @@ Lengkapi setelah T04 (naskah master) final dan sebelum T09 (audit pra-generate).
 
 - **Masukan gaya tutur (28 Desember 2026):** draf awal dinilai belum cukup friendly karena masih terasa seperti penjelasan buku pelajaran. Skill `naskah` diperkuat dengan uji bahasa tutur yang memeriksa bentuk kalimat, transisi, pengenalan istilah teknis, dan pembacaan keras; referensi `template/video_short/referensi-gaya-tutur.md` kini ditautkan sebagai contoh karakter penyampaian, bukan pola yang harus disalin. Versi revisi friendly baru ditampilkan di percakapan dan belum diterapkan ke `naskah.md`; `kerangka.md`, file TTS, dan arahan produksi belum diubah. Status T04 tetap tertunda menunggu keputusan final atas naskah dan usulan pengayaan faktual.
 
+- **Eksplorasi re-hook berulang (28 Desember 2026):** pada percakapan, dicoba susunan dengan dua re-hook yang memiliki arah berbeda: re-hook pertama mempersempit rasa penasaran ke mekanisme generator, lalu penjelasannya memberi kemajuan; re-hook berikutnya menggeser fokus ke perbedaan cara pembangkit lain menghasilkan listrik. Pembelajaran ini ditambahkan ke skill naskah sebagai kriteria opsional: re-hook berulang harus mengembangkan rasa penasaran ke dimensi lain yang masih terkait, bukan mengulang pertanyaan yang sama. Jumlah dua re-hook tidak dijadikan pola wajib. Naskah master, kerangka, file TTS, dan arahan produksi tidak diubah; T04 tetap tertunda.
+
 ## Aturan Penggunaan
 
 1. Kerjakan task mengikuti urutan dan dependensi pada skill `manajemen-task-konten`.
