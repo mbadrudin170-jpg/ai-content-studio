@@ -52,6 +52,16 @@ Sebelum menyalin file, pastikan skill pemeliharaan-template telah memeriksa selu
 5. Selalu ubah T11 dan T15 menjadi `TIDAK BERLAKU` dengan alasan Kilo tidak memeriksa audio/video. Ubah T13 menjadi penyiapan/pemeriksaan teks subtitle saja, tanpa sinkronisasi media. Pertahankan status dan catatan task lainnya.
 6. Ubah status SELESAI hanya setelah konfirmasi pengguna atau bukti teks yang memang dapat diperiksa Kilo.
 
+### Menyegarkan ringkasan operasional pada setiap pemanggilan
+
+1. Sinkronkan ringkasan walaupun `task.md` sudah ada dan tidak perlu dibuat ulang.
+2. Cocokkan status semua task dengan artefak dan bukti terkini; pertahankan hasil audit GAGAL sampai perbaikan benar-benar diperiksa ulang.
+3. Jika brief atau artefak tersedia tetapi belum diperiksa, gunakan `PERLU AUDIT`; jika prasyarat gagal/keputusan belum ada, gunakan `TERTUNDA` untuk task yang belum dapat dimulai.
+4. Isi `Task berikutnya` dengan tepat satu tindakan konkret pada task paling awal yang dapat dikerjakan sesuai dependensi, termasuk nama artefak/path. Jika ada task aktif yang masih dapat diteruskan, jangan menggantinya dengan task lain. Jangan memilih pekerjaan hilir yang masih terblokir.
+5. Isi `Task terhambat` dengan ID dan alasan untuk semua hambatan aktif; tulis `Tidak ada` bila memang tidak ada.
+6. Hitung ulang status keseluruhan dan perbarui tanggal `Terakhir diperbarui` menggunakan tanggal Asia/Jakarta hanya setelah sinkronisasi benar-benar dilakukan.
+7. Jangan mengubah brief, keputusan editorial, atau catatan pengguna yang tidak terkait. Bila bukti tidak cukup, pertahankan ketidakpastian dan jelaskan di task.
+
 ## Menetapkan status awal
 
 - Artefak ada tetapi belum diperiksa: `PERLU AUDIT`.
@@ -94,7 +104,7 @@ Subtitle tidak boleh disalin langsung dari naskah master atau teks TTS tanpa men
 
 ## Format laporan
 
-Tampilkan path task.md, topik/format, jumlah task per status, task berikutnya dan alasannya, artefak yang perlu diaudit atau belum ada, keterbatasan pemeriksaan aset lokal, serta tegaskan bahwa command tidak menjalankan produksi dan tidak memeriksa media.
+Tampilkan path task.md, topik/format, jumlah task per status, satu tindakan pada task berikutnya beserta path artefak, task terhambat dan alasannya, tanggal pembaruan, artefak yang perlu diaudit atau belum ada, keterbatasan pemeriksaan aset lokal, serta tegaskan bahwa command tidak menjalankan produksi dan tidak memeriksa media.
 
 ## Larangan
 

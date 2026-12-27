@@ -6,10 +6,13 @@
 - **Kategori:** [isi kategori]
 - **Format:** YouTube Shorts mandiri
 - **Folder:** [path folder topik]
-- **Status keseluruhan:** TEMPLATE — BELUM DIMULAI
-- **Task berikutnya:** T01 — Brief, audiens, dan sudut cerita
+- **Status keseluruhan:** BELUM DIMULAI
+- **Task berikutnya:** [T01–T19 — satu tindakan konkret + artefak/path yang harus dikerjakan]
+- **Task terhambat:** [ID task + alasan / Tidak ada]
 - **Dibuat:** [YYYY-MM-DD]
-- **Terakhir diperbarui:** [YYYY-MM-DD]
+- **Terakhir diperbarui:** [YYYY-MM-DD, Asia/Jakarta]
+
+> Ringkasan di atas wajib mencerminkan progres aktual. Perbarui setelah setiap perubahan pekerjaan, audit, revisi, keputusan, atau hambatan; jangan menunggu pengguna meminta. Pilih satu task berikutnya yang dapat dikerjakan sesuai dependensi, bukan sekadar task dengan nomor terkecil.
 
 ## Brief Singkat
 
@@ -77,8 +80,8 @@ Lengkapi setelah T04 (naskah master) final dan sebelum T09 (audit pra-generate).
 
 ## Aturan Penggunaan
 
-1. Kerjakan task mengikuti urutan dan dependensi pada skill `manajemen-task-konten`.
-2. Perbarui status dan bukti setelah setiap tahap selesai; jangan mencentang selesai hanya karena file sudah dibuat.
+1. Baca `task.md` sebelum melanjutkan pekerjaan konten dan ikuti urutan serta dependensi pada skill `manajemen-task-konten`.
+2. Sinkronkan status, bukti, task berikutnya, hambatan, dan tanggal pembaruan setelah setiap perubahan artefak/progres dan sebelum pekerjaan diakhiri; jangan menunggu pengguna meminta pembaruan. Jangan mencentang selesai hanya karena file sudah dibuat.
 3. Jika file sumber berubah, tandai task turunan yang terdampak sebagai **PERLU AUDIT** dan ulangi pemeriksaan yang diwajibkan.
 4. Semua audio, gambar, animasi, subtitle hasil produksi, proyek editing, dan video final disimpan di luar repository. File ini hanya melacak status serta lokasi/bukti hasilnya.
 5. Jalankan `/audit-konten` sebelum generate. Status audit **LULUS** wajib dicatat pada T09.
@@ -88,4 +91,4 @@ Lengkapi setelah T04 (naskah master) final dan sebelum T09 (audit pra-generate).
 9. Selesaikan T19 setelah T04 final dan sebelum T09; jaga strategi respons tetap alami dan jangan memasukkan CTA lisan secara otomatis.
 10. T11 dan T15 selalu `TIDAK BERLAKU` untuk alur Kilo. T10, T12, dan T14 hanya diperbarui berdasarkan konfirmasi pengguna; T13 hanya mencakup teks subtitle/caption.
 
-> Template ini harus disalin ke folder topik, lalu identitas, brief, status, dan bukti disesuaikan. Jangan mengisi status SELESAI berdasarkan contoh.
+> Template ini harus disalin ke folder topik, lalu identitas, brief, status, bukti, ringkasan operasional, dan task berikutnya disesuaikan. Jangan mengisi status SELESAI berdasarkan contoh.

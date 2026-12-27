@@ -1,7 +1,7 @@
 ---
 name: produksi-video-konsisten
 description: >-
-  Wajib dibaca saat menyusun, menulis, merevisi, mengaudit, atau menyiapkan produksi konten video agar urutan kerja, pembagian file, verifikasi fakta, keselarasan dokumen naskah/TTS/storyboard, status LULUS, dan batas repository konsisten dengan AGENTS.md. Untuk proyek ini, YouTube Shorts mandiri dari topik baru adalah jalur produksi aktif dan default; satu peristiwa dapat memiliki beberapa Shorts dengan sudut berbeda. Materi video panjang diperlakukan sebagai legacy dan hanya ditangani bila pengguna secara eksplisit memintanya atau meminta clipping dari materi yang sudah tersedia. Audit Kilo Code dibatasi pada dokumen teks dan data yang dapat dibaca; Kilo tidak membuka atau memutar media hasil render. Pemeriksaan media aktual tetap menjadi tanggung jawab pengguna/operator atau alat lain yang mampu, dan Kilo hanya mencatat hasil yang dilaporkan. Skill ini menjadi gerbang umum dan tidak menggantikan skill riset, naskah, metadata, audio, maupun arahan visual.
+  Wajib dibaca saat menyusun, menulis, merevisi, mengaudit, atau menyiapkan produksi konten video agar urutan kerja, pembagian file, verifikasi fakta, keselarasan dokumen naskah/TTS/storyboard, status LULUS, pembaruan progres task.md, dan batas repository konsisten dengan AGENTS.md. Setiap pekerjaan pada konten wajib membaca serta menyinkronkan task.md terkait setelah perubahan dan sebelum pekerjaan diakhiri, termasuk status, bukti, hambatan, dependensi, dan satu tindakan berikutnya. Untuk proyek ini, YouTube Shorts mandiri dari topik baru adalah jalur produksi aktif dan default; satu peristiwa dapat memiliki beberapa Shorts dengan sudut berbeda. Materi video panjang diperlakukan sebagai legacy dan hanya ditangani bila pengguna secara eksplisit memintanya atau meminta clipping dari materi yang sudah tersedia. Audit Kilo Code dibatasi pada dokumen teks dan data yang dapat dibaca; Kilo tidak membuka atau memutar media hasil render. Pemeriksaan media aktual tetap menjadi tanggung jawab pengguna/operator atau alat lain yang mampu, dan Kilo hanya mencatat hasil yang dilaporkan. Skill ini menjadi gerbang umum dan tidak menggantikan skill riset, naskah, metadata, audio, maupun arahan visual.
 metadata:
   scope: khusus-repo
   category: video-production
@@ -103,7 +103,7 @@ Prioritas isi: naskah untuk ucapan, riset untuk fakta, `arahan-video.md` untuk s
 
 Setiap folder topik Shorts wajib memiliki `task.md`. Sebelum produksi atau melanjutkan topik yang belum memiliki peta kerja, gunakan command `/siapkan-task-konten`. Skill `.agents/skills/video-production/manajemen-task-konten/SKILL.md` adalah sumber definisi T00–T19: tujuan, fungsi, dependensi, bukti, kriteria selesai, dan pembukaan ulang task ketika materi berubah.
 
-Task adalah kendali progres SOP, bukan pengganti file produksi atau hasil audit. Keberadaan file tidak membuktikan task selesai. Perbarui status setelah tiap tahap, gunakan `/audit-konten` untuk memeriksa gerbang pra-generate, dan jangan mulai generate sebelum T09 berstatus selesai dengan bukti audit LULUS. Jika file sumber berubah, batalkan status selesai pada task turunannya sesuai kaskade dampak.
+Task adalah kendali progres SOP, bukan pengganti file produksi atau hasil audit. Keberadaan file tidak membuktikan task selesai. `task.md` wajib dibaca sebelum pekerjaan konten dilanjutkan dan diperbarui setiap kali ada perubahan artefak, hasil audit, progres, keputusan, kegagalan, atau hambatan; sinkronisasi wajib dilakukan sebelum pekerjaan diakhiri, tanpa menunggu pengguna memintanya. Perbarui bukan hanya baris status, tetapi juga bukti/path, ringkasan status keseluruhan, satu tindakan berikutnya, hambatan/dependensi, dan tanggal pembaruan. Pilih task berikutnya berdasarkan urutan dependensi; jangan arahkan pengguna ke task hilir yang masih terblokir. Jika file sumber berubah, buka kembali status task turunannya yang terdampak menjadi PERLU AUDIT dan audit ulang. Gunakan `/audit-konten` untuk memeriksa gerbang pra-generate, dan jangan mulai generate sebelum T09 berstatus selesai dengan bukti audit LULUS.
 
 Aturan produksi subtitle: gunakan audio final yang sudah disetujui sebagai acuan kata yang benar-benar terdengar dan timing, lalu bandingkan dengan teks TTS serta naskah master. Pemeriksaan ini dilakukan pengguna/operator atau alat lain yang mampu memutar audio; Kilo Code tidak memeriksa file audio atau subtitle hasil render dan hanya mencatat hasil yang dilaporkan.
 
@@ -326,7 +326,7 @@ Setiap revisi bermakna pada materi suatu konten harus memiliki jejak pembelajara
 ```
 GATE PRODUKSI VIDEO
 [ ] Konteks, aturan, dan skill relevan dibaca versi terbaru
-[ ] task.md tersedia dan progres T00–T19 mengikuti bukti
+[ ] task.md tersedia; setiap perubahan pekerjaan sudah disinkronkan ke status, bukti, hambatan, ringkasan, dan satu task berikutnya
 [ ] Brief disepakati; asumsi/klarifikasi penting ditangani
 [ ] Tahap 1: naskah sesuai format Shorts berstruktur / video panjang legacy, fakta terverifikasi, NASKAH_FINAL di catatan kerja
 [ ] Tahap 2: arahan dibaca dari naskah final, kutipan identik, ARAHAN_FINAL di catatan kerja

@@ -116,7 +116,7 @@ Jika dokumen tidak tersedia, bedakan antara file yang benar-benar wajib, kondisi
 
 ### Sinkronisasi dengan task.md
 
-Jika `task.md` tersedia, baca seluruh file dan sinkronkan hanya status, bukti, serta catatan untuk task yang benar-benar diperiksa. Jangan mengubah brief, keputusan, catatan lama, atau definisi task.
+Jika `task.md` tersedia, baca seluruh file dan sinkronkan status, bukti, serta catatan untuk task yang benar-benar diperiksa. Jangan mengubah brief, keputusan editorial, atau definisi task.
 
 Pemetaan: brief/sudut → T01; riset → T02; kerangka → T03; naskah → T04; strategi respons penonton → T19; konsep audio/voice → T05; teks TTS → T06; arahan video → T07; arahan animasi → T08; hasil audit → T09; metadata → T16.
 
@@ -146,6 +146,17 @@ Aturan gerbang:
 4. `TIDAK DIPERLUKAN` hanya sah jika ketidakrelevanannya dapat dijelaskan berdasarkan jenis konten dan kebutuhan produksi.
 5. Setelah pengguna menyetujui dan menerapkan perbaikan melalui instruksi terpisah, audit ulang tahap yang terdampak serta semua tahap berikutnya yang mungkin ikut berubah.
 6. Perubahan pada naskah, riset, TTS, arahan visual, atau metadata setelah audit membatalkan status `LULUS` pada bagian yang terdampak. Jangan memakai hasil audit lama tanpa verifikasi ulang.
+
+### Ringkasan operasional wajib diperbarui sebelum laporan
+
+Setelah audit selesai atau terhenti, selalu perbarui bagian identitas/ringkasan `task.md` terkait, bukan hanya baris status Txx:
+
+1. Tetapkan status keseluruhan berdasarkan hasil dan gerbang aktual; jika T02/T04 atau tahap kritis lain GAGAL, jangan tampilkan status siap generate.
+2. Isi `Task berikutnya` dengan tepat satu tindakan konkret yang dapat dikerjakan, berdasarkan urutan dependensi. Bila audit terhenti karena GAGAL, pilih langkah pertama yang bisa membuka hambatan; jangan arahkan ke task hilir.
+3. Isi `Task terhambat` dengan seluruh ID dan alasan yang masih aktif, termasuk dependensi yang tertunda. Jangan menulis hambatan yang sudah diselesaikan.
+4. Perbarui `Terakhir diperbarui` menggunakan tanggal Asia/Jakarta setelah perubahan disimpan.
+5. Pertahankan status/bukti task yang tidak diperiksa dan jangan menafsirkan task hilir yang belum diaudit sebagai GAGAL hanya karena audit berhenti lebih awal.
+6. Sebelum laporan akhir, pastikan ringkasan atas, tabel T00–T19, bukti, dan rekomendasi satu pekerjaan berikutnya saling cocok. Jika task.md gagal diperbarui, laporkan path dan penyebabnya secara eksplisit.
 
 ## 7. Urutan audit
 
@@ -308,7 +319,7 @@ Mulai setelah audit dokumen selesai sejauh tidak ada gerbang `GAGAL` atau `PERLU
 - Dilarang memperbaiki atau menulis ulang riset, naskah, kerangka, TTS, metadata, prompt, storyboard, arahan video, arahan animasi, atau konsep audio ketika perbaikan memerlukan keputusan pengguna, sumber baru, atau perubahan makna.
 - Sajikan bukti, temuan, dampak, usulan koreksi, serta daftar perbaikan yang langsung diterapkan. Temuan yang tidak diperbaiki otomatis harus menunggu instruksi pengguna.
 - Dilarang men-generate audio, gambar, animasi, atau video.
-- Diperbolehkan memperbarui hanya status, bukti, dan catatan task terkait di `task.md`; jangan mengubah bagian lain dari file tersebut.
+- Diperbolehkan memperbarui status, bukti, catatan task terkait, dan ringkasan operasional (`Status keseluruhan`, `Task berikutnya`, `Task terhambat`, `Terakhir diperbarui`) di `task.md`. Jangan mengubah brief, keputusan editorial, atau bagian lain yang tidak terkait.
 - Dilarang commit, push, merge, membuat release, atau memicu workflow GitHub Actions.
 - Jika file, sumber, skill, atau alat tidak dapat diakses, laporkan keterbatasan dan jangan mengarang hasil.
 
@@ -321,7 +332,7 @@ Mulai laporan dengan identitas target: path folder, jenis konten, jalur produksi
 | Tahap     | Artefak/area                           | Status | Temuan utama                                    |
 | --------- | -------------------------------------- | ------ | ----------------------------------------------- |
 | Persiapan | Struktur lima file awal                | ...    | File baru, file lama, dan hasil verifikasi      |
-| Task      | task.md                                | ...    | Status task disinkronkan dengan temuan audit    |
+| Task      | task.md                                | ...    | Status, bukti, hambatan, task berikutnya, dan tanggal pembaruan disinkronkan |
 | 1         | Riset dan sumber                       | ...    | ...                                             |
 | 2         | Naskah master                          | ...    | ...                                             |
 | Respons   | Strategi Like/Subscribe/komentar (T19) | ...    | Nilai konten, janji channel, pertanyaan diskusi |

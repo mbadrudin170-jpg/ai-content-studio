@@ -1,7 +1,7 @@
 ---
 name: manajemen-task-konten
 description: >-
-  Gunakan saat menyiapkan, memperbarui, atau mengevaluasi `task.md` sebagai peta SOP setiap konten YouTube Shorts. Skill ini mendefinisikan task T00–T19, dependensi, bukti, status, dan kriteria selesai dari brief hingga evaluasi Analytics. Gunakan ketika pengguna memilih ide, meminta daftar tugas, menentukan pekerjaan berikutnya, mencatat progres, atau memeriksa hambatan produksi. Untuk alur Kilo Code, T10, T12, dan T14 hanya dilacak berdasarkan konfirmasi pengguna; T11 dan T15 ditandai `TIDAK BERLAKU`, sedangkan T13 hanya memeriksa teks subtitle/caption tanpa validasi sinkronisasi dengan audio atau video. Kilo tidak membuka, memutar, mendengarkan, atau menonton media hasil produksi. Skill ini mengatur dependensi dan pencatatan progres; pekerjaan teknis produksi tetap mengikuti skill spesifik tanpa menugaskan Kilo memeriksa media.
+  Gunakan saat menyiapkan, memperbarui, atau mengevaluasi `task.md` sebagai peta SOP setiap konten YouTube Shorts. Skill ini mendefinisikan task T00–T19, dependensi, bukti, status, dan kriteria selesai dari brief hingga evaluasi Analytics. Setiap pekerjaan pada konten wajib menyinkronkan `task.md` setelah perubahan dan sebelum pekerjaan diakhiri, termasuk status, bukti, ringkasan, satu task berikutnya, serta hambatan. Gunakan ketika pengguna memilih ide, meminta daftar tugas, menentukan pekerjaan berikutnya, mencatat progres, atau memeriksa hambatan produksi. Untuk alur Kilo Code, T10, T12, dan T14 hanya dilacak berdasarkan konfirmasi pengguna; T11 dan T15 ditandai `TIDAK BERLAKU`, sedangkan T13 hanya memeriksa teks subtitle/caption tanpa validasi sinkronisasi dengan audio atau video. Kilo tidak membuka, memutar, mendengarkan, atau menonton media hasil produksi. Skill ini mengatur dependensi dan pencatatan progres; pekerjaan teknis produksi tetap mengikuti skill spesifik tanpa menugaskan Kilo memeriksa media.
 metadata:
   scope: video-production
   category: workflow
@@ -18,6 +18,30 @@ Menjadikan setiap konten memiliki satu file `task.md` yang berfungsi sebagai pet
 Setiap folder topik memiliki satu `task.md` dengan identitas, brief, task T00–T19, status, bukti, dependensi, hambatan, dan catatan progres. Template Shorts ada di `template/video_short/<kategori>/<contoh-topik>/task.md`. Jangan memindahkan folder konten lama demi menyeragamkan path.
 
 Gunakan status: `BELUM DIMULAI`, `SEDANG DIKERJAKAN`, `PERLU AUDIT`, `GAGAL`, `TERTUNDA`, `BELUM DIVERIFIKASI`, `SELESAI`, dan `TIDAK BERLAKU`. File yang ada bukan bukti selesai: jika dokumen teks belum diperiksa, gunakan PERLU AUDIT. Aset lokal yang belum diperiksa berstatus BELUM DIVERIFIKASI. Kilo Code tidak membuka, memutar, atau menilai media; status pemeriksaan media hanya boleh dicatat berdasarkan hasil atau konfirmasi pengguna/operator yang benar-benar memeriksanya.
+
+## Sinkronisasi wajib setiap kali ada pekerjaan
+
+`task.md` adalah peta progres aktif untuk satu konten, bukan checklist yang hanya diperbarui saat pengguna meminta. Setiap pekerjaan yang menyentuh folder konten wajib membaca dan menyinkronkan `task.md` terkait.
+
+### Pemicu sinkronisasi
+
+- Sebelum melanjutkan pekerjaan pada konten: baca `task.md` dan cocokkan statusnya dengan artefak serta bukti terbaru.
+- Setelah membuat, mengubah, menghapus, atau memindahkan artefak produksi.
+- Setelah audit, revisi, generate/editing yang dilaporkan pengguna, publikasi, evaluasi Analytics, atau perubahan keputusan/brief.
+- Saat menemukan kegagalan, ketidaksesuaian, file hilang, konflik, dependensi, atau keputusan yang menghambat.
+- Sebelum mengakhiri setiap pekerjaan pada konten: pastikan seluruh `task.md` yang terdampak sudah diperbarui, meskipun pengguna tidak meminta pembaruan task secara terpisah.
+
+### Prosedur sinkronisasi
+
+1. Baca `task.md` lengkap sebelum bekerja. Jangan mengandalkan ringkasan percakapan atau status lama.
+2. Periksa hanya bukti yang memang dapat diakses. Jangan menganggap keberadaan file sebagai bukti lulus dan jangan mengklaim pemeriksaan media yang tidak dilakukan.
+3. Perbarui baris setiap task yang terdampak: status, artefak/path bukti, hasil pemeriksaan, alasan gagal/tertunda, dan dependensi yang berubah. Pertahankan status task yang tidak terdampak.
+4. Jika sumber berubah, buka kembali status task turunan yang benar-benar terdampak menjadi `PERLU AUDIT`; bila pekerjaan belum dapat dimulai karena dependensi gagal atau keputusan belum ada, gunakan `TERTUNDA` dan tulis penyebabnya. Jangan mengubah `GAGAL` menjadi selesai sebelum perbaikan dan pemeriksaan ulang.
+5. Perbarui ringkasan operasional di bagian identitas: status keseluruhan, tepat satu task berikutnya dengan tindakan konkret dan artefak/path yang harus dikerjakan, task terhambat beserta alasannya, serta tanggal pembaruan dalam zona waktu Asia/Jakarta.
+6. Pilih task berikutnya menurut dependensi dan urutan T00–T19: lanjutkan task aktif yang masih dapat dikerjakan; jika tidak ada, pilih task belum selesai paling awal yang semua prasyaratnya terpenuhi. Jika gerbang gagal menghalangi semua pekerjaan, tunjukkan satu tindakan pembuka hambatan sebagai task berikutnya. Jangan memilih task hilir yang prasyaratnya belum lulus.
+7. Hitung status keseluruhan dari task aktual: `TERHAMBAT` bila gerbang/dependensi kritis gagal atau menunggu keputusan; `SIAP GENERATE` hanya bila T09 LULUS; `SELESAI` hanya bila seluruh task yang berlaku selesai; selain itu nyatakan `BERJALAN` atau `BELUM DIMULAI` sesuai kondisi.
+8. Jika satu perubahan memengaruhi beberapa konten, perbarui setiap `task.md` dari konten yang benar-benar terdampak. Jangan memperbarui task konten lain yang tidak berkaitan.
+9. Jika file `task.md` tidak dapat diubah karena akses atau konflik, laporkan path dan penyebabnya secara eksplisit; jangan menyatakan sinkronisasi selesai.
 
 ## Peta task dan fungsi setiap task
 
@@ -170,10 +194,9 @@ Secara default, jangan memasukkan CTA lisan seperti permintaan like/subscribe/ko
 2. Baca `task.md`; bila belum ada, gunakan `/siapkan-task-konten`.
 3. Periksa dokumen teks dan data yang tersedia; untuk pemeriksaan media aktual, jangan membuka atau memutarnya. Catat hanya hasil yang dilaporkan pengguna/operator.
 4. Setelah T04 final, susun strategi T19 untuk Like, Subscribe, dan komentar tanpa CTA paksa.
-5. Tentukan task berikutnya dari status dan dependensi.
-6. Setelah bekerja, perbarui status, bukti, dan catatan.
-7. Setelah audit, sinkronkan T09 serta task dokumen yang diperiksa.
-8. Laporkan kesiapan hanya untuk tahap yang seluruh task wajibnya selesai.
+5. Sebelum mengakhiri pekerjaan, jalankan prosedur **Sinkronisasi wajib**: perbarui seluruh baris task yang terdampak, ringkasan operasional, task berikutnya, hambatan, dan tanggal pembaruan.
+6. Setelah audit, sinkronkan T09 serta task dokumen yang diperiksa; buka kembali task turunan yang terdampak perubahan.
+7. Laporkan kesiapan hanya untuk tahap yang seluruh task wajibnya selesai.
 
 ## Pemicu penggunaan
 
@@ -197,10 +220,11 @@ Secara default, jangan memasukkan CTA lisan seperti permintaan like/subscribe/ko
 
 1. Setiap folder konten aktif memiliki satu `task.md`.
 2. T00–T19 menggunakan ID stabil; task yang tidak berlaku diberi alasan, bukan dihapus.
-3. Status dan bukti diperbarui setelah selesai, gagal, tertunda, atau revisi.
-4. Keberadaan artefak tidak sama dengan kelulusan audit.
-5. Audit pra-generate wajib LULUS sebelum generate audio/visual.
-6. T13 hanya memeriksa atau menyiapkan teks subtitle/caption terhadap naskah/TTS tertulis. Kilo tidak memeriksa audio/video atau sinkronisasi aktual.
-7. Semua media serta file editing disimpan di luar repository.
-8. T15 `TIDAK BERLAKU` untuk Kilo dan bukan gerbang produksi/publikasi. Status T10, T12, dan T14 hanya diperbarui berdasarkan konfirmasi pengguna; publikasi selesai hanya setelah T17 memiliki bukti.
-9. Strategi T19 harus berasal dari nilai cerita dan janji channel yang realistis; jangan memaksakan CTA atau mengakali interaksi.
+3. Setiap pekerjaan pada konten wajib membaca dan menyinkronkan `task.md` sebelum pekerjaan dilanjutkan dan sebelum pekerjaan diakhiri; pembaruan tidak menunggu permintaan khusus pengguna.
+4. Status, bukti, ringkasan operasional, satu task berikutnya, dan hambatan diperbarui setelah perubahan artefak, audit, revisi, keputusan, kegagalan, atau konfirmasi progres.
+5. Keberadaan artefak tidak sama dengan kelulusan audit.
+6. Audit pra-generate wajib LULUS sebelum generate audio/visual.
+7. T13 hanya memeriksa atau menyiapkan teks subtitle/caption terhadap naskah/TTS tertulis. Kilo tidak memeriksa audio/video atau sinkronisasi aktual.
+8. Semua media serta file editing disimpan di luar repository.
+9. T15 `TIDAK BERLAKU` untuk Kilo dan bukan gerbang produksi/publikasi. Status T10, T12, dan T14 hanya diperbarui berdasarkan konfirmasi pengguna; publikasi selesai hanya setelah T17 memiliki bukti.
+10. Strategi T19 harus berasal dari nilai cerita dan janji channel yang realistis; jangan memaksakan CTA atau mengakali interaksi.
