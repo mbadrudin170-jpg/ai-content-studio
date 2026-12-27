@@ -1,3 +1,33 @@
+## Peta Struktur Cerita
+
+Penanda ini menjelaskan fungsi dan batas bagian untuk penulis serta Claude. Rentang mengacu pada urutan paragraf di bagian **Naskah TTS**; pada satu paragraf yang memuat beberapa bagian, gunakan kalimat awal sebagai penunjuk. Peta ini bukan teks yang dibacakan.
+
+### Hook dan masalah
+Paragraf 1–14 — janji perubahan yang selalu ditunda dan kekecewaan Arman.
+
+### Percobaan pertama yang gagal
+Paragraf 15–33 — perubahan besar gagal dipertahankan hingga penyebabnya mulai terlihat.
+
+### Gagasan utama
+Paragraf 34–50 — kebiasaan kecil membentuk pola hidup, lalu penundaan menimbulkan konsekuensi nyata.
+
+### Contoh dan keputusan baru
+Paragraf 51–73 — Rian menunjukkan kebiasaan kecil yang konsisten; Arman mulai menurunkan target menjadi tindakan sederhana.
+
+### Mengubah lingkungan
+Paragraf 74–93 — kemunduran membantu Arman mengenali pemicu kebiasaan lama dan mengubah lingkungannya.
+
+### Menghadapi hasil yang lambat
+Paragraf 94–118 — Arman belajar bahwa perubahan kecil membutuhkan waktu dan tidak selalu langsung terlihat.
+
+### Kemunduran dan kembali memulai
+Paragraf 119–139 — rutinitas terganggu, tetapi Arman tidak menunggu momen sempurna untuk melanjutkan.
+
+### Payoff dan kesimpulan
+Paragraf 140–165 — perubahan terlihat dalam identitas dan tindakan sehari-hari, bukan sekadar janji tentang hari esok.
+
+## Naskah TTS
+
 Setiap malam, Arman berjanji bahwa besok hidupnya akan berubah.
 
 Besok Arman akan bangun lebih pagi. Berhenti membuang waktu. Mulai bekerja lebih serius. Mengurangi kebiasaan buruk yang selama ini terus menghambat hidupnya.
