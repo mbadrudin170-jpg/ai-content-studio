@@ -14,6 +14,7 @@ Command ini hanya menyiapkan dan mengelola task. Jangan menulis naskah, memperba
 
 1. Baca `AGENTS.md`, `README.md`, `MEMORI.md` bila tersedia, seluruh aturan lokal, serta seluruh indeks skill yang berlaku.
 2. Muat dan terapkan:
+   - `.agents/skills/pemeliharaan-template/SKILL.md` — periksa paket template aktif dan sinkronkan ketidaksesuaian deterministik sebelum penyalinan.
    - `.agents/skills/video-production/manajemen-task-konten/SKILL.md`
    - `.agents/skills/khusus-repo/produksi-video-konsisten/SKILL.md`
    - `.agents/skills/khusus-repo/video-pendek-produksi/SKILL.md`
@@ -32,6 +33,8 @@ Command ini hanya menyiapkan dan mengelola task. Jangan menulis naskah, memperba
 ## Membuat atau memperbarui task.md
 
 ### Jika belum tersedia
+
+Sebelum menyalin file, pastikan skill pemeliharaan-template telah memeriksa seluruh paket template Shorts aktif pada sesi ini. Terapkan sinkronisasi yang sudah disetujui atau terverifikasi sebelum membuat folder produksi baru.
 
 1. Gunakan `template/video_short/sejarah/prasasti-pucangan/task.md` sebagai pola struktur, bukan sumber fakta/topik.
 2. Buat `task.md` pada folder target.
