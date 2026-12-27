@@ -1,5 +1,7 @@
 # naskah-voice.md
 
+## Naskah Berstruktur
+
 [HOOK]
 Pernah kepikiran nggak, kok bisa kekeringan padahal air di Bumi itu nggak pernah hilang?
 
