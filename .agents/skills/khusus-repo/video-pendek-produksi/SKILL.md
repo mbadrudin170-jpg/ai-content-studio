@@ -185,46 +185,43 @@ Saat mengevaluasi konten berikutnya, gunakan hasil baru untuk menguji kembali pe
 
 ## Alur produksi
 
-### 1. Tetapkan brief pendek
+### 1. Tetapkan brief dan sudut
+Tentukan tujuan, audiens, topik, satu pesan utama, format Shorts, dan batas durasi. Baca catatan revisi yang relevan. Pilih sudut mandiri yang didukung bukti.
 
-Tentukan tujuan, audiens, topik, satu pesan utama, format YouTube Shorts, dan batas durasi YouTube Shorts maksimal 3 menit (180 detik) untuk video persegi atau vertikal. Durasi wajib mematuhi batas itu; detail lain mengikuti kebutuhan materi. Jika detail belum cukup, tetapkan asumsi wajar dan ajukan satu klarifikasi jika perlu.
+### 2. Riset awal dan kerangka
+Gunakan skill verifikasi-fakta-dan-sumber untuk mengumpulkan sumber primer/sekunder, membuka sumber asli, memverifikasi klaim inti, mencatat batasan, dan menyusun riset-sumber.md. Susun kerangka.md berdasarkan riset awal sebelum membuat draf naskah.
 
-### 2. Pilih sumber materi
+### 3. Tulis draf naskah
+Gunakan skill naskah untuk menyusun draf naskah.md dari riset dan kerangka. Draf belum dinyatakan final; fungsinya juga menjadi bahan untuk menguji apakah masih ada fakta, konteks, atau temuan yang terlewat.
 
-- **Default — topik baru:** lakukan riset dan susun naskah Shorts mandiri dari satu sudut dengan satu pesan inti.
-- **Beberapa Shorts dari satu peristiwa:** pilih sudut yang benar-benar berbeda dan masing-masing memiliki bukti, hook, serta payoff.
-- **Clipping materi lama:** hanya bila diminta pengguna; pilih kutipan yang memiliki konteks cukup dan catat titik masuk/keluar berdasarkan materi yang benar-benar tersedia.
+### 4. Riset tambahan setelah draf tersedia
+Ulangi pemeriksaan T02 setelah draf naskah dibuat:
+- Baca ulang draf naskah.md, kerangka.md, dan seluruh riset-sumber.md.
+- Periksa kembali sumber relevan yang sudah dicatat dan cari sumber tambahan bila ada klaim, konteks, detail, atau sudut cerita yang perlu diuji.
+- Tambahkan hanya bukti dan temuan yang benar-benar diperiksa ke riset-sumber.md yang sudah ada. Pisahkan fakta terverifikasi, klaim perlu konteks, temuan potensial, hal belum terkonfirmasi, dan pertentangan.
+- Sinkronkan rujukan sumber pada kerangka.md; jangan biarkan kerangka menunjuk sumber yang tidak tercatat atau belum diperiksa.
+- Jangan membuat file riset pengganti atau memasukkan hasil pencarian saja sebagai bukti.
 
-### 3. Riset dan verifikasi
+### 5. Rekomendasikan pengayaan naskah
+Setelah putaran riset tambahan, sampaikan apakah ada informasi yang layak ditambahkan, diperjelas, atau dikoreksi dalam naskah. Setiap usulan harus menyebut lokasi naskah, bukti/sumber, alasan nilai ceritanya, batasan, dan contoh kalimat. Bila tidak ada tambahan yang layak, katakan demikian. Jangan mengubah naskah.md sebelum pengguna menyetujui usulan yang mengubah isi. Setelah disetujui, sinkronkan riset dan naskah bersama; selaraskan kerangka bila struktur berubah.
 
-Gunakan skill `verifikasi-fakta-dan-sumber`. Pendek masih harus memenuhi standar kebenaran faktual meski durasi pendek. Jangan mengarang angka, kutipan, atau klaim untuk kepentingan hook.
+### 6. Audit dan finalisasi naskah master
+Setelah rekomendasi diputuskan, periksa seluruh naskah.md memakai skill naskah, bukan hanya memeriksa klaim. Audit format Shorts, fungsi label, hook 0–3 detik, alur micro-storytelling, re-hook/mini-payoff bila relevan, kelengkapan konteks, payoff, gaya tutur, kenyamanan didengar, ejaan, tanda baca, dan kesesuaian fakta dengan riset. Perbaiki hanya sesuai keputusan yang telah disetujui, lalu tandai NASKAH_FINAL setelah audit lulus.
 
-### 4. Susun naskah pendek
+### 7. Siapkan dan audit naskah TTS
+Setelah naskah final dan keputusan voice tersedia, gunakan audio-voice-over untuk menyusun dan memeriksa semua file provider. Audit kesetiaan fakta/makna, kelancaran lisan, pemisahan Style instructions: dan Text: Google AI Studio, konsistensi teks antar-provider, serta tag/sintaks resmi. Baca dokumentasi provider yang relevan. Teks TTS harus final sebelum arahan video dibuat.
 
-Gunakan skill `naskah`. Terapkan standar hook 0–3 detik dan retensi audiens di atas. Naskah pendek harus:
+### 8. Susun dan audit arahan video
+Setelah TTS final, susun/periksa arahan-video.md menggunakan skill arahan video. Pastikan seluruh narasi tercakup, kutipan dan pemicu SFX tepat pada teks ucapan final, fakta visual didukung riset, serta fungsi adegan, urutan, kamera, prompt, dan kontinuitas jelas.
 
-- Membuka dengan fakta, konflik, konsekuensi, atau pertanyaan spesifik paling kuat yang akurat.
-- Memindahkan kejutan utama ke awal jika konteks memungkinkan.
-- Menyampaikan satu pesan utama dengan konteks secukupnya.
-- Membayar rasa penasaran tanpa menunda jawaban secara tidak perlu.
-- Menghindari pengantar panjang, pengulangan, dan pengisi durasi.
-- Mengakhiri dengan payoff yang sesuai.
+### 9. Susun dan audit arahan animasi/audio
+Setelah arahan video lulus, susun/periksa arahan-animasi.md menggunakan skill arahan animasi. Dokumen ini melengkapi storyboard dengan gerak, musik, ambience, SFX umum, realisasi teknis SFX terikat narasi, sinkronisasi, dan mixing. Pemicu SFX yang terikat pada ucapan tidak boleh dipindahkan dari arahan-video.md.
 
-### 5. Rancang respons penonton
+### 10. Lengkapi dokumen pendukung dan audit akhir
+Selesaikan teks subtitle/caption terhadap naskah/TTS, draft metadata, dan T19. Setelah semua dokumen pra-produksi dan pemeriksaan skill di atas selesai, jalankan /audit-konten sebagai gerbang terakhir. Jangan mengulang audit final ketika dokumen masih berubah; bila ada perubahan, buka kembali task terkait dan audit ulang.
 
-Setelah naskah final, selesaikan T19 menggunakan `.agents/skills/video-production/manajemen-task-konten/SKILL.md`. Catat alasan Like, alasan Subscribe yang sesuai janji channel, dan pertanyaan komentar yang relevan atau alasan tidak menggunakannya. Jangan memasukkan CTA lisan secara otomatis.
-
-### 6. Susun arahan visual pendek
-
-Gunakan skill `arahan-animasi`. Pendek membutuhkan variasi shot terbatas dan pacing cepat. Satu aksi utama per klip, transisi langsung, dan visual yang mendukung hook tanpa mengganggu. Visual pembuka harus memperkuat informasi atau konflik pada hook, bukan sekadar dekorasi.
-
-### 7. Analisis keselarasan
-
-Audit naskah dan arahan pendek sebelum generate. Periksa kecocokan klaim dengan riset, kekuatan hook 0–3 detik, ketepatan fakta utama, apakah rasa penasaran dibayar, kepadatan setiap kalimat, payoff, cakupan narasi, fakta visual, dan konsistensi gaya. Catat `LULUS` atau `GAGAL`.
-
-### 8. Generate dan editing
-
-Hasilkan voice dan visual sesuai arahan final. Potong dari master bila menggunakan clipping, sesuaikan rasio, framing, caption, dan pembuka secara lokal. Pastikan visual dan caption mendukung hook sejak frame awal. Simpan semua media di luar repository.
+### 11. Generate dan editing
+Hanya setelah T09 LULUS, lakukan T10 generate audio voice-over. Setelah audio final, lakukan T12 generate visual/footage/animasi berdasarkan arahan final, lalu T14 editing/perakitan. Jangan generate audio/video untuk menguji draf. Simpan semua media di luar repository.
 
 ## File proyek
 
@@ -241,13 +238,13 @@ Jangan buat folder generik `shorts/` atau simpan media di repository. Materi tek
 
 ## Manajemen task produksi
 
-Setiap topik Shorts wajib memiliki `task.md` di folder topiknya. Sebelum memulai materi baru, panggil `/siapkan-task-konten`; untuk pekerjaan yang sudah berjalan, baca dan lanjutkan task yang tersedia. Muat `.agents/skills/video-production/manajemen-task-konten/SKILL.md` untuk arti setiap task, status, bukti, dependensi, dan aturan pembukaan ulang setelah revisi.
+Setiap topik Shorts wajib memiliki task.md. Sebelum memulai materi baru, panggil /siapkan-task-konten; untuk pekerjaan berjalan, baca dan lanjutkan task yang tersedia. Muat .agents/skills/video-production/manajemen-task-konten/SKILL.md untuk arti ID, status, bukti, dan dependensi.
 
-Urutan task mengikuti riset → kerangka → naskah → strategi respons penonton T19 → konsep/TTS dan arahan visual → audit pra-generate → generate audio dan pemeriksaan audio → generate visual → subtitle → editing → pemeriksaan akhir → metadata → publikasi → evaluasi. Persiapan audio dan visual dapat berjalan setelah naskah final, tetapi generate tetap menunggu audit LULUS.
+Urutan kerja bukan sekadar urutan nomor task: T02 riset awal → T03 kerangka → T04 draf naskah → T02 riset tambahan setelah draf → rekomendasi pengayaan naskah dan keputusan pengguna → T04 audit skill naskah/finalisasi → T05 keputusan voice → T06 naskah TTS dan audit skill audio → T07 arahan video dan audit skill → T08 arahan animasi/audio dan audit skill → T13/T16/T19 → T09 audit akhir → T10 generate audio → T12 generate visual setelah audio final → T14 editing → T17 publikasi → T18 evaluasi. T02 memang dikunjungi dua kali; jangan membuat ID task baru.
 
-Untuk subtitle, naskah master adalah sumber kebenaran isi dan teks TTS adalah teks yang direncanakan untuk diucapkan. Kata serta timing subtitle akhir harus dicocokkan dengan audio final yang benar-benar disetujui. Dengarkan audio penuh; jangan menyalin naskah atau teks TTS secara otomatis bila hasil suara berbeda. Simpan file subtitle produksi di luar repository bersama aset media.
+T13 hanya menyiapkan atau memeriksa teks subtitle/caption terhadap naskah/TTS tertulis. Pemeriksaan kata dan ejaan tidak sama dengan validasi timing/sinkronisasi media. Pemeriksaan subtitle terhadap audio final dilakukan pengguna/operator atau alat lain yang mampu.
 
-Task yang sudah SELESAI harus dibuka kembali sebagai PERLU AUDIT bila artefak sumber yang memengaruhinya berubah. T19 juga harus ditinjau ulang bila pesan utama, isi final, atau janji channel berubah.
+Task yang sudah SELESAI harus dibuka kembali sebagai PERLU AUDIT jika artefak sumber atau prosedur pemeriksaan yang diwajibkan berubah. Bila langkah berikutnya menunggu keputusan pengguna, tandai TERTUNDA dan catat keputusan yang diperlukan. T09 tidak boleh LULUS jika ada hasil riset tambahan, rekomendasi, persetujuan, atau audit skill pemilik tahap yang belum diselesaikan.
 
 ## Pemeriksaan mutu
 
