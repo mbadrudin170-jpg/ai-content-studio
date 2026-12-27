@@ -5,8 +5,11 @@
 ## Judul
 
 - **YouTube Shorts:** [Isi judul YouTube Shorts]
+
 <!-- Pilih satu judul utama yang janji utamanya langsung dibayar hook 0–3 detik. Buat minimal tiga kandidat dengan sudut yang berbeda, bandingkan daya tarik, kejelasan, relevansi, dan kejujuran, lalu simpan alternatif terbaik. Hindari clickbait dan janji yang tidak dibayar naskah. -->
+
 - **TikTok/Reels:** [Isi judul TikTok/Reels]
+
 <!-- Versi ini biasanya lebih ringkas untuk layar ponsel; tetap bayar janji oleh isi dan jangan menambah fakta. -->
 
 ## Deskripsi
@@ -17,10 +20,15 @@
 ## Hashtag
 
 - YouTube: [Isi hashtag YouTube]
+
 <!-- YouTube: 3–5 hashtag relevan di akhir deskripsi, dipisah spasi, semuanya diawali #. Pilih berdasarkan topik, tokoh, peristiwa, dan tema yang benar-benar dibahas. -->
+
 - TikTok: [Isi hashtag TikTok]
+
 <!-- TikTok: tag lowercase, tanpa spasi, kata digabung (mis. #prasastipucangan) kecuali pengguna meminta pemisah lain. -->
+
 - Reels: [Isi hashtag Reels]
+
 <!-- Reels: gunakan tag yang relevan dan konsisten dengan kanal/format; sesuaikan dengan mekanisme platform. -->
 
 ## Tag
