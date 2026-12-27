@@ -1,9 +1,9 @@
 # Standar Konten per Kategori
 
-> **Status:** Versi awal — berbasis data YouTube Analytics per 26 Desember 2026  
+> **Status:** Versi awal — berbasis data YouTube Analytics per 27 Desember 2026  
 > **Kanal:** Muhamad Badrudin  
-> **Periode data:** Data kanal sejak publikasi hingga 26 Desember 2026 (UTC).  
-> **Tanggal pengambilan data:** 26 Desember 2026.
+> **Periode data:** Data kanal sejak publikasi hingga 27 Desember 2026 (UTC).  
+> **Tanggal pengambilan data:** 27 Desember 2026.
 
 ## 1. Tujuan dokumen
 
@@ -15,12 +15,13 @@ Dokumen ini digunakan pada tahap pemilihan ide, riset, penulisan naskah, perenca
 
 1. Laporan menganalisis **10 video: 9 Shorts dan 1 video panjang**.
 2. Semua video dipublikasikan pada 23–26 Desember 2026.
-3. Total performa kanal sejak publikasi hingga 26 Desember 2026 (UTC) adalah **11.148 penayangan**, **6.233 penayangan tak dilewati**, **108,46 jam waktu tonton**, **135 suka**, **1 komentar**, **2 berbagi**, dan **+5 subscriber bersih**.
-4. Perbandingan di bagian 5 menggunakan data aktual sejak publikasi untuk masing-masing video, bukan hanya jendela 11 jam pertama. Jangan mencampur total kanal dengan angka jendela waktu yang berbeda tanpa keterangan.
-5. Video panjang Proklamasi memperoleh **62 tayangan (impressions), 0 penayangan, dan CTR 0%**. Data ini belum cukup untuk menyimpulkan penyebab kegagalan distribusi atau menyatakan bahwa pengulangan topik Shorts adalah penyebabnya.
-6. Grafik retensi tidak tersedia untuk Prasasti Pucangan dan video panjang Proklamasi. **Data demografi per video (usia dan gender per video) juga tidak tersedia**, hanya tersedia pada level kanal.
-7. Hubungan antara pola cerita dan hasil Analytics dalam dokumen ini adalah **temuan awal atau hipotesis kerja**, bukan bukti sebab-akibat. Satu video yang berhasil belum cukup untuk menetapkan aturan mutlak sebuah kategori.
-8. Istilah _penayangan tak dilewati_ mengikuti istilah pada laporan sumber. Jangan menyamakannya dengan metrik lain sebelum definisi di YouTube Analytics dipastikan.
+3. Total performa kanal sejak publikasi hingga 27 Desember 2026 (UTC) adalah **11.528 penayangan**, **6.433 penayangan tak dilewati**, **111,71 jam waktu tonton**, **139 suka**, **1 komentar**, **2 berbagi**, dan **+5 subscriber bersih** (3 subscriber hilang). Waktu tonton rata-rata per video: **00:58**.
+4. Tayangan (impressions) total: **692** dengan CTR **2,75%**.
+5. Perbandingan di bagian 5 menggunakan data aktual sejak publikasi untuk masing-masing video. Jangan mencampur total kanal dengan angka jendela waktu yang berbeda tanpa keterangan.
+6. Video panjang Proklamasi memperoleh **87 tayangan (impressions), 0 penayangan, dan CTR 0,00%**. Data ini belum cukup untuk menyimpulkan penyebab kegagalan distribusi.
+7. Grafik retensi tidak tersedia untuk 3 video terbaru (Besok yang Tidak Pernah Datang, Prasasti Pucangan, dan Proklamasi video panjang). **Data demografi per video (usia dan gender per video) juga tidak tersedia**, hanya tersedia pada level kanal.
+8. Hubungan antara pola cerita dan hasil Analytics dalam dokumen ini adalah **temuan awal atau hipotesis kerja**, bukan bukti sebab-akibat. Satu video yang berhasil belum cukup untuk menetapkan aturan mutlak sebuah kategori.
+9. Istilah _penayangan tak dilewati_ mengikuti istilah pada laporan sumber. Jangan menyamakannya dengan metrik lain sebelum definisi di YouTube Analytics dipastikan.
 
 ## 3. Gambaran kanal dan standar umum
 
@@ -28,9 +29,9 @@ Dokumen ini digunakan pada tahap pemilihan ide, riset, penulisan naskah, perenca
 
 - Indonesia: **94,89%**; Malaysia: **4,18%**.
 - Penonton baru: **91,53%**; penonton kembali: **8,47%**.
-- Perangkat: ponsel **85,68%**; TV **10,54%**.
-- Kelompok usia terbesar yang dilaporkan: **13–17 tahun (32,82%)** dan **25–34 tahun (29,07%)**.
-- Distribusi gender kanal: **laki-laki 66,43%** vs **perempuan 33,57%**.
+- Perangkat: ponsel **85,68%**; TV **10,54%**; tablet **2,76%**; komputer **1,02%**.
+- Distribusi gender kanal: **laki-laki 65,93%** vs **perempuan 34,07%**.
+- Kelompok usia terbesar yang dilaporkan: **laki-laki 13–17 tahun (20,79%)**, **25–34 tahun (19,62%)**, **35–44 tahun (12,89%)**; perempuan terbesar di usia **13–17 tahun (12,03%)**.
 
 Implikasi produksi:
 
@@ -39,7 +40,7 @@ Implikasi produksi:
 - Jangan menganggap penonton sudah mengenal tokoh, istilah, tempat, atau peristiwa yang dibahas. Berikan konteks secukupnya.
 - Karena mayoritas penonton merupakan penonton baru, setiap Shorts harus dapat dipahami sebagai cerita mandiri.
 - Data usia dan gender kanal adalah konteks umum, bukan alasan untuk menyederhanakan fakta atau membuat stereotip tentang penonton.
-- Karena mayoritas penonton laki-laki (66,43%) dan usia 13–34 tahun dominan, bercerita dengan gaya yang cepat, visual kuat, dan topik yang relevan dengan remaja hingga dewasa muda cenderung lebih efektif.
+- Karena mayoritas penonton laki-laki (65,93%) dan usia 13–34 tahun dominan, bercerita dengan gaya yang cepat, visual kuat, dan topik yang relevan dengan remaja hingga dewasa muda cenderung lebih efektif.
 
 ### 3.2 Standar ide
 
@@ -121,7 +122,7 @@ Kategori ditetapkan berdasarkan **fokus utama cerita**. Satu video boleh memilik
 **Konten benchmark awal:** _Prasasti Pucangan: Batu Jawa di Kolkata, Masih Belum Pulang_  
 **ID video:** `s50LdJ8W7mc`  
 **Dipublikasikan:** 26 Desember 2026, 02:23  
-**Jendela pengukuran:** 11 jam pertama
+**Jendela pengukuran:** data sejak publikasi (1 jam pertama untuk video rilis 26 Des 2026)
 
 | Metrik                        |                      Hasil |
 | ----------------------------- | -------------------------: |
@@ -158,7 +159,7 @@ Kategori ditetapkan berdasarkan **fokus utama cerita**. Satu video boleh memilik
 **Konten benchmark awal:** _Gajah Mada dan Sumpah Palapa: Apa yang Tercatat dalam Sejarah?_  
 **ID video:** `ahf2pU9_4fk`  
 **Durasi video:** 02:08  
-**Jendela pengukuran:** 11 jam pertama
+**Jendela pengukuran:** data sejak publikasi (1 jam pertama untuk video rilis 26 Des 2026)
 
 | Metrik                        |          Hasil |
 | ----------------------------- | -------------: |
@@ -193,7 +194,7 @@ Kategori ditetapkan berdasarkan **fokus utama cerita**. Satu video boleh memilik
 **Konten benchmark awal:** _Proklamasi 17 Agustus 1945: Soekarno Baca Naskah di Pegangsaan Timur_  
 **ID video:** `-rbLl2FHnQc`  
 **Dipublikasikan:** 26 Desember 2026, 01:00  
-**Jendela pengukuran:** 11 jam pertama
+**Jendela pengukuran:** data sejak publikasi (1 jam pertama untuk video rilis 26 Des 2026)
 
 | Metrik                        |                      Hasil |
 | ----------------------------- | -------------------------: |
@@ -232,7 +233,7 @@ Kategori ditetapkan berdasarkan **fokus utama cerita**. Satu video boleh memilik
 **Konten benchmark awal:** _Madu Ribuan Tahun Masih Bisa Dimakan? Fakta vs Mitos Makam Mesir_  
 **ID video:** `J2Vy7eAKDdY`  
 **Dipublikasikan:** 23 Desember 2026, 01:35  
-**Jendela pengukuran:** 11 jam pertama
+**Jendela pengukuran:** data sejak publikasi
 
 | Metrik                          |          Hasil |
 | ------------------------------- | -------------: |
@@ -268,7 +269,7 @@ Kategori ditetapkan berdasarkan **fokus utama cerita**. Satu video boleh memilik
 **Konten benchmark awal:** _Air Laut Menjadi Air Tawar: Bagaimana Desalinasi Bekerja_  
 **ID video:** `FwfGYD9tVWM`  
 **Dipublikasikan:** 24 Desember 2026, 01:47  
-**Jendela pengukuran:** 11 jam pertama
+**Jendela pengukuran:** data sejak publikasi
 
 | Metrik                        |          Hasil |
 | ----------------------------- | -------------: |
@@ -304,7 +305,7 @@ Kategori ditetapkan berdasarkan **fokus utama cerita**. Satu video boleh memilik
 **Konten benchmark awal untuk pembelajaran perbaikan:** _Mengapa Air Tidak Membasahi Daun Talas? Fenomena Superhidropobik Ternyata Begini #edukasi_  
 **ID video:** `7xGJsFrzU8Y`  
 **Durasi video:** 01:19  
-**Jendela pengukuran:** 11 jam pertama
+**Jendela pengukuran:** data sejak publikasi
 
 | Metrik                        |          Hasil |
 | ----------------------------- | -------------: |
@@ -338,7 +339,7 @@ Kategori ditetapkan berdasarkan **fokus utama cerita**. Satu video boleh memilik
 **Konten benchmark untuk pembelajaran perbaikan:** _Angklung: Alat Musik Bambu yang Mengajarkan Harmoni #edukasi_  
 **ID video:** `Q99QGuza9eg`  
 **Durasi video:** 01:35  
-**Jendela pengukuran:** 11 jam pertama
+**Jendela pengukuran:** data sejak publikasi
 
 | Metrik                        |          Hasil |
 | ----------------------------- | -------------: |
@@ -372,7 +373,7 @@ Kategori ditetapkan berdasarkan **fokus utama cerita**. Satu video boleh memilik
 **Konten benchmark untuk pembelajaran perbaikan:** _Berangkat Haji, Baru Pulang 29 Tahun Kemudian!_  
 **ID video:** `RMfxk30WyXs`  
 **Durasi video:** 00:59  
-**Jendela pengukuran:** 11 jam pertama
+**Jendela pengukuran:** data sejak publikasi
 
 | Metrik                          |          Hasil |
 | ------------------------------- | -------------: |
@@ -407,18 +408,18 @@ Kategori ditetapkan berdasarkan **fokus utama cerita**. Satu video boleh memilik
 
 Semua angka berikut adalah data aktual sejak publikasi, kecuali jika kolom menyatakan lain. Data demografi per video (gender dan usia) **tidak tersedia**; hanya tersedia pada level kanal (lihat bagian 3.1).
 
-| Konten                                                                                    | Kategori                | Tgl Publikasi | Jenis         | Penayangan | Suka | Komentar | Rata-rata ditonton | Tetap menonton | Subscriber | Gender         | Usia           |
-| ----------------------------------------------------------------------------------------- | ----------------------- | ------------- | ------------- | ---------: | ---: | -------: | -----------------: | -------------: | ---------: | -------------- | -------------- |
-| Proklamasi 17 Agustus 1945: Soekarno Baca Naskah di Pegangsaan Timur                      | Sejarah Indonesia       | 26 Des 2026   | Shorts        |      1.368 |   19 |        1 |             66,51% |         59,67% |         +1 | Tidak tersedia | Tidak tersedia |
-| Berangkat Haji, Baru Pulang 29 Tahun Kemudian!                                            | Kisah manusia           | 25 Des 2026   | Shorts        |      1.289 |    7 |        0 |             43,53% |         51,21% |          0 | Tidak tersedia | Tidak tersedia |
-| Air Laut Menjadi Air Tawar: Bagaimana Desalinasi Bekerja                                  | Sains/teknologi         | 24 Des 2026   | Shorts        |      1.288 |   16 |        0 |             64,04% |         63,37% |         +3 | Tidak tersedia | Tidak tersedia |
-| Madu Ribuan Tahun Masih Bisa Dimakan? Fakta vs Mitos Makam Mesir                          | Sejarah dunia/arkeologi | 23 Des 2026   | Shorts        |      1.273 |   19 |        0 |             49,23% |         67,01% |          0 | Tidak tersedia | Tidak tersedia |
-| Angklung: Alat Musik Bambu yang Mengajarkan Harmoni #edukasi                              | Seni/budaya             | 24 Des 2026   | Shorts        |      1.261 |    8 |        0 |             33,17% |         63,95% |          0 | Tidak tersedia | Tidak tersedia |
-| Mengapa Air Tidak Membasahi Daun Talas? Fenomena Superhidropobik Ternyata Begini #edukasi | Fenomena alam/sains     | 24 Des 2026   | Shorts        |      1.253 |   16 |        0 |             35,19% |         58,07% |         +2 | Tidak tersedia | Tidak tersedia |
-| Gajah Mada dan Sumpah Palapa: Apa yang Tercatat dalam Sejarah?                            | Sejarah tokoh/kerajaan  | 26 Des 2026   | Shorts        |      1.028 |   12 |        0 |             81,62% |         72,22% |          0 | Tidak tersedia | Tidak tersedia |
-| Besok yang Tidak Pernah Datang                                                            | Kisah manusia           | 26 Des 2026   | Shorts        |        534 |    4 |        0 |             44,78% |         55,27% |          0 | Tidak tersedia | Tidak tersedia |
-| Prasasti Pucangan: Batu Jawa di Kolkata, Masih Belum Pulang                               | Sejarah Nusantara       | 26 Des 2026   | Shorts        |        293 |    6 |        1 |             73,49% |         73,44% |          0 | Tidak tersedia | Tidak tersedia |
-| Proklamasi 17 Agustus 1945: Soekarno Baca Naskah di Pegangsaan Timur                      | Sejarah Indonesia       | 24 Des 2026   | Video panjang |          0 |    0 |        0 |     Tidak tersedia | Tidak tersedia |          0 | Tidak tersedia | Tidak tersedia |
+| Konten                                                                                    | Kategori                | Tgl Publikasi | Jenis         | Durasi | Views   | Engaged Views | Rata-rata ditonton | Tetap menonton | Suka | Subscriber Bersih | Gender         | Usia           |
+| ----------------------------------------------------------------------------------------- | ----------------------- | ------------- | ------------- | ------ | ------- | ------------- | ------------------ | -------------- | ---- | ----------------- | -------------- | -------------- |
+| Proklamasi 17 Agustus 1945: Soekarno Baca Naskah di Pegangsaan Timur                      | Sejarah Indonesia       | 26 Des 2026   | Shorts        | 01:00  | 1.368   | 688           | 66,51%             | 59,67%         | 19   | +1                | Tidak tersedia | Tidak tersedia |
+| Berangkat Haji, Baru Pulang 29 Tahun Kemudian!                                            | Kisah manusia           | 25 Des 2026   | Shorts        | 00:59  | 1.289   | 613           | 43,53%             | 51,21%         | 7    | 0                 | Tidak tersedia | Tidak tersedia |
+| Air Laut Menjadi Air Tawar: Bagaimana Desalinasi Bekerja                                  | Sains/teknologi         | 24 Des 2026   | Shorts        | 01:47  | 1.288   | 737           | 64,04%             | 63,37%         | 16   | +3                | Tidak tersedia | Tidak tersedia |
+| Madu Ribuan Tahun Masih Bisa Dimakan? Fakta vs Mitos Makam Mesir                          | Sejarah dunia/arkeologi | 23 Des 2026   | Shorts        | 01:35  | 1.273   | 778           | 49,23%             | 67,01%         | 19   | 0                 | Tidak tersedia | Tidak tersedia |
+| Angklung: Alat Musik Bambu yang Mengajarkan Harmoni #edukasi                              | Seni/budaya             | 24 Des 2026   | Shorts        | 01:35  | 1.261   | 754           | 33,17%             | 63,95%         | 8    | 0                 | Tidak tersedia | Tidak tersedia |
+| Mengapa Air Tidak Membasahi Daun Talas? Fenomena Superhidropobik Ternyata Begini #edukasi | Fenomena alam/sains     | 24 Des 2026   | Shorts        | 01:19  | 1.253   | 705           | 35,19%             | 58,07%         | 16   | +2                | Tidak tersedia | Tidak tersedia |
+| Gajah Mada dan Sumpah Palapa: Apa yang Tercatat dalam Sejarah?                            | Sejarah tokoh/kerajaan  | 26 Des 2026   | Shorts        | 02:08  | 1.028   | 590           | 81,62%             | 72,22%         | 12   | 0                 | Tidak tersedia | Tidak tersedia |
+| Besok yang Tidak Pernah Datang                                                            | Kisah manusia           | 26 Des 2026   | Shorts        | 01:36  | 811     | 401           | 46,83%             | 57,04%         | 5    | 0                 | Tidak tersedia | Tidak tersedia |
+| Prasasti Pucangan: Batu Jawa di Kolkata, Masih Belum Pulang                               | Sejarah Nusantara       | 26 Des 2026   | Shorts        | 02:23  | 293     | 177           | 73,49%             | 73,44%         | 6    | 0                 | Tidak tersedia | Tidak tersedia |
+| Proklamasi 17 Agustus 1945: Soekarno Baca Naskah di Pegangsaan Timur                      | Sejarah Indonesia       | 24 Des 2026   | Video panjang | 03:24  | 0       | 0             | Tidak tersedia     | Tidak tersedia | 0    | 0                 | Tidak tersedia | Tidak tersedia |
 
 ### 5.1 Pelajaran lintas kategori
 
@@ -428,19 +429,19 @@ Semua angka berikut adalah data aktual sejak publikasi, kecuali jika kolom menya
 - **Penayangan tertinggi:** Proklamasi 1945 Shorts (1.368), diikuti Berangkat Haji (1.289) dan Desalinasi (1.288).
 - **Perlu perhatian pada rata-rata persentase ditonton:** Angklung (33,17%) dan Daun Talas (35,19%) berada di bagian bawah. Perbaikan pembukaan dan alur penjelasan perlu diuji.
 - **Perlu perhatian pada keputusan menonton:** Berangkat Haji memiliki tingkat tetap menonton terendah (51,21%).
-- **Video panjang belum teruji:** Proklamasi versi panjang mendapat 0 penayangan dengan CTR 0% dari 62 impressions. Kemasan judul dan thumbnail perlu diperbaiki.
+- **Video panjang belum teruji:** Proklamasi versi panjang mendapat 0 penayangan dengan CTR 0,00% dari 87 impressions. Kemasan judul dan thumbnail perlu diperbaiki.
 - **Jangan memakai satu metrik sebagai satu-satunya penentu.** Penayangan, tetap menonton, rata-rata persentase ditonton, interaksi, dan subscriber mengukur aspek yang berbeda.
-- **Gender dan usia per video tidak tersedia.** Hanya data kanal yang diketahui: laki-laki 66,43% vs perempuan 33,57%; usia 13–17 tahun (32,82%) dan 25–34 tahun (29,07%). Perlu menunggu data demografi per video dari YouTube Analytics untuk analisis yang lebih tajam.
+- **Gender dan usia per video tidak tersedia.** Hanya data kanal yang diketahui: laki-laki 65,93% vs perempuan 34,07%; usia 13–17 tahun (20,79%), 25–34 tahun (19,62%), dan 35–44 tahun (12,89%). Perlu menunggu data demografi per video dari YouTube Analytics untuk analisis yang lebih tajam.
 
 ## 6. Video panjang: status evaluasi terpisah
 
-**Video:** _Proklamasi 17 Agustus 1945: Soekarno Baca Naskah di Pegangsaan Timur_  
+**Video:** *Proklamasi 17 Agustus 1945: Soekarno Baca Naskah di Pegangsaan Timur*  
 **ID video:** `xccbKc3umx4`  
 **Dipublikasikan:** 24 Desember 2026, 03:24
 
 - Penayangan: **0**.
-- Tayangan (impressions): **62**.
-- Rasio klik-tayang dari tayangan: **0%**.
+- Tayangan (impressions): **87**.
+- Rasio klik-tayang dari tayangan: **0,00%**.
 
 Video ini belum dapat dijadikan benchmark konten panjang karena belum memperoleh penayangan. Angka tersebut menunjukkan belum ada klik dari tayangan yang dilaporkan, tetapi belum menjelaskan penyebabnya. Evaluasi berikutnya perlu memeriksa kecocokan topik dengan kebutuhan audiens, judul, thumbnail, dan kejelasan manfaat video.
 
@@ -543,7 +544,7 @@ Katalog ini menghubungkan statistik Analytics dengan bahan produksi asli. Judul 
 | Fenomena alam dan ilmu pengetahuan               | Mengapa Air Tidak Membasahi Daun Talas? Fenomena Superhidropobik Ternyata Begini | `7xGJsFrzU8Y` | Bahan pembelajaran perbaikan; retensi 35,19%; +2 subscriber                 | Belum dipetakan; cari dan verifikasi |
 | Seni dan budaya                                  | Angklung: Alat Musik Bambu yang Mengajarkan Harmoni                              | `Q99QGuza9eg` | Bahan pembelajaran perbaikan; retensi 33,17%; 63,95% tetap menonton         | Belum dipetakan; cari dan verifikasi |
 | Kisah perjalanan dan kehidupan manusia           | Berangkat Haji, Baru Pulang 29 Tahun Kemudian!                                   | `RMfxk30WyXs` | Bahan pembelajaran perbaikan; tetap menonton 51,21%; 1.289 penayangan       | Belum dipetakan; cari dan verifikasi |
-| Video panjang (belum bernilai)                   | Proklamasi 17 Agustus 1945: Soekarno Baca Naskah di Pegangsaan Timur (panjang)   | `xccbKc3umx4` | 0 penayangan; 62 impressions; CTR 0%                                        | Belum dipetakan; cari dan verifikasi |
+| Video panjang (belum bernilai)                   | Proklamasi 17 Agustus 1945: Soekarno Baca Naskah di Pegangsaan Timur (panjang)   | `xccbKc3umx4` | 0 penayangan; 87 impressions; CTR 0,00%                                     | Belum dipetakan; cari dan verifikasi |
 
 **Panduan pemilihan rujukan:**
 
