@@ -7,7 +7,7 @@
 - **Format:** YouTube Shorts mandiri
 - **Folder:** video_short/edukasi/bagaimana-listrik-dihasilkan
 - **Status keseluruhan:** TERTUNDA
-- **Task berikutnya:** T19 — Strategi respons penonton (Like, Subscribe, Komentar) di task.md bagian T19, disesuaikan nilai cerita penjelasan listrik tanpa CTA paksa
+- **Task berikutnya:** T05 — Pemilihan voice narator melalui konsep-audio.md dan referensi-voice.md (5 kandidat: Charon, Gero, Iapetus, Fola, Enya), menunggu pilihan pengguna
 - **Dibuat:** 2026-12-27
 - **Terakhir diperbarui:** 27 Desember 2026
 
@@ -35,7 +35,7 @@ Status hanya boleh menjadi **SELESAI** setelah hasil tugas diperiksa dan bukti p
 | `T06` | Naskah TTS per provider                               | **SELESAI**            | generate-aistudio.md + generate-elevenlabs.md — teks identik naskah.md, format sesuai provider         |
 | `T07` | Arahan visual per adegan                              | **PERLU AUDIT**        | arahan-video.md — 7 adegan, kutipan cocok persis naskah, tidak ada narasi tambahan; status audit keselarasan di dokumen sendiri BELUM DIAUDIT, perlu audit ulang setelah perubahan naskah |
 | `T08` | Arahan animasi dan audio pendukung                    | **SELESAI**            | arahan-animasi.md — pelengkap gerak/musik/ambience/SFX/mixing, tidak menduplikasi storyboard           |
-| `T09` | Audit kesiapan sebelum generate                       | **TERTUNDA**           | /audit-konten selesai — T04 diperbaiki format, T05 dan T19 masih TERTUNDA, generate belum boleh dimulai                                                      |
+| `T09` | Audit kesiapan sebelum generate                       | **TERTUNDA**           | /audit-konten selesai — T04 diperbaiki format, T05 masih TERTUNDA (voice belum dipilih), T19 SELESAI, generate belum boleh dimulai                                                      |
 | `T10` | Generate audio voice-over                             | **BELUM DIVERIFIKASI** | Output generate audio; status hanya berdasarkan konfirmasi pengguna, tanpa membuka atau memutar file   |
 | `T11` | Tidak digunakan: pemeriksaan audio                    | **TIDAK BERLAKU**      | Di luar cakupan Kilo Code; tidak membuka atau memutar audio                                            |
 | `T12` | Generate visual dan animasi                           | **BELUM DIVERIFIKASI** | Output generate visual; status hanya berdasarkan konfirmasi pengguna, tanpa membuka atau melihat media |
@@ -45,7 +45,7 @@ Status hanya boleh menjadi **SELESAI** setelah hasil tugas diperiksa dan bukti p
 | `T16` | Metadata publikasi                                    | **PERLU AUDIT**        | metadata-publikasi.md — status DRAFT, judul dan deskripsi belum dipilih final, perlu audit terhadap naskah final dan platform                                  |
 | `T17` | Publikasi dan pencatatan                              | **BELUM DIMULAI**      | URL publikasi; tanggal unggah                                                                          |
 | `T18` | Evaluasi performa dan pembelajaran                    | **BELUM DIMULAI**      | data analitik; catatan-revisi.md                                                                       |
-| `T19` | Strategi respons penonton (Like, Subscribe, Komentar) | **TERTUNDA**           | task.md T19 — isi masih "[isi]", perlu disusun strategi Like/Subscribe/komentar sesuai isi             |
+| `T19` | Strategi respons penonton (Like, Subscribe, Komentar) | **SELESAI**            | task.md T19 — alasan Like (wawasan penjelasan listrik mudah dipahami), alasan Subscribe (janji konten edukasi sains konsisten), pemicu komentar (pertanyaan sumber listrik favorit sebagai komentar tersemat), penempatan tanpa CTA lisan paksa, batasan engagement bait |
 
 ## Strategi Respons Penonton (T19)
 
@@ -70,10 +70,10 @@ Lengkapi setelah T04 (naskah master) final dan sebelum T09 (audit pra-generate).
 
 ## Catatan Progres
 
-- **Penghambat saat ini:** T05 (voice belum dipilih) dan T19 (strategi respons penonton belum diisi); T07 dan T16 perlu audit ulang setelah perubahan naskah.
-- **Keputusan yang ditunggu:** Pemilihan voice narator (konsep-audio.md) dan strategi Like/Subscribe/komentar (T19) sebelum generate.
+- **Penghambat saat ini:** T05 (voice belum dipilih/disetujui pengguna); T07 dan T16 perlu audit ulang setelah perubahan format naskah. T19 sudah diisi.
+- **Keputusan yang ditunggu:** Pemilihan voice narator (konsep-audio.md) dan referensi-voice.md sebelum generate.
 - **Lokasi aset produksi lokal:** [belum ditentukan]
-- **Catatan perubahan:** Audit /audit-konten selesai 27 Desember 2026. Riset (T02) LULUS dengan 8 klaim Terverifikasi dari 5 sumber EIA/DOE dibuka langsung. Naskah (T04) diperbaiki format dari legacy Peta Struktur Cerita/Naskah TTS ke Naskah Berstruktur tanpa mengubah isi kata. TTS (T06) SELESAI. Arahan video (T07) dan metadata (T16) perlu audit ulang. Voice (T05) dan T19 masih TERTUNDA. Generate belum dimulai.
+- **Catatan perubahan:** Audit /audit-konten selesai 27 Desember 2026. Riset (T02) LULUS dengan 8 klaim Terverifikasi dari 5 sumber EIA/DOE dibuka langsung. Naskah (T04) diperbaiki format dari legacy Peta Struktur Cerita/Naskah TTS ke Naskah Berstruktur tanpa mengubah isi kata. TTS (T06) SELESAI. T19 strategi respons penonton SELESAI diisi. Arahan video (T07) dan metadata (T16) perlu audit ulang. Voice (T05) masih TERTUNDA menunggu pemilihan pengguna. Generate belum dimulai.
 
 ## Aturan Penggunaan
 
