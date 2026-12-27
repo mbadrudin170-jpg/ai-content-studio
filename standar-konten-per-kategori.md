@@ -521,6 +521,34 @@ Catatan: snapshot 18.54 WIB menyediakan perbandingan normalisasi pada **12 jam p
 | Gajah Mada dan Sumpah Palapa                                     | Shorts (02:08)        |     1.194      |      681      |           71,38%           | 78,24%  |  15  |     0      | Tidak tersedia | Tidak tersedia |
 | Proklamasi 17 Agustus 1945 (video panjang)                       | Video Panjang (03:24) |       0        |       0       | CTR 0,00% (85 impressions) |    -    |  0   |     0      | Tidak tersedia | Tidak tersedia |
 
+## 5.4 Perbandingan jendela 13 jam (snapshot terbaru, 27 Desember 2026)
+
+Catatan: snapshot terbaru menyediakan perbandingan normalisasi pada **13 jam pertama** setelah publikasi. Data 12 jam di bagian 5.3 tetap dipertahankan sebagai data historis.
+
+| Judul Video                                                      | Jenis & Durasi        | Views (13 jam) | Engaged Views | Tetap Menonton | Rata-rata Tonton | Suka | Sub Bersih | Gender         | Usia           |
+| :--------------------------------------------------------------- | :-------------------- | :------------: | :-----------: | :------------: | :--------------: | :--: | :--------: | :------------- | :------------- |
+| Prasasti Pucangan: Batu Jawa di Kolkata, Masih Belum Pulang      | Shorts (02:23)        |     1.595      |      975      |     76,83%     |    01:54 (79,91%) |  29  |     +2     | Tidak tersedia | Tidak tersedia |
+| Besok yang Tidak Pernah Datang                                   | Shorts (01:36)        |     1.498      |      799      |     59,81%     |    00:45 (47,72%) |  14  |     0      | Tidak tersedia | Tidak tersedia |
+| Proklamasi 17 Agustus 1945 (Shorts)                              | Shorts (01:00)        |     1.399      |      703      |     59,58%     |    00:39 (66,30%) |  19  |     +1     | Tidak tersedia | Tidak tersedia |
+| Berangkat Haji, Baru Pulang 29 Tahun Kemudian!                   | Shorts (00:59)        |     1.289      |      613      |     51,21%     |    00:25 (43,53%) |   7  |     0      | Tidak tersedia | Tidak tersedia |
+| Madu Ribuan Tahun Masih Bisa Dimakan? Fakta vs Mitos Makam Mesir | Shorts (01:35)        |     1.262      |      770      |     66,90%     |    00:46 (49,46%) |  19  |     0      | Tidak tersedia | Tidak tersedia |
+| Air Laut Menjadi Air Tawar: Bagaimana Desalinasi Bekerja         | Shorts (01:47)        |     1.256      |      720      |     63,10%     |    01:06 (62,18%) |  17  |     +3     | Tidak tersedia | Tidak tersedia |
+| Angklung: Alat Musik Bambu yang Mengajarkan Harmoni              | Shorts (01:35)        |     1.233      |      739      |     64,94%     |    00:31 (33,19%) |   8  |     0      | Tidak tersedia | Tidak tersedia |
+| Mengapa Air Tidak Membasahi Daun Talas?                          | Shorts (01:19)        |     1.231      |      694      |     59,16%     |    00:27 (35,21%) |  16  |     +2     | Tidak tersedia | Tidak tersedia |
+| Gajah Mada dan Sumpah Palapa                                     | Shorts (02:08)        |     1.198      |      683      |     71,44%     |    01:40 (78,36%) |  19  |     0      | Tidak tersedia | Tidak tersedia |
+| Proklamasi 17 Agustus 1945 (video panjang)                       | Video Panjang (03:24) |       0        |       0       |    Tidak berlaku |        00:00     |   0  |     0      | Tidak tersedia | Tidak tersedia |
+
+**Demografi penonton:** Gender dan kelompok usia per video **Tidak tersedia** pada snapshot ini. Data hanya tersedia pada level kanal (bagian 3.1): laki-laki 65,93% vs perempuan 34,07%; usia 13–17 tahun (20,79%), 25–34 tahun (19,62%), 35–44 tahun (12,89%).
+
+**Temuan utama dari jendela 13 jam:**
+
+- **Prasasti Pucangan** memimpin di hampir semua metrik (1.595 views, 76,83% tetap menonton, 79,91% rata-rata tonton). Hook kontras geografis kuat.
+- **Gajah Mada** meski views terendah di antara Shorts teratas (1.198), waktu tonton tertinggi kedua dengan 71,44% tetap menonton dan 78,36% rata-rata tonton — tema sejarah Nusantara sangat diminati.
+- **Desalinasi** menghasilkan +3 subscriber, konversi subscriber tertinggi.
+- **Berangkat Haji** tetap menonton terendah (51,21%), retensi turun tajam di bagian awal.
+- **Angklung** dan **Daun Talas** retensi rendah (33,19% dan 35,21% rata-rata tonton), penurunan tajam di 10 detik pertama.
+- **Video panjang Proklamasi**: 0 views dari 87 impressions (CTR 0,00%).
+
 **Demografi penonton:** Gender dan kelompok usia per video **Tidak tersedia** pada snapshot ini. Data hanya tersedia pada level kanal (bagian 3.1): laki-laki 65,93% vs perempuan 34,07%; usia 13–17 tahun (20,79%), 25–34 tahun (19,62%), 35–44 tahun (12,89%).
 
 **Temuan utama dari jendela 12 jam:**
