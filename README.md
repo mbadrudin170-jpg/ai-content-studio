@@ -51,7 +51,7 @@ Setiap topik memiliki folder sendiri dengan nama huruf kecil dan tanda hubung. J
 
 Setiap folder topik Shorts yang sedang diproduksi wajib memiliki satu file `task.md`. File ini menjadi peta jalan produksi, bukan pengganti artefak seperti riset, naskah, TTS, atau arahan visual. Setiap task memiliki tujuan, fungsi, bukti, status, dan dependensi. T19 merancang alasan penonton memberi Like, mengikuti channel, serta berdiskusi melalui komentar yang relevan tanpa CTA paksa. File yang tersedia tidak otomatis berarti task selesai; artefak yang belum diperiksa berstatus PERLU AUDIT dan aset lokal yang belum diperiksa berstatus BELUM DIVERIFIKASI.
 
-Sebelum mulai produksi, jalankan `/siapkan-task-konten`. Perbarui task setelah setiap tahap dan jalankan `/audit-konten` sebelum generate. Subtitle harus mengikuti audio final yang telah disetujui dan diperiksa, bukan sekadar menyalin naskah atau teks TTS.
+Sebelum mulai produksi, jalankan `/siapkan-task-konten`. Perbarui task setelah setiap tahap dan jalankan `/audit-konten` sebelum generate. Audit Kilo hanya memeriksa dokumen teks dan data Analytics; Kilo tidak membuka, memutar, atau menilai audio, gambar, animasi, subtitle hasil render, thumbnail, maupun video final. Pemeriksaan media aktual—termasuk kecocokan subtitle dengan audio final—dilakukan pengguna/operator atau alat lain yang mampu. Kilo hanya mencatat hasil pemeriksaan tersebut berdasarkan informasi yang diberikan.
 
 Rincian fungsi T00–T19 dan aturan status ada pada `.agents/skills/video-production/manajemen-task-konten/SKILL.md`.
 
@@ -66,7 +66,7 @@ Setelah ide dipilih, jalankan `/siapkan-task-konten` untuk membuat peta kerja pa
 3. **Naskah:** susun hook kuat pada 0–3 detik, konteks minimum, perkembangan cerita yang padat, dan payoff. Hindari basa-basi, pengulangan, serta CTA yang tidak diperlukan.
 4. **Respons penonton:** selesaikan T19 setelah naskah final. Tentukan nilai yang layak diapresiasi, alasan realistis untuk mengikuti channel, dan pertanyaan komentar yang benar-benar terkait isi; gunakan komentar tersemat bila lebih alami daripada CTA di narasi.
 5. **Audio dan visual:** finalkan naskah, siapkan teks TTS per provider, lalu susun arahan visual dan animasi yang sesuai.
-6. **Audit:** cocokkan semua klaim dengan riset, naskah dengan teks TTS, serta narasi dengan visual/audio. Perbaiki temuan dan ulangi pemeriksaan sebelum generate.
+6. **Audit:** Kilo mencocokkan klaim dengan riset, naskah dengan teks TTS, serta naskah dengan storyboard dan arahan animasi tertulis. Kilo tidak memeriksa media hasil render; pemeriksaan media aktual dilakukan pengguna/operator atau alat lain yang mampu.
 7. **Metadata dan publikasi:** pilih judul serta deskripsi yang memberi alasan nyata untuk menonton. Pastikan judul akurat dan janji utamanya dibayar oleh hook.
 
 Jika naskah berubah setelah arahan visual atau TTS dibuat, perbarui hanya bagian yang terdampak lalu audit ulang. Jangan memakai status LULUS lama untuk materi yang sudah berubah.

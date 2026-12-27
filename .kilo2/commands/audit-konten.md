@@ -1,12 +1,12 @@
 ---
-description: Audit struktur, fakta, naskah, TTS, visual, animasi, dan metadata konten; verifikasi kesiapan produksi, langsung memperbaiki masalah yang dapat diperbaiki otomatis, tanpa men-generate media.
+description: Audit dokumen teks produksi, fakta, naskah, TTS, storyboard/arahan visual tertulis, arahan animasi tertulis, dan metadata; tidak memeriksa media hasil render.
 ---
 
 # Perintah: Audit Konten
 
 ## 1. Tujuan dan batas tugas
 
-Audit seluruh materi dalam satu folder topik untuk memastikan riset, naskah, kerangka, audio, visual, animasi, dan metadata saling konsisten sebelum generate.
+Audit dokumen teks dalam satu folder topik untuk memastikan riset, naskah, kerangka, teks TTS, storyboard/arahan visual tertulis, arahan animasi tertulis, dan metadata saling konsisten sebelum generate. Command ini tidak memeriksa berkas audio, gambar, animasi, subtitle hasil render, thumbnail, atau video final.
 
 Contoh pemanggilan:
 
@@ -125,9 +125,9 @@ Pemetaan: brief/sudut → T01; riset → T02; kerangka → T03; naskah → T04; 
 - PERLU KEPUTUSAN atau dependensi belum ada → TERTUNDA.
 - File ada tetapi belum diperiksa → PERLU AUDIT.
 - File wajib tidak tersedia → BELUM DIMULAI.
-- Aset lokal yang tidak dapat diperiksa → BELUM DIVERIFIKASI.
+- Pemeriksaan media aktual yang belum dilaporkan pengguna/operator → pertahankan status task terkait; jangan mencoba membuka atau memutar aset.
 
-Jangan ubah T10–T15 menjadi SELESAI hanya karena dokumen siap; task tersebut memerlukan pemeriksaan media nyata di luar repository. Jangan menandai T17/T18 selesai tanpa bukti publikasi/data. Perubahan sumber membatalkan status audit task turunannya.
+`/audit-konten` hanya memeriksa dokumen teks dan berhenti pada kesiapan pra-generate. T10–T15 bukan objek pemeriksaan command ini: jangan membuka, mengunduh, memutar, menonton, atau menilai media hasil generate/editing; jangan mengubah status T10–T15 dan jangan menjadikannya syarat kelulusan audit dokumen T09. Kilo hanya boleh mencatat hasil pemeriksaan media jika pengguna memberikan laporan dan meminta status task diperbarui. Jangan menandai T17/T18 selesai tanpa bukti publikasi/data. Perubahan sumber membatalkan status audit task turunannya.
 
 Gunakan status berikut secara konsisten:
 
@@ -247,9 +247,9 @@ Tujuan: memeriksa hubungan antara naskah master, adaptasi lisan, arahan delivery
 
 **Kriteria `LULUS`:** semua file provider yang dibutuhkan berisi materi, teks ucapan sesuai adaptasi lisan, arahan/tag sesuai dokumentasi, dan tidak ada perbedaan delivery yang mengubah maksud. File kosong atau belum lengkap tetap `BELUM DIISI` dan menghalangi kesiapan generate.
 
-### Tahap 5 — Arahan visual: `generate-video/arahan-video.md`
+### Tahap 5 — Dokumen storyboard dan arahan visual: `generate-video/arahan-video.md`
 
-1. Baca seluruh arahan video dan sumber narasi yang menjadi acuan.
+1. Baca seluruh dokumen arahan video dan sumber narasi yang menjadi acuan. Pemeriksaan hanya mencakup isi tertulis storyboard/prompt, bukan gambar, video, atau hasil render.
 2. Cocokkan setiap kutipan voice secara persis dengan sumber ucapan yang ditetapkan dalam skill arahan video. Jika adaptasi lisan `generate-aistudio.md` berbeda dari `naskah.md`, periksa juga apakah kutipan dan timing visual masih cocok dengan teks yang benar-benar akan diucapkan. Catat setiap perbedaan yang berpotensi menyebabkan ketidaksinkronan; jangan memilih sumber atau mengubah kutipan secara diam-diam.
 3. Pastikan seluruh bagian narasi terwakili; tidak ada narasi yang terlewat atau tambahan narasi/dialog yang hanya muncul dalam arahan.
 4. Periksa fungsi adegan, makna, konteks, urutan, timing, durasi perkiraan, transisi, kontinuitas karakter/lokasi/properti, gaya, palet, pencahayaan, komposisi, kamera, serta kelayakan prompt.
@@ -257,11 +257,11 @@ Tujuan: memeriksa hubungan antara naskah master, adaptasi lisan, arahan delivery
 6. Periksa apakah setiap adegan memiliki fungsi dan hubungan yang jelas dengan adegan sebelum/sesudahnya. Pastikan prompt tidak menambahkan tokoh, tempat, angka, aksi, atau fakta tanpa dukungan.
 7. Untuk SFX yang harus muncul tepat pada ucapan tertentu, pastikan kata/frasa pemicu, posisi, dan hubungannya dengan aksi tercatat eksplisit di `arahan-video.md`.
 
-**Kriteria `LULUS`:** seluruh narasi tercakup, kutipan dan timing dapat disinkronkan, serta urutan, fakta, kontinuitas, dan arahan visual konsisten.
+**Kriteria `LULUS`:** seluruh narasi tercakup dalam storyboard tertulis, kutipan dan estimasi timing konsisten dengan teks sumber, serta urutan, fakta, dan batasan visual terdokumentasi. Ini bukan verifikasi sinkronisasi media hasil render.
 
-### Tahap 6 — Arahan animasi dan audio adegan: `generate-video/arahan-animasi.md`
+### Tahap 6 — Dokumen arahan animasi dan audio adegan: `generate-video/arahan-animasi.md`
 
-1. Baca seluruh dokumen dan cocokkan dengan `arahan-video.md` serta narasi.
+1. Baca seluruh dokumen arahan dan cocokkan dengan `arahan-video.md` serta narasi. Pemeriksaan hanya mencakup rencana tertulis, bukan hasil animasi, musik, ambience, SFX, mixing, atau video render.
 2. Pastikan dokumen ini hanya melengkapi perilaku gerak objek/karakter, musik latar, ambience, SFX umum, realisasi teknis SFX, sinkronisasi, dan mixing.
 3. Jangan menduplikasi atau mengganti storyboard, prompt visual, komposisi, kamera, transisi, atau detail visual utama yang menjadi tanggung jawab `arahan-video.md`.
 4. Periksa gerak, ekspresi, interaksi, perubahan bentuk, timing, kontinuitas, dan batasan animasi agar tidak mengubah fakta, konteks, atau makna adegan.
@@ -270,7 +270,7 @@ Tujuan: memeriksa hubungan antara naskah master, adaptasi lisan, arahan delivery
 7. Jika tidak ada kebutuhan gerak atau audio pendukung tertentu, nyatakan bagian tersebut `TIDAK DIPERLUKAN` dengan alasan; jangan mengisi dokumen dengan arahan yang dibuat-buat.
 8. Jika arahan animasi bertentangan dengan arahan video, jadikan `arahan-video.md` acuan visual utama, catat konflik, dan minta keputusan bila penyelesaiannya mengubah maksud produksi.
 
-**Kriteria `LULUS`:** seluruh arahan pelengkap selaras dan tidak menduplikasi atau bertentangan dengan arahan visual utama.
+**Kriteria `LULUS`:** dokumen arahan pelengkap selaras dan tidak menduplikasi atau bertentangan dengan arahan visual utama. Ini bukan verifikasi hasil animasi/audio atau kualitas mixing.
 
 ### Tahap 7 — Metadata publikasi
 

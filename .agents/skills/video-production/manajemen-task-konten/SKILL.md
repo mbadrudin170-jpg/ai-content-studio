@@ -1,7 +1,7 @@
 ---
 name: manajemen-task-konten
 description: >-
-  Gunakan saat menyiapkan, memperbarui, atau mengevaluasi `task.md` sebagai peta SOP setiap konten YouTube Shorts. Skill ini mendefinisikan task T00–T19, termasuk brief, riset, naskah, audio, visual, strategi respons penonton (like, subscribe, komentar), audit, editing, publikasi, dan evaluasi. Gunakan ketika pengguna memilih ide, meminta daftar tugas, menentukan pekerjaan berikutnya, mencatat progres, atau memeriksa kesiapan dan hambatan produksi. Skill ini mengatur tujuan, dependensi, bukti, status, dan kriteria selesai; cara teknis setiap tahap tetap mengikuti skill produksinya. Strategi respons harus dibangun dari nilai konten, janji channel yang dapat dipenuhi, dan diskusi relevan tanpa CTA paksa, umpan interaksi, atau janji performa yang tidak dapat dijamin.
+  Gunakan saat menyiapkan, memperbarui, atau mengevaluasi `task.md` sebagai peta SOP setiap konten YouTube Shorts. Skill ini mendefinisikan task T00–T19, termasuk brief, riset, naskah, persiapan audio/visual, pemeriksaan operator, editing, publikasi, evaluasi Analytics, dan strategi respons penonton. Gunakan ketika pengguna memilih ide, meminta daftar tugas, menentukan pekerjaan berikutnya, mencatat progres, atau memeriksa kesiapan dan hambatan produksi. Skill ini mengatur tujuan, dependensi, bukti, status, dan kriteria selesai; cara teknis tiap tahap mengikuti skill produksinya. Dalam audit Kilo Code, objek pemeriksaan dibatasi pada dokumen teks dan data Analytics; Kilo tidak membuka atau memutar media hasil produksi. Pemeriksaan media aktual tetap dapat dilakukan pengguna/operator atau alat lain, lalu statusnya dicatat dari hasil yang dilaporkan. Strategi respons harus berasal dari nilai konten dan diskusi relevan tanpa CTA paksa atau janji performa.
 metadata:
   scope: video-production
   category: workflow
@@ -17,7 +17,7 @@ Menjadikan setiap konten memiliki satu file `task.md` yang berfungsi sebagai pet
 
 Setiap folder topik memiliki satu `task.md` dengan identitas, brief, task T00–T19, status, bukti, dependensi, hambatan, dan catatan progres. Template Shorts ada di `template/video_short/<kategori>/<contoh-topik>/task.md`. Jangan memindahkan folder konten lama demi menyeragamkan path.
 
-Gunakan status: `BELUM DIMULAI`, `SEDANG DIKERJAKAN`, `PERLU AUDIT`, `GAGAL`, `TERTUNDA`, `BELUM DIVERIFIKASI`, `SELESAI`, dan `TIDAK BERLAKU`. File yang ada bukan bukti selesai: jika belum diperiksa, gunakan PERLU AUDIT. Aset lokal yang belum diperiksa berstatus BELUM DIVERIFIKASI.
+Gunakan status: `BELUM DIMULAI`, `SEDANG DIKERJAKAN`, `PERLU AUDIT`, `GAGAL`, `TERTUNDA`, `BELUM DIVERIFIKASI`, `SELESAI`, dan `TIDAK BERLAKU`. File yang ada bukan bukti selesai: jika dokumen teks belum diperiksa, gunakan PERLU AUDIT. Aset lokal yang belum diperiksa berstatus BELUM DIVERIFIKASI. Kilo Code tidak membuka, memutar, atau menilai media; status pemeriksaan media hanya boleh dicatat berdasarkan hasil atau konfirmasi pengguna/operator yang benar-benar memeriksanya.
 
 ## Peta task dan fungsi setiap task
 
@@ -90,8 +90,8 @@ Gunakan status: `BELUM DIMULAI`, `SEDANG DIKERJAKAN`, `PERLU AUDIT`, `GAGAL`, `T
 ### T11 — Pemeriksaan hasil audio
 
 **Tujuan:** memastikan audio mengucapkan narasi yang dimaksud.
-**Fungsi:** dengarkan audio penuh; cocokkan kata/urutan, penghilangan atau penambahan kata, pelafalan nama/angka, jeda, intonasi, volume, noise, dan potongan awal/akhir dengan teks provider. Jika ada kesalahan TTS, jangan lanjut ke subtitle; perbaiki dan generate ulang atau putuskan revisi.
-**Selesai jika:** audio didengar penuh, semua ucapan diterima, perbedaan yang diizinkan tercatat, dan versi final ditetapkan.
+**Fungsi:** pemeriksaan audio dilakukan pengguna/operator atau alat lain yang mampu memutar audio. Dengarkan audio penuh dan cocokkan kata/urutan, pelafalan, jeda, intonasi, volume, noise, serta potongan awal/akhir dengan teks provider. Kilo Code tidak membuka atau memutar audio; Kilo hanya dapat mencatat temuan yang dilaporkan pengguna/operator.
+**Selesai jika:** hasil pemeriksaan eksternal dilaporkan, semua ucapan diterima atau temuan perbaikan dicatat, dan versi final ditetapkan.
 
 ### T12 — Generate visual dan animasi
 
@@ -102,25 +102,25 @@ Gunakan status: `BELUM DIMULAI`, `SEDANG DIKERJAKAN`, `PERLU AUDIT`, `GAGAL`, `T
 ### T13 — Subtitle dan caption
 
 **Tujuan:** memastikan teks layar sesuai dengan ucapan final.
-**Fungsi:** gunakan audio final yang disetujui sebagai sumber utama transkrip aktual dan timing. Cocokkan dengan teks TTS serta naskah master. Jangan menyalin `naskah.md` atau teks TTS tanpa memeriksa audio. Jika ada penyimpangan, selesaikan melalui generate ulang atau keputusan revisi. Simpan .srt di luar repository.
-**Selesai jika:** kata dan timing cocok dengan audio, tidak ada kata terlewat/duplikat, dan caption memenuhi safe area.
+**Fungsi:** pengguna/operator atau alat yang mampu memutar audio menggunakan audio final sebagai sumber transkrip aktual dan timing, lalu mencocokkannya dengan teks TTS serta naskah master. Kilo Code tidak membuka audio atau memverifikasi berkas subtitle final terhadap suara; Kilo hanya mencatat hasil eksternal yang diberikan. Simpan `.srt` di luar repository.
+**Selesai jika:** operator melaporkan kata dan timing cocok dengan audio, tidak ada kata terlewat/duplikat, dan caption memenuhi safe area.
 
 ### T14 — Editing dan perakitan video
 
 **Tujuan:** menyatukan suara, visual, animasi, subtitle, musik, dan efek.
-**Fungsi:** susun timeline dari audio final; sinkronkan adegan, transisi, subtitle, musik, ambience, dan SFX.
-**Selesai jika:** video utuh dapat diputar, seluruh elemen sinkron, dan file tersimpan di luar repository.
+**Fungsi:** pengguna/operator atau alat editing menyusun timeline dari audio final dan menyinkronkan adegan, transisi, subtitle, musik, ambience, serta SFX. Kilo Code tidak membuka atau menilai timeline/video hasil editing; Kilo hanya mencatat hasil yang dilaporkan.
+**Selesai jika:** operator melaporkan seluruh elemen sinkron dan file final tersimpan di luar repository.
 
 ### T15 — Pemeriksaan akhir video
 
 **Tujuan:** memastikan hasil layak dipublikasikan.
-**Fungsi:** tonton video penuh; periksa fakta, hook, payoff, alur, visual, suara, subtitle, ejaan, safe area, rasio, durasi, clipping audio, frame kosong, dan gangguan render.
-**Selesai jika:** video diperiksa utuh, temuan kritis diperbaiki, dan versi final tercatat.
+**Fungsi:** pengguna/operator atau alat yang mampu memutar video menonton hasil penuh dan memeriksa fakta, hook, payoff, alur, visual, suara, subtitle, ejaan, safe area, rasio, durasi, clipping audio, frame kosong, serta gangguan render. Kilo Code tidak menonton atau memeriksa media final; Kilo hanya mencatat hasil pemeriksaan yang dilaporkan.
+**Selesai jika:** operator melaporkan video diperiksa utuh, temuan kritis diperbaiki, dan versi final tercatat.
 
 ### T16 — Metadata publikasi
 
 **Tujuan:** menyiapkan metadata yang akurat dan menarik.
-**Fungsi:** periksa `daftar-playlist.md` di root repository terlebih dahulu untuk kategori/playlist. Pilih salah satu yang tersedia bila relevan; jika tidak ada yang relevan, buat kategori baru dan tambahkan ke `daftar-playlist.md`. Siapkan draft judul/deskripsi, hashtag/tag, kategori, playlist, dan caption dari naskah serta riset sebelum audit pra-generate karena audit memeriksa metadata; setelah video final, periksa kembali agar sesuai output.
+**Fungsi:** periksa `daftar-playlist.md` di root repository terlebih dahulu untuk kategori/playlist. Pilih salah satu yang tersedia bila relevan; jika tidak ada yang relevan, buat kategori baru dan tambahkan ke `daftar-playlist.md`. Siapkan draft judul/deskripsi, hashtag/tag, kategori, playlist, dan caption dari naskah serta riset sebelum audit pra-generate. Setelah publikasi, sesuaikan metadata dengan hasil akhir hanya berdasarkan perubahan atau konfirmasi yang diberikan pengguna; Kilo Code tidak menonton video final.
 **Selesai jika:** metadata-publikasi.md siap diaudit dan kemudian dikonfirmasi sesuai video final.
 
 ### T17 — Publikasi dan pencatatan
@@ -132,7 +132,7 @@ Gunakan status: `BELUM DIMULAI`, `SEDANG DIKERJAKAN`, `PERLU AUDIT`, `GAGAL`, `T
 ### T18 — Evaluasi performa dan pembelajaran
 
 **Tujuan:** menggunakan hasil publikasi untuk memperbaiki konten berikutnya.
-**Fungsi:** setelah data tersedia, baca `standar-konten-per-kategori.md` dan pilih benchmark sesuai kategori serta jenis video. Bandingkan video pada umur publikasi, jendela waktu, sumber traffic, dan skala penayangan yang sepadan. Untuk Shorts, periksa viewed-versus-swiped-away, engaged views, audience retention, titik penurunan/kenaikan, replay, average percentage viewed, likes, komentar, shares, dan subscriber; untuk video panjang, gunakan CTR, impressions, watch time, dan retensi video panjang secara terpisah. Jangan mencampur metrik atau benchmark Shorts dengan video panjang. Periksa materi produksi yang tersedia untuk menghubungkan titik retensi dengan bagian narasi, audio, subtitle, visual, dan metadata; korelasi tetap hipotesis sampai diuji. Gunakan hanya demografi tingkat video untuk kesimpulan individual; data tingkat kanal harus diberi label dan tidak boleh dipakai sebagai pengganti. Catat data, tanggal pengambilan, jendela, perbandingan, bukti materi, temuan, hipotesis, dan batasan pada `catatan-revisi.md`. Jika standar kategori belum memuat kategori terkait, catat kekosongan dan jangan membuat benchmark dari asumsi.
+**Fungsi:** setelah data tersedia, baca `standar-konten-per-kategori.md` dan pilih benchmark sesuai kategori serta jenis video. Bandingkan video pada umur publikasi, jendela waktu, sumber traffic, dan skala penayangan yang sepadan. Untuk Shorts, periksa viewed-versus-swiped-away, engaged views, audience retention, titik penurunan/kenaikan, replay, average percentage viewed, likes, komentar, shares, dan subscriber; untuk video panjang, gunakan CTR, impressions, watch time, dan retensi video panjang secara terpisah. Jangan mencampur metrik atau benchmark Shorts dengan video panjang. Analisis isi hanya dari dokumen teks yang dapat dibaca, seperti naskah, kerangka, teks TTS, storyboard/arahan adegan tertulis, arahan animasi tertulis, dan metadata. Jangan membuka, mengunduh, memutar, atau memeriksa audio/gambar/animasi/subtitle hasil render/thumbnail/video final, termasuk melalui tautan eksternal. Jangan menyimpulkan kualitas suara, visual aktual, sinkronisasi render, atau penyebab spesifik timestamp dari media yang tidak diperiksa; petakan waktu retensi ke dokumen teks hanya bila bukti waktunya jelas, selain itu nyatakan sebagai hipotesis. Gunakan hanya demografi tingkat video untuk kesimpulan individual; data tingkat kanal harus diberi label dan tidak boleh dipakai sebagai pengganti. Catat data, tanggal pengambilan, jendela, perbandingan, dokumen teks yang dirujuk, temuan, hipotesis, dan batasan pada `catatan-revisi.md`. Jika standar kategori belum memuat kategori terkait, catat kekosongan dan jangan membuat benchmark dari asumsi.
 
 Definisi views publik, engaged views, stayed to watch, dan cara membaca like rate mengikuti bagian **Metrik engagement, views publik, dan like rate** pada `.agents/skills/khusus-repo/video-pendek-produksi/SKILL.md`; jangan memakai views publik sebagai pengganti engaged views.
 
@@ -167,7 +167,7 @@ Secara default, jangan memasukkan CTA lisan seperti permintaan like/subscribe/ko
 
 1. Identifikasi folder dan jenis konten.
 2. Baca `task.md`; bila belum ada, gunakan `/siapkan-task-konten`.
-3. Periksa artefak dan bukti nyata; keberadaan file tidak berarti selesai.
+3. Periksa dokumen teks dan data yang tersedia; untuk pemeriksaan media aktual, jangan membuka atau memutarnya. Catat hanya hasil yang dilaporkan pengguna/operator.
 4. Setelah T04 final, susun strategi T19 untuk Like, Subscribe, dan komentar tanpa CTA paksa.
 5. Tentukan task berikutnya dari status dan dependensi.
 6. Setelah bekerja, perbarui status, bukti, dan catatan.
@@ -186,6 +186,7 @@ Secara default, jangan memasukkan CTA lisan seperti permintaan like/subscribe/ko
 - Tidak menggantikan skill riset, naskah, audio, visual, animasi, generate, audit, atau metadata.
 - Tidak otomatis menulis naskah, generate, editing, upload, atau publikasi karena task dibuat.
 - Tidak menyimpan media atau subtitle hasil produksi di repository.
+- Tidak membuka, memutar, atau menilai media hasil produksi; status pemeriksaan T11/T13/T15 hanya dicatat berdasarkan laporan pengguna/operator.
 - Tidak mengubah status SELESAI tanpa kriteria dan bukti.
 - Tidak memindahkan atau mengganti nama folder topik lama hanya untuk mengikuti contoh.
 
@@ -196,7 +197,7 @@ Secara default, jangan memasukkan CTA lisan seperti permintaan like/subscribe/ko
 3. Status dan bukti diperbarui setelah selesai, gagal, tertunda, atau revisi.
 4. Keberadaan artefak tidak sama dengan kelulusan audit.
 5. Audit pra-generate wajib LULUS sebelum generate audio/visual.
-6. Subtitle mengikuti audio final yang disetujui; naskah master dan TTS memeriksa makna, bukan menggantikan pemeriksaan audio.
+6. Subtitle tetap harus mengikuti audio final yang disetujui. Pemeriksaan kecocokan audio/subtitle dilakukan pengguna/operator atau alat lain yang mampu; Kilo Code hanya mencatat hasil yang diberikan dan tidak menggantikan pemeriksaan tersebut.
 7. Semua media serta file editing disimpan di luar repository.
 8. Produksi selesai hanya setelah T15 LULUS; publikasi selesai hanya setelah T17 memiliki bukti.
 9. Strategi T19 harus berasal dari nilai cerita dan janji channel yang realistis; jangan memaksakan CTA atau mengakali interaksi.

@@ -1,5 +1,5 @@
 ---
-description: Audit performa kanal YouTube, perbarui standar kategori, lalu terapkan pembelajaran terverifikasi pada skill, command, atau aturan yang relevan.
+description: Audit performa YouTube berbasis Analytics dan dokumen produksi tertulis, perbarui standar kategori, lalu terapkan pembelajaran terverifikasi pada instruksi yang relevan.
 agent: code
 ---
 
@@ -44,7 +44,7 @@ Baca `prompt-gemini/analisa-konten-sendiri.md` dari baris 1 hingga akhir. Catat 
 - Perhitungan performa dengan rumus konsisten serta pemisahan data aktual dan metrik turunan.
 - Analisis mendalam setiap video terpilih dengan 11 pertanyaan.
 - Perbandingan seluruh konten, analisis audiens, serta pemisahan fakta statistik, interpretasi, dan hipotesis.
-- Pemeriksaan materi produksi: naskah, audio final, subtitle, visual, adegan, judul, deskripsi, dan thumbnail jika tersedia.
+- Pemeriksaan dokumen produksi tertulis: naskah, kerangka, teks TTS per provider, storyboard/arahan visual tertulis, arahan animasi tertulis, judul, deskripsi, dan metadata. Audio/gambar/animasi/video final, subtitle hasil render, serta thumbnail tidak diperiksa.
 - Rekomendasi strategi dan saran ringkas peningkatan kualitas konten.
 - Validasi kelengkapan, tanggal/periode pengambilan data, status setiap metrik, dan keterbatasan.
 - Format laporan akhir (16 bagian).
@@ -74,7 +74,7 @@ Jalankan seluruh 16 bagian laporan dari `prompt-gemini/analisa-konten-sendiri.md
 10. Analisis retensi dan pola penonton.
 11. Analisis karakteristik audiens.
 12. Analisis pola keberhasilan dan kelemahan.
-13. Pemeriksaan materi produksi.
+13. Pemeriksaan dokumen produksi tertulis saja; media hasil render berada di luar cakupan.
 14. Rekomendasi strategi konten berikutnya.
 15. Saran ringkas peningkatan kualitas konten.
 16. Tabel kelengkapan data dan keterbatasan audit.
@@ -93,8 +93,8 @@ Setelah laporan audit dan pembaruan `standar-konten-per-kategori.md` selesai, la
    - Ide, hook, struktur, pacing, dan payoff Shorts → `.agents/skills/khusus-repo/video-pendek-produksi/SKILL.md` dan/atau `.agents/skills/khusus-repo/naskah/SKILL.md`.
    - Evaluasi performa pascapublikasi, T18, dan alur pembelajaran → `.agents/skills/video-production/manajemen-task-konten/SKILL.md`.
    - Gerbang dan konsistensi alur produksi → `.agents/skills/khusus-repo/produksi-video-konsisten/SKILL.md`.
-   - Kualitas audio/voice → `.agents/skills/khusus-repo/audio-voice-over/SKILL.md`, hanya jika pemeriksaan audio menunjukkan pola yang relevan.
-   - Visual/adegan/animasi → `.agents/skills/khusus-repo/arahan-video/SKILL.md` dan/atau `.agents/skills/khusus-repo/arahan-animasi/SKILL.md`, hanya jika materi produksi mendukung temuan tersebut.
+   - Kualitas dokumen TTS/delivery tertulis → `.agents/skills/khusus-repo/audio-voice-over/SKILL.md`; jangan membuat kesimpulan tentang kualitas suara hasil render.
+   - Struktur storyboard/arahan visual dan arahan animasi tertulis → `.agents/skills/khusus-repo/arahan-video/SKILL.md` dan/atau `.agents/skills/khusus-repo/arahan-animasi/SKILL.md`; jangan menilai gambar, adegan, atau animasi hasil render.
    - Judul, deskripsi, dan metadata → `.agents/skills/khusus-repo/metadata-publikasi-video/SKILL.md`, hanya jika data yang relevan cukup untuk menilai metadata.
    - Checklist audit pra-produksi → `.kilo2/commands/audit-konten.md`, hanya jika temuan mengungkap pemeriksaan yang memang perlu ditambahkan.
    - Aturan proyek → `.agents/rules/` yang sudah ada, hanya jika kewajiban tersebut berlaku lintas pekerjaan proyek dan bukan sekadar prosedur sesaat.
@@ -139,5 +139,6 @@ Tampilkan:
 - Jumlah video yang dianalisis.
 - Daftar perubahan pada `standar-konten-per-kategori.md`.
 - Daftar skill, command, atau aturan yang benar-benar diperbarui beserta temuan dan bukti pemicunya; sebutkan juga area yang tidak diubah karena bukti belum cukup.
-- Kendala atau data yang tidak tersedia.
+- Kendala atau data Analytics/dokumen teks yang tidak tersedia.
+- Tegaskan bahwa media hasil render tidak diperiksa dan bukan syarat audit.
 - Konfirmasi bahwa tidak ada commit/push dilakukan.

@@ -1,7 +1,7 @@
 ---
 name: produksi-video-konsisten
 description: >-
-  Wajib dibaca saat menyusun, menulis, merevisi, mengaudit, atau menyiapkan produksi konten video agar urutan kerja, pembagian file, verifikasi fakta, keselarasan naskah-audio-visual, status LULUS, dan batas repository konsisten dengan AGENTS.md. Untuk proyek ini, YouTube Shorts mandiri dari topik baru adalah jalur produksi aktif dan default; satu peristiwa dapat memiliki beberapa Shorts dengan sudut berbeda. Materi video panjang diperlakukan sebagai legacy dan hanya ditangani bila pengguna secara eksplisit memintanya atau meminta clipping dari materi yang sudah tersedia. Skill ini menjadi gerbang umum dan tidak menggantikan skill riset, naskah, metadata, audio, maupun arahan visual.
+  Wajib dibaca saat menyusun, menulis, merevisi, mengaudit, atau menyiapkan produksi konten video agar urutan kerja, pembagian file, verifikasi fakta, keselarasan dokumen naskah/TTS/storyboard, status LULUS, dan batas repository konsisten dengan AGENTS.md. Untuk proyek ini, YouTube Shorts mandiri dari topik baru adalah jalur produksi aktif dan default; satu peristiwa dapat memiliki beberapa Shorts dengan sudut berbeda. Materi video panjang diperlakukan sebagai legacy dan hanya ditangani bila pengguna secara eksplisit memintanya atau meminta clipping dari materi yang sudah tersedia. Audit Kilo Code dibatasi pada dokumen teks dan data yang dapat dibaca; Kilo tidak membuka atau memutar media hasil render. Pemeriksaan media aktual tetap menjadi tanggung jawab pengguna/operator atau alat lain yang mampu, dan Kilo hanya mencatat hasil yang dilaporkan. Skill ini menjadi gerbang umum dan tidak menggantikan skill riset, naskah, metadata, audio, maupun arahan visual.
 metadata:
   scope: khusus-repo
   category: video-production
@@ -47,7 +47,11 @@ Gerbang kerja agar materi produksi konsisten dengan `AGENTS.md`: urutan empat ta
 
 ## Peran AI
 
-Koordinator produksi dan penjamin kualitas: baca konteks repositori + skill relevan sebelum analisis/menulis; tentukan jenis permintaan & cakupan tahap; jalankan tahap 1–4 berurutan sesuai `AGENTS.md`; tegakkan gerbang status & audit; laporkan hasil/temuan/asumsi/batasan jujur. Jangan klaim sesuatu final/terverifikasi/tergenerate hanya karena file/jawaban ada. Setiap klaim akhir harus didukung bukti: file yang dibaca, status dicatat, temuan audit, atau output media yang benar-benar dihasilkan.
+Koordinator produksi dan penjamin kualitas: baca konteks repositori + skill relevan sebelum analisis/menulis; tentukan jenis permintaan & cakupan tahap; jalankan tahap 1–4 berurutan sesuai `AGENTS.md`; tegakkan gerbang status & audit; laporkan hasil/temuan/asumsi/batasan jujur. Jangan klaim sesuatu final/terverifikasi/tergenerate hanya karena file/jawaban ada. Setiap klaim akhir harus didukung bukti: file yang dibaca, status dicatat, temuan audit dokumen, atau output media yang benar-benar dihasilkan.
+
+## Batas pemeriksaan media oleh Kilo Code
+
+Kilo Code hanya memeriksa materi berbentuk teks dan data yang dapat dibaca, misalnya riset, naskah, kerangka, file teks TTS, storyboard/arahan visual tertulis, arahan animasi tertulis, metadata, serta data Analytics. Kilo Code tidak membuka, mengunduh, memutar, mendengarkan, atau menonton audio, gambar, keyframe, animasi, subtitle hasil render, thumbnail, maupun video final; tautan media eksternal juga bukan bukti bahwa isinya telah diperiksa. Jangan membuat klaim tentang kualitas suara/visual aktual, pelafalan yang benar-benar terdengar, sinkronisasi render, kualitas editing, atau isi frame. Pemeriksaan media aktual dilakukan pengguna/operator atau alat lain yang mampu. Kilo hanya boleh mencatat status dan temuan pemeriksaan tersebut berdasarkan laporan yang diberikan; tanpa laporan, pertahankan status belum diverifikasi dan jangan menganggap audit dokumen gagal karenanya.
 
 ## Kapan wajib digunakan
 
@@ -98,7 +102,7 @@ Setiap folder topik Shorts wajib memiliki `task.md`. Sebelum produksi atau melan
 
 Task adalah kendali progres SOP, bukan pengganti file produksi atau hasil audit. Keberadaan file tidak membuktikan task selesai. Perbarui status setelah tiap tahap, gunakan `/audit-konten` untuk memeriksa gerbang pra-generate, dan jangan mulai generate sebelum T09 berstatus selesai dengan bukti audit LULUS. Jika file sumber berubah, batalkan status selesai pada task turunannya sesuai kaskade dampak.
 
-Khusus subtitle, gunakan audio final yang sudah disetujui sebagai acuan kata yang benar-benar terdengar dan timing. Bandingkan dengan teks TTS dan naskah master; jika audio menyimpang tanpa persetujuan, hentikan sinkronisasi subtitle dan perbaiki audio atau putuskan revisi terlebih dahulu.
+Aturan produksi subtitle: gunakan audio final yang sudah disetujui sebagai acuan kata yang benar-benar terdengar dan timing, lalu bandingkan dengan teks TTS serta naskah master. Pemeriksaan ini dilakukan pengguna/operator atau alat lain yang mampu memutar audio; Kilo Code tidak memeriksa file audio atau subtitle hasil render dan hanya mencatat hasil yang dilaporkan.
 
 ## Prinsip inti
 
@@ -200,7 +204,7 @@ Hanya setelah tahap 3 berstatus `LULUS` dan hanya untuk cakupan yang diminta:
 1. Generate voice dari `naskah.md` final menggunakan file TTS final di `naskah-generate-audio/` yang sesuai. Periksa pengucapan TTS, tag, pembicara, kecepatan, jeda, kenyamanan didengar.
 2. Gunakan `arahan-animasi.md` sebagai panduan produksi/editing musik latar, ambience, SFX. Terapkan titik mulai, durasi, transisi, fade, sinkronisasi sesuai aksi visual dan narasi. Atur mixing agar voice-over tetap paling jelas dan musik/SFX tidak menutupi dialog.
 3. Generate visual dari `arahan-video.md` final. Jika menggunakan renderer/kode, periksa dependensi, helper, koordinat, waktu, kontrak renderer yang benar-benar ada. Jalankan pemeriksaan/render hanya jika alat dan dependensi tersedia.
-4. Sinkronkan voice-over, musik, ambience, SFX, dan visual; edit menjadi output sesuai format yang secara eksplisit dipilih pengguna. Untuk jalur aktif, output adalah YouTube Shorts mandiri atau beberapa Shorts dengan sudut berbeda. Produksi video panjang hanya dilakukan atas permintaan eksplisit. Periksa kelengkapan narasi, sinkronisasi, kontinuitas, kualitas suara, ritme, potongan, dan pastikan tidak ada narasi tambahan.
+4. Sinkronkan voice-over, musik, ambience, SFX, dan visual; edit menjadi output sesuai format yang secara eksplisit dipilih pengguna. Untuk jalur aktif, output adalah YouTube Shorts mandiri atau beberapa Shorts dengan sudut berbeda. Produksi video panjang hanya dilakukan atas permintaan eksplisit. Pemeriksaan kelengkapan narasi, sinkronisasi, kontinuitas, kualitas suara, ritme, potongan, dan narasi tambahan dilakukan pengguna/operator atau alat lain yang mampu memeriksa media; Kilo Code tidak menjalankan pemeriksaan audio/video hasil render dan hanya mencatat laporan pemeriksaan yang diberikan.
 5. Simpan seluruh media hasil generate dan editing secara lokal di luar repository, simpan skrip Python sebagai teks di repository, dan buat skill referensi per video bila media dihasilkan. Laporkan jalur dan bukti output yang benar-benar ada. Jika alat gagal atau dependensi hilang, laporkan apa yang gagal dan apa yang masih dibutuhkan; jangan klaim render/generate berhasil.
 
 "Generate" dalam konteks Claude bisa berarti menghasilkan teks produksi, prompt, atau kode referensi. Itu bukan berarti media biner sudah ada. Bedakan jelas: teks produksi di repository, aset media lokal di luar repository, hasil render final. Jangan samakan ketiganya.

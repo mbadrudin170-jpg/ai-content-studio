@@ -30,7 +30,6 @@ Buat inventaris seluruh video yang mencakup:
 - Judul video.
 - URL video.
 - ID video.
-- Thumbnail.
 - Tanggal publikasi.
 - Durasi.
 - Jenis konten (Shorts atau video panjang).
@@ -282,7 +281,7 @@ Ketentuan analisis:
 
 - Gunakan statistik aktual sebagai dasar.
 - Jangan menganggap korelasi sebagai hubungan sebab-akibat.
-- Jangan menyimpulkan kelemahan hook tanpa memeriksa data retensi dan materi pembuka jika tersedia.
+- Jangan menyimpulkan kelemahan hook tanpa data retensi dan dokumen pembuka seperti naskah atau kerangka jika tersedia; jangan meminta atau memeriksa video pembuka.
 - Jika data tidak cukup untuk menjawab pertanyaan, nyatakan keterbatasannya.
 
 # 9. PERBANDINGAN SELURUH KONTEN
@@ -330,43 +329,39 @@ Pisahkan hasil menjadi:
 - Interpretasi.
 - Hipotesis yang masih perlu diuji.
 
-# 10. PEMERIKSAAN MATERI PRODUKSI
+# 10. PEMERIKSAAN DOKUMEN PRODUKSI TERTULIS (TANPA MEDIA)
 
-Statistik Analytics tidak cukup untuk menjelaskan secara pasti penyebab keberhasilan atau kegagalan sebuah video.
+Statistik Analytics tetap harus ditafsirkan hati-hati. Untuk memahami pola cerita, periksa hanya dokumen teks produksi yang tersedia di repository, bukan media hasil render.
 
-Karena itu, periksa materi produksi video yang tersedia di repository proyek.
+Dokumen yang boleh diperiksa:
 
-Cari folder dan file produksi berdasarkan judul video, slug, ID video, atau metadata yang sesuai.
+- `naskah.md`.
+- `kerangka.md`.
+- `riset-sumber.md` bila diperlukan untuk menguji klaim.
+- File teks TTS pada folder `naskah-generate-audio/`, terutama file provider yang benar-benar digunakan.
+- `generate-video/arahan-video.md` sebagai storyboard/arahan adegan tertulis.
+- `generate-video/arahan-animasi.md` sebagai rencana gerak, musik, ambience, SFX, sinkronisasi, dan mixing dalam bentuk teks.
+- `metadata-publikasi.md` atau `metadata.md` untuk judul dan deskripsi.
 
-Periksa materi berikut jika tersedia:
+Jangan membuka, mengunduh, memutar, mendengarkan, menonton, atau meminta tautan ke audio final, gambar, footage, keyframe, animasi, video final, thumbnail, subtitle/caption hasil render, atau berkas media lainnya. Jangan menjadikan media eksternal sebagai prasyarat audit.
 
-- Naskah.
-- Audio final.
-- Subtitle.
-- Visual atau footage.
-- Timeline atau susunan adegan.
-- Judul dan deskripsi.
-- Thumbnail.
+Untuk proses pemeriksaan dokumen:
 
-Untuk proses pemeriksaan:
+1. Bandingkan naskah master dengan teks TTS untuk menemukan perubahan kata, urutan, makna, atau fakta yang tampak dari dokumen.
+2. Periksa apakah hook tertulis langsung, spesifik, dan dibayar oleh alur naskah.
+3. Periksa kepadatan informasi, pengantar yang terlalu panjang, pengulangan, perpindahan topik, dan payoff berdasarkan naskah serta kerangka.
+4. Periksa apakah storyboard tertulis mencakup narasi dan apakah arahan adegan, fakta, urutan, serta estimasi timing konsisten dengan dokumen teks.
+5. Periksa apakah arahan animasi tertulis melengkapi storyboard tanpa konflik atau duplikasi.
+6. Periksa judul dan deskripsi berdasarkan naskah serta riset.
+7. Hubungkan titik retensi Analytics dengan bagian naskah hanya jika timestamp dan pemetaan tertulis cukup jelas. Jika tidak, nyatakan hubungan tersebut sebagai hipotesis; jangan mengarang timestamp atau penyebab.
 
-1. Cocokkan naskah dengan audio final.
-2. Cocokkan subtitle dengan audio final.
-3. Periksa kesesuaian visual dengan narasi.
-4. Cocokkan waktu penurunan retensi dengan bagian narasi dan visual.
-5. Periksa apakah hook memberikan informasi atau konflik yang cukup kuat.
-6. Periksa apakah ada pengantar yang terlalu panjang.
-7. Periksa apakah informasi disampaikan secara padat dan runtut.
-8. Periksa apakah akhir cerita membayar janji yang disampaikan hook.
-9. Identifikasi bagian yang berpotensi membingungkan atau membosankan.
+Jangan membuat kesimpulan tentang kualitas suara, pelafalan yang benar-benar terdengar, volume, noise, musik, mixing, kualitas visual aktual, ketepatan frame, kualitas editing/render, atau sinkronisasi subtitle/audio/video. Dokumen tertulis tidak membuktikan kualitas media yang dihasilkan.
 
-Jangan mengarang jalur folder atau nama file.
+Jika dokumen teks produksi tidak ditemukan, nyatakan dokumen yang tidak tersedia dan lanjutkan analisis berdasarkan Analytics yang ada. Ketiadaan media hasil render tidak membuat audit dokumen gagal atau belum lengkap.
 
-Jika materi produksi tidak ditemukan, nyatakan bahwa analisis unsur produksinya belum dapat dilakukan.
+Untuk pemeriksaan teks TTS, prioritaskan folder `naskah-generate-audio/` beserta file provider di dalamnya. Jangan menjadikan `naskah-tts.md` sebagai target pencarian atau syarat awal.
 
-Untuk pemeriksaan proses naskah dan audio, prioritaskan folder `naskah-generate-audio/` beserta file provider di dalamnya. Jangan menjadikan `naskah-tts.md` sebagai target pencarian atau syarat awal.
-
-Pisahkan temuan yang didukung bukti dari hipotesis.
+Pisahkan fakta statistik, temuan dokumen, interpretasi, dan hipotesis.
 
 # 11. ANALISIS KARAKTERISTIK AUDIENS
 
@@ -401,7 +396,7 @@ Berdasarkan seluruh hasil audit, tentukan:
 - Perbaikan struktur cerita.
 - Perbaikan durasi.
 - Perbaikan narasi.
-- Perbaikan visual.
+- Perbaikan storyboard dan arahan visual tertulis.
 - Strategi meningkatkan views.
 - Strategi meningkatkan retensi.
 - Strategi meningkatkan engagement.
@@ -420,10 +415,10 @@ Berikan saran ringkas dan dapat ditindaklanjuti yang mencakup:
 3. Struktur cerita: buat alur padat, runtut, dan tidak membosankan.
 4. Durasi: sesuaikan dengan retensi yang terukur.
 5. Narasi: pastikan mudah dipahami, alami, dan tidak bertele-tele.
-6. Visual: pastikan mendukung informasi dan tidak membuat penonton kehilangan konteks.
+6. Arahan visual tertulis: pastikan storyboard merencanakan adegan yang mendukung informasi dan konteks; jangan menilai hasil gambar atau video.
 7. Audiens: sesuaikan penyampaian dengan karakteristik audiens yang benar-benar tersedia.
 
-Berikan contoh perbaikan berdasarkan video yang sudah dianalisis jika materi produksinya tersedia.
+Berikan contoh perbaikan berdasarkan naskah, kerangka, atau dokumen arahan produksi tertulis yang tersedia; jangan meminta atau memeriksa file media.
 
 Hindari kalimat ajakan langsung atau CTA yang memutus alur cerita. Biarkan cerita mengalir secara alami.
 
@@ -493,7 +488,7 @@ Susun laporan dengan urutan berikut:
 10. Analisis retensi dan pola penonton.
 11. Analisis karakteristik audiens.
 12. Analisis pola keberhasilan dan kelemahan.
-13. Pemeriksaan materi produksi.
+13. Pemeriksaan dokumen produksi tertulis.
 14. Rekomendasi strategi konten berikutnya.
 15. Saran ringkas peningkatan kualitas konten.
 16. Tabel kelengkapan data dan keterbatasan audit.
@@ -513,7 +508,7 @@ Prioritaskan:
 - Analisis individual setiap video yang dipilih.
 - Perbandingan performa yang adil.
 - Pemahaman karakteristik audiens berdasarkan data.
-- Pemeriksaan materi produksi.
+- Pemeriksaan dokumen produksi tertulis; tidak mencakup audio, gambar, animasi, subtitle hasil render, thumbnail, atau video final.
 - Rekomendasi yang dapat diterapkan pada produksi berikutnya.
 
 Jangan mengorbankan akurasi demi membuat laporan terlihat lengkap.
