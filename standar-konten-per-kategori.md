@@ -1,9 +1,10 @@
 # Standar Konten per Kategori
 
-> **Status:** Versi awal — berbasis data YouTube Analytics per 27 Desember 2026  
+> **Status:** Versi 2 — diperbarui dengan data YouTube Analytics per 27 Desember 2026 pukul 08.20 WIB (01.20 UTC)  
 > **Kanal:** Muhamad Badrudin  
-> **Periode data:** Data kanal sejak publikasi hingga 27 Desember 2026 (UTC).  
-> **Tanggal pengambilan data:** 27 Desember 2026.
+> **Periode data:** Data kanal sejak publikasi hingga 27 Desember 2026 pukul 08.20 WIB (01.20 UTC).  
+> **Tanggal pengambilan data:** 27 Desember 2026, 08.20 WIB (01.20 UTC).  
+> **Catatan:** Angka versi awal (11.528 penayangan, 6.433 engaged views, 111,71 jam, 139 suka, 2 berbagi) dipertahankan sebagai pembanding historis; angka utama adalah snapshot 08.20 WIB. Rincian perbedaan ada di bagian 2.
 
 ## 1. Tujuan dokumen
 
