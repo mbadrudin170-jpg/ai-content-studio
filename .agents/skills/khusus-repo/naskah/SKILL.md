@@ -284,8 +284,10 @@ Ikuti urutan keputusan berikut. Mulailah dari memahami materi dan membangun alur
    - Tambahkan re-hook hanya ketika diperlukan untuk memperbarui atau memperkuat rasa penasaran dan mendorong penonton mengikuti tahap cerita berikutnya.
    - Re-hook harus terhubung dengan hook utama atau perkembangan cerita yang relevan. Bentuknya dapat berupa fakta baru, kontras, perubahan, konsekuensi, pengungkapan sebagian, atau pertanyaan; tidak harus selalu membuka misteri baru.
    - Setelah re-hook, narasi berikutnya harus benar-benar mengembangkan hal yang dijanjikan atau diarahkan oleh re-hook tersebut.
+   - Jika re-hook digunakan lebih dari sekali, susun sebagai perkembangan rasa penasaran, bukan pengulangan: re-hook awal dapat mempersempit fokus ke mekanisme atau pertanyaan inti; setelah penjelasan atau mini payoff memberi kemajuan, re-hook berikutnya dapat menggeser fokus ke dimensi lain yang masih terkait, seperti kontras, pengecualian, konsekuensi, atau penerapan. Jangan mengulang pertanyaan pertama dengan kata berbeda.
+   - Setiap re-hook lanjutan harus punya alasan dan arah pengembangan yang jelas; bagian setelahnya perlu benar-benar membayar atau mengembangkan arah tersebut.
    - Jangan membuat re-hook hanya sebagai kalimat dramatis, pertanyaan kosong, atau transisi yang tidak menambah alasan untuk menyimak.
-   - Jumlah dan posisi re-hook tidak ditetapkan. Boleh berulang, hanya sekali, atau tidak diperlukan jika perkembangan cerita sudah cukup kuat. Jangan memasang re-hook pada setiap paragraf atau pada jarak yang seragam.
+   - Jumlah dan posisi re-hook tidak ditetapkan. Boleh berulang, hanya sekali, atau tidak diperlukan jika perkembangan cerita sudah cukup kuat. Jangan memasang re-hook pada setiap paragraf atau pada jarak yang seragam; dua kali bukan pola wajib.
    - Hasil tahap ini: titik re-hook yang memang diperlukan, beserta alasan dan perkembangan cerita yang mengikutinya.
 
 7. **Rencanakan payoff dan penyelesaian rasa penasaran.**
