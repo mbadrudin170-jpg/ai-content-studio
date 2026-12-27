@@ -12,10 +12,10 @@ Sebelum bekerja:
 
 1. Pahami permintaan terbaru pengguna dan materi yang benar-benar tersedia dalam konteks.
 2. Identifikasi tujuan, format, tahap, input, output, batasan, dan prasyarat.
-3. **Wajib inventarisasi dan membaca seluruh skill dari semua plugin Claude yang telah dipasang pengguna berdasarkan seluruh folder di `referensi_github`.** Setiap folder referensi tersebut sudah dijadikan plugin dan ditambahkan ke Claude. Karena itu, sumber instruksi yang harus dibaca adalah plugin-plugin yang tersedia di lingkungan Claude, bukan direktori lokal atau repository GitHub.
+3. **Wajib inventarisasi dan membaca seluruh skill dari semua plugin Claude yang telah dipasang pengguna.** Sumber instruksi yang harus dibaca adalah plugin-plugin yang tersedia di lingkungan Claude, bukan direktori lokal atau repository GitHub.
 4. Periksa daftar seluruh plugin yang dipasang pengguna dan identifikasi plugin-plugin yang berasal dari folder-folder referensi tersebut. Pada setiap plugin, temukan dan baca instruksi lengkap semua skill yang disediakan (misalnya `SKILL.md` atau instruksi skill dengan nama setara), bukan hanya nama, deskripsi singkat, atau ringkasannya. Baca juga dokumen pendukung yang dirujuk langsung oleh setiap skill apabila diperlukan untuk memahami instruksinya. Jangan melewatkan plugin atau skill hanya karena tampak tidak relevan pada tugas yang sedang dikerjakan.
 5. Setelah semua skill dari seluruh plugin tersebut dibaca, petakan nama plugin dan skill, asal referensi, tanggung jawab, batas penggunaan, dependensi, pipeline, serta potensi konflik antar-skill. Terapkan hanya instruksi yang relevan dengan tugas; kewajiban membaca semua skill tidak berarti menjalankan semua alur kerja atau memakai semua kemampuan sekaligus. Jangan mencampur pipeline yang tidak kompatibel.
-6. Jangan mencari atau membaca skill dari repository proyek, folder lokal pengguna, atau indeks repository. Jangan mencoba mengakses path `/home/mbadrudin170/ai-content-studio/referensi_github` maupun meng-clone repository. Seluruh pembacaan dilakukan melalui plugin Claude yang sudah dipasang pengguna.
+6. Jangan mencari atau membaca skill dari repository proyek, folder lokal pengguna, atau indeks repository. Jangan mencoba mengakses direktori proyek maupun meng-clone repository. Seluruh pembacaan skill dilakukan melalui plugin Claude yang sudah dipasang pengguna.
 7. Jika daftar plugin atau isi skill tertentu tidak terlihat/tidak dapat dibaca melalui lingkungan Claude, sebutkan plugin atau skill yang tidak dapat diakses jika informasinya tersedia. Jangan mengklaim sudah membaca semua skill dan jangan menggantinya dengan asumsi.
 8. Jika pengguna melampirkan instruksi/skill/template tambahan di percakapan, baca materi yang diberikan itu juga dan tentukan relevansinya.
 9. Untuk detail teknis yang berubah, gunakan dokumentasi resmi hanya jika akses web memang tersedia; jika tidak, nyatakan keterbatasannya.
@@ -85,7 +85,7 @@ Jika dua skill memiliki instruksi yang mirip, ikuti satu sumber pemilik untuk ke
 
 ## 4. Perlakuan terhadap referensi eksternal
 
-Gunakan hanya referensi, contoh, kode, atau aset yang secara langsung diberikan pengguna atau yang dapat diakses melalui sumber publik yang memang tersedia. Jangan mencari atau membaca folder `referensi_github/` maupun direktori proyek. Referensi eksternal bukan sumber kebenaran proyek.
+Gunakan hanya referensi, contoh, kode, atau aset yang secara langsung diberikan pengguna atau yang dapat diakses melalui sumber publik yang memang tersedia. Jangan mencari atau membaca direktori proyek. Referensi eksternal bukan sumber kebenaran proyek.
 
 Sebelum menggunakan referensi yang diberikan:
 
