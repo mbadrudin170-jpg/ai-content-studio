@@ -1,12 +1,19 @@
+# naskah-voice.md
+
 [HOOK]
-Katanya air di Bumi nggak pernah hilang. Terus, air bekas mandi dan nyuci kita tiap hari itu lari ke mana sampai bikin sumur kering kerontang?
+Pernah kepikiran nggak, kok bisa kekeringan padahal air di Bumi itu nggak pernah hilang?
+
 [KONTEKS]
-Tiap hari kita buang bergalon-galon air ke selokan. Secara siklus alam, airnya memang tetap ada di Bumi. Tapi masalahnya, air bekas pakai itu nggak otomatis muter balik jadi air bersih di dalam sumurmu.
+Air bekas mandi, cuci, dan masak tetap ikut muter kok. Cuma begitu kecampur limbah, airnya nggak otomatis balik jadi air bersih di sumur kita.
+
 [REVEAL]
-Begitu masuk ke alam, air itu langsung kabur lewat tiga jalur: menguap ditarik panas matahari, ngebut lewat sungai sampai terbuang ke laut, atau meresap ke tanah tapi saking dalamnya pompa sumur biasa pun nggak bakal nyampe.
+Nah, di sini sering ketukarnya. Limbah bikin air gampang tercemar, sementara hujan di jalan, atap, sama beton malah ngebut ke got lalu ke sungai.
+
 [BUKTI]
-Biar air nggak langsung kabur ke laut, alam butuh rem, yaitu pohon. Akar dan tanah di bawah pohon bekerja kayak spons raksasa yang nahan air hujan biar ngumpul di cadangan air tanah dangkal. Tanpa pohon dan resapan, air hujan cuma numpang lewat di aspal dan selokan.
+Vegetasi dan tanah resapan sebenarnya bantu banget ngerem hujan biar sempat masuk. Tapi ya, tetap kalah kalau hujannya kependekan atau tanahnya udah keburu penuh.
+
 [PAYOFF_UTAMA]
-Jadi, kekeringan itu bukan karena air di Bumi habis. Tapi karena air bersihnya gagal kita simpan di tempat yang tepat saat kita lagi butuh-butuhnya.
+Jadi sumur kering dan sungai surut itu bukan cuma karena hujan telat. Ada juga pompa air tanah yang nyedot lebih cepat dari isiannya, pencemaran, plus cadangan yang belum sempat ketahan.
+
 [PENUTUP]
-Mulai sekarang, hemat tiap tetes air di rumah. Dan kalau ada lahan kosong, tanam satu pohon karena itu tabungan air buat sumurmu sendiri di masa depan.
+Yuk, jagain resapan, rawat kualitas air, dan pakai seperlunya. Biar pas kemarau nanti, sumur kita masih ada napasnya.
