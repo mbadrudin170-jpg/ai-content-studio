@@ -111,6 +111,8 @@ Jika pengguna hanya meminta informasi ditambah/diperiksa, jangan langsung ubah f
 - Ikuti `AGENTS.md` dan struktur topik. Default Bahasa Indonesia, satu pembicara, audiens umum, gaya tutur alami, kecuali pengguna menentukan lain. Jika banyak karakter, identitas pembicara jelas di arahan visual/dokumen produksi, bukan di file naskah voice.
 - Model rujukan naskah voice video panjang: `pola standar/naskah.md` — satu pembicara, Bahasa Indonesia, gaya percakapan, `Peta Struktur Cerita` berisi penanda dan rentang bagian non-ucapan, sedangkan `Naskah TTS` hanya kata-kata yang diucapkan tanpa label/metadata/timestamp/arahan/visual/sumber/catatan produksi/tag audio; struktur pembuka–pengembangan–penutup proporsional.
 
+- Sebelum membuat folder dari template atau mengubah pola naskah, muat skill pemeliharaan-template; pastikan template naskah mengikuti preferensi yang disetujui, standar kanal, dan prosedur naskah yang berlaku.
+
 ## Prinsip dasar
 
 1. **Masukan adalah bahan gagasan, bukan naskah jadi.** Ide/catatan/contoh/potongan kalimat/ungkapan kasar bahan untuk memahami maksud, bukan teks wajib disalin. Tangkap pesan, sudut pandang, tujuan utama; susun ulang urutan bila perlu; kembangkan dengan definisi, konteks, alasan, contoh, analogi, transisi yang benar-benar membantu. Jangan berhenti pada parafrasa dangkal atau sekadar memperpanjang kalimat mentah.
@@ -160,7 +162,7 @@ Tanda baca berfungsi sebagai arahan pembacaan: jeda, intonasi, penekanan, arah p
 
 ## Naskah video pendek
 
-**Tujuan dan satu pesan utama:** inti, cepat dipahami, nyaman didengar. Pilih satu ide inti saja; hindari banyak topik sekaligus. Durasi wajib di bawah batas platform: kurang dari 2,5 menit pada platform batas 2,5 menit, atau kurang dari 3 menit pada platform batas 3 menit; jangan memperpanjang naskah hingga menyentuh batas. Keputusan format (satu Shorts, serial Shorts, video panjang) dan pembagian materi mengikuti `video-pendek-produksi`. Jika pendek diambil dari video panjang master, gunakan segmen naskah master secara persis tanpa mengubah kata-kata; jangan meringkas/parafrasekan narasi master.
+**Tujuan dan satu pesan utama:** inti, cepat dipahami, nyaman didengar. Pilih satu ide inti saja; hindari banyak topik sekaligus. Untuk YouTube Shorts, durasi maksimum adalah 3 menit (180 detik) pada video persegi atau vertikal yang memenuhi syarat; jangan melebihi batas atau memperpanjang naskah hanya untuk mendekatinya. Keputusan format (satu Shorts, serial Shorts, video panjang) dan pembagian materi mengikuti `video-pendek-produksi`. Jika pendek diambil dari video panjang master, gunakan segmen naskah master secara persis tanpa mengubah kata-kata; jangan meringkas/parafrasekan narasi master.
 
 **Komposisi mikro (micro-storytelling):** tulis Shorts sebagai rangkaian segmen pendek yang masing-masing punya fungsi jelas dan membuat alur terus bergerak. Letakkan label dalam tanda kurung siku pada baris tersendiri tepat sebelum segmen terkait di `Naskah Berstruktur`. Label yang dapat dipilih antara lain:
 
@@ -185,7 +187,7 @@ Daftar label dan urutannya bukan pola wajib. Pilih, ulangi, gabungkan, atau lewa
 
 **Isi dan pengisi durasi:** pegang satu pesan utama; hindari pengantar panjang, pengulangan, dan kalimat pengisi. Jangan menambah segmen hanya untuk memperpanjang durasi atau memaksa semua waktu terisi suara; beri ruang bagi jeda dan visual. Pastikan setiap segmen saling terhubung secara sebab-akibat atau perkembangan informasi.
 
-**Word budget dan durasi:** tentukan panjang dari pesan utama dan kebutuhan visual, dengan batas wajib kurang dari 2,5 menit pada platform batas 2,5 menit atau kurang dari 3 menit pada platform batas 3 menit. Jangan memperpanjang atau memotong naskah demi mengejar angka durasi. Word budget tetap menjadi estimasi awal: sekitar 60–80 kata untuk 30 detik, 120 kata untuk 45 detik, dan 140–160 kata untuk 60 detik pada kecepatan sekitar 150 kata/menit; ukur kecepatan aktual dengan membaca keras-keras.
+**Word budget dan durasi:** tentukan panjang dari pesan utama dan kebutuhan visual, dengan batas YouTube Shorts maksimal 3 menit (180 detik) pada video persegi atau vertikal yang memenuhi syarat. Jangan memperpanjang atau memotong naskah demi mengejar angka durasi. Word budget tetap menjadi estimasi awal: sekitar 60–80 kata untuk 30 detik, 120 kata untuk 45 detik, dan 140–160 kata untuk 60 detik pada kecepatan sekitar 150 kata/menit; ukur kecepatan aktual dengan membaca keras-keras.
 
 **Gaya tutur:** kalimat cenderung ringkas dan mudah diucapkan, tetapi panjangnya boleh bervariasi mengikuti kebutuhan. Gunakan bahasa sederhana, konkret, dan alami. Gunakan koma, titik, tanda tanya, tanda seru, atau tanda pisah untuk ritme; elipsis (`...`) tetap dilarang dalam naskah video pendek. Bangun rasa penasaran lewat isi dan urutan informasi, bukan tanda baca berlebihan, dramatisasi, atau bahasa gaul yang dipaksakan.
 
