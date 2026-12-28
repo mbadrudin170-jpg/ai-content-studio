@@ -1,7 +1,7 @@
 # Arahan Video — Dua Lambung Kayu Kuno Ha Man
 
 ## Header
-- Status kerja: DRAF TERARAH — perlu audit akhir sebelum generate.
+- Status kerja: LULUS AUDIT T07 pada tingkat teks/storyboard; timing akhir menunggu audio final.
 - Sumber ucapan: `naskah.md`; kutipan mengikuti delapan segmen final.
 - Format: YouTube Shorts vertikal 9:16.
 - Durasi: sekitar dua menit; rentang waktu hanya perkiraan dan harus disesuaikan dengan audio final.
@@ -79,4 +79,4 @@ Rentang waktu hanya panduan awal.
 - [x] Kegunaan foto dibatasi pada hal yang terlihat.
 - [x] Tidak menyatakan bentuk ponton/kapal ganda atau fungsi kapal sebagai fakta.
 - [ ] Timing akhir menunggu audio final.
-- [ ] Audit akhir T07 sebelum generate.
+- [x] Audit teks/storyboard T07 selesai; timing akhir menunggu audio final.
