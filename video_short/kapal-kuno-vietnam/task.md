@@ -6,11 +6,12 @@
 - **Kategori:** Sejarah dunia dan arkeologi (standar konten bagian 4.4); kategori YouTube: Pendidikan.
 - **Format:** YouTube Shorts mandiri
 - **Folder:** video_short/kapal-kuno-vietnam
-- **Status keseluruhan:** TERHAMBAT — naskah dan kerangka diperbarui; TTS, storyboard, arahan animasi, dan metadata harus diselaraskan serta diaudit ulang sebelum pra-produksi dapat dinyatakan siap.
-- **Urutan produksi:** T02 riset → T03 kerangka → T04 naskah → T05 voice → T06 TTS → T07 arahan video → T08 arahan animasi/audio → T16 metadata/caption bila diperlukan → T19. Produksi media, editing, dan publikasi dilakukan di luar peta task.
-- **Task berikutnya:** Perbarui `naskah-generate-audio/generate-aistudio.md` dan `generate-elevenlabs.md` agar teks ucapan sama persis dengan naskah master, lalu audit T06 memakai skill audio-voice-over. Setelah T06 lulus, lanjutkan T07, T08, dan T16.
+- **Peta task aktif:** T00–T08 dan T16. Produksi media, editing, dan publikasi berada di luar peta task.
+- **Status keseluruhan:** BERJALAN
+- **Task berikutnya:** T06 — selaraskan teks kedua file provider TTS dengan naskah.md terbaru.
+- **Task terhambat:** T06 perlu diselaraskan; T07 perlu diperiksa terhadap naskah terbaru; T08 menunggu pembaruan T07; T16 perlu dicocokkan dengan naskah final.
 - **Dibuat:** 2026-12-27
-- **Terakhir diperbarui:** 28 Des 2026
+- **Terakhir diperbarui:** 28 Desember 2026 (Asia/Jakarta)
 
 ## Brief Singkat
 
@@ -23,45 +24,35 @@
 
 ## Daftar Task
 
-Status hanya boleh menjadi **SELESAI** setelah hasil tugas diperiksa dan bukti penyelesaiannya dicatat. Keberadaan file saja tidak membuktikan tugas selesai.
+Status menggambarkan penyelesaian pekerjaan dokumen/keputusan sesuai kriteria skill manajemen-task-konten. Status SELESAI tidak menyatakan bahwa media telah dibuat atau diperiksa.
 
-| ID    | Task                                                  | Status                 | Artefak atau bukti                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
-| ----- | ----------------------------------------------------- | ---------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `T00` | Persiapan folder dan task.md                          | **SELESAI**            | task.md                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
-| `T01` | Brief, audiens, dan sudut cerita                      | **SELESAI**            | task.md — brief terisi: tujuan, audiens, sudut cerita, pesan utama, payoff, dan batasan/keputusan penting.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
-| `T02` | Riset awal, tambahan, dan pengayaan temuan | **SELESAI** | Putaran tambahan pascadraf diselesaikan dan disinkronkan 28 Des 2026 ke riset-sumber.md. Tiga dari empat sumber historis lama dibuka penuh (Vietnam Pictorial, Archaeology Magazine, Jerusalem Post); The History Blog tidak dapat dibuka langsung dan ditandai parsial. Sumber primer VASS (14 Nov 2025), portal resmi pariwisata Bac Ninh (22 Des 2026), VietnamPlus/VNA (24 Des 2026), VietnamNet, Tuoi Tre, dan laporan pendukung lain telah diperiksa. Riset merekonsiliasi perkembangan C14 (laporan terbaru abad II–III M, data lab mentah belum diperoleh), klasifikasi VASS yang masih sementara, perbedaan interpretasi ponton, fungsi yang belum diketahui, batas temuan 5.000 fragmen tumbuhan, dan status UNESCO yang masih usulan. Rekomendasi pengayaan diterima untuk diterapkan pada riset dan kerangka saja; naskah tidak diubah. Riset tambahan (28 Des 2026): ditambahkan 7 klaim baru ke riset-sumber.md (jenis kayu táu mật/lim xanh/sến mật; 20 laporan ilmiah 6 negara; tiga sesi konferensi; vét cháy tercatat; klasifikasi "độc mộc cơi ván"; rencana penelitian lanjutan VASS; keterbatasan verifikasi Bellwood/ANU). Entri R-006 ditambahkan ke gudang-riset.md. Situs baru (Báo Pháp luật Việt Nam, VietnamNet Global) ditambahkan ke daftar-situs-terpercaya.md. Laporan C14 asli ANU/University of Tokyo tetap tidak tersedia publik; konflik abad II–III M vs XI–XIV M belum direkonsiliasi. Naskah tidak diubah. |
-| `T03` | Kerangka cerita | **SELESAI** | kerangka.md diperbarui mengikuti alur tujuh segmen: hook dua struktur, konteks usia kayu, teknik konstruksi, perbedaan klasifikasi dan interpretasi, bukti tumbuhan, fungsi yang belum diketahui, dan payoff. |
-| `T04` | Draf, rekomendasi, dan audit naskah master | **SELESAI** | naskah.md diperbarui menjadi tujuh segmen dan 243 kata. Hook mengangkat pertanyaan hubungan kedua lambung; klasifikasi VASS dibedakan dari interpretasi ponton; payoff tidak mengklaim dampak besar pada perdagangan Vietnam. Teks diperiksa terhadap riset dan skill naskah. |
-| `T05` | Konsep audio dan keputusan voice | **SELESAI** | Pengguna memilih dan menyetujui Riko pada 28 Des 2026. `konsep-audio.md` mencatat Riko (Confident and clear, Deep) sebagai voice terpilih. Sampel audio belum diuji; kualitas artikulasi/pelafalan/delivery belum diverifikasi. |
-| `T06` | Naskah TTS per provider dan audit skill | **PERLU AUDIT** | Teks lama tidak lagi sama dengan naskah master yang direvisi. Turunkan ulang kedua provider dari naskah.md, lalu audit format, tag, dan kesesuaian teks. Kualitas audio Riko tetap perlu diuji melalui sampel. |
-| `T07` | Arahan video dan audit skill | **TERTUNDA** | Kutipan delapan adegan masih mengacu pada naskah lama; sinkronkan seluruh kutipan, pemicu, dan visual setelah T06 lulus. |
-| `T08` | Arahan animasi/audio dan audit skill | **TERTUNDA** | Arahan animasi masih mengacu pada storyboard lama; audit ulang setelah T07 lulus. |
-| `T16` | Metadata publikasi | **PERLU AUDIT** | Periksa kembali deskripsi dan estimasi durasi terhadap naskah master baru; pertahankan batas klaim dan komentar tersemat. |
-| `T19` | Strategi respons penonton (Like, Subscribe, Komentar) | **SELESAI**            | Strategi T19 sudah diisi: alasan Like, alasan Subscribe, pemicu komentar, penempatan komentar tersemat, dan batasan tanpa CTA paksa (task.md:54–58).                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
-| `T18` | Evaluasi performa dan pembelajaran                    | **BELUM DIMULAI**      | data analitik; catatan-revisi.md                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-
-## Strategi Respons Penonton (T19)
-
-Lengkapi setelah T04 (naskah master) final. Strategi ini harus sesuai isi video dan janji channel. Jangan memaksakan CTA lisan; pertanyaan komentar dapat ditempatkan sebagai komentar tersemat.
-
-- **Alasan penonton memberi Like:** Wawasan baru tentang teknik bangun kapal purba (mortise-and-tenon dan pasak kayu) dan temuan arkeologi langka di pedalaman Vietnam.
-- **Alasan penonton Subscribe:** Kanal menyajikan sejarah dan arkeologi Asia dalam format Shorts yang padat dan berbasis sumber terverifikasi.
-- **Pemicu komentar:** "Menurutmu, kapal ini dipakai untuk apa?" (ditempatkan sebagai komentar tersemat agar tidak mengganggu alur narasi).
-- **Penempatan:** Komentar tersemat; tidak ada CTA lisan dalam naskah.
-- **Batasan:** tidak memakai CTA paksa, engagement bait, kontroversi palsu, pertanyaan generik, atau iming-iming hadiah untuk interaksi.
-
+| ID | Task | Status | Artefak atau bukti |
+|---|---|---|---|
+| `T00` | Persiapan folder dan task | **SELESAI** | Folder topik dan task.md tersedia. |
+| `T01` | Brief, audiens, dan sudut cerita | **SELESAI** | Brief, audiens, sudut cerita, pesan utama, payoff, dan batas fakta tercatat. |
+| `T02` | Riset awal, tambahan, dan pengayaan temuan | **SELESAI** | Riset awal dan tambahan pascadraf dicatat di riset-sumber.md; ketidakpastian umur C14 dan klasifikasi struktur tetap dinyatakan. |
+| `T03` | Kerangka cerita | **SELESAI** | kerangka.md mengikuti alur tujuh segmen dan batas kepastian. |
+| `T04` | Draf, rekomendasi, dan audit naskah master | **SELESAI** | naskah.md diperbarui menjadi tujuh segmen dan 243 kata; teks diperiksa terhadap riset dan skill naskah. |
+| `T05` | Konsep audio dan keputusan voice | **SELESAI** | konsep-audio.md mencatat Riko sebagai voice yang disetujui. |
+| `T06` | Penyiapan input TTS | **PERLU AUDIT** | Kedua file provider perlu diselaraskan dengan naskah master terbaru; ini pemeriksaan dokumen teks, bukan pengujian audio. |
+| `T07` | Penyusunan storyboard | **PERLU AUDIT** | Kutipan dan adegan arahan-video.md perlu diselaraskan dengan naskah terbaru. |
+| `T08` | Penyusunan arahan animasi/audio | **TERTUNDA** | Perbarui setelah T07 selesai agar arahan gerak/audio mengikuti storyboard terbaru. |
+| `T16` | Metadata publikasi | **PERLU AUDIT** | Periksa judul, deskripsi, dan estimasi durasi terhadap naskah master terbaru. |
 ## Aturan Status
 
-- **BELUM DIMULAI:** pekerjaan belum dimulai atau artefak wajib belum tersedia.
-- **SEDANG DIKERJAKAN:** pekerjaan sedang berjalan.
-- **PERLU AUDIT:** file/hasil sudah ada tetapi belum diperiksa terhadap kriteria tugas.
-- **GAGAL:** hasil sudah diperiksa tetapi belum memenuhi kriteria; tulis masalahnya.
-- **TERTUNDA:** tidak dapat dilanjutkan karena dependensi, konflik, atau keputusan yang belum ada.
-- **BELUM DIVERIFIKASI:** status hasil media di luar repository belum dikonfirmasi pengguna; Kilo tidak membuka atau memeriksa berkas media.
-- **SELESAI:** kriteria tugas terpenuhi dan bukti dicatat.
-- **TIDAK BERLAKU:** tugas memang tidak dibutuhkan; wajib tulis alasan.
+- **BELUM DIMULAI:** pekerjaan belum dimulai atau dependensi belum tersedia.
+- **SEDANG DIKERJAKAN:** pekerjaan sedang berlangsung.
+- **PERLU AUDIT:** artefak dokumen sudah ada tetapi perlu diperiksa atau diselaraskan terhadap kriteria skill pemilik.
+- **GAGAL:** hasil dokumen sudah diperiksa tetapi belum memenuhi kriteria; jelaskan masalahnya.
+- **TERTUNDA:** pekerjaan belum dapat dilanjutkan karena dependensi atau keputusan yang belum tersedia; tulis penyebabnya.
+- **SELESAI:** kriteria pekerjaan dokumen/keputusan terpenuhi dan bukti dicatat.
+- **TIDAK BERLAKU:** task memang tidak dibutuhkan; tulis alasannya.
 
+Tidak ada status LULUS atau BELUM DIVERIFIKASI dalam peta task. Status task tidak digunakan untuk menilai media hasil produksi.
 ## Catatan Progres
+
+> Catatan progres lama di bawah adalah riwayat, bukan ketentuan aktif. Peta aktif hanya T00–T08 dan T16; audit media, pengujian audio, dan verifikasi aset bukan gerbang produksi.
+
 
 - **Penghambat saat ini:** Revisi naskah membatalkan kesesuaian teks TTS, storyboard, dan arahan animasi sebelumnya. T06 harus diselesaikan lebih dulu; T07–T08 menunggu dependensi, sedangkan T16 perlu audit ulang. Belum ada audio atau visual yang digenerate. Laporan laboratorium C14 mentah serta margin kesalahan belum tersedia, sehingga usia tetap disebut sebagai estimasi yang dilaporkan.
 - **Keputusan yang telah ditetapkan:** Voice Riko disetujui pengguna pada T05. Sampel audio Riko belum diuji. T04 berstatus NASKAH_FINAL. Kualitas suara dan sinkronisasi aktual bukan bagian dari peta task ini.
@@ -76,27 +67,11 @@ Lengkapi setelah T04 (naskah master) final. Strategi ini harus sesuai isi video 
 
 ## Aturan Penggunaan
 
-1. Kerjakan task mengikuti urutan dan dependensi pada skill `manajemen-task-konten`.
-2. Perbarui status dan bukti setelah setiap tahap selesai; jangan mencentang selesai hanya karena file sudah dibuat.
-3. Jika file sumber berubah, tandai task turunan yang terdampak sebagai **PERLU AUDIT** dan ulangi pemeriksaan yang diwajibkan.
-4. Semua audio, gambar, animasi, subtitle hasil produksi, proyek editing, dan video final disimpan di luar repository. File ini hanya melacak status serta lokasi/bukti hasilnya.
-5. Setelah draf naskah, ulangi T02 untuk riset tambahan dan rekomendasi pengayaan; jangan mengubah naskah sebelum persetujuan. Kemudian selesaikan T04 dengan audit skill naskah, T05 pilihan voice, T06 dengan audit skill audio-voice-over, T07 dengan audit skill arahan video, dan T08 dengan audit skill arahan animasi/audio. T16 dan T19 juga wajib selesai sebelum /audit-konten.
-6. penyiapan caption diselesaikan dari `naskah.md` atau teks TTS. Kilo hanya memeriksa kata/ejaan; tidak mendengar audio, memeriksa video, atau menyatakan timing/sinkronisasi media sudah benar.
-7. Draft `metadata-publikasi.md` perlu tersedia saat audit pra-generate. Pembaruan setelah produksi hanya berdasarkan informasi final yang diberikan pengguna; Kilo tidak menonton video.
-8. Catat URL dan tanggal publikasi sebagai informasi saat tersedia; publikasi bukan task bernomor.
-9. Selesaikan T19 setelah T04 final; jaga strategi respons tetap alami dan jangan memasukkan CTA lisan secara otomatis.
-10. Produksi visual/audio, editing, caption, dan publikasi dilakukan di luar peta task sesuai kebutuhan.
-
-> Status awal dibuat dari inventaris file repository pada 27 Desember 2026. File yang sudah ada ditandai PERLU AUDIT; aset lokal yang tidak diperiksa ditandai BELUM DIVERIFIKASI.
-
-- **Revisi bahasa awam (28 Des 2026):** naskah master, kerangka, TTS AI Studio/ElevenLabs, storyboard, arahan animasi, caption, dan metadata telah diselaraskan. Naskah kini menjelaskan radiokarbon, bentuk dasar konstruksi, serta ketidakpastian hubungan kedua struktur dengan bahasa sederhana. Total teks lisan 276 kata; estimasi sekitar 2 menit 18 detik pada 120 kata/menit. T03, T04, T06, T07, T08, penyiapan caption, dan T16 dibuka kembali untuk audit. Tidak ada audio atau visual yang digenerate.
-
-- **Hasil audit revisi bahasa awam (28 Des 2026):** T03, T04, T06, T07, T08, penyiapan caption, dan T16 diperiksa ulang dan ditandai SELESAI. Kedua teks TTS cocok persis dengan naskah master; caption juga cocok persis; delapan kutipan storyboard cocok dengan delapan segmen; pemicu animasi diselaraskan; metadata dan kerangka memakai 276 kata serta estimasi 138 detik pada 120 kata/menit. Tidak ada media yang digenerate.
-- **Tambahan komentar tersemat (28 Des 2026):** Bagian Komentar Tersemat ditambahkan ke metadata-publikasi.md dengan pertanyaan inklusif tentang fungsi dua struktur kayu kuno, opsi berpartisipasi tanpa paksaan, dan tanpa CTA lisan, sesuai komentar-tersemat.md dan strategi T19. T16 bukti diperbarui.
-- **Hapus baris Caption (28 Des 2026):** Baris Caption dihapus dari metadata-publikasi.md sesuai instruksi pengguna. T16 bukti diperbarui; komentar tersemat dan bagian lainnya tetap utuh.
-
-- **Audit /audit-konten (28 Des 2026):** Semua artefak produksi tersedia dan diverifikasi: naskah.md (276 kata, format Naskah Berstruktur, 8 segmen, klaim didukung riset), kerangka.md (selaras naskah), riset-sumber.md (sumber utama VietnamPlus dan Tuoi Tre dibuka langsung via webfetch 28 Des 2026), konsep-audio.md (voice Riko disetujui pengguna), generate-aistudio.md (6 pasangan Style instructions/Text, teks cocok naskah), generate-elevenlabs.md (narasi + tag [curious],[intrigued],[thoughtful] didukung tag_elevenLabs.md, teks cocok naskah), arahan-video.md (8 kutipan cocok persis naskah), arahan-animasi.md (selaras arahan-video, ambience/SFX TIDAK DIPERLUKAN), metadata-publikasi.md (10 tag, 5 hashtag, kategori Pendidikan, playlist Sejarah dan Penjelajah, komentar tersemat sesuai komentar-tersemat.md). Semua file produksi sendiri konsisten dan siap; hanya dokumentasi status internal yang berselisih.
-- **Riset tambahan (28 Des 2026):** T02 diperbarui dengan 7 klaim baru di riset-sumber.md (jenis kayu táu mật/lim xanh/sến mật; 20 laporan ilmiah 6 negara; tiga sesi konferensi; vét cháy tercatat; klasifikasi "độc mộc cơi ván"; rencana penelitian lanjutan VASS; keterbatasan verifikasi Bellwood/ANU). Entri R-006 ditambahkan ke gudang-riset.md. Situs baru (Báo Pháp luật Việt Nam, VietnamNet Global) ditambahkan ke daftar-situs-terpercaya.md. Laporan C14 asli ANU/University of Tokyo tetap tidak tersedia publik; konflik abad II–III M vs XI–XIV M belum direkonsiliasi. Naskah tidak diubah. Sumber baru dibuka langsung via webfetch: baophapluat.vn (23 Des 2026) dan vietnamnet.vn (25 Des 2026).
-
-
-- **Revisi alur naskah (28 Des 2026):** naskah.md dan kerangka.md diperbarui setelah persetujuan pengguna. T04 diperiksa terhadap riset-sumber.md dan skill naskah pada tingkat teks. T06 dibuka kembali karena teks TTS lama tidak cocok; T07 dan T08 ditunda sampai dependensi T06/T07 terpenuhi; T16 dibuka kembali untuk audit durasi dan deskripsi. Belum ada audio atau visual yang digenerate.
+1. Baca task.md sebelum melanjutkan pekerjaan pada konten.
+2. Sinkronkan status, bukti/path, hambatan, dependensi, ringkasan operasional, satu task berikutnya, dan tanggal Asia/Jakarta setiap kali ada perubahan atau progres, serta sebelum pekerjaan diakhiri.
+3. Jika riset atau naskah berubah, buka kembali hanya task dokumen turunan yang terdampak menjadi PERLU AUDIT.
+4. Ikuti urutan dan kriteria pada skill manajemen-task-konten serta skill pemilik tahap; jangan membuat gerbang baru.
+5. T05–T08 menyiapkan keputusan dan dokumen teks sesuai kebutuhan. Tidak ada kewajiban membuat atau menguji sampel audio, mendengarkan audio, mengaudit storyboard/animasi sebagai gerbang, atau memverifikasi ketersediaan aset sebelum produksi media.
+6. Produksi media, editing, caption final, dan publikasi berada di luar peta task. Task.md hanya melacak pekerjaan dokumen dan keputusan.
+7. T16 menyiapkan metadata dan teks caption bila diperlukan. Jangan mengklaim timing atau sinkronisasi media telah diperiksa hanya dari teks.
+8. Jangan menandai task selesai hanya karena file ada; pastikan kriteria dokumen/keputusan task terpenuhi.
