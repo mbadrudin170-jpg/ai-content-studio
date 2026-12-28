@@ -101,7 +101,7 @@ Untuk naskah Shorts, gunakan `template/video_short/referensi-gaya-tutur.md` seba
 
 ## Format wajib `naskah.md` untuk penulis dan Claude
 
-Untuk **YouTube Shorts aktif**, gunakan satu bagian `## Naskah Berstruktur`. Tulis seluruh narasi dalam urutan ucapan, dibagi menjadi segmen yang masing-masing punya fungsi. Letakkan label fungsi dalam tanda kurung siku pada baris tersendiri tepat sebelum segmen yang ditandainya. Contoh label: `[HOOK]`, `[OPEN LOOP]`, `[KONTEKS]`, `[RE-HOOK]`, `[REVEAL]`, `[MINI PAYOFF]`, `[ESKALASI]`, `[BUKTI]`, `[BATAS KEPASTIAN]`, `[PAYOFF UTAMA]`, dan `[PENUTUP]`. Pilih hanya label yang benar-benar berguna; daftar ini bukan checklist dan urutan maupun jumlah segmen tidak ditetapkan.
+Untuk **YouTube Shorts aktif**, gunakan satu bagian `## Naskah Berstruktur`. Tulis seluruh narasi dalam urutan ucapan, dibagi menjadi segmen yang masing-masing punya fungsi. Letakkan label fungsi dalam tanda kurung siku pada baris tersendiri tepat sebelum segmen yang ditandainya. Contoh label: `[HOOK]`, `[OPEN-LOOP]`, `[KONTEKS]`, `[RE-HOOK]`, `[REVEAL]`, `[MINI-PAYOFF]`, `[ESKALASI]`, `[BUKTI]`, `[BATAS-KEPASTIAN]`, `[PAYOFF-UTAMA]`, dan `[PENUTUP]`. Pilih hanya label yang benar-benar berguna; daftar ini bukan checklist dan urutan maupun jumlah segmen tidak ditetapkan.
 
 Label adalah metadata untuk penulis dan Claude, bukan ucapan. Saat membuat file provider TTS, buang baris label lalu pertahankan semua kata narasi, urutan, dan tanda baca secara persis. Kutipan untuk arahan visual juga diambil dari narasi setelah label dipisahkan. Jangan membuat peta terpisah yang menyalin ulang narasi Shorts karena dapat menghasilkan dua sumber yang berbeda.
 
@@ -116,7 +116,7 @@ Pada kedua format, jangan masukkan label struktur ke teks yang dikirim ke provid
 - Komposisi cerita: susun bagian-bagian kecil berdasarkan fungsi dan kebutuhan cerita. Untuk Shorts, gunakan micro-storytelling: hook membuka perhatian; open loop dapat menanam pertanyaan; konteks memberi bekal minimum; reveal/bukti menambah informasi; re-hook memperbarui atau memperkuat rasa penasaran agar penonton mengikuti tahap berikutnya; mini payoff memberi kepuasan parsial; eskalasi menambah bobot; payoff utama membayar janji atau pertanyaan utama; penutup memberi kesan bila diperlukan. Ini pilihan fungsi, bukan urutan atau daftar wajib.
 - Naskah padat tetapi tidak terasa daftar fakta; setiap kalimat membantu alur, memperjelas fakta, membangun ketegangan wajar, atau mengantar payoff; hindari pengulangan dan kalimat pengisi; biarkan cerita mengalir alami; hindari CTA lisan yang memutus alur.
 - Pisahkan fakta terverifikasi, interpretasi, dugaan, legenda, dan informasi yang diperdebatkan; gunakan sumber primer bila tersedia dan bandingkan beberapa sumber independen yang kredibel; periksa tanggal, nama, lokasi, istilah, angka, kutipan, dan konteks sumber; jangan ubah dugaan menjadi kepastian demi dramatisasi; jika sumber berbeda, jelaskan proporsional atau hindari klaim yang tidak dapat dipastikan.
-- Ejaan dan bahasa: periksa typo, kata terduplikasi/tertinggal, ejaan, imbuhan, kata depan, bentuk kata, tata bahasa, rujukan kata ganti, kejelasan kalimat, kapitalisasi, dan konsistensi istilah; jangan membakukan nama atau istilah resmi tanpa verifikasi.
+- Ejaan dan bahasa: periksa typo, kata terduplikasi/tertinggal, ejaan, imbuhan, kata depan, bentuk kata, tata bahasa, rujukan kata ganti, kejelasan kalimat, kapitalisasi, dan konsistensi istilah; jangan membuatkan nama atau istilah resmi tanpa verifikasi.
 - Tanda baca dan kelayakan suara: periksa fungsi titik, koma, titik dua, titik koma, tanda tanya, tanda seru, tanda petik, tanda kurung, tanda hubung, tanda pisah, dan elipsis sesuai standar jenis konten; pemenggalan harus membantu napas, jeda, intonasi, penekanan, dan pelafalan TTS; periksa angka, singkatan, simbol, dan istilah asing yang berisiko salah diucapkan; hindari elipsis pada naskah TTS, gunakan tanda baca yang lebih tepat.
 - Durasi mengikuti kebutuhan cerita; rentang 90–140 detik dapat diuji untuk cerita sejarah yang membutuhkan konteks, tetapi bukan ketentuan wajib bagi semua kategori.
 
@@ -153,7 +153,7 @@ Berlaku saat pengguna memberi kata/istilah/kalimat/fakta/angka/peristiwa/kutipan
 
 ### Persetujuan sebelum mengedit
 
-Jika pengguna hanya meminta informasi ditambah/diperiksa, jangan langsung ubah file. Sampaikan dulu: informasi yang diminta; hasil pemeriksaan tautan riset tersedia; sumber baru yang ditemukan; bukti pendukung; usulan kalimat; bagian naskah yang akan diubah; perubahan file riset. perbarui `naskah.md` dan `riset-sumber.md` bersamaan dalam satu perubahan; jangan hanya salah satu. Jika struktur/alur naskah berubah, perbarui `kerangka.md`; bila hanya perbaikan ejaan/tanda baca tanpa perubahan struktur/alur, `kerangka.md` tidak perlu diubah. Jangan ubah arahan video/arahan voice/file produksi lain kecuali terdampak dan disepakati. Jangan commit/push kecuali diminta eksplisit. Jika naskah berubah setelah arahan dibuat, batalkan status audit lulus, perbarui bagian visual terdampak, audit ulang sebelum generate.
+Jika pengguna hanya meminta informasi ditambah/diperiksa, jangan langsung ubah file. Sampaikan dulu: informasi yang diminta; hasil pemeriksaan tautan riset tersedia; sumber baru yang ditemukan; bukti pendukung; usulan kalimat; bagian naskah yang akan diubah; perubahan file riset. Perbarui `naskah.md` dan `riset-sumber.md` bersamaan dalam satu perubahan; jangan hanya salah satu. Jika struktur/alur naskah berubah, perbarui `kerangka.md`; bila hanya perbaikan ejaan/tanda baca tanpa perubahan struktur/alur, `kerangka.md` tidak perlu diubah. Jangan ubah arahan video/arahan voice/file produksi lain kecuali terdampak dan disepakati. Jangan commit/push kecuali diminta eksplisit. Jika naskah berubah setelah arahan dibuat, batalkan status audit lulus, perbarui bagian visual terdampak, audit ulang sebelum generate.
 
 ### Pemeriksaan konsistensi
 
@@ -230,14 +230,14 @@ Tanda baca berfungsi sebagai arahan pembacaan: jeda, intonasi, penekanan, arah p
 **Komposisi mikro (micro-storytelling):** tulis Shorts sebagai rangkaian segmen pendek yang masing-masing punya fungsi jelas dan membuat alur terus bergerak. Letakkan label dalam tanda kurung siku pada baris tersendiri tepat sebelum segmen terkait di `Naskah Berstruktur`. Label yang dapat dipilih antara lain:
 
 - `[HOOK]` — pembuka spesifik yang segera memberi alasan untuk menonton.
-- `[OPEN LOOP]` — pertanyaan atau informasi yang sengaja belum lengkap dan akan dibayar kemudian.
+- `[OPEN-LOOP]` — pertanyaan atau informasi yang sengaja belum lengkap dan akan dibayar kemudian.
 - `[KONTEKS]` — latar minimum agar penonton memahami cerita.
 - `[RE-HOOK]` — bagian yang memperbarui atau memperkuat rasa penasaran agar penonton ingin mengikuti tahap cerita berikutnya; dapat memakai fakta, kontras, perubahan, konsekuensi, atau pertanyaan yang relevan dan tidak harus membuka misteri baru.
 - `[REVEAL]` / `[BUKTI]` — pengungkapan atau bukti yang mengembangkan pemahaman.
-- `[MINI PAYOFF]` — jawaban atau kepuasan parsial sebelum bagian cerita berikutnya.
+- `[MINI-PAYOFF]` — jawaban atau kepuasan parsial sebelum bagian cerita berikutnya.
 - `[ESKALASI]` — perkembangan yang menambah bobot, konsekuensi, atau kompleksitas.
-- `[BATAS KEPASTIAN]` — penjelasan tentang hal yang belum dapat dipastikan agar cerita tetap akurat.
-- `[PAYOFF UTAMA]` — jawaban atau pemahaman yang membayar janji dan pertanyaan utama.
+- `[BATAS-KEPASTIAN]` — penjelasan tentang hal yang belum dapat dipastikan agar cerita tetap akurat.
+- `[PAYOFF-UTAMA]` — jawaban atau pemahaman yang membayar janji dan pertanyaan utama.
 - `[PENUTUP]` — kesan akhir atau penghubung tambahan bila memang diperlukan.
 
 ## Konsistensi format label fungsi
@@ -476,10 +476,10 @@ Sebelum menandai naskah sebagai `NASKAH_FINAL`, verifikasi semua item berikut:
 - [ ] Elipsis (`...`) tidak digunakan dalam naskah video pendek.
 
 **Payoff dan penutup**
-- [ ] `[PAYOFF UTAMA]` membayar janji hook dan pertanyaan utama setelah isi siap, tidak pada persentase durasi yang ditetapkan secara kaku.
-- [ ] `[PAYOFF UTAMA]` tidak berakhir dengan kata-kata yang menahan janji atau menyatakan "belum terjawab" tanpa alasan cerita.
+- [ ] `[PAYOFF-UTAMA]` membayar janji hook dan pertanyaan utama setelah isi siap, tidak pada persentase durasi yang ditetapkan secara kaku.
+- [ ] `[PAYOFF-UTAMA]` tidak berakhir dengan kata-kata yang menahan janji atau menyatakan "belum terjawab" tanpa alasan cerita.
 - [ ] `[PENUTUP]` hanya muncul bila benar-benar menambah implikasi, konteks lebih luas, atau re-hook tambahan yang bernilai narasi.
-- [ ] `[PENUTUP]` tidak hanya mengulang isi `[PAYOFF UTAMA]`.
+- [ ] `[PENUTUP]` tidak hanya mengulang isi `[PAYOFF-UTAMA]`.
 - [ ] Tidak ada sign-off, CTA, cliffhanger, atau kalimat penggantung secara paksa setelah payoff utama.
 - [ ] Tidak ada ajakan subscribe, like, atau komentar wajib dalam narasi.
 
