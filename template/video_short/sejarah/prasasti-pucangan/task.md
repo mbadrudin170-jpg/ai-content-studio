@@ -36,9 +36,9 @@ Status hanya boleh menjadi **SELESAI** setelah hasil tugas diperiksa dan bukti p
 | `T03` | Kerangka cerita                                       | **BELUM DIMULAI** | kerangka.md                                                                                            |
 | `T04` | Draf, rekomendasi, dan audit naskah master                                         | **BELUM DIMULAI** | naskah.md                                                                                              |
 | `T05` | Konsep audio dan keputusan voice                      | **BELUM DIMULAI** | konsep-audio.md                                                                                        |
-| `T06` | Naskah TTS per provider dan audit skill                               | **BELUM DIMULAI** | naskah-generate-audio/                                                                                 |
-| `T07` | Arahan video dan audit skill                              | **BELUM DIMULAI** | generate-video/arahan-video.md                                                                         |
-| `T08` | Arahan animasi/audio dan audit skill                    | **BELUM DIMULAI** | generate-video/arahan-animasi.md                                                                       |
+| `T06` | Penyiapan input TTS                               | **BELUM DIMULAI** | naskah-generate-audio/                                                                                 |
+| `T07` | Penyusunan storyboard                              | **BELUM DIMULAI** | generate-video/arahan-video.md                                                                         |
+| `T08` | Penyusunan arahan animasi/audio                    | **BELUM DIMULAI** | generate-video/arahan-animasi.md                                                                       |
 | `T16` | Metadata publikasi                                    | **BELUM DIMULAI** | metadata-publikasi.md                                                                                  |
 | `T19` | Strategi respons penonton (Like, Subscribe, Komentar) | **BELUM DIMULAI** | task.md — Strategi Respons Penonton                                                                    |
 | `T18` | Evaluasi performa dan pembelajaran                    | **BELUM DIMULAI** | data analitik; catatan-revisi.md                                                                       |
@@ -60,7 +60,6 @@ Lengkapi setelah T04 (naskah master) final. Strategi ini harus sesuai isi video 
 - **PERLU AUDIT:** file/hasil sudah ada tetapi belum diperiksa terhadap kriteria tugas.
 - **GAGAL:** hasil sudah diperiksa tetapi belum memenuhi kriteria; tulis masalahnya.
 - **TERTUNDA:** tidak dapat dilanjutkan karena dependensi, konflik, atau keputusan yang belum ada.
-- **BELUM DIVERIFIKASI:** status hasil media di luar repository belum dikonfirmasi pengguna; Kilo tidak membuka atau memeriksa berkas media.
 - **SELESAI:** kriteria tugas terpenuhi dan bukti dicatat.
 - **TIDAK BERLAKU:** tugas memang tidak dibutuhkan; wajib tulis alasan.
 
@@ -71,13 +70,13 @@ Lengkapi setelah T04 (naskah master) final. Strategi ini harus sesuai isi video 
 - **Lokasi aset produksi lokal:** [path folder output di luar repository]
 - **Catatan perubahan:** [tambahkan perubahan penting yang memengaruhi task]
 
-## Urutan pemeriksaan pra-produksi
+## Urutan kerja konten
 
 1. Selesaikan riset awal, kerangka, dan draf naskah.
 2. Setelah draf tersedia, ulangi T02 untuk riset tambahan. Masukkan bukti terverifikasi/temuan potensial ke riset-sumber.md yang sama, sinkronkan sumber pada kerangka, lalu sarankan apakah naskah perlu ditambah/diperjelas/dikoreksi. Jangan mengedit naskah sebelum pengguna menyetujui usulan.
 3. Setelah keputusan usulan selesai, audit dan finalkan T04 terhadap skill naskah.
-4. Tetapkan voice pada T05, lalu siapkan dan audit seluruh file TTS T06 terhadap skill audio-voice-over.
-5. Setelah T06 lulus, audit T07 terhadap skill arahan video; setelah T07 lulus, audit T08 terhadap skill arahan animasi/audio.
+4. Tetapkan voice pada T05 bila diperlukan, lalu siapkan input TTS T06.
+5. Susun storyboard T07 dan arahan animasi/audio T08 sesuai kebutuhan; tidak ada audit terpisah sebagai gerbang produksi.
 6. Selesaikan T16 dan T19.
 7. Produksi visual/audio, editing, caption, dan publikasi dilakukan di luar peta task sesuai kebutuhan.
 
@@ -87,11 +86,10 @@ Lengkapi setelah T04 (naskah master) final. Strategi ini harus sesuai isi video 
 2. Sinkronkan status, bukti, task berikutnya, hambatan, dan tanggal pembaruan setelah setiap perubahan artefak/progres dan sebelum pekerjaan diakhiri; jangan menunggu pengguna meminta pembaruan. Jangan mencentang selesai hanya karena file sudah dibuat.
 3. Jika file sumber berubah, tandai task turunan yang terdampak sebagai **PERLU AUDIT** dan ulangi pemeriksaan yang diwajibkan.
 4. Semua audio, gambar, animasi, subtitle hasil produksi, proyek editing, dan video final disimpan di luar repository. File ini hanya melacak status serta lokasi/bukti hasilnya.
-5. Setelah draf naskah tersedia, lakukan putaran riset tambahan T02 dan rekomendasikan pengayaan naskah; jangan mengedit naskah sebelum persetujuan. Setelah keputusan rekomendasi selesai, audit/finalkan T04 dengan skill naskah, T06 dengan audio-voice-over, T07 dengan skill arahan video, lalu T08 dengan skill arahan animasi/audio. T05 (keputusan voice), T16 (metadata draft, termasuk caption bila diperlukan) dan T19 (strategi respons) juga harus selesai sebelum /audit-konten.
 6. penyiapan caption diselesaikan dari `naskah.md` atau teks TTS. Kilo hanya memeriksa kata/ejaan; tidak mendengar audio, memeriksa video, atau menyatakan timing/sinkronisasi media sudah benar.
-7. Draft `metadata-publikasi.md` perlu tersedia saat audit pra-generate. Pembaruan setelah produksi hanya berdasarkan informasi final yang diberikan pengguna; Kilo tidak menonton video.
+7. Siapkan draft `metadata-publikasi.md` sesuai kebutuhan publikasi. Pembaruan setelah produksi hanya berdasarkan informasi final yang diberikan pengguna; Kilo tidak menonton video.
 8. Jangan menganggap task publikasi selesai sebelum URL dan tanggal publikasi benar-benar tersedia.
-9. Selesaikan T19 setelah T04 final; jaga strategi respons tetap alami dan jangan memasukkan CTA lisan secara otomatis. Urutan audit skill wajib: T04 naskah → T06 TTS → T07 arahan video → T08 arahan animasi/audio.
+9. Selesaikan T19 setelah T04 final; jaga strategi respons tetap alami dan jangan memasukkan CTA lisan secara otomatis. 
 10. Produksi media, editing, caption, dan publikasi dilakukan di luar peta task. Catat lokasi output hanya sebagai informasi, bukan status task.
 
 > Template ini harus disalin ke folder topik, lalu identitas, brief, status, bukti, ringkasan operasional, dan task berikutnya disesuaikan. Jangan mengisi status SELESAI berdasarkan contoh.
