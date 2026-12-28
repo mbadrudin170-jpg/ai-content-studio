@@ -45,7 +45,7 @@ Gunakan status: `BELUM DIMULAI`, `SEDANG DIKERJAKAN`, `PERLU AUDIT`, `GAGAL`, `T
 
 ## Pembedaan nomor tahap audit dan ID task
 
-- `T00–T09 dan T11–T19` adalah ID task kanonis dan hanya boleh ditentukan dari peta task dalam skill ini serta pemetaan eksplisit pada command terkait.
+- ID task kanonis yang masih berlaku adalah T00–T09 dan T11–T19; ID hanya boleh ditentukan dari peta task dalam skill ini serta pemetaan eksplisit pada command terkait.
 - Nomor `Tahap 1`, `Tahap 2`, dan seterusnya pada command audit hanya menunjukkan urutan pemeriksaan. Nomor itu bukan nomor task dan tidak boleh dikonversi secara aritmetis menjadi `T01`, `T02`, dan seterusnya; contohnya, Tahap 2 pada audit dapat dipetakan ke T04, sedangkan Tahap 3 dapat dipetakan ke T03.
 - Saat mencatat atau melaporkan hasil audit, pisahkan kolom `Tahap audit` dan `ID task`. Jika hubungan tahap dengan task tidak ditetapkan oleh pemetaan kanonis, jangan menebak; tandai untuk diverifikasi.
 - Task hanya boleh berstatus `SELESAI` setelah seluruh kriteria penyelesaian pada peta task terkait terpenuhi dan bukti diperiksa. Perubahan file saja tidak membuktikan task selesai; jika perubahan membatalkan hasil audit sebelumnya, buka kembali task terdampak menjadi `PERLU AUDIT` sampai audit ulang lulus.
@@ -182,7 +182,7 @@ Secara default, jangan memasukkan CTA lisan seperti permintaan like/subscribe/ko
 
 ### T11 — Tidak digunakan: pemeriksaan audio
 
-**Tujuan:** mempertahankan ID task T00–T09 dan T11–T19 tanpa menugaskan pemeriksaan media kepada Kilo.
+**Tujuan:** mencatat bahwa pemeriksaan audio tidak termasuk cakupan Kilo Code.
 **Fungsi:** tandai `TIDAK BERLAKU` dengan alasan Kilo Code tidak membuka atau memutar audio. Jangan meminta file, tautan, atau lokasi audio untuk diperiksa.
 **Selesai jika:** task dicatat `TIDAK BERLAKU` dengan alasan tersebut.
 
