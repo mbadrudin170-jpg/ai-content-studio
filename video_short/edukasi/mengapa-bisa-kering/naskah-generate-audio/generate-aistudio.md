@@ -1,6 +1,6 @@
 Style instructions:
 
-The narration must be spoken in Indonesian (Bahasa Indonesia). Use a conversational, friendly documentary tone. Start with curiosity and a hint of surprise; explain the process calmly and clearly, become slightly more serious when discussing groundwater pumping, then end calmly and reassuringly. Keep the pace natural, with brief pauses between ideas.
+Use the selected Google AI Studio voice Riko as the narrator. The spoken narration must be entirely in Indonesian (Bahasa Indonesia). Deliver a clear, confident, friendly documentary explanation for a general audience, with natural conversational phrasing and measured pacing. Open with light curiosity and a hint of surprise, not exaggerated excitement. Explain how rainwater moves through the ground in a calm, easy-to-follow way; pronounce “akuifer” distinctly and do not rush that explanation. Become slightly more serious and deliberate when describing groundwater pumping and the falling water table. Make the relationship between the dropping water level and the pump intake especially clear in the payoff. End calmly and reassuringly, emphasizing that rainfall must reach the aquifer and water withdrawals need to be balanced by recharge. Use subtle changes in intonation and brief natural pauses between ideas. Avoid a newsreader cadence, trailer-like drama, and a flat delivery.
 
 Text:
 
