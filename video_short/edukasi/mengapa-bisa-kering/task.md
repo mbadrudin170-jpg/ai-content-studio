@@ -7,7 +7,7 @@
 - **Format:** YouTube Shorts mandiri
 - **Folder:** video_short/edukasi/mengapa-bisa-kering
 - **Status keseluruhan:** TERHAMBAT — T02 riset GAGAL (`riset-sumber.md` BELUM TERSEDIA; tiga sumber sudah dibuka via webfetch dan DIBACA PENUH: Gramedia/KLHK, FAO, AHDB, mendukung sebagian klaim inti naskah tapi belum tersusun dalam `riset-sumber.md` dengan matriks klaim), T04 naskah GAGAL (format `## Naskah Berstruktur` sudah ada di `naskah.md:3` tapi bagian faktual tergantung T02; bahasa campuran formal/gadungan perlu revisi), T09 audit pra-generate GAGAL, artefak wajib banyak yang BELUM DIISI / BELUM TERSEDIA
-- **Pekerjaan berikutnya:** produksi media sesuai arahan yang telah dikunci, di luar peta task.
+- **Task berikutnya:** T02 — susun `riset-sumber.md` dengan matriks klaim dan bukti yang sudah diperiksa; setelah itu lanjutkan dependensi naskah.
 - **Task terhambat:** T02 (`riset-sumber.md` belum tersedia, klaim inti belum tersusun dalam matriks klaim standar), T03 (`kerangka.md` BELUM TERSEDIA, menunggu T02 dan revisi naskah), T04 (bagian faktual tergantung T02; revisi bahasa/tanda baca membutuhkan keputusan pengguna), T05 (`konsep-audio.md` BELUM DIISI, voice belum dipilih/disetujui), T06 (kedua file TTS 0 byte / BELUM DIISI, menunggu T05), T07 (`arahan-video.md` BELUM DIISI, hanya heading), T08 (`arahan-animasi.md` BELUM DIISI, hanya heading), T09 (audit pra-generate GAGAL), T16 (`metadata-publikasi.md` BELUM TERSEDIA), T19 (field respons penonton kosong / BELUM DIISI)
 - **Dibuat:** 2026-12-27
 - **Terakhir diperbarui:** 27 Desember 2026 (Asia/Jakarta)
