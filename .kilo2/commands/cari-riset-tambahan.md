@@ -1,11 +1,11 @@
 ---
-description: Cari riset tambahan untuk semua konten video short dan video panjang
+description: Cari riset tambahan untuk semua konten video short dan video panjang (hanya tambah baru, tidak mengubah riset lama sebagai pembanding)
 agent: code
 ---
 
 # Cari Riset Tambahan
 
-Command ini melakukan pencarian riset tambahan untuk semua topik konten video short dan video panjang yang sudah ada di repository. Command mencari sumber baru, memverifikasi klaim, dan menyimpan hasil ke file riset topik yang sesuai.
+Command ini melakukan pencarian riset tambahan untuk semua topik konten video short dan video panjang yang sudah ada di repository. Command hanya menambahkan riset baru dan tidak mengubah riset yang sudah ada. Riset lama tetap utuh sebagai pembanding (baseline perbandingan). Command mencari sumber baru, memverifikasi klaim baru, dan menyimpan hasil ke file riset topik yang sesuai tanpa menyentuh entri lama.
 
 ## Argumen dan klarifikasi
 
@@ -39,20 +39,20 @@ Muat skill yang sesuai dengan format konten topik; jika topik mencakup kedua for
 
 Simpan hasil riset tambahan pada file yang sesuai di dalam folder topik konten:
 
-- `riset-sumber.md` — tambahkan baris baru pada tabel "Klaim dan status bukti" untuk setiap klaim terverifikasi baru. Sertakan klaim, status, bukti, batasan, dan sumber utama.
-- `gudang-riset.md` — tambahkan entri `R-XXX` baru dengan format yang sama seperti entri yang sudah ada (ID pertanyaan, jawaban ringkas, temuan dan bukti, sumber).
-- Jika topik menggunakan pola `pertanyaan/Qxx.md` dan `riset/Qxx.answer.md`, buat pasangan baru dengan ID berikutnya setelah nomor terakhir.
-- `daftar-situs-terpercaya.md` — tambahkan situs baru ke tabel utama atau "Situs dalam Proses Verifikasi" jika sumber baru digunakan dan belum terdaftar.
+- `riset-sumber.md` — tambahkan baris baru pada tabel "Klaim dan status bukti" untuk setiap klaim terverifikasi baru. Sertakan klaim, status, bukti, batasan, dan sumber utama. JANGAN mengubah baris yang sudah ada.
+- `gudang-riset.md` — tambahkan entri `R-XXX` baru dengan format yang sama seperti entri yang sudah ada (ID pertanyaan, jawaban ringkas, temuan dan bukti, sumber). ID baru adalah nomor berikutnya setelah entri terakhir. JANGAN mengubah entri `R-XXX` yang sudah ada.
+- Jika topik menggunakan pola `pertanyaan/Qxx.md` dan `riset/Qxx.answer.md`, buat pasangan baru dengan ID berikutnya setelah nomor terakhir. JANGAN mengubah pasangan `Qxx` yang sudah ada.
+- `daftar-situs-terpercaya.md` — tambahkan situs baru ke tabel utama atau "Situs dalam Proses Verifikasi" jika sumber baru digunakan dan belum terdaftar. JANGAN mengubah baris situs yang sudah terdaftar.
 
-Jangan menimpa atau menghapus isi yang sudah ada. Tambahkan catatan baru di bawah entri lama.
+PRINSIP WAJIB: Hanya tambah baru. Jangan menimpa, mengganti, menghapus, atau menyunting isi riset yang sudah ada. Riset lama tetap utuh sebagai pembanding (baseline perbandingan). Tambahkan catatan baru di bawah entri lama tanpa menyentuh entri lama.
 
 ## Alur kerja riset tambahan
 
 1. **Tentukan topik dan folder konten.** 
    - Jika pengguna menyebutkan folder topik spesifik (misalnya `video_short/kapal-kuno-vietnam/`), validasi bahwa folder tersebut benar-benar satu folder proyek konten topik spesifik di bawah `video_short/` atau `video_panjang/`, bukan root kategori itu sendiri.
    - Jika tidak ada folder topik spesifik, daftarkan SEMUA folder topik yang ada di bawah `video_short/` dan `video_panjang/` (setiap subfolder langsung di bawah masing-masing root adalah satu topik). Proses riset akan dijalankan untuk setiap folder topik tersebut secara berurutan, tidak hanya satu yang dipilih.
-2. **Baca riset yang sudah ada.** Pahami klaim yang sudah terverifikasi, sumber yang sudah dibuka, dan kekosongan bukti yang sudah dicatat untuk setiap topik.
-3. **Tentukan riset apa yang diperlukan.** Identifikasi klaim yang perlu ditambahkan, klaim yang perlu diperbarui, atau topik baru yang perlu divalidasi untuk setiap topik.
+2. **Baca riset yang sudah ada (hanya baca, jangan ubah).** Pahami klaim yang sudah terverifikasi, sumber yang sudah dibuka, dan kekosongan bukti yang sudah dicatat untuk setiap topik. Riset yang sudah ada adalah pembanding dan tidak boleh diubah.
+3. **Tentukan riset apa yang diperlukan.** Identifikasi klaim baru yang perlu ditambahkan atau topik baru yang perlu divalidasi untuk setiap topik. Klaim yang sudah ada tidak diperbarui dan tidak diubah.
 4. **Lakukan pencarian web.** Gunakan `websearch` untuk menemukan sumber, lalu `webfetch` untuk membaca isi lengkap halaman sumber. Jangan mengandalkan snippet hasil pencarian.
 5. **Verifikasi setiap klaim.** Sertakan tag klaim yang tepat:
    - `[FAKTA]` — bukti relevan dan memadai.
@@ -61,15 +61,16 @@ Jangan menimpa atau menghapus isi yang sudah ada. Tambahkan catatan baru di bawa
    - `[ILUSTRASI AI]` — visual/animasi/rekonstruksi non-dokumen asli.
 6. **Silangkan sumber.** Untuk berita/peristiwa terkini, utamakan sumber primer dan setidaknya tiga laporan media independen. Jangan anggap dua artikel yang menyalin siaran pers yang sama sebagai dua konfirmasi independen.
 7. **Catat temuan potensial konten.** Di bagian `## Temuan Potensial Konten` (atau setara di `gudang-riset.md`), catat fakta unik, konflik, tokoh, atau sudut cerita lain yang ditemukan saat membaca sumber, terpisah dari jawaban langsung.
-8. **Sinkronkan ke file riset.** Tambahkan klaim baru ke `riset-sumber.md`, entri baru ke `gudang-riset.md`, dan situs baru ke `daftar-situs-terpercaya.md` jika perlu.
+8. **Sinkronkan ke file riset (hanya tambah).** Tambahkan klaim baru ke `riset-sumber.md`, entri baru ke `gudang-riset.md`, dan situs baru ke `daftar-situs-terpercaya.md` jika perlu. JANGAN mengubah baris, entri, atau situs yang sudah ada. Riset lama tetap utuh sebagai pembanding.
 9. **Jangan mengubah `naskah.md` atau `kerangka.md`.** Klaim baru hanya usulan; pemasukan ke naskah memerlukan persetujuan pengguna.
+10. **Jangan mengubah riset yang sudah ada.** Setiap entri riset lama (baris tabel, `R-XXX`, pasangan `Qxx`, baris situs) tetap utuh dan tidak disunting. Riset lama berfungsi sebagai pembanding.
 
 ## Batas tindakan
 
-- Hanya membuat atau memperbarui file riset di folder topik yang sudah dipastikan.
+- Hanya membuat file riset baru dan menambahkan entri baru di folder topik yang sudah dipastikan. Jangan memperbarui atau mengubah entri riset yang sudah ada.
 - Jangan membuat atau mengubah naskah, subtitle, audio, storyboard, prompt video, atau file produksi lain.
 - Jangan memaksakan temuan agar sesuai dengan ide atau naskah yang sudah ada.
-- Jangan menghapus hasil riset lama. Tambahkan catatan bertanggal jika ada pembaruan.
+- Jangan menghapus, menimpa, mengganti, atau menyunting hasil riset lama. Riset lama tetap utuh sebagai pembanding. Tambahkan catatan baru di bawah entri lama tanpa menyentuh entri lama.
 - Jangan commit, push, atau memicu workflow dari command ini.
 - Jangan menyimpan token, password, atau secret pada command.
 
