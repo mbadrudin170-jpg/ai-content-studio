@@ -1,26 +1,30 @@
 # Catatan Revisi — Bagaimana Listrik Dihasilkan
 
-## Revisi 28 Desember 2026
+## Revisi 28 Desember 2026 — Penyederhanaan untuk audiens awam
 
 ### Masukan dan masalah
-- Pengguna menilai draf sebelumnya belum cukup friendly dan masih terasa seperti penjelasan buku pelajaran.
-- Pengguna menilai kata penghubung "tapi" terlalu umum sebagai kebiasaan kreator; ciri tutur perlu dibangun dari alur gagasan, bukan sekadar mengganti kata dengan sinonim.
-- Riset tambahan menemukan bahwa magnet bukan sumber arus mandiri: induksi terjadi karena gerakan relatif magnet dan kumparan. Contoh rotor pembawa magnet juga harus dibatasi sebagai salah satu desain generator.
+- Pengguna ingin naskah dapat dipahami penonton awam, bukan hanya orang yang sudah mengenal istilah kelistrikan.
+- Versi sebelumnya memakai istilah seperti rotor, kumparan, medan magnet, bergerak relatif, arus searah/bolak-balik, inverter, dan transformator tanpa penjelasan yang cukup.
+- Penjelasan teknis harus tetap benar, tetapi istilah diperkenalkan saat dibutuhkan dan langsung diterangkan dengan kata sehari-hari.
 
 ### Perubahan yang diterapkan
-- Hook diarahkan langsung ke hubungan putaran turbin dan generator.
-- Penjelasan generator diubah menjadi contoh satu desain, lalu menjelaskan peran gerakan relatif magnet-kumparan dan induksi elektromagnetik.
-- Urutan penjelasan dibuat lebih lisan dan bertahap; transisi menghubungkan ide tanpa mengandalkan satu kata penghubung berulang.
-- Bagian air/angin, panel surya, transformator, dan payoff diselaraskan dengan naskah master.
-- `riset-sumber.md` mencatat K10 sebagai temuan yang digunakan, sedangkan `kerangka.md` disesuaikan dengan naskah revisi.
+- Menjelaskan turbin melalui bilah yang didorong aliran uap, serta menjelaskan poros sebagai batang penghubung turbin dan generator.
+- Mengganti istilah kumparan menjadi gulungan kawat dan menerangkan bahwa kawat dililit berkali-kali.
+- Menjelaskan medan magnet sebagai pengaruh magnet di sekitarnya.
+- Menjelaskan bahwa listrik muncul ketika posisi magnet dan gulungan berubah satu sama lain; perubahan medan magnet yang melewati gulungan menghasilkan listrik. Konfigurasi magnet berputar tetap dibatasi sebagai salah satu jenis generator.
+- Menjelaskan arus searah sebagai listrik yang mengalir satu arah dan arus bolak-balik sebagai arus yang arah alirannya berubah-ubah.
+- Menjelaskan transformator berdasarkan fungsinya mengubah tegangan.
+- Menyelaraskan kerangka, TTS AI Studio, TTS ElevenLabs, dan kutipan storyboard. Arahan visual diarahkan ke footage dokumenter dan diagram sederhana, bukan animasi 3D kompleks.
 
 ### Pemeriksaan dan hasil
-- Naskah dibaca ulang untuk kejelasan saat didengar, bentuk kalimat, transisi, pengenalan istilah teknis, ritme, struktur mikro, hubungan sebab-akibat, dan payoff.
-- Klaim bahwa magnet diam relatif terhadap kumparan tidak menginduksi arus didukung EIA dan OpenStax; contoh rotor pembawa magnet dibatasi sebagai satu konfigurasi.
-- Naskah master dan kerangka kini selaras. T04 ditandai selesai dan NASKAH_FINAL.
-- Teks TTS lama belum diselaraskan ulang; arahan visual masih perlu kutipan/timing baru dan tetap belum lengkap. T05–T09 tetap menghambat kesiapan generate.
+- Naskah master berisi 222 kata narasi, tidak termasuk label segmen.
+- Teks TTS ElevenLabs dan gabungan bagian Text AI Studio sama persis dengan naskah master setelah label fungsi dipisahkan.
+- Kerangka memuat urutan penjelasan dan estimasi durasi sekitar 90–100 detik.
+- Kutipan storyboard diselaraskan dengan narasi terbaru; prompt footage/keyframe per adegan masih belum lengkap sehingga T07 tetap GAGAL.
+- Riset yang sudah ada mendukung klaim teknis yang dipertahankan; tidak ada klaim faktual baru yang memerlukan penambahan sumber.
+- Belum ada audio yang digenerate/didengarkan dan belum ada visual/video yang digenerate atau diperiksa.
 
 ### Evaluasi yang belum tersedia
-- Belum ada pengujian audio, visual, atau hasil render.
-- Belum ada data retensi atau respons penonton untuk menilai apakah versi tutur baru lebih efektif.
-- Dampak revisi terhadap kemudahan pemahaman baru dapat dinilai setelah uji dengar/umpan balik atau publikasi.
+- Tingkat pemahaman nyata belum diuji kepada penonton awam.
+- Kelancaran TTS dan durasi aktual belum diverifikasi melalui audio.
+- Keterbacaan visual dan kecocokan footage belum dapat dinilai sebelum aset tersedia.
