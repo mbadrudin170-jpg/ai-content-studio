@@ -64,7 +64,7 @@ Sekitar 60–75 detik. Ini masih perkiraan berdasarkan dokumen produksi, bukan d
 
 Teks caption pra-produksi tersedia di `subtitle-caption.md`: 227 kata, 70 unit, maksimal empat kata per baris. Teks, urutan, ejaan, dan tanda baca telah dicocokkan dengan naskah master serta kedua file TTS.
 
-**Belum siap ditetapkan untuk publikasi:** timestamp dan sinkronisasi menunggu audio final. Posisi vertikal juga menunggu keputusan safe-zone karena ada konflik standar internal: arahan visual topik membatasi 40% area terbawah, sedangkan skill video pendek menyebut 20% area terbawah. Tidak ada angka yang dipilih sepihak. Keputusan diperlukan sebelum layout caption final.
+**Posisi caption ditetapkan:** untuk Shorts, gunakan zona 30–40% bagian terbawah frame. Timestamp dan sinkronisasi tetap menunggu audio final; posisi final harus menghindari tombol/UI platform dan objek utama.
 
 ## Bahasa
 
@@ -76,4 +76,4 @@ Bahasa Indonesia.
 
 ## Status
 
-**METADATA UTAMA SELESAI; T16 TERTUNDA pada keputusan safe-zone caption.** Judul utama, deskripsi utama, alternatif, hashtag, kategori, playlist, dan keputusan tidak mengisi Tag telah ditetapkan. Dokumen belum berarti video siap dipublikasikan: caption masih menunggu keputusan safe-zone serta audio final, dan T09 audit pra-generate belum dijalankan.
+**T16 SELESAI untuk metadata draft.** Judul utama, deskripsi utama, alternatif, hashtag, kategori, playlist, keputusan tidak mengisi Tag, serta standar posisi caption Shorts 30–40% bagian terbawah telah ditetapkan. Dokumen ini tidak berarti video siap dipublikasikan: timestamp/sinkronisasi caption masih menunggu audio final dan T09 audit pra-generate belum dijalankan.
