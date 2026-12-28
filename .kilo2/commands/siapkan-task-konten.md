@@ -6,7 +6,7 @@ description: Membuat atau memperbarui task.md sebagai peta kerja sebelum produks
 
 ## Tujuan dan batas tugas
 
-Menyiapkan satu file `task.md` pada folder setiap konten sebagai peta jalan SOP produksi YouTube Shorts. Command mengidentifikasi target konten, membuat atau memperbarui task yang berlaku dari peta kanonis T00–T09 dan T16, menginventarisasi artefak, menentukan status awal secara konservatif, dan menunjukkan pekerjaan berikutnya.
+Menyiapkan satu file `task.md` pada folder setiap konten sebagai peta jalan SOP produksi YouTube Shorts. Command mengidentifikasi target konten, membuat atau memperbarui task yang berlaku dari peta kanonis T00–T08 dan T16, menginventarisasi artefak, menentukan status awal secara konservatif, dan menunjukkan pekerjaan berikutnya.
 
 Command ini hanya menyiapkan dan mengelola task. Jangan menulis naskah, memperbaiki riset, membuat arahan visual, men-generate audio/video, mengedit, mengunggah, atau memublikasikan konten.
 
@@ -40,7 +40,7 @@ Sebelum menyalin file, pastikan skill pemeliharaan-template telah memeriksa selu
 2. Buat `task.md` pada folder target.
 3. Isi identitas hanya dari informasi yang tersedia: topik, kategori, format, path, tanggal, dan status.
 4. Isi brief hanya bila keputusan dapat ditelusuri. Jika belum, biarkan placeholder dan tandai T01 belum selesai.
-5. Tambahkan task yang berlaku menurut peta kanonis (T00–T09 dan T16) beserta status, artefak/bukti, dan dependensinya. Task yang tidak berlaku ditandai TIDAK BERLAKU dengan alasan.
+5. Tambahkan task yang berlaku menurut peta kanonis (T00–T08 dan T16) beserta status, artefak/bukti, dan dependensinya. Task yang tidak berlaku ditandai TIDAK BERLAKU dengan alasan.
 6. Tandai T00 SELESAI hanya setelah target dan task.md berhasil disiapkan. Task lain tidak otomatis selesai.
 
 ### Jika sudah tersedia
@@ -48,7 +48,7 @@ Sebelum menyalin file, pastikan skill pemeliharaan-template telah memeriksa selu
 1. Baca file secara lengkap.
 2. Pertahankan status, brief, keputusan, bukti, dan catatan pengguna.
 3. Jangan mengganti seluruh file dengan template. Tambahkan task yang benar-benar hilang tanpa menghapus catatan lama.
-4. Jika struktur berbeda dari T00–T09 dan T16, petakan informasi terlebih dahulu dan jelaskan perbedaannya.
+4. Jika struktur berbeda dari T00–T08 dan T16, petakan informasi terlebih dahulu dan jelaskan perbedaannya.
 5. Jangan masukkan produksi media, editing, subtitle/caption, atau publikasi sebagai task bernomor. Teks caption dapat disiapkan sebagai bagian dari metadata T16 bila diperlukan.
 6. Ubah status SELESAI hanya setelah konfirmasi pengguna atau bukti teks yang memang dapat diperiksa Kilo.
 
@@ -66,7 +66,6 @@ Sebelum menyalin file, pastikan skill pemeliharaan-template telah memeriksa selu
 
 - Artefak ada tetapi belum diperiksa: `PERLU AUDIT`.
 - Artefak wajib belum tersedia: `BELUM DIMULAI`.
-- Status hasil media di luar repository belum dikonfirmasi pengguna: `BELUM DIVERIFIKASI`; jangan membuka atau memeriksa berkas media.
 - Task tidak relevan: `TIDAK BERLAKU` dengan alasan.
 - Jangan menandai SELESAI hanya karena file/folder ditemukan.
 
@@ -79,11 +78,9 @@ Periksa khusus:
 - T05: `konsep-audio.md` dan keputusan voice.
 - T06: file provider di `naskah-generate-audio/`.
 - T07–T08: `generate-video/arahan-video.md` dan `arahan-animasi.md`.
-- T09: hasil audit `/audit-konten` terbaru.
 - Produksi media dan editing berlangsung di luar peta task. Kilo tidak membuka atau memeriksa media hasil produksi. Caption dapat disiapkan di luar peta task atau disertakan dalam metadata T16.
 - T16: `metadata-publikasi.md`.
 
-Jangan mengklaim telah memeriksa aset lokal yang tidak dapat diakses. Catat keterbatasannya pada task terkait.
 
 ## Urutan dan dependensi
 
@@ -92,12 +89,11 @@ Jangan mengklaim telah memeriksa aset lokal yang tidak dapat diakses. Catat kete
 3. T02 melakukan riset awal; T03 menyusun kerangka; T04 membuat draf naskah.
 4. Setelah draf tersedia, T02 diulang untuk riset tambahan. Tambahkan bukti/temuan yang benar-benar diperiksa ke riset-sumber.md yang sama, cocokkan sumber pada kerangka, dan sampaikan rekomendasi apakah naskah perlu ditambah/diperjelas/dikoreksi. Jangan mengubah naskah sebelum pengguna menyetujui usulan.
 5. Setelah keputusan rekomendasi selesai, T04 mengaudit dan memfinalkan naskah memakai skill naskah.
-6. T05 menetapkan voice; T06 menyiapkan seluruh teks TTS dan mengauditnya dengan skill audio-voice-over.
-7. Setelah T06 lulus, T07 menyusun/mengaudit arahan video; setelah T07 lulus, T08 menyusun/mengaudit arahan animasi/audio.
-8. T16 menyiapkan metadata draft (termasuk caption bila diperlukan) sebelum T09.
-9. Setelah T09 LULUS, produksi media, editing, dan publikasi dilakukan di luar peta task sesuai kebutuhan.
+6. T05 menetapkan voice bila diperlukan; T06 menyiapkan input TTS.
+7. T07 menyusun storyboard; T08 menyusun arahan animasi/audio sebagai dokumen pendukung.
+8. T16 menyiapkan metadata draft dan caption bila diperlukan.
+9. Produksi media dan editing dilakukan di luar peta task sesuai instruksi pengguna.
 
-Teks caption dapat disiapkan dari naskah master atau teks TTS. Pemeriksaan timing dan sinkronisasi terhadap audio final dilakukan pengguna/operator atau alat yang mampu; Kilo hanya memeriksa kata/ejaan sebagai teks.
 
 ## Format laporan
 
