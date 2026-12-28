@@ -6,82 +6,69 @@
 - **Kategori:** Edukasi.
 - **Format:** YouTube Shorts mandiri, vertikal 9:16.
 - **Audiens:** Penonton umum tanpa latar belakang teknik elektro.
-- **Satu pesan utama:** Pembangkit mengubah sumber energi menjadi listrik melalui beberapa teknologi; generator berputar adalah salah satu cara utama, sedangkan panel fotovoltaik mengubah cahaya langsung menjadi listrik.
-- **Durasi target:** Sekitar 60–75 detik, mengikuti kenyamanan narasi dan ruang visual.
-- **Status:** Naskah master revisi telah diterapkan dan kerangka diselaraskan; T04 selesai. File TTS serta arahan visual/audio masih perlu diselaraskan dan diaudit ulang.
+- **Satu pesan utama:** Sumber energi yang berbeda dapat diubah menjadi listrik melalui teknologi yang berbeda; generator mengubah gerakan menjadi listrik, sedangkan panel fotovoltaik mengubah cahaya langsung menjadi listrik.
+- **Durasi target:** Sekitar 90–100 detik. Penjelasan istilah sengaja diberi ruang agar dapat dipahami saat didengar sekali.
+- **Status:** Naskah master telah direvisi untuk audiens awam. Teks TTS diselaraskan secara tekstual; arahan visual harus diperbarui dan diaudit sebelum produksi.
 - **Sumber naskah:** Topik baru, bukan clipping dari video panjang.
 
 ## Alasan penonton perlu menonton
 
-Penonton dapat memahami hubungan antara putaran turbin, generator, panel surya, dan jaringan listrik yang akhirnya menyalurkan listrik ke rumah.
+Penonton dapat memahami bagaimana gerakan mesin menghasilkan listrik, mengapa air dan angin juga bisa memutar turbin, bagaimana panel surya bekerja dengan cara berbeda, serta bagaimana listrik dikirim sampai ke rumah.
 
 ## Struktur cerita
 
 ### 1. Hook — Putaran turbin menjadi listrik
-
-- **Tujuan:** Menimbulkan rasa ingin tahu tentang bagaimana gerakan turbin dapat menghasilkan listrik.
-- **Narasi:** Bagaimana putaran turbin bisa berubah menjadi listrik? Jawabannya ada di dalam generator.
-- **Durasi perkiraan:** 0–6 detik.
-- **Klaim terkait:** Generator mengubah energi mekanis menjadi listrik.
+- **Tujuan:** Memunculkan rasa ingin tahu tentang hubungan gerakan turbin dan listrik.
+- **Narasi:** Bagaimana putaran turbin bisa menghasilkan listrik? Jawabannya ada di dalam generator.
+- **Durasi:** 0–5 detik.
+- **Klaim:** Generator mengubah energi gerak menjadi listrik.
 
 ### 2. Pembangkit listrik tenaga uap
-
-- **Tujuan:** Memberi contoh jalur pembangkitan yang mudah divisualisasikan.
-- **Narasi:** Panas membuat air berubah menjadi uap bertekanan. Uap mendorong turbin sampai berputar, lalu porosnya menggerakkan generator. Panas dapat berasal dari pembakaran bahan bakar atau reaksi nuklir di dalam reaktor.
-- **Durasi perkiraan:** 6–20 detik.
-- **Klaim terkait:** Turbin uap dan generator.
+- **Tujuan:** Memberi contoh proses pembangkitan yang mudah dibayangkan dan menjelaskan istilah turbin serta poros.
+- **Narasi:** Panas mengubah air menjadi uap. Uap mendorong bilah-bilah pada turbin, yaitu mesin yang berputar saat terkena aliran uap. Putaran turbin diteruskan lewat poros, yaitu batang yang menghubungkan turbin dengan generator. Generator mengubah gerakan itu menjadi listrik. Panas dapat berasal dari pembakaran bahan bakar atau reaksi nuklir di dalam reaktor.
+- **Durasi:** 5–25 detik.
+- **Klaim:** Turbin uap, poros, generator, dan sumber panas.
 
 ### 3. Cara kerja generator
-
-- **Tujuan:** Menjelaskan bahwa magnet bukan sumber arus mandiri dan gerakan relatif magnet-kumparan memicu induksi.
-- **Narasi:** Pada salah satu desain generator, rotor membawa magnet yang berputar di dekat kumparan kawat. Magnetnya sendiri tidak menghasilkan arus. Arus muncul ketika magnet dan kumparan bergerak relatif, sehingga medan magnet yang menembus kumparan berubah. Proses ini disebut induksi elektromagnetik.
-- **Durasi perkiraan:** 20–39 detik.
-- **Klaim terkait:** Induksi elektromagnetik pada generator.
+- **Tujuan:** Menjelaskan gulungan kawat, medan magnet, gerakan relatif, dan induksi tanpa mengasumsikan penonton memahami istilah teknik.
+- **Narasi:** Pada salah satu jenis generator, magnet berputar di dekat gulungan kawat. Gulungan ini dibuat dengan melilitkan kawat berkali-kali. Pengaruh magnet di sekitarnya disebut medan magnet. Magnet saja belum menghasilkan arus. Listrik baru muncul saat magnet dan gulungan bergerak terhadap satu sama lain. Gerakan itu membuat medan magnet yang melewati gulungan berubah. Proses ini disebut induksi elektromagnetik.
+- **Durasi:** 25–49 detik.
+- **Klaim:** Induksi elektromagnetik; contoh rotor pembawa magnet dibatasi sebagai salah satu desain.
 
 ### 4. Turbin air dan angin
+- **Tujuan:** Menunjukkan bahwa turbin dapat digerakkan oleh sumber aliran selain uap.
+- **Narasi:** Turbin tidak selalu digerakkan uap. Air yang mengalir bisa memutar turbin di pembangkit listrik tenaga air. Angin juga bisa memutar turbin angin.
+- **Durasi:** 49–59 detik.
+- **Klaim:** Turbin hidroelektrik dan turbin angin.
 
-- **Tujuan:** Menunjukkan bahwa tidak semua turbin harus digerakkan uap.
-- **Narasi:** Air yang mengalir dan angin dapat memutar turbin secara langsung.
-- **Durasi perkiraan:** 39–45 detik.
-- **Klaim terkait:** Turbin hidroelektrik dan turbin angin.
-
-### 5. Jalur berbeda: panel surya
-
-- **Tujuan:** Mengoreksi anggapan bahwa semua pembangkit membutuhkan turbin.
-- **Narasi:** Panel surya punya cara berbeda. Sel fotovoltaik mengubah cahaya matahari langsung menjadi listrik arus searah. Inverter lalu mengubahnya menjadi arus bolak-balik.
-- **Durasi perkiraan:** 45–54 detik.
-- **Klaim terkait:** Efek fotovoltaik dan fungsi inverter.
+### 5. Panel surya
+- **Tujuan:** Memperlihatkan jalur pembangkitan yang tidak menggunakan turbin dan menjelaskan AC/DC secara sederhana.
+- **Narasi:** Panel surya bekerja dengan cara berbeda. Sel di dalam panel mengubah cahaya matahari menjadi listrik arus searah, yaitu listrik yang mengalir satu arah. Inverter mengubahnya menjadi arus bolak-balik, yang arah alirannya berubah-ubah.
+- **Durasi:** 59–73 detik.
+- **Klaim:** Efek fotovoltaik dan fungsi inverter.
 
 ### 6. Dari pembangkit ke rumah
-
-- **Tujuan:** Menutup alur dari pembangkitan ke penggunaan.
-- **Narasi:** Listrik yang dihasilkan masih harus dikirim ke pengguna. Transformator menaikkan tegangan agar pengiriman jarak jauh lebih efisien, lalu menurunkannya sebelum listrik masuk ke jaringan distribusi menuju rumah.
-- **Durasi perkiraan:** 54–64 detik.
-- **Klaim terkait:** Jaringan listrik dan transformator.
+- **Tujuan:** Menjelaskan mengapa tegangan dinaikkan untuk pengiriman jauh lalu diturunkan sebelum listrik dibagikan.
+- **Narasi:** Listrik kemudian dikirim melalui kabel. Transformator adalah alat yang mengubah tegangan listrik. Alat ini menaikkan tegangan agar listrik lebih efisien dikirim jauh, lalu menurunkannya lagi sebelum listrik dibagikan ke rumah.
+- **Durasi:** 73–89 detik.
+- **Klaim:** Jaringan listrik dan transformator.
 
 ### 7. Payoff
+- **Tujuan:** Menyatukan perbedaan jalur pembangkitan dalam kesimpulan yang mudah diingat.
+- **Narasi:** Sumbernya bisa panas, air, angin, atau cahaya matahari. Cara mengubahnya menjadi listrik berbeda-beda. Hasil akhirnya sama: listrik yang kita gunakan setiap hari.
+- **Durasi:** 89–98 detik.
 
-- **Tujuan:** Merangkum perbedaan jalur pembangkitan dan hasil akhirnya bagi pengguna.
-- **Narasi:** Sumbernya bisa panas, air, angin, atau cahaya matahari. Jalurnya berbeda. Hasil akhirnya: listrik yang bisa kita gunakan.
-- **Durasi perkiraan:** 64–73 detik.
-
-## Fakta kunci yang harus dijaga
-
+## Fakta kunci dan batasan
 1. Generator mengubah energi mekanis menjadi energi listrik melalui induksi elektromagnetik.
 2. Magnet bukan sumber arus mandiri; gerakan relatif magnet dan kumparan mengubah fluks magnetik dan menginduksi tegangan/arus pada rangkaian.
-3. Pada pembangkit listrik tenaga uap, panas digunakan untuk menghasilkan uap yang memutar turbin.
-4. Panas untuk menghasilkan uap dapat berasal dari pembakaran bahan bakar maupun reaksi nuklir; jangan menggambarkan reaktor nuklir sebagai pembakaran batu bara atau gas.
-5. Turbin hidroelektrik dan angin dapat digerakkan langsung oleh air atau udara yang bergerak.
-6. Sel fotovoltaik mengubah cahaya langsung menjadi listrik arus searah; proses ini tidak memerlukan turbin.
-7. Inverter mengubah arus searah dari panel surya menjadi arus bolak-balik.
+3. Contoh rotor pembawa magnet adalah salah satu desain, bukan konfigurasi universal semua generator.
+4. Pada pembangkit listrik tenaga uap, panas menghasilkan uap yang mendorong turbin dan poros menggerakkan generator.
+5. Panas dapat berasal dari pembakaran bahan bakar atau reaksi nuklir; reaksi nuklir jangan divisualisasikan sebagai pembakaran bahan bakar fosil.
+6. Air dan angin dapat memutar turbin.
+7. Sel fotovoltaik mengubah cahaya langsung menjadi listrik arus searah tanpa turbin; inverter mengubahnya menjadi arus bolak-balik.
 8. Transformator menaikkan atau menurunkan tegangan pada tahap berbeda dalam jaringan.
+9. Jangan menambahkan angka tegangan, frekuensi, kapasitas, bauran energi Indonesia, atau klaim efisiensi tanpa sumber yang sesuai.
+10. Istilah teknis harus dijelaskan saat pertama kali muncul; jangan menumpuk definisi atau mengubah narasi menjadi daftar pelajaran.
 
-## Batasan
-
-- Jangan menyatakan semua pembangkit memakai turbin atau generator berputar; fotovoltaik adalah pengecualian penting.
-- Jangan mencampuradukkan pembangkit listrik tenaga surya fotovoltaik dengan pembangkit listrik tenaga surya termal.
-- Jangan menyebut persentase bauran listrik Amerika Serikat sebagai data Indonesia.
-- Jangan menambahkan angka tegangan transmisi, frekuensi jaringan, kapasitas pembangkit, atau bauran energi Indonesia tanpa sumber Indonesia yang sesuai.
-- Hindari penjelasan teknis terlalu rinci tentang desain rotor, stator, jenis semikonduktor, atau konfigurasi jaringan yang tidak diperlukan untuk pesan utama.
-- Media hasil generate disimpan lokal di luar repository; folder ini hanya berisi materi teks dan dokumentasi produksi.
-- Tidak ada CTA wajib; penutup menyelesaikan penjelasan secara alami.
+## Arah visual
+Utamakan foto dokumentasi, footage pembangkit, turbin air/angin, panel surya, jaringan listrik, dan rumah. Gunakan diagram generator sederhana hanya untuk menjelaskan bagian dalam mesin dan gerakan magnet terhadap gulungan. Hindari ketergantungan pada animasi 3D kompleks.
