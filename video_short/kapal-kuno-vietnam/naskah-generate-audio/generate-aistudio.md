@@ -1,50 +1,47 @@
-# Setiap segmen naskah wajib memiliki Style instructions sebelum Text.
-
 Style instructions:
 
-Speak in Indonesian with natural Indonesian pronunciation. Use a friendly, clear documentary tone that is easy for a general audience to understand on first listen. Keep the opening curious but conversational; lightly emphasize the two structures and their length. Avoid academic or sensational delivery.
+Speak in Indonesian with natural Indonesian pronunciation. Use a curious, conversational documentary delivery. Make the discovery and the two structures' individual length clear, then let the final question land with a brief pause. Keep the tone intriguing but not sensational.
 
 Text:
 
-Di dasar sebuah kolam ikan di Vietnam, ditemukan dua struktur kayu berbentuk badan kapal. Masing-masing panjangnya lebih dari 16 meter. Keduanya tersusun hampir sejajar. Namun, apakah keduanya bagian dari satu kapal? Temuan ini berada di Bac Ninh, wilayah pedalaman Vietnam. Para peneliti menguji kayunya dengan metode radiokarbon, yaitu cara memperkirakan usia bahan seperti kayu. Hasil dari dua laboratorium di Australia dan Jepang memperkirakan kayu itu berasal dari abad kedua hingga ketiga Masehi. Hasil tersebut diumumkan dalam konferensi arkeologi pada Desember 2026.
+Di Vietnam, arkeolog menemukan dua struktur kayu berbentuk badan kapal di dasar kolam ikan. Masing-masing panjangnya lebih dari 16 meter. Tapi, apakah keduanya sebenarnya bagian dari satu kapal?
 
 Style instructions:
 
-Speak in Indonesian with natural Indonesian pronunciation. Explain the radiocarbon method in a simple, conversational way. Keep the reported date range clearly framed as an estimate for the wood, not an exact date for the boat. Pronounce Bac Ninh and the century range carefully.
+Speak in Indonesian with natural Indonesian pronunciation. Explain the location and radiocarbon dating in a clear, accessible way. Briefly clarify that radiocarbon dating estimates the age of organic material. Emphasize that the result estimates the age of the wood, not an exact construction date for the vessel.
 
 Text:
 
-Menurut klasifikasi sementara Institut Arkeologi Vietnam, dasar setiap struktur dibuat dari batang pohon yang bagian tengahnya dikeruk, mirip membuat lesung. Sisi badannya kemudian ditinggikan dengan papan kayu. Papan-papan itu disatukan melalui sambungan: bagian kayu masuk ke lubang, lalu dikunci dengan pasak kayu.
+Temuan ini berada di Bac Ninh, wilayah pedalaman Vietnam. Kayunya kemudian diuji menggunakan metode radiokarbon, yaitu metode untuk memperkirakan usia bahan organik. Hasil dari dua laboratorium independen di Australia dan Jepang, yang dilaporkan pada konferensi 22 Desember 2026, memperkirakan kayu tersebut berasal dari abad kedua hingga ketiga Masehi.
 
 Style instructions:
 
-Speak in Indonesian with natural Indonesian pronunciation. Deliver the construction explanation slowly and clearly for listeners with no archaeology background. Make the dug-out tree trunk and added wooden sides easy to picture. Explain the wood joint in plain language without adding technical detail.
+Speak in Indonesian with natural Indonesian pronunciation. Describe the construction slowly and concretely so listeners can picture a tree trunk hollowed out like a mortar, with planks raising its sides. Explain the joint in everyday language. Keep the classification attributed as provisional to the Vietnam Institute of Archaeology.
 
 Text:
 
-Teknik pembuatannya mulai terlihat. Namun, bentuk dan hubungan kedua struktur ini masih belum jelas. Sebagian ahli menduga keduanya merupakan dua bagian yang dipakai bersama dalam satu kapal. Tetapi, dugaan itu belum menjadi kesimpulan. Sisa-sisa yang ditemukan juga mengisyaratkan pernah ada bagian tambahan di atasnya. Bagian itu sudah hilang.
+Menurut klasifikasi sementara Institut Arkeologi Vietnam, masing-masing lambung dibuat dari batang pohon besar yang bagian tengahnya dikeruk, mirip lesung. Bagian sisinya kemudian ditinggikan menggunakan papan kayu. Sambungannya dibuat dengan teknik tonjolan dan lubang yang dikunci memakai pasak kayu. Peneliti juga menemukan sejumlah komponen penguat di bagian dalam.
 
 Style instructions:
 
-Speak in Indonesian with natural Indonesian pronunciation. Keep a curious but measured tone. Clearly present the idea that both structures may have worked together as an unconfirmed interpretation, not a proven conclusion. Pause gently around what remains unknown.
+Speak in Indonesian with natural Indonesian pronunciation. Build curiosity while carefully distinguishing the competing interpretations. Make clear that the pontoon interpretation is attributed to some experts, while the Institute's dugout-with-raised-plank-sides classification is provisional. Do not imply that the two structures are proven parts of one vessel. Slow down slightly when explaining what remains unknown.
 
 Text:
 
-Di dalam kedua struktur ditemukan lebih dari lima ribu potongan biji, buah, dan bahan tumbuhan. Namun, temuan itu belum membuktikan bahwa kedua struktur tersebut pernah dipakai untuk mengangkut barang. Kegunaan kapal ini juga belum diketahui. Ada dugaan kapal tersebut dipakai untuk upacara atau kegiatan keagamaan, tetapi dugaan itu belum terbukti.
+Tapi, justru di sinilah misterinya. Ada ahli yang menafsirkan susunannya menyerupai ponton. Sementara itu, Institut Arkeologi Vietnam mengklasifikasikannya sementara sebagai perahu lesung dengan sisi yang ditinggikan papan. Kedua lambung memang ditemukan hampir sejajar. Namun, bagaimana hubungan keduanya dalam bentuk kapal aslinya masih belum dipastikan. Komponen yang tersisa juga menunjukkan kemungkinan pernah ada struktur di bagian atas, tetapi bagian itu sudah hilang.
 
 Style instructions:
 
-Speak in Indonesian with natural Indonesian pronunciation. Clearly emphasize more than five thousand plant fragments, then explain simply that this does not prove they were cargo. Avoid academic or overly dramatic delivery.
+Speak in Indonesian with natural Indonesian pronunciation. Deliver the evidence and uncertainty in a measured, thoughtful tone. Give gentle emphasis to more than five thousand plant fragments, then clearly state that this does not establish a cargo or transport function. Present ceremonial or religious use only as an unconfirmed hypothesis.
 
 Text:
 
-Para peneliti mengusulkan agar lokasi penemuan ini dilindungi sebagai peninggalan sejarah nasional. Penelitian lanjutan diharapkan bisa mendukung pengajuan situs ke daftar Warisan Dunia UNESCO. Namun, pengakuan resmi belum diberikan.
+Di dalam lambung ditemukan lebih dari lima ribu fragmen biji, buah, dan bahan tumbuhan. Namun, temuan ini belum cukup untuk memastikan bahwa kapal tersebut digunakan mengangkut barang. Fungsi kapal ini pun masih menjadi perdebatan. Penggunaan untuk kegiatan seremonial atau keagamaan pernah diajukan sebagai hipotesis, tetapi belum terbukti.
 
 Style instructions:
 
-Speak in Indonesian with natural Indonesian pronunciation. Present the protection proposal and possible UNESCO process calmly. Make clear that official recognition has not been granted. End reflectively, emphasizing that the relationship and complete shape remain unanswered.
+Speak in Indonesian with natural Indonesian pronunciation. End in a reflective but engaging documentary tone. Revisit the central mystery without sounding conclusive. Give the final sentence a calm, deliberate cadence.
 
 Text:
 
-Kedua struktur itu terbukti dibuat dengan teknik kayu yang canggih pada abad kedua atau ketiga Masehi. Apakah keduanya satu kapal atau dua bagian yang berbeda, temuan ini sudah mengubah pemahaman kita tentang perdagangan laut Vietnam kuno.
-
+Jadi, kita sudah mendapat gambaran tentang teknik pembuatan dan perkiraan usia kayu kapal ini. Tetapi, apakah dua lambung tersebut membentuk satu kapal, seperti apa bentuk lengkapnya, dan untuk apa sebenarnya digunakan? Sampai sekarang, jawabannya masih menunggu penelitian lebih lanjut.
