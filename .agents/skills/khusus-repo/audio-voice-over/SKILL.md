@@ -67,6 +67,14 @@ Wajib dibaca dan diterapkan ketika:
 
 Catatan: jangan memakai referensi `tag_voice.md` di root; file itu sudah tidak ada dan bukan sumber resmi.
 
+## Aturan wajib
+
+1. Skill `audio-voice-over` wajib dimuat dan dibaca sebelum mengedit, menyusun, atau merevisi berkas TTS apa pun, termasuk `generate-aistudio.md` dan `generate-elevenlabs.md`.
+2. Setiap segmen naskah di `generate-aistudio.md` wajib memiliki `Style instructions:` sebelum `Text:`; segmen tanpa style dianggap belum lengkap dan pekerjaan tidak boleh diakhiri.
+3. Setiap segmen di `generate-elevenlabs.md` wajib dimulai dengan tag style inline (contoh: `[curious]`, `[intrigued]`, `[thoughtful]`) yang sesuai dengan nada segmen tersebut.
+4. Sebelum pekerjaan TTS dianggap selesai, wajib memverifikasi bahwa setiap segmen di semua file provider pada topik tersebut memiliki style sesuai formatnya. Hasil verifikasi harus dilaporkan.
+5. Jika style per segmen tidak dapat dipenuhi karena keterbatasan model atau provider, hentikan pekerjaan dan laporkan keterbatasan tersebut kepada pengguna sebelum melanjutkan.
+
 ## Aturan khusus Google AI Studio
 
 - **Voice/Speaker:** identitas suara ditentukan melalui kontrol Voice/Speaker pada UI Google AI Studio. Jangan menulis nama voice di `Style instructions:` dengan maksud memilih speaker; prompt style tidak menggantikan kontrol tersebut. Saat membuat beberapa generasi terpisah, pilih voice yang sama pada setiap generasi.

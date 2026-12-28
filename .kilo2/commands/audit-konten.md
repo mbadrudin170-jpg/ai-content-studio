@@ -54,6 +54,23 @@ Sebelum membuat atau memeriksa file:
 5. Gunakan `.agents/skills/khusus-repo/render-animasi-cairo/SKILL.md` hanya jika materi menggunakan atau merujuk Cairo/renderer Python.
 6. Jangan mengandalkan ingatan, ringkasan percakapan, label `FINAL`/`LULUS`, atau audit sebelumnya sebagai pengganti pemeriksaan aktual.
 7. Jika skill atau referensi wajib tidak dapat dibaca setelah mencoba cara yang tersedia, catat path dan kendalanya. Tahap yang bergantung pada referensi tersebut tidak boleh dinyatakan `LULUS`.
+8. Setiap file yang diaudit wajib dicantumkan skill pengaturnya. Peta file ke skill pengatur:
+
+| File / area yang diaudit            | Skill pengatur (wajib dimuat dan diterapkan)                              |
+| ----------------------------------- | ------------------------------------------------------------------------- |
+| `task.md` (T00–T09 dan T16)         | `.agents/skills/video-production/manajemen-task-konten/SKILL.md`          |
+| `riset-sumber.md` (Tahap 1)         | `.agents/skills/khusus-repo/verifikasi-fakta-dan-sumber/SKILL.md`         |
+| `naskah.md` (Tahap 2)               | `.agents/skills/khusus-repo/naskah/SKILL.md`                              |
+| `kerangka.md` (Tahap 3)             | `.agents/skills/khusus-repo/produksi-video-konsisten/SKILL.md`            |
+| `konsep-audio.md` + keputusan voice | `.agents/skills/khusus-repo/audio-voice-over/SKILL.md`                    |
+| `naskah-generate-audio/*` (Tahap 4) | `.agents/skills/khusus-repo/audio-voice-over/SKILL.md`                    |
+| `generate-video/arahan-video.md`    | `.agents/skills/khusus-repo/arahan-video/SKILL.md`                        |
+| `generate-video/arahan-animasi.md`  | `.agents/skills/khusus-repo/arahan-animasi/SKILL.md`                      |
+| `metadata-publikasi.md` (Shorts)    | `.agents/skills/khusus-repo/metadata-publikasi-video/SKILL.md`            |
+| `metadata.md` (video panjang)       | `.agents/skills/khusus-repo/metadata-publikasi-video/SKILL.md`            |
+| Content type `video_short/`         | `.agents/skills/khusus-repo/video-pendek-produksi/SKILL.md`               |
+| Content type `video_panjang/`       | `.agents/skills/khusus-repo/video-panjang-produksi/SKILL.md`              |
+| Cairo/renderer Python (jika ada)    | `.agents/skills/khusus-repo/render-animasi-cairo/SKILL.md`                |
 
 ## 4. Persiapan struktur awal
 
@@ -96,19 +113,20 @@ Klasifikasikan setiap artefak:
 
 Panduan penentuan file:
 
-| Artefak                             | Pemeriksaan                                                                                                    |
-| ----------------------------------- | -------------------------------------------------------------------------------------------------------------- |
-| `naskah.md`                         | Naskah master; sumber kebenaran fakta, konteks, dan alur. Wajib diperiksa.                                     |
-| `riset-sumber.md`                   | Periksa jika konten memuat klaim faktual; ikuti kewajiban pola standar untuk jenis konten terkait.             |
-| `kerangka.md`                       | Cocokkan struktur dan urutan pembahasan dengan naskah terbaru.                                                 |
-| `konsep-audio.md`                   | Catatan kebutuhan suara, kandidat voice, dan keputusan voice; bukan teks yang dibacakan.                       |
-| `naskah-generate-audio/`            | Periksa semua file provider yang tersedia, bukan hanya satu pilihan.                                           |
-| `generate-video/arahan-video.md`    | Arahan storyboard/visual dan pemicu SFX yang harus tepat mengikuti ucapan.                                     |
-| `generate-video/arahan-animasi.md`  | Pelengkap gerak, musik, ambience, SFX umum, realisasi teknis audio, sinkronisasi, dan mixing.                  |
-| `metadata.md`                       | Metadata video panjang.                                                                                        |
-| `metadata-publikasi.md`             | Metadata video pendek.                                                                                         |
-| `brief.md`, `pertanyaan/`, `riset/` | Periksa sesuai pola standar, kebutuhan riset, dan skill jenis konten.                                          |
-| `catatan-revisi.md`                 | Baca bila tersedia. Jangan membuat file kosong; pembuatan dan pemeliharaannya mengikuti aturan/skill produksi. |
+| Artefak                             | Pemeriksaan                                                                                                    | Skill pengatur                                                                                            |
+| ----------------------------------- | -------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- |
+| `naskah.md`                         | Naskah master; sumber kebenaran fakta, konteks, dan alur. Wajib diperiksa.                                     | `.agents/skills/khusus-repo/naskah/SKILL.md`                                                              |
+| `riset-sumber.md`                   | Periksa jika konten memuat klaim faktual; ikuti kewajiban pola standar untuk jenis konten terkait.             | `.agents/skills/khusus-repo/verifikasi-fakta-dan-sumber/SKILL.md`                                         |
+| `kerangka.md`                       | Cocokkan struktur dan urutan pembahasan dengan naskah terbaru.                                                 | `.agents/skills/khusus-repo/produksi-video-konsisten/SKILL.md`                                            |
+| `konsep-audio.md`                   | Catatan kebutuhan suara, kandidat voice, dan keputusan voice; bukan teks yang dibacakan.                       | `.agents/skills/khusus-repo/audio-voice-over/SKILL.md`                                                    |
+| `naskah-generate-audio/`            | Periksa semua file provider yang tersedia, bukan hanya satu pilihan.                                           | `.agents/skills/khusus-repo/audio-voice-over/SKILL.md`                                                    |
+| `generate-video/arahan-video.md`    | Arahan storyboard/visual dan pemicu SFX yang harus tepat mengikuti ucapan.                                     | `.agents/skills/khusus-repo/arahan-video/SKILL.md`                                                        |
+| `generate-video/arahan-animasi.md`  | Pelengkap gerak, musik, ambience, SFX umum, realisasi teknis audio, sinkronisasi, dan mixing.                  | `.agents/skills/khusus-repo/arahan-animasi/SKILL.md`                                                      |
+| `metadata.md`                       | Metadata video panjang.                                                                                        | `.agents/skills/khusus-repo/metadata-publikasi-video/SKILL.md`                                            |
+| `metadata-publikasi.md`             | Metadata video pendek.                                                                                         | `.agents/skills/khusus-repo/metadata-publikasi-video/SKILL.md`                                            |
+| `brief.md`, `pertanyaan/`, `riset/` | Periksa sesuai pola standar, kebutuhan riset, dan skill jenis konten.                                          | `.agents/skills/khusus-repo/video-pendek-produksi/SKILL.md` (Shorts) / `video-panjang-produksi/SKILL.md` |
+| `catatan-revisi.md`                 | Baca bila tersedia. Jangan membuat file kosong; pembuatan dan pemeliharaannya mengikuti aturan/skill produksi. | `.agents/skills/khusus-repo/produksi-video-konsisten/SKILL.md`                                            |
+| `task.md`                           | Peta task T00–T09 dan T16; sinkronkan status, bukti, hambatan, task berikutnya.                                | `.agents/skills/video-production/manajemen-task-konten/SKILL.md`                                          |
 
 Jika dokumen tidak tersedia, bedakan antara file yang benar-benar wajib, kondisional, dan tidak diperlukan. Jangan menyebut dokumen kondisional yang tidak relevan sebagai kegagalan.
 
@@ -182,6 +200,7 @@ Command ini tidak melakukan putaran riset tambahan, tidak membuat rekomendasi pe
 ### Tahap 1 — Riset dan sumber: `riset-sumber.md`
 
 Tujuan: memastikan setiap klaim faktual yang akan dipakai dapat ditelusuri ke bukti yang benar-benar diperiksa.
+Skill pengatur: `.agents/skills/khusus-repo/verifikasi-fakta-dan-sumber/SKILL.md`.
 
 1. Baca seluruh `riset-sumber.md`, termasuk tabel, catatan, lampiran, kutipan, dan semua URL. Beri ID unik pada setiap URL agar pemeriksaan dapat dilacak.
 2. Buka setiap URL satu per satu menggunakan `webfetch`. Jangan menganggap judul, metadata, cuplikan pencarian, ringkasan AI, daftar pustaka, atau teks tautan sebagai bukti isi.
@@ -201,6 +220,7 @@ Tujuan: memastikan setiap klaim faktual yang akan dipakai dapat ditelusuri ke bu
 ### Tahap 2 — Naskah master: `naskah.md`
 
 Tujuan: memastikan naskah benar secara faktual, kuat sebagai narasi lisan, dan siap menjadi sumber untuk dokumen turunan.
+Skill pengatur: `.agents/skills/khusus-repo/naskah/SKILL.md`.
 
 Audit seluruh `naskah.md`, bukan hanya pembukaan atau bagian yang tampak bermasalah. Gunakan skill `naskah` sebagai standar pemeriksaan wajib dan matriks bukti Tahap 1 untuk bagian faktual.
 
@@ -247,6 +267,8 @@ Periksa fungsi titik, koma, titik dua, titik koma, tanda tanya, tanda seru, tand
 
 ### Tahap 3 — Kerangka: `kerangka.md`
 
+Skill pengatur: `.agents/skills/khusus-repo/produksi-video-konsisten/SKILL.md`.
+
 1. Baca seluruh kerangka.
 2. Cocokkan tujuan, hook, urutan pembahasan, poin utama, transisi, bagian pendalaman/klimaks, dan penutup dengan `naskah.md` terbaru.
 3. Pastikan tidak ada bagian kerangka yang sudah dihapus dari naskah dan tidak ada bagian penting naskah yang terlewat.
@@ -256,6 +278,8 @@ Periksa fungsi titik, koma, titik dua, titik koma, tanda tanya, tanda seru, tand
 **Kriteria `LULUS`:** kerangka mewakili struktur dan urutan naskah terbaru secara akurat.
 
 ### Gerbang T05 — Konsep audio dan keputusan voice (sebelum Tahap 4)
+
+Skill pengatur: `.agents/skills/khusus-repo/audio-voice-over/SKILL.md`.
 
 Selesaikan keputusan voice setelah audit naskah/kerangka dan sebelum audit teks TTS:
 1. Baca konsep-audio.md pada folder topik. Gunakan referensi-voice.md di root repository sebelum menyebut atau merekomendasikan kandidat dari katalog.
@@ -269,6 +293,7 @@ Selesaikan keputusan voice setelah audit naskah/kerangka dan sebelum audit teks 
 ### Tahap 4 — Teks dan arahan TTS: `naskah-generate-audio/`
 
 Tujuan: memeriksa hubungan antara naskah master, adaptasi lisan, arahan delivery, dan input setiap provider.
+Skill pengatur: `.agents/skills/khusus-repo/audio-voice-over/SKILL.md`.
 
 1. Inventarisasi seluruh file dalam `naskah-generate-audio/`. Periksa setiap provider yang tersedia, termasuk `generate-aistudio.md` dan `generate-elevenlabs.md`.
 2. Bedakan status file:
@@ -290,6 +315,8 @@ Tujuan: memeriksa hubungan antara naskah master, adaptasi lisan, arahan delivery
 
 ### Tahap 5 — Dokumen storyboard dan arahan visual: `generate-video/arahan-video.md`
 
+Skill pengatur: `.agents/skills/khusus-repo/arahan-video/SKILL.md`.
+
 1. Baca seluruh dokumen arahan video dan sumber narasi yang menjadi acuan. Pemeriksaan hanya mencakup isi tertulis storyboard/prompt, bukan gambar, video, atau hasil render.
 2. Cocokkan setiap kutipan voice secara persis dengan sumber ucapan yang ditetapkan dalam skill arahan video. Jika adaptasi lisan `generate-aistudio.md` berbeda dari `naskah.md`, periksa juga apakah kutipan dan timing visual masih cocok dengan teks yang benar-benar akan diucapkan. Catat setiap perbedaan yang berpotensi menyebabkan ketidaksinkronan; jangan memilih sumber atau mengubah kutipan secara diam-diam.
 3. Pastikan seluruh bagian narasi terwakili; tidak ada narasi yang terlewat atau tambahan narasi/dialog yang hanya muncul dalam arahan.
@@ -301,6 +328,8 @@ Tujuan: memeriksa hubungan antara naskah master, adaptasi lisan, arahan delivery
 **Kriteria `LULUS`:** seluruh narasi tercakup dalam storyboard tertulis, kutipan dan estimasi timing konsisten dengan teks sumber, serta urutan, fakta, dan batasan visual terdokumentasi. Ini bukan verifikasi sinkronisasi media hasil render.
 
 ### Tahap 6 — Dokumen arahan animasi dan audio adegan: `generate-video/arahan-animasi.md`
+
+Skill pengatur: `.agents/skills/khusus-repo/arahan-animasi/SKILL.md`.
 
 1. Baca seluruh dokumen arahan dan cocokkan dengan `arahan-video.md` serta narasi. Pemeriksaan hanya mencakup rencana tertulis, bukan hasil animasi, musik, ambience, SFX, mixing, atau video render.
 2. Pastikan dokumen ini hanya melengkapi perilaku gerak objek/karakter, musik latar, ambience, SFX umum, realisasi teknis SFX, sinkronisasi, dan mixing.
@@ -314,6 +343,8 @@ Tujuan: memeriksa hubungan antara naskah master, adaptasi lisan, arahan delivery
 **Kriteria `LULUS`:** dokumen arahan pelengkap selaras dan tidak menduplikasi atau bertentangan dengan arahan visual utama. Ini bukan verifikasi hasil animasi/audio atau kualitas mixing.
 
 ### Tahap 7 — Metadata publikasi
+
+Skill pengatur: `.agents/skills/khusus-repo/metadata-publikasi-video/SKILL.md`.
 
 Gunakan `.agents/skills/khusus-repo/metadata-publikasi-video/SKILL.md`. Pilih file berdasarkan jenis konten:
 
@@ -348,23 +379,23 @@ Mulai laporan dengan identitas target: path folder, jenis konten, jalur produksi
 
 ### 10.1 Ringkasan status
 
-| Tahap audit  | ID task | Artefak/area                     | Status | Temuan utama                                                                 |
-| ------------ | ------- | -------------------------------- | ------ | ---------------------------------------------------------------------------- |
-| Persiapan    | T00     | Struktur lima file awal          | ...    | File baru, file lama, dan hasil verifikasi                                   |
-| Brief        | T01     | Brief dan sudut cerita           | ...    | ...                                                                          |
-| Sinkronisasi | task yang berlaku (T00–T09 dan T16) | task.md                          | ...    | Status, bukti, hambatan, task berikutnya, dan tanggal pembaruan disinkronkan |
-| Persiapan    | T00     | Struktur lima file awal          | ...    | File baru, file lama, dan hasil verifikasi                                   |
-| Brief        | T01     | Brief dan sudut cerita           | ...    | ...                                                                          |
-| Sinkronisasi | task yang berlaku (T00–T09 dan T16) | task.md                          | ...    | Status, bukti, hambatan, task berikutnya, dan tanggal pembaruan disinkronkan |
-| 1            | T02     | Riset dan sumber                 | ...    | ...                                                                          |
-| 2            | T04     | Naskah master                    | ...    | ...                                                                          |
-| 3            | T03     | Kerangka                         | ...    | ...                                                                          |
-| 4            | T06     | TTS dan delivery provider        | ...    | ...                                                                          |
-| 5            | T07     | Arahan video                     | ...    | ...                                                                          |
-| 6            | T08     | Arahan animasi/audio adegan      | ...    | ...                                                                          |
-| 7            | T16     | Metadata publikasi               | ...    | ...                                                                          |
-| Pra-4        | T05     | Konsep audio dan keputusan voice | ...    | Voice harus disetujui sebelum teks TTS diaudit sebagai siap-generate          |
-| Keseluruhan  | T09     | Audit kesiapan pra-generate      | ...    | ...                                                                          |
+| Tahap audit  | ID task | Artefak/area                     | Skill pengatur                                                                                            | Status | Temuan utama                                                                 |
+| ------------ | ------- | -------------------------------- | --------------------------------------------------------------------------------------------------------- | ------ | ---------------------------------------------------------------------------- |
+| Persiapan    | T00     | Struktur lima file awal          | `.agents/skills/video-production/manajemen-task-konten/SKILL.md`                                          | ...    | File baru, file lama, dan hasil verifikasi                                   |
+| Brief        | T01     | Brief dan sudut cerita           | `.agents/skills/khusus-repo/video-pendek-produksi/SKILL.md` (Shorts) / `video-panjang-produksi/SKILL.md` | ...    | ...                                                                          |
+| Sinkronisasi | task yang berlaku (T00–T09 dan T16) | task.md                          | `.agents/skills/video-production/manajemen-task-konten/SKILL.md`                                          | ...    | Status, bukti, hambatan, task berikutnya, dan tanggal pembaruan disinkronkan |
+| Persiapan    | T00     | Struktur lima file awal          | `.agents/skills/video-production/manajemen-task-konten/SKILL.md`                                          | ...    | File baru, file lama, dan hasil verifikasi                                   |
+| Brief        | T01     | Brief dan sudut cerita           | `.agents/skills/khusus-repo/video-pendek-produksi/SKILL.md` (Shorts) / `video-panjang-produksi/SKILL.md` | ...    | ...                                                                          |
+| Sinkronisasi | task yang berlaku (T00–T09 dan T16) | task.md                          | `.agents/skills/video-production/manajemen-task-konten/SKILL.md`                                          | ...    | Status, bukti, hambatan, task berikutnya, dan tanggal pembaruan disinkronkan |
+| 1            | T02     | Riset dan sumber                 | `.agents/skills/khusus-repo/verifikasi-fakta-dan-sumber/SKILL.md`                                         | ...    | ...                                                                          |
+| 2            | T04     | Naskah master                    | `.agents/skills/khusus-repo/naskah/SKILL.md`                                                              | ...    | ...                                                                          |
+| 3            | T03     | Kerangka                         | `.agents/skills/khusus-repo/produksi-video-konsisten/SKILL.md`                                            | ...    | ...                                                                          |
+| 4            | T06     | TTS dan delivery provider        | `.agents/skills/khusus-repo/audio-voice-over/SKILL.md`                                                    | ...    | ...                                                                          |
+| 5            | T07     | Arahan video                     | `.agents/skills/khusus-repo/arahan-video/SKILL.md`                                                        | ...    | ...                                                                          |
+| 6            | T08     | Arahan animasi/audio adegan      | `.agents/skills/khusus-repo/arahan-animasi/SKILL.md`                                                      | ...    | ...                                                                          |
+| 7            | T16     | Metadata publikasi               | `.agents/skills/khusus-repo/metadata-publikasi-video/SKILL.md`                                            | ...    | ...                                                                          |
+| Pra-4        | T05     | Konsep audio dan keputusan voice | `.agents/skills/khusus-repo/audio-voice-over/SKILL.md`                                                    | ...    | Voice harus disetujui sebelum teks TTS diaudit sebagai siap-generate          |
+| Keseluruhan  | T09     | Audit kesiapan pra-generate      | `.agents/skills/khusus-repo/produksi-video-konsisten/SKILL.md`                                            | ...    | ...                                                                          |
 
 ### 10.2 Detail temuan
 
