@@ -1,7 +1,7 @@
 ---
 name: manajemen-task-konten
 description: >-
-  Mengatur peta task konten YouTube Shorts dengan ID T00–T09 dan T16, dependensi, bukti, status, serta sinkronisasi progres. Mengatur riset, penulisan, audit dokumen pra-produksi, dan evaluasi Analytics; produksi media, editing, caption, serta publikasi berada di luar peta task.
+  Mengatur peta task konten YouTube Shorts dengan ID T00–T08 dan T16, dependensi, bukti, status, serta sinkronisasi progres. Mengatur riset, penulisan, audit dokumen pra-produksi, dan evaluasi Analytics; produksi media, editing, caption, serta publikasi berada di luar peta task.
 metadata:
   scope: video-production
   category: workflow
@@ -39,20 +39,20 @@ Gunakan status: `BELUM DIMULAI`, `SEDANG DIKERJAKAN`, `PERLU AUDIT`, `GAGAL`, `T
 4. Jika sumber berubah, buka kembali status task turunan yang benar-benar terdampak menjadi `PERLU AUDIT`; bila pekerjaan belum dapat dimulai karena dependensi gagal atau keputusan belum ada, gunakan `TERTUNDA` dan tulis penyebabnya. Jangan mengubah `GAGAL` menjadi selesai sebelum perbaikan dan pemeriksaan ulang.
 5. Perbarui ringkasan operasional di bagian identitas: status keseluruhan, tepat satu task berikutnya dengan tindakan konkret dan artefak/path yang harus dikerjakan, task terhambat beserta alasannya, serta tanggal pembaruan dalam zona waktu Asia/Jakarta.
 6. Pilih task berikutnya menurut dependensi dan urutan alur produksi kanonis pada bagian Urutan kerja, bukan semata-mata urutan nomor ID: lanjutkan task aktif yang masih dapat dikerjakan; jika tidak ada, pilih task belum selesai paling awal dalam alur yang semua prasyaratnya terpenuhi. Jika gerbang gagal menghalangi semua pekerjaan, tunjukkan satu tindakan pembuka hambatan sebagai task berikutnya. Jangan memilih task hilir yang prasyaratnya belum lulus.
-7. Hitung status keseluruhan dari task aktual: `TERHAMBAT` bila gerbang/dependensi kritis gagal atau menunggu keputusan; `SIAP GENERATE` hanya bila T09 LULUS; `SELESAI` hanya bila seluruh task yang berlaku selesai; selain itu nyatakan `BERJALAN` atau `BELUM DIMULAI` sesuai kondisi.
+7. Hitung status keseluruhan dari task aktual: `TERHAMBAT` bila gerbang/dependensi kritis gagal atau menunggu keputusan; `SIAP GENERATE` hanya bila seluruh task pra-produksi yang berlaku selesai dan diverifikasi; `SELESAI` hanya bila seluruh task yang berlaku selesai; selain itu nyatakan `BERJALAN` atau `BELUM DIMULAI` sesuai kondisi.
 8. Jika satu perubahan memengaruhi beberapa konten, perbarui setiap `task.md` dari konten yang benar-benar terdampak. Jangan memperbarui task konten lain yang tidak berkaitan.
 9. Jika file `task.md` tidak dapat diubah karena akses atau konflik, laporkan path dan penyebabnya secara eksplisit; jangan menyatakan sinkronisasi selesai.
 
 ## Pembedaan nomor tahap audit dan ID task
 
-- ID task kanonis yang masih berlaku adalah T00–T09 dan T16; ID hanya boleh ditentukan dari peta task dalam skill ini serta pemetaan eksplisit pada command terkait.
+- ID task kanonis yang masih berlaku adalah T00–T08 dan T16; ID hanya boleh ditentukan dari peta task dalam skill ini serta pemetaan eksplisit pada command terkait.
 - Nomor `Tahap 1`, `Tahap 2`, dan seterusnya pada command audit hanya menunjukkan urutan pemeriksaan. Nomor itu bukan nomor task dan tidak boleh dikonversi secara aritmetis menjadi `T01`, `T02`, dan seterusnya; contohnya, Tahap 2 pada audit dapat dipetakan ke T04, sedangkan Tahap 3 dapat dipetakan ke T03.
 - Saat mencatat atau melaporkan hasil audit, pisahkan kolom `Tahap audit` dan `ID task`. Jika hubungan tahap dengan task tidak ditetapkan oleh pemetaan kanonis, jangan menebak; tandai untuk diverifikasi.
 - Task hanya boleh berstatus `SELESAI` setelah seluruh kriteria penyelesaian pada peta task terkait terpenuhi dan bukti diperiksa. Perubahan file saja tidak membuktikan task selesai; jika perubahan membatalkan hasil audit sebelumnya, buka kembali task terdampak menjadi `PERLU AUDIT` sampai audit ulang lulus.
 
 ## Urutan kerja produksi kanonis
 
-Urutan berikut adalah urutan pelaksanaan. ID T00–T09 dan T16 tetap stabil; T02 sengaja dijalankan dua kali dalam satu siklus—riset awal dan riset tambahan setelah draf—tanpa membuat ID task baru.
+Urutan berikut adalah urutan pelaksanaan. ID T00–T08 dan T16 tetap stabil; T02 sengaja dijalankan dua kali dalam satu siklus—riset awal dan riset tambahan setelah draf—tanpa membuat ID task baru.
 
 1. **Persiapan dan fondasi:** T00 → T01 → T02 riset awal → T03 kerangka → T04 draf naskah.
 2. **Putaran riset tambahan setelah draf:** ulangi T02. Baca ulang draf naskah, kerangka, dan sumber yang sudah ada; buka kembali sumber relevan dan cari temuan tambahan. Masukkan bukti terverifikasi ke riset-sumber.md, pisahkan temuan potensial/ketidakpastian, selaraskan rujukan sumber pada kerangka, lalu sampaikan rekomendasi penambahan/perbaikan naskah dengan bukti dan contoh kalimat. Jangan mengedit naskah sebelum pengguna menyetujui usulan.
@@ -60,10 +60,10 @@ Urutan berikut adalah urutan pelaksanaan. ID T00–T09 dan T16 tetap stabil; T02
 4. **Persiapan serta audit TTS:** T05 menetapkan/menyetujui voice; T06 menyiapkan seluruh file provider dan memeriksanya terhadap skill audio-voice-over serta dokumentasi resmi provider.
 5. **Arahan visual dan audio:** setelah T06 lulus, T07 menyusun/mengaudit arahan video terhadap skill arahan video; setelah T07 lulus, T08 menyusun/mengaudit arahan animasi/audio terhadap skill arahan animasi.
 6. **Dokumen pendukung pra-produksi:** selesaikan T16 (metadata draft, termasuk caption bila diperlukan). Semua harus berdasarkan naskah dan riset terbaru.
-7. **Gerbang terakhir:** T09 menjalankan /audit-konten setelah semua dokumen pra-produksi selesai. T09 harus LULUS sebelum produksi media dimulai.
+7. **Pemeriksaan akhir:** Jalankan /audit-konten setelah semua dokumen pra-produksi selesai. Audit harus lulus sebelum produksi media dimulai.
 8. **Penyelesaian:** produksi media, editing, caption, dan publikasi dilakukan di luar peta task.
 
-Tujuan urutan ini adalah menyelesaikan riset, seluruh keputusan isi, naskah TTS, metadata, dan arahan audio/visual sebelum produksi media agar tidak bolak-balik mengulang pekerjaan. Jika setelah T09 ada perubahan materi, buka ulang hanya task yang terdampak, audit ulang bagian terkait, dan jangan generate ulang sebelum gerbang yang terdampak kembali LULUS.
+Tujuan urutan ini adalah menyelesaikan riset, seluruh keputusan isi, naskah TTS, metadata, dan arahan audio/visual sebelum produksi media agar tidak bolak-balik mengulang pekerjaan. Jika setelah pemeriksaan akhir ada perubahan materi, buka ulang hanya task yang terdampak, audit ulang bagian terkait, dan jangan generate ulang sebelum pemeriksaan yang terdampak kembali lulus.
 
 ## Peta task dan fungsi setiap task
 
@@ -148,16 +148,10 @@ Tujuan urutan ini adalah menyelesaikan riset, seluruh keputusan isi, naskah TTS,
 ### T16 — Metadata publikasi
 
 **Tujuan:** menyiapkan metadata yang akurat dan menarik.
-**Fungsi:** periksa `daftar-playlist.md` di root repository terlebih dahulu untuk kategori/playlist. Pilih salah satu yang tersedia bila relevan; jika tidak ada yang relevan, buat kategori baru dan tambahkan ke `daftar-playlist.md`. Siapkan draft judul/deskripsi, hashtag/tag, kategori, playlist, dan caption dari naskah serta riset pada tahap pra-produksi, sebelum T09. Setelah publikasi, sesuaikan metadata dengan hasil akhir hanya berdasarkan perubahan atau konfirmasi yang diberikan pengguna; Kilo Code tidak menonton video final.
+**Fungsi:** periksa `daftar-playlist.md` di root repository terlebih dahulu untuk kategori/playlist. Pilih salah satu yang tersedia bila relevan; jika tidak ada yang relevan, buat kategori baru dan tambahkan ke `daftar-playlist.md`. Siapkan draft judul/deskripsi, hashtag/tag, kategori, playlist, dan caption dari naskah serta riset pada tahap pra-produksi. Setelah publikasi, sesuaikan metadata dengan hasil akhir hanya berdasarkan perubahan atau konfirmasi yang diberikan pengguna; Kilo Code tidak menonton video final.
 **Selesai jika:** metadata-publikasi.md siap diaudit dan dikonfirmasi berdasarkan informasi publikasi yang diberikan pengguna; Kilo tidak memeriksa video final.
 
-### T09 — Audit akhir kesiapan sebelum generate
 
-**Tujuan:** menjadi gerbang terakhir setelah seluruh persiapan dan pemeriksaan skill selesai, agar tidak perlu mengulang generate akibat dokumen yang berubah.
-
-**Fungsi:** jalankan /audit-konten setelah T02 putaran tambahan dan rekomendasi selesai, T04 naskah final lulus skill, T05 keputusan voice disetujui, T06 seluruh TTS lulus skill audio, T07 arahan video lulus skill, T08 arahan animasi/audio lulus skill, serta T16 selesai. Audit memeriksa keselarasan dokumen secara keseluruhan; command ini bersifat pemeriksaan, bukan tempat melakukan riset tambahan atau mengubah naskah. T09 wajib LULUS sebelum produksi media dimulai.
-
-**Selesai jika:** seluruh pemeriksaan wajib LULUS, tidak ada konflik/keputusan tertunda, dan bukti audit akhir tercatat.
 
 ## Dependensi dan pembukaan ulang
 
@@ -166,8 +160,7 @@ Tujuan urutan ini adalah menyelesaikan riset, seluruh keputusan isi, naskah TTS,
 - T04 final harus lulus skill naskah sebelum T05 difinalkan.
 - T05 (keputusan voice) mendahului T06; T06 wajib lulus skill audio-voice-over sebelum T07.
 - T07 wajib lulus skill arahan video sebelum T08; T08 wajib lulus skill arahan animasi/audio.
-- T16 (metadata draft, termasuk caption bila diperlukan) wajib selesai sebelum T09.
-- T09 adalah gerbang akhir pra-produksi dan wajib LULUS sebelum produksi media.
+- T16 (metadata draft, termasuk caption bila diperlukan) wajib selesai sebelum pemeriksaan akhir /audit-konten.
 - Produksi visual/audio, editing, subtitle/caption, dan publikasi dilakukan di luar peta task setelah gerbang pra-produksi terpenuhi.
 - Perubahan riset, naskah, TTS/audio, atau arahan visual membatalkan status task turunannya sesuai dampak. Tandai PERLU AUDIT dan tulis alasan.
 
@@ -178,10 +171,10 @@ Tujuan urutan ini adalah menyelesaikan riset, seluruh keputusan isi, naskah TTS,
 3. Periksa dokumen teks dan data yang tersedia; untuk pemeriksaan media aktual, jangan membuka atau memutarnya. Catat hanya hasil yang dilaporkan pengguna/operator.
 4. Setelah draf T04 tersedia, ulangi T02 untuk riset tambahan; tambahkan bukti yang telah diperiksa ke riset-sumber.md, lalu sampaikan rekomendasi pengayaan naskah tanpa mengedit sebelum persetujuan.
 5. Setelah keputusan rekomendasi selesai, audit dan finalkan T04 memakai skill naskah; lalu selesaikan T05/T06 dengan audit skill audio, T07 dengan audit skill arahan video, dan T08 dengan audit skill arahan animasi/audio.
-6. Selesaikan T16 sebelum menjalankan T09. Jangan generate media selama dokumen pra-produksi masih disusun atau direvisi.
-7. Jalankan T09 hanya setelah semua dokumen pra-produksi lengkap; T09 LULUS menjadi gerbang sebelum produksi media.
+6. Selesaikan T16 sebelum memeriksa kesiapan dokumen pra-produksi. Jangan generate media selama dokumen pra-produksi masih disusun atau direvisi.
+7. Jalankan pemeriksaan akhir hanya setelah semua dokumen pra-produksi lengkap; pemeriksaan harus lulus sebelum produksi media dimulai.
 8. Sebelum mengakhiri pekerjaan, jalankan prosedur **Sinkronisasi wajib**: perbarui seluruh baris task yang terdampak, ringkasan operasional, task berikutnya, hambatan, dan tanggal pembaruan.
-9. Setelah audit, sinkronkan T09 serta task dokumen yang diperiksa; buka kembali task turunan yang terdampak perubahan.
+9. Setelah pemeriksaan akhir, sinkronkan task dokumen yang diperiksa; buka kembali task turunan yang terdampak perubahan.
 10. Laporkan kesiapan hanya untuk tahap yang seluruh task wajibnya selesai.
 
 ## Pemicu penggunaan
@@ -203,10 +196,10 @@ Tujuan urutan ini adalah menyelesaikan riset, seluruh keputusan isi, naskah TTS,
 ## Aturan wajib
 
 1. Setiap folder konten aktif memiliki satu `task.md`.
-2. ID task yang masih berlaku adalah T00–T09 dan T16. Jangan membuat ID task untuk produksi media, editing, caption, atau publikasi.
+2. ID task yang masih berlaku adalah T00–T08 dan T16. Jangan membuat ID task untuk produksi media, editing, caption, atau publikasi.
 3. Setiap pekerjaan pada konten wajib membaca dan menyinkronkan `task.md` sebelum pekerjaan dilanjutkan dan sebelum pekerjaan diakhiri; pembaruan tidak menunggu permintaan khusus pengguna.
 4. Status, bukti, ringkasan operasional, satu task berikutnya, dan hambatan diperbarui setelah perubahan artefak, audit, revisi, keputusan, kegagalan, atau konfirmasi progres.
 5. Keberadaan artefak tidak sama dengan kelulusan audit.
-6. Setelah draf naskah, wajib lakukan putaran riset tambahan dan sampaikan rekomendasi pengayaan sebelum audit final naskah. Naskah master, semua TTS per provider, arahan video, dan arahan animasi/audio harus diperiksa terhadap skill pemilik masing-masing sebelum T09. Audit pra-generate wajib LULUS sebelum generate visual; pembuatan audio, bila diperlukan, dikelola di luar peta task. Jangan generate media untuk menguji draft.
+6. Setelah draf naskah, wajib lakukan putaran riset tambahan dan sampaikan rekomendasi pengayaan sebelum audit final naskah. Naskah master, semua TTS per provider, arahan video, dan arahan animasi/audio harus diperiksa terhadap skill pemilik masing-masing sebelum pemeriksaan akhir. Pembuatan audio, bila diperlukan, dikelola di luar peta task. Jangan generate media untuk menguji draft.
 7. Teks subtitle/caption, bila diperlukan, dapat disiapkan sebagai bagian dari metadata T16. Pemeriksaan sinkronisasi media dilakukan pengguna/operator atau alat yang mampu.
 8. Semua media serta file editing disimpan di luar repository.
