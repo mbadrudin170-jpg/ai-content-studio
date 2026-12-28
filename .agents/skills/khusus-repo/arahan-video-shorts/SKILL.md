@@ -69,7 +69,7 @@ Berkas `arahan-video.md` wajib disusun sebagai prompt untuk Claude AI, bukan sek
 - Setiap adegan memiliki fungsi, rentang waktu, kutip voice persis, subjek, aksi, latar, kamera, transisi, dan prompt gambar/video yang jelas.
 - Setiap prompt wajib menyertakan informasi format/ukuran layar (vertikal 9:16 atau horizontal) agar Claude tahu orientasi yang harus dibuat.
 - Hindari kalimat ambigu atau terlalu umum; gunakan spesifikasi visual yang dapat dieksekusi langsung.
-- Jika ada elemen yang bergantung pada aset eksternal (foto, peta, diagram), sebutkan path aset yang sudah dicatat agar Claude dapat mereferensikannya.
+- Jika ada elemen yang membutuhkan aset eksternal (foto, peta, diagram), sebutkan jenis dan referensi yang diperlukan; path dapat ditambahkan bila tersedia.
 
 ## Pemetaan adegan
 
@@ -87,8 +87,7 @@ Berkas `arahan-video.md` wajib disusun sebagai prompt untuk Claude AI, bukan sek
 ## Langkah
 
 1. Baca `naskah.md` dan pastikan sudah ditandai `NASKAH_FINAL`.
-3. Susun header: status kerja, sumber ucapan, format 9:16, durasi mengikuti audio, aturan aset.
-4. Catat referensi aset (Foto A, Foto B, dst.) dengan path file aset yang sudah dicatat; jangan menempelkan gambar ke berkas ini.
+3. Susun header: status kerja, sumber ucapan dari naskah.md, format 9:16, dan arah visual.
 5. Tentukan prinsip visual dan gaya visual (wajib detail): foto asli, peta sederhana, skema penampang 2D, teks layar, larangan dugaan sebagai fakta, label SKEMA PENJELASAN pada diagram, serta deskripsi gaya visual detail per adegan (warna, kecerahan, kontras, tekstur, komposisi, transisi, gerak kamera, suasama).
 6. Susun pemetaan adegan per adegan:
    - Kutip voice disalin persis dari `naskah.md` (tidak ada parafrase).
@@ -100,7 +99,7 @@ Berkas `arahan-video.md` wajib disusun sebagai prompt untuk Claude AI, bukan sek
 ## Pemicu penggunaan
 
 - Menyusun, memeriksa, atau merevisi `arahan-video.md` untuk topik `video_short/`.
-- Dalam alur produksi Shorts T07 (arahan video dan audit skill).
+- Dalam alur produksi Shorts T07 (penyusunan storyboard).
 
 ## Yang tidak dilakukan
 
@@ -114,7 +113,7 @@ Berkas `arahan-video.md` wajib disusun sebagai prompt untuk Claude AI, bukan sek
 
 ## Aturan wajib
 
-- Setiap adegan harus memiliki pemicu aset yang terkait dengan frase voice yang tepat.
+- Setiap adegan perlu menjelaskan fungsi visual dan kaitannya dengan bagian narasi yang relevan.
 - Semua diagram harus berlabel SKEMA PENJELASAN.
 - Bagian Gaya Visual wajib diisi secara detail dan operasional; tidak boleh kosong atau hanya menggunakan kata sifat umum tanpa penjelasan visual.
 - Format layar adalah vertikal 9:16 untuk YouTube Shorts.
