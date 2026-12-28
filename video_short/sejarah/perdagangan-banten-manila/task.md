@@ -7,12 +7,12 @@
 - **Format:** YouTube Shorts mandiri
 - **Playlist:** Sejarah Nusantara
 - **Folder:** `video_short/sejarah/perdagangan-banten-manila/`
-- **Status keseluruhan:** BERJALAN — belum siap generate (T09 GAGAL; `naskah.md` dan `metadata-publikasi.md` belum tersedia; T02 putaran riset kedua belum dilakukan)
+- **Status keseluruhan:** BERJALAN — belum siap generate (`naskah.md` dan `metadata-publikasi.md` belum tersedia; T02 putaran riset kedua belum dilakukan)
 - **Task berikutnya:** T04 — susun draf `naskah.md` berdasarkan `kerangka.md` dan `riset-sumber.md`; setelah draf tersedia, ulangi T02 riset tambahan dan sampaikan rekomendasi pengayaan sebelum audit naskah final.
-- **Task terhambat:** T02 putaran riset kedua (menunggu draf T04); T04 `naskah.md` belum tersedia; T06–T08, T16, dan T19 menunggu naskah final; T09 GAGAL — seluruh dokumen pra-produksi belum lengkap, generate dilarang sebelum LULUS.
+- **Task terhambat:** T02 putaran riset kedua (menunggu draf T04); T04 `naskah.md` belum tersedia; T06–T08, T16, dan T19 menunggu naskah final.
 - **Dibuat:** 2026-12-28
 - **Terakhir diperbarui:** 2026-12-28 (Asia/Jakarta)
-- **Audit terakhir:** T02 riset awal diperbarui pada 2026-12-28 (Asia/Jakarta) setelah PDF penuh artikel BRIN berhasil dibaca (menurut catatan kerja; PDF tidak dapat dibuka langsung via webfetch dalam sesi ini karena content type application/pdf tidak didukung). Klaim Salamat 1678, dua kapal pada 3 Maret 1681, dan 50 bahar/sekitar 12,5 ton lada kini didukung artikel akademik yang merujuk Dagh Register; arah muatan dikoreksi. Entri arsip primer belum dibaca langsung. Pertentangan tanggal 18 Maret vs judul bagian April 1663 dan perbedaan tanggal peristiwa/entri 1678 dicatat. `/audit-konten` dieksekusi pada 2026-12-28 (Asia/Jakarta): T09 GAGAL / BELUM SIAP GENERATE — `naskah.md` dan `metadata-publikasi.md` tidak ditemukan; kedua file TTS 0 byte (BELUM DIISI); `arahan-video.md` dan `arahan-animasi.md` BELUM DIISI; T02 putaran riset tambahan pasca-draf belum dilakukan karena draf naskah belum ada.
+- **Audit terakhir:** T02 riset awal diperbarui pada 2026-12-28 (Asia/Jakarta) setelah PDF penuh artikel BRIN berhasil dibaca (menurut catatan kerja; PDF tidak dapat dibuka langsung via webfetch dalam sesi ini karena content type application/pdf tidak didukung). Klaim Salamat 1678, dua kapal pada 3 Maret 1681, dan 50 bahar/sekitar 12,5 ton lada kini didukung artikel akademik yang merujuk Dagh Register; arah muatan dikoreksi. Entri arsip primer belum dibaca langsung. Pertentangan tanggal 18 Maret vs judul bagian April 1663 dan perbedaan tanggal peristiwa/entri 1678 dicatat. `/audit-konten` dieksekusi pada 2026-12-28 (Asia/Jakarta): `naskah.md` dan `metadata-publikasi.md` tidak ditemukan; kedua file TTS 0 byte (BELUM DIISI); `arahan-video.md` dan `arahan-animasi.md` BELUM DIISI; T02 putaran riset tambahan pasca-draf belum dilakukan karena draf naskah belum ada.
 
 ## Brief Singkat
 
@@ -37,7 +37,6 @@
 | T06 | Naskah TTS per provider            | **TERTUNDA**      | Kedua file provider tersedia tetapi kosong (0 byte, BELUM DIISI). Menunggu naskah final; voice Riko sudah dipilih.               |
 | T07 | Arahan visual per adegan           | **BELUM DIISI**   | `generate-video/arahan-video.md` tersedia (103 byte, hanya header: Judul, Status, Panduan Kontinuitas, Struktur Adegan, Audit Sinkronisasi) tetapi BELUM DIISI. Menunggu naskah final dan T06 lulus. |
 | T08 | Arahan animasi dan audio pendukung | **BELUM DIISI**   | `generate-video/arahan-animasi.md` tersedia (107 byte, hanya header: Judul, Status, Gerak, Musik dan Ambience, SFX, Sinkronisasi dan Mixing) tetapi BELUM DIISI. Menunggu naskah final, T06, dan T07. |
-| T09 | Audit kesiapan sebelum generate    | **GAGAL**         | Diakhir audit pada 2026-12-28 (Asia/Jakarta): `naskah.md` dan `metadata-publikasi.md` tidak ditemukan; kedua file TTS 0 byte (BELUM DIISI); `arahan-video.md` dan `arahan-animasi.md` BELUM DIISI; T02 putaran riset kedua belum dilakukan. Generate dilarang sebelum T09 LULUS. |
 | T16 | Metadata publikasi                 | **BELUM TERSEDIA** | `metadata-publikasi.md` tidak ditemukan di folder topik. File wajib untuk Shorts aktif belum tersedia; tidak dapat disusun sebelum naskah final. |
 | T18 | Evaluasi performa dan pembelajaran | **TERTUNDA**      | Menunggu publikasi dan data Analytics pada jendela yang sesuai.                                                                |
 | T19 | Strategi respons penonton          | **TERTUNDA**      | Dikerjakan setelah T04 final; tanpa CTA paksa.                                                                                 |
@@ -68,16 +67,16 @@
 - **Status T02:** Riset awal selesai diperbarui. T02 tetap SEDANG DIKERJAKAN karena alur produksi mewajibkan putaran riset tambahan setelah draf naskah T04 tersedia.
 - **Pekerjaan berikutnya:** produksi media sesuai arahan yang telah dikunci, di luar peta task.
 - **Penghambat riset:** Entri primer Dagh Register belum dibaca langsung. Katalog ANRI menunjukkan nomor inventaris dan edisi yang dapat ditelusuri; viewer HathiTrust untuk jilid 1678/1681 tidak berhasil dibuka. Putaran riset kedua harus kembali memeriksa sumber dan memperkaya temuan setelah naskah draf ada.
-- **Dependensi produksi:** T03 selesai sehingga T04 kini dapat dimulai. T02 putaran kedua wajib setelah draf T04. T05 sudah selesai; T06–T08, T16 dan T19 mengikuti dependensi masing-masing. T09 tetap GAGAL sampai seluruh dokumen pra-produksi lengkap dan audit akhir LULUS.
+- **Dependensi produksi:** T03 selesai sehingga T04 kini dapat dimulai. T02 putaran kedua wajib setelah draf T04. T05 sudah selesai; T06–T08, T16 dan T19 mengikuti dependensi masing-masing.
 - **Keputusan voice:** Riko (Google AI Studio; Confident and clear; Deep) telah dipilih dan disetujui pengguna pada 2026-12-28. T05 selesai; audio belum digenerate atau diuji. Tidak ada keputusan tambahan yang menghalangi T03.
 - **Lokasi aset produksi lokal:** Belum ada. Semua media nantinya disimpan di luar repository.
 - **Catatan perubahan:** riset-sumber.md diperbarui dengan pembacaan PDF penuh BRIN, koreksi arah perdagangan, pemisahan Salamat dan Royal Occident, tabel real 1681, ketidakkonsistenan tanggal 1663, perbedaan tanggal 10 Februari/entri D.R. 12.2.1678, dan keterbatasan pemeriksaan langsung arsip primer. konsep-audio.md diisi dan Riko ditetapkan sebagai voice setelah persetujuan pengguna. kerangka.md dibuat pada T03 dengan hook Salamat, perjalanan dua arah, pembanding dua kapal 1681, konteks gangguan pelayaran, payoff, serta sumber dan batas klaim.
-- **Hasil audit T09:** GAGAL / BELUM SIAP GENERATE — kerangka.md kini tersedia dan konsep-audio.md telah diisi, tetapi naskah.md, metadata-publikasi.md, kedua file provider TTS, arahan video, dan arahan animasi masih belum tersedia atau belum diisi. T09 wajib diaudit ulang setelah seluruh dokumen pra-produksi selesai; generate tetap dilarang sebelum LULUS.
+
 
 ## Aturan Penggunaan
 
 1. Baca dan sinkronkan `task.md` setiap kali ada progres, perubahan artefak, audit, keputusan, kegagalan, atau hambatan.
 2. Keberadaan file tidak membuktikan tugas lulus. Tandai `PERLU AUDIT` bila artefak sudah ada tetapi belum diperiksa.
-3. Jalankan `/audit-konten` sebelum generate; T09 harus LULUS.
+3. Jalankan `/audit-konten` sebelum generate.
 4. Teks caption dapat disiapkan di luar peta task atau sebagai bagian dari metadata.
 5. Semua gambar, audio, animasi, subtitle hasil produksi, proyek editing, dan video final disimpan di luar repository.

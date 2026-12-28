@@ -7,7 +7,7 @@
 - **Format:** YouTube Shorts mandiri
 - **Folder:** video_short/edukasi/bagaimana-listrik-dihasilkan
 - **Status keseluruhan:** SIAP MASUK TAHAP GENERATE
-- **Task berikutnya:** Lanjutkan ke tahap generate audio dan/atau video sesuai instruksi terpisah dari pengguna. T09 LULUS sebagai gerbang pra-generate.
+- **Task berikutnya:** Lanjutkan ke tahap generate audio dan/atau video sesuai instruksi terpisah dari pengguna.
 - **Task terhambat:** Tidak ada.
 - **Dibuat:** 2026-12-27
 - **Terakhir diperbarui:** 28 Desember 2026 (WIB)
@@ -30,7 +30,7 @@ Status hanya boleh menjadi **SELESAI** setelah hasil tugas diperiksa dan bukti p
 | `T00` | Persiapan folder dan task.md                          | **SELESAI**              | Struktur folder dan task.md tersedia. |
 | `T01` | Brief, audiens, dan sudut cerita                      | **SELESAI**              | kerangka.md memuat topik, format, audiens umum, pesan utama, alasan menonton, target durasi, dan batasan. |
 | `T02` | Riset dan verifikasi fakta                            | **SELESAI**              | riset-sumber.md — putaran tambahan pascadraf selesai; K9–K13 dievaluasi dan K10 didukung EIA serta OpenStax. Batas klaim kecepatan, fluks, dan variasi desain rotor/stator tercatat. |
-| `T03` | Kerangka cerita                                       | **SELESAI**              | kerangka.md — 7 bagian diselaraskan dengan urutan dan isi naskah master revisi; [PENUTUP] tidak ada sebagai bagian kerangka terpisah tetapi tercakup di arahan-video Adegan 8 dan arahan-animasi Adegan 8; temuan kecil dicatat pada audit T09. |
+| `T03` | Kerangka cerita                                       | **SELESAI**              | kerangka.md — 7 bagian diselaraskan dengan urutan dan isi naskah master revisi; [PENUTUP] tidak ada sebagai bagian kerangka terpisah tetapi tercakup di arahan-video Adegan 8 dan arahan-animasi Adegan 8; temuan kecil dicatat pada audit.
 | `T04` | Naskah master                                         | **LULUS**              | naskah.md — 8 segmen [HOOK]–[PENUTUP], 227 kata narasi, format `Naskah Berstruktur` dengan label fungsi benar (tanda hubung pada label multi-kata), istilah teknis dijelaskan untuk audiens awam, alur sebab-akibat dipertahankan, tidak ada elipsis, semua klaim didukung riset. Verifikasi ulang selesai setelah tambahan [PENUTUP]. |
 | `T05` | Konsep audio dan keputusan voice                      | **SELESAI**              | konsep-audio.md — Gero dipilih dan disetujui pengguna sebagai voice utama Google AI Studio; model belum ditetapkan dan audio belum diuji/didengarkan. |
 | `T06` | Naskah TTS per provider                               | **LULUS**              | generate-aistudio.md — segmen [PENUTUP] ditambahkan sebagai pasangan Style instructions/Text baru (baris 36–40). generate-elevenlabs.md — segmen [PENUTUP] ditambahkan di akhir dengan tag style inline [reflective] per segmen, semua 8 segmen memiliki tag style inline sesuai aturan audio-voice-over rule 73. Teks TTS sinkron dengan naskah master (8 segmen, 227 kata narasi). |

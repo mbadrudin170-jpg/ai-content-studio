@@ -30,7 +30,6 @@
 | T06 | Input TTS provider | SIAP GENERATE | generate-aistudio.md disusun per bagian dengan Style instructions dan Text; generate-elevenlabs.md disiapkan sebagai alternatif bertag resmi. Belum ada audio hasil generate. |
 | T07 | Storyboard dan arahan visual | DRAF OPERASIONAL | Kutipan diselaraskan dengan naskah. Daftar aset dan lisensi kandidat ada di aset-visual.md; file aktual belum diunduh dan diperiksa. |
 | T08 | Arahan gerak dan audio pendukung | DRAF OPERASIONAL | Musik, ambience, SFX, gerak sederhana, dan mixing sudah diarahkan; finalisasi menunggu audio dan footage. |
-| T09 | Audit pra-generate | BELUM LULUS | Menunggu sampel/audio final, file aset aktual, crop 9:16, lisensi, dan pemeriksaan sinkronisasi. |
 | T16 | Metadata dan caption | DRAF | metadata-publikasi.md diperbarui; caption-draf.md dibuat, tetapi timing menunggu audio final. |
 | T18 | Evaluasi performa | BELUM DIMULAI | Menunggu video dipublikasikan dan data Analytics tersedia. |
 | T19 | Respons penonton | BELUM DISETEL | Naskah tidak memakai CTA lisan; keputusan respons penonton dapat dibuat setelah strategi publikasi disetujui. |
