@@ -25,7 +25,7 @@ Folder `pola standar/` dan struktur di `video_panjang/` adalah standar kompatibi
 
 Untuk video pendek, setiap topik wajib memiliki file berikut agar konsisten:
 
-- `task.md` — peta task produksi sesuai peta kanonis T00–T09, T16, dan T18–T19.
+- `task.md` — peta task produksi sesuai peta kanonis T00–T09 dan T16.
 - `kerangka.md`
 - `riset-sumber.md`
 - `naskah.md`

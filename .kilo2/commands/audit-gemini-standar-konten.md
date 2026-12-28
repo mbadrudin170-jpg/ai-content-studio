@@ -91,7 +91,7 @@ Setelah laporan audit dan pembaruan `standar-konten-per-kategori.md` selesai, la
 
 1. Petakan setiap temuan ke pemilik instruksi yang benar-benar mengatur perilaku tersebut:
    - Ide, hook, struktur, pacing, dan payoff Shorts → `.agents/skills/khusus-repo/video-pendek-produksi/SKILL.md` dan/atau `.agents/skills/khusus-repo/naskah/SKILL.md`.
-   - Evaluasi performa pascapublikasi, T18, dan alur pembelajaran → `.agents/skills/video-production/manajemen-task-konten/SKILL.md`.
+   - Alur pembelajaran pascapublikasi → `.agents/skills/video-production/manajemen-task-konten/SKILL.md`.
    - Gerbang dan konsistensi alur produksi → `.agents/skills/khusus-repo/produksi-video-konsisten/SKILL.md`.
    - Kualitas dokumen TTS/delivery tertulis → `.agents/skills/khusus-repo/audio-voice-over/SKILL.md`; jangan membuat kesimpulan tentang kualitas suara hasil render.
    - Struktur storyboard/arahan visual dan arahan animasi tertulis → `.agents/skills/khusus-repo/arahan-video/SKILL.md` dan/atau `.agents/skills/khusus-repo/arahan-animasi/SKILL.md`; jangan menilai gambar, adegan, atau animasi hasil render.

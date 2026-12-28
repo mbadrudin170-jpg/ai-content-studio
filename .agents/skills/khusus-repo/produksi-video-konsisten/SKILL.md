@@ -30,7 +30,7 @@ Semua topik video panjang harus mengikuti pola dan standar ini, termasuk topik y
 
 Untuk video short, setiap topik wajib memiliki file berikut agar konsisten:
 
-- `task.md` — peta task T00–T09, T16, dan T18–T19 untuk tujuan, fungsi, dependensi, status, bukti, dan langkah berikutnya.
+- `task.md` — peta task T00–T09 dan T16 untuk tujuan, fungsi, dependensi, status, bukti, dan langkah berikutnya.
 - `kerangka.md`
 - `riset-sumber.md`
 - `naskah.md`
@@ -78,7 +78,7 @@ Urutan prioritas:
 
 Untuk video short, setiap topik wajib memiliki file berikut agar konsisten:
 
-- `task.md` — peta task T00–T09, T16, dan T18–T19 untuk tujuan, fungsi, dependensi, status, bukti, dan langkah berikutnya.
+- `task.md` — peta task T00–T09 dan T16 untuk tujuan, fungsi, dependensi, status, bukti, dan langkah berikutnya.
 - `kerangka.md`
 - `riset-sumber.md`
 - `naskah.md`
@@ -97,11 +97,11 @@ Prioritas isi: naskah untuk ucapan, riset untuk fakta, `arahan-video.md` untuk s
 
 ## Penggunaan standar performa kanal
 
-`standar-konten-per-kategori.md` adalah sumber benchmark dan pembelajaran Analytics kanal. Sebelum pekerjaan Shorts, periksa kategori dan benchmark yang relevan; saat evaluasi pascapublikasi, gunakan T18 pada skill `manajemen-task-konten` dan simpan temuan per konten di `catatan-revisi.md`. Jangan menyalin angka snapshot ke aturan produksi atau mengubah hipotesis satu video menjadi kewajiban umum. Pembaruan standar kategori dan sintesis instruksi lintas konten dilakukan setelah audit statistik yang terstruktur, hanya pada skill/command/aturan pemilik topik yang benar-benar didukung bukti. Jendela pengukuran harus sepadan, Shorts dan video panjang dipisahkan, dan data demografi tingkat kanal tidak boleh diperlakukan sebagai demografi setiap video.
+`standar-konten-per-kategori.md` adalah sumber benchmark dan pembelajaran Analytics kanal. Sebelum pekerjaan Shorts, periksa kategori dan benchmark yang relevan; saat evaluasi pascapublikasi, gunakan skill manajemen-task-konten dan simpan temuan per konten di catatan-revisi.md. Jangan menyalin angka snapshot ke aturan produksi atau mengubah hipotesis satu video menjadi kewajiban umum. Pembaruan standar kategori dan sintesis instruksi lintas konten dilakukan setelah audit statistik yang terstruktur, hanya pada skill/command/aturan pemilik topik yang benar-benar didukung bukti. Jendela pengukuran harus sepadan, Shorts dan video panjang dipisahkan, dan data demografi tingkat kanal tidak boleh diperlakukan sebagai demografi setiap video.
 
 ## Peta task wajib untuk setiap konten
 
-Setiap folder topik Shorts wajib memiliki `task.md`. Sebelum produksi atau melanjutkan topik yang belum memiliki peta kerja, gunakan command `/siapkan-task-konten`. Skill `.agents/skills/video-production/manajemen-task-konten/SKILL.md` adalah sumber definisi T00–T09, T16, dan T18–T19: tujuan, fungsi, dependensi, bukti, kriteria selesai, dan pembukaan ulang task ketika materi berubah.
+Setiap folder topik Shorts wajib memiliki `task.md`. Sebelum produksi atau melanjutkan topik yang belum memiliki peta kerja, gunakan command `/siapkan-task-konten`. Skill `.agents/skills/video-production/manajemen-task-konten/SKILL.md` adalah sumber definisi T00–T09 dan T16: tujuan, fungsi, dependensi, bukti, kriteria selesai, dan pembukaan ulang task ketika materi berubah.
 
 Task adalah kendali progres SOP, bukan pengganti file produksi atau hasil audit. Keberadaan file tidak membuktikan task selesai. `task.md` wajib dibaca sebelum pekerjaan konten dilanjutkan dan diperbarui setiap kali ada perubahan artefak, hasil audit, progres, keputusan, kegagalan, atau hambatan; sinkronisasi wajib dilakukan sebelum pekerjaan diakhiri, tanpa menunggu pengguna memintanya. Perbarui bukan hanya baris status, tetapi juga bukti/path, ringkasan status keseluruhan, satu tindakan berikutnya, hambatan/dependensi, dan tanggal pembaruan. Pilih task berikutnya berdasarkan urutan dependensi; jangan arahkan pengguna ke task hilir yang masih terblokir. Jika file sumber berubah, buka kembali status task turunannya yang terdampak menjadi PERLU AUDIT dan audit ulang. Gunakan `/audit-konten` untuk memeriksa gerbang pra-generate, dan jangan mulai generate sebelum T09 berstatus selesai dengan bukti audit LULUS.
 

@@ -160,7 +160,7 @@ Setelah audit selesai atau terhenti, selalu perbarui bagian identitas/ringkasan 
 3. Isi `Task terhambat` dengan seluruh ID dan alasan yang masih aktif, termasuk dependensi yang tertunda. Jangan menulis hambatan yang sudah diselesaikan.
 4. Perbarui `Terakhir diperbarui` menggunakan tanggal Asia/Jakarta setelah perubahan disimpan.
 5. Pertahankan status/bukti task yang tidak diperiksa dan jangan menafsirkan task hilir yang belum diaudit sebagai GAGAL hanya karena audit berhenti lebih awal.
-6. Sebelum laporan akhir, pastikan ringkasan atas, tabel task yang berlaku (T00–T09, T16, dan T18–T19), bukti, dan rekomendasi satu pekerjaan berikutnya saling cocok. Jika task.md gagal diperbarui, laporkan path dan penyebabnya secara eksplisit.
+6. Sebelum laporan akhir, pastikan ringkasan atas, tabel task yang berlaku (T00–T09 dan T16), bukti, dan rekomendasi satu pekerjaan berikutnya saling cocok. Jika task.md gagal diperbarui, laporkan path dan penyebabnya secara eksplisit.
 
 ## Prasyarat alur sebelum audit akhir
 
@@ -241,20 +241,9 @@ Periksa baris demi baris: typo, kata terduplikasi/tertinggal, ejaan, imbuhan, ka
 
 Periksa fungsi titik, koma, titik dua, titik koma, tanda tanya, tanda seru, tanda petik, tanda kurung, tanda hubung, tanda pisah, dan elipsis sesuai standar jenis konten. Pastikan pemenggalan membantu napas, jeda, intonasi, penekanan, serta pelafalan TTS. Periksa angka, singkatan, simbol, dan istilah asing yang berisiko salah diucapkan.
 
-**E. Respons penonton (Like, Subscribe, Komentar)**
-
-Periksa strategi T19 di `task.md` dan kesesuaiannya dengan naskah serta isi video:
-
-1. **Like:** ada nilai nyata yang layak diapresiasi—wawasan, penjelasan, pengalaman yang relevan, atau emosi yang jujur. Jangan menganggap permintaan like sebagai pengganti nilai konten.
-2. **Subscribe:** alasan mengikuti channel jelas dan sesuai identitas/janji konten yang realistis serta dapat dijaga. Jangan memeriksa berdasarkan janji seri atau jadwal yang tidak pernah dipastikan.
-3. **Komentar:** pertanyaan diskusi berasal dari isi video dan membuka pendapat/pengalaman yang bermakna. Pertanyaan tersemat boleh digunakan bila lebih baik daripada memotong narasi; ketiadaan pertanyaan harus memiliki alasan, bukan otomatis dianggap gagal.
-4. **Integrasi:** secara default naskah tidak meminta like, subscribe, atau komentar secara lisan. Payoff tetap menjadi penutup utama. CTA hanya layak jika sangat relevan dan tidak terasa memaksa.
-5. Tolak engagement bait, kontroversi palsu, pertanyaan generik, iming-iming hadiah untuk interaksi, dan instruksi komentar satu kata.
-6. Jangan menjanjikan peningkatan like, subscriber, atau komentar. T19 adalah rancangan editorial yang dievaluasi setelah publikasi melalui data yang tersedia.
-
 **Pelaporan temuan naskah:** untuk setiap masalah, cantumkan lokasi, kutipan asli, kategori, tingkat keparahan, alasan, dampak, usulan perbaikan, dan status `WAJIB` atau `OPSIONAL`.
 
-**Kriteria `LULUS`:** format file sesuai jenis konten; seluruh ketentuan skill `naskah` yang relevan terpenuhi; semua klaim inti didukung; narasi mengalir dan menarik saat didengar; tidak ada typo/ejaan yang masih dapat diperbaiki; tanda baca dan struktur suara tidak menimbulkan salah makna; serta T19 selaras dengan nilai cerita dan janji channel tanpa CTA paksa. Catat hasil subpemeriksaan format, faktual, narasi, bahasa, dan suara secara terpisah. Bila T02 GAGAL, T04 tidak boleh LULUS pada bagian faktual, tetapi bagian independen tetap harus diaudit. Jika masalah mendasar ditemukan, beri `GAGAL`, tampilkan temuan, dan hentikan hanya tahap berikutnya yang bergantung pada hasil tersebut. Jangan mengedit naskah secara diam-diam.
+**Kriteria `LULUS`:** format file sesuai jenis konten; seluruh ketentuan skill `naskah` yang relevan terpenuhi; semua klaim inti didukung; narasi mengalir dan menarik saat didengar; tidak ada typo/ejaan yang masih dapat diperbaiki; tanda baca dan struktur suara tidak menimbulkan salah makna. Catat hasil subpemeriksaan format, faktual, narasi, bahasa, dan suara secara terpisah. Bila T02 GAGAL, T04 tidak boleh LULUS pada bagian faktual, tetapi bagian independen tetap harus diaudit. Jika masalah mendasar ditemukan, beri `GAGAL`, tampilkan temuan, dan hentikan hanya tahap berikutnya yang bergantung pada hasil tersebut. Jangan mengedit naskah secara diam-diam.
 
 ### Tahap 3 — Kerangka: `kerangka.md`
 
@@ -363,10 +352,12 @@ Mulai laporan dengan identitas target: path folder, jenis konten, jalur produksi
 | ------------ | ------- | -------------------------------- | ------ | ---------------------------------------------------------------------------- |
 | Persiapan    | T00     | Struktur lima file awal          | ...    | File baru, file lama, dan hasil verifikasi                                   |
 | Brief        | T01     | Brief dan sudut cerita           | ...    | ...                                                                          |
-| Sinkronisasi | task yang berlaku (T00–T09, T16, dan T18–T19) | task.md                          | ...    | Status, bukti, hambatan, task berikutnya, dan tanggal pembaruan disinkronkan |
+| Sinkronisasi | task yang berlaku (T00–T09 dan T16) | task.md                          | ...    | Status, bukti, hambatan, task berikutnya, dan tanggal pembaruan disinkronkan |
+| Persiapan    | T00     | Struktur lima file awal          | ...    | File baru, file lama, dan hasil verifikasi                                   |
+| Brief        | T01     | Brief dan sudut cerita           | ...    | ...                                                                          |
+| Sinkronisasi | task yang berlaku (T00–T09 dan T16) | task.md                          | ...    | Status, bukti, hambatan, task berikutnya, dan tanggal pembaruan disinkronkan |
 | 1            | T02     | Riset dan sumber                 | ...    | ...                                                                          |
 | 2            | T04     | Naskah master                    | ...    | ...                                                                          |
-| —            | T19     | Strategi Like/Subscribe/komentar | ...    | Nilai konten, janji channel, pertanyaan diskusi                              |
 | 3            | T03     | Kerangka                         | ...    | ...                                                                          |
 | 4            | T06     | TTS dan delivery provider        | ...    | ...                                                                          |
 | 5            | T07     | Arahan video                     | ...    | ...                                                                          |

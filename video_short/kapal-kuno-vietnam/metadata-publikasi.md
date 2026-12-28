@@ -34,3 +34,10 @@ Di dasar sebuah kolam ikan di Bac Ninh, Vietnam, ditemukan dua struktur kayu ber
 - Fragmen tumbuhan bukan bukti otomatis muatan kapal.
 - Fungsi belum diketahui; penggunaan upacara/keagamaan masih hipotesis.
 - Perlindungan nasional dan kemungkinan pengajuan ke UNESCO masih berupa usulan, bukan pengakuan resmi.
+
+## Komentar Tersemat
+
+**Komentar tersemat:**
+Menurut kalian semua, dua struktur kayu kuno di Vietnam ini dipakai untuk apa? Silakan ikut berdiskusi di komentar kalau kalian punya pendapat—tidak wajib.
+
+**Mengapa relevan:** mendorong pendapat tentang fungsi struktur kapal kuno yang belum dipastikan, sesuai topik arkeologi dan sejarah dunia di playlist Sejarah dan Penjelajah.
