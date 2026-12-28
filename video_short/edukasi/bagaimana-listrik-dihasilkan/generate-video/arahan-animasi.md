@@ -2,7 +2,7 @@
 
 **Status:** LENGKAP — siap diaudit pada gerbang T08; belum mengizinkan generate.
 **Format keluaran:** YouTube Shorts vertikal 9:16 (1080 × 1920 sebagai kanvas acuan; sesuaikan hanya bila pipeline produksi menetapkan resolusi lain).
-**Durasi:** mengikuti audio final; estimasi storyboard 90–100 detik bukan timing final.
+**Durasi:** mengikuti audio final; estimasi storyboard 90–98 detik bukan timing final.
 **Sumber kebenaran:** `../naskah.md` untuk ucapan; `arahan-video.md` untuk urutan adegan, kutipan voice, aksi visual, dan pemicu pergantian shot; `../konsep-audio.md` untuk karakter narator.
 **Arah produksi:** dokumenter nyata sebagai visual utama, gerak digital halus pada footage/foto, dan diagram 2D sederhana hanya untuk konsep yang tidak tampak. Jangan menambahkan animasi 3D kompleks hanya demi efek.
 
@@ -50,7 +50,7 @@ Buat rencana gerak dan audio pendukung untuk video edukasi vertikal 9:16. Ikuti 
 
 **Prompt musik:**
 
-> Create a subtle instrumental background track for a vertical 9:16 Indonesian educational science short, approximately 90–100 seconds but adaptable to the final narration edit. Use a warm, curious, modern minimal sound with soft plucks, muted keys, and a light atmospheric pad. Moderate steady tempo, restrained pulse, no vocals, no heroic orchestral build, no dramatic risers, no heavy bass drops, and no distracting lead melody. Keep space for a clear spoken Indonesian narrator. Slightly reduce density during technical explanations, add only a gentle rhythmic lift during the comparison of water, wind, and solar power, then resolve calmly at the final line. Provide clean edit points and a natural short ending.
+> Create a subtle instrumental background track for a vertical 9:16 Indonesian educational science short, approximately 90–98 seconds but adaptable to the final narration edit. Use a warm, curious, modern minimal sound with soft plucks, muted keys, and a light atmospheric pad. Moderate steady tempo, restrained pulse, no vocals, no heroic orchestral build, no dramatic risers, no heavy bass drops, and no distracting lead melody. Keep space for a clear spoken Indonesian narrator. Slightly reduce density during technical explanations, add only a gentle rhythmic lift during the comparison of water, wind, and solar power, then resolve calmly at the final line. Provide clean edit points and a natural short ending.
 
 ## Ambience dan SFX global
 
@@ -212,24 +212,6 @@ SFX tidak harus hadir di setiap adegan. Jika suara yang sesuai tidak tersedia at
 
 **Sinkronisasi dan mixing:** empat shot mengikuti urutan narasi. Transisi ke rumah terjadi pada frasa hasil akhirnya sama. Jangan memotong shot penutup sebelum seluruh narasi selesai.
 
-### Adegan 8 — Penutup: refleksi dan penghargaan energi
-
-**Acuan visual:** Adegan 8 di `arahan-video.md`; empat sumber energi dan rumah.
-**Pemicu:** empat cut mengikuti urutan kata “panas, air, angin, atau cahaya matahari”, lalu shot rumah pada payoff.
-
-**Gerak:**
-- Pertahankan tiap footage sumber energi sebagai shot terpisah; jangan menggabungkan semua sumber menjadi satu fasilitas.
-- Gunakan cut bersih dengan durasi yang cukup seimbang untuk panas/uap, air, angin, dan panel surya.
-- Pada kalimat “Memahami sumbernya membantu kita menghargai energi yang kita pakai setiap hari”, pertahankan shot rumah stabil dan tenang.
-- Jangan menambahkan CTA, tombol subscribe, atau animasi logo.
-
-**Audio:**
-- Ambience masing-masing sumber hanya muncul selama shot sumbernya dan tidak saling tumpang tindih berlebihan.
-- Musik sedikit lebih terbuka pada montage empat sumber, lalu kembali tenang saat rumah tampil.
-- Gunakan room tone rumah yang hangat dan rendah bila tersedia.
-- Fade musik setelah kalimat payoff selesai, bukan sebelum kata terakhir.
-
-**Sinkronisasi dan mixing:** empat shot mengikuti urutan narasi. Transisi ke rumah terjadi pada frasa yang sesuai. Jangan memotong shot penutup sebelum seluruh narasi selesai. Narasi tetap dominan; musik di bawah narasi.
 
 ## Sinkronisasi, mixing, dan pemeriksaan teknis
 
@@ -247,14 +229,14 @@ Jangan menetapkan angka dB final sebelum mendengar audio dan memeriksa materi su
 - Gunakan kutipan dan pemicu adegan pada `arahan-video.md` sebagai sumber urutan.
 - Letakkan gerak utama pada kalimat yang menjelaskan aksi tersebut, bukan pada kalimat sebelumnya.
 - Gunakan jeda alami narator untuk menahan diagram atau membiarkan ambience berubah.
-- Timing akhir baru ditetapkan setelah audio final tersedia. Estimasi 90–100 detik tidak boleh dipakai sebagai timestamp frame-level.
+- Timing akhir baru ditetapkan setelah audio final tersedia. Estimasi 90–98 detik tidak boleh dipakai sebagai timestamp frame-level.
 - Jika durasi audio final berbeda, sesuaikan panjang shot/gerak tanpa mempercepat narasi atau mengubah urutan fakta.
 
 ### Checklist audit T08
 
 - [x] Format vertikal 9:16 dan orientasi tercantum pada instruksi prompt.
 - [x] Dokumen melengkapi, bukan mengulang, storyboard dan prompt pada `arahan-video.md`.
-- [x] Delapan adegan memiliki arahan gerak dan audio yang relevan.
+- [x] tujuh adegan memiliki arahan gerak dan audio yang relevan.
 - [x] Musik memiliki karakter, tempo, intensitas, kontinuitas, perubahan, dan titik akhir.
 - [x] Ambience dan SFX umum memiliki konteks serta batas penggunaan.
 - [x] Tidak ada SFX yang dibuat wajib pada kata tertentu tanpa pemicu di `arahan-video.md`.
