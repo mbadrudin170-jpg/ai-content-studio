@@ -18,7 +18,7 @@ Air yang meresap pun masih harus melewati lapisan tanah dan batuan sebelum menam
 
 [BUKTI]
 
-Sementara itu, air dari sumur terus dipompa. Kalau air yang diambil lebih banyak daripada yang mengisi kembali lapisan penyimpan air, permukaan air tanah bisa turun sampai sumur tak lagi menjangkau air.
+Di sisi lain, air tanah juga terus diambil dari sumur. Kalau air yang diambil lebih banyak daripada yang mengisi kembali lapisan penyimpan air, permukaan air tanah bisa turun sampai sumur tak lagi menjangkau air.
 
 [PENUTUP]
 
