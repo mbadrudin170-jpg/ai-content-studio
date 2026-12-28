@@ -30,4 +30,4 @@ Sumbernya bisa panas, air, angin, atau cahaya matahari. Cara mengubahnya menjadi
 
 [PENUTUP]
 
-Panas, air, angin, atau matahari—keempatnya bisa menjadi listrik yang menghidupi rumah kita setiap hari.
+Panas, air, angin, atau matahari—keempatnya bisa menjadi listrik yang menghidupi rumah kita setiap hari. Memahami sumbernya membantu kita menghargai energi yang kita pakai setiap hari.
