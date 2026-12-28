@@ -1,34 +1,46 @@
 # Metadata Publikasi — Bagaimana Listrik Dihasilkan
 
-## Tujuan dan alasan menonton
+## Alasan penonton perlu menonton
 
-Video menjawab bagaimana gerakan mesin dapat menghasilkan arus listrik, mengapa panel surya bekerja dengan cara berbeda, dan bagaimana listrik diteruskan menuju rumah.
+Penonton akan memahami bagaimana putaran turbin dapat menghasilkan listrik melalui generator, mengapa panel surya bekerja dengan cara berbeda, dan bagaimana listrik dikirim hingga ke rumah. Nilai utamanya adalah penjelasan proses yang tidak terlihat sehari-hari dengan bahasa sederhana.
 
-## Alternatif judul
+## Judul YouTube Shorts
 
-1. **Pilihan utama:** Bagaimana Generator Mengubah Putaran Jadi Listrik?
-2. Bagaimana Pembangkit Mengubah Energi Menjadi Listrik?
-3. Mengapa Panel Surya Tidak Membutuhkan Turbin?
+**Pilihan utama — gunakan sebagai judul publikasi:**
 
-Judul utama dipilih karena pertanyaan pada judul langsung dijawab oleh hook dan penjelasan generator. Alternatif ketiga memiliki sudut yang lebih sempit dan dapat dikembangkan sebagai Shorts tersendiri bila ada materi lanjutan.
+Bagaimana Putaran Turbin Bisa Menghasilkan Listrik?
 
-## Alternatif deskripsi
+**Alternatif:**
 
-**Pilihan utama**
+1. Apa yang Terjadi di Dalam Generator?
+2. Turbin Berputar, Listrik Terbentuk: Begini Prosesnya
 
-Di banyak pembangkit, turbin memutar generator untuk menghasilkan listrik. Panel surya punya jalur berbeda: sel fotovoltaik mengubah cahaya langsung menjadi listrik. Kenali proses pembangkitan dan perjalanan listrik melalui jaringan hingga ke rumah.
+**Pemeriksaan judul:**
 
-#pembangkitanlistrik #generator #energilistrik #panelsurya #edukasisains
+- Judul utama langsung sejalan dengan hook pertama naskah: “Bagaimana putaran turbin bisa menghasilkan listrik?”
+- Janji judul segera dibayar oleh kalimat berikutnya yang memperkenalkan generator.
+- Tidak menambahkan klaim, angka, atau hasil yang tidak ada di naskah.
+- Alternatif memiliki sudut berbeda: mekanisme di dalam generator dan alur perubahan putaran menjadi listrik.
 
-**Alternatif**
+## Deskripsi YouTube Shorts
 
-Dari uap, air, dan angin hingga cahaya matahari, sumber energi dapat diubah menjadi listrik dengan teknologi berbeda. Video ini menjelaskan peran turbin, generator, induksi elektromagnetik, inverter, dan transformator.
+**Pilihan utama — gunakan sebagai deskripsi publikasi:**
 
-#listrik #generator #fotovoltaik #energilistrik #sains
+Turbin hanya memberi putaran. Di dalam generator, gerakan relatif magnet dan gulungan kawat mengubah medan magnet yang melewati gulungan. Perubahan inilah yang menghasilkan arus listrik.
+
+Panel surya bekerja dengan cara berbeda: selnya mengubah cahaya matahari langsung menjadi listrik. Kenali bagaimana beberapa sumber energi menghasilkan listrik dan bagaimana listrik disalurkan ke rumah.
+
+#Generator #PembangkitanListrik #PanelSurya #InduksiElektromagnetik #EdukasiSains
+
+**Alternatif:**
+
+Uap, air, dan angin dapat memutar turbin, lalu putarannya diteruskan ke generator. Panel surya tidak memakai turbin; sel di dalamnya mengubah cahaya matahari menjadi listrik. Video ini menjelaskan perbedaan proses tersebut hingga listrik dikirim ke rumah.
+
+#Listrik #Generator #EnergiTerbarukan #PanelSurya #Sains
 
 ## Tag YouTube
 
-pembangkit listrik, cara kerja generator, bagaimana listrik dihasilkan, induksi elektromagnetik, turbin, pembangkit listrik tenaga uap, panel surya, fotovoltaik, inverter, transformator
+Tidak diisi. Tidak ditemukan variasi ejaan umum yang perlu dibantu oleh kolom Tag. Istilah topik sudah digunakan secara alami pada judul dan deskripsi. Kolom Tag bersifat opsional dan tidak perlu dipenuhi dengan kata kunci generik.
 
 ## Kategori
 
@@ -36,7 +48,9 @@ Pendidikan
 
 ## Playlist
 
-Belum ditentukan.
+Edukasi
+
+Playlist ini sudah tersedia pada `daftar-playlist.md`; tidak perlu membuat playlist baru.
 
 ## Platform target
 
@@ -44,11 +58,13 @@ YouTube Shorts.
 
 ## Durasi perkiraan
 
-Sekitar 60–75 detik. Durasi final mengikuti hasil pembacaan suara dan ruang visual.
+Sekitar 60–75 detik. Ini masih perkiraan berdasarkan dokumen produksi, bukan durasi audio/video final.
 
 ## Caption
 
-Teks caption pra-produksi tersedia di `subtitle-caption.md` (227 kata, 70 unit, maksimal empat kata per baris). Kata dan tanda baca telah dicocokkan dengan naskah master serta kedua file TTS. Dokumen belum memiliki timestamp; sinkronisasi aktual menunggu audio final dan pemeriksaan pengguna/operator. Posisi vertikal final juga menunggu penyelesaian perbedaan safe-zone pada arahan visual dan skill video pendek.
+Teks caption pra-produksi tersedia di `subtitle-caption.md`: 227 kata, 70 unit, maksimal empat kata per baris. Teks, urutan, ejaan, dan tanda baca telah dicocokkan dengan naskah master serta kedua file TTS.
+
+**Belum siap ditetapkan untuk publikasi:** timestamp dan sinkronisasi menunggu audio final. Posisi vertikal juga menunggu keputusan safe-zone karena ada konflik standar internal: arahan visual topik membatasi 40% area terbawah, sedangkan skill video pendek menyebut 20% area terbawah. Tidak ada angka yang dipilih sepihak. Keputusan diperlukan sebelum layout caption final.
 
 ## Bahasa
 
@@ -60,4 +76,4 @@ Bahasa Indonesia.
 
 ## Status
 
-DRAFT. Judul dan deskripsi belum dipilih final; metadata belum diaudit terhadap naskah final dan platform.
+**METADATA UTAMA SELESAI; T16 TERTUNDA pada keputusan safe-zone caption.** Judul utama, deskripsi utama, alternatif, hashtag, kategori, playlist, dan keputusan tidak mengisi Tag telah ditetapkan. Dokumen belum berarti video siap dipublikasikan: caption masih menunggu keputusan safe-zone serta audio final, dan T09 audit pra-generate belum dijalankan.
