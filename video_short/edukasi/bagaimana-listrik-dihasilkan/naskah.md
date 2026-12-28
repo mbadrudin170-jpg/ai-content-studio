@@ -2,24 +2,28 @@
 
 [HOOK]
 
-Di banyak pembangkit, putaran mesin menghasilkan listrik. Bagaimana caranya?
+Bagaimana putaran turbin bisa berubah menjadi listrik? Jawabannya ada di dalam generator.
 
 [KONTEKS]
 
-Di pembangkit listrik tenaga uap, panas mengubah air menjadi uap bertekanan. Uap ini memutar turbin, lalu poros turbin memutar generator. Panasnya bisa berasal dari pembakaran bahan bakar atau reaksi nuklir di dalam reaktor.
+Di pembangkit listrik tenaga uap, panas membuat air berubah menjadi uap bertekanan. Uap itu mendorong turbin sampai berputar. Poros turbin lalu menggerakkan generator. Panasnya bisa berasal dari pembakaran bahan bakar atau reaksi nuklir di dalam reaktor.
 
 [REVEAL]
 
-Di dalam generator, rotor memutar medan magnet di dekat kumparan kawat. Perubahan medan magnet menimbulkan arus listrik. Proses ini disebut induksi elektromagnetik.
+Pada salah satu desain generator, rotor membawa magnet yang berputar di dekat kumparan kawat. Magnetnya sendiri tidak menghasilkan arus. Arus muncul ketika magnet dan kumparan bergerak relatif, sehingga medan magnet yang menembus kumparan berubah. Proses ini disebut induksi elektromagnetik.
 
-[REVEAL]
+[RE-HOOK]
 
-Namun, tidak semua pembangkit memakai uap. Air yang mengalir dan angin dapat memutar turbin secara langsung. Panel surya bahkan tidak membutuhkan turbin. Sel fotovoltaik mengubah cahaya matahari langsung menjadi listrik arus searah. Inverter kemudian mengubahnya menjadi arus bolak-balik.
+Uap bukan satu-satunya sumber gerak. Air yang mengalir dan angin juga bisa memutar turbin secara langsung.
+
+[MINI PAYOFF]
+
+Panel surya punya cara berbeda. Sel fotovoltaik mengubah cahaya matahari langsung menjadi listrik arus searah. Inverter lalu mengubahnya menjadi arus bolak-balik.
 
 [BUKTI]
 
-Setelah dihasilkan, listrik disalurkan melalui jaringan. Transformator menaikkan tegangan untuk perjalanan jauh, lalu menurunkannya sebelum listrik masuk ke jaringan distribusi menuju rumah.
+Listrik yang dihasilkan masih harus dikirim ke pengguna. Transformator menaikkan tegangan agar pengiriman jarak jauh lebih efisien, lalu menurunkannya sebelum listrik masuk ke jaringan distribusi menuju rumah.
 
 [PAYOFF UTAMA]
 
-Jadi, sumber energinya bisa berbeda-beda. Namun, listrik sampai ke kita setelah energi diubah melalui teknologi pembangkit dan disalurkan lewat jaringan.
+Sumbernya bisa panas, air, angin, atau cahaya matahari. Jalurnya berbeda. Hasil akhirnya: listrik yang bisa kita gunakan.

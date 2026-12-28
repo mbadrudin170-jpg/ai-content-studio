@@ -10,4 +10,4 @@ Daftar rangkuman pembelajaran yang tersedia dan cakupan sumbernya. Rangkuman ada
 
 ## Cakupan pemindaian terakhir
 
-Seluruh direktori konten yang dikelola repository telah dipindai untuk file bernama `catatan-revisi.md`, termasuk `video_panjang/`, `video_short/`, dan `konten-sudah-produksi/video-short/`. Hanya satu catatan revisi ditemukan, di atas. Tidak ada file rangkuman kosong yang dibuat untuk kategori yang belum memiliki catatan revisi.
+Pemindaian lengkap sebelumnya menemukan satu catatan revisi pada `video_short/motivasi/satu-langkah/catatan-revisi.md`. Pada 28 Desember 2026 ditambahkan catatan baru untuk `video_short/edukasi/bagaimana-listrik-dihasilkan/catatan-revisi.md`. Catatan edukasi ini belum dirangkum menjadi prinsip lintas konten karena masih satu rangkaian revisi dan dampaknya belum diuji; tidak ada file rangkuman kosong yang dibuat.

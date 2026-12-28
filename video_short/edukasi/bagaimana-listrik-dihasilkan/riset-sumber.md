@@ -2,7 +2,7 @@
 
 ## Status riset
 
-- **Status:** RISET AWAL DAN PUTARAN TAMBAHAN PASCA-DRAF SELESAI; rekomendasi pengayaan menunggu keputusan pengguna.
+- **Status:** RISET AWAL DAN PUTARAN TAMBAHAN PASCA-DRAF SELESAI; temuan K10 diterapkan pada naskah master revisi.
 - **Tanggal pemeriksaan:** 28 Desember 2026 (Asia/Jakarta).
 - **Topik:** Prinsip pembangkitan listrik dan penyalurannya melalui jaringan.
 - **Metode:** Meninjau ulang draf naskah, kerangka, seluruh riset-sumber.md dan gudang-riset.md; membuka langsung sumber resmi EIA/DOE serta sumber pendidikan fisika/teknik yang relevan; mencocokkan fakta, konteks, batas klaim, dan temuan potensial.
@@ -13,7 +13,8 @@
 | ID  | Klaim                                                                                                                  | Status        | Bukti dan batasan                                                                                                                                                                                                                    |
 | --- | ---------------------------------------------------------------------------------------------------------------------- | ------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | K1  | Generator mengubah bentuk energi menjadi listrik.                                                                      | Terverifikasi | EIA menjelaskan generator sebagai perangkat yang mengubah suatu bentuk energi menjadi listrik. Ini merupakan definisi umum, bukan klaim tentang tipe generator tertentu.                                                             |
-| K2  | Pada generator elektromagnetik, gerakan relatif medan magnet dan kumparan kawat menimbulkan arus listrik.              | Terverifikasi | EIA menjelaskan magnet yang bergerak di dalam kumparan menginduksi arus; halaman yang sama menjelaskan rotor dan kumparan stator. Naskah menyederhanakan prinsip tanpa menetapkan satu desain generator sebagai satu-satunya desain. |
+| K2  | Pada generator elektromagnetik, gerakan relatif magnet dan kumparan menginduksi listrik.                                  | Terverifikasi | EIA menjelaskan magnet atau kumparan yang bergerak relatif dapat menimbulkan arus; OpenStax menjelaskan induksi pada kumparan ketika fluks magnetik berubah. Naskah membatasi contoh rotor pembawa magnet sebagai salah satu desain, bukan desain universal. |
+| K10 | Magnet yang diam relatif terhadap kumparan tidak menginduksi arus; gerakan relatif dapat menimbulkan induksi.             | Terverifikasi | EIA menjelaskan gerakan magnet atau kumparan; OpenStax menyatakan magnet diam relatif terhadap kumparan tidak menginduksi arus. Kalimat digunakan untuk memperjelas bahwa magnet bukan sumber arus mandiri. |
 | K3  | Pada pembangkit listrik tenaga uap, panas mengubah air menjadi uap yang memutar turbin; turbin menggerakkan generator. | Terverifikasi | EIA menjelaskan boiler menghasilkan air panas/uap dan uap menggerakkan turbin yang memutar generator. Contoh ini tidak boleh digeneralisasi ke semua pembangkit.                                                                     |
 | K4  | Panas untuk menghasilkan uap dapat berasal dari pembakaran bahan bakar atau reaksi nuklir.                             | Terverifikasi | EIA menjelaskan pembakaran bahan bakar pada boiler serta penggunaan bahan bakar nuklir di reaktor untuk menghasilkan uap. Reaksi nuklir tidak boleh divisualisasikan sebagai pembakaran bahan bakar fosil.                           |
 | K5  | Turbin hidroelektrik digerakkan oleh air yang bergerak dan turbin angin digerakkan oleh angin.                         | Terverifikasi | EIA menjelaskan gaya air memutar turbin hidroelektrik dan angin menggerakkan rotor turbin angin. Tidak semua sistem air atau angin memiliki desain yang sama.                                                                        |
@@ -71,17 +72,21 @@ Putaran tambahan dilakukan dengan membaca ulang naskah.md, kerangka.md, riset-su
 - Klaim sejarah penemuan induksi pada 1831 merupakan konteks tambahan, tetapi tidak diperlukan untuk menjawab pesan utama naskah ini.
 - Materi AC/DC dari R-001/P-003 tidak direkomendasikan untuk naskah saat ini karena tidak dibutuhkan oleh pesan utama dan akan menambah detail desain yang belum diteliti ulang secara khusus.
 
-## Temuan potensial untuk pengayaan naskah
+## Penerapan temuan riset pada naskah
 
-Naskah saat ini telah menyampaikan bahwa perubahan medan magnet menimbulkan arus. Satu pengayaan yang paling relevan adalah memperjelas bahwa magnet bukan sumber listrik mandiri: gerakan relatif magnet dan kumparanlah yang menyebabkan induksi. Usulan kalimat, belum diterapkan:
+Pengayaan yang sebelumnya diusulkan kini diterapkan pada bagian [REVEAL] dalam `naskah.md`. Bagian ini menjelaskan bahwa magnet bukan sumber arus mandiri dan bahwa gerakan relatif antara magnet dan kumparan memicu induksi elektromagnetik.
 
-> Magnet tidak menciptakan listrik sendiri; gerakan relatif magnet dan kumparanlah yang menimbulkan arus.
+Redaksi yang diterapkan:
 
-Alternatif penyempurnaan untuk membatasi generalisasi desain, juga belum diterapkan:
+> Magnetnya sendiri tidak menghasilkan arus. Arus muncul ketika magnet dan kumparan bergerak relatif, sehingga medan magnet yang menembus kumparan berubah.
 
-> Pada generator elektromagnetik jenis ini, rotor memutar medan magnet di dekat kumparan kawat.
+Kalimat sebelum dan sesudahnya membatasi contoh pada salah satu desain generator: rotor membawa magnet yang berputar di dekat kumparan kawat. Ini tidak menyatakan bahwa semua generator memiliki konfigurasi rotor dan kumparan yang sama.
 
-Kedua usulan tersebut tidak wajib dipakai bersamaan. Jangan menambahkan penjelasan tentang kecepatan rotor, kapasitas generator, atau ukuran rotor ke naskah ini; detail tersebut lebih cocok menjadi sudut Shorts terpisah bila kelak diriset secara khusus. Tidak ada rekomendasi untuk menambahkan angka, tahun, atau klaim statistik.
+Bukti utama:
+- EIA, **Magnets and electricity** — gerakan magnet di sekitar kawat atau gerakan kumparan di sekitar magnet mendorong elektron dan menghasilkan arus: https://www.eia.gov/energyexplained/electricity/magnets-and-electricity.php
+- OpenStax, **20.3 Electromagnetic Induction** — tidak ada arus induksi ketika magnet diam relatif terhadap kumparan; gerakan relatif mengubah fluks magnetik: https://openstax.org/books/physics/pages/20-3-electromagnetic-induction
+
+Batas klaim tetap dijaga: K11 mengenai pengaruh kecepatan, K13 mengenai luas loop/geometri, serta pernyataan ukuran rotor tidak dimasukkan. Penjelasan ini tidak menyatakan bahwa magnet sendiri menghasilkan energi atau bahwa semua generator memakai susunan yang sama.
 
 ### Catatan benchmark kategori
 
@@ -89,10 +94,10 @@ Kategori utama tetap **4.5 — Sains dan teknologi terapan**. Benchmark Desalina
 
 ## Sinkronisasi
 
-- Naskah mengambil K1–K8 dalam bentuk penjelasan dasar dan tanpa angka statistik. K9–K13 menjadi batas dan peluang pengayaan; belum ada perubahan pada naskah.
+- Naskah master revisi menggunakan K1–K8 dan K10 tanpa angka statistik. K9 serta K11–K13 tetap menjadi batas konteks, bukan klaim yang ditambahkan ke narasi.
 - Arahan video wajib menggambarkan generator, turbin, panel fotovoltaik, inverter, transformator, dan jaringan sesuai batas K1–K8.
 - Visual pembangkit nuklir harus menunjukkan sumber panas dari reaktor, bukan adegan pembakaran batu bara atau gas.
 - Visual panel fotovoltaik tidak boleh memperlihatkan panel memutar turbin.
 - Batasan konfigurasi generator: storyboard yang menggunakan rotor elektromagnet dan stator berkumparan harus dipahami sebagai konfigurasi dasar yang dipilih, bukan satu-satunya desain alternator.
-- Usulan pengayaan magnet relatif terhadap kumparan belum diterapkan dan menunggu keputusan pengguna.
-- Status audit keselarasan naskah dan arahan visual: BELUM DILAKUKAN.
+- Pengayaan K10 tentang magnet dan gerakan relatif telah diterapkan pada bagian [REVEAL]; konfigurasi rotor pembawa magnet dibatasi sebagai salah satu desain.
+- Status audit keselarasan naskah dan arahan visual: BELUM DILAKUKAN. File TTS dan arahan visual perlu diselaraskan ulang dengan naskah revisi sebelum audit akhir.
