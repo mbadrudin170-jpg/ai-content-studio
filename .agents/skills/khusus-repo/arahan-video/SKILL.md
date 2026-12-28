@@ -93,3 +93,18 @@ Setiap arahan visual harus mempertahankan perhatian penonton dari detik pertama 
 - Struktur bagian: nama bagian, adegan yang tercakup, tujuan bagian.
 - Adegan: fungsi, durasi perkiraan, kutipan voice persis, subjek/aksi, ekspresi, latar/suasana, pencahayaan/warna, kamera/komposisi, gerakan animasi, transisi, prompt gambar/keyframe, prompt video, batasan/kontinuitas. Jika ada SFX sinkron tepat dengan ucapan, cantumkan kata/frasa pemicu, titik masuk relatif terhadap ucapan, karakter suara, durasi/jeda, serta hubungan dengan aksi. Jangan taruh detail teknis implementasi/mixing panjang di sini.
 - Nuansa visual per paragraf/kalimat: pemetaan ucapan ke suasana/aksi visual, bila digunakan untuk sinkronisasi halus.
+
+
+## Penggunaan aset dokumentasi yang sudah tersedia
+
+Jika folder aset topik sudah berisi foto, gambar, atau footage yang relevan:
+
+1. Periksa isi aset terlebih dahulu sebelum menentukan kegunaannya. Jangan menyimpulkan isi hanya dari nama file.
+2. Di `arahan-video.md`, **cukup tunjuk path file yang sudah ada** (path relatif dari folder topik, misalnya `asset/nama-file.jpeg`). Jangan menempelkan gambar ke dokumen, membuat salinan, mengubah nama, atau membuat ulang aset dengan AI jika file asli sudah tersedia dan sesuai.
+3. Beri identitas singkat untuk setiap aset (Foto A/Foto B atau nama deskriptif), catat hal yang benar-benar terlihat, lalu gunakan identitas/path yang sama secara konsisten di seluruh adegan.
+4. Tentukan **kapan aset harus muncul** dengan mengaitkannya ke kutipan voice atau kalimat/frasa pemicu yang persis dari naskah. Jangan hanya menulis "gunakan foto ini"; jelaskan mulai tampil pada kalimat mana, kapan berganti, kapan dipakai ulang, dan kapan menghilang. Timestamp boleh ditambahkan sebagai perkiraan, tetapi pemicu narasi menjadi acuan utama sampai audio final tersedia.
+5. Jika satu foto dipakai di beberapa bagian, tulis setiap kemunculannya pada adegan terkait beserta tujuan framing/crop yang berbeda. Jangan menganggap satu penempatan berarti foto terus tampil sepanjang video.
+6. Bedakan bukti foto asli, diagram/skema penjelasan, stok, dan ilustrasi/rekonstruksi AI. Beri label yang jelas pada visual ilustratif; jangan menyajikannya sebagai dokumentasi asli.
+7. Jika detail yang dibutuhkan tidak ada dalam aset, nyatakan bahwa aset belum tersedia. Jangan mengklaim foto menunjukkan detail yang tidak tampak atau menggantinya dengan gambar generatif yang seolah-olah dokumentasi temuan.
+8. Jangan menyisipkan gambar atau preview media ke dalam `arahan-video.md`; file arahan harus tetap ringan dan cukup berisi path, pemicu kemunculan, fungsi visual, gerak/framing, serta batas faktualnya.
+
