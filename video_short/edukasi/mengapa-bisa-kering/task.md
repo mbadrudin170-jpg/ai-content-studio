@@ -7,31 +7,32 @@
 - Format: YouTube Shorts mandiri, vertikal 9:16
 - Folder: video_short/edukasi/mengapa-bisa-kering
 - Terakhir diperbarui: 28 Desember 2026 (Asia/Jakarta)
-- Status keseluruhan: TERHAMBAT — T06 INPUT TTS BELUM SELARAS. Putaran riset tambahan T02 selesai; S-01–S-04 dibuka ulang dan klaim utama tetap didukung. Tidak ada pengayaan yang perlu dimasukkan, sehingga naskah dipertahankan dan T04 ditetapkan NASKAH_FINAL. Namun, file TTS, storyboard, arahan animasi, metadata, dan caption masih memuat narasi lama tentang kekeringan secara umum, bukan naskah terbaru tentang hujan deras dan sumur kering.
-- Task berikutnya: T06 — susun ulang `naskah-generate-audio/generate-aistudio.md` dan `generate-elevenlabs.md` dari `naskah.md` final, lalu audit kesetiaan narasi dan arahan style per segmen. Setelah itu buka kembali T07, T08, dan T16 untuk sinkronisasi.
+- Status keseluruhan: TERHAMBAT — INPUT TTS BELUM SELARAS DAN ASET BELUM SIAP. Naskah master sudah final dan storyboard serta arahan animasi kini disusun ulang mengikuti enam bagian naskah tentang hujan deras dan sumur yang tetap kering. Namun, kedua file input TTS masih menggunakan narasi lama. Aset visual masih berupa shortlist; footage belum diunduh/diperiksa dan visual sumur kering serta penampang 2.5D belum dipastikan tersedia.
+- Task berikutnya: T06 — sinkronkan kedua input TTS dari naskah.md final, lalu audit kesetiaan narasi dan arahan style. Setelah T06 lulus, lakukan audit pra-generate untuk T07/T08 dan pemeriksaan aset.
 
 ## Brief Singkat
 
-- Tujuan: menjelaskan mengapa kekeringan tetap terjadi meskipun air terus bergerak dalam siklus air.
-- Sudut cerita: air bersih tidak selalu tersedia pada tempat dan waktu yang dibutuhkan karena jumlah, lokasi, pengisian cadangan, dan kualitas air berbeda.
-- Pesan utama: air tidak menghilang dari Bumi, tetapi air bersih tidak selalu tersedia ketika dibutuhkan.
-- Batasan: jangan menyamakan pencemaran dengan penyebab langsung kekeringan; jangan menyatakan semua sumur kering karena pemompaan; jangan menambah klaim lokal tanpa riset.
-- Arah visual: footage dokumentasi/stock, foto sumber resmi, teks singkat, dan skema air tanah 2D sederhana. Tidak bergantung pada animasi kompleks.
+- Tujuan: menjelaskan mengapa sumur masih bisa kering meskipun hujan deras.
+- Sudut cerita: air hujan tidak otomatis mengisi cadangan air tanah atau langsung menjangkau sumur.
+- Pesan utama: hasilnya dipengaruhi jumlah air yang meresap, kecepatan pengisian cadangan melalui tanah/batuan, dan jumlah air tanah yang diambil.
+- Batas fakta: jangan menyatakan semua air hujan gagal meresap, semua sumur kering disebabkan pemompaan, atau semua akuifer memiliki laju pengisian yang sama. Jangan membuat klaim lokal tanpa data.
+- Arah visual: footage hujan dan limpasan, dipadukan dengan satu penampang bawah tanah 2.5D yang konsisten untuk menjelaskan infiltrasi, lapisan tanah/batuan, cadangan air tanah, sumur, pompa, dan muka air. Semua penampang harus diberi label ILUSTRASI/SKEMA PENJELASAN.
+- Batas produksi: storyboard dan arahan animasi tertulis bukan bukti aset atau video sudah dibuat. Jangan generate final sebelum TTS terbaru dan aset aktual diperiksa.
 
 ## Status Task
 
 | ID | Task | Status | Bukti / pekerjaan tersisa |
 |---|---|---|---|
 | T00 | Struktur folder dan task | SELESAI | Struktur folder topik tersedia. |
-| T01 | Brief dan sudut cerita | SELESAI | Brief dan kerangka mengikuti naskah master. |
-| T02 | Riset dan verifikasi fakta | SELESAI | S-01–S-04 dibuka ulang pada 28 Desember 2026. K-01–K-03 tetap didukung; temuan laju gerak air tanah yang sangat bervariasi dicatat sebagai konteks, tetapi tidak perlu ditambahkan ke naskah. Tidak ditemukan konflik yang mengubah kesimpulan. |
-| T03 | Kerangka cerita | SELESAI | kerangka.md mengikuti narasi terbaru. |
-| T04 | Naskah master | NASKAH_FINAL | Putaran riset tambahan T02 selesai; keputusan editorial: tidak ada pengayaan yang layak. Naskah dipertahankan setelah audit editorial; tidak ada perubahan isi. |
-| T05 | Voice dan konsep audio | SELESAI | Voice Riko, Google AI Studio; karakter Confident and clear, pitch Deep. Catatan pemilihan speaker diselaraskan: voice dipilih melalui kontrol Voice/Speaker resmi, bukan dengan menyebut nama di Style instructions. Sampel khusus naskah ini belum digenerate/didengarkan. |
-| T06 | Input TTS provider | PERLU AUDIT | Kedua file TTS masih berisi narasi lama tentang siklus air/kekeringan umum dan tidak cocok dengan `naskah.md` final. Susun ulang dari naskah final, periksa kesetiaan isi, style per segmen, bahasa instruksi AI Studio, dan tag resmi ElevenLabs. Belum ada audio hasil generate. |
-| T07 | Storyboard dan arahan visual | TERTUNDA | `arahan-video.md` masih memuat tujuh adegan dan kutipan dari naskah lama; harus disusun ulang setelah T06 lulus. Aset kandidat belum diunduh/diperiksa. |
-| T08 | Arahan gerak dan audio pendukung | TERTUNDA | `arahan-animasi.md` masih mengikuti adegan dan narasi versi lama; sinkronkan setelah T07 diperbarui. Timing final menunggu audio final. |
-| T16 | Metadata dan caption | PERLU AUDIT | `metadata-publikasi.md` dan `caption-draf.md` masih mengikuti naskah lama. Perbarui metadata dan teks caption dari naskah final; timing caption menunggu audio final. |
+| T01 | Brief dan sudut cerita | SELESAI | Brief sudah mengikuti hook dan pesan utama naskah terbaru. |
+| T02 | Riset dan verifikasi fakta | SELESAI | S-01–S-04 dibuka ulang pada 28 Desember 2026. K-01–K-03 didukung; tidak ada klaim lokal atau angka recharge yang ditambahkan. |
+| T03 | Kerangka cerita | SELESAI | Enam bagian cerita mengikuti naskah master. |
+| T04 | Naskah master | NASKAH_FINAL | Naskah tentang hujan deras dan sumur kering dipertahankan setelah audit; tidak ada pengayaan tambahan yang layak. |
+| T05 | Voice dan konsep audio | SELESAI | Riko, Google AI Studio, tetap menjadi voice yang direncanakan. Audio final untuk naskah terbaru belum digenerate/didengarkan. |
+| T06 | Input TTS provider | PERLU SINKRONISASI | naskah-generate-audio/generate-aistudio.md dan generate-elevenlabs.md masih berisi naskah lama tentang siklus air/kekeringan umum. Susun ulang dari naskah.md, lalu periksa kesetiaan narasi, instruksi bahasa/style, dan tag provider. |
+| T07 | Storyboard dan arahan visual | DRAF TERSELARAS — MENUNGGU T06 | generate-video/arahan-video.md sudah disusun ulang menjadi enam adegan sesuai kutipan master. Belum lulus pra-generate: TTS lama belum sinkron, aset belum diunduh/diperiksa, visual sumur kering dan penampang 2.5D belum dipastikan tersedia. |
+| T08 | Arahan gerak dan audio pendukung | DRAF TERSELARAS — MENUNGGU T06/T07 | generate-video/arahan-animasi.md sudah disusun ulang untuk gerak 2.5D, musik, ambience, SFX, sinkronisasi, dan mixing. Belum diuji terhadap audio final maupun aset aktual. |
+| T16 | Metadata dan caption | PERLU AUDIT | metadata-publikasi.md dan caption-draf.md perlu diperiksa terhadap naskah terbaru. Timing caption final menunggu audio final. |
 
 ## File yang menjadi sumber kerja
 
@@ -49,30 +50,22 @@
 
 ## Urutan pekerjaan tersisa
 
-1. Selesaikan putaran riset tambahan T02: buka ulang sumber S-01–S-04 yang relevan, cocokkan bukti dengan klaim naskah/kerangka, dan cari pengayaan yang benar-benar bernilai.
-2. Sampaikan rekomendasi pengayaan atau nyatakan tidak ada tambahan yang layak; setelah keputusan dicatat, audit dan finalkan T04.
-3. Setelah T04 NASKAH_FINAL, audit T05–T08 sesuai dependensi dan skill masing-masing.
-4. Selesaikan T16 dan audit pra-generate sebelum produksi media.
-5. Generate sampel dan narasi di Google AI Studio menggunakan voice Riko; dengarkan audio dan periksa pelafalan serta tempo.
-6. Periksa aset, lisensi, storyboard, gerak, ambience, musik, dan sinkronisasi terhadap audio final.
-7. Buat subtitle final dari audio final, periksa zona caption Shorts, lalu finalisasi metadata dan publikasi.
+1. Sinkronkan kedua file TTS dari naskah.md final. Pertahankan instruksi style sesuai standar provider dan pastikan narasi sama persis dengan master.
+2. Generate sampel TTS, dengarkan, dan periksa pelafalan, tempo, jeda, serta kelengkapan seluruh kalimat.
+3. Unduh/peroleh aset footage dan ilustrasi yang dibutuhkan. Periksa frame, crop 9:16, lisensi, kredit, dan kesesuaian konteks; jangan gunakan shortlist sebagai bukti aset sudah siap.
+4. Audit ulang storyboard T07 dan arahan animasi T08 terhadap audio dan aset aktual. Tetapkan timing hanya setelah audio final tersedia.
+5. Periksa serta sinkronkan metadata dan caption (T16) dengan naskah final; finalisasi timing caption dari audio final.
+6. Lakukan pemeriksaan pra-generate: kutipan, aset, hak penggunaan, orientasi, subtitle Shorts, gerak, musik, ambience, SFX, dan mixing.
+7. Setelah seluruh gerbang lulus, generate video dan periksa hasil render secara visual serta audio.
 8. Evaluasi Analytics setelah publikasi; jangan mengarang metrik yang belum tersedia.
 
+## Catatan audit dan sinkronisasi — 28 Desember 2026
 
-## Catatan Audit Sebelum Putaran Riset Tambahan — 28 Desember 2026
-
-- Koreksi temuan audit sebelumnya: `riset-sumber.md` ternyata tersedia. Pernyataan sebelumnya bahwa file tersebut hilang adalah keliru dan tidak lagi berlaku.
-- Pemetaan klaim di `gudang-riset.md` telah diperbaiki: K-01 → R-005; K-02 → R-004; K-03 → R-005; K-06 → R-007; K-07 → R-004. R-006 tetap khusus membahas pencemaran/kualitas air dan tidak menjadi bukti penyebab sumur kering.
-- Uraian R-007 diperjelas agar tidak mencampur permukaan kedap sebagai bagian dari bukti R-007; klaim permukaan kedap dipetakan ke R-004.
-- Audit editorial naskah: tidak ada revisi substantif; hook, alur, bahasa, dan payoff dipertahankan. Klaim utama K-01–K-03 memiliki pasangan sumber pada matriks.
-- T02 belum selesai: sumber S-01–S-04 belum dibuka ulang dalam putaran riset tambahan pada pekerjaan ini. Karena T02 belum memenuhi seluruh kriteria, T04 tetap PERLU AUDIT sampai rekomendasi pengayaan (atau keputusan tidak ada tambahan) dicatat dan audit final dilakukan.
-- Tidak ada perubahan pada `naskah.md`, `riset-sumber.md`, atau `kerangka.md`; perubahan hanya pada pemetaan gudang riset dan sinkronisasi status task.
-- Pemeriksaan ulang sumber eksternal belum dilakukan; jangan menganggap audit dokumen ini sebagai putaran riset tambahan T02.
-
-
-## Pembaruan setelah putaran riset tambahan — 28 Desember 2026
-
-- T02 selesai: keempat sumber S-01–S-04 dibuka ulang langsung. K-01–K-03 tetap didukung. S-01 menjelaskan bahwa laju gerak air tanah sangat bervariasi menurut permeabilitas; contoh beberapa meter per hari hingga beberapa sentimeter per abad diatribusikan halaman USGS kepada Environment Canada. EPA S-03 menyebut sebagian akuifer dalam dapat memerlukan ribuan tahun untuk pulih. Kedua temuan dicatat sebagai konteks, tetapi tidak perlu ditambahkan ke Shorts ini.
-- Keputusan T04: tidak ada pengayaan yang layak; naskah terbaru tentang hujan deras dan sumur kering dipertahankan sebagai NASKAH_FINAL.
-- T05 dikonfirmasi: Riko tetap voice utama. Instruksi konsep audio dikoreksi agar pemilihan speaker dilakukan lewat kontrol Voice/Speaker AI Studio, bukan dengan menyebut nama voice di Style instructions.
-- Temuan sinkronisasi penting: file TTS, storyboard, arahan animasi, metadata, dan caption yang saat ini ada masih berisi narasi versi lama tentang siklus air dan kekeringan secara umum. Karena itu, status T06 dibuka kembali menjadi PERLU AUDIT; T07 dan T08 ditunda sampai T06/T07 masing-masing lulus; T16 perlu audit ulang. Jangan generate sebelum dokumen tersebut diselaraskan dan pemeriksaan akhir pra-produksi lulus.
+- Naskah master tetap menjadi sumber kebenaran. Naskah terbaru memiliki enam bagian: hook, konteks, reveal, eskalasi, bukti, dan penutup.
+- Riset S-01–S-04 mendukung tiga mekanisme utama: perbedaan infiltrasi/recharge dan pergerakan air tanah (K-01), limpasan pada permukaan kedap (K-02), serta penurunan muka air akibat pengambilan air yang melampaui pengisian kembali (K-03).
+- Jangan menggunakan materi lama tentang kekeringan sungai/waduk, siklus air global, atau pencemaran pada storyboard ini karena tidak terdapat dalam naskah master terbaru.
+- P-03 dan P-04 adalah kandidat hujan di aspal dan limpasan; belum diperiksa sebagai file media. P-05 hanya menggambarkan aktivitas mengambil air dari sumur, bukan sumur kering. U-03 adalah dokumentasi pompa. Pilihan spesifik dari galeri U-02 belum ditetapkan.
+- Belum ada aset terkonfirmasi untuk sumur kering dan penampang 2.5D yang dibutuhkan. Tandai sebagai kebutuhan aset; jangan mengarang nama file atau menyatakan aset tersedia.
+- Kedua file TTS masih menggunakan narasi lama. Karena itu T06 tetap menghambat kelulusan pra-generate meskipun storyboard dan arahan animasi sudah diselaraskan.
+- Arahan video dan animasi diperbarui pada putaran ini. File TTS, riset, naskah master, aset visual, caption, dan metadata tidak diubah.
+- Status draf dokumen T07/T08 tidak menyatakan media telah digenerate, audio telah didengarkan, atau hasil render telah diuji.
