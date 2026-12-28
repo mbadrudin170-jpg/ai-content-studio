@@ -8,7 +8,7 @@
 - **Folder:** video_short/kapal-kuno-vietnam
 - **Status keseluruhan:** T09 LULUS pada audit pra-produksi tingkat dokumen/teks. Produksi media dilakukan di luar peta task.
 - **Urutan produksi:** T02 riset → T03 kerangka → T04 naskah → T05 voice → T06 TTS → T07 arahan video → T08 arahan animasi/audio → T16 metadata/caption bila diperlukan → T19 → T09 audit pra-produksi. Produksi media, editing, dan publikasi dilakukan di luar peta task.
-- **Pekerjaan berikutnya:** produksi visual dilakukan di luar peta task sesuai arahan yang telah dikunci.
+- **Task berikutnya:** T18 — evaluasi performa setelah publikasi dan data Analytics tersedia. Produksi visual, editing, dan publikasi dilakukan di luar peta task.
 - **Dibuat:** 2026-12-27
 - **Terakhir diperbarui:** 28 Des 2026
 
@@ -83,9 +83,9 @@ Lengkapi setelah T04 (naskah master) final dan sebelum T09 (audit pra-generate).
 5. Setelah draf naskah, ulangi T02 untuk riset tambahan dan rekomendasi pengayaan; jangan mengubah naskah sebelum persetujuan. Kemudian selesaikan T04 dengan audit skill naskah, T05 pilihan voice, T06 dengan audit skill audio-voice-over, T07 dengan audit skill arahan video, dan T08 dengan audit skill arahan animasi/audio. T16 dan T19 juga wajib selesai sebelum /audit-konten; T09 adalah gerbang terakhir pra-produksi dan wajib LULUS sebelum produksi media.
 6. penyiapan caption diselesaikan sebelum T09 dari `naskah.md` atau teks TTS. Kilo hanya memeriksa kata/ejaan; tidak mendengar audio, memeriksa video, atau menyatakan timing/sinkronisasi media sudah benar.
 7. Draft `metadata-publikasi.md` perlu tersedia saat audit pra-generate. Pembaruan setelah produksi hanya berdasarkan informasi final yang diberikan pengguna; Kilo tidak menonton video.
-8. Jangan menganggap task publikasi selesai sebelum URL dan tanggal publikasi benar-benar tersedia.
+8. Catat URL dan tanggal publikasi sebagai informasi saat tersedia; publikasi bukan task bernomor.
 9. Selesaikan T19 setelah T04 final dan sebelum T09; jaga strategi respons tetap alami dan jangan memasukkan CTA lisan secara otomatis.
-10. Setelah T09 LULUS, lakukan produksi visual generate visual/video, lalu editing editing/perakitan setelah seluruh bahan yang diperlukan tersedia. Pembuatan audio, bila diperlukan, dikelola di luar peta task. status produksi visual dan editing hanya diperbarui berdasarkan konfirmasi pengguna.
+10. Setelah T09 LULUS, produksi visual/audio, editing, caption, dan publikasi dilakukan di luar peta task sesuai kebutuhan.
 
 > Status awal dibuat dari inventaris file repository pada 27 Desember 2026. File yang sudah ada ditandai PERLU AUDIT; aset lokal yang tidak diperiksa ditandai BELUM DIVERIFIKASI.
 
