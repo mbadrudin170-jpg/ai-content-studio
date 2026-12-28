@@ -49,7 +49,7 @@ Sebelum membuat atau memeriksa file:
    - `.agents/skills/khusus-repo/video-pendek-produksi/SKILL.md` untuk `video_short/` sebagai jalur aktif.
    - `.agents/skills/khusus-repo/video-panjang-produksi/SKILL.md` hanya untuk audit/pemeliharaan folder legacy `video_panjang/` yang diminta secara eksplisit.
    - Jika audit memang mencakup materi legacy video panjang dan Shorts clipping yang diminta pengguna, muat kedua skill. Jangan menganggap hubungan master-clipping tanpa bukti.
-   - `.agents/skills/video-production/manajemen-task-konten/SKILL.md` — arti task task yang berlaku (T00–T09 dan T11–T19), status, dependensi, dan sinkronisasi progres.
+   - `.agents/skills/video-production/manajemen-task-konten/SKILL.md` — arti task task yang berlaku (T00–T09, T16, dan T18–T19), status, dependensi, dan sinkronisasi progres.
 4. Baca seluruh referensi wajib yang disebutkan oleh skill yang terpicu. Contohnya, baca dokumentasi tag provider yang relevan di `tag/`, katalog `referensi-voice.md` sebelum mengusulkan voice, dan `referensi_github/` jika diwajibkan skill arahan visual.
 5. Gunakan `.agents/skills/khusus-repo/render-animasi-cairo/SKILL.md` hanya jika materi menggunakan atau merujuk Cairo/renderer Python.
 6. Jangan mengandalkan ingatan, ringkasan percakapan, label `FINAL`/`LULUS`, atau audit sebelumnya sebagai pengganti pemeriksaan aktual.
@@ -129,7 +129,7 @@ Nomor `Tahap 1–7` pada Bagian 7 hanya menunjukkan urutan pemeriksaan, bukan ID
 - File wajib tidak tersedia → BELUM DIMULAI.
 - Pemeriksaan media aktual yang belum dilaporkan pengguna/operator → pertahankan status task terkait; jangan mencoba membuka atau memutar aset.
 
-`/audit-konten` hanya memeriksa dokumen teks dan berhenti pada kesiapan pra-generate. T11–T15 bukan objek pemeriksaan command ini: jangan membuka, mengunduh, memutar, menonton, atau menilai media hasil generate/editing; jangan mengubah status T11–T15 dan jangan menjadikannya syarat kelulusan audit dokumen T09. Kilo hanya boleh mencatat hasil pemeriksaan media jika pengguna memberikan laporan dan meminta status task diperbarui. Jangan menandai T17/T18 selesai tanpa bukti publikasi/data. Perubahan sumber membatalkan status audit task turunannya.
+`/audit-konten` hanya memeriksa dokumen teks dan berhenti pada kesiapan pra-produksi. Jangan membuka, mengunduh, memutar, menonton, atau menilai media hasil produksi. Jangan menandai publikasi atau evaluasi selesai tanpa bukti yang diberikan pengguna. Perubahan sumber membatalkan status audit task turunannya.
 
 Gunakan status berikut secara konsisten:
 
@@ -160,7 +160,7 @@ Setelah audit selesai atau terhenti, selalu perbarui bagian identitas/ringkasan 
 3. Isi `Task terhambat` dengan seluruh ID dan alasan yang masih aktif, termasuk dependensi yang tertunda. Jangan menulis hambatan yang sudah diselesaikan.
 4. Perbarui `Terakhir diperbarui` menggunakan tanggal Asia/Jakarta setelah perubahan disimpan.
 5. Pertahankan status/bukti task yang tidak diperiksa dan jangan menafsirkan task hilir yang belum diaudit sebagai GAGAL hanya karena audit berhenti lebih awal.
-6. Sebelum laporan akhir, pastikan ringkasan atas, tabel task yang berlaku (T00–T09 dan T11–T19), bukti, dan rekomendasi satu pekerjaan berikutnya saling cocok. Jika task.md gagal diperbarui, laporkan path dan penyebabnya secara eksplisit.
+6. Sebelum laporan akhir, pastikan ringkasan atas, tabel task yang berlaku (T00–T09, T16, dan T18–T19), bukti, dan rekomendasi satu pekerjaan berikutnya saling cocok. Jika task.md gagal diperbarui, laporkan path dan penyebabnya secara eksplisit.
 
 ## Prasyarat alur sebelum audit akhir
 
@@ -363,7 +363,7 @@ Mulai laporan dengan identitas target: path folder, jenis konten, jalur produksi
 | ------------ | ------- | -------------------------------- | ------ | ---------------------------------------------------------------------------- |
 | Persiapan    | T00     | Struktur lima file awal          | ...    | File baru, file lama, dan hasil verifikasi                                   |
 | Brief        | T01     | Brief dan sudut cerita           | ...    | ...                                                                          |
-| Sinkronisasi | task yang berlaku (T00–T09 dan T11–T19) | task.md                          | ...    | Status, bukti, hambatan, task berikutnya, dan tanggal pembaruan disinkronkan |
+| Sinkronisasi | task yang berlaku (T00–T09, T16, dan T18–T19) | task.md                          | ...    | Status, bukti, hambatan, task berikutnya, dan tanggal pembaruan disinkronkan |
 | 1            | T02     | Riset dan sumber                 | ...    | ...                                                                          |
 | 2            | T04     | Naskah master                    | ...    | ...                                                                          |
 | —            | T19     | Strategi Like/Subscribe/komentar | ...    | Nilai konten, janji channel, pertanyaan diskusi                              |
