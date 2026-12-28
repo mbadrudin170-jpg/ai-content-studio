@@ -1,11 +1,11 @@
 ---
-description: Cari riset tambahan untuk ditambahkan ke topik konten yang sudah ada
+description: Cari riset tambahan untuk semua konten video short dan video panjang
 agent: code
 ---
 
 # Cari Riset Tambahan
 
-Command ini melakukan pencarian riset tambahan yang akan ditambahkan ke topik konten yang sudah ada di repository. Command mencari sumber baru, memverifikasi klaim, dan menyimpan hasil ke file riset topik yang sesuai.
+Command ini melakukan pencarian riset tambahan untuk semua topik konten video short dan video panjang yang sudah ada di repository. Command mencari sumber baru, memverifikasi klaim, dan menyimpan hasil ke file riset topik yang sesuai.
 
 ## Argumen dan klarifikasi
 
@@ -30,9 +30,10 @@ Sebelum bekerja, baca file berikut:
 6. Jika topik berada di bawah `video_short/` atau `video_panjang/`, periksa apakah ada folder `pertanyaan/` dan `riset/` dengan pasangan `Qxx`.
 
 Skill yang wajib dimuat sebelum menjalankan riset:
-- `verifikasi-fakta-dan-sumber` untuk setiap klaim faktual.
-- `video-pendek-produksi` jika topik adalah YouTube Shorts.
-- `video-panjang-produksi` jika topik adalah video panjang.
+- `verifikasi-fakta-dan-sumber` untuk setiap klaim faktual (seluruh konten).
+- `video-pendek-produksi` jika topik berada di bawah `video_short/`.
+- `video-panjang-produksi` jika topik berada di bawah `video_panjang/`.
+Muat skill yang sesuai dengan format konten topik; jika topik mencakup kedua format, muat keduanya.
 
 ## Lokasi penyimpanan hasil
 
@@ -47,7 +48,7 @@ Jangan menimpa atau menghapus isi yang sudah ada. Tambahkan catatan baru di bawa
 
 ## Alur kerja riset tambahan
 
-1. **Tentukan topik dan folder konten.** Validasi folder tersebut benar-benar satu folder proyek konten, bukan root `video_short/` atau `video_panjang/`.
+1. **Tentukan topik dan folder konten.** Validasi folder tersebut benar-benar satu folder proyek konten topik spesifik di bawah `video_short/` atau `video_panjang/`, bukan root kategori itu sendiri.
 2. **Baca riset yang sudah ada.** Pahami klaim yang sudah terverifikasi, sumber yang sudah dibuka, dan kekosongan bukti yang sudah dicatat.
 3. **Tentukan riset apa yang diperlukan.** Identifikasi klaim yang perlu ditambahkan, klaim yang perlu diperbarui, atau topik baru yang perlu divalidasi.
 4. **Lakukan pencarian web.** Gunakan `websearch` untuk menemukan sumber, lalu `webfetch` untuk membaca isi lengkap halaman sumber. Jangan mengandalkan snippet hasil pencarian.
