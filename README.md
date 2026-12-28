@@ -37,7 +37,7 @@ Setiap topik memiliki folder sendiri dengan nama huruf kecil dan tanda hubung. J
 
 ## Fungsi file
 
-- task.md: peta kerja SOP per konten; melacak T00–T19, tujuan, fungsi, status, bukti, dependensi, hambatan, dan langkah berikutnya.
+- task.md: peta kerja SOP per konten; melacak T00–T09 dan T16, tujuan, fungsi, status, bukti, dependensi, hambatan, dan langkah berikutnya.
 - kerangka.md: pesan utama, sudut cerita, urutan informasi, hook, perkembangan cerita, dan payoff.
 - riset-sumber.md: catatan bukti untuk semua klaim faktual; wajib untuk berita dan konten faktual.
 - naskah.md: sumber kebenaran narasi. Shorts aktif memakai `Naskah Berstruktur` dengan label fungsi non-ucapan di depan segmen; hapus baris label saat menyiapkan teks provider TTS. Video panjang legacy tetap memakai `Peta Struktur Cerita` + `Naskah TTS` bersih.
@@ -49,7 +49,7 @@ Setiap topik memiliki folder sendiri dengan nama huruf kecil dan tanda hubung. J
 
 ## Task produksi per konten
 
-Setiap folder topik Shorts yang sedang diproduksi wajib memiliki satu file `task.md`. File ini menjadi pusat kendali progres produksi, bukan pengganti artefak seperti riset, naskah, TTS, atau arahan visual. Setiap task memiliki tujuan, fungsi, bukti, status, dan dependensi. Ringkasan di bagian atas wajib menunjukkan status keseluruhan, satu task berikutnya dengan tindakan konkret dan path artefak, task terhambat beserta alasannya, serta tanggal pembaruan. T19 merancang alasan penonton memberi Like, mengikuti channel, serta berdiskusi melalui komentar yang relevan tanpa CTA paksa. File yang tersedia tidak otomatis berarti task selesai; artefak yang belum diperiksa berstatus PERLU AUDIT dan aset lokal yang belum diperiksa berstatus BELUM DIVERIFIKASI.
+Setiap folder topik Shorts yang sedang diproduksi wajib memiliki satu file `task.md`. File ini menjadi pusat kendali progres produksi, bukan pengganti artefak seperti riset, naskah, TTS, atau arahan visual. Setiap task memiliki tujuan, fungsi, bukti, status, dan dependensi. Ringkasan di bagian atas wajib menunjukkan status keseluruhan, satu task berikutnya dengan tindakan konkret dan path artefak, task terhambat beserta alasannya, serta tanggal pembaruan. File yang tersedia tidak otomatis berarti task selesai; artefak yang belum diperiksa berstatus PERLU AUDIT dan aset lokal yang belum diperiksa berstatus BELUM DIVERIFIKASI.
 
 `task.md` wajib dibaca sebelum setiap pekerjaan pada konten dilanjutkan dan disinkronkan setiap kali ada perubahan artefak, progres, audit, revisi, keputusan, kegagalan, atau hambatan. Perbarui semua task yang terdampak, termasuk status, bukti/path, dependensi, hambatan, task berikutnya, dan tanggal Asia/Jakarta. Lakukan sinkronisasi sebelum pekerjaan diakhiri tanpa menunggu pengguna meminta pembaruan. Jika sumber berubah, buka kembali task turunan yang terdampak menjadi PERLU AUDIT; jangan mengubah task yang tidak terkait.
 

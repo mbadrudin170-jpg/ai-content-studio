@@ -84,18 +84,6 @@ Sebelum naskah dinyatakan final:
 - Jika hook hanya terdengar dramatis tetapi tidak menyampaikan informasi atau pertanyaan yang jelas, tulis ulang.
 - Jangan memindahkan fakta ke awal jika hasilnya membuat makna menyesatkan; tambahkan konteks singkat yang wajib agar tetap akurat.
 
-## Strategi Respons Penonton Tanpa CTA Paksa
-
-Rencanakan respons penonton sebagai bagian dari nilai cerita, bukan sebagai kalimat permintaan yang ditempelkan ke akhir video. Gunakan task T19 pada `task.md` untuk mencatat strategi berikut:
-
-- **Like:** berikan satu hal yang layak diapresiasi—wawasan baru, penjelasan yang membuat sesuatu lebih jelas, pengalaman yang terasa dekat, atau emosi yang muncul secara jujur. Jangan meminta like berulang kali.
-- **Subscribe:** buat alasan untuk mengikuti channel melalui identitas dan janji konten yang konsisten. Penonton perlu tahu jenis nilai yang akan mereka dapatkan lagi; jangan menjanjikan seri atau jadwal yang belum dapat dipenuhi.
-- **Komentar:** pilih pertanyaan yang benar-benar terkait dengan isi dan membuka ruang pendapat/pengalaman. Pertanyaan dapat diletakkan di komentar tersemat bila lebih baik daripada mengganggu alur narasi. Jika tidak ada pertanyaan yang bermakna, jangan memaksakannya.
-- **Penempatan CTA:** default-nya tidak ada permintaan lisan untuk like, subscribe, atau komentar. Jaga narasi tetap mengalir dan akhiri dengan payoff. CTA hanya digunakan bila relevan dan terasa alami.
-- **Larangan:** jangan memakai engagement bait, kontroversi palsu, pertanyaan generik yang tidak terkait isi, iming-iming hadiah untuk interaksi, atau instruksi komentar satu kata demi menaikkan angka.
-
-Strategi ini adalah hipotesis editorial, bukan jaminan peningkatan metrik. Nilai hasilnya setelah publikasi melalui data yang tersedia pada T18.
-
 ## Fleksibilitas Durasi dan Pembagian Konten Shorts
 
 Untuk YouTube Shorts, durasi maksimum adalah 3 menit (180 detik) untuk video persegi atau vertikal yang memenuhi ketentuan platform. Durasi tepat 3 menit masih berada dalam batas; jangan membuat video melebihinya. Periksa dokumentasi resmi sebelum menetapkan aturan platform yang dapat berubah. Isi dan pacing mengikuti kebutuhan materi, bukan target durasi yang dipaksakan.
@@ -138,7 +126,7 @@ Gunakan data performa setelah tersedia untuk mendiagnosis naskah, bukan untuk me
 
 - **Viewed vs swiped away (memilih menonton vs menggeser):** gunakan untuk menilai seberapa efektif pembuka membuat orang berhenti menggulir dan mulai menonton. Persentase ini bukan bukti tunggal bahwa topik menarik atau tidak menarik.
 - **Audience retention (retensi audiens):** gunakan grafik untuk melihat bagian yang membuat penonton bertahan, mengulang, atau meninggalkan video. Data dapat belum tersedia segera setelah publikasi; tunggu pemrosesan YouTube sebelum menarik kesimpulan.
-- **Respons penonton:** tinjau likes, komentar, dan subscriber yang diperoleh dari video bila metrik tersebut tersedia. Hubungkan temuan dengan nilai konten, janji channel, serta diskusi yang disiapkan di T19; pertimbangkan umur video, jumlah penayangan, dan konteks traffic.
+- **Respons penonton:** tinjau likes, komentar, dan subscriber yang diperoleh dari video bila metrik tersebut tersedia. Hubungkan temuan dengan nilai konten, janji channel, pertimbangkan umur video, jumlah penayangan, dan konteks traffic.
 - Jika banyak penonton menggeser, periksa terlebih dahulu kekuatan, kejelasan, dan relevansi hook pada detik awal.
 - Jika grafik turun tajam setelah pembuka, periksa apakah isi terlambat membayar rasa penasaran, bertele-tele, mengulang informasi, atau berpindah topik.
 - Jika ada lonjakan atau bagian yang diputar ulang, periksa bagian naskah atau arahan adegan tertulis yang berkaitan untuk menemukan pola yang dapat diuji lagi. Jangan menganggapnya bukti kualitas adegan hasil render.
@@ -218,7 +206,7 @@ Setelah TTS final, susun/periksa arahan-video.md menggunakan skill arahan video.
 Setelah arahan video lulus, susun/periksa arahan-animasi.md menggunakan skill arahan animasi. Dokumen ini melengkapi storyboard dengan gerak, musik, ambience, SFX umum, realisasi teknis SFX terikat narasi, sinkronisasi, dan mixing. Pemicu SFX yang terikat pada ucapan tidak boleh dipindahkan dari arahan-video.md.
 
 ### 10. Lengkapi dokumen pendukung dan audit akhir
-Selesaikan draft metadata termasuk teks caption bila diperlukan, serta T19. Setelah semua dokumen pra-produksi dan pemeriksaan skill di atas selesai, jalankan /audit-konten sebagai gerbang terakhir. Jangan mengulang audit final ketika dokumen masih berubah; bila ada perubahan, buka kembali task terkait dan audit ulang.
+Selesaikan draft metadata termasuk teks caption bila diperlukan. Setelah semua dokumen pra-produksi dan pemeriksaan skill di atas selesai, jalankan /audit-konten sebagai gerbang terakhir. Jangan mengulang audit final ketika dokumen masih berubah; bila ada perubahan, buka kembali task terkait dan audit ulang.
 
 ### 11. Generate dan editing
 Setelah T09 LULUS, produksi visual/audio dan editing dapat dilakukan di luar peta task berdasarkan arahan final. Jangan generate audio/video untuk menguji draf. Simpan semua media di luar repository.
@@ -240,7 +228,7 @@ Jangan buat folder generik `shorts/` atau simpan media di repository. Materi tek
 
 Setiap topik Shorts wajib memiliki task.md. Sebelum memulai materi baru, panggil /siapkan-task-konten; untuk pekerjaan berjalan, baca dan lanjutkan task yang tersedia. Muat .agents/skills/video-production/manajemen-task-konten/SKILL.md untuk arti ID, status, bukti, dan dependensi.
 
-Urutan kerja bukan sekadar urutan nomor task: T02 riset awal → T03 kerangka → T04 draf naskah → T02 riset tambahan setelah draf → rekomendasi pengayaan naskah dan keputusan pengguna → T04 audit skill naskah/finalisasi → T05 keputusan voice → T06 naskah TTS dan audit skill audio → T07 arahan video dan audit skill → T08 arahan animasi/audio dan audit skill → T16 metadata/caption bila diperlukan dan T19 → T09 audit akhir → produksi media, editing, serta publikasi di luar peta task → T18 evaluasi. T02 memang dikunjungi dua kali; jangan membuat ID task baru.
+Urutan kerja bukan sekadar urutan nomor task: T02 riset awal → T03 kerangka → T04 draf naskah → T02 riset tambahan setelah draf → rekomendasi pengayaan naskah dan keputusan pengguna → T04 audit skill naskah/finalisasi → T05 keputusan voice → T06 naskah TTS dan audit skill audio → T07 arahan video dan audit skill → T08 arahan animasi/audio dan audit skill → T16 metadata/caption bila diperlukan → T09 audit akhir → produksi media, editing, serta publikasi di luar peta task. T02 memang dikunjungi dua kali; jangan membuat ID task baru.
 
 Teks subtitle/caption, bila diperlukan, disiapkan sebagai bagian dari metadata T16 atau di luar peta task. Pemeriksaan kata/ejaan tidak sama dengan validasi timing/sinkronisasi media; pemeriksaan media dilakukan pengguna/operator atau alat lain yang mampu.
 
@@ -264,6 +252,6 @@ Task yang sudah SELESAI harus dibuka kembali sebagai PERLU AUDIT jika artefak su
 - Data viewed vs swiped away dan grafik retensi digunakan setelah tersedia, dengan mempertimbangkan konteks dan keterbatasannya.
 - Visual dan voice tersinkron, satu aksi utama per klip.
 - Klaim faktual dapat ditelusuri ke sumber.
-- task.md tersedia dan status/bukti task sesuai kondisi produksi, termasuk T19.
+- task.md tersedia dan status/bukti task sesuai kondisi produksi.
 - Subtitle diperiksa terhadap audio final, bukan sekadar disalin dari naskah.
 - Tidak ada media hasil generate yang masuk repository.
