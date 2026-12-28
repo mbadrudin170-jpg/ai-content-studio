@@ -175,6 +175,20 @@ Untuk setiap klaim, pastikan:
 6. **Ketepatan:** apakah angka, satuan, persentase, mata uang, tanggal, dan nama ditulis dengan benar?
 7. **Kesimpulan:** apakah kesimpulan yang ditarik memang sebanding dengan bukti?
 
+### Verifikasi makna, bukan kemiripan redaksi
+
+Tujuan pemeriksaan adalah memastikan **makna pernyataan naskah didukung bukti**, bukan memastikan kalimat naskah menyalin atau menyerupai bahasa sumber.
+
+- Jangan mewajibkan naskah memakai istilah akademis, bahasa baku, kutipan, atau susunan kalimat yang sama dengan sumber. Sumber dapat menggunakan bahasa teknis, sedangkan naskah boleh menjelaskannya dengan bahasa percakapan.
+- Nilai parafrasa berdasarkan kesetaraan makna: siapa atau apa yang dibahas, tindakan/proses yang terjadi, kondisi, waktu, cakupan, ukuran, tingkat kepastian, serta hubungan sebab-akibatnya.
+- Penyederhanaan redaksi bukan penambahan klaim. Kalimat penjelas boleh lebih mudah dan lebih konkret daripada sumber selama setiap unsur faktual yang dinyatakan tetap didukung.
+- Jangan menghapus kualifikasi penting seperti "dapat", "umumnya", "pada kondisi tertentu", rentang waktu, populasi, atau batas pengukuran jika penghapusannya membuat klaim menjadi mutlak atau lebih luas.
+- Jika istilah sumber tidak punya padanan sehari-hari yang sepenuhnya setara, jelaskan konsepnya dengan kalimat sederhana dan pertahankan istilah hanya jika diperlukan. Jangan mengganti istilah dengan analogi yang mengubah mekanisme sebenarnya.
+- Periksa klaim faktual yang terkandung dalam contoh atau analogi jika contoh itu merujuk pada kejadian, benda, angka, atau proses nyata. Analogi hipotetis yang jelas sebagai ilustrasi tidak perlu diperlakukan sebagai laporan kejadian.
+- Tidak perlu mencari sumber kedua hanya karena sumber pertama tidak menggunakan redaksi naskah. Cari bukti tambahan bila maknanya ambigu, klaimnya penting/berisiko, atau sumber yang ada tidak cukup mendukungnya.
+
+Contoh: sumber menyatakan "evaporasi adalah perubahan fase cair menjadi gas". Naskah boleh mengatakan "air berubah menjadi uap dan naik ke udara" jika konteksnya tepat. Yang diperiksa adalah kebenaran penjelasan tersebut, bukan apakah sumber menuliskan kalimat yang sama.
+
 ### Angka dan statistik
 
 - Catat angka persis seperti yang dilaporkan sumber sebelum mengubah/membulatkannya.
