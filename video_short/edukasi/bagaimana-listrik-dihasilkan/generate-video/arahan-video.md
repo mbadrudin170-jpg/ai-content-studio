@@ -247,6 +247,33 @@ Berkas ini disusun sebagai prompt untuk Claude AI: instruksi langsung, terstrukt
 
 **Batas fakta:** Jangan memberi kesan semua sumber berada di satu lokasi atau satu rumah hanya disuplai oleh satu pembangkit. Jangan menambahkan angka bauran energi atau klaim dominasi sumber tertentu.
 
+### Adegan 8 — Penutup: refleksi dan penghargaan energi
+
+**Estimasi:** 98–100 detik.
+**Kutipan voice persis:**
+
+> Panas, air, angin, atau matahari—keempatnya bisa menjadi listrik yang menghidupi rumah kita setiap hari. Memahami sumbernya membantu kita menghargai energi yang kita pakai setiap hari.
+
+**Fungsi:** Memberikan kesan akhir yang mengaitkan kembali ke hook tanpa menambahkan klaim baru atau CTA paksa.
+
+**Visual dan pemicu pergantian:**
+1. Pada “Panas, air, angin, atau matahari”: empat potongan dokumenter berurutan—pembangkit uap, aliran air/pembangkit hidro, turbin angin, panel surya. Beri waktu singkat yang seimbang untuk mengenali tiap sumber.
+2. Pada “keempatnya bisa menjadi listrik yang menghidupi rumah kita setiap hari”: transisi ke shot rumah dengan lampu menyala, pencahayaan hangat.
+3. Pada “Memahami sumbernya membantu kita menghargai energi yang kita pakai setiap hari”: tahan shot rumah sejenak, akhiri kalimat terakhir dengan jelas.
+
+**Kamera/edit:** Montage empat sumber dengan cut bersih, lalu satu shot penutup stabil. Ritme melambat pada kalimat terakhir. Jangan tambahkan CTA visual atau ajakan yang tidak ada dalam naskah.
+
+**Prompt pencarian footage:**
+- `documentary steam power plant exterior turbine facility`
+- `documentary hydroelectric dam flowing water power station`
+- `documentary wind turbines landscape rotating blades`
+- `documentary solar photovoltaic panels in sunlight`
+- `documentary residential home using electricity warm interior lights`
+
+**Transisi/akhir:** Akhiri pada rumah dengan pencahayaan natural. Tidak perlu loop paksa atau CTA.
+
+**Batas fakta:** Jangan memberi kesan semua sumber berada di satu lokasi atau satu rumah hanya disuplai oleh satu pembangkit. Jangan menambahkan angka bauran energi atau klaim dominasi sumber tertentu. Jangan menambahkan CTA visual.
+
 ## Daftar aset dan status pemeriksaan
 
 - Belum ada file foto, gambar, atau footage pada folder topik yang terdaftar di repository saat pemeriksaan tree GitHub 28 Desember 2026.
@@ -257,7 +284,7 @@ Berkas ini disusun sebagai prompt untuk Claude AI: instruksi langsung, terstrukt
 
 ## Pemeriksaan sinkronisasi dan batas produksi
 
-- [x] Tujuh adegan mencakup seluruh bagian naskah master tanpa menambah narasi.
+- [x] Delapan adegan mencakup seluruh bagian naskah master tanpa menambah narasi.
 - [x] Kutipan voice setiap adegan disalin persis dari naskah master dan cocok dengan teks ucapan TTS.
 - [x] Urutan visual mengikuti urutan narasi dan hubungan sebab-akibat.
 - [x] Setiap adegan memiliki fungsi, aksi/fokus, pemicu pergantian, kamera/edit, transisi, dan prompt pencarian atau keyframe/video.

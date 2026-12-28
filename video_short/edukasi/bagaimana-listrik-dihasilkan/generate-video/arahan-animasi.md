@@ -212,6 +212,25 @@ SFX tidak harus hadir di setiap adegan. Jika suara yang sesuai tidak tersedia at
 
 **Sinkronisasi dan mixing:** empat shot mengikuti urutan narasi. Transisi ke rumah terjadi pada frasa hasil akhirnya sama. Jangan memotong shot penutup sebelum seluruh narasi selesai.
 
+### Adegan 8 — Penutup: refleksi dan penghargaan energi
+
+**Acuan visual:** Adegan 8 di `arahan-video.md`; empat sumber energi dan rumah.
+**Pemicu:** empat cut mengikuti urutan kata “panas, air, angin, atau cahaya matahari”, lalu shot rumah pada payoff.
+
+**Gerak:**
+- Pertahankan tiap footage sumber energi sebagai shot terpisah; jangan menggabungkan semua sumber menjadi satu fasilitas.
+- Gunakan cut bersih dengan durasi yang cukup seimbang untuk panas/uap, air, angin, dan panel surya.
+- Pada kalimat “Memahami sumbernya membantu kita menghargai energi yang kita pakai setiap hari”, pertahankan shot rumah stabil dan tenang.
+- Jangan menambahkan CTA, tombol subscribe, atau animasi logo.
+
+**Audio:**
+- Ambience masing-masing sumber hanya muncul selama shot sumbernya dan tidak saling tumpang tindih berlebihan.
+- Musik sedikit lebih terbuka pada montage empat sumber, lalu kembali tenang saat rumah tampil.
+- Gunakan room tone rumah yang hangat dan rendah bila tersedia.
+- Fade musik setelah kalimat payoff selesai, bukan sebelum kata terakhir.
+
+**Sinkronisasi dan mixing:** empat shot mengikuti urutan narasi. Transisi ke rumah terjadi pada frasa yang sesuai. Jangan memotong shot penutup sebelum seluruh narasi selesai. Narasi tetap dominan; musik di bawah narasi.
+
 ## Sinkronisasi, mixing, dan pemeriksaan teknis
 
 ### Urutan prioritas mixing
@@ -235,7 +254,7 @@ Jangan menetapkan angka dB final sebelum mendengar audio dan memeriksa materi su
 
 - [x] Format vertikal 9:16 dan orientasi tercantum pada instruksi prompt.
 - [x] Dokumen melengkapi, bukan mengulang, storyboard dan prompt pada `arahan-video.md`.
-- [x] Ketujuh adegan memiliki arahan gerak dan audio yang relevan.
+- [x] Delapan adegan memiliki arahan gerak dan audio yang relevan.
 - [x] Musik memiliki karakter, tempo, intensitas, kontinuitas, perubahan, dan titik akhir.
 - [x] Ambience dan SFX umum memiliki konteks serta batas penggunaan.
 - [x] Tidak ada SFX yang dibuat wajib pada kata tertentu tanpa pemicu di `arahan-video.md`.

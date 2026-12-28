@@ -1,10 +1,10 @@
 # Standar Konten per Kategori
 
-> **Status:** Versi 3 — diperbarui dengan data YouTube Analytics per 27 Desember 2026 pukul 20.05 WIB  
+> **Status:** Versi 4 — diperbarui dengan data YouTube Analytics per 28 Desember 2026 pukul 12:29 WIB (snapshot terbaru, jendela 24 jam pertama per video)  
 > **Kanal:** Muhamad Badrudin  
-> **Periode data:** Data kanal sejak publikasi hingga 27 Desember 2026 pukul 20.05 WIB; periode 28 hari terakhir 29 November–26 Desember 2026.  
-> **Tanggal pengambilan data:** 27 Desember 2026, 20.05 WIB.  
-> **Catatan:** Snapshot 18.54 WIB dan 08.20 WIB dipertahankan sebagai pembanding historis; angka utama adalah snapshot 20.05 WIB. Rincian perbedaan ada di bagian 2 dan 5.5.
+> **Periode data:** Data kanal sejak publikasi hingga 28 Desember 2026 pukul 12:29 WIB; seluruh 10 video dipublikasikan pada 23–26 Desember 2026, sehingga performa sepanjang waktu, 28 hari, dan 90 hari identik.  
+> **Tanggal pengambilan data:** 28 Desember 2026, 12:29 WIB.  
+> **Catatan:** Snapshot 27 Desember 2026 (08.20 WIB, 18.54 WIB, dan 20.05 WIB) dipertahankan sebagai pembanding historis. Angka utama di bawah adalah snapshot 28 Desember 2026, 12:29 WIB (jendela 24 jam pertama per video), kecuali dinyatakan lain. Rincian perbedaan ada di bagian 2 dan 5.
 
 ## 1. Tujuan dokumen
 
@@ -16,7 +16,7 @@ Dokumen ini digunakan pada tahap pemilihan ide, riset, penulisan naskah, perenca
 
 1. Laporan menganalisis **10 video: 9 Shorts dan 1 video panjang**.
 2. Semua video dipublikasikan pada 23–26 Desember 2026.
-3. Total performa kanal (28 hari terakhir: 29 Nov – 26 Des 2026) adalah **12.583 penayangan**, **7.057 penayangan tak dilewati**, **124,78 jam waktu tonton**, **163 suka**, **1 komentar**, **4 berbagi**, dan **+5 subscriber bersih**. Rata-rata durasi tonton per video: **00:59 (60,11%)**. Total tayangan (impressions): **919** dengan CTR **2,29%**. Snapshot sebelumnya (08.20 WIB) melaporkan 12.162 penayangan, 6.783 engaged views, 117,48 jam, 146 suka, 1 komentar, 3 berbagi, +5 subscriber bersih.
+3. Total performa kanal (snapshot 28 Desember 2026, 12:29 WIB; data sejak publikasi, seluruh 10 video terbit 23–26 Des 2026) adalah **13.059 penayangan**, **7.350 penayangan tak dilewati**, **135,68 jam waktu tonton**, rata-rata durasi tonton **01:02**, **8 subscriber bersih** (+11, −3), **173 suka**, **5 komentar**, **5 berbagi**. Rasio tetap menonton Shorts: **64,38%**. Video panjang: **1.289 tayangan** dengan CTR **1,78%**. Snapshot 27 Des 2026 20.05 WIB (28 hari terakhir 29 Nov–26 Des) melaporkan 12.583 penayangan, 7.057 engaged views, 124,78 jam, 163 suka, 1 komentar, 4 berbagi, +5 subscriber bersih, rata-rata 00:59 (60,11%), impressions 919 dan CTR 2,29%.
 4. Angka versi awal dokumen (11.528 penayangan, 6.433 engaged views, 111,71 jam, 139 suka, 2 berbagi, +5 subscriber bersih) dipertahankan sebagai pembanding historis. Selisihnya: +634 penayangan, +350 engaged views, +5,77 jam, +7 suka, +1 berbagi, dan netto subscriber tetap +5. Snapshot baru tidak melaporkan total tayangan (impressions) kanal selain 919 tayangan dengan CTR 2,29%.
 5. Tayangan (impressions) total pada versi awal: **692** dengan CTR **2,75%**. Snapshot baru hanya melaporkan **87 impressions** untuk video panjang Proklamasi, dengan **0 penayangan** dan CTR **0,00%**; total impressions kanal tidak tersedia di laporan versi awal.
 6. Perbandingan di bagian 5 memakai dua jendela: **28 hari terakhir** untuk tujuh Shorts yang memakai data 28 hari dalam laporan, dan **2 jam pertama** untuk video yang data 2 jamnya dilaporkan. Data 28 hari untuk Besok dan Prasasti masih **Belum masuk**. Jangan menjumlahkan kolom dengan jendela berbeda tanpa keterangan; total kanal 12.162 adalah total sepanjang waktu, bukan hasil penjumlahan satu kolom.
@@ -151,20 +151,27 @@ Kategori ditetapkan berdasarkan **fokus utama cerita**. Satu video boleh memilik
 | ------------------------------------- | -------------------------: | -------------- | -------------- |
 | Penayangan (28 hari)                  |                Belum masuk | Tidak tersedia | Tidak tersedia |
 | Penayangan (2 jam pertama)            |                        618 | Tidak tersedia | Tidak tersedia |
+| Penayangan (24 jam pertama)           |                     2.090 | Tidak tersedia | Tidak tersedia |
 | Penayangan tak dilewati               |             Tidak tersedia | Tidak tersedia | Tidak tersedia |
 | Waktu tonton                          |             Tidak tersedia | Tidak tersedia | Tidak tersedia |
 | Rata-rata durasi tonton               |             Tidak tersedia | Tidak tersedia | Tidak tersedia |
 | Rata-rata persentase ditonton (2 jam) |                     71,97% | Tidak tersedia | Tidak tersedia |
+| Rata-rata persentase ditonton (24 jam)|                     79,35% | Tidak tersedia | Tidak tersedia |
 | Tetap menonton (2 jam)                |                     74,70% | Tidak tersedia | Tidak tersedia |
+| Tetap menonton (24 jam)               |                     77,65% | Tidak tersedia | Tidak tersedia |
 | Suka                                  |                          6 | Tidak tersedia | Tidak tersedia |
+| Suka (24 jam pertama)                 |                         47 | Tidak tersedia | Tidak tersedia |
 | Komentar / berbagi                    | 1 (0,34%) / Tidak tersedia | Tidak tersedia | Tidak tersedia |
 | Subscriber                            |                          0 | Tidak tersedia | Tidak tersedia |
+| Subscriber (24 jam pertama)           |                        +2 | Tidak tersedia | Tidak tersedia |
 
 **Demografi penonton:** Gender: **Tidak tersedia**. Kelompok usia: **Tidak tersedia**. Data ini hanya tersedia pada level kanal (bagian 3.1), bukan per video.
 
-**Pembacaan data:** Video ini memiliki rata-rata persentase ditonton 71,97% dan tingkat tetap menonton 74,70% pada 2 jam pertama, keduanya tinggi. Grafik retensi rinci tidak tersedia, sehingga bagian cerita yang paling kuat belum dapat ditentukan dari kurva retensi. Penayangan 618 pada 2 jam pertama masih relatif rendah karena video baru diunggah pada 26 Desember 2026; data 28 hari belum tersedia. Nilai 73,49% dan 73,44% pada versi awal merujuk snapshot sebelumnya.
+**Pembacaan data:** Video ini memiliki rata-rata persentase ditonton 71,97% dan tingkat tetap menonton 74,70% pada 2 jam pertama, keduanya tinggi. Pada jendela 24 jam pertama (snapshot 28 Des 2026, 12:29 WIB) penayangan naik ke 2.090, rata-rata persentase ditonton 79,35%, tetap menonton 77,65%, dan suka 47. Grafik retensi rinci tidak tersedia, sehingga bagian cerita yang paling kuat belum dapat ditentukan dari kurva retensi. Nilai 73,49% dan 73,44% pada versi awal merujuk snapshot sebelumnya.
 
 **Data 14 jam pertama (20.05 WIB):** 1.677 penayangan, 32,78 jam waktu tonton, rata-rata durasi 01:53, retensi 79,44%, tetap menonton 77,27%, 31 suka, dan +2 subscriber. Gender dan usia per video: **Tidak tersedia**; hanya data tingkat kanal tersedia.
+
+**Data 24 jam pertama (28 Desember 2026, 12:29 WIB):** 2.090 penayangan, 1.275 penayangan tak dilewati, rata-rata durasi 01:53, rata-rata persentase ditonton 79,35%, tetap menonton 77,65%, 47 suka, dan +2 subscriber. Gender dan usia per video: **Tidak tersedia**; hanya data tingkat kanal tersedia.
 
 **Pola yang layak diuji:**
 
@@ -193,18 +200,24 @@ Kategori ditetapkan berdasarkan **fokus utama cerita**. Satu video boleh memilik
 | --------------------------------------- | -------------: | -------------- | -------------- |
 | Penayangan (28 hari)                    |          1.028 | Tidak tersedia | Tidak tersedia |
 | Penayangan (2 jam pertama)              |            305 | Tidak tersedia | Tidak tersedia |
+| Penayangan (24 jam pertama)           |                     1.213 | Tidak tersedia | Tidak tersedia |
 | Waktu tonton                            | Tidak tersedia | Tidak tersedia | Tidak tersedia |
 | Rata-rata durasi tonton                 | Tidak tersedia | Tidak tersedia | Tidak tersedia |
 | Rata-rata persentase ditonton (28 hari) |         81,62% | Tidak tersedia | Tidak tersedia |
+| Rata-rata persentase ditonton (24 jam)|                     78,39% | Tidak tersedia | Tidak tersedia |
 | Tetap menonton (2 jam)                  |         72,54% | Tidak tersedia | Tidak tersedia |
+| Tetap menonton (24 jam)               |                     71,61% | Tidak tersedia | Tidak tersedia |
 | Suka                                    |             12 | Tidak tersedia | Tidak tersedia |
+| Suka (24 jam pertama)                 |                         15 | Tidak tersedia | Tidak tersedia |
 | Subscriber                              |              0 | Tidak tersedia | Tidak tersedia |
 
 **Demografi penonton:** Gender: **Tidak tersedia**. Kelompok usia: **Tidak tersedia**. Data ini hanya tersedia pada level kanal (bagian 3.1), bukan per video.
 
-**Pembacaan data:** Retensi rata-rata 81,62% (28 hari) merupakan yang tertinggi pada laporan, dan tingkat tetap menonton 72,54% pada 2 jam pertama tetap tinggi. Jumlah penayangannya relatif rendah dalam kelompok tersebut, tetapi hal itu tidak menghapus sinyal positif pada durasi tonton. Data penayangan tak dilewati dan rasio interaksi rinci tidak tersedia dalam laporan. Nilai 72,22% pada versi awal merujuk snapshot sebelumnya.
+**Pembacaan data:** Retensi rata-rata 81,62% (28 hari) merupakan yang tertinggi pada laporan, dan tingkat tetap menonton 72,54% pada 2 jam pertama tetap tinggi. Pada jendela 24 jam pertama (snapshot 28 Des 2026, 12:29 WIB) penayangan naik ke 1.213, rata-rata persentase ditonton 78,39%, tetap menonton 71,61%, dan suka 15. Jumlah penayangannya relatif rendah dalam kelompok tersebut, tetapi hal itu tidak menghapus sinyal positif pada durasi tonton. Data penayangan tak dilewati dan rasio interaksi rinci tidak tersedia dalam laporan. Nilai 72,22% pada versi awal merujuk snapshot sebelumnya.
 
 **Data 14 jam pertama (20.05 WIB):** 1.199 penayangan, 19,46 jam waktu tonton, rata-rata durasi 01:40, retensi 78,30%, tetap menonton 71,47%, 15 suka, dan 0 subscriber bersih. Gender dan usia per video: **Tidak tersedia**; hanya data tingkat kanal tersedia.
+
+**Data 24 jam pertama (28 Desember 2026, 12:29 WIB):** 1.213 penayangan, 691 penayangan tak dilewati, rata-rata durasi 01:40, rata-rata persentase ditonton 78,39%, tetap menonton 71,61%, 15 suka, dan 0 subscriber bersih. Gender dan usia per video: **Tidak tersedia**; hanya data tingkat kanal tersedia.
 
 **Pola yang layak diuji:**
 
@@ -233,12 +246,16 @@ Kategori ditetapkan berdasarkan **fokus utama cerita**. Satu video boleh memilik
 | --------------------------------------- | -------------------------: | -------------- | -------------- |
 | Penayangan (28 hari)                    |                      1.368 | Tidak tersedia | Tidak tersedia |
 | Penayangan (2 jam pertama)              |                        356 | Tidak tersedia | Tidak tersedia |
+| Penayangan (24 jam pertama)           |                     1.433 | Tidak tersedia | Tidak tersedia |
 | Penayangan tak dilewati                 |             Tidak tersedia | Tidak tersedia | Tidak tersedia |
 | Waktu tonton                            |             Tidak tersedia | Tidak tersedia | Tidak tersedia |
 | Rata-rata durasi tonton                 |             Tidak tersedia | Tidak tersedia | Tidak tersedia |
 | Rata-rata persentase ditonton (28 hari) |                     66,51% | Tidak tersedia | Tidak tersedia |
+| Rata-rata persentase ditonton (24 jam)|                     66,29% | Tidak tersedia | Tidak tersedia |
 | Tetap menonton (2 jam)                  |                     63,24% | Tidak tersedia | Tidak tersedia |
+| Tetap menonton (24 jam)               |                     59,92% | Tidak tersedia | Tidak tersedia |
 | Suka                                    |                 19 (1,39%) | Tidak tersedia | Tidak tersedia |
+| Suka (24 jam pertama)                 |                         20 | Tidak tersedia | Tidak tersedia |
 | Komentar / berbagi                      | 1 (0,07%) / Tidak tersedia | Tidak tersedia | Tidak tersedia |
 | Subscriber                              |                 +1 (0,07%) | Tidak tersedia | Tidak tersedia |
 
@@ -246,9 +263,11 @@ Kategori ditetapkan berdasarkan **fokus utama cerita**. Satu video boleh memilik
 
 **Sumber traffic yang dilaporkan:** Shorts feed; YouTube Search.
 
-**Catatan retensi:** Grafik retensi tidak tersedia dalam detail. Data menunjukkan penayangan tertinggi di antara semua Shorts (1.368 pada 28 hari) karena konten sejarah nasional dengan daya tarik lebar; tingkat tetap menonton 63,24% pada 2 jam pertama. Nilai 59,67% pada versi awal merujuk snapshot sebelumnya.
+**Catatan retensi:** Grafik retensi tidak tersedia dalam detail. Data menunjukkan penayangan tertinggi di antara semua Shorts (1.368 pada 28 hari) karena konten sejarah nasional dengan daya tarik lebar; tingkat tetap menonton 63,24% pada 2 jam pertama. Pada jendela 24 jam pertama (snapshot 28 Des 2026, 12:29 WIB) penayangan naik ke 1.433, rata-rata persentase ditonton 66,29%, tetap menonton 59,92%, dan suka 20. Nilai 59,67% pada versi awal merujuk snapshot sebelumnya.
 
 **Data 14 jam pertama (20.05 WIB):** 1.405 penayangan, 9,83 jam waktu tonton, rata-rata durasi 00:39, retensi 66,04%, tetap menonton 59,66%, 20 suka, dan +1 subscriber bersih. Gender dan usia per video: **Tidak tersedia**; hanya data tingkat kanal tersedia.
+
+**Data 24 jam pertama (28 Desember 2026, 12:29 WIB):** 1.433 penayangan, 722 penayangan tak dilewati, rata-rata durasi 00:39, rata-rata persentase ditonton 66,29%, tetap menonton 59,92%, 20 suka, dan +1 subscriber bersih. Gender dan usia per video: **Tidak tersedia**; hanya data tingkat kanal tersedia.
 
 **Pola yang layak diuji:**
 
@@ -277,19 +296,25 @@ Kategori ditetapkan berdasarkan **fokus utama cerita**. Satu video boleh memilik
 | --------------------------------------- | -------------: | -------------- | -------------- |
 | Penayangan (28 hari)                    |          1.273 | Tidak tersedia | Tidak tersedia |
 | Penayangan (2 jam pertama)              |             51 | Tidak tersedia | Tidak tersedia |
+| Penayangan (24 jam pertama)           |                     1.264 | Tidak tersedia | Tidak tersedia |
 | Penayangan tak dilewati                 | Tidak tersedia | Tidak tersedia | Tidak tersedia |
 | Waktu tonton                            | Tidak tersedia | Tidak tersedia | Tidak tersedia |
 | Rata-rata durasi tonton                 | Tidak tersedia | Tidak tersedia | Tidak tersedia |
 | Rata-rata persentase ditonton (28 hari) |         49,23% | Tidak tersedia | Tidak tersedia |
+| Rata-rata persentase ditonton (24 jam)|                     49,33% | Tidak tersedia | Tidak tersedia |
 | Tetap menonton (2 jam)                  |         81,82% | Tidak tersedia | Tidak tersedia |
+| Tetap menonton (24 jam)               |                     67,13% | Tidak tersedia | Tidak tersedia |
 | Suka                                    |             19 | Tidak tersedia | Tidak tersedia |
+| Suka (24 jam pertama)                 |                         19 | Tidak tersedia | Tidak tersedia |
 | Komentar / berbagi / subscriber         |      0 / 0 / 0 | Tidak tersedia | Tidak tersedia |
 
 **Demografi penonton:** Gender: **Tidak tersedia**. Kelompok usia: **Tidak tersedia**. Data ini hanya tersedia pada level kanal (bagian 3.1), bukan per video.
 
-**Pembacaan data:** Tingkat tetap menonton 81,82% pada 2 jam pertama relatif tinggi, tetapi rata-rata persentase ditonton 49,23% (28 hari) berada di bawah beberapa video lain. Ini memberi ruang untuk menguji penyampaian jawaban yang lebih cepat dan alur yang lebih rapat. Nilai 67,01% pada versi awal merujuk snapshot sebelumnya.
+**Pembacaan data:** Tingkat tetap menonton 81,82% pada 2 jam pertama relatif tinggi, tetapi rata-rata persentase ditonton 49,23% (28 hari) berada di bawah beberapa video lain. Pada jendela 24 jam pertama (snapshot 28 Des 2026, 12:29 WIB) penayangan 1.264, rata-rata persentase ditonton 49,33%, tetap menonton 67,13%, dan suka 19. Ini memberi ruang untuk menguji penyampaian jawaban yang lebih cepat dan alur yang lebih rapat. Nilai 67,01% pada versi awal merujuk snapshot sebelumnya.
 
 **Data 14 jam pertama (20.05 WIB):** 1.265 penayangan, 10,86 jam waktu tonton, rata-rata durasi 00:46, retensi 49,38%, tetap menonton 66,98%, 19 suka, dan 0 subscriber bersih. Gender dan usia per video: **Tidak tersedia**; hanya data tingkat kanal tersedia.
+
+**Data 24 jam pertama (28 Desember 2026, 12:29 WIB):** 1.264 penayangan, 774 penayangan tak dilewati, rata-rata durasi 00:46, rata-rata persentase ditonton 49,33%, tetap menonton 67,13%, 19 suka, dan 0 subscriber bersih. Gender dan usia per video: **Tidak tersedia**; hanya data tingkat kanal tersedia.
 
 **Pola yang layak diuji:**
 
@@ -318,19 +343,25 @@ Kategori ditetapkan berdasarkan **fokus utama cerita**. Satu video boleh memilik
 | --------------------------------------- | -------------: | -------------- | -------------- |
 | Penayangan (28 hari)                    |          1.288 | Tidak tersedia | Tidak tersedia |
 | Penayangan (2 jam pertama)              |            583 | Tidak tersedia | Tidak tersedia |
+| Penayangan (24 jam pertama)           |                     1.265 | Tidak tersedia | Tidak tersedia |
 | Penayangan tak dilewati                 | Tidak tersedia | Tidak tersedia | Tidak tersedia |
 | Waktu tonton                            | Tidak tersedia | Tidak tersedia | Tidak tersedia |
 | Rata-rata durasi tonton                 | Tidak tersedia | Tidak tersedia | Tidak tersedia |
 | Rata-rata persentase ditonton (28 hari) |         64,04% | Tidak tersedia | Tidak tersedia |
+| Rata-rata persentase ditonton (24 jam)|                     62,26% | Tidak tersedia | Tidak tersedia |
 | Tetap menonton (2 jam)                  |         64,08% | Tidak tersedia | Tidak tersedia |
+| Tetap menonton (24 jam)               |                     63,24% | Tidak tersedia | Tidak tersedia |
 | Suka                                    |     16 (1,24%) | Tidak tersedia | Tidak tersedia |
+| Suka (24 jam pertama)                 |                         16 | Tidak tersedia | Tidak tersedia |
 | Subscriber                              |     +3 (0,23%) | Tidak tersedia | Tidak tersedia |
 
 **Demografi penonton:** Gender: **Tidak tersedia**. Kelompok usia: **Tidak tersedia**. Data ini hanya tersedia pada level kanal (bagian 3.1), bukan per video.
 
-**Pembacaan data:** Video ini menghasilkan **+3 subscriber**, jumlah tertinggi di antara sembilan Shorts pada laporan. Rata-rata persentase ditonton 64,04% (28 hari) juga berada di atas median sederhana sembilan video, dan tingkat tetap menonton 64,08% pada 2 jam pertama. Data ini menjadikannya benchmark awal yang kuat untuk menguji penyampaian sains terapan, khususnya kemampuan menarik subscriber. Nilai 63,37% pada versi awal merujuk snapshot sebelumnya.
+**Pembacaan data:** Video ini menghasilkan **+3 subscriber**, jumlah tertinggi di antara sembilan Shorts pada laporan. Rata-rata persentase ditonton 64,04% (28 hari) juga berada di atas median sederhana sembilan video, dan tingkat tetap menonton 64,08% pada 2 jam pertama. Pada jendela 24 jam pertama (snapshot 28 Des 2026, 12:29 WIB) penayangan 1.265, rata-rata persentase ditonton 62,26%, tetap menonton 63,24%, suka 16, dan subscriber +3. Data ini menjadikannya benchmark awal yang kuat untuk menguji penyampaian sains terapan, khususnya kemampuan menarik subscriber. Nilai 63,37% pada versi awal merujuk snapshot sebelumnya.
 
 **Data 14 jam pertama (20.05 WIB):** 1.259 penayangan, 14,11 jam waktu tonton, rata-rata durasi 01:06, retensi 62,20%, tetap menonton 63,17%, 17 suka, dan +3 subscriber bersih. Gender dan usia per video: **Tidak tersedia**; hanya data tingkat kanal tersedia.
+
+**Data 24 jam pertama (28 Desember 2026, 12:29 WIB):** 1.265 penayangan, 726 penayangan tak dilewati, rata-rata durasi 01:06, rata-rata persentase ditonton 62,26%, tetap menonton 63,24%, 16 suka, dan +3 subscriber bersih. Gender dan usia per video: **Tidak tersedia**; hanya data tingkat kanal tersedia.
 
 **Pola yang layak diuji:**
 
@@ -359,17 +390,23 @@ Kategori ditetapkan berdasarkan **fokus utama cerita**. Satu video boleh memilik
 | --------------------------------------- | -------------: | -------------- | -------------- |
 | Penayangan (28 hari)                    |          1.253 | Tidak tersedia | Tidak tersedia |
 | Penayangan (2 jam pertama)              |            175 | Tidak tersedia | Tidak tersedia |
+| Penayangan (24 jam pertama)           |                     1.240 | Tidak tersedia | Tidak tersedia |
 | Rata-rata durasi tonton                 | Tidak tersedia | Tidak tersedia | Tidak tersedia |
 | Rata-rata persentase ditonton (28 hari) |         35,19% | Tidak tersedia | Tidak tersedia |
+| Rata-rata persentase ditonton (24 jam)|                     35,21% | Tidak tersedia | Tidak tersedia |
 | Tetap menonton (2 jam)                  |         57,58% | Tidak tersedia | Tidak tersedia |
+| Tetap menonton (24 jam)               |                     58,77% | Tidak tersedia | Tidak tersedia |
 | Suka                                    |             16 | Tidak tersedia | Tidak tersedia |
+| Suka (24 jam pertama)                 |                         17 | Tidak tersedia | Tidak tersedia |
 | Subscriber                              |             +2 | Tidak tersedia | Tidak tersedia |
 
 **Demografi penonton:** Gender: **Tidak tersedia**. Kelompok usia: **Tidak tersedia**. Data ini hanya tersedia pada level kanal (bagian 3.1), bukan per video.
 
-**Pembacaan data:** Video ini memiliki rata-rata persentase ditonton 35,19% (28 hari), termasuk yang terendah pada kelompok. Namun, video memperoleh +2 subscriber. Tingkat tetap menonton 57,58% pada 2 jam pertama. Data ini menunjukkan bahwa topik masih dapat menghasilkan subscriber, tetapi pembukaan dan kesinambungan penjelasan perlu diuji ulang. Nilai 58,07% pada versi awal merujuk snapshot sebelumnya.
+**Pembacaan data:** Video ini memiliki rata-rata persentase ditonton 35,19% (28 hari), termasuk yang terendah pada kelompok. Namun, video memperoleh +2 subscriber. Tingkat tetap menonton 57,58% pada 2 jam pertama. Pada jendela 24 jam pertama (snapshot 28 Des 2026, 12:29 WIB) penayangan 1.240, rata-rata persentase ditonton 35,21%, tetap menonton 58,77%, suka 17, dan subscriber +2. Data ini menunjukkan bahwa topik masih dapat menghasilkan subscriber, tetapi pembukaan dan kesinambungan penjelasan perlu diuji ulang. Nilai 58,07% pada versi awal merujuk snapshot sebelumnya.
 
 **Data 14 jam pertama (20.05 WIB):** 1.233 penayangan, 6,07 jam waktu tonton, rata-rata durasi 00:27, retensi 35,21%, tetap menonton 59,06%, 16 suka, dan +2 subscriber bersih. Gender dan usia per video: **Tidak tersedia**; hanya data tingkat kanal tersedia.
+
+**Data 24 jam pertama (28 Desember 2026, 12:29 WIB):** 1.240 penayangan, 700 penayangan tak dilewati, rata-rata durasi 00:27, rata-rata persentase ditonton 35,21%, tetap menonton 58,77%, 17 suka, dan +2 subscriber bersih. Gender dan usia per video: **Tidak tersedia**; hanya data tingkat kanal tersedia.
 
 **Pola perbaikan yang perlu diuji:**
 
@@ -398,17 +435,23 @@ Kategori ditetapkan berdasarkan **fokus utama cerita**. Satu video boleh memilik
 | --------------------------------------- | -------------: | -------------- | -------------- |
 | Penayangan (28 hari)                    |          1.261 | Tidak tersedia | Tidak tersedia |
 | Penayangan (2 jam pertama)              |            463 | Tidak tersedia | Tidak tersedia |
+| Penayangan (24 jam pertama)           |                     1.243 | Tidak tersedia | Tidak tersedia |
 | Rata-rata durasi tonton                 | Tidak tersedia | Tidak tersedia | Tidak tersedia |
 | Rata-rata persentase ditonton (28 hari) |         33,17% | Tidak tersedia | Tidak tersedia |
+| Rata-rata persentase ditonton (24 jam)|                     33,23% | Tidak tersedia | Tidak tersedia |
 | Tetap menonton (2 jam)                  |         62,36% | Tidak tersedia | Tidak tersedia |
+| Tetap menonton (24 jam)               |                     64,75% | Tidak tersedia | Tidak tersedia |
 | Suka                                    |      8 (0,63%) | Tidak tersedia | Tidak tersedia |
+| Suka (24 jam pertama)                 |                          8 | Tidak tersedia | Tidak tersedia |
 | Subscriber                              |              0 | Tidak tersedia | Tidak tersedia |
 
 **Demografi penonton:** Gender: **Tidak tersedia**. Kelompok usia: **Tidak tersedia**. Data ini hanya tersedia pada level kanal (bagian 3.1), bukan per video.
 
-**Pembacaan data:** Video memiliki rata-rata persentase ditonton 33,17% (28 hari), terendah pada sembilan Shorts. Tingkat tetap menonton 62,36% pada 2 jam pertama menunjukkan bahwa keputusan untuk berhenti atau melanjutkan menonton tidak menjelaskan seluruh persoalan retensi. Nilai 63,95% pada versi awal merujuk snapshot sebelumnya.
+**Pembacaan data:** Video memiliki rata-rata persentase ditonton 33,17% (28 hari), terendah pada sembilan Shorts. Tingkat tetap menonton 62,36% pada 2 jam pertama menunjukkan bahwa keputusan untuk berhenti atau melanjutkan menonton tidak menjelaskan seluruh persoalan retensi. Pada jendela 24 jam pertama (snapshot 28 Des 2026, 12:29 WIB) penayangan 1.243, rata-rata persentase ditonton 33,23%, tetap menonton 64,75%, dan suka 8. Nilai 63,95% pada versi awal merujuk snapshot sebelumnya.
 
 **Data 14 jam pertama (20.05 WIB):** 1.235 penayangan, 7,35 jam waktu tonton, rata-rata durasi 00:31, retensi 33,19%, tetap menonton 64,82%, 8 suka, dan 0 subscriber bersih. Gender dan usia per video: **Tidak tersedia**; hanya data tingkat kanal tersedia.
+
+**Data 24 jam pertama (28 Desember 2026, 12:29 WIB):** 1.243 penayangan, 744 penayangan tak dilewati, rata-rata durasi 00:31, rata-rata persentase ditonton 33,23%, tetap menonton 64,75%, 8 suka, dan 0 subscriber bersih. Gender dan usia per video: **Tidak tersedia**; hanya data tingkat kanal tersedia.
 
 **Pola perbaikan yang perlu diuji:**
 

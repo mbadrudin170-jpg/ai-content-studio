@@ -33,3 +33,9 @@ The spoken narration must be in Indonesian, with natural Indonesian pronunciatio
 
 Text:
 Listrik kemudian dikirim melalui kabel. Transformator adalah alat yang mengubah tegangan listrik. Alat ini menaikkan tegangan agar listrik lebih efisien dikirim jauh, lalu menurunkannya lagi sebelum listrik dibagikan ke rumah. Sumbernya bisa panas, air, angin, atau cahaya matahari. Cara mengubahnya menjadi listrik berbeda-beda. Hasil akhirnya sama: listrik yang kita gunakan setiap hari.
+
+Style instructions:
+The spoken narration must be in Indonesian, with natural Indonesian pronunciation. Close warmly and reflectively, connecting back to the opening question about turbines. Maintain a calm, appreciative tone without any call to action.
+
+Text:
+Panas, air, angin, atau matahari—keempatnya bisa menjadi listrik yang menghidupi rumah kita setiap hari. Memahami sumbernya membantu kita menghargai energi yang kita pakai setiap hari.

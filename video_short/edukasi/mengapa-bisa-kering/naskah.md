@@ -1,19 +1,19 @@
 ## Naskah Berstruktur
 
 [HOOK]
-Pernah kepikiran nggak, kok bisa kekeringan padahal air di Bumi itu nggak pernah hilang?
+Pernahkah kamu berpikir, mengapa boleh kekeringan padahal air di Bumi itu tidak pernah hilang?
 
 [KONTEKS]
-Air bekas mandi, cuci, dan masak tetap ikut muter kok. Cuma begitu kecampur limbah, airnya nggak otomatis balik jadi air bersih di sumur kita.
+Air bekas mandi, cuci, dan masak tetap berputar. Namun begitu tercampur limbah, airnya tidak otomatis kembali menjadi air bersih di sumur kita.
 
 [REVEAL]
-Nah, di sini sering ketukarnya. Limbah bikin air gampang tercemar, sementara hujan di jalan, atap, sama beton malah ngebut ke got lalu ke sungai.
+Di sini kerap terjadi kesalahpahaman. Limbah membuat air mudah tercemar, sementara hujan di jalan, atap, dan beton malah mengalir dengan cepat ke saluran air lalu ke sungai.
 
 [BUKTI]
-Vegetasi dan tanah resapan sebenarnya bantu banget ngerem hujan biar sempat masuk. Tapi ya, tetap kalah kalau hujannya kependekan atau tanahnya udah keburu penuh.
+Vegetasi dan tanah resapan sebenarnya sangat membantu meredam hujan agar sempat meresap ke tanah. Namun, tetap kalah kalau hujannya singkat atau tanahnya sudah penuh.
 
 [PAYOFF-UTAMA]
-Jadi sumur kering dan sungai surut itu bukan cuma karena hujan telat. Ada juga pompa air tanah yang nyedot lebih cepat dari isiannya, pencemaran, plus cadangan yang belum sempat ketahan.
+Jadi sumur kering dan sungai surut itu bukan cuma karena hujan telat. Ada juga pompa air tanah yang menyedot lebih cepat dari isiannya, pencemaran, serta cadangan yang belum sempat terpenuhi.
 
 [PENUTUP]
 Sumber air yang terlindungi hari ini adalah cadangan untuk kemarau nanti.

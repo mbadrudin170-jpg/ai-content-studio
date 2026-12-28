@@ -46,5 +46,5 @@ Speak in Indonesian with natural Indonesian pronunciation. Present the protectio
 
 Text:
 
-Jadi, kita mulai mengetahui cara dasar kedua struktur ini dibuat. Tetapi, apakah keduanya memang bagian dari satu kapal, dan seperti apa bentuk lengkapnya, masih belum terjawab.
+Kedua struktur itu terbukti dibuat dengan teknik kayu yang canggih pada abad kedua atau ketiga Masehi. Apakah keduanya satu kapal atau dua bagian yang berbeda, temuan ini sudah mengubah pemahaman kita tentang perdagangan laut Vietnam kuno.
 

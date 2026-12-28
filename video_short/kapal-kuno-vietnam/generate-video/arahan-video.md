@@ -83,7 +83,7 @@ Berkas ini disusun sebagai prompt untuk Claude AI: instruksi langsung, terstrukt
 - Jangan memberi kesan status resmi sudah diberikan.
 
 ### Adegan 8 — Payoff
-**Kutipan voice:** "Jadi, kita mulai mengetahui cara dasar kedua struktur ini dibuat. Tetapi, apakah keduanya memang bagian dari satu kapal, dan seperti apa bentuk lengkapnya, masih belum terjawab."
+**Kutipan voice:** "Kedua struktur itu terbukti dibuat dengan teknik kayu yang canggih pada abad kedua atau ketiga Masehi. Apakah keduanya satu kapal atau dua bagian yang berbeda, temuan ini sudah mengubah pemahaman kita tentang perdagangan laut Vietnam kuno."
 - **Pemicu Foto A:** “Jadi, kita mulai mengetahui cara dasar kedua struktur ini dibuat.”
 - Tampilkan kedua struktur utuh. Akhiri dengan teks “Hubungan dan bentuk lengkapnya belum terjawab”.
 - Jangan tampilkan kapal lengkap atau jawaban spekulatif.
