@@ -178,3 +178,13 @@ Pemeriksaan mandiri pada tahap pembuatan arahan bukan pengganti tahap 3, yaitu a
 ## Batas repository
 
 File ini hanya berisi teks arahan dan prompt. Simpan semua hasil gambar, audio, animasi, dan render secara lokal di luar repository.
+
+
+## Penggunaan file aset dan gerak foto
+
+- Gunakan path file aset yang sudah dicatat di `arahan-video.md`; jangan menempelkan gambar ke `arahan-animasi.md`, menggandakan file, atau membuat ulang foto dokumentasi dengan AI.
+- Perlakuan gerak harus merujuk aset yang jelas (misalnya Foto A atau Foto B) dan mengikuti urutan serta pemicu kemunculan pada `arahan-video.md`. Dokumen ini menjelaskan pan/zoom, crop, durasi gerak, transisi, dan perilaku visual; jangan menentukan ulang atau menggeser kapan foto pertama kali muncul.
+- Jika satu foto muncul berulang, jelaskan gerak/framing untuk setiap kemunculan sesuai fungsi narasi. Gerak digital tidak boleh mengubah isi, bentuk, perspektif, atau konteks bukti pada foto.
+- Bila aset tidak menunjukkan detail yang disebut narator, jangan menambahkan detail melalui generative fill atau animasi yang membuatnya tampak sebagai dokumentasi. Gunakan teks atau diagram berlabel **SKEMA PENJELASAN** jika diperlukan.
+- Jika timing audio final belum tersedia, gunakan pemicu kalimat dari `arahan-video.md` dan tandai durasi sebagai perkiraan; finalisasi gerak setelah audio final diketahui.
+
