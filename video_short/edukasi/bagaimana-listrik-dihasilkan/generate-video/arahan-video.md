@@ -15,7 +15,7 @@ Jika footage nyata belum ditemukan, gunakan placeholder bertuliskan **ASET BELUM
 ### Format, komposisi, dan kontinuitas
 
 - Kanvas 9:16, subjek utama berada di area tengah agar aman saat dipotong dan ditampilkan di Shorts.
-- Sisakan area aman untuk caption dan antarmuka platform. Caption satu baris, maksimal empat kata, kontras tinggi, tidak menutupi bagian mesin yang sedang dijelaskan, dan tidak masuk 40% bagian terbawah frame.
+- Sisakan area aman untuk caption dan antarmuka platform. Caption satu baris, maksimal empat kata, kontras tinggi, tidak menutupi bagian mesin yang sedang dijelaskan, dan ditempatkan pada zona 30–40% bagian terbawah frame.
 - Tampilan dokumenter natural: warna realistis, detail terbaca, pencahayaan wajar, tanpa grading sinematik berlebihan.
 - Gunakan potongan yang cukup lama untuk mengenali proses. Hindari montase cepat, zoom berulang, glitch, kilatan, dan gerakan kamera yang tidak membantu penjelasan.
 - Diagram generator memakai satu desain ilustratif yang konsisten: magnet bergerak relatif terhadap gulungan kawat. Beri label **SKEMA PENJELASAN — SALAH SATU DESAIN GENERATOR** saat diagram pertama kali muncul.
