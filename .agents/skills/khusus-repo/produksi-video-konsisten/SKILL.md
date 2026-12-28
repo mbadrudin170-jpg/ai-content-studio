@@ -1,7 +1,7 @@
 ---
 name: produksi-video-konsisten
 description: >-
-  Wajib dibaca saat menyusun, menulis, merevisi, mengaudit, atau menyiapkan produksi konten video agar urutan kerja, pembagian file, verifikasi fakta, keselarasan dokumen naskah/TTS/storyboard, status LULUS, pembaruan progres task.md, dan batas repository konsisten dengan AGENTS.md. Setiap pekerjaan pada konten wajib membaca serta menyinkronkan task.md terkait setelah perubahan dan sebelum pekerjaan diakhiri, termasuk status, bukti, hambatan, dependensi, dan satu tindakan berikutnya. Untuk proyek ini, YouTube Shorts mandiri dari topik baru adalah jalur produksi aktif dan default; satu peristiwa dapat memiliki beberapa Shorts dengan sudut berbeda. Materi video panjang diperlakukan sebagai legacy dan hanya ditangani bila pengguna secara eksplisit memintanya atau meminta clipping dari materi yang sudah tersedia. Audit Kilo Code dibatasi pada dokumen teks dan data yang dapat dibaca; Kilo tidak membuka atau memutar media hasil render. Pemeriksaan media aktual tetap menjadi tanggung jawab pengguna/operator atau alat lain yang mampu, dan Kilo hanya mencatat hasil yang dilaporkan. Skill ini menjadi gerbang umum dan tidak menggantikan skill riset, naskah, metadata, audio, maupun arahan visual.
+  Wajib dibaca saat menyusun, menulis, merevisi, atau menyiapkan produksi konten video agar urutan kerja, pembagian file, verifikasi fakta naskah, pembaruan progres task.md, dan batas repository konsisten dengan AGENTS.md. Setiap pekerjaan pada konten wajib membaca serta menyinkronkan task.md terkait setelah perubahan dan sebelum pekerjaan diakhiri, termasuk status, bukti, hambatan, dependensi, dan satu tindakan berikutnya. Untuk proyek ini, YouTube Shorts mandiri dari topik baru adalah jalur produksi aktif dan default; satu peristiwa dapat memiliki beberapa Shorts dengan sudut berbeda. Materi video panjang diperlakukan sebagai legacy dan hanya ditangani bila pengguna secara eksplisit memintanya atau meminta clipping dari materi yang sudah tersedia. Audit Kilo Code dibatasi pada dokumen teks dan data yang dapat dibaca; Kilo tidak membuka atau memutar media hasil render. Pemeriksaan media aktual tetap menjadi tanggung jawab pengguna/operator atau alat lain yang mampu, dan Kilo hanya mencatat hasil yang dilaporkan. Skill ini menjadi gerbang umum dan tidak menggantikan skill riset, naskah, metadata, audio, maupun arahan visual.
 metadata:
   scope: khusus-repo
   category: video-production
@@ -23,14 +23,14 @@ Pola file yang harus diikuti di setiap topik `video_panjang/`:
 - `konsep-audio.md` — kebutuhan suara, shortlist kandidat voice, dan keputusan voice;
 - `generate-video/arahan-video.md` — panduan kontinuitas, struktur per adegan, pemeriksaan sinkronisasi `LULUS`/`GAGAL`;
 - `generate-video/arahan-animasi.md` — pelengkap gerak objek, musik latar, ambience, SFX umum, sinkronisasi, mixing;
-- `naskah-generate-audio/generate-aistudio.md` / `generate-elevenlabs.md` — kerangka input TTS wajib tersedia; saat `/audit-konten` dijalankan, file yang belum ada dibuat kosong (0 byte), lalu diisi hanya ketika materi TTS siap;
+- `naskah-generate-audio/generate-aistudio.md` / `generate-elevenlabs.md` — input TTS sesuai provider yang digunakan;
 - `pertanyaan/Q01–Q15.md` dan `riset/Q01–Q15.answer.md` — pasangan riset.
 
 Semua topik video panjang harus mengikuti pola dan standar ini, termasuk topik yang sudah ada (mis. `gajah-mada`) yang perlu diperbarui agar konsisten dengan `pola standar/`.
 
 Untuk video short, setiap topik wajib memiliki file berikut agar konsisten:
 
-- `task.md` — peta task T00–T09 dan T16 untuk tujuan, fungsi, dependensi, status, bukti, dan langkah berikutnya.
+- `task.md` — peta task T00–T08 dan T16 untuk tujuan, fungsi, dependensi, status, dan langkah berikutnya.
 - `kerangka.md`
 - `riset-sumber.md`
 - `naskah.md`
@@ -52,9 +52,9 @@ Koordinator produksi dan penjamin kualitas: baca konteks repositori + skill rele
 
 Sebelum menggunakan template atau membuat folder topik baru, wajib muat skill global pemeliharaan-template dan pastikan template aktif telah diperiksa. Perubahan preferensi yang disetujui, standar kanal, prosedur skill, dan ketentuan resmi platform harus memicu pemeriksaan template terdampak pada pekerjaan yang sama.
 
-## Batas pemeriksaan media oleh Kilo Code
+## Batas pekerjaan media
 
-Kilo Code hanya memeriksa materi berbentuk teks dan data yang dapat dibaca, misalnya riset, naskah, kerangka, file teks TTS, storyboard/arahan visual tertulis, arahan animasi tertulis, metadata, serta data Analytics. Kilo Code tidak membuka, mengunduh, memutar, mendengarkan, atau menonton audio, gambar, keyframe, animasi, subtitle hasil render, thumbnail, maupun video final; tautan media eksternal juga bukan bukti bahwa isinya telah diperiksa. Jangan membuat klaim tentang kualitas suara/visual aktual, pelafalan yang benar-benar terdengar, sinkronisasi render, kualitas editing, atau isi frame. Pemeriksaan media aktual dilakukan pengguna/operator atau alat lain yang mampu. Kilo hanya boleh mencatat status dan temuan pemeriksaan tersebut berdasarkan laporan yang diberikan; tanpa laporan, pertahankan status belum diverifikasi dan jangan menganggap audit dokumen gagal karenanya.
+Pembuatan dan penggunaan media dilakukan di luar repository. Tidak ada audit audio, storyboard, animasi, atau verifikasi ketersediaan aset sebagai gerbang produksi.
 
 ## Kapan wajib digunakan
 
@@ -79,7 +79,7 @@ Urutan prioritas:
 
 Untuk video short, setiap topik wajib memiliki file berikut agar konsisten:
 
-- `task.md` — peta task T00–T09 dan T16 untuk tujuan, fungsi, dependensi, status, bukti, dan langkah berikutnya.
+- `task.md` — peta task T00–T08 dan T16 untuk tujuan, fungsi, dependensi, status, bukti, dan langkah berikutnya.
 - `kerangka.md`
 - `riset-sumber.md`
 - `naskah.md`
@@ -106,9 +106,9 @@ Prioritas isi: naskah untuk ucapan, riset untuk fakta, `arahan-video.md` untuk s
 
 ## Peta task wajib untuk setiap konten
 
-Setiap folder topik Shorts wajib memiliki `task.md`. Sebelum produksi atau melanjutkan topik yang belum memiliki peta kerja, gunakan command `/siapkan-task-konten`. Skill `.agents/skills/video-production/manajemen-task-konten/SKILL.md` adalah sumber definisi T00–T09 dan T16: tujuan, fungsi, dependensi, bukti, kriteria selesai, dan pembukaan ulang task ketika materi berubah.
+Setiap folder topik Shorts wajib memiliki `task.md`. Sebelum produksi atau melanjutkan topik yang belum memiliki peta kerja, gunakan command `/siapkan-task-konten`. Skill `.agents/skills/video-production/manajemen-task-konten/SKILL.md` adalah sumber definisi T00–T08 dan T16: tujuan, fungsi, dependensi, bukti, kriteria selesai, dan pembukaan ulang task ketika materi berubah.
 
-Task adalah kendali progres SOP, bukan pengganti file produksi atau hasil audit. Keberadaan file tidak membuktikan task selesai. `task.md` wajib dibaca sebelum pekerjaan konten dilanjutkan dan diperbarui setiap kali ada perubahan artefak, hasil audit, progres, keputusan, kegagalan, atau hambatan; sinkronisasi wajib dilakukan sebelum pekerjaan diakhiri, tanpa menunggu pengguna memintanya. Perbarui bukan hanya baris status, tetapi juga bukti/path, ringkasan status keseluruhan, satu tindakan berikutnya, hambatan/dependensi, dan tanggal pembaruan. Pilih task berikutnya berdasarkan urutan dependensi; jangan arahkan pengguna ke task hilir yang masih terblokir. Jika file sumber berubah, buka kembali status task turunannya yang terdampak menjadi PERLU AUDIT dan audit ulang. Gunakan `/audit-konten` untuk memeriksa gerbang pra-generate, dan jangan mulai generate sebelum T09 berstatus selesai dengan bukti audit LULUS.
+Task adalah kendali progres SOP, bukan pengganti file produksi atau hasil audit. Keberadaan file tidak membuktikan task selesai. `task.md` wajib dibaca sebelum pekerjaan konten dilanjutkan dan diperbarui setiap kali ada perubahan artefak, hasil audit, progres, keputusan, kegagalan, atau hambatan; sinkronisasi wajib dilakukan sebelum pekerjaan diakhiri, tanpa menunggu pengguna memintanya. Perbarui bukan hanya baris status, tetapi juga bukti/path, ringkasan status keseluruhan, satu tindakan berikutnya, hambatan/dependensi, dan tanggal pembaruan. Pilih task berikutnya berdasarkan urutan dependensi; jangan arahkan pengguna ke task hilir yang masih terblokir. Jika file sumber berubah, buka kembali status task turunannya yang terdampak menjadi PERLU AUDIT dan audit ulang. Gunakan `/audit-konten` untuk memeriksa gerbang pra-generate, dan tidak ada gerbang pra-generate.
 
 Aturan produksi subtitle: gunakan audio final yang sudah disetujui sebagai acuan kata yang benar-benar terdengar dan timing, lalu bandingkan dengan teks TTS serta naskah master. Pemeriksaan ini dilakukan pengguna/operator atau alat lain yang mampu memutar audio; Kilo Code tidak memeriksa file audio atau subtitle hasil render dan hanya mencatat hasil yang dilaporkan.
 
@@ -126,8 +126,8 @@ Aturan produksi subtitle: gunakan audio final yang sudah disetujui sebagai acuan
 - `arahan-animasi.md` menampung prinsip gerak, musik latar, ambience, SFX umum, realisasi teknis SFX terikat narasi, sinkronisasi, mixing. Namun jika SFX harus muncul tepat pada kata/frasa tertentu yang diucapkan narator, pemicu dan posisi presisinya wajib ditentukan di `arahan-video.md`. Jangan menaruh arahan audio adegan tersebut di `naskah-generate-audio/`.
 - Arahan video harus menyalin kutipan voice secara persis sebagai penanda sinkronisasi. Tidak ada narasi/dialog/tokoh/lokasi/angka/detail baru yang hanya ada di arahan video.
 - Produksi wajib mengikuti empat fase produksi secara berurutan: naskah, arahan video, analisis keselarasan, lalu generate dan editing. Jangan mengerjakan naskah dan arahan visual bolak-balik selama naskah masih direvisi.
-- Nama `Fase Produksi A–D` hanya menandai empat gerbang pada skill ini; label tersebut berbeda dari nomor `Tahap 1–7` pada `/audit-konten` dan ID task kanonis `T00–T09 dan T16`. Jangan menyamakan atau mengonversi ketiganya.
-- Generate visual tidak boleh dimulai sebelum Fase Produksi C (Analisis keselarasan) berstatus `LULUS`; pembuatan audio voice-over, bila diperlukan, dikelola di luar peta task dan bukan prasyarat generate visual. Keberadaan naskah dan arahan tidak berarti aset visual/audio sudah siap.
+- Nama `Fase Produksi A–D` hanya menandai empat gerbang pada skill ini; label tersebut berbeda dari nomor `Tahap 1–7` pada `/audit-konten` dan ID task kanonis `T00–T08 dan T16`. Jangan menyamakan atau mengonversi ketiganya.
+- Produksi audio dan visual dilakukan sesuai kebutuhan serta instruksi pengguna; pembuatan audio voice-over, bila diperlukan, dikelola di luar peta task dan bukan prasyarat generate visual. Keberadaan naskah dan arahan tidak berarti aset visual/audio sudah siap.
 - File provider TTS di `naskah-generate-audio/` harus selalu tersedia untuk semua konten (Shorts maupun video panjang), baik sebagai berkas kosong 0 byte sebelum materi TTS siap, maupun berisi narasi final setelah TTS selesai. Keberadaan berkas tidak berarti audio sudah digenerate; pembuatan audio voice-over tetap bukan prasyarat generate visual. Saat `/audit-konten` dijalankan, berkas baru dibuat kosong (0 byte) dengan status `BELUM DIISI`, bukan dianggap hilang. Isi file TTS hanya diisi ketika materi TTS siap dan diverifikasi.
 - Semua hasil generate dan editing disimpan lokal di luar repository: voice-over, aset gambar/animasi, video panjang hasil render, Shorts hasil clipping. Repository hanya untuk teks dan dokumentasi produksi.
 - Setiap generate video yang menghasilkan media mengikuti tiga keluaran: video di luar repository, kode Python di repository sebagai teks, dan skill referensi per video. Generate non-Python atau tanpa renderer dinyatakan sebagai pengecualian yang jelas.
@@ -158,47 +158,15 @@ Aturan produksi subtitle: gunakan audio final yang sudah disetujui sebagai acuan
 7. Audit seluruh naskah.md terhadap skill naskah: format Shorts, label fungsi, akurasi, hook, alur, retensi, gaya tutur, ejaan, tanda baca, ritme, dan kelayakan suara. Perbaiki temuan yang disetujui dan audit ulang.
 8. Finalkan naskah.md dan tandai NASKAH_FINAL hanya setelah putaran riset tambahan, keputusan rekomendasi, dan pemeriksaan skill selesai.
 
-### Fase Produksi B — Naskah TTS, arahan video, dan arahan animasi/audio
+### Fase Produksi B — Dokumen pendukung dan produksi media
 
-1. Setelah naskah.md NASKAH_FINAL, tetapkan konsep dan keputusan voice melalui konsep-audio.md serta skill audio-voice-over.
-2. Siapkan seluruh file provider pada naskah-generate-audio/, lalu audit masing-masing terhadap skill audio-voice-over dan dokumentasi/tag resmi provider. Periksa kesetiaan fakta/makna, kelancaran lisan, pemisahan arahan delivery dari teks ucapan, konsistensi teks antar-provider, serta dukungan tag/sintaks. Semua provider harus memiliki maksud performa universal yang sama.
-3. **Jangan susun/finalkan arahan video sebelum seluruh naskah TTS final dan lulus audit skill.** Setelah TTS final, susun dan audit arahan-video.md menggunakan skill arahan video. Pastikan kutipan, timing, dan pemicu SFX terikat cocok dengan ucapan yang benar-benar akan dihasilkan.
-4. Setelah arahan video lulus, susun dan audit arahan-animasi.md menggunakan skill arahan animasi. Dokumen ini hanya melengkapi gerak, musik, ambience, SFX umum, realisasi teknis SFX terikat narasi, sinkronisasi, dan mixing. Jangan menduplikasi storyboard atau menggeser pemicu SFX di arahan video.
-5. Selesaikan T16 (metadata dan caption bila diperlukan) sebelum audit akhir.
-6. Tandai T05–T08 sebagai selesai hanya setelah masing-masing artefak diperiksa terhadap skill pemiliknya; keberadaan file saja tidak cukup.
+1. Setelah naskah final, siapkan input TTS sesuai provider yang dipilih.
+2. Susun storyboard tertulis berdasarkan naskah final.
+3. Susun arahan animasi/audio sebagai pelengkap storyboard.
+4. Siapkan metadata dan caption bila diperlukan.
+5. Tidak ada audit teknis audio, audit storyboard/animasi, atau verifikasi ketersediaan aset sebagai prasyarat generate.
 
-### Fase Produksi C — Analisis keselarasan
-
-Audit terpisah terhadap semua dokumen pra-produksi sebelum generate. Pemeriksaan mandiri saat menyusun dokumen bukan pengganti audit akhir ini. Pastikan T04 telah lulus skill naskah, seluruh file T06 telah lulus skill audio, T07 telah lulus skill arahan video, dan T08 telah lulus skill arahan animasi/audio.
-
-Periksa minimal:
-
-| Aspek                           | Kriteria lulus                                                                                                                                                                                                                                                                 |
-| ------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Kutipan                         | Setiap kutipan di `arahan-video.md` identik dengan teks ucapan di sumber naskah: narasi Shorts setelah label dihapus atau bagian `Naskah TTS` untuk video panjang legacy, termasuk ejaan dan tanda baca. Normalisasi spasi hanya untuk pencarian; kutipan asli tetap disimpan. |
-| Naskah TTS                     | Seluruh file provider sudah diperiksa terhadap skill audio-voice-over dan dokumentasi resminya. Teks ucapan setia pada naskah master, arahan delivery terpisah dari teks ucapan, provider konsisten, dan tag/sintaks didukung. Arahan video dibuat setelah TTS final. |
-| Audio adegan                    | `arahan-animasi.md` memuat musik, ambience, SFX umum, realisasi teknis SFX terikat narasi, sinkronisasi, mixing; pemicu SFX yang harus tepat mengikuti ucapan ditetapkan di `arahan-video.md` dan tidak digeser saat implementasi.                                             |
-| Cakupan                         | Seluruh bagian naskah tercakup secara visual. Tidak ada narasi terlewat dan tidak ada narasi tambahan yang hanya ada di arahan.                                                                                                                                                |
-| Makna dan urutan                | Makna, urutan, konteks adegan sesuai ucapan. Perubahan urutan tidak mengubah logika atau menghilangkan transisi.                                                                                                                                                               |
-| Timing dan durasi               | Estimasi memberi ruang wajar untuk narasi, jeda, aksi. Tidak ada pemaksaan durasi/kecepatan, pengisian waktu, atau visual terlalu cepat/slow tanpa alasan.                                                                                                                     |
-| Fakta visual                    | Visual tidak bertentangan dengan fakta atau menggambarkan detail yang tidak diketahui sebagai fakta. Rekonstruksi/ilustrasi terlabel; grafik memakai data terverifikasi.                                                                                                       |
-| Kontinuitas                     | Karakter, lokasi, properti, gaya, palet, pencahayaan, kamera, transisi konsisten. Tidak ada pergeseran identitas tanpa alasan.                                                                                                                                                 |
-| Kesesuaian kerangka             | `kerangka.md` merepresentasikan struktur naskah terbaru: tidak ada bagian usang, tidak ada bagian penting hilang, perubahan urutan/struktur tercermin. Perubahan ejaan/tanda baca tanpa perubahan struktur tidak menuntut pembaruan kerangka.                                  |
-| Sinkronisasi SFX terikat narasi | Setiap SFX wajib tepat mengikuti ucapan memiliki pemicu kata/frasa eksplisit di `arahan-video.md`; realisasi di `arahan-animasi.md` tidak menggeser pemicu. Elemen teks/animasi pendukung tetap opsional.                                                                      |
-| Kesiapan produksi               | Prompt sesuai kemampuan generator; satu aksi utama per klip; variasi visual sesuai durasi; tidak ada detail yang tidak dapat diproduksi.                                                                                                                                       |
-
-Keluaran `LULUS` atau `GAGAL` beserta daftar temuan spesifik: lokasi file/adegan, masalah, dampak, perbaikan yang diperlukan. Jika `GAGAL`, perbaiki file yang menjadi sumber masalah, lalu ulangi audit. Jangan lanjut ke generate sebelum seluruh pemeriksaan wajib lulus. Jangan tandai `LULUS` hanya karena self-check atau keinginan menyelesaikan tugas.
-
-### Fase Produksi D — Generate dan editing
-
-Hanya setelah Fase Produksi C berstatus LULUS dan hanya untuk cakupan yang diminta:
-
-1. Produksi visual/footage/animasi dilakukan di luar peta task setelah Fase Produksi C dan T09 berstatus LULUS. Gunakan arahan-video.md dan arahan-animasi.md yang telah dikunci. Jika menggunakan renderer/kode, periksa dependensi, helper, koordinat, waktu, dan kontrak renderer yang benar-benar ada.
-2. Gunakan arahan animasi/audio untuk musik latar, ambience, SFX, sinkronisasi, dan mixing. Terapkan titik mulai, durasi, transisi, fade, dan level sesuai arahan. Jangan menggeser pemicu SFX yang ditentukan di arahan video.
-3. Editing/perakitan dilakukan di luar peta task setelah audio dan visual siap. Sinkronkan voice-over, musik, ambience, SFX, dan visual; edit sesuai format yang secara eksplisit dipilih pengguna. Pemeriksaan media aktual dilakukan pengguna/operator atau alat yang mampu.
-4. Simpan seluruh media hasil generate dan editing secara lokal di luar repository, simpan skrip Python sebagai teks di repository, dan buat skill referensi per video bila media dihasilkan. Laporkan jalur dan bukti output yang benar-benar ada. Jika alat gagal atau dependensi hilang, laporkan apa yang gagal dan apa yang masih dibutuhkan; jangan klaim render/generate berhasil.
-
-"Generate" dalam konteks Claude bisa berarti menghasilkan teks produksi, prompt, atau kode referensi. Itu bukan berarti media biner sudah ada. Bedakan jelas: teks produksi di repository, aset media lokal di luar repository, hasil render final. Jangan samakan ketiganya.
+Produksi audio, visual, animasi, dan editing dilakukan sesuai kebutuhan serta instruksi pengguna. Gunakan naskah dan dokumen arahan yang tersedia sebagai panduan. Simpan media di luar repository dan jangan mengklaim output yang belum dibuat.
 
 ## Revisi dan kaskade
 
@@ -206,7 +174,7 @@ Hanya setelah Fase Produksi C berstatus LULUS dan hanya untuk cakupan yang dimin
 - Bila pengguna hanya meminta menambahkan/memeriksa informasi, jangan edit dulu; tunjukkan bukti dan usulan kalimat, lalu tunggu persetujuan. Setelah persetujuan, perbarui naskah dan file riset terkait bersamaan dalam satu perubahan; jangan ubah arahan video/arahan voice/file produksi lain kecuali terdampak dan disepakati. Periksa/perbarui `kerangka.md` bila struktur/alur naskah berubah; perbaikan ejaan/tanda baca tanpa perubahan struktur/alur tidak menuntut perubahan kerangka.
 - Jika perubahan naskah memengaruhi struktur besar/keseluruhan makna, evaluasi ulang seluruh arahan video, bukan hanya satu adegan.
 - Jika hanya arahan visual yang berubah, jangan ubah naskah tanpa alasan. Perbarui arahan dan audit ulang bila ada keselarasan terdampak.
-- Setiap perubahan setelah audit lulus mewajibkan audit ulang sebelum generate. Jangan biarkan status `LULUS` lama tetap ada di catatan kerja.
+-  Jangan biarkan status `LULUS` lama tetap ada di catatan kerja.
 - Perbarui catatan kerja dengan riwayat revisi, status baru, temuan audit sesuai. Jangan menimpa status lama tanpa penjelasan.
 
 ## Jalur Shorts
@@ -255,27 +223,12 @@ Setiap revisi bermakna pada materi suatu konten harus memiliki jejak pembelajara
 
 ## Pemeriksaan akhir sebelum melaporkan selesai
 
-- [ ] `AGENTS.md`, `README.md`, `MEMORI.md` bila ada, semua `.agents/rules/`, materi topik relevan sudah dibaca.
-- [ ] Semua skill relevan dimuat dan diterapkan; keterbatasan bila ada skill tidak dapat dibaca dijelaskan.
-- [ ] Setiap topik Shorts memiliki `task.md`; status T00–T09 dan T16, bukti, dan task berikutnya sesuai kondisi nyata.
-- [ ] Brief, audiens, sudut pandang, cakupan, bahasa, jumlah pembicara, durasi, format jelas; asumsi/klarifikasi penting ditangani.
-- [ ] `konsep-audio.md` tersedia di root setiap folder topik; bila belum ada, buat kerangka minimal sebelum audit. Jangan menetapkan voice sebagai final tanpa persetujuan pengguna.
-- [ ] Format `naskah.md` sesuai konten: Shorts memakai `Naskah Berstruktur` dengan label non-ucapan sebelum segmen dan narasi yang tetap akurat; video panjang legacy memakai `Peta Struktur Cerita` + `Naskah TTS`. Semua file provider bersih dari baris label dan hanya memuat teks ucapan.
-- [ ] `arahan-video.md` memuat kutipan identik, cakupan seluruh naskah, makna/urutan tepat, timing wajar, fakta visual tepat, kontinuitas konsisten, dan pemicu presisi untuk SFX yang terikat pada ucapan narator.
-- [ ] `arahan-animasi.md` memuat arahan gerak serta musik, ambience, SFX, sinkronisasi, mixing yang diperlukan; semua selaras dengan narasi dan visual.
-- [ ] Saat `/audit-konten` dijalankan, kedua file provider di `naskah-generate-audio/` selalu tersedia; file baru dibuat kosong (0 byte) dan berstatus `BELUM DIISI`, bukan dianggap hilang. Isi file TTS hanya ketika materi siap. `generate-aistudio.md` harus memakai dua bagian berlabel `Style instructions:` dan `Text:`; `Text:` memuat narasi yang cocok dengan naskah, satu blok tanpa baris kosong, tanpa heading/metadata/instruksi yang ikut dibacakan. `generate-elevenlabs.md` memuat narasi final + tag resmi inline, satu blok tanpa baris kosong; tanpa heading/metadata/instruksi yang ikut dibacakan. Jika ada beberapa provider, semua file memakai naskah dan arahan universal yang sama; perbandingan lintas file wajib meliputi kata/urutan, lokasi perubahan emosi, urutan ekspresi, penekanan, tempo/karakter, jeda, vokalisasi, keberlanjutan; hanya sintaks/format/mekanisme boleh berbeda.
-- [ ] `kerangka.md` ada di setiap topik dan representasi struktur/alur sesuai naskah terbaru: pembuka, urutan pembahasan, poin utama, transisi, bagian terpenting/klimaks, penutup. Tidak ada bagian usang dan tidak ada bagian penting hilang. Perubahan ejaan/tanda baca tanpa perubahan struktur/alur tidak menuntut pembaruan kerangka.
-- [ ] `riset-sumber.md` memuat klaim, status, sumber yang benar-benar dibuka, konteks, keterbatasan, tanggal pemeriksaan bila ada klaim faktual. Bila informasi ditambahkan, naskah dan riset diperbarui bersamaan setelah persetujuan dan tidak ada satu sisi yang sudah berubah sementara sisi lain belum.
-- [ ] Status `NASKAH_FINAL`, `ARAHAN_FINAL`, hasil audit `LULUS`/`GAGAL` dicatat di catatan kerja/metadata di luar file voice.
-- [ ] Generate hanya dilakukan setelah audit `LULUS`; output media nyata, jalur lokal di luar repo, tidak ada klaim berlebihan.
-- [ ] Setiap generate media menghasilkan tiga keluaran: video di luar repo, kode Python di repo sebagai teks, skill referensi per video terdaftar di indeks; pengecualian non-Python dinyatakan jelas.
-- [ ] Tidak ada media biner/video/animasi/gambar/audio di repository; tidak ada folder `shorts/`; media besar tidak diunggah.
-- [ ] Tidak ada commit tanpa persetujuan eksplisit; tidak ada perubahan `.kilo2/kilo2.json`, CI, workflow, file rahasia tanpa instruksi.
-- [ ] Komunikasi dan materi produksi dalam Bahasa Indonesia, tanpa pengisi durasi atau klaim berlebihan.
-- [ ] Retensi dicek: hook 0–3 detik, janji awal dibayar, segmen mikro memberi perkembangan bernilai, re-hook/mini payoff tidak dipaksakan, serta pacing dan penutup terasa alami; tidak ada interval pattern interrupt atau loop wajib.
-- [ ] Word budget terpenuhi: sekitar 60–80 kata untuk 30 detik, 120 kata untuk 45 detik, 140–160 kata untuk 60 detik (pada kecepatan ~150 kata/menit), diukur dengan membaca keras-keras.
-- [ ] Payoff utama membayar pesan/pertanyaan utama pada saat yang tepat; loop hanya dipakai bila alami, tanpa target persentase durasi atau Next/Loop wajib.
-- [ ] Teks layar di frame pertama memperkuat hook; setiap kalimat caption maksimal 6–15 kata; posisi subtitle/caption mengikuti standar berdasarkan format: Shorts pada zona 30–40% bagian terbawah frame, sedangkan video panjang pada zona 10–20% bagian terbawah. Jangan menyamakan kedua format.
+- [ ] Instruksi repository, aturan, dan skill relevan dibaca.
+- [ ] task.md disinkronkan untuk perubahan dokumen.
+- [ ] Riset dan naskah memenuhi standar fakta serta bahasa.
+- [ ] Kerangka dan metadata diselaraskan bila terdampak.
+- [ ] Dokumen TTS, storyboard, dan arahan animasi disiapkan sesuai kebutuhan.
+- [ ] Tidak ada pemeriksaan audio, storyboard, animasi, atau aset sebagai gerbang generate.
 
 ## Batas repository dan tindakan dilarang
 
@@ -309,25 +262,9 @@ Setiap revisi bermakna pada materi suatu konten harus memiliki jejak pembelajara
 17. Menganggap generate selesai hanya karena video ada, tanpa kode Python dan skill referensi per video; atau menyimpan skrip sebagai biner/arsip.
 18. Memakai konten berhak cipta tanpa pengecekan lisensi pada Shorts lebih dari 1 menit, lalu menganggap blokir global tidak akan terjadi atau menunggu platform untuk membersihkan klaim.
 
-## Ringkasan gate
+## Ringkasan alur kerja
 
-```
-GATE PRODUKSI VIDEO
-[ ] Konteks, aturan, dan skill relevan dibaca versi terbaru
-[ ] task.md tersedia; setiap perubahan pekerjaan sudah disinkronkan ke status, bukti, hambatan, ringkasan, dan satu task berikutnya
-[ ] Brief disepakati; asumsi/klarifikasi penting ditangani
-[ ] Fase Produksi A: naskah sesuai format Shorts berstruktur / video panjang legacy, fakta terverifikasi, NASKAH_FINAL di catatan kerja
-[ ] Fase Produksi B: arahan dibaca dari naskah final, kutipan identik, ARAHAN_FINAL di catatan kerja
-[ ] Fase Produksi C: audit terpisah; LULUS dengan temuan spesifik atau GAGAL + perbaikan
-[ ] Fase Produksi D: generate hanya setelah LULUS; media nyata di luar repo
-[ ] Tiga keluaran: video di luar repo, kode Python di repo, skill referensi per video; pengecualian dinyatakan
-[ ] Revisi: batalkan LULUS bila naskah berubah; audit ulang sebelum generate
-[ ] Shorts: produksi mandiri sebagai default; clipping materi lama hanya bila diminta; tanpa folder shorts/ dan media di repo
-[ ] Retensi: hook 0–3 detik, janji awal, segmen mikro fungsional, re-hook/mini payoff selektif, pacing dan penutup alami
-[ ] Word budget terpenuhi dan diukur dengan membaca keras-keras
-[ ] Payoff utama membayar janji cerita; loop opsional bila alami, tanpa persentase waktu atau label penutup wajib
-[ ] Teks layar di frame pertama memperkuat hook; caption maksimal 6–15 kata
-[ ] Final: no media biner di repo, no commit tanpa izin, status dan batasan jujur
-```
-
-Standar akhir: hasil harus dapat dipakai sesuai tahap yang diminta, tidak melampaui bukti, tidak menambahkan ucapan di luar naskah, dan tidak memulai generate sebelum audit keselarasan lulus.
+1. Baca konteks, aturan, dan skill relevan.
+2. Siapkan riset, kerangka, dan naskah final.
+3. Siapkan input TTS, storyboard, arahan animasi, dan metadata sesuai kebutuhan.
+4. Generate dan editing sesuai instruksi pengguna; simpan media di luar repository.
