@@ -1,35 +1,35 @@
 Style instructions:
-Use the selected Google AI Studio voice Riko. The spoken language must be Indonesian (Bahasa Indonesia), with natural Indonesian pronunciation. Deliver the opening as a friendly, curious storyteller. Make the contrast between heavy rain and a dry well immediately clear; let the final question rise slightly without sounding theatrical.
+The spoken narration must be in Indonesian (Bahasa Indonesia). Deliver this opening as a clear, curious, conversational question, as if sharing a surprising everyday observation with a friend. Articulate every word naturally, with a moderately brisk but unhurried pace. Give a slight lift to the final question, without sounding theatrical, alarmed, or like a news presenter.
 
 Text:
 Hujan deras, tapi sumur masih kering. Kok bisa?
 
 Style instructions:
-Use the selected Google AI Studio voice Riko. The spoken language must be Indonesian (Bahasa Indonesia), with natural Indonesian pronunciation. Explain the central idea in a warm, conversational way, as if making a surprising fact easy for a friend to understand. Keep the pace steady and articulate the phrase “cadangan air tanah” clearly.
+The spoken narration must be in Indonesian (Bahasa Indonesia). Explain the central idea in a friendly, matter-of-fact way. Keep the delivery warm and easy to follow, with clear articulation and a steady pace. Give a small natural pause after the sentence so the listener can absorb the key point. Avoid a formal lecture tone.
 
 Text:
 Karena air hujan yang jatuh tidak otomatis masuk ke cadangan air tanah.
 
 Style instructions:
-Use the selected Google AI Studio voice Riko. The spoken language must be Indonesian (Bahasa Indonesia), with natural Indonesian pronunciation. Give this explanation a clear, matter-of-fact delivery. Slightly emphasize the contrast between water flowing along a hard surface and water soaking into soil. Do not overstate the claim.
+The spoken narration must be in Indonesian (Bahasa Indonesia). Make the contrast between water flowing across a surface and water soaking into the ground easy to hear. Use a clear explanatory rhythm, lightly emphasize “mengalir di permukaan” and “bukan meresap ke tanah”, and avoid overstating the claim. Keep the voice conversational and composed.
 
 Text:
 Kalau hujan jatuh di jalan atau atap, airnya cenderung mengalir di permukaan, bukan meresap ke tanah.
 
 Style instructions:
-Use the selected Google AI Studio voice Riko. The spoken language must be Indonesian (Bahasa Indonesia), with natural Indonesian pronunciation. Keep the explanation patient and easy to follow. Give the sentence about different speeds a little space, and make “sangat lambat” clear without exaggerating it.
+The spoken narration must be in Indonesian (Bahasa Indonesia). Explain the underground process patiently and clearly. Keep the pace measured, especially through “lapisan tanah dan batuan”. Use a subtle pause between the idea that water must pass through layers and the statement that its speed varies. Emphasize “sangat lambat” gently, without making it sound frightening or absolute.
 
 Text:
 Air yang meresap pun masih harus melewati lapisan tanah dan batuan sebelum menambah cadangan air di bawah tanah. Kecepatannya berbeda-beda. Di beberapa lapisan batuan, air bahkan bergerak sangat lambat.
 
 Style instructions:
-Use the selected Google AI Studio voice Riko. The spoken language must be Indonesian (Bahasa Indonesia), with natural Indonesian pronunciation. Explain the relationship between groundwater being taken and replenished with calm precision. Naturally emphasize “lebih cepat daripada” and “tidak lagi terjangkau”, without making the delivery alarmist.
+The spoken narration must be in Indonesian (Bahasa Indonesia). Deliver this cause-and-effect explanation with calm precision. Clearly distinguish water entering the storage layer from water being taken out through wells. Slightly emphasize the comparison “lebih cepat daripada air yang masuk kembali”, then slow down just enough for the consequence to register. Do not imply that every dry well has the same cause.
 
 Text:
 Air tanah juga terus diambil lewat sumur. Kalau pengambilannya lebih cepat daripada air yang masuk kembali ke lapisan penyimpan itu, tinggi air tanah bisa turun sampai airnya tidak lagi terjangkau dari sumur.
 
 Style instructions:
-Use the selected Google AI Studio voice Riko. The spoken language must be Indonesian (Bahasa Indonesia), with natural Indonesian pronunciation. Close in a calm, confident, conversational tone. Clearly summarize the three factors: how much water soaks in, how quickly the reserve is replenished, and how much is taken. Let the final sentence land naturally without an announcer-like flourish.
+The spoken narration must be in Indonesian (Bahasa Indonesia). Conclude in a reassuring, confident, conversational tone. Give the three factors—how much water soaks in, how quickly the reserve is replenished, and how much is taken out—balanced emphasis. Keep the final sentence clear and unhurried, with no promotional flourish or added call to action.
 
 Text:
 Jadi, hujan deras tidak menjamin sumur langsung terisi. Yang menentukan juga berapa banyak air yang meresap, seberapa cepat cadangan terisi, dan seberapa banyak air yang diambil.
