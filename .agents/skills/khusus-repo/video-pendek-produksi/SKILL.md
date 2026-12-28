@@ -71,7 +71,7 @@ Hook adalah prioritas utama pembuka Shorts. Tujuannya membuat penonton segera me
 9. **Jaga akurasi dan relevansi.** Gunakan detail konkret yang didukung riset, bukan hiperbola, clickbait, atau pertanyaan yang bisa ditempelkan ke topik apa pun.
 10. **Jangan menyamakan padat dengan terburu-buru.** Variasikan panjang dan ritme kalimat; beri ruang jeda dan visual tanpa mempertahankan bagian yang tidak memberi nilai.
 11. **Word budget.** Target sekitar 60–80 kata untuk 30 detik, 120 kata untuk 45 detik, 140–160 kata untuk 60 detik (pada kecepatan ~150 kata/menit). Ukur kecepatan bicara dengan membaca keras-keras; jangan mengandalkan rata-rata umum.
-12. **Teks layar dan caption.** Teks layar pada frame pertama memperkuat hook. Setiap kalimat caption maksimal 6–15 kata; tempatkan teks di area aman dari 20% bawah frame dan tepi kanan.
+12. **Teks layar dan caption.** Teks layar pada frame pertama memperkuat hook. Setiap kalimat caption maksimal 6–15 kata. Tempatkan caption pada zona 30–40% bagian terbawah frame (rentang diukur dari tepi bawah ke arah atas), tetap aman dari tombol/UI platform dan tepi kanan.
 
 ### Cara menguji hook
 
