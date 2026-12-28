@@ -1,130 +1,79 @@
-# Arahan Video — Kapal Kuno Vietnam Abad 2–3 M
+# Arahan Video — Kapal Kuno Vietnam Abad II–III Masehi
 
 ## Header
+- Status kerja: DRAF TERARAH — perlu audit akhir sebelum generate.
+- Sumber ucapan: `naskah.md`; kutipan mengikuti delapan segmen final.
+- Format: YouTube Shorts vertikal 9:16.
+- Durasi: sekitar dua menit; rentang waktu hanya perkiraan dan harus disesuaikan dengan audio final.
+- Prinsip: gunakan foto dokumentasi yang sudah tersedia di `asset/`. Cukup tunjuk path file; jangan menyalin atau membuat ulang foto dengan AI.
 
-- Judul: Kapal Kuno Vietnam Abad 2–3 M
-- Status kerja: DRAFT (belum audit)
-- Sumber narasi: naskah.md (5 paragraf, sumber kebenaran ucapan)
-- Target durasi: 55–60 detik
-- Asumsi format: YouTube Shorts vertikal 9:16
-- Catatan generate: hanya setelah audit sinkronisasi LULUS
+## Referensi file aset
 
-## Konsep dan gaya visual
+- **Foto A — dua struktur lambung kayu:** `asset/1R9BcDJHKEBCoUJWn0PT-H8xxCzf3yrxg7XobXRCDB0ifgJHnBzd2Grf5b46f6GszBFh3QRTanYWHWZ-nH1XALd4c6VQoEvYji20EY7Ho3f5ercUWWXuouKLDELTUJnrbDNJEI34tMi5WGelxd9hYlet6YI7JTqyGX0lD6g4ffU.jpeg`. Memperlihatkan dua struktur lambung sejajar dari sudut atas.
+- **Foto B — pemeriksaan arkeologi:** `asset/TusWVRaSOmyowemRQWPDKd2qwUPgNa1Xq3yc4A8z_T35p4PPBGhBhNjSDsGkDn6JqPFJW0355jt6MWKWr8SMeMGoMpsAXSpr3EwoCZt7iRFhB_13CihgSXiOqfXL2zK1nx-ZVQwTDklcBrH14mQWs526bwye72vj1aWe186wvi0jFbZjbNAMh0ozBTFWKkqT.jpeg`. Memperlihatkan arkeolog memeriksa/mengukur salah satu struktur.
 
-- Ide besar: rekonstruksi arkeologi kapal kuno Dong Son di pedalaman Delta Sungai Merah, nuansa purba, air dan kayu
-- Gaya animasi: 3D rekonstruksi arkeologi (kedalaman/ruang); bila 2D, catat alasan
-- Palet warna: coklat kayu, biru sungai, hijau tumbuhan, abu-abu batu
-- Karakter: tidak ada karakter manusia utama, fokus pada objek kapal dan lingkungan
-- Lokasi: kolam ikan/lapang padi, tepi alur sungai kuno, situs penggalian, dekat benteng kuno Luy Lau
-- Bahasa kamera: establishing shot, close-up detail kayu, panning lambat, transisi langsung
-- Musik: instrumental tradisional Asia Timur laut lambat, nuansa misteri dan penemuan
-- Ambience: air mengalir, angin, suara alat penggalian (optional)
-- Aturan fakta/rekonstruksi: visual rekonstruksi diberi label [ILUSTRASI AI], bukan foto asli; tidak menampilkan pantai atau laut karena naskah menyebutkan lokasi pedalaman, bukan pantai atau laut; tidak menampilkan kapal berlayar karena fungsi kapal belum dipastikan oleh riset
+## Panduan visual
+- Foto A dan B ditampilkan sebagai dokumentasi asli. Bila diperbesar/dipotong, jangan mengubah bentuk objek.
+- Foto A adalah foto utama untuk hook, re-hook, dan penutup. Foto B untuk konteks pemeriksaan arkeologi.
+- Tidak ada foto detail sambungan lubang-purus, fragmen tumbuhan, atau penyaringan sedimen di folder aset ini. Jangan mengklaim kedua foto memperlihatkan hal-hal tersebut.
+- Bila diperlukan untuk menjelaskan konstruksi, gunakan diagram sederhana berlabel **SKEMA PENJELASAN**, bukan dokumentasi autentik.
+- Jangan merekonstruksi kapal lengkap, menghubungkan dua lambung menjadi satu kapal, atau menggambarkan ponton/kapal berlambung ganda sebagai fakta. Fungsi kapal juga belum diketahui.
 
-## Prompt utama untuk generator/Claude AI
+## Pemetaan adegan
 
-Instruksi menjaga naskah.md sebagai sumber kebenaran, meminta prompt per adegan (bukan satu prompt untuk video utuh), kutipan voice disalin persis dari naskah.md, visual tidak menambahkan klaim faktual di luar naskah dan riset.
+Rentang waktu hanya panduan awal.
 
-## Struktur bagian
+### Adegan 1 — Hook | 00:00–00:13
+**Kutipan voice:** "Di dasar sebuah kolam ikan di Vietnam, ditemukan dua struktur lambung kayu kuno. Masing-masing panjangnya lebih dari 16 meter. Tapi, sebenarnya, keduanya membentuk kapal seperti apa?"
+- Tampilkan **Foto A** sejak kalimat pertama. Mulai dari tampilan keseluruhan dua lambung, lalu pan/zoom perlahan.
+- Teks layar: "Dua lambung kayu kuno" dan "Masing-masing lebih dari 16 meter".
+- Jangan membuka dengan kapal hasil rekonstruksi.
 
-### Bagian 1 — Hook/Pembuka
+### Adegan 2 — Lokasi dan penanggalan | 00:13–00:34
+**Kutipan voice:** "Temuan ini berada di Bac Ninh, kawasan pedalaman Delta Sungai Merah. Penanggalan radiokarbon dari dua laboratorium independen di Australia dan Jepang memperkirakan kayu kedua lambung berasal dari abad kedua hingga ketiga Masehi. Hasil ini dipaparkan pada konferensi arkeologi 22 Desember 2026."
+- Gunakan **Foto B** saat menyebut lokasi/pemeriksaan; sisipkan peta sederhana yang menandai Bac Ninh dan Delta Sungai Merah.
+- Teks layar: "Bac Ninh, Vietnam" dan "Estimasi kayu: abad II–III M".
+- Tegaskan bahwa ini perkiraan radiokarbon yang dilaporkan, bukan tanggal pasti pembuatan atau penggunaan kapal.
 
-Adegan: 1, Tujuan: menarik perhatian dengan temuan kapal kuno
+### Adegan 3 — Klasifikasi dan konstruksi | 00:34–00:56
+**Kutipan voice:** "Institut Arkeologi Vietnam sementara mengklasifikasikannya sebagai perahu lesung dengan sisi papan yang ditinggikan. Artinya, bagian dasar dibuat dari batang kayu yang dikeruk, lalu sisi lambungnya disusun dari beberapa lapis papan. Papan-papan itu disambung dengan teknik lubang dan purus, kemudian dikunci memakai pasak kayu."
+- Kembali ke **Foto A** untuk menunjukkan struktur yang benar-benar terlihat.
+- Lanjutkan dengan diagram penampang sederhana tentang dasar kayu dan papan sisi; beri label **SKEMA PENJELASAN**.
+- Jangan membuat detail sambungan seolah-olah terlihat di foto aset.
 
-### Bagian 2 — Usia dan lokasi penemuan
+### Adegan 4 — Re-hook dan interpretasi | 00:56–01:20
+**Kutipan voice:** "Tapi, teknik itu belum menjawab bentuk kapal sebenarnya. Ada ahli yang menafsirkan susunan dua lambung ini sebagai ponton, sementara interpretasi lain menyebut kemungkinan kapal berlambung ganda. Hubungan tepat antara keduanya belum dipastikan. Komponen yang tersisa juga menunjukkan bahwa dulu ada struktur di bagian atas, tetapi bagian itu sudah hilang."
+- Tampilkan **Foto A** secara utuh; sorot tiap lambung secara bergantian tanpa garis penghubung yang menyatakan keduanya satu kapal.
+- Teks layar: "Interpretasi ahli" dan "Hubungan kedua lambung belum dipastikan".
+- Sebut ponton/kapal berlambung ganda hanya sebagai interpretasi, bukan kesimpulan.
 
-Adegan: 2, Tujuan: menjelaskan asal usul dan lokasi kapal
+### Adegan 5 — Fragmen tumbuhan | 01:20–01:33
+**Kutipan voice:** "Di dalam kedua lambung ditemukan lebih dari 5.000 fragmen biji, buah, dan bahan tumbuhan. Namun, temuan ini belum membuktikan kapal digunakan untuk mengangkut barang."
+- Gunakan **Foto A** sebagai konteks temuan dan tampilkan teks "Lebih dari 5.000 fragmen tumbuhan".
+- Jangan menaruh biji-bijian sebagai muatan. Tidak ada foto fragmen tumbuhan di folder aset.
 
-### Bagian 3 — Teknik pembuatan kapal
+### Adegan 6 — Batas kepastian fungsi | 01:33–01:41
+**Kutipan voice:** "Fungsi kapal ini juga belum diketahui. Penggunaan untuk kegiatan seremonial atau keagamaan masih sebatas hipotesis."
+- Pertahankan **Foto A** dengan gerak kamera minimal.
+- Teks layar: "Fungsi belum diketahui".
+- Jangan menampilkan ritual, perdagangan, atau pelayaran sebagai fakta.
 
-Adegan: 3, Tujuan: menunjukkan teknik mortise-and-tenon dan bahan kayu
+### Adegan 7 — Usulan perlindungan | 01:41–01:52
+**Kutipan voice:** "Tim peneliti mengusulkan perlindungan situs sebagai peninggalan arkeologi nasional. Penelitian lanjutan juga dapat mendukung persiapan nominasi UNESCO, tetapi pengakuan tersebut belum diberikan."
+- Gunakan **Foto B** sebagai dokumentasi aktivitas penelitian.
+- Teks layar: "Perlindungan dan nominasi masih berupa usulan".
+- Jangan memberi kesan status nasional/UNESCO sudah disahkan.
 
-### Bagian 4 — Konteks dan bukti tambahan
+### Adegan 8 — Payoff | 01:52–02:03
+**Kutipan voice:** "Jadi, teknik pembuatan kedua lambung mulai terungkap. Tapi, apakah keduanya bagian dari satu kapal, dan seperti apa bentuk lengkapnya, masih belum terjawab."
+- Kembali ke **Foto A**; tampilkan kedua struktur secara utuh dan tahan komposisi.
+- Teks akhir: "Dua lambung. Hubungannya masih menjadi misteri."
+- Akhiri dengan zoom out halus.
 
-Adegan: 4, Tujuan: menunjukkan lokasi sungai kuno, Luy Lau, dan fragmen biji-bijian
-
-### Bagian 5 — Payoff dan penutup
-
-Adegan: 5, Tujuan: menyampaikan makna temuan dan status warisan
-
-## Adegan
-
-### Adegan 1
-
-- Fungsi: hook pembuka
-- Durasi perkiraan: 11 detik
-- Kutipan voice persis: "Di Vietnam, ditemukan kapal berusia hampir 2.000 tahun — tapi bukan di laut, melainkan di daratan."
-- Subjek dan aksi: Establishing shot sungai purba dengan kabut tipis, kemudian tampak bahu kapal kayu yang terpurun di tanah
-- Ekspresi/bahasa tubuh: Tidak ada
-- Latar dan suasana: Pagi hari, kabut tipis di atas sungai, suasana misteri
-- Pencahayaan/warna: Cahaya pagi lembut, coklat kayu tua, biru air
-- Kamera/komposisi: Establishing shot wide, lalu zoom perlahan ke bahu kapal
-- Gerakan animasi: Kamera bergerak maju perlahan
-- Transisi: Cut langsung ke adegan 2
-- Prompt gambar/keyframe: Kapal kayu kuno terpurun di tanah, detail pasak kayu, nuansa arkeologi
-- Prompt video: Gerakan kamera lambat menuju bahu kapal, debu naik dari tanah
-- Batasan: Tidak menambahkan klaim detail siapa pembuat kapal yang tidak diketahui; [ILUSTRASI AI] untuk rekonstruksi, bukan foto asli
-
-### Adegan 2
-
-- Fungsi: usia dan lokasi penemuan
-- Durasi perkiraan: 11 detik
-- Kutipan voice persis: "Kapal ini ditemukan di Bac Ninh, Vietnam Utara, di alas sebuah kolam ikan. Lokasinya dekat benteng kuno Luy Lau, yang pada abad ke-2 hingga ke-3 Masehi menjadi pusat politik, perdagangan, dan budaya, dan berada di Delta Sungai Merah, jauh dari pantai."
-- Subjek dan aksi: Ilustrasi dua bahu kapal berdampingan di alas kolam ikan, ukuran perbandingan dengan manusia
-- Ekspresi/bahasa tubuh: Tidak ada
-- Latar dan suasana: Lapang padi/kolam ikan, situs penggalian arkeologi, pedalaman
-- Pencahayaan/warna: Siang hari, cahaya natural, coklat tanah dan kayu
-- Kamera/komposisi: Shot menengah dua bahu kapal, cutting ke ilustrasi ukuran
-- Gerakan animasi: Transisi fade atau pan lambat
-- Transisi: Cut langsung ke adegan 3
-- Prompt gambar/keyframe: Dua bahu kapal panjang 16 meter di alas kolam ikan, arkeolog mengukur, peta Bac Ninh
-- Prompt video: Kamera memanjang di atas bahu kapal, detail tekstur kayu tua
-- Batasan: [ILUSTRASI AI] untuk rekonstruksi, bukan foto asli; jangan menampilkan pantai atau laut
-
-### Adegan 3
-
-- Fungsi: teknik pembuatan
-- Durasi perkiraan: 11 detik
-- Kutipan voice persis: "Bentuknya unik: kapal double-hulled, yaitu dua bahu kapal yang berfungsi seperti pontoon. Kapal dibuat dari kayu dengan teknik canggih memakai mortise dan tenon serta pasak kayu. Setiap bahu kapal panjangnya lebih dari 16 meter."
-- Subjek dan aksi: Close-up pasak kayu dan sambungan mortise-tenon pada papan kayu
-- Ekspresi/bahasa tubuh: Tidak ada
-- Latar dan suasana: Detail teknik kayu, up-close
-- Pencahayaan/warna: Cahaya fokus pada sambungan kayu, coklat dan abu-abu
-- Kamera/komposisi: Close-up ekstrem pada sambungan pasak dan tenon
-- Gerakan animasi: Kamera mendekat perlahan
-- Transisi: Cut langsung ke adegan 4
-- Prompt gambar/keyframe: Detail mortise-and-tenon kayu, pasak kayu, tekstur gabungan
-- Prompt video: Zoom perlahan pada sambungan kayu kuno
-- Batasan: Jangan menambahkan detail teknik yang tidak didukung sumber; [ILUSTRASI AI]
-
-### Adegan 4
-
-- Fungsi: konteks dan bukti tambahan
-- Durasi perkiraan: 11 detik
-- Kutipan voice persis: "Dalam bahu kapal ditemukan lebih dari 5.000 fragmen biji-bijian dan bahan tumbuhan. Tapi fungsi pastinya belum ditentukan; kemungkinan kapal ini dipakai untuk upacara atau kegiatan agama, bukan transportasi rutin."
-- Subjek dan aksi: Ilustrasi alur sungai kuno, biji-bijian di dalam bahu kapal, dekat benteng kuno Luy Lau
-- Ekspresi/bahasa tubuh: Tidak ada
-- Latar dan suasana: Tepi sungai purba, endapan biji-bijian, dekat benteng kuno
-- Pencahayaan/warna: Biru air, coklat endapan, hijau tanaman
-- Kamera/komposisi: Shot atas (top-down) sungai dan bahu kapal
-- Gerakan animasi: Kamera terbang di atas lokasi
-- Transisi: Cut langsung ke adegan 5
-- Prompt gambar/keyframe: Alur sungai kuno, biji-bijian bersekar di bahu kapal, dekat benteng kuno Luy Lau
-- Prompt video: Kamera melayat di atas lokasi penggalian
-- Batasan: Jangan mengarang jenis biji-bijian spesifik yang tidak disebut sumber; [ILUSTRASI AI]; jangan menampilkan pantai atau laut
-
-### Adegan 5
-
-- Fungsi: payoff dan penutup
-- Durasi perkiraan: 11 detik
-- Kutipan voice persis: "Temuan ini diajukan untuk status warisan nasional, bahkan UNESCO. Yang jelas, ini bukti langka bahwa ribuan tahun lalu, orang Vietnam sudah memahami teknik bangun kapal yang luar biasa. Perahu kuno ini bukan sekadar kayu tua, melainkan petunjuk bahwa sejarah laut dan sungai Asia lebih kaya dari yang kita kira."
-- Subjek dan aksi: Visual situs penggalian arkeologi, bahu kapal kayu di tanah, nuansa sejarah dan penemuan
-- Ekspresi/bahasa tubuh: Tidak ada
-- Latar dan suasana: Situs penggalian, nuansa sejarah dan penemuan
-- Pencahayaan/warna: Cahaya senja, biru langit, emas langit
-- Kamera/komposisi: Wide shot situs penggalian, kamera menarik menjauh
-- Gerakan animasi: Kamera menarik mundur (pull back)
-- Transisi: Fade ke hitam
-- Prompt gambar/keyframe: Situs penggalian kapal kuno di tanah, nuansa arkeologi dan sejarah
-- Prompt video: Kamera menarik menjauh dari situs penggalian
-- Batasan: [ILUSTRASI AI], bukan rekaman asli; jangan menampilkan laut/pantai atau kapal berlayar karena naskah menyebutkan lokasi pedalaman dan fungsi kapal belum dipastikan
+## Pemeriksaan awal
+- [x] Delapan kutipan mengikuti delapan segmen naskah.
+- [x] Foto A dan B ditunjuk melalui path asli di `asset/`; tidak ada gambar yang ditempel/diulang di dokumen.
+- [x] Kegunaan foto dibatasi pada hal yang terlihat.
+- [x] Tidak menyatakan bentuk ponton/kapal ganda atau fungsi kapal sebagai fakta.
+- [ ] Timing akhir menunggu audio final.
+- [ ] Audit akhir T07 sebelum generate.
