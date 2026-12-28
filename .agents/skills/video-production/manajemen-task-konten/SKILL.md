@@ -169,7 +169,6 @@ Tujuan urutan ini adalah menyelesaikan riset, seluruh keputusan isi, naskah TTS,
 - T16 (metadata draft, termasuk caption bila diperlukan) wajib selesai sebelum T09.
 - T09 adalah gerbang akhir pra-produksi dan wajib LULUS sebelum produksi media.
 - Produksi visual/audio, editing, subtitle/caption, dan publikasi dilakukan di luar peta task setelah gerbang pra-produksi terpenuhi.
-- T18 dilakukan setelah publikasi dan data Analytics tersedia.
 - Perubahan riset, naskah, TTS/audio, atau arahan visual membatalkan status task turunannya sesuai dampak. Tandai PERLU AUDIT dan tulis alasan.
 
 ## Langkah penggunaan
@@ -179,7 +178,7 @@ Tujuan urutan ini adalah menyelesaikan riset, seluruh keputusan isi, naskah TTS,
 3. Periksa dokumen teks dan data yang tersedia; untuk pemeriksaan media aktual, jangan membuka atau memutarnya. Catat hanya hasil yang dilaporkan pengguna/operator.
 4. Setelah draf T04 tersedia, ulangi T02 untuk riset tambahan; tambahkan bukti yang telah diperiksa ke riset-sumber.md, lalu sampaikan rekomendasi pengayaan naskah tanpa mengedit sebelum persetujuan.
 5. Setelah keputusan rekomendasi selesai, audit dan finalkan T04 memakai skill naskah; lalu selesaikan T05/T06 dengan audit skill audio, T07 dengan audit skill arahan video, dan T08 dengan audit skill arahan animasi/audio.
-6. Selesaikan T16 dan T19 sebelum menjalankan T09. Jangan generate media selama dokumen pra-produksi masih disusun atau direvisi.
+6. Selesaikan T16 sebelum menjalankan T09. Jangan generate media selama dokumen pra-produksi masih disusun atau direvisi.
 7. Jalankan T09 hanya setelah semua dokumen pra-produksi lengkap; T09 LULUS menjadi gerbang sebelum produksi media.
 8. Sebelum mengakhiri pekerjaan, jalankan prosedur **Sinkronisasi wajib**: perbarui seluruh baris task yang terdampak, ringkasan operasional, task berikutnya, hambatan, dan tanggal pembaruan.
 9. Setelah audit, sinkronkan T09 serta task dokumen yang diperiksa; buka kembali task turunan yang terdampak perubahan.
@@ -204,11 +203,10 @@ Tujuan urutan ini adalah menyelesaikan riset, seluruh keputusan isi, naskah TTS,
 ## Aturan wajib
 
 1. Setiap folder konten aktif memiliki satu `task.md`.
-2. ID task yang masih berlaku adalah T00–T09, T16, dan T18–T19. Jangan membuat ID task untuk produksi media, editing, caption, atau publikasi.
+2. ID task yang masih berlaku adalah T00–T09 dan T16. Jangan membuat ID task untuk produksi media, editing, caption, atau publikasi.
 3. Setiap pekerjaan pada konten wajib membaca dan menyinkronkan `task.md` sebelum pekerjaan dilanjutkan dan sebelum pekerjaan diakhiri; pembaruan tidak menunggu permintaan khusus pengguna.
 4. Status, bukti, ringkasan operasional, satu task berikutnya, dan hambatan diperbarui setelah perubahan artefak, audit, revisi, keputusan, kegagalan, atau konfirmasi progres.
 5. Keberadaan artefak tidak sama dengan kelulusan audit.
 6. Setelah draf naskah, wajib lakukan putaran riset tambahan dan sampaikan rekomendasi pengayaan sebelum audit final naskah. Naskah master, semua TTS per provider, arahan video, dan arahan animasi/audio harus diperiksa terhadap skill pemilik masing-masing sebelum T09. Audit pra-generate wajib LULUS sebelum generate visual; pembuatan audio, bila diperlukan, dikelola di luar peta task. Jangan generate media untuk menguji draft.
 7. Teks subtitle/caption, bila diperlukan, dapat disiapkan sebagai bagian dari metadata T16. Pemeriksaan sinkronisasi media dilakukan pengguna/operator atau alat yang mampu.
 8. Semua media serta file editing disimpan di luar repository.
-9. Strategi T19 harus berasal dari nilai cerita dan janji channel yang realistis; jangan memaksakan CTA atau mengakali interaksi.

@@ -49,7 +49,7 @@ Sebelum membuat atau memeriksa file:
    - `.agents/skills/khusus-repo/video-pendek-produksi/SKILL.md` untuk `video_short/` sebagai jalur aktif.
    - `.agents/skills/khusus-repo/video-panjang-produksi/SKILL.md` hanya untuk audit/pemeliharaan folder legacy `video_panjang/` yang diminta secara eksplisit.
    - Jika audit memang mencakup materi legacy video panjang dan Shorts clipping yang diminta pengguna, muat kedua skill. Jangan menganggap hubungan master-clipping tanpa bukti.
-   - `.agents/skills/video-production/manajemen-task-konten/SKILL.md` — arti task task yang berlaku (T00–T09, T16, dan T18–T19), status, dependensi, dan sinkronisasi progres.
+   - `.agents/skills/video-production/manajemen-task-konten/SKILL.md` — arti task yang berlaku (T00–T09 dan T16), status, dependensi, dan sinkronisasi progres.
 4. Baca seluruh referensi wajib yang disebutkan oleh skill yang terpicu. Contohnya, baca dokumentasi tag provider yang relevan di `tag/`, katalog `referensi-voice.md` sebelum mengusulkan voice, dan `referensi_github/` jika diwajibkan skill arahan visual.
 5. Gunakan `.agents/skills/khusus-repo/render-animasi-cairo/SKILL.md` hanya jika materi menggunakan atau merujuk Cairo/renderer Python.
 6. Jangan mengandalkan ingatan, ringkasan percakapan, label `FINAL`/`LULUS`, atau audit sebelumnya sebagai pengganti pemeriksaan aktual.
@@ -118,7 +118,7 @@ Jika dokumen tidak tersedia, bedakan antara file yang benar-benar wajib, kondisi
 
 Jika `task.md` tersedia, baca seluruh file dan sinkronkan status, bukti, serta catatan untuk task yang benar-benar diperiksa. Jangan mengubah brief, keputusan editorial, atau definisi task.
 
-Pemetaan ID task kanonis: persiapan folder → T00; brief/sudut → T01; riset → T02; kerangka → T03; naskah → T04; konsep audio/voice → T05; teks TTS → T06; arahan video → T07; arahan animasi → T08; hasil audit pra-generate → T09; metadata → T16; strategi respons penonton → T19.
+Pemetaan ID task kanonis: persiapan folder → T00; brief/sudut → T01; riset → T02; kerangka → T03; naskah → T04; konsep audio/voice → T05; teks TTS → T06; arahan video → T07; arahan animasi → T08; hasil audit pra-generate → T09; metadata → T16.
 
 Nomor `Tahap 1–7` pada Bagian 7 hanya menunjukkan urutan pemeriksaan, bukan ID task. Jangan mengonversi nomor tahap menjadi angka Txx (contoh: `Tahap 2` → T04 dan `Tahap 3` → T03). Gunakan pemetaan kanonis di atas; saat melaporkan hasil, tulis `Tahap audit` dan `ID task` pada kolom terpisah. Untuk pekerjaan yang tidak memiliki tahap bernomor, isi `Tahap audit` dengan `—`.
 
