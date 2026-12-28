@@ -14,7 +14,7 @@ Pada salah satu jenis generator, magnet berputar di dekat gulungan kawat. Gulung
 
 [RE-HOOK]
 
-Turbin tidak selalu digerakkan uap. Air yang mengalir bisa memutar turbin di pembangkit listrik tenaga air. Angin juga bisa memutar turbin angin.
+Turbin tidak selalu digerakkan uap. Air yang mengalir memutar turbin di pembangkit listrik tenaga air. Putaran turbin itu kemudian menggerakkan generator untuk menghasilkan listrik. Angin juga bisa memutar turbin angin.
 
 [MINI-PAYOFF]
 

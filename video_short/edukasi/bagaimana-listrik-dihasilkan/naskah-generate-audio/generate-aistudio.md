@@ -20,7 +20,7 @@ Style instructions:
 The spoken narration must be in Indonesian, with natural Indonesian pronunciation. Shift naturally from steam to water and wind. Keep the rhythm light and conversational, with clear articulation and no forced dramatic transition.
 
 Text:
-Turbin tidak selalu digerakkan uap. Air yang mengalir bisa memutar turbin di pembangkit listrik tenaga air. Angin juga bisa memutar turbin angin.
+Turbin tidak selalu digerakkan uap. Air yang mengalir memutar turbin di pembangkit listrik tenaga air. Putaran turbin itu kemudian menggerakkan generator untuk menghasilkan listrik. Angin juga bisa memutar turbin angin.
 
 Style instructions:
 The spoken narration must be in Indonesian, with natural Indonesian pronunciation. Explain the solar process in plain, accessible language. Clearly distinguish direct current from alternating current using the short explanations in the text. Keep a moderate pace and avoid overemphasizing technical terms.

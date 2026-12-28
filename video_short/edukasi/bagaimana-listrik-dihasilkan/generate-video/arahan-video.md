@@ -137,7 +137,7 @@ Berkas ini disusun sebagai prompt untuk Claude AI: instruksi langsung, terstrukt
 **Estimasi:** 49–59 detik.
 **Kutipan voice persis:**
 
-> Turbin tidak selalu digerakkan uap. Air yang mengalir bisa memutar turbin di pembangkit listrik tenaga air. Angin juga bisa memutar turbin angin.
+> Turbin tidak selalu digerakkan uap. Air yang mengalir memutar turbin di pembangkit listrik tenaga air. Putaran turbin itu kemudian menggerakkan generator untuk menghasilkan listrik. Angin juga bisa memutar turbin angin.
 
 **Fungsi:** Memperluas contoh sumber gerak tanpa mengulang penjelasan generator.
 

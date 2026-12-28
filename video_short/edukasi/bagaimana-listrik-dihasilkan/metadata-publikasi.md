@@ -62,7 +62,7 @@ Sekitar 90–100 detik, mengikuti estimasi kerangka dan rentang adegan storyboar
 
 ## Caption
 
-Teks caption pra-produksi tersedia di `subtitle-caption.md`: 227 kata, 70 unit, maksimal empat kata per baris. Teks, urutan, ejaan, dan tanda baca telah dicocokkan dengan naskah master serta kedua file TTS.
+Teks caption pra-produksi tersedia di `subtitle-caption.md`: 258 kata, 65 unit, maksimal empat kata per baris. Teks, urutan, ejaan, dan tanda baca telah dicocokkan dengan naskah master serta kedua file TTS.
 
 **Posisi caption ditetapkan:** untuk Shorts, gunakan zona 30–40% bagian terbawah frame. Timestamp dan sinkronisasi tetap menunggu audio final; posisi final harus menghindari tombol/UI platform dan objek utama.
 

@@ -28,3 +28,23 @@
 - Tingkat pemahaman nyata belum diuji kepada penonton awam.
 - Kelancaran TTS dan durasi aktual belum diverifikasi melalui audio.
 - Keterbacaan visual dan kecocokan footage belum dapat dinilai sebelum aset tersedia.
+
+
+## Revisi 28 Desember 2026 — Memperjelas alur pembangkit listrik tenaga air
+
+### Masukan dan masalah
+- Pengguna menyetujui pengayaan pada bagian [RE-HOOK] agar proses pembangkit listrik tenaga air tidak berhenti pada turbin yang berputar.
+- Redaksi sebelumnya menyebut air memutar turbin, tetapi belum menyatakan bahwa putaran turbin diteruskan untuk menggerakkan generator.
+
+### Perubahan yang diterapkan
+- Mengganti kalimat “Air yang mengalir bisa memutar turbin di pembangkit listrik tenaga air.” menjadi: “Air yang mengalir memutar turbin di pembangkit listrik tenaga air. Putaran turbin itu kemudian menggerakkan generator untuk menghasilkan listrik.”
+- Menyelaraskan redaksi pada naskah, kerangka, kedua input TTS, kutipan adegan storyboard, dan teks caption.
+
+### Dasar dan batas fakta
+- Riset K5 pada `riset-sumber.md` berstatus terverifikasi: gaya air memutar turbin hidroelektrik; putaran turbin menggerakkan generator untuk menghasilkan listrik.
+- Redaksi menjelaskan hubungan sebab-akibat umum dan tidak mengklaim semua pembangkit air memakai desain turbin atau konfigurasi mekanis yang sama.
+
+### Pemeriksaan
+- Naskah master, kedua input TTS, kerangka, storyboard, dan caption diselaraskan.
+- Riset-sumber.md dan gudang-riset.md tidak diubah karena klaim sudah tercakup oleh K5.
+- Caption dihitung ulang dari seluruh narasi, termasuk segmen penutup; setiap unit berisi maksimal empat kata.

@@ -37,7 +37,7 @@ Penonton dapat memahami bagaimana gerakan mesin menghasilkan listrik, mengapa ai
 
 ### 4. Turbin air dan angin
 - **Tujuan:** Menunjukkan bahwa turbin dapat digerakkan oleh sumber aliran selain uap.
-- **Narasi:** Turbin tidak selalu digerakkan uap. Air yang mengalir bisa memutar turbin di pembangkit listrik tenaga air. Angin juga bisa memutar turbin angin.
+- **Narasi:** Turbin tidak selalu digerakkan uap. Air yang mengalir memutar turbin di pembangkit listrik tenaga air. Putaran turbin itu kemudian menggerakkan generator untuk menghasilkan listrik. Angin juga bisa memutar turbin angin.
 - **Durasi:** 49–59 detik.
 - **Klaim:** Turbin hidroelektrik dan turbin angin.
 

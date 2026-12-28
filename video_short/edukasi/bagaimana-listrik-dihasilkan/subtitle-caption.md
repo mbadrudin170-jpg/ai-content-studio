@@ -4,8 +4,8 @@
 
 - **Sumber kebenaran:** `naskah.md`.
 - **Pemeriksaan silang:** seluruh bagian `Text:` AI Studio dan narasi ElevenLabs.
-- **Jumlah kata narasi:** 227 kata.
-- **Jumlah unit caption:** 70.
+- **Jumlah kata narasi:** 258 kata.
+- **Jumlah unit caption:** 65.
 - **Batas tampilan:** satu baris per unit, maksimal empat kata. Kata dalam satu unit tampil bersamaan; unit berikutnya menggantikan unit sebelumnya.
 - **Urutan, ejaan, kata, dan tanda baca:** dipertahankan persis dari narasi master. Nomor hanya penanda editing dan tidak ditampilkan.
 
@@ -23,154 +23,144 @@ Dokumen ini berisi teks caption tanpa timestamp. Ini bukan berkas SRT/VTT dan bu
 
 ## Urutan caption
 
-**01** — Bagaimana putaran turbin bisa
+**01** — Turbin hanya berputar. Tapi
 
-**02** — menghasilkan listrik?
+**02** — bagaimana putaran itu bisa
 
-**03** — Jawabannya ada di dalam
+**03** — berubah menjadi listrik yang
 
-**04** — generator.
+**04** — menyalakan lampu di rumah
 
-**05** — Di pembangkit listrik tenaga
+**05** — kita? Di pembangkit listrik
 
-**06** — uap, panas mengubah air
+**06** — tenaga uap, panas mengubah
 
-**07** — menjadi uap.
+**07** — air menjadi uap. Uap
 
-**08** — Uap mendorong bilah-bilah pada
+**08** — mendorong bilah-bilah pada turbin,
 
-**09** — turbin, yaitu mesin yang
+**09** — yaitu mesin yang berputar
 
-**10** — berputar saat terkena aliran
+**10** — saat terkena aliran uap.
 
-**11** — uap.
+**11** — Putaran turbin diteruskan lewat
 
-**12** — Putaran turbin diteruskan lewat
+**12** — poros, yaitu batang yang
 
-**13** — poros, yaitu batang yang
+**13** — menghubungkan turbin dengan generator.
 
-**14** — menghubungkan turbin dengan generator.
+**14** — Generator mengubah gerakan itu
 
-**15** — Generator mengubah gerakan itu
+**15** — menjadi listrik. Panasnya bisa
 
-**16** — menjadi listrik.
+**16** — berasal dari pembakaran bahan
 
-**17** — Panasnya bisa berasal dari
+**17** — bakar atau reaksi nuklir
 
-**18** — pembakaran bahan bakar atau
+**18** — di dalam reaktor. Pada
 
-**19** — reaksi nuklir di dalam
+**19** — salah satu jenis generator,
 
-**20** — reaktor.
+**20** — magnet berputar di dekat
 
-**21** — Pada salah satu jenis
+**21** — gulungan kawat. Gulungan ini
 
-**22** — generator, magnet berputar di
+**22** — dibuat dengan melilitkan kawat
 
-**23** — dekat gulungan kawat.
+**23** — berkali-kali. Pengaruh magnet di
 
-**24** — Gulungan ini dibuat dengan
+**24** — sekitarnya disebut medan magnet.
 
-**25** — melilitkan kawat berkali-kali.
+**25** — Magnet saja belum menghasilkan
 
-**26** — Pengaruh magnet di sekitarnya
+**26** — arus. Listrik baru muncul
 
-**27** — disebut medan magnet.
+**27** — saat magnet dan gulungan
 
-**28** — Magnet saja belum menghasilkan
+**28** — bergerak terhadap satu sama
 
-**29** — arus.
+**29** — lain. Gerakan itu membuat
 
-**30** — Listrik baru muncul saat
+**30** — medan magnet yang melewati
 
-**31** — magnet dan gulungan bergerak
+**31** — gulungan berubah. Proses ini
 
-**32** — terhadap satu sama lain.
+**32** — disebut induksi elektromagnetik. Turbin
 
-**33** — Gerakan itu membuat medan
+**33** — tidak selalu digerakkan uap.
 
-**34** — magnet yang melewati gulungan
+**34** — Air yang mengalir memutar
 
-**35** — berubah.
+**35** — turbin di pembangkit listrik
 
-**36** — Proses ini disebut induksi
+**36** — tenaga air. Putaran turbin
 
-**37** — elektromagnetik.
+**37** — itu kemudian menggerakkan generator
 
-**38** — Turbin tidak selalu digerakkan
+**38** — untuk menghasilkan listrik. Angin
 
-**39** — uap.
+**39** — juga bisa memutar turbin
 
-**40** — Air yang mengalir bisa
+**40** — angin. Panel surya bekerja
 
-**41** — memutar turbin di pembangkit
+**41** — dengan cara berbeda. Sel
 
-**42** — listrik tenaga air.
+**42** — di dalam panel mengubah
 
-**43** — Angin juga bisa memutar
+**43** — cahaya matahari menjadi listrik
 
-**44** — turbin angin.
+**44** — arus searah, yaitu listrik
 
-**45** — Panel surya bekerja dengan
+**45** — yang mengalir satu arah.
 
-**46** — cara berbeda.
+**46** — Inverter mengubahnya menjadi arus
 
-**47** — Sel di dalam panel
+**47** — bolak-balik, yang arah alirannya
 
-**48** — mengubah cahaya matahari menjadi
+**48** — berubah-ubah. Listrik kemudian dikirim
 
-**49** — listrik arus searah, yaitu
+**49** — melalui kabel. Transformator adalah
 
-**50** — listrik yang mengalir satu
+**50** — alat yang mengubah tegangan
 
-**51** — arah.
+**51** — listrik. Alat ini menaikkan
 
-**52** — Inverter mengubahnya menjadi arus
+**52** — tegangan agar listrik lebih
 
-**53** — bolak-balik, yang arah alirannya
+**53** — efisien dikirim jauh, lalu
 
-**54** — berubah-ubah.
+**54** — menurunkannya lagi sebelum listrik
 
-**55** — Listrik kemudian dikirim melalui
+**55** — dibagikan ke rumah. Sumbernya
 
-**56** — kabel.
+**56** — bisa panas, air, angin,
 
-**57** — Transformator adalah alat yang
+**57** — atau cahaya matahari. Cara
 
-**58** — mengubah tegangan listrik.
+**58** — mengubahnya menjadi listrik berbeda-beda.
 
-**59** — Alat ini menaikkan tegangan
+**59** — Hasil akhirnya sama: listrik
 
-**60** — agar listrik lebih efisien
+**60** — yang kita gunakan setiap
 
-**61** — dikirim jauh, lalu menurunkannya
+**61** — hari. Jadi, listrik yang
 
-**62** — lagi sebelum listrik dibagikan
+**62** — kita gunakan setiap hari
 
-**63** — ke rumah.
+**63** — sebenarnya berasal dari energi
 
-**64** — Sumbernya bisa panas, air,
+**64** — alam yang diubah melalui
 
-**65** — angin, atau cahaya matahari.
-
-**66** — Cara mengubahnya menjadi listrik
-
-**67** — berbeda-beda.
-
-**68** — Hasil akhirnya sama: listrik
-
-**69** — yang kita gunakan setiap
-
-**70** — hari.
+**65** — berbagai teknologi.
 
 ## Hasil pemeriksaan teks
 
 - [x] Teks master diekstrak tanpa heading dan label fungsi.
-- [x] Gabungan enam bagian `Text:` AI Studio sama persis dengan naskah master.
-- [x] Narasi ElevenLabs sama persis dengan naskah master.
-- [x] Seluruh 227 kata tercakup, berurutan, tanpa penambahan atau penghilangan.
-- [x] Seluruh 70 unit berisi maksimal empat kata.
+- [x] Gabungan seluruh bagian `Text:` AI Studio sama persis dengan naskah master.
+- [x] Narasi ElevenLabs sama persis dengan naskah master setelah tag delivery diabaikan.
+- [x] Seluruh 258 kata tercakup, berurutan, tanpa penambahan atau penghilangan.
+- [x] Seluruh 65 unit berisi maksimal empat kata.
 - [x] Tanda baca dipertahankan.
 - [ ] Timestamp dan sinkronisasi terhadap audio aktual belum diperiksa; menunggu audio final dan pemeriksaan pengguna/operator.
 
-**Status T13:** LULUS untuk penyiapan dan pemeriksaan teks. Tidak menyatakan sinkronisasi media sudah benar.
+**Status:** Penyiapan teks caption selesai; sinkronisasi media belum diperiksa.
