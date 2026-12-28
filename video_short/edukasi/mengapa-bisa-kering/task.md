@@ -7,9 +7,9 @@
 - Format: YouTube Shorts mandiri, vertikal 9:16
 - Folder: video_short/edukasi/mengapa-bisa-kering
 - Terakhir diperbarui: 28 Desember 2026 (Asia/Jakarta)
-- Status keseluruhan: TERHAMBAT — DOKUMEN TURUNAN SUDAH DISELARASKAN, TETAPI AUDIT T06–T09 BELUM LULUS DAN ASET VISUAL BELUM TERSEDIA/TERVERIFIKASI. Input kedua provider, konsep audio, caption, dan metadata kini mengikuti naskah terbaru. Audio belum digenerate/didengarkan; aset belum diunduh/diperiksa; storyboard dan arahan animasi masih memerlukan audit berurutan setelah T06.
-- Task berikutnya: T06 — selesaikan audit teknis kedua input TTS terhadap skill audio-voice-over dan dokumentasi provider. Kesamaan teks dengan naskah master sudah diverifikasi; audio belum digenerate/didengarkan. Skill audio-voice-over tidak ditemukan pada lokasi yang dapat diakses, sehingga audit khusus skill tersebut masih terbuka.
-- Task terhambat: T07 menunggu T06 lulus; T08 menunggu T07 lulus; T09 menunggu audit T06, T07, T08, dan T16. Produksi visual juga menunggu aset sumur kering dan penampang 2.5D yang belum tersedia serta belum diperiksa.
+- Status keseluruhan: BELUM SIAP GENERATE VIDEO FINAL — INPUT TTS SUDAH SIAP DIGENERATE DAN AUDIT DOKUMEN T06–T08/T16 LULUS; AUDIO DAN ASET AKTUAL BELUM DIUJI.
+- Task berikutnya: generate sampel TTS di Google AI Studio dengan memilih Riko melalui kontrol Voice/Speaker, lalu dengarkan dan audit kualitas audio. Setelah itu periksa aset aktual sebelum pemeriksaan pra-generate.
+- Hambatan: audio TTS belum dibuat/didengarkan; aset visual sumur kering dan penampang 2.5D belum tersedia atau belum terverifikasi. Timing, sinkronisasi final, dan generate video menunggu kedua hal tersebut.
 
 ## Brief Singkat
 
@@ -30,11 +30,10 @@
 | T03 | Kerangka cerita | SELESAI | Enam bagian cerita mengikuti naskah master di kerangka.md. |
 | T04 | Naskah master | NASKAH_FINAL | Naskah tentang hujan deras dan sumur kering dipertahankan setelah putaran riset tambahan; tidak ada pengayaan tambahan yang layak. |
 | T05 | Voice dan konsep audio | SELESAI | Riko, Google AI Studio, dipilih sebagai voice utama kanal. Sampel khusus naskah ini belum digenerate/didengarkan. |
-| T06 | Input TTS provider | TEKS TERSINKRONISASI — AUDIT TEKNIS TERTUNDA | Kedua file sudah diperiksa terhadap naskah.md: enam bagian ucapan sama persis dan urutannya terjaga. Instruksi Google AI Studio menyebut bahasa Indonesia; tag ElevenLabs memakai [curious], [thoughtful], dan [peaceful]. Audit khusus skill audio-voice-over belum dapat diselesaikan karena skill tersebut tidak ditemukan pada repository/lokasi yang dapat diakses. Audio belum digenerate atau diuji dengar. |
-| T07 | Storyboard dan arahan visual | TERTUNDA | arahan-video.md sudah memiliki enam adegan dan kutipan sesuai naskah master, tetapi audit formal menunggu T06 lulus. Aset sumur kering dan penampang 2.5D belum tersedia/terverifikasi. |
-| T08 | Arahan gerak dan audio pendukung | TERTUNDA | arahan-animasi.md sudah memuat gerak, musik, ambience, SFX, sinkronisasi, dan mixing untuk enam adegan; audit formal menunggu T07 lulus dan belum diuji terhadap audio/aset aktual. |
-| T16 | Metadata dan caption | PERLU AUDIT | metadata-publikasi.md dan caption-draf.md telah diselaraskan dengan naskah terbaru; periksa judul, deskripsi, tag, kategori, playlist, dan urutan kata. Timing caption menunggu audio final. |
-| T09 | Audit pra-generate | TERTUNDA | Belum dijalankan ulang setelah sinkronisasi dokumen. Menunggu T06, T07, T08, dan T16 lulus; aset aktual juga belum diperiksa oleh operator. |
+| T06 | Input TTS provider | SELESAI — AUDIT TEKS LULUS | Enam bagian ucapan pada kedua provider sama persis dengan naskah.md dan urutannya terjaga. Google AI Studio memiliki enam pasangan Style instructions/Text; seluruh style berbahasa Inggris dan eksplisit menetapkan narasi Bahasa Indonesia. ElevenLabs memakai tag resmi [curious], [thoughtful], [intrigued], dan [peaceful]. Skill audio-voice-over dan dokumentasi tag provider sudah diperiksa. Audio belum digenerate atau diuji dengar. |
+| T07 | Storyboard dan arahan visual | SELESAI — AUDIT DOKUMEN LULUS | Enam adegan, kutipan, urutan, hook visual, batas klaim, dan subtitle sudah diperiksa. Semua kutipan cocok persis dengan naskah dan kedua file TTS. Aset aktual, lisensi, kredit, dan crop belum diverifikasi. |
+| T08 | Arahan gerak dan audio pendukung | SELESAI — AUDIT DOKUMEN LULUS | Arahan gerak 2.5D, musik, ambience, SFX, sinkronisasi, dan mixing sudah diperiksa sebagai dokumen. Uji gerak, audio, timing, dan mixing aktual menunggu TTS serta aset final. |
+| T16 | Metadata dan caption | SELESAI UNTUK DRAF | Tiga kandidat judul, dua deskripsi, sepuluh tag, hashtag, kategori Pendidikan, playlist Edukasi, dan batas klaim sudah diaudit. Caption terdiri dari 49 unit, setiap unit maksimal empat kata, dan urutan kata cocok persis dengan naskah. Timing final menunggu audio. |
 
 ## File yang menjadi sumber kerja
 
@@ -55,7 +54,7 @@
 1. Temukan/baca skill audio-voice-over yang benar jika tersedia, lalu tuntaskan audit teknis kedua input TTS terhadap standar provider. Kesamaan teks dan urutan dengan naskah master sudah diverifikasi.
 2. Setelah T06 lulus, audit storyboard T07 dan arahan animasi T08 secara berurutan.
 3. Periksa metadata dan caption T16 terhadap naskah master serta standar metadata; tentukan playlist hanya dari daftar playlist kanal yang benar-benar tersedia.
-4. Jalankan /audit-konten untuk T09 setelah semua dokumen wajib lulus.
+4. Jalankan pemeriksaan pra-generate setelah seluruh dokumen wajib lulus.
 5. Peroleh aset hujan, limpasan, pompa, visual sumur kering, dan penampang 2.5D; unduh/periksa frame, crop 9:16, lisensi, kredit, serta kesesuaian konteks sebelum produksi visual.
 6. Setelah T09 lulus dan aset siap, generate audio dengan Riko atas instruksi terpisah, dengarkan dan periksa pelafalan/ritme; audio final menjadi acuan timing.
 7. Setelah audio final dan arahan siap, generate visual/video dan lakukan pemeriksaan hasil render oleh operator.
@@ -65,10 +64,10 @@
 
 - Naskah master dan riset tidak diubah. Naskah tetap memiliki enam segmen: hook, konteks, reveal, eskalasi, bukti, dan penutup.
 - Riset S-01–S-04 mendukung tiga mekanisme utama: perbedaan infiltrasi/recharge dan pergerakan air tanah (K-01), limpasan pada permukaan kedap (K-02), serta penurunan muka air akibat pengambilan yang melampaui pengisian kembali (K-03).
-- generate-aistudio.md dan generate-elevenlabs.md telah diperiksa: teks ucapan keduanya sama persis dengan enam bagian naskah master dan urutannya terjaga. Voice utama tetap Riko; ElevenLabs tetap alternatif dan voice-nya belum dipilih. Instruksi Google AI Studio menetapkan bahasa narasi Indonesia; ElevenLabs memakai tag delivery [curious], [thoughtful], dan [peaceful].
+- generate-aistudio.md dan generate-elevenlabs.md telah diaudit terhadap skill audio-voice-over dan dokumentasi tag: teks ucapan keduanya sama persis dengan naskah master. Voice utama tetap Riko; ElevenLabs tetap alternatif dan voice-nya belum dipilih. Instruksi Google AI Studio ditulis dalam bahasa Inggris dan menetapkan bahasa narasi Indonesia; ElevenLabs memakai tag [curious], [thoughtful], [intrigued], dan [peaceful].
 - konsep-audio.md diperbarui agar istilah dan delivery sesuai topik sumur kering; referensi lama tentang pencemaran dihapus dari arahan pembawaan.
 - caption-draf.md diperbarui dengan pemenggalan maksimal empat kata per tampilan; timing belum ditentukan.
 - metadata-publikasi.md diperbarui dengan judul, deskripsi, tag, hashtag, dan teks sampul yang sesuai dengan hook serta tiga mekanisme utama.
 - aset-visual.md dibersihkan dari rencana lama tentang sungai kering, siklus air global, dan pencemaran. Kandidat yang tersisa adalah hujan di aspal, limpasan jalan, aktivitas pompa, dan referensi diagram air tanah. Aset sumur kering dan penampang 2.5D tetap merupakan kebutuhan yang belum terpenuhi.
 - arahan-video.md dan arahan-animasi.md sudah mengikuti enam bagian naskah master, tetapi belum diaudit ulang setelah input TTS diperbarui. Tidak ada audio, gambar, animasi, atau video yang digenerate dalam pekerjaan ini.
-- Teks input TTS telah tersinkronisasi, tetapi T06 belum dinyatakan lulus penuh karena skill audio-voice-over yang dirujuk tidak berhasil ditemukan dan audio belum diuji dengar. Status T07, T08, T16, dan T09 juga belum dinyatakan lulus hanya berdasarkan perubahan dokumen.
+- T06 lulus untuk audit dokumen input TTS; T07 lulus untuk audit storyboard dan kesesuaian kutipan; T08 lulus untuk audit dokumen animasi; T16 lulus untuk draf metadata/caption. Kelulusan dokumen tidak berarti audio, aset, atau video telah dibuat dan diuji.
