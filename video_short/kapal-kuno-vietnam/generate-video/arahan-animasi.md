@@ -6,7 +6,7 @@ Buat video YouTube Shorts vertikal 9:16. Durasi akhir mengikuti audio final; per
 
 Dokumen ini mengatur gerak foto, diagram, transisi, musik, ambience, SFX, dan mixing. Urutan visual, pemilihan aset, teks layar, serta pemicu kemunculan setiap visual tetap mengikuti `arahan-video.md`. Jangan menggeser pemicu atau mengubah kutipan narasi.
 
-Gunakan pendekatan dokumenter sederhana: foto asli, peta sederhana, diagram 2D yang sudah ditentukan di storyboard, dan gerak pan/zoom ringan. Tidak perlu membuat adegan 3D atau rekonstruksi kapal. Jangan generate media sebelum T09 berstatus LULUS.
+Gunakan pendekatan dokumenter sederhana: foto asli, peta sederhana, diagram 2D yang sudah ditentukan di storyboard, dan gerak pan/zoom ringan. Alasan tidak memakai rekonstruksi 3D adalah bentuk kapal lengkap dan hubungan kedua lambung belum diketahui; foto serta diagram 2D sudah cukup menjelaskan bukti yang tersedia tanpa menciptakan bentuk yang belum terbukti. Jangan generate media sebelum T09 berstatus LULUS.
 
 ## Aset yang digunakan
 
@@ -94,6 +94,7 @@ Semua nomor adegan dan pemicu di bawah merujuk pada adegan dengan nomor sama di 
 ## Musik latar
 
 - Gunakan satu musik instrumental ambient dokumenter yang tenang, ringan, dan sedikit membangun rasa ingin tahu.
+- Tempo lambat hingga sedang, tanpa perkusi kuat atau hentakan yang mengganggu artikulasi.
 - Mulai sejak hook dengan intensitas rendah.
 - Naikkan intensitas sedikit pada adegan 4 ketika dua interpretasi disebut, tetapi hindari musik tegang, epik, atau dramatis yang menyiratkan misteri sudah terpecahkan.
 - Kembalikan musik ke suasana tenang pada adegan 5–7.
