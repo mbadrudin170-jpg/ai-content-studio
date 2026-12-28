@@ -1,155 +1,133 @@
-# Teks Subtitle dan Caption — Dua Lambung Kayu Kuno Ha Man
+# Teks Subtitle dan Caption — Dua Struktur Kayu Kuno Ha Man
 
 ## Dasar penyusunan
 
-- Sumber ucapan: gabungan seluruh bagian `Text:` pada `naskah-generate-audio/generate-aistudio.md`.
-- Pembanding: `naskah-generate-audio/generate-elevenlabs.md`; teks ucapan kedua provider identik setelah tag performa ElevenLabs diabaikan.
-- Teks caption mempertahankan urutan, kata, dan tanda baca ucapan. Tidak ada parafrasa atau klaim tambahan.
-- Jumlah teks ucapan: 251 kata, dibagi menjadi 31 kelompok caption.
-- Setiap kelompok berisi 6–15 kata; setiap baris maksimal 4 kata dan maksimal 4 baris per kelompok.
-- Nomor kelompok hanya penanda editing, bukan bagian dari teks yang dibacakan.
-- Tempatkan caption di area aman, jauh dari tepi kanan dan 40% bagian bawah frame. Jangan menutupi subjek utama foto atau teks informasi yang ditetapkan di `arahan-video.md`.
+- Sumber ucapan: naskah master terbaru di naskah.md.
+- Teks ini disusun dari narasi revisi untuk penonton umum.
+- Total: 279 kata, 24 kelompok caption.
+- Setiap kelompok maksimal 12 kata, maksimal 4 kata per baris, dan maksimal 3 baris.
+- Nomor kelompok hanya penanda editing, bukan bagian dari ucapan.
 
 ## Batas penggunaan
 
-Ini adalah draft teks caption tanpa timestamp, bukan berkas SRT/VTT dan bukan bukti sinkronisasi. Timestamp serta durasi tayang baru boleh ditentukan setelah audio final tersedia dan diperiksa pengguna/operator. Kilo hanya memeriksa kesesuaian kata dan ejaan terhadap teks TTS.
+Ini adalah draft teks caption tanpa timestamp, bukan berkas SRT/VTT dan bukan bukti sinkronisasi. Timestamp serta durasi tayang baru boleh ditentukan setelah audio final tersedia dan diperiksa pengguna/operator.
 
 ## Urutan caption
 
 **01**
-Di dasar sebuah kolam  
-ikan di Vietnam,
+## Naskah Berstruktur Di
+dasar sebuah kolam ikan
+di Vietnam, ditemukan dua
 
 **02**
-ditemukan dua struktur  
-lambung kayu kuno.
+struktur kayu berbentuk badan
+kapal. Masing-masing panjangnya lebih
+dari 16 meter. Keduanya
 
 **03**
-Masing-masing panjangnya lebih dari  
-enam belas meter.
+tersusun hampir sejajar. Namun,
+apakah keduanya bagian dari
+satu kapal? Temuan ini
 
 **04**
-Tapi, sebenarnya, keduanya membentuk  
-kapal seperti apa?
+berada di Bac Ninh,
+wilayah pedalaman Vietnam. Para
+peneliti menguji kayunya dengan
 
 **05**
-Temuan ini berada di  
-Bac Ninh, kawasan pedalaman  
-Delta Sungai Merah.
+metode radiokarbon, yaitu cara
+memperkirakan usia bahan seperti
+kayu. Hasil dari dua
 
 **06**
-Penanggalan radiokarbon dari  
-dua laboratorium independen
+laboratorium di Australia dan
+Jepang memperkirakan kayu itu
+berasal dari abad kedua
 
 **07**
-di Australia dan  
-Jepang memperkirakan kayu
+hingga ketiga Masehi. Hasil
+tersebut diumumkan dalam konferensi
+arkeologi pada Desember 2026.
 
 **08**
-kedua lambung berasal  
-dari abad kedua  
-hingga ketiga Masehi.
+Menurut klasifikasi sementara Institut
+Arkeologi Vietnam, dasar setiap
+struktur dibuat dari batang
 
 **09**
-Hasil ini dipaparkan  
-pada konferensi arkeologi
+pohon yang bagian tengahnya
+dikeruk, mirip membuat lesung.
+Sisi badannya kemudian ditinggikan
 
 **10**
-tanggal dua puluh dua  
-Desember dua ribu  
-dua puluh enam.
+dengan papan kayu. Papan-papan
+itu disatukan melalui sambungan:
+bagian kayu masuk ke
 
 **11**
-Institut Arkeologi Vietnam  
-sementara mengklasifikasikannya sebagai
+lubang, lalu dikunci dengan
+pasak kayu. Teknik pembuatannya
+mulai terlihat. Namun, bentuk
 
 **12**
-perahu lesung dengan sisi  
-papan yang ditinggikan.
+dan hubungan kedua struktur
+ini masih belum jelas.
+Sebagian ahli menduga keduanya
 
 **13**
-Artinya, bagian dasarnya  
-dibuat dari batang  
-kayu yang dikeruk.
+merupakan dua bagian yang
+dipakai bersama dalam satu
+kapal. Tetapi, dugaan itu
 
 **14**
-Lalu, sisi lambungnya disusun  
-dari beberapa lapis papan.
+belum menjadi kesimpulan. Sisa-sisa
+yang ditemukan juga mengisyaratkan
+pernah ada bagian tambahan
 
 **15**
-Papan-papan itu disambung dengan  
-teknik lubang dan  
-purus, kemudian dikunci  
-memakai pasak kayu.
+di atasnya. Bagian itu
+sudah hilang. Di dalam
+kedua struktur ditemukan lebih
 
 **16**
-Tapi, teknik itu belum  
-menjawab bentuk kapal sebenarnya.
+dari lima ribu potongan
+biji, buah, dan bahan
+tumbuhan. Namun, temuan itu
 
 **17**
-Ada ahli yang menafsirkan  
-susunan dua lambung  
-ini sebagai ponton,
+belum membuktikan bahwa kedua
+struktur tersebut pernah dipakai
+untuk mengangkut barang. Kegunaan
 
 **18**
-sementara interpretasi lain menyebut  
-kemungkinan kapal berlambung ganda.
+kapal ini juga belum
+diketahui. Ada dugaan kapal
+tersebut dipakai untuk upacara
 
 **19**
-Hubungan tepat antara  
-keduanya belum dipastikan.
+atau kegiatan keagamaan, tetapi
+dugaan itu belum terbukti.
+Para peneliti mengusulkan agar
 
 **20**
-Komponen yang tersisa juga  
-menunjukkan bahwa dulu ada
+lokasi penemuan ini dilindungi
+sebagai peninggalan sejarah nasional.
+Penelitian lanjutan diharapkan bisa
 
 **21**
-struktur di bagian  
-atas, tetapi bagian  
-itu sudah hilang.
+mendukung pengajuan situs ke
+daftar Warisan Dunia UNESCO.
+Namun, pengakuan resmi belum
 
 **22**
-Di dalam kedua  
-lambung ditemukan lebih  
-dari lima ribu
+diberikan. Jadi, kita mulai
+mengetahui cara dasar kedua
+struktur ini dibuat. Tetapi,
 
 **23**
-fragmen biji, buah,  
-dan bahan tumbuhan.
+apakah keduanya memang bagian
+dari satu kapal, dan
+seperti apa bentuk lengkapnya,
 
 **24**
-Namun, temuan ini belum  
-membuktikan kapal digunakan  
-untuk mengangkut barang.
-
-**25**
-Fungsi kapal ini  
-juga belum diketahui.
-
-**26**
-Penggunaan untuk kegiatan  
-seremonial atau keagamaan  
-masih sebatas hipotesis.
-
-**27**
-Tim peneliti mengusulkan  
-perlindungan situs sebagai  
-peninggalan arkeologi nasional.
-
-**28**
-Penelitian lanjutan juga dapat  
-mendukung persiapan nominasi  
-UNESCO, tetapi pengakuan  
-tersebut belum diberikan.
-
-**29**
-Jadi, teknik pembuatan kedua  
-lambung mulai terungkap.
-
-**30**
-Tapi, apakah keduanya bagian  
-dari satu kapal,
-
-**31**
-dan seperti apa bentuk  
-lengkapnya, masih belum terjawab.
+masih belum terjawab.
