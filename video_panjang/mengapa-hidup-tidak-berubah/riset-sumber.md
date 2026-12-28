@@ -18,6 +18,8 @@
 | K04 | Hasil usaha membangun kebiasaan dapat terlambat terlihat.                                                                                        | Terverifikasi | Artikel habit tracker menjelaskan bahwa umpan balik kebiasaan sering tertunda. Hindari menyimpulkan bahwa setiap usaha pasti akan berhasil jika ditunggu.                     |
 | K05 | Setelah satu kali melewatkan rutinitas, seseorang dapat kembali secepat mungkin dan tidak menjadikan satu kali terlewat sebagai alasan berhenti. | Terverifikasi | James Clear menyebut prinsip "Never miss twice". Ini adalah saran praktis penulis, bukan jaminan hasil atau aturan mutlak untuk semua situasi.                                |
 | K06 | Tindakan berulang dapat menjadi bukti identitas yang sedang dibangun.                                                                            | Terverifikasi | Artikel James Clear tentang identity-based habits membahas kebiasaan yang terkait dengan identitas. Sajikan sebagai konsep penulis, bukan label psikologis atau diagnosis.    |
+| K07 | Identitas muncul dari kebiasaan; perilaku saat ini adalah cerminan dari identitas yang dipercaya seseorang.                                         | Terverifikasi | James Clear menjelaskan bahwa identitas muncul dari kebiasaan, dan perilaku saat ini adalah cerminan tipe orang yang dipercaya seseorang (secara sadar atau tidak sadar). Ini adalah kerangka penulis, bukan klaim psikologis universal. | James Clear, "Identity-Based Habits: How to Actually Stick to Your Goals This Year"; "Atomic Habits Summary" — Lesson 3: Build identity-based habits.   |
+| K08 | Tidak dapatandalkan motivasi untuk membangun kebiasaan; fokuslah pada menciptakan identitas baru terlebih dahulu.                                   | Terverifikasi | James Clear menyatakan bahwa tidak dapat diandalkan pada motivasi; identitas baru harus dibangun sebelum perilaku berubah. Sajikan sebagai panduan praktis penulis. | James Clear, "Identity-Based Habits: How to Actually Stick to Your Goals This Year".   |
 
 ## Klaim yang sengaja tidak digunakan
 
@@ -51,6 +53,18 @@
    Tautan: https://jamesclear.com/habit-tracker  
    Digunakan untuk: tindakan kecil, hasil kebiasaan yang tertunda, pelacakan kebiasaan, dan prinsip kembali setelah melewatkan satu hari.  
    Batas: ini adalah panduan praktis penulis dan kutipan dari _Atomic Habits_, bukan jaminan hasil untuk setiap individu.
+
+5. **Identity-Based Habits: How to Actually Stick to Your Goals This Year** — James Clear.  
+   Tanggal akses: 26 Desember 2026.  
+   Tautan: https://jamesclear.com/identity-based-habits  
+   Digunakan untuk: gagasan bahwa identitas muncul dari kebiasaan, perilaku adalah cerminan identitas, dan tidak dapat diandalkan pada motivasi.  
+   Batas: konsep penulis; jangan mengubah menjadi klaim psikologis atau diagnosis universal.
+
+6. **Atomic Habits Summary** — James Clear.  
+   Tanggal akses: 26 Desember 2026.  
+   Tautan: https://jamesclear.com/atomic-habits-summary  
+   Digunakan untuk: Lesson 3 tentang build identity-based habits, identitas muncul dari kebiasaan.  
+   Batas: ringkasan buku penulis; jangan mengubah menjadi klaim universal.
 
 ## Catatan metode
 
