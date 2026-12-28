@@ -2,7 +2,7 @@
 
 [HOOK]
 
-Bagaimana putaran turbin bisa menghasilkan listrik? Jawabannya ada di dalam generator.
+Turbin hanya berputar. Tapi bagaimana putaran itu bisa berubah menjadi listrik yang menyalakan lampu di rumah kita?
 
 [KONTEKS]
 
@@ -30,4 +30,4 @@ Sumbernya bisa panas, air, angin, atau cahaya matahari. Cara mengubahnya menjadi
 
 [PENUTUP]
 
-Panas, air, angin, atau matahari—keempatnya bisa menjadi listrik yang menghidupi rumah kita setiap hari. Memahami sumbernya membantu kita menghargai energi yang kita pakai setiap hari.
+Jadi, listrik yang kita gunakan setiap hari sebenarnya berasal dari energi alam yang diubah melalui berbagai teknologi.
