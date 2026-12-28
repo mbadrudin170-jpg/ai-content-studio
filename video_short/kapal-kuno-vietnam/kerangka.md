@@ -3,41 +3,38 @@
 - **Pembaruan:** 28 Desember 2026 (Asia/Jakarta)
 - **Topik:** Dua struktur kayu berbentuk badan kapal yang ditemukan di Ha Man, Bac Ninh, Vietnam.
 - **Format:** YouTube Shorts mandiri, vertikal 9:16.
-- **Estimasi durasi:** 276 kata; sekitar 138 detik pada 120 kata/menit. Durasi final mengikuti audio.
+- **Estimasi durasi:** 243 kata; sekitar 122 detik pada 120 kata/menit. Durasi final mengikuti audio.
 - **Audiens:** Penonton umum tanpa latar belakang sejarah atau arkeologi.
-- **Satu pesan utama:** Dua struktur kayu kuno memperlihatkan teknik pembuatan badan kapal, tetapi hubungan keduanya dan bentuk lengkapnya belum diketahui.
+- **Satu pesan utama:** Dua struktur kayu kuno memperlihatkan teknik pembuatan badan kapal yang rumit, tetapi hubungan kedua lambung, bentuk lengkap, dan fungsi aslinya belum diketahui.
 - **Pertanyaan utama:** Apakah kedua struktur itu bagian dari satu kapal?
-- **Prinsip bahasa:** Gunakan kalimat percakapan yang mudah dipahami saat didengar sekali. Jelaskan istilah radiokarbon dan konstruksi dengan bahasa sederhana; jangan mengandalkan istilah teknis tanpa penjelasan.
-- **Batas editorial:** Jangan menyebut keduanya pasti satu kapal, dua kapal terpisah, ponton, atau kapal berlambung ganda. Estimasi abad II–III M berlaku pada kayu yang diuji, bukan tanggal pasti kapal. Fragmen tumbuhan bukan bukti muatan. Fungsi belum diketahui. Status nasional/UNESCO masih usulan.
+- **Prinsip bahasa:** Gunakan kalimat percakapan yang mudah dipahami saat didengar sekali. Jelaskan radiokarbon dan teknik konstruksi dengan bahasa sederhana; jangan menumpuk istilah teknis.
+- **Batas editorial:** Jangan menyatakan kedua lambung saling terhubung, pasti satu kapal, dua kapal terpisah, ponton, atau kapal berlambung ganda. Hasil C14 abad II–III M berlaku pada kayu yang diuji, bukan tanggal pasti kapal. Fragmen tumbuhan bukan bukti muatan. Fungsi belum diketahui. Hipotesis upacara/keagamaan belum terbukti. Status nasional/UNESCO masih usulan dan tidak menjadi fokus narasi.
 
 ## Alur cerita
 
-### 1. Hook
-Di dasar sebuah kolam ikan di Vietnam, ditemukan dua struktur kayu berbentuk badan kapal. Masing-masing panjangnya lebih dari 16 meter. Keduanya tersusun hampir sejajar. Namun, apakah keduanya bagian dari satu kapal?
+### 1. Hook — dua struktur, satu pertanyaan
+Dua struktur kayu berbentuk badan kapal ditemukan di dasar kolam ikan di Vietnam. Masing-masing lebih dari 16 meter. Pertanyaan hubungan kedua lambung menjadi open loop utama.
 
 ### 2. Konteks lokasi dan usia
-Temuan ini berada di Bac Ninh, wilayah pedalaman Vietnam. Para peneliti menguji kayunya dengan metode radiokarbon, yaitu cara memperkirakan usia bahan seperti kayu. Hasil dari dua laboratorium di Australia dan Jepang memperkirakan kayu itu berasal dari abad kedua hingga ketiga Masehi. Hasil tersebut diumumkan dalam konferensi arkeologi pada Desember 2026.
+Lokasi berada di Bac Ninh, wilayah pedalaman Vietnam. Hasil radiokarbon dari dua laboratorium yang dilaporkan pada konferensi 22 Desember 2026 memperkirakan usia kayu pada abad II–III M. Tegaskan bahwa ini usia kayu yang diuji, bukan tanggal pasti kapal.
 
 ### 3. Cara pembuatan struktur
-Menurut klasifikasi sementara Institut Arkeologi Vietnam, dasar setiap struktur dibuat dari batang pohon yang bagian tengahnya dikeruk, mirip membuat lesung. Sisi badannya kemudian ditinggikan dengan papan kayu. Papan-papan itu disatukan melalui sambungan: bagian kayu masuk ke lubang, lalu dikunci dengan pasak kayu.
+Klasifikasi sementara Institut Arkeologi Vietnam menggambarkan dasar yang dibuat dari batang pohon berongga seperti lesung, dengan sisi yang ditinggikan papan. Sambungan memakai bagian kayu yang masuk ke lubang dan dikunci pasak.
 
-### 4. Pertanyaan tentang hubungan kedua struktur
-Teknik pembuatannya mulai terlihat. Namun, bentuk dan hubungan kedua struktur ini masih belum jelas. Sebagian ahli menduga keduanya merupakan dua bagian yang dipakai bersama dalam satu kapal. Tetapi, dugaan itu belum menjadi kesimpulan. Sisa-sisa yang ditemukan juga mengisyaratkan pernah ada bagian tambahan di atasnya. Bagian itu sudah hilang.
+### 4. Re-hook — bentuk dan hubungan belum pasti
+Sebagian ahli menafsirkan susunannya bergaya ponton, sedangkan klasifikasi sementara VASS menyebut dasar perahu lesung dengan sisi papan yang ditinggikan. Jangan menyatakan salah satu sebagai kesimpulan final. Komponen tersisa mengisyaratkan bagian atas pernah ada, tetapi kini hilang.
 
-### 5. Temuan fragmen tumbuhan
-Di dalam kedua struktur ditemukan lebih dari lima ribu potongan biji, buah, dan bahan tumbuhan. Namun, temuan itu belum membuktikan bahwa kedua struktur tersebut pernah dipakai untuk mengangkut barang.
+### 5. Bukti tambahan dan batas interpretasi
+Lebih dari 5.000 fragmen biji, buah, dan bahan tumbuhan ditemukan di dalam struktur. Temuan ini bukan bukti otomatis bahwa kapal mengangkut kargo.
 
-### 6. Fungsi yang belum diketahui
-Kegunaan kapal ini juga belum diketahui. Ada dugaan kapal tersebut dipakai untuk upacara atau kegiatan keagamaan, tetapi dugaan itu belum terbukti.
+### 6. Fungsi belum diketahui
+Penggunaan seremonial/keagamaan merupakan hipotesis, bukan kesimpulan. Jangan menyatakan fungsi perdagangan, transportasi, perang, atau ritual sebagai fakta.
 
-### 7. Usulan perlindungan
-Para peneliti mengusulkan agar lokasi penemuan ini dilindungi sebagai peninggalan sejarah nasional. Penelitian lanjutan diharapkan bisa mendukung pengajuan situs ke daftar Warisan Dunia UNESCO. Namun, pengakuan resmi belum diberikan.
-
-### 8. Payoff
-Kedua struktur itu terbukti dibuat dengan teknik kayu yang canggih pada abad kedua atau ketiga Masehi. Apakah keduanya satu kapal atau dua bagian yang berbeda, temuan ini sudah mengubah pemahaman kita tentang perdagangan laut Vietnam kuno.
+### 7. Payoff
+Penonton mendapat jawaban tentang hal yang sudah diketahui—teknik konstruksi dan perkiraan usia kayu—serta batas pengetahuan yang masih terbuka: hubungan dua lambung dan fungsi kapal.
 
 ## Rujukan dan batas bukti
-Gunakan riset-sumber.md sebagai sumber klaim. Hasil radiokarbon abad II–III M adalah hasil yang dilaporkan pada konferensi 22 Desember 2026; laporan laboratorium mentah belum diperoleh. Klasifikasi VASS bersifat sementara. Penafsiran bahwa kedua struktur dipakai bersama adalah dugaan sebagian ahli, bukan kesimpulan. Bagian atas sudah hilang; bentuk dan fungsi lengkap belum diketahui. Usulan perlindungan nasional dan kemungkinan nominasi UNESCO belum menjadi pengakuan resmi.
+Gunakan riset-sumber.md sebagai sumber klaim. Hasil radiokarbon abad II–III M adalah hasil yang dilaporkan pada konferensi 22 Desember 2026; laporan laboratorium mentah belum diperoleh. Klasifikasi VASS bersifat sementara. Penafsiran ponton merupakan pendapat ahli, bukan kesepakatan. Hubungan dua lambung, bentuk struktur atas, dan fungsi belum diketahui.
 
 ## Arahan visual
-Utamakan foto dokumentasi, peta sederhana, diagram 2D yang diberi label SKEMA PENJELASAN, dan teks layar. Jangan membuat rekonstruksi 3D atau visual yang menyatukan kedua struktur seolah hubungan keduanya sudah dipastikan.
+Utamakan foto dokumentasi, peta sederhana, diagram 2D berlabel SKEMA PENJELASAN, dan teks layar. Jangan menggambar kedua lambung saling terhubung, membuat rekonstruksi kapal lengkap, atau menggambarkan satu interpretasi sebagai fakta.

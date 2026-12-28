@@ -36,3 +36,13 @@
 - Hasil: Teks ucapan enam potongan sama dengan narasi generate-elevenlabs.md setelah tag resmi diabaikan. Narasi tetap mengikuti naskah master dengan ejaan angka/tanggal yang disesuaikan untuk pengucapan. Tidak ada audio yang digenerate atau didengarkan pada revisi ini.
 - Pelajaran: Jangan mengandalkan penyebutan nama voice dalam prompt untuk memilih speaker. Untuk AI Studio, pilih voice lewat kontrol resmi; gunakan satu pasangan style-teks per generasi bila dukungan beberapa pasangan dalam satu input belum dipastikan. Arahan style dibuat ringkas, dalam bahasa Inggris, dan eksplisit menyebut bahasa Indonesia sebagai bahasa yang diucapkan.
 - Status evaluasi: Format dan kesesuaian teks lintas provider terverifikasi; konsistensi suara aktual, pelafalan, tempo, dan delivery masih perlu diuji oleh pengguna/operator setelah gerbang pra-generate LULUS.
+
+
+## Revisi: Penguatan hook, alur misteri, dan payoff
+
+- **Tanggal:** 28 Desember 2026
+- **Masukan:** Pengguna menyetujui penerapan saran untuk memperkuat hook, memindahkan misteri utama ke awal, memperjelas batas fakta dan interpretasi, serta mengganti payoff yang terlalu luas.
+- **Pemeriksaan fakta:** Riset-sumber.md mendukung dua struktur lambung sejajar, ukuran masing-masing lebih dari 16 meter, estimasi radiokarbon abad II–III M pada kayu, klasifikasi sementara VASS, interpretasi ponton oleh sebagian ahli, lebih dari 5.000 fragmen tumbuhan, dan fungsi yang belum diketahui. Riset tidak membuktikan kedua lambung saling terhubung satu sama lain.
+- **Perubahan:** Hook langsung menampilkan dua struktur dan pertanyaan apakah keduanya bagian dari satu kapal. Konteks usia dipadatkan. Teknik pembuatan dijelaskan dengan bahasa tutur. Re-hook membedakan klasifikasi sementara VASS dari interpretasi ponton. Bagian usulan nasional/UNESCO dihapus dari narasi utama agar fokus cerita tidak terpecah. Payoff dibatasi pada teknik pembuatan dan estimasi usia kayu, lalu menegaskan hubungan serta fungsi yang masih terbuka.
+- **Hasil:** naskah.md dan kerangka.md diselaraskan menjadi tujuh segmen cerita. Tidak ada klaim bahwa kedua lambung saling terhubung, dan tidak ada klaim bahwa temuan tumbuhan merupakan muatan. Teks TTS, storyboard, arahan animasi, dan metadata perlu diaudit ulang sebelum digunakan.
+- **Status evaluasi:** Audit teks naskah dan kerangka selesai; kualitas audio, retensi, serta performa publikasi belum diuji.
