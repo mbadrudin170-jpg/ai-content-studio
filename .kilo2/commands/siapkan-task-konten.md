@@ -6,7 +6,7 @@ description: Membuat atau memperbarui task.md sebagai peta kerja sebelum produks
 
 ## Tujuan dan batas tugas
 
-Menyiapkan satu file `task.md` pada folder setiap konten sebagai peta jalan SOP produksi YouTube Shorts. Command mengidentifikasi target konten, membuat atau memperbarui task yang berlaku dari peta kanonis T00–T09 dan T11–T19, menginventarisasi artefak, menentukan status awal secara konservatif, dan menunjukkan pekerjaan berikutnya.
+Menyiapkan satu file `task.md` pada folder setiap konten sebagai peta jalan SOP produksi YouTube Shorts. Command mengidentifikasi target konten, membuat atau memperbarui task yang berlaku dari peta kanonis T00–T09, T16, dan T18–T19, menginventarisasi artefak, menentukan status awal secara konservatif, dan menunjukkan pekerjaan berikutnya.
 
 Command ini hanya menyiapkan dan mengelola task. Jangan menulis naskah, memperbaiki riset, membuat arahan visual, men-generate audio/video, mengedit, mengunggah, atau memublikasikan konten.
 
@@ -40,7 +40,7 @@ Sebelum menyalin file, pastikan skill pemeliharaan-template telah memeriksa selu
 2. Buat `task.md` pada folder target.
 3. Isi identitas hanya dari informasi yang tersedia: topik, kategori, format, path, tanggal, dan status.
 4. Isi brief hanya bila keputusan dapat ditelusuri. Jika belum, biarkan placeholder dan tandai T01 belum selesai.
-5. Tambahkan task yang berlaku menurut peta kanonis (T00–T09 dan T11–T19) beserta status, artefak/bukti, dan dependensinya. Task yang tidak berlaku ditandai TIDAK BERLAKU dengan alasan.
+5. Tambahkan task yang berlaku menurut peta kanonis (T00–T09, T16, dan T18–T19) beserta status, artefak/bukti, dan dependensinya. Task yang tidak berlaku ditandai TIDAK BERLAKU dengan alasan.
 6. Tandai T00 SELESAI hanya setelah target dan task.md berhasil disiapkan. Task lain tidak otomatis selesai.
 
 ### Jika sudah tersedia
@@ -48,8 +48,8 @@ Sebelum menyalin file, pastikan skill pemeliharaan-template telah memeriksa selu
 1. Baca file secara lengkap.
 2. Pertahankan status, brief, keputusan, bukti, dan catatan pengguna.
 3. Jangan mengganti seluruh file dengan template. Tambahkan task yang benar-benar hilang tanpa menghapus catatan lama, termasuk baris T19 dan bagian Strategi Respons Penonton.
-4. Jika struktur berbeda dari T00–T09 dan T11–T19, petakan informasi terlebih dahulu dan jelaskan perbedaannya.
-5. Selalu ubah T11 dan T15 menjadi `TIDAK BERLAKU` dengan alasan Kilo tidak memeriksa audio/video. Ubah T13 menjadi penyiapan/pemeriksaan teks subtitle saja, tanpa sinkronisasi media. Pertahankan status dan catatan task lainnya.
+4. Jika struktur berbeda dari T00–T09, T16, dan T18–T19, petakan informasi terlebih dahulu dan jelaskan perbedaannya.
+5. Jangan masukkan produksi media, editing, subtitle/caption, atau publikasi sebagai task bernomor. Teks caption dapat disiapkan sebagai bagian dari metadata T16 bila diperlukan.
 6. Ubah status SELESAI hanya setelah konfirmasi pengguna atau bukti teks yang memang dapat diperiksa Kilo.
 
 ### Menyegarkan ringkasan operasional pada setiap pemanggilan
@@ -81,9 +81,9 @@ Periksa khusus:
 - T06: file provider di `naskah-generate-audio/`.
 - T07–T08: `generate-video/arahan-video.md` dan `arahan-animasi.md`.
 - T09: hasil audit `/audit-konten` terbaru.
-- T12, T14: catat status hasil generate/edit hanya berdasarkan konfirmasi pengguna; jangan membuka, memutar, melihat, atau memeriksa berkas media. T11 dan T15: `TIDAK BERLAKU` untuk Kilo. T13: hanya teks subtitle/caption; periksa kata/ejaan terhadap naskah atau TTS, tanpa membuka audio/video atau memvalidasi sinkronisasi aktual.
+- Produksi media dan editing berlangsung di luar peta task. Kilo tidak membuka atau memeriksa media hasil produksi. Caption dapat disiapkan di luar peta task atau disertakan dalam metadata T16.
 - T16: `metadata-publikasi.md`.
-- T17–T18: URL publikasi dan data evaluasi yang tersedia.
+- T18: URL publikasi dan data evaluasi yang tersedia.
 
 Jangan mengklaim telah memeriksa aset lokal yang tidak dapat diakses. Catat keterbatasannya pada task terkait.
 
@@ -96,10 +96,9 @@ Jangan mengklaim telah memeriksa aset lokal yang tidak dapat diakses. Catat kete
 5. Setelah keputusan rekomendasi selesai, T04 mengaudit dan memfinalkan naskah memakai skill naskah.
 6. T05 menetapkan voice; T06 menyiapkan seluruh teks TTS dan mengauditnya dengan skill audio-voice-over.
 7. Setelah T06 lulus, T07 menyusun/mengaudit arahan video; setelah T07 lulus, T08 menyusun/mengaudit arahan animasi/audio.
-8. T13 menyiapkan teks subtitle/caption, T16 menyiapkan metadata draft, dan T19 mencatat strategi respons penonton. Selesaikan semuanya sebelum T09.
-9. T09 menjalankan /audit-konten sebagai gerbang terakhir dan harus LULUS sebelum T12 dimulai.
-10. T11 TIDAK BERLAKU. T12 mencatat generate visual setelah T09 LULUS; pembuatan audio voice-over, bila diperlukan, dikelola di luar peta task dan bukan prasyarat T12. T13 tetap hanya mencakup teks; T14 mencatat editing/perakitan berdasarkan konfirmasi pengguna.
-11. T15 TIDAK BERLAKU; T17 publikasi berdasarkan instruksi pengguna; T18 evaluasi setelah data Analytics tersedia.
+8. T16 menyiapkan metadata draft (termasuk caption bila diperlukan) dan T19 mencatat strategi respons penonton. Selesaikan keduanya sebelum T09.
+10. Setelah T09 LULUS, produksi media dan editing dilakukan di luar peta task sesuai kebutuhan.
+11. Publikasi dilakukan di luar peta task; T18 evaluasi setelah data Analytics tersedia.
 
 Subtitle tidak boleh disalin langsung dari naskah master atau teks TTS tanpa mendengarkan audio final. Detail pemeriksaan media aktual dilakukan pengguna/operator; Kilo hanya memeriksa kata/ejaan sebagai teks.
 
