@@ -1,22 +1,32 @@
 ## Naskah Berstruktur
 
 [HOOK]
-Di Vietnam, arkeolog menemukan dua struktur kayu berbentuk badan kapal di dasar kolam ikan. Masing-masing panjangnya lebih dari 16 meter. Tapi, apakah keduanya bagian dari satu kapal?
+Di Vietnam, arkeolog menemukan dua struktur kayu berbentuk badan kapal di dasar kolam ikan. Masing-masing panjangnya lebih dari 16 meter. Tapi, apakah keduanya sebenarnya bagian dari satu kapal?
 
 [KONTEKS]
-Temuan ini berada di Bac Ninh, wilayah pedalaman Vietnam. Kayunya diuji dengan radiokarbon, metode untuk memperkirakan usia bahan organik. Hasil dari dua laboratorium di Australia dan Jepang, yang dilaporkan pada konferensi 22 Desember 2026, memperkirakan kayu itu berasal dari abad kedua hingga ketiga Masehi.
+Temuan ini berada di Bac Ninh, wilayah pedalaman Vietnam. Kayunya kemudian diuji menggunakan metode radiokarbon, yaitu metode untuk memperkirakan usia bahan organik.
+
+Hasil dari dua laboratorium independen di Australia dan Jepang, yang dilaporkan pada konferensi 22 Desember 2026, memperkirakan kayu tersebut berasal dari abad kedua hingga ketiga Masehi.
 
 [REVEAL]
-Menurut klasifikasi sementara Institut Arkeologi Vietnam, setiap struktur dibuat dari batang pohon yang bagian tengahnya dikeruk, mirip lesung. Sisi badannya kemudian ditinggikan dengan papan kayu. Sambungannya dibuat dengan memasukkan bagian kayu ke lubang, lalu menguncinya memakai pasak.
+Menurut klasifikasi sementara Institut Arkeologi Vietnam, masing-masing lambung dibuat dari batang pohon besar yang bagian tengahnya dikeruk, mirip lesung.
+
+Bagian sisinya kemudian ditinggikan menggunakan papan kayu. Sambungannya dibuat dengan teknik tonjolan dan lubang yang dikunci memakai pasak kayu. Peneliti juga menemukan sejumlah komponen penguat di bagian dalam.
 
 [RE-HOOK]
-Tapi bentuk akhirnya belum jelas. Ada ahli yang menafsirkan susunannya bergaya ponton. Sementara itu, klasifikasi sementara Institut Arkeologi menyebutnya sebagai dasar perahu lesung dengan sisi papan yang ditinggikan. Hubungan tepat kedua lambung belum disepakati. Komponen yang tersisa juga menunjukkan kemungkinan pernah ada bagian di atasnya, tetapi bagian itu sudah hilang.
+Tapi, justru di sinilah misterinya.
+
+Ada ahli yang menafsirkan susunannya menyerupai ponton. Sementara itu, Institut Arkeologi Vietnam mengklasifikasikannya sementara sebagai perahu lesung dengan sisi yang ditinggikan papan.
+
+Kedua lambung memang ditemukan hampir sejajar. Namun, bagaimana hubungan keduanya dalam bentuk kapal aslinya masih belum dipastikan. Komponen yang tersisa juga menunjukkan kemungkinan pernah ada struktur di bagian atas, tetapi bagian itu sudah hilang.
 
 [BUKTI]
-Di dalam struktur ditemukan lebih dari lima ribu fragmen biji, buah, dan bahan tumbuhan. Namun, temuan itu belum membuktikan bahwa kapal digunakan untuk mengangkut barang.
+Di dalam lambung ditemukan lebih dari lima ribu fragmen biji, buah, dan bahan tumbuhan. Namun, temuan ini belum cukup untuk memastikan bahwa kapal tersebut digunakan mengangkut barang.
 
 [BATAS-KEPASTIAN]
-Fungsi kapal ini juga belum diketahui. Penggunaan untuk upacara atau kegiatan keagamaan pernah diajukan sebagai dugaan, tetapi belum terbukti.
+Fungsi kapal ini pun masih menjadi perdebatan. Penggunaan untuk kegiatan seremonial atau keagamaan pernah diajukan sebagai hipotesis, tetapi belum terbukti.
 
 [PAYOFF-UTAMA]
-Jadi, kita mulai mengetahui bagaimana badan kapal ini dibuat dan kapan kayunya diperkirakan berasal. Tetapi, apakah kedua lambung membentuk satu kapal, dan untuk apa kapal itu digunakan, masih menjadi pertanyaan terbuka.
+Jadi, kita sudah mendapat gambaran tentang teknik pembuatan dan perkiraan usia kayu kapal ini. Tetapi, apakah dua lambung tersebut membentuk satu kapal, seperti apa bentuk lengkapnya, dan untuk apa sebenarnya digunakan?
+
+Sampai sekarang, jawabannya masih menunggu penelitian lebih lanjut.
