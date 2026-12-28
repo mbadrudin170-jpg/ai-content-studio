@@ -127,7 +127,7 @@ Nomor `Tahap 1–7` pada Bagian 7 hanya menunjukkan urutan pemeriksaan, bukan ID
 - PERLU KEPUTUSAN atau dependensi belum ada → TERTUNDA.
 - File ada tetapi belum diperiksa → PERLU AUDIT.
 - File wajib tidak tersedia → BELUM DIMULAI.
-- Pemeriksaan media aktual yang belum dilaporkan pengguna/operator → pertahankan status task terkait; jangan mencoba membuka atau memutar aset.
+- Pemeriksaan media aktual tidak dilakukan oleh Kilo; catat keterbatasan dan jangan mencoba membuka atau memutar aset.
 
 `/audit-konten` hanya memeriksa dokumen teks dan berhenti pada kesiapan pra-produksi. Jangan membuka, mengunduh, memutar, menonton, atau menilai media hasil produksi. Jangan menandai publikasi atau evaluasi selesai tanpa bukti yang diberikan pengguna. Perubahan sumber membatalkan status audit task turunannya.
 
