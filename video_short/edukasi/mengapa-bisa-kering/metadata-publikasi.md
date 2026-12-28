@@ -18,7 +18,7 @@ Judul mempertahankan pertanyaan utama naskah, mudah dipahami, dan tidak mengklai
 
 Hujan sudah turun, tapi sumur masih bisa kering. Kenapa?
 
-Tidak semua air hujan meresap sampai ke lapisan penyimpan air di dalam tanah, yang disebut akuifer. Sebagian mengalir di permukaan atau tertahan di lapisan tanah yang lebih dangkal. Air tanah juga bisa berkurang ketika dipompa lebih cepat daripada pengisian kembalinya. Saat permukaan air turun di bawah posisi pompa mengambil air, sumur bisa berhenti mengeluarkan air meskipun akuifer belum tentu kosong seluruhnya.
+Tidak semua air hujan mencapai akuifer, yaitu lapisan tanah atau batuan yang dapat menyimpan sekaligus mengalirkan air. Sebagian mengalir di permukaan atau tertahan di lapisan tanah yang lebih dangkal. Air tanah juga bisa berkurang ketika dipompa lebih cepat daripada pengisian kembalinya. Saat permukaan air turun di bawah posisi pompa mengambil air, sumur bisa berhenti mengeluarkan air meskipun akuifer belum tentu kosong seluruhnya.
 
 Ini penjelasan tentang mekanisme umum, bukan diagnosis penyebab sumur kering di wilayah tertentu.
 
@@ -44,7 +44,7 @@ Ini penjelasan tentang mekanisme umum, bukan diagnosis penyebab sumur kering di 
 
 ## Caption
 
-Hujan sudah turun, tapi kenapa sumur masih bisa kering? Air hujan tidak semuanya mencapai lapisan penyimpan air di dalam tanah. Pengambilan air tanah yang lebih cepat daripada pengisian kembali juga bisa membuat permukaan air turun hingga tak terjangkau pompa.
+Hujan sudah turun, tapi kenapa sumur masih bisa kering? Sebagian air hujan harus mencapai akuifer, sementara pengambilan air tanah yang lebih cepat daripada pengisian kembali dapat menurunkan muka air hingga tak terjangkau pompa.
 
 ## Pemeriksaan Metadata
 
