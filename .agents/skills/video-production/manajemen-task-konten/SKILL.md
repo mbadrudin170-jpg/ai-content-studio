@@ -17,7 +17,7 @@ Menjadikan setiap konten memiliki satu file `task.md` yang berfungsi sebagai pet
 
 Setiap folder topik memiliki satu `task.md` dengan identitas, brief, task yang relevan dari peta kanonis, status, bukti, dependensi, hambatan, dan catatan progres. Template Shorts ada di `template/video_short/<kategori>/<contoh-topik>/task.md`. Jangan memindahkan folder konten lama demi menyeragamkan path.
 
-Gunakan status: `BELUM DIMULAI`, `SEDANG DIKERJAKAN`, `PERLU AUDIT`, `GAGAL`, `TERTUNDA`, `SELESAI`, dan `TIDAK BERLAKU`. Status PERLU AUDIT digunakan untuk riset, naskah, kerangka, dan metadata. Kilo Code tidak membuka, memutar, atau menilai media; status pemeriksaan media hanya boleh dicatat berdasarkan hasil atau konfirmasi pengguna/operator yang benar-benar memeriksanya.
+Gunakan status: `BELUM DIMULAI`, `SEDANG DIKERJAKAN`, `PERLU AUDIT`, `GAGAL`, `TERTUNDA`, `SELESAI`, dan `TIDAK BERLAKU`. Status PERLU AUDIT digunakan untuk riset, naskah, kerangka, dan metadata. Peta task ini mengelola dokumen dan keputusan; produksi media berada di luar peta task.
 
 ## Sinkronisasi wajib setiap kali ada pekerjaan
 
@@ -34,12 +34,11 @@ Gunakan status: `BELUM DIMULAI`, `SEDANG DIKERJAKAN`, `PERLU AUDIT`, `GAGAL`, `T
 ### Prosedur sinkronisasi
 
 1. Baca `task.md` lengkap sebelum bekerja. Jangan mengandalkan ringkasan percakapan atau status lama.
-2. Periksa hanya bukti yang memang dapat diakses. Jangan menganggap keberadaan file sebagai bukti lulus dan jangan mengklaim pemeriksaan media yang tidak dilakukan.
 3. Perbarui baris setiap task yang terdampak: status, artefak/path bukti, hasil pemeriksaan, alasan gagal/tertunda, dan dependensi yang berubah. Pertahankan status task yang tidak terdampak.
 4. Jika sumber berubah, buka kembali status task turunan yang benar-benar terdampak menjadi `PERLU AUDIT`; bila pekerjaan belum dapat dimulai karena dependensi gagal atau keputusan belum ada, gunakan `TERTUNDA` dan tulis penyebabnya. Jangan mengubah `GAGAL` menjadi selesai sebelum perbaikan dan pemeriksaan ulang.
 5. Perbarui ringkasan operasional di bagian identitas: status keseluruhan, tepat satu task berikutnya dengan tindakan konkret dan artefak/path yang harus dikerjakan, task terhambat beserta alasannya, serta tanggal pembaruan dalam zona waktu Asia/Jakarta.
-6. Pilih task berikutnya menurut dependensi dan urutan alur produksi kanonis pada bagian Urutan kerja, bukan semata-mata urutan nomor ID: lanjutkan task aktif yang masih dapat dikerjakan; jika tidak ada, pilih task belum selesai paling awal dalam alur yang semua prasyaratnya terpenuhi. Jika gerbang gagal menghalangi semua pekerjaan, tunjukkan satu tindakan pembuka hambatan sebagai task berikutnya. Jangan memilih task hilir yang prasyaratnya belum lulus.
-7. Hitung status keseluruhan dari task aktual: `TERHAMBAT` bila gerbang/dependensi kritis gagal atau menunggu keputusan; `SIAP GENERATE` hanya bila seluruh task pra-produksi yang berlaku selesai dan diverifikasi; `SELESAI` hanya bila seluruh task yang berlaku selesai; selain itu nyatakan `BERJALAN` atau `BELUM DIMULAI` sesuai kondisi.
+6. Pilih task berikutnya berdasarkan urutan kerja dokumen dan keputusan yang masih diperlukan; jangan membuat gerbang baru di luar peta task.
+7. Hitung status keseluruhan dari task dokumen: `TERHAMBAT` bila keputusan atau dependensi dokumen belum ada; `SIAP DILANJUTKAN` bila dokumen yang dibutuhkan telah disiapkan; `SELESAI` bila seluruh task dokumen yang berlaku selesai; selain itu nyatakan `BERJALAN` atau `BELUM DIMULAI`.
 8. Jika satu perubahan memengaruhi beberapa konten, perbarui setiap `task.md` dari konten yang benar-benar terdampak. Jangan memperbarui task konten lain yang tidak berkaitan.
 9. Jika file `task.md` tidak dapat diubah karena akses atau konflik, laporkan path dan penyebabnya secara eksplisit; jangan menyatakan sinkronisasi selesai.
 
@@ -142,7 +141,7 @@ Gunakan status: `BELUM DIMULAI`, `SEDANG DIKERJAKAN`, `PERLU AUDIT`, `GAGAL`, `T
 
 **Tujuan:** menyiapkan metadata yang akurat dan menarik.
 **Fungsi:** periksa `daftar-playlist.md` di root repository terlebih dahulu untuk kategori/playlist. Pilih salah satu yang tersedia bila relevan; jika tidak ada yang relevan, buat kategori baru dan tambahkan ke `daftar-playlist.md`. Siapkan draft judul/deskripsi, hashtag/tag, kategori, playlist, dan caption dari naskah serta riset pada tahap pra-produksi. Setelah publikasi, sesuaikan metadata dengan hasil akhir hanya berdasarkan perubahan atau konfirmasi yang diberikan pengguna; Kilo Code tidak menonton video final.
-**Selesai jika:** metadata-publikasi.md siap diaudit dan dikonfirmasi berdasarkan informasi publikasi yang diberikan pengguna; Kilo tidak memeriksa video final.
+**Selesai jika:** metadata-publikasi.md telah disiapkan sesuai informasi publikasi yang tersedia.
 
 
 
@@ -175,7 +174,7 @@ Gunakan status: `BELUM DIMULAI`, `SEDANG DIKERJAKAN`, `PERLU AUDIT`, `GAGAL`, `T
 - Tidak menggantikan skill riset, naskah, audio, visual, animasi, generate, audit, atau metadata.
 - Tidak otomatis menulis naskah, generate, editing, upload, atau publikasi karena task dibuat.
 - Tidak menyimpan media atau subtitle hasil produksi di repository.
-- Tidak membuka, memutar, mendengarkan, atau menonton media hasil produksi.
+- Tidak mengelola file media hasil produksi di dalam peta task.
 - Tidak mengubah status SELESAI tanpa kriteria dan bukti.
 - Tidak memindahkan atau mengganti nama folder topik lama hanya untuk mengikuti contoh.
 
