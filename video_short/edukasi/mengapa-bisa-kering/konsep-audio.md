@@ -1,6 +1,6 @@
 # Konsep Audio — Mengapa Bisa Kering
 
-Status: VOICE SUDAH DIPILIH; INPUT TTS DISELARASKAN; MENUNGGU AUDIT TEKS DAN UJI DENGAR.
+Status: VOICE SUDAH DIPILIH; INPUT TTS TERSELARAS; MENUNGGU GENERATE DAN UJI DENGAR.
 
 ## Keputusan Voice
 
@@ -9,7 +9,7 @@ Status: VOICE SUDAH DIPILIH; INPUT TTS DISELARASKAN; MENUNGGU AUDIT TEKS DAN UJI
 - Karakter katalog: Confident and clear.
 - Pitch katalog: Deep.
 - Dasar keputusan: pengguna sebelumnya memilih Riko sebagai voice utama kanal.
-- Status pengujian: sampel audio khusus naskah ini belum digenerate/didengarkan; kualitas pelafalan Bahasa Indonesia, ritme, dan kenyamanan tetap harus diperiksa setelah generate.
+- Status pengujian: sampel audio khusus naskah ini belum didengarkan; kualitas pelafalan Bahasa Indonesia, ritme, dan kenyamanan tetap harus diperiksa setelah generate.
 
 ## Arahan Pembawaan
 
