@@ -46,3 +46,14 @@
 - **Perubahan:** Hook langsung menampilkan dua struktur dan pertanyaan apakah keduanya bagian dari satu kapal. Konteks usia dipadatkan. Teknik pembuatan dijelaskan dengan bahasa tutur. Re-hook membedakan klasifikasi sementara VASS dari interpretasi ponton. Bagian usulan nasional/UNESCO dihapus dari narasi utama agar fokus cerita tidak terpecah. Payoff dibatasi pada teknik pembuatan dan estimasi usia kayu, lalu menegaskan hubungan serta fungsi yang masih terbuka.
 - **Hasil:** naskah.md dan kerangka.md diselaraskan menjadi tujuh segmen cerita. Tidak ada klaim bahwa kedua lambung saling terhubung, dan tidak ada klaim bahwa temuan tumbuhan merupakan muatan. Teks TTS, storyboard, arahan animasi, dan metadata perlu diaudit ulang sebelum digunakan.
 - **Status evaluasi:** Audit teks naskah dan kerangka selesai; kualitas audio, retensi, serta performa publikasi belum diuji.
+
+
+## Revisi: Penyederhanaan bahasa tutur dan penajaman payoff
+
+- **Tanggal:** 28 Desember 2026
+- **Masukan:** Pengguna menyetujui tiga usulan revisi setelah audit: memperhalus penjelasan radiokarbon, membuat konstruksi lebih mudah dibayangkan, dan menjawab pertanyaan utama tentang hubungan dua lambung secara langsung.
+- **Perubahan naskah:** Hook diperjelas menjadi dua struktur kayu yang bentuknya menyerupai badan kapal. Penjelasan usia menyatakan radiokarbon memperkirakan usia kayu yang diuji, bukan tanggal pasti kapal. Konstruksi dijelaskan sebagai batang kayu yang dikeruk seperti lesung, sisi yang ditinggikan papan, dan sambungan tonjolan-lubang yang dikunci pasak. Ponton dijelaskan sebagai badan apung yang menopang struktur dan tetap disebut sebagai interpretasi sebagian ahli, bukan kesimpulan. Payoff menyatakan belum ada bukti yang memastikan kedua lambung pernah disatukan; bentuk lengkap dan fungsi juga belum diketahui.
+- **Batas fakta:** Tidak ada klaim baru tentang fungsi, bentuk lengkap, atau hubungan fisik kedua lambung. Estimasi abad II–III M tetap merupakan hasil yang dilaporkan dari dua laboratorium, sementara laporan C14 mentah belum diperoleh. Fragmen tumbuhan tidak disebut sebagai muatan.
+- **Sinkronisasi:** naskah.md, kerangka.md, generate-aistudio.md, generate-elevenlabs.md, arahan-video.md, metadata-publikasi.md, dan task.md diperbarui agar teks narasi, alur, dan estimasi durasi konsisten. arahan-animasi.md tidak diubah karena tidak memuat kutipan narasi dan tetap mengikuti pemicu visual pada arahan-video.md.
+- **Hasil audit teks:** Naskah berisi 281 kata dalam tujuh segmen, estimasi sekitar 2 menit 21 detik pada 120 kata/menit. Kutipan storyboard dan kedua dokumen TTS diselaraskan dengan naskah master. Audio aktual, pelafalan, tempo, dan delivery belum diuji.
+- **Status evaluasi:** Revisi teks dan sinkronisasi dokumen lulus pemeriksaan tekstual; hasil suara dan performa penonton masih perlu diuji setelah produksi/publikasi.

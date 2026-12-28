@@ -33,38 +33,37 @@ Buat video Shorts vertikal 9:16 berdasarkan naskah final dan arahan berikut. Set
 ## Pemetaan adegan
 
 ### Adegan 1 — Hook dan pertanyaan utama
-**Kutipan voice:** "Di Vietnam, arkeolog menemukan dua struktur kayu berbentuk badan kapal di dasar kolam ikan. Masing-masing panjangnya lebih dari 16 meter. Tapi, apakah keduanya sebenarnya bagian dari satu kapal?"
-- **Pemicu Foto A:** “Di Vietnam, arkeolog menemukan dua struktur kayu berbentuk badan kapal”.
-- Mulai dengan Foto A yang memperlihatkan kedua struktur bersamaan. Gunakan gerak zoom atau parallax 2,5D ringan pada 0–3 detik; jangan sampai salah satu struktur terpotong.
+**Kutipan voice:** "Di Vietnam, arkeolog menemukan dua struktur kayu yang bentuknya menyerupai badan kapal di dasar kolam ikan. Panjang masing-masing lebih dari 16 meter. Tapi, apakah keduanya sebenarnya bagian dari satu kapal?"
+- **Pemicu Foto A:** “Di Vietnam, arkeolog menemukan dua struktur kayu”.
+- Mulai dengan Foto A yang memperlihatkan kedua struktur bersamaan. Gunakan gerak zoom atau parallax 2,5D ringan; jangan sampai salah satu struktur terpotong.
 - Teks layar: “Dua struktur kayu” dan “Masing-masing lebih dari 16 meter”.
 - Akhiri adegan dengan kedua struktur tetap terlihat, tanpa garis penghubung atau ilustrasi kapal utuh.
 
 ### Adegan 2 — Lokasi dan perkiraan usia kayu
-**Kutipan voice:** "Temuan ini berada di Bac Ninh, wilayah pedalaman Vietnam. Kayunya kemudian diuji menggunakan metode radiokarbon, yaitu metode untuk memperkirakan usia bahan organik. Hasil dari dua laboratorium independen di Australia dan Jepang, yang dilaporkan pada konferensi 22 Desember 2026, memperkirakan kayu tersebut berasal dari abad kedua hingga ketiga Masehi."
+**Kutipan voice:** "Temuan ini berada di Bac Ninh, wilayah pedalaman Vietnam. Untuk memperkirakan usia kayunya, peneliti menggunakan metode radiokarbon. Hasil dari dua laboratorium independen di Australia dan Jepang, yang dilaporkan dalam konferensi pada 22 Desember 2026, menempatkan kayu tersebut pada rentang abad kedua hingga ketiga Masehi."
 - **Pemicu Foto B:** “Temuan ini berada di Bac Ninh,”. Tampilkan dokumentasi pemeriksaan arkeologi.
-- **Pemicu peta:** “wilayah pedalaman Vietnam.” Tandai Bac Ninh pada peta Vietnam tanpa detail geografis yang tidak diperlukan.
-- Saat radiokarbon dijelaskan, tampilkan teks: “Metode untuk memperkirakan usia bahan organik”.
-- Teks hasil: “Perkiraan usia kayu: abad II–III M”. Tegaskan secara visual bahwa ini perkiraan usia kayu, bukan tanggal pasti pembuatan kapal.
+- **Pemicu peta:** “wilayah pedalaman Vietnam.” Tandai Bac Ninh pada peta Vietnam.
+- Teks penjelas: “Radiokarbon: metode untuk memperkirakan usia bahan organik”.
+- Teks hasil: “Perkiraan usia kayu: abad II–III M”. Tegaskan bahwa ini perkiraan usia kayu, bukan tanggal pasti pembuatan kapal.
 
 ### Adegan 3 — Teknik pembuatan
-**Kutipan voice:** "Menurut klasifikasi sementara Institut Arkeologi Vietnam, masing-masing lambung dibuat dari batang pohon besar yang bagian tengahnya dikeruk, mirip lesung. Bagian sisinya kemudian ditinggikan menggunakan papan kayu. Sambungannya dibuat dengan teknik tonjolan dan lubang yang dikunci memakai pasak kayu. Peneliti juga menemukan sejumlah komponen penguat di bagian dalam."
+**Kutipan voice:** "Menurut klasifikasi sementara Institut Arkeologi Vietnam, dasar setiap lambung dibuat dari batang kayu besar yang bagian tengahnya dikeruk, seperti membuat lesung. Setelah itu, papan kayu dipasang untuk meninggikan sisi lambung. Papan-papan tersebut disambungkan dengan tonjolan yang masuk ke lubang, lalu dikunci memakai pasak kayu. Di bagian dalam, peneliti juga menemukan beberapa komponen penguat."
 - **Pemicu Foto A:** saat klasifikasi sementara Institut Arkeologi Vietnam disebut.
-- **Pemicu diagram:** “masing-masing lambung dibuat dari batang pohon besar”. Tampilkan skema penampang sederhana batang kayu yang dikeruk, lalu sisi yang ditinggikan papan.
-- Saat sambungan dijelaskan, munculkan label “tonjolan dan lubang” serta “pasak kayu”. Jangan mengarang bentuk, ukuran, posisi, atau jumlah sambungan.
-- Saat komponen penguat disebut, cukup tampilkan Foto A atau skema netral; jangan menggambar detail yang tidak tersedia.
+- **Pemicu diagram:** “dasar setiap lambung dibuat dari batang kayu besar”. Tampilkan skema penampang batang kayu yang dikeruk, lalu sisi yang ditinggikan papan.
+- Saat sambungan dijelaskan, munculkan label “tonjolan masuk ke lubang” dan “pasak kayu”. Jangan mengarang bentuk, ukuran, posisi, atau jumlah sambungan.
 - Semua diagram diberi label **SKEMA PENJELASAN**.
 
 ### Adegan 4 — Perbedaan interpretasi dan bagian yang hilang
-**Kutipan voice:** "Tapi, justru di sinilah misterinya. Ada ahli yang menafsirkan susunannya menyerupai ponton. Sementara itu, Institut Arkeologi Vietnam mengklasifikasikannya sementara sebagai perahu lesung dengan sisi yang ditinggikan papan. Kedua lambung memang ditemukan hampir sejajar. Namun, bagaimana hubungan keduanya dalam bentuk kapal aslinya masih belum dipastikan. Komponen yang tersisa juga menunjukkan kemungkinan pernah ada struktur di bagian atas, tetapi bagian itu sudah hilang."
-- **Pemicu Foto A:** “Ada ahli yang menafsirkan susunannya menyerupai ponton.”
-- Tampilkan Foto A secara lebar. Sorot kedua struktur secara bergantian tanpa menghubungkannya.
-- Tampilkan teks berurutan: “Interpretasi ponton: salah satu pendapat ahli” dan “Klasifikasi sementara: perahu lesung dengan sisi papan”.
-- Teks penekanan: “Hubungan kedua lambung belum dipastikan”.
-- Jangan menggambar ponton, kapal berlambung ganda, atau struktur bagian atas sebagai rekonstruksi faktual. Jika perlu menjelaskan bagian atas yang hilang, gunakan penanda teks netral tanpa bentuk rekonstruksi.
+**Kutipan voice:** "Namun, para ahli belum sepakat tentang bentuk aslinya. Sebagian menilai susunannya mirip ponton, yaitu badan apung yang menopang suatu struktur. Sementara itu, klasifikasi sementara Institut Arkeologi Vietnam menyebutnya sebagai perahu lesung dengan sisi yang ditinggikan papan. Kedua lambung memang ditemukan hampir sejajar. Tetapi, apakah keduanya pernah disatukan menjadi satu kapal masih belum dipastikan. Komponen yang tersisa juga mengisyaratkan pernah ada struktur di bagian atas, tetapi bagian itu sudah hilang."
+- **Pemicu Foto A:** “Sebagian menilai susunannya mirip ponton.”
+- Tampilkan Foto A secara lebar. Sorot kedua struktur bergantian tanpa menghubungkannya.
+- Teks berurutan: “Interpretasi ponton: salah satu pendapat ahli” dan “Klasifikasi sementara: perahu lesung dengan sisi papan”.
+- Teks penekanan: “Belum dipastikan apakah kedua lambung pernah disatukan”.
+- Jangan menggambar ponton, kapal berlambung ganda, atau struktur bagian atas sebagai rekonstruksi faktual.
 
 ### Adegan 5 — Fragmen tumbuhan dan batas kesimpulan
 **Kutipan voice:** "Di dalam lambung ditemukan lebih dari lima ribu fragmen biji, buah, dan bahan tumbuhan. Namun, temuan ini belum cukup untuk memastikan bahwa kapal tersebut digunakan mengangkut barang."
-- **Pemicu Foto A:** “Di dalam lambung ditemukan lebih dari lima ribu fragmen biji,”.
+- **Pemicu Foto A:** “Di dalam lambung ditemukan lebih dari lima ribu fragmen”.
 - Tampilkan Foto A secara utuh atau hampir utuh.
 - Teks layar: “Lebih dari 5.000 fragmen tumbuhan”.
 - Jangan menambahkan gambar biji, buah, atau muatan seolah-olah terlihat pada foto. Jangan menyimpulkan fungsi pengangkutan.
@@ -77,8 +76,8 @@ Buat video Shorts vertikal 9:16 berdasarkan naskah final dan arahan berikut. Set
 - Jangan menampilkan upacara, kegiatan keagamaan, perdagangan, pelayaran, atau peperangan sebagai gambaran kejadian nyata.
 
 ### Adegan 7 — Payoff
-**Kutipan voice:** "Jadi, kita sudah mendapat gambaran tentang teknik pembuatan dan perkiraan usia kayu kapal ini. Tetapi, apakah dua lambung tersebut membentuk satu kapal, seperti apa bentuk lengkapnya, dan untuk apa sebenarnya digunakan? Sampai sekarang, jawabannya masih menunggu penelitian lebih lanjut."
-- **Pemicu Foto A:** “Jadi, kita sudah mendapat gambaran tentang teknik pembuatan”.
+**Kutipan voice:** "Jadi, sejauh ini kita sudah mengetahui bagaimana kedua lambung itu dibuat dan perkiraan usia kayunya. Namun, belum ada bukti yang memastikan apakah keduanya pernah disatukan menjadi satu kapal. Bentuk lengkap dan fungsi kapal ini juga masih belum diketahui."
+- **Pemicu Foto A:** “Jadi, sejauh ini kita sudah mengetahui bagaimana kedua lambung itu dibuat”.
 - Kembali tampilkan Foto A dengan kedua struktur terlihat bersamaan. Lakukan zoom-out perlahan hingga bentuk yang tersedia terlihat utuh.
 - Teks akhir: “Hubungan, bentuk lengkap, dan fungsi: belum terjawab”.
 - Tahan komposisi pada kalimat terakhir. Jangan menampilkan kapal lengkap atau jawaban spekulatif.
@@ -87,7 +86,7 @@ Buat video Shorts vertikal 9:16 berdasarkan naskah final dan arahan berikut. Set
 - [x] Tujuh kutipan voice disalin dari naskah final.
 - [x] Urutan adegan mengikuti urutan naskah final.
 - [x] Klaim ponton dan klasifikasi Institut Arkeologi Vietnam dibedakan sebagai interpretasi dan klasifikasi sementara.
-- [x] Tidak ada klaim lama tentang status Warisan Dunia UNESCO.
+- [x] Tidak ada klaim bahwa kedua lambung pernah disatukan.
 - [ ] Kecocokan teks dengan hasil audio belum diperiksa.
 - [ ] Isi visual Foto A/B belum diperiksa secara langsung.
 - [ ] Timing akhir menunggu audio final.
