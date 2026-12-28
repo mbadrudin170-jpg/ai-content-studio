@@ -1,29 +1,53 @@
 # Metadata Publikasi — Dua Struktur Kayu Kuno Ha Man, Vietnam
 
-## Alternatif Judul
+## Alasan penonton perlu menonton
 
-1. **Utama — Dua Struktur Kayu Kuno Vietnam: Apakah Ini Satu Kapal?**
-   - Sudut: pertanyaan utama yang memang belum terjawab.
-2. **Dua Struktur Kayu Kuno Ditemukan di Pedalaman Vietnam**
-   - Sudut: lokasi dan keunikan temuan.
-3. **Bagaimana Dua Struktur Kapal Kuno Ini Dibuat?**
-   - Sudut: teknik konstruksi yang dapat dijelaskan dari sisa temuan.
+Dua struktur kayu berbentuk badan kapal, masing-masing lebih dari 16 meter, ditemukan di dasar kolam ikan di Bac Ninh, Vietnam. Hasil pengujian radiokarbon memperkirakan kayunya berasal dari abad II–III Masehi, tetapi belum ada bukti yang memastikan apakah kedua lambung pernah disatukan menjadi satu kapal. Penonton akan memahami teknik konstruksi kuno yang ditemukan dan pertanyaan arkeologi yang masih belum terjawab.
 
-## Deskripsi Utama
+## Judul YouTube Shorts
 
-Di dasar sebuah kolam ikan di Bac Ninh, Vietnam, ditemukan dua struktur kayu berbentuk badan kapal. Masing-masing panjangnya lebih dari 16 meter. Hasil pengujian radiokarbon yang dilaporkan pada Desember 2026 memperkirakan kayunya berasal dari abad II–III Masehi. Cara pembuatannya mulai dipahami, tetapi belum ada bukti yang memastikan apakah kedua lambung pernah disatukan menjadi satu kapal. Bentuk lengkap dan fungsinya juga masih belum diketahui.
+**Pilihan utama — gunakan sebagai judul publikasi:**
+
+Dua Struktur Kayu Kuno Vietnam: Apakah Ini Satu Kapal?
+
+**Alternatif:**
+
+1. Dua Struktur Kayu Kuno Ditemukan di Pedalaman Vietnam
+2. Bagaimana Dua Struktur Kapal Kuno Ini Dibuat?
+
+## Deskripsi YouTube Shorts
+
+**Pilihan utama — gunakan sebagai deskripsi publikasi:**
+
+Di dasar kolam ikan di Bac Ninh, Vietnam, ditemukan dua struktur kayu berbentuk badan kapal yang masing-masing panjangnya lebih dari 16 meter. Hasil pengujian radiokarbon yang dilaporkan pada Desember 2026 memperkirakan kayunya berasal dari abad II–III Masehi. Cara pembuatannya mulai dipahami, tetapi belum ada bukti yang memastikan apakah kedua lambung pernah disatukan menjadi satu kapal. Bentuk lengkap dan fungsinya juga masih belum diketahui.
 
 #kapalkuno #arkeologi #vietnam #sejarah #temuanarkeologi
 
-## Metadata Terpilih
+**Alternatif:**
 
-- **Judul:** Dua Struktur Kayu Kuno Vietnam: Apakah Ini Satu Kapal?
-- **Kategori YouTube:** Pendidikan
-- **Platform target:** YouTube Shorts (vertikal 9:16)
-- **Durasi estimasi:** Sekitar 141 detik (2 menit 21 detik) pada 120 kata per menit berdasarkan 281 kata; durasi final mengikuti audio.
-- **Tag:** Ha Man, Hà Mãn, Bac Ninh, Bắc Ninh, Vietnam, Viet Nam, kapal kuno, arkeologi, pengujian radiokarbon, abad II Masehi
-- **Playlist:** Sejarah dan Penjelajah
-- **Sumber:** Lihat riset-sumber.md untuk laporan VASS, VietnamPlus/VNA, Tuoi Tre, VietnamNet, dan portal resmi pariwisata Bac Ninh.
+[Deskripsi alternatif dengan sudut berbeda.]
+
+## Tag YouTube (wajib 10 tag, format: kata kunci/istilah dipisah koma, tanpa #)
+
+Ha Man, Hà Mãn, Bac Ninh, Bắc Ninh, Vietnam, Viet Nam, kapal kuno, arkeologi, pengujian radiokarbon, abad II–III Masehi
+
+## Kategori
+
+Pendidikan
+
+## Playlist
+
+Sejarah dan Penjelajah
+
+Playlist ini sudah tersedia pada `daftar-playlist.md`; tidak perlu membuat playlist baru.
+
+## Platform target
+
+YouTube Shorts (vertikal 9:16).
+
+## Bahasa
+
+Bahasa Indonesia.
 
 ## Batas Klaim Metadata
 
@@ -34,9 +58,14 @@ Di dasar sebuah kolam ikan di Bac Ninh, Vietnam, ditemukan dua struktur kayu ber
 - Fungsi belum diketahui; penggunaan upacara/keagamaan masih hipotesis.
 - Perlindungan nasional dan kemungkinan pengajuan ke UNESCO masih berupa usulan, bukan pengakuan resmi.
 
-## Komentar Tersemat
+## Komentar Tersemat (jika dipasang)
 
 **Komentar tersemat:**
+
 Menurut kalian semua, dua struktur kayu kuno di Vietnam ini dipakai untuk apa? Silakan ikut berdiskusi di komentar kalau kalian punya pendapat—tidak wajib.
 
 **Mengapa relevan:** mendorong pendapat tentang fungsi struktur kapal kuno yang belum dipastikan, sesuai topik arkeologi dan sejarah dunia di playlist Sejarah dan Penjelajah.
+
+## Status
+
+**T16 SELESAI untuk metadata draft.** Judul, deskripsi, hashtag, tag, kategori, playlist, serta komentar tersemat (jika ada) telah ditetapkan. Dokumen ini tidak berarti video siap dipublikasikan: timestamp/sinkronisasi caption masih menunggu audio final dan T09 audit pra-generate belum dijalankan.
