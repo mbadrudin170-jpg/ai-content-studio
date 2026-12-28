@@ -3,44 +3,59 @@
 ## Identitas Konten
 
 - Topik: Mengapa Bisa Kering
-- Kategori: Edukasi / sains lingkungan
+- Kategori utama: Fenomena alam dan ilmu pengetahuan
 - Format: YouTube Shorts mandiri, vertikal 9:16
 - Folder: video_short/edukasi/mengapa-bisa-kering
 - Terakhir diperbarui: 28 Desember 2026 (Asia/Jakarta)
-- Status keseluruhan: BELUM SIAP GENERATE — naskah dan riset sudah diselaraskan; voice belum dipilih, file TTS masih kosong, aset aktual belum tersedia/terverifikasi, dan audit sinkronisasi akhir belum lulus.
+- Status keseluruhan: INPUT TTS SUDAH SIAP; BELUM SIAP GENERATE VIDEO. Voice Riko dan provider utama sudah ditetapkan, file TTS disiapkan, storyboard serta shortlist aset diperbarui. Audio hasil generate dan file media aktual masih belum tersedia.
 
 ## Brief Singkat
 
 - Tujuan: menjelaskan mengapa kekeringan tetap terjadi meskipun air terus bergerak dalam siklus air.
-- Sudut cerita: ketersediaan air bersih bergantung pada jumlah, lokasi/waktu, pengisian cadangan, dan kualitas air.
-- Pesan utama: air tidak menghilang dari Bumi, tetapi air bersih tidak selalu tersedia di tempat dan waktu ketika dibutuhkan.
+- Sudut cerita: air bersih tidak selalu tersedia pada tempat dan waktu yang dibutuhkan karena jumlah, lokasi, pengisian cadangan, dan kualitas air berbeda.
+- Pesan utama: air tidak menghilang dari Bumi, tetapi air bersih tidak selalu tersedia ketika dibutuhkan.
 - Batasan: jangan menyamakan pencemaran dengan penyebab langsung kekeringan; jangan menyatakan semua sumur kering karena pemompaan; jangan menambah klaim lokal tanpa riset.
-- Arah visual: footage dokumentasi/stock yang lisensinya jelas, foto sumber air, teks layar, dan skema sederhana. Jangan bergantung pada animasi kompleks.
+- Arah visual: footage dokumentasi/stock, foto sumber resmi, teks singkat, dan skema air tanah 2D sederhana. Tidak bergantung pada animasi kompleks.
 
 ## Status Task
 
 | ID | Task | Status | Bukti / pekerjaan tersisa |
 |---|---|---|---|
 | T00 | Struktur folder dan task | SELESAI | Struktur folder topik tersedia. |
-| T01 | Brief dan sudut cerita | SELESAI | Brief diperbarui pada dokumen ini dan kerangka. |
-| T02 | Riset dan verifikasi fakta | SELESAI TERBATAS | riset-sumber.md memuat matriks K-01–K-06. Satu halaman USGS tentang drought hanya terbaca dari hasil pencarian karena akses langsung anti-bot; klaim dibatasi dan ditulis dengan “bisa”. |
-| T03 | Kerangka cerita | SELESAI | kerangka.md mengikuti naskah terbaru. |
-| T04 | Naskah master | SELESAI EDITORIAL | naskah.md sudah diselaraskan dengan klaim yang didukung. Tetap perlu uji baca/durasi dan pemeriksaan lisan akhir. |
-| T05 | Konsep audio dan pilihan voice | MENUNGGU PENGGUNA | konsep-audio.md berisi kebutuhan suara dan shortlist; voice belum diuji/dipilih. |
-| T06 | File TTS provider | TERHAMBAT | Kedua file provider masih kosong. Susun setelah voice/provider diputuskan; jangan memasukkan placeholder voice. |
-| T07 | Arahan video | DRAF | generate-video/arahan-video.md sudah mengikuti narasi; perlu pemeriksaan aset aktual, lisensi, dan sinkronisasi setelah TTS final. Folder aset dan referensi_github/ tidak ditemukan saat pemeriksaan. |
-| T08 | Arahan animasi/audio | DRAF | generate-video/arahan-animasi.md sudah diselaraskan; timing/mixing final menunggu audio. |
-| T09 | Audit pra-generate | BELUM LULUS | Menunggu TTS final, aset visual terverifikasi, dan pemeriksaan sinkronisasi. |
-| T16 | Metadata publikasi | DRAF | metadata-publikasi.md dibuat; playlist dan teks sampul belum disetujui. |
+| T01 | Brief dan sudut cerita | SELESAI | Brief dan kerangka mengikuti naskah master. |
+| T02 | Riset dan verifikasi fakta | SELESAI TERBATAS | Matriks K-01–K-06 tersedia; halaman USGS drought hanya terbaca dari hasil pencarian karena akses langsung anti-bot. |
+| T03 | Kerangka cerita | SELESAI | kerangka.md mengikuti narasi terbaru. |
+| T04 | Naskah master | SELESAI EDITORIAL | Naskah berstruktur sudah disetujui; uji baca dan pemeriksaan setelah audio tetap diperlukan. |
+| T05 | Voice dan konsep audio | VOICE DIPILIH | Riko, Google AI Studio; karakter Confident and clear, pitch Deep. Sampel khusus naskah ini belum digenerate/didengarkan. |
+| T06 | Input TTS provider | SIAP GENERATE | generate-aistudio.md disusun per bagian dengan Style instructions dan Text; generate-elevenlabs.md disiapkan sebagai alternatif bertag resmi. Belum ada audio hasil generate. |
+| T07 | Storyboard dan arahan visual | DRAF OPERASIONAL | Kutipan diselaraskan dengan naskah. Daftar aset dan lisensi kandidat ada di aset-visual.md; file aktual belum diunduh dan diperiksa. |
+| T08 | Arahan gerak dan audio pendukung | DRAF OPERASIONAL | Musik, ambience, SFX, gerak sederhana, dan mixing sudah diarahkan; finalisasi menunggu audio dan footage. |
+| T09 | Audit pra-generate | BELUM LULUS | Menunggu sampel/audio final, file aset aktual, crop 9:16, lisensi, dan pemeriksaan sinkronisasi. |
+| T16 | Metadata dan caption | DRAF | metadata-publikasi.md diperbarui; caption-draf.md dibuat, tetapi timing menunggu audio final. |
 | T18 | Evaluasi performa | BELUM DIMULAI | Menunggu video dipublikasikan dan data Analytics tersedia. |
-| T19 | Respons penonton | BELUM DISETEL | Tidak ada CTA lisan. Respons penonton dapat ditentukan setelah metadata dan strategi publikasi disetujui. |
+| T19 | Respons penonton | BELUM DISETEL | Naskah tidak memakai CTA lisan; keputusan respons penonton dapat dibuat setelah strategi publikasi disetujui. |
 
-## Urutan Pekerjaan Berikutnya
+## File yang menjadi sumber kerja
 
-1. Pengguna menguji shortlist voice dan memilih satu voice/provider.
-2. Susun file TTS sesuai provider terpilih; verifikasi seluruh teks ucapan sama dengan naskah master.
-3. Kumpulkan dan periksa footage/foto dokumentasi serta lisensi; catat path aset.
-4. Audit ulang arahan video dan animasi terhadap aset dan audio final.
-5. Jalankan audit pra-generate. Generate hanya jika semua pemeriksaan wajib lulus.
-6. Finalisasi metadata, subtitle, dan publikasi setelah video/audio final tersedia.
-7. Evaluasi Analytics setelah publikasi; jangan mengarang metrik yang belum tersedia.
+- naskah.md — sumber ucapan dan fakta.
+- riset-sumber.md — bukti dan batas klaim.
+- kerangka.md — urutan dan fungsi cerita.
+- konsep-audio.md — keputusan voice dan arahan pembawaan.
+- naskah-generate-audio/generate-aistudio.md — input TTS utama.
+- naskah-generate-audio/generate-elevenlabs.md — input alternatif.
+- generate-video/arahan-video.md — storyboard.
+- generate-video/arahan-animasi.md — gerak dan audio pendukung.
+- aset-visual.md — shortlist media dan catatan lisensi.
+- caption-draf.md — pemenggalan caption sementara.
+- metadata-publikasi.md — metadata publikasi.
+
+## Urutan pekerjaan tersisa
+
+1. Generate sampel dan seluruh narasi di Google AI Studio menggunakan voice Riko.
+2. Dengarkan audio, periksa pelafalan dan tempo, lalu revisi bila perlu.
+3. Unduh aset yang dipilih dari aset-visual.md; periksa file, frame, crop 9:16, lisensi, dan kredit.
+4. Sinkronkan storyboard, gerak, ambience, dan musik terhadap audio serta footage aktual.
+5. Buat subtitle final dari audio final dan periksa zona caption Shorts.
+6. Jalankan audit pra-generate; generate video hanya setelah seluruh pemeriksaan wajib lulus.
+7. Finalisasi metadata dan publikasi setelah hasil audio/video diperiksa.
+8. Evaluasi Analytics setelah publikasi; jangan mengarang metrik yang belum tersedia.

@@ -2,57 +2,59 @@
 
 ## Status
 
-DRAF — BELUM SIAP PRODUKSI. Dokumen ini melengkapi arahan-video.md; naskah dan fakta tetap merujuk ke dokumen master dan riset. Format keluaran: YouTube Shorts vertikal 9:16.
+DRAF OPERASIONAL — timing dan mixing final menunggu audio Riko. Format: YouTube Shorts vertikal 9:16.
 
-## Prinsip produksi
+## Instruksi produksi
 
-Utamakan gerak kamera sederhana pada footage nyata, transisi bersih, dan diagram penjelasan sederhana. Tidak perlu membuat animasi 3D kompleks untuk setiap kalimat. Diagram penampang air tanah boleh memakai gerak 2D sederhana karena fungsinya menjelaskan hubungan muka air tanah dan pemompaan, bukan menggambarkan kejadian dokumenter.
+Buat video dokumenter edukasi yang mengutamakan footage nyata dan foto dokumentasi. Jangan membangun cerita ini sebagai animasi karakter atau film 3D. Gunakan gerak sederhana pada footage dan satu diagram penampang air tanah 2D yang konsisten. Diagram 2D dipilih karena hanya berfungsi menjelaskan proses bawah tanah; gerak cukup berupa panah resapan, garis muka air, dan ikon pompa.
 
-Jangan mengubah kutipan narasi, urutan adegan, atau pemicu visual pada arahan-video.md. Semua durasi masih perkiraan sampai audio final tersedia.
+Jangan mengubah kutipan narasi, urutan adegan, atau batas fakta di arahan-video.md. Jangan menetapkan timestamp final sebelum audio final tersedia.
 
-## Gerak per adegan
+## Gerak dan transisi per adegan
 
-1. Paradoks: cut cepat dari hujan ke aliran air lalu lahan kering; jangan gunakan efek glitch atau transisi berlebihan.
-2. Lokasi air: pan/zoom ringan pada laut, sungai, dan sumur; tiap footage tampil bergantian, bukan kolase padat.
-3. Hujan berkurang: gunakan perubahan shot dari hujan ke permukaan sungai/waduk yang rendah; skema recharge muncul singkat dan sederhana.
-4. Permukaan kedap: gerakkan kamera mengikuti limpasan di aspal menuju saluran; pada skema, panah aliran di permukaan lebih menonjol daripada panah resapan.
-5. Pemompaan: garis muka air pada skema turun perlahan ketika ikon pompa aktif; beri label SKEMA PENJELASAN.
-6. Pencemaran: gunakan footage yang konteksnya diketahui; transisi ke fasilitas pengolahan air hanya sebagai gambaran bahwa air sumber perlu dikelola, bukan klaim bahwa satu metode menghilangkan semua kontaminan.
-7. Penutup: kurangi gerak, beri ruang visual untuk kalimat simpulan.
+1. Hook: cut cepat dari sungai/permukaan air surut ke aliran sungai, lalu kembali ke visual kering. Hindari transisi dekoratif.
+2. Lokasi air: tiga footage singkat laut, air tanah/sumur, dan sungai. Pada skema, gerakkan kamera perlahan ke bawah permukaan.
+3. Hujan berkurang: tahan shot waduk/sungai surut; pada diagram, kurangi jumlah panah resapan secara visual tanpa membuatnya nol.
+4. Permukaan kedap: pan pendek mengikuti aliran air di aspal menuju saluran. Diagram memperlihatkan lebih banyak limpasan daripada resapan, tanpa angka.
+5. Pemompaan: garis muka air turun perlahan saat ikon pompa aktif. Gerakan harus halus dan mudah dipahami, bukan animasi teknis rumit.
+6. Pencemaran: gunakan cut sederhana dari sumber pencemaran terdokumentasi ke pengambilan sampel air; jangan tambahkan efek warna dramatis.
+7. Penutup: kurangi gerak dan tahan visual air mengalir saat narator menyelesaikan simpulan.
 
 ## Musik latar
 
-- Karakter: dokumenter edukasi ringan, modern, tidak menakutkan.
-- Tempo: sedang; tidak perlu beat agresif.
-- Intensitas: rendah di bawah narasi.
-- Mulai: setelah hook mulai atau tepat di bawah awal narasi dengan volume rendah.
-- Perkembangan: sedikit naik pada reveal dan eskalasi; stabil pada payoff.
-- Akhir: turunkan perlahan pada kalimat penutup.
-- Jangan gunakan musik yang menyiratkan bencana besar atau kepanikan.
+- Karakter: dokumenter edukasi ringan, modern, tenang, dan tidak menakutkan.
+- Tempo: sedang; hindari beat agresif.
+- Level: rendah dan stabil di bawah narasi.
+- Awal: masuk lembut pada atau sesaat setelah kalimat hook dimulai; jangan menutupi kata pertama.
+- Perkembangan: sedikit meningkat pada reveal dan eskalasi, lalu kembali stabil.
+- Akhir: turunkan perlahan menjelang kalimat penutup selesai.
+- Pilih musik yang memberi rasa ingin tahu dan penjelasan, bukan bencana atau kepanikan.
 
 ## Ambience
 
-- Gunakan ambience hujan/air hanya bila sesuai footage yang sedang tampil.
-- Ambience tidak wajib; jangan menumpuk suara hujan, sungai, dan pompa pada satu waktu tanpa alasan.
-- Jaga kontinuitas ruang; ambience satu lokasi dihentikan atau difade saat berpindah lokasi.
+- Gunakan ambience hujan hanya pada adegan hujan jika footage memerlukannya.
+- Ambience air mengalir hanya pada adegan sungai atau sumber air.
+- Jangan menumpuk ambience laut, hujan, sungai, dan pompa secara bersamaan.
+- Hentikan atau fade ambience saat lokasi visual berubah.
 
-## SFX umum
+## SFX
 
-- Opsional: suara aliran air atau pompa yang lembut pada adegan terkait.
-- Tidak ada SFX wajib yang harus tepat mengikuti kata narator saat ini.
-- Jika kelak ditambahkan SFX yang terikat kata/frasa, tentukan pemicunya di arahan-video.md terlebih dahulu; jangan menetapkan ulang di dokumen ini.
+- SFX tidak wajib. Jangan menambahkan bunyi pompa atau air hanya untuk menghias setiap potongan.
+- Jika SFX digunakan, pilih suara alami dengan level rendah dan sinkronkan dengan objek yang benar-benar terlihat.
+- Tidak ada pemicu SFX wajib yang saat ini harus mengikuti kata tertentu.
+- Jika kelak SFX terikat kata/frasa ditambahkan, tentukan pemicu dan posisi persisnya terlebih dahulu di arahan-video.md.
 
-## Sinkronisasi dan mixing
+## Mixing
 
-- Narasi selalu menjadi elemen paling jelas.
-- Musik berada jauh di bawah narasi; ambience lebih rendah lagi.
-- Hindari SFX yang menutupi konsonan atau istilah penting.
-- Finalisasi timing, fade, dan level setelah audio final tersedia.
-- Jangan membuat timestamp final berdasarkan perkiraan jumlah kata.
+- Narasi Riko menjadi elemen paling jelas dan berada di depan.
+- Musik berada jauh di bawah narasi; ambience lebih rendah daripada musik.
+- Hindari SFX yang menutupi konsonan atau istilah “air tanah”, “meresap”, dan “pencemaran”.
+- Lakukan loudness normalization dan pemeriksaan puncak setelah audio/video final tersedia; jangan mengarang angka target sebelum alur mastering proyek ditetapkan.
+- Dengarkan hasil akhir melalui speaker ponsel dan headphone untuk memeriksa keterpahaman.
 
 ## Batasan
 
 - Tidak membuat animasi kompleks sebagai prasyarat pemahaman.
-- Tidak menambahkan angka, lokasi, penyebab, atau proses ilmiah di luar riset-sumber.md.
-- Jangan mengubah foto/footage dokumentasi agar seolah-olah menunjukkan detail yang tidak ada.
-- Audio, musik, SFX, dan video hasil produksi disimpan di luar repository.
+- Tidak menambahkan data, lokasi, penyebab, atau proses ilmiah di luar riset-sumber.md.
+- Jangan mengubah footage dokumentasi agar tampak seperti kejadian yang tidak direkam.
+- Media dan audio final disimpan di luar repository.

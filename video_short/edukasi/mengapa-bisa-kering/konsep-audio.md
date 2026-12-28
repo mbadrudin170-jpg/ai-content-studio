@@ -1,37 +1,48 @@
 # Konsep Audio — Mengapa Bisa Kering
 
-Status: MENUNGGU PILIHAN VOICE.
-
-## Kebutuhan Suara
-
-- Format: YouTube Shorts edukasi.
-- Bahasa narasi: Bahasa Indonesia.
-- Karakter: ramah, jelas, informatif, dan terasa seperti menjelaskan hal menarik kepada teman.
-- Tempo: sedang dan lincah; jangan terburu-buru pada penjelasan sebab-akibat.
-- Hook: mulai dengan rasa ingin tahu, bukan nada dramatis berlebihan.
-- Bagian penjelasan: artikulasi istilah “air tanah”, “permukaan air tanah”, dan “pencemaran” harus jelas.
-- Penutup: tenang dan meyakinkan, memberi kesan bahwa pertanyaan pembuka sudah terjawab.
-
-## Kandidat Voice Google AI Studio
-
-Shortlist awal berdasarkan katalog referensi-voice.md; belum diuji dengar untuk naskah ini dan belum disetujui:
-
-| Voice | Deskripsi katalog | Alasan diuji |
-|---|---|---|
-| Achird | Friendly, Lower middle | Berpotensi cocok untuk edukasi yang akrab. |
-| Gero | Clear and friendly, Low | Berpotensi cocok untuk penjelasan yang jelas dan ramah. |
-| Rasalgethi | Informative, Middle | Berpotensi cocok untuk penjelasan informatif. |
-| Sadaltager | Knowledgeable, Middle | Berpotensi cocok untuk narasi pengetahuan umum. |
-| Umbriel | Easy-going, Lower middle | Berpotensi cocok untuk edukasi santai. |
+Status: VOICE SUDAH DIPILIH; MENUNGGU GENERATE DAN UJI DENGAR.
 
 ## Keputusan Voice
 
-- Voice utama: BELUM DIPILIH.
-- Hasil uji sampel setara: belum tersedia.
-- Jangan menetapkan voice berdasarkan tabel kecocokan saja; uji semua kandidat dengan teks yang sama dan dengarkan pada kondisi yang setara.
-- Setelah pengguna memilih, catat nama persis sesuai pemilih Google AI Studio.
+- Voice utama kanal: **Riko**.
+- Provider utama: **Google AI Studio**.
+- Karakter katalog: Confident and clear.
+- Pitch katalog: Deep.
+- Dasar keputusan: pengguna sebelumnya memilih Riko sebagai voice utama kanal.
+- Status pengujian: sampel audio khusus naskah ini belum didengarkan; kualitas pelafalan Bahasa Indonesia, ritme, dan kenyamanan tetap harus diperiksa setelah generate.
 
-## Status provider
+## Arahan Pembawaan
 
-- Google AI Studio: file generate belum disusun karena nama voice belum dipilih; setiap blok Style instructions wajib menyebut voice terpilih.
-- ElevenLabs: file generate belum disusun; pilihan voice/provider dan kebutuhan tag belum diputuskan.
+- Bahasa yang diucapkan: Bahasa Indonesia.
+- Karakter: percaya diri, jelas, ramah, dan terasa seperti menjelaskan hal menarik kepada teman.
+- Jangan terdengar seperti pembaca berita atau pengisi dokumenter yang terlalu berat.
+- Hook: bangun rasa ingin tahu dengan intonasi naik secukupnya; jangan berteriak atau terdengar sensasional.
+- Konteks dan penjelasan: tempo sedang, artikulasi jelas, beri ruang pada hubungan sebab-akibat.
+- Istilah yang perlu diucapkan jelas: “air tanah”, “permukaan air tanah”, “meresap”, dan “pencemaran”.
+- Penutup: lebih tenang dan meyakinkan; tekankan perbedaan antara air yang terus berputar dan air bersih yang tersedia untuk digunakan.
+
+## Provider
+
+### Google AI Studio — utama
+
+- Voice: Riko.
+- File input: naskah-generate-audio/generate-aistudio.md.
+- File berisi pasangan Style instructions: dan Text: per bagian.
+- Nama Riko harus disebut secara eksplisit di setiap blok Style instructions.
+- Bahasa narasi harus disebut secara eksplisit sebagai Bahasa Indonesia.
+- Uji dukungan beberapa pasangan dalam satu generasi pada antarmuka/model yang digunakan. Jika hanya satu pasangan didukung, generate tiap bagian secara terpisah dengan voice dan pengaturan dasar yang sama, lalu gabungkan sesuai urutan.
+
+### ElevenLabs — alternatif
+
+- File alternatif: naskah-generate-audio/generate-elevenlabs.md.
+- Voice ElevenLabs belum dipilih; file ini hanya menyiapkan teks dan Audio Tags resmi.
+- Jangan menganggap file alternatif ini sebagai keputusan berpindah provider.
+
+## Gerbang Uji Audio
+
+- [ ] Generate sampel dengan voice Riko.
+- [ ] Periksa pengucapan Bahasa Indonesia dan istilah teknis.
+- [ ] Pastikan suara tidak terlalu cepat atau terlalu dramatis.
+- [ ] Dengarkan transisi antarbagian jika audio dibuat terpisah.
+- [ ] Jika ada revisi teks atau pelafalan, perbarui file provider tanpa mengubah fakta naskah master.
+- [ ] Simpan audio hasil generate di luar repository.
