@@ -28,7 +28,7 @@ Status: VOICE SUDAH DIPILIH; MENUNGGU GENERATE DAN UJI DENGAR.
 - Voice: Riko.
 - File input: naskah-generate-audio/generate-aistudio.md.
 - File berisi pasangan Style instructions: dan Text: per bagian.
-- Nama Riko harus disebut secara eksplisit di setiap blok Style instructions.
+- Pilih Riko melalui kontrol Voice/Speaker resmi Google AI Studio pada setiap generasi; jangan mengandalkan penyebutan nama di Style instructions untuk memilih speaker.
 - Bahasa narasi harus disebut secara eksplisit sebagai Bahasa Indonesia.
 - Uji dukungan beberapa pasangan dalam satu generasi pada antarmuka/model yang digunakan. Jika hanya satu pasangan didukung, generate tiap bagian secara terpisah dengan voice dan pengaturan dasar yang sama, lalu gabungkan sesuai urutan.
 
