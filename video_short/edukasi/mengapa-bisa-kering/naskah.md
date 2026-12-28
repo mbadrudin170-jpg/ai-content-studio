@@ -1,19 +1,29 @@
 ## Naskah Berstruktur
 
 [HOOK]
-Pernahkah kamu berpikir, mengapa boleh kekeringan padahal air di Bumi itu tidak pernah hilang?
+
+Air di Bumi terus berputar. Lalu, kenapa manusia masih bisa mengalami kekeringan?
 
 [KONTEKS]
-Air bekas mandi, cuci, dan masak tetap berputar. Namun begitu tercampur limbah, airnya tidak otomatis kembali menjadi air bersih di sumur kita.
+
+Masalahnya, air yang ada di Bumi tidak semuanya bisa langsung kita gunakan. Sebagian berada di laut, sebagian tersimpan jauh di bawah tanah, dan sebagian lagi mengalir di sungai.
 
 [REVEAL]
-Di sini kerap terjadi kesalahpahaman. Limbah membuat air mudah tercemar, sementara hujan di jalan, atap, dan beton malah mengalir dengan cepat ke saluran air lalu ke sungai.
+
+Ketika hujan berkurang selama berminggu-minggu atau berbulan-bulan, sungai mulai surut. Cadangan air tanah juga tidak mendapat cukup tambahan dari air hujan yang meresap ke dalam tanah.
+
+[ESKALASI]
+
+Keadaan bisa semakin sulit ketika banyak lahan berubah menjadi jalan dan bangunan. Air hujan lebih cepat mengalir ke saluran dan sungai, sehingga kesempatan untuk meresap ke tanah berkurang.
 
 [BUKTI]
-Vegetasi dan tanah resapan sebenarnya sangat membantu meredam hujan agar sempat meresap ke tanah. Namun, tetap kalah kalau hujannya singkat atau tanahnya sudah penuh.
 
-[PAYOFF-UTAMA]
-Jadi sumur kering dan sungai surut itu bukan cuma karena hujan telat. Ada juga pompa air tanah yang menyedot lebih cepat dari isiannya, pencemaran, serta cadangan yang belum sempat terpenuhi.
+Belum lagi air tanah yang terus dipompa. Kalau air yang diambil lebih banyak daripada yang masuk kembali, permukaan air tanah bisa terus turun sampai sumur mengering.
+
+[PAYOFF UTAMA]
+
+Ada satu masalah lagi: pencemaran. Air memang tetap berputar, tetapi air yang tercampur limbah belum tentu aman digunakan.
 
 [PENUTUP]
-Sumber air yang terlindungi hari ini adalah cadangan untuk kemarau nanti.
+
+Jadi, kekeringan bukan berarti air di Bumi menghilang. Persoalannya adalah air bersih tidak selalu tersedia di tempat dan waktu ketika kita membutuhkannya.
