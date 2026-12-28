@@ -13,3 +13,20 @@
 - Hasil: Naskah lebih padat, bahasa lebih natural dan mudah dipahami, setiap kalimat menambah informasi baru, dan payoff memutar kembali ke pertanyaan pembuka agar mendorong replay.
 - Pelajaran: Hook harus satu pertanyaan atau pernyataan konkret saja; hindari mengulang kaitan dengan kata berbeda di bagian tengah naskah. Gunakan bahasa sehari-hari yang mudah diucap dan dipahami penonton baru di platform mobile.
 - Status evaluasi: perlu diuji
+
+
+## Revisi: Fokus cerita hujan, pengisian akuifer, dan jangkauan pompa
+
+- Masalah/masukan: Draf sebelumnya masih bercampur dengan topik kualitas air, pencemaran, sungai, dan ajakan menjaga sumber air. Hubungan antara hujan, pengisian air tanah, dan sumur kering belum menjadi satu alur yang fokus. Pengguna meminta bahasa yang lebih friendly dan mudah dipahami, lalu menyetujui versi revisi.
+- Penyebab: Naskah lama menggabungkan beberapa persoalan air yang berbeda. Pencemaran membahas kualitas air, sedangkan fokus video adalah ketersediaan air tanah dan kondisi sumur. Peralihan dari infiltrasi ke pemompaan juga perlu membentuk perkembangan konflik yang jelas.
+- Perubahan:
+  - Hook dipadatkan menjadi satu paradoks: hujan turun tetapi sumur tetap bisa kering.
+  - Konteks menjelaskan bahwa sebagian air mengalir di permukaan dan sebagian meresap.
+  - Reveal menjelaskan air di tanah dangkal, penggunaan oleh tanaman/evapotranspirasi, dan sebagian air yang mencapai akuifer.
+  - Satu re-hook digunakan untuk memperkenalkan konflik kedua: air di akuifer juga dapat berkurang.
+  - Eskalasi dan payoff menjelaskan pemompaan, penurunan muka air, serta batas jangkauan pompa tanpa menyamakan sumur kering dengan seluruh akuifer kosong.
+  - Pencemaran, sungai, dan CTA ajakan dihapus dari alur utama.
+  - Kerangka dan peta klaim riset diselaraskan dengan tujuh segmen naskah.
+- Hasil pemeriksaan teks: Hook langsung menyampaikan konflik; istilah akuifer diperkenalkan setelah penjelasan sederhana; setiap segmen menambah informasi; payoff menjawab hook; tidak ada klaim lokasi tertentu atau CTA paksa. Klaim inti cocok dengan C-004, C-007, C-010, C-011, dan C-014.
+- Pelajaran: Re-hook digunakan saat cerita berpindah ke konflik baru yang masih berhubungan dengan pertanyaan utama, bukan sebagai label wajib. Untuk topik teknis, mulai dari proses yang mudah dibayangkan, lalu perkenalkan istilah setelah konteksnya jelas.
+- Status evaluasi: Naskah final disetujui dan audit teks lulus; dampak pada retensi/performa belum diuji karena video belum diproduksi dan dipublikasikan.
