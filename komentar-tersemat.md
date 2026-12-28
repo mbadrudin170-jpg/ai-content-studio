@@ -9,9 +9,8 @@ Panduan umum: komentar tersemat dipasang untuk mengundang diskusi yang bermakna 
 **Contoh topik:** angklung, alat musik tradisional, nilai budaya.
 
 **Komentar tersemat:**
-Konten apa lagi yang ingin kalian semua kami buat mengenai topik warisan budaya ini? Silakan kirim usulan Anda di komentar ya. Silahkan subscribe untuk mendapatkan notifikasi video nya.
+Warisan budaya apa lagi yang ingin kalian lihat dibahas di sini? Tulis usulan kalian di kolom komentar, ya. Jangan lupa subscribe supaya tidak ketinggalan video berikutnya!
 
-**Mengapa relevan:** mengundang penonton mengusulkan topik konten selanjutnya yang relevan dengan warisan budaya.
 
 ## 2. Sejarah Nusantara
 
