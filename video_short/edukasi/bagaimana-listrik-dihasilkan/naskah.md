@@ -16,7 +16,7 @@ Pada salah satu jenis generator, magnet berputar di dekat gulungan kawat. Gulung
 
 Turbin tidak selalu digerakkan uap. Air yang mengalir bisa memutar turbin di pembangkit listrik tenaga air. Angin juga bisa memutar turbin angin.
 
-[MINI PAYOFF]
+[MINI-PAYOFF]
 
 Panel surya bekerja dengan cara berbeda. Sel di dalam panel mengubah cahaya matahari menjadi listrik arus searah, yaitu listrik yang mengalir satu arah. Inverter mengubahnya menjadi arus bolak-balik, yang arah alirannya berubah-ubah.
 
@@ -24,6 +24,6 @@ Panel surya bekerja dengan cara berbeda. Sel di dalam panel mengubah cahaya mata
 
 Listrik kemudian dikirim melalui kabel. Transformator adalah alat yang mengubah tegangan listrik. Alat ini menaikkan tegangan agar listrik lebih efisien dikirim jauh, lalu menurunkannya lagi sebelum listrik dibagikan ke rumah.
 
-[PAYOFF UTAMA]
+[PAYOFF-UTAMA]
 
 Sumbernya bisa panas, air, angin, atau cahaya matahari. Cara mengubahnya menjadi listrik berbeda-beda. Hasil akhirnya sama: listrik yang kita gunakan setiap hari.
