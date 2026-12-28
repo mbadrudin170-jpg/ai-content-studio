@@ -18,7 +18,7 @@ Dokumen ini berisi teks caption tanpa timestamp. Ini bukan berkas SRT/VTT dan bu
 - Gunakan satu baris untuk setiap unit caption, maksimal empat kata.
 - Jaga kontras tinggi, font bersih, dan ukuran yang terbaca di layar ponsel.
 - Jangan menutupi objek utama yang sedang dijelaskan.
-- Arahan visual topik menyebut caption tidak masuk 40% area terbawah frame, sedangkan skill video pendek menyebut area aman dari 20% bawah frame. Karena ada perbedaan standar internal, posisi vertikal final perlu diputuskan saat penataan layout; dokumen teks ini tidak menetapkan koordinat.
+- Standar posisi untuk YouTube Shorts: tempatkan caption pada zona 30–40% bagian terbawah frame, diukur dari tepi bawah ke arah atas. Penataan akhir tetap harus menghindari tombol/UI platform dan objek utama; koordinat piksel ditentukan saat layout.
 - Jangan menambahkan kata penjelas, ringkasan, CTA, atau label segmen yang tidak diucapkan narator.
 
 ## Urutan caption
