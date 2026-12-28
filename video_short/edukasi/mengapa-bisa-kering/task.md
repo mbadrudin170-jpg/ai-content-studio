@@ -7,7 +7,7 @@
 - Format: YouTube Shorts mandiri, vertikal 9:16
 - Folder: video_short/edukasi/mengapa-bisa-kering
 - Terakhir diperbarui: 28 Desember 2026 (Asia/Jakarta)
-- Status keseluruhan: INPUT TTS SUDAH SIAP; BELUM SIAP GENERATE VIDEO. Voice Riko dan provider utama sudah ditetapkan, file TTS disiapkan, storyboard serta arahan animasi diperbarui. Audio hasil generate dan file media aktual masih belum tersedia.
+- Status keseluruhan: TERHAMBAT — AUDIT ULANG NASKAH. File riset kanonis `riset-sumber.md` tidak ditemukan pada folder topik, sementara gudang riset memiliki pemetaan klaim yang belum konsisten. T02 dan T04 perlu dibuka kembali sebelum status final naskah dapat dipertahankan. TTS dan dokumen visual yang sudah ada belum diaudit ulang terhadap naskah setelah masalah ini diselesaikan.
 
 ## Brief Singkat
 
@@ -23,9 +23,9 @@
 |---|---|---|---|
 | T00 | Struktur folder dan task | SELESAI | Struktur folder topik tersedia. |
 | T01 | Brief dan sudut cerita | SELESAI | Brief dan kerangka mengikuti naskah master. |
-| T02 | Riset dan verifikasi fakta | SELESAI TERBATAS | Matriks K-01–K-06 tersedia; halaman USGS drought hanya terbaca dari hasil pencarian karena akses langsung anti-bot. |
+| T02 | Riset dan verifikasi fakta | PERLU AUDIT | `gudang-riset.md` tersedia, tetapi `riset-sumber.md` yang dirujuk README/kerangka/task tidak ditemukan; pemetaan K-01–K-07 di gudang tidak memiliki matriks sumber yang dapat diperiksa. |
 | T03 | Kerangka cerita | SELESAI | kerangka.md mengikuti narasi terbaru. |
-| T04 | Naskah master | SELESAI EDITORIAL | Naskah berstruktur sudah disetujui; uji baca dan pemeriksaan setelah audio tetap diperlukan. |
+| T04 | Naskah master | PERLU AUDIT | Audit ulang menemukan klaim narasi belum dapat dicocokkan ke matriks riset kanonis; naskah belum boleh dianggap final sampai T02 dipulihkan dan audit klaim diulang. |
 | T05 | Voice dan konsep audio | VOICE DIPILIH | Riko, Google AI Studio; karakter Confident and clear, pitch Deep. Sampel khusus naskah ini belum digenerate/didengarkan. |
 | T06 | Input TTS provider | SIAP GENERATE | generate-aistudio.md disusun per bagian dengan Style instructions dan Text; generate-elevenlabs.md disiapkan sebagai alternatif bertag resmi. Belum ada audio hasil generate. |
 | T07 | Storyboard dan arahan visual | DRAF OPERASIONAL | Kutipan diselaraskan dengan naskah. Daftar aset dan lisensi kandidat ada di aset-visual.md; file aktual belum diunduh dan diperiksa. |
@@ -58,3 +58,13 @@
 6. Jalankan audit pra-generate; generate video hanya setelah seluruh pemeriksaan wajib lulus.
 7. Finalisasi metadata dan publikasi setelah hasil audio/video diperiksa.
 8. Evaluasi Analytics setelah publikasi; jangan mengarang metrik yang belum tersedia.
+
+
+## Catatan Audit Ulang — 28 Desember 2026
+
+- Hasil: GAGAL / TERHAMBAT untuk penetapan final naskah, bukan karena hook atau alur utama, melainkan karena bahan bukti kanonis tidak lengkap.
+- `riset-sumber.md` tidak ditemukan pada folder topik dengan nama yang diwajibkan README dan skill produksi. `riset_sumber.md` juga tidak ditemukan. Jangan menganggap `gudang-riset.md` sebagai pengganti matriks klaim tanpa menyelaraskan struktur dan rujukannya.
+- `gudang-riset.md` menyebut K-01–K-07 pada bagian hubungan dengan naskah, tetapi isi yang tersedia memakai R-001–R-007 dan tidak mendefinisikan matriks K tersebut. R-007 juga mengandung typo “pengomoran” yang perlu diperiksa.
+- Naskah saat ini tetap dipertahankan; tidak ada perubahan pada naskah, riset, atau kerangka dalam audit ini.
+- Task berikutnya: pulihkan/susun matriks `riset-sumber.md` dari sumber dan bukti yang benar-benar dapat diperiksa, selaraskan ID klaim dengan kerangka/naskah/gudang riset, lalu ulangi audit T02–T04.
+- Pemeriksaan web tidak dilakukan; audit dibatasi pada dokumen repository yang dapat dibaca.
