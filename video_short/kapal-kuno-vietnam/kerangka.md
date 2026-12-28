@@ -3,7 +3,7 @@
 - **Pembaruan:** 28 Desember 2026 (Asia/Jakarta)
 - **Topik:** Dua struktur kayu berbentuk badan kapal yang ditemukan di Ha Man, Bac Ninh, Vietnam.
 - **Format:** YouTube Shorts mandiri, vertikal 9:16.
-- **Estimasi durasi:** 279 kata; sekitar 140 detik pada 120 kata/menit. Durasi final mengikuti audio.
+- **Estimasi durasi:** 276 kata; sekitar 138 detik pada 120 kata/menit. Durasi final mengikuti audio.
 - **Audiens:** Penonton umum tanpa latar belakang sejarah atau arkeologi.
 - **Satu pesan utama:** Dua struktur kayu kuno memperlihatkan teknik pembuatan badan kapal, tetapi hubungan keduanya dan bentuk lengkapnya belum diketahui.
 - **Pertanyaan utama:** Apakah kedua struktur itu bagian dari satu kapal?
