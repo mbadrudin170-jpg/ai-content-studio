@@ -7,8 +7,8 @@
 - **Format:** YouTube Shorts mandiri
 - **Folder:** video_short/edukasi/bagaimana-listrik-dihasilkan
 - **Status keseluruhan:** SIAP GENERATE
-- **Pekerjaan berikutnya:** produksi visual dilakukan di luar peta task sesuai arahan yang telah dikunci.
-- **Task terhambat:** T09 tidak lagi menghambat. Footage aktual belum dipilih dan lisensinya belum diverifikasi; aset eksternal tidak boleh digunakan sebelum pemeriksaan lisensi.
+- **Task berikutnya:** T18 — evaluasi performa setelah konten dipublikasikan dan data Analytics tersedia. Produksi media, editing, dan publikasi berlangsung di luar peta task.
+- **Task terhambat:** T18 menunggu publikasi dan data Analytics. Footage aktual serta lisensinya harus diperiksa sebelum digunakan, di luar peta task.
 - **Dibuat:** 2026-12-27
 - **Terakhir diperbarui:** 28 Desember 2026 (WIB)
 
