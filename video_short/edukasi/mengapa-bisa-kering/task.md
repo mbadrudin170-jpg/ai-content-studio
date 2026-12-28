@@ -7,7 +7,7 @@
 - Format: YouTube Shorts mandiri, vertikal 9:16
 - Folder: video_short/edukasi/mengapa-bisa-kering
 - Terakhir diperbarui: 28 Desember 2026 (Asia/Jakarta)
-- Status keseluruhan: INPUT TTS SUDAH SIAP; BELUM SIAP GENERATE VIDEO. Voice Riko dan provider utama sudah ditetapkan, file TTS disiapkan, storyboard serta shortlist aset diperbarui. Audio hasil generate dan file media aktual masih belum tersedia.
+- Status keseluruhan: INPUT TTS SUDAH SIAP; BELUM SIAP GENERATE VIDEO. Voice Riko dan provider utama sudah ditetapkan, file TTS disiapkan, storyboard serta arahan animasi diperbarui. Audio hasil generate dan file media aktual masih belum tersedia.
 
 ## Brief Singkat
 
@@ -29,7 +29,7 @@
 | T05 | Voice dan konsep audio | VOICE DIPILIH | Riko, Google AI Studio; karakter Confident and clear, pitch Deep. Sampel khusus naskah ini belum digenerate/didengarkan. |
 | T06 | Input TTS provider | SIAP GENERATE | generate-aistudio.md disusun per bagian dengan Style instructions dan Text; generate-elevenlabs.md disiapkan sebagai alternatif bertag resmi. Belum ada audio hasil generate. |
 | T07 | Storyboard dan arahan visual | DRAF OPERASIONAL | Kutipan diselaraskan dengan naskah. Daftar aset dan lisensi kandidat ada di aset-visual.md; file aktual belum diunduh dan diperiksa. |
-| T08 | Arahan gerak dan audio pendukung | DRAF OPERASIONAL | Musik, ambience, SFX, gerak sederhana, dan mixing sudah diarahkan; finalisasi menunggu audio dan footage. |
+| T08 | Arahan gerak dan audio pendukung | SELESAI | generate-video/arahan-animasi.md direvisi lengkap untuk tujuh adegan dengan musik latar, ambience, SFX umum, gerak diagram 2D, sinkronisasi relatif, dan mixing sesuai skill arahan-animasi-shorts. Dokumen berupa prompt untuk Claude AI dengan orientasi layar vertikal 9:16. Finalisasi timing menunggu audio final. |
 | T16 | Metadata dan caption | DRAF | metadata-publikasi.md diperbarui; caption-draf.md dibuat, tetapi timing menunggu audio final. |
 | T18 | Evaluasi performa | BELUM DIMULAI | Menunggu video dipublikasikan dan data Analytics tersedia. |
 | T19 | Respons penonton | BELUM DISETEL | Naskah tidak memakai CTA lisan; keputusan respons penonton dapat dibuat setelah strategi publikasi disetujui. |

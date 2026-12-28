@@ -345,3 +345,46 @@ Ya, kapal kuno Bac Ninh ditemukan di pedalaman (inland), bukan di pantai atau la
 - Aman dinyatakan: kapal ditemukan di pedalaman (inland), di alas kolam ikan di Thuan Thanh, provinsi Bac Ninh (Red River Delta, Vietnam Utara), along Dau River, sekitar 0,5 mile dari Luy Lau Citadel. Tidak ada elemen lokasi pantai atau laut (baris 234).
 - Harus diberi konteks: "pedalaman" dalam konteks ini berarti lokasi di sungai/daerah inside daratan, bukan di tepi pantai. Kapal ini adalah kapal sungai (river boat), bukan kapal laut (baris 235).
 - Tidak boleh dinyatakan sebagai fakta: lokasi pantai atau laut; jarak exact dari Luy Lau Citadel di luar "sekitar setengah mil" yang disebutkan sumber (baris 236).
+
+## R-006 — Detail tambahan konferensi internasional 22 Desember 2026 tentang thuyền cổ Hà Mãn
+
+- ID pertanyaan: Q-006
+- Pertanyaan yang dijawab: "detail tambahan dari konferensi internasional 22 Des 2026 tentang thuyền cổ Hà Mãn, Bac Ninh"
+- Format video: Video pendek
+- Folder konten: /home/mbadrudin170/ai-content-studio/video_short/kapal-kuno-vietnam/
+- Tanggal riset: 2026-12-28
+- Status riset: Terverifikasi
+
+### Jawaban ringkas
+
+Konferensi internasional "Di tích thuyền cổ phát hiện tại Hà Mãn, phường Song Liễu, thành phố Bắc Ninh" diadakan 22 Des 2026, diorganisir UBND thành phố Bac Ninh bersama Viện Hàn lâm Khoa học xã hội Việt Nam (VASS). Dua thân thuyền gỗ (>16m, bersejajar) diklasifikasikan sementara VASS sebagai "độc mộc cơi ván" (dugout with extended plank sides). Hasil C14 dua lab independen (ANU dan University of Tokyo) menetapkan abad ke-2 sampai ke-3 M. Hơn 5.000 mảnh biji, buah, dan bahan tumbuhan ditemukan di dalam badan kapal. Jenis kayu yang tercatat meliputi táu mật, lim xanh, dan sến mật. Vét cháy tercatat pada komponen kayu. Fungsi, struktur atas, dan hubungan dua badan kapal masih belum ditetapkan. 20 laporan ilmiah dari 6 negara (Vietnam, Australia, Jepang, Cina, Filipina, Indonesia) dibahas dalam tiga sesi. Viện Khảo cổ học merencanakan penelitian lanjutan: penanggalan lanjutan, geologi/lingkungan purba, digitalisasi 3D, dan penggalian perluasan. Usulan "special national relic" dan nominasi UNESCO masih dalam tahap rekomendasi.
+
+### Temuan dan bukti
+
+| ID    | Klaim/temuan                                                                 | Status      | Bukti dan batasan                                                                                                                                                                                                 |
+|-------|------------------------------------------------------------------------------|-------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| F-001 | 20 laporan ilmiah dari 6 negara dibahas dalam konferensi 22 Des 2026         | Terverifikasi | Báo Pháp luật Việt Nam (23 Des 2026) dan VietnamNet Global (25 Des 2026): 20 laporan dari Vietnam, Australia, Jepang, Cina, Filipina, Indonesia, dalam tiga sesi. Jumlah didasarkan laporan resmi, tidak ada daftar penulis lengkap. |
+| F-002 | Tiga sesi konferensi: bingkai/penggalian/lingkungan; teknik/tipe/perbandingan; konservasi/promosi warisan | Terverifikasi | Báo Pháp luật Việt Nam (23 Des 2026) dan VietnamNet Global (25 Des 2026): tiga kelompok materi pembahasan uraikan dalam laporan resmi.                                                                              |
+| F-003 | Jenis kayu: táu mật, lim xanh, sến mật                                      | Terverifikasi | Báo Pháp luật Việt Nam (23 Des 2026): jenis kayu tercatat dari analisis komponen kayu. Hanya jenis yang teridentifikasi; ada kemungkinan jenis lain belum teridentifikasi.                                             |
+| F-004 | Vét cháy tercatat pada komponen kayu selama penggalian                       | Terverifikasi | Báo Pháp luật Việt Nam (23 Des 2026): "vết cháy" dicatat sebagai tanda yang diukur dan digambar sebelum pemindahan. Observasi fisik, bukan bukti kebakaran sebagai penyebab penyingkapan.                            |
+| F-005 | Klasifikasi sementara VASS: "độc mộc cơi ván" (= dugout with extended plank sides) | Terverifikasi | Báo Pháp luật Việt Nam (23 Des 2026): klasifikasi sementara dalam bahasa Việt, setara dengan klasifikasi bahasa Inggris yang sudah dicatat. Tidak ada klasifikasi baru.                                          |
+| F-006 | Rencana penelitian lanjutan VASS: penanggalan lanjutan, geologi, 3D, penggalian perluasan | Terverifikasi | Báo Pháp luật Việt Nam (23 Des 2026) dan VietnamNet Global (25 Des 2026): rencana, bukan hasil yang sudah diperoleh.                                                                                            |
+| F-007 | Prof. Peter Bellwood (ANU) belum kunjungi situs Ha Man secara langsung       | Terverifikasi | VietnamNet Global (25 Des 2026): kesimpulan berdasarkan gambar dan dokumentasi, bukan pemeriksaan lapangan langsung.                                                                                               |
+
+### Perbedaan atau kekosongan bukti
+
+- Laporan C14 asli dari ANU dan University of Tokyo (nomor sampel, metode kalibrasi rinci, margin kesalahan) belum ditemukan secara publik; semua data berasal dari laporan berita sekunder yang merujuk hasil konferensi.
+- Konflik dating abad II–III M (C14) vs abad XI–XIV M (pendapat beberapa ahli) belum direkonsiliasi.
+- Fungsi, struktur atas, dan hubungan dua badan kapal masih belum ditetapkan dengan pasti.
+- Semua temuan baru di atas didasarkan pada laporan berita resmi konferensi; belum ada jurnal ilmiah terpercaya yang melakukan peer review atas hasil ini.
+
+### Sumber
+
+1. Báo Pháp luật Việt Nam (baophapluat.vn): "Bắc Ninh tổ chức Hội thảo khoa học quốc tế về di tích thuyền cổ tại Hà Mãn," 23 Des 2026, 08:59 GMT+7. Jenis: laporan berita resmi konferensi (sekunder, merujuk presentasi Viện Khảo cổ học VASS). Mendukung: F-001, F-002, F-003, F-004, F-005, F-006. URL: https://baophapluat.vn/bac-ninh-to-chuc-hoi-thao-khoa-hoc-quoc-te-ve-di-tich-thuyen-co-tai-ha-man.html
+2. VietnamNet Global: "Rare 1,800-year-old boats in Vietnam could gain UNESCO recognition," 25 Des 2026, 05:29 GMT+7. Jenis: laporan berita agensi (sekunder, merujuk konferensi 22 Des 2026). Mendukung: F-001, F-002, F-006, F-007. URL: https://vietnamnet.vn/en/new-archaeological-findings-highlight-unique-value-of-bac-ninh-s-ancient-boats-2588390.html
+
+### Batas penggunaan
+
+- Aman dinyatakan: 20 laporan ilmiah dari 6 negara; tiga sesi konferensi; jenis kayu táu mật/lim xanh/sến mật; vét cháy tercatat; klasifikasi sementara "độc mộc cơi ván"; rencana penelitian lanjutan VASS; Bellwood (ANU) belum kunjungi situs.
+- Harus diberi konteks: semua data berasal dari laporan berita resmi konferensi, bukan laporan C14 asli atau jurnal peer-reviewed; rencana penelitian adalah rencana, bukan hasil.
+- Tidak boleh dinyatakan sebagai fakta: nomor sampel C14, metode kalibrasi, margin kesalahan; usia abad XI–XIV M sebagai fakta (pendapat ahli yang bertentangan); fungsi pasti kapal; struktur atas yang spesifik; hubungan akhir dua badan kapal.
