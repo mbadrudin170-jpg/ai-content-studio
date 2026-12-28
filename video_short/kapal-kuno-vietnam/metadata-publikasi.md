@@ -20,7 +20,7 @@ Di dasar sebuah kolam ikan di Bac Ninh, Vietnam, ditemukan dua struktur kayu ber
 - **Judul:** Dua Struktur Kayu Kuno Vietnam: Apakah Ini Satu Kapal?
 - **Kategori YouTube:** Pendidikan
 - **Platform target:** YouTube Shorts (vertikal 9:16)
-- **Durasi estimasi:** Sekitar 140 detik pada 120 kata per menit berdasarkan 279 kata; durasi final mengikuti audio.
+- **Durasi estimasi:** Sekitar 140 detik pada 120 kata per menit berdasarkan 276 kata; durasi final mengikuti audio.
 - **Tag:** Ha Man, Hà Mãn, Bac Ninh, Bắc Ninh, Vietnam, Viet Nam, kapal kuno, arkeologi
 - **Playlist:** Sejarah dan Penjelajah
 - **Caption:** Dua struktur kayu berbentuk badan kapal ditemukan hampir sejajar di Ha Man, Vietnam. Masing-masing lebih dari 16 meter. Hasil radiokarbon yang dilaporkan memperkirakan kayunya berasal dari abad II–III Masehi. Cara pembuatannya mulai terungkap, tetapi hubungan kedua struktur belum dipastikan.
