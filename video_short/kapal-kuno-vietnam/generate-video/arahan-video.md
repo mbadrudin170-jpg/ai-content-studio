@@ -1,8 +1,8 @@
 # Arahan Video — Dua Struktur Lambung Kayu Kuno Ha Man
 
 ## Header
-- Status kerja: PERLU AUDIT T07 setelah revisi naskah.
-- Sumber ucapan: naskah.md; kutipan di bawah harus dicocokkan dengan kedua dokumen TTS.
+- Status kerja: LULUS — audit tekstual T07 pada 28 Desember 2026; delapan kutipan cocok persis dengan delapan segmen naskah dan kedua dokumen TTS.
+- Sumber ucapan: naskah.md; kutipan telah dicocokkan dengan kedua dokumen TTS pada tingkat teks.
 - Format: YouTube Shorts vertikal 9:16.
 - Durasi akhir mengikuti audio; rentang waktu hanya perkiraan.
 - Gunakan foto dokumentasi di folder asset/; jangan menyalin atau membuat ulang foto dengan AI.
@@ -70,7 +70,7 @@
 - Jangan tampilkan kapal lengkap atau jawaban spekulatif.
 
 ## Pemeriksaan
-- [ ] Delapan kutipan cocok persis dengan kedua TTS.
-- [ ] Semua pemicu visual sesuai urutan ucapan.
-- [ ] Foto A/B dan batas penggunaannya diverifikasi.
+- [x] Delapan kutipan cocok persis dengan kedua TTS.
+- [x] Semua pemicu visual sesuai urutan ucapan.
+- [ ] Isi visual Foto A/B belum diperiksa; path aset tersedia dan batas penggunaan tetap harus diverifikasi saat pemeriksaan media.
 - [ ] Timing akhir menunggu audio final.
