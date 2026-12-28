@@ -6,6 +6,9 @@
 **Sumber kebenaran:** `../naskah.md` untuk ucapan; `arahan-video.md` untuk urutan adegan, kutipan voice, aksi visual, dan pemicu pergantian shot; `../konsep-audio.md` untuk karakter narator.
 **Arah produksi:** dokumenter nyata sebagai visual utama, gerak digital halus pada footage/foto, dan diagram 2D sederhana hanya untuk konsep yang tidak tampak. Jangan menambahkan animasi 3D kompleks hanya demi efek.
 
+## Berkas adalah Prompt untuk Claude AI
+Berkas ini disusun sebagai prompt untuk Claude AI: instruksi langsung, terstruktur, dan dapat dijalankan, melengkapi `arahan-video.md` dengan perilaku gerak objek, musik latar, ambience, SFX umum, sinkronisasi, dan mixing per adegan, tanpa menggeser pemicu SFX terikat narasi yang sudah dicatat di `arahan-video.md`. Setiap prompt menyertakan informasi format/ukuran layar (vertikal 9:16 untuk YouTube Shorts) agar Claude tahu orientasi yang harus dibuat. Hindari kalimat ambigu; gunakan spesifikasi audio dan gerak yang dapat dieksekusi langsung. Pemicu SFX terikat narasi tidak boleh dipindahkan dari `arahan-video.md`; di sini hanya menjelaskan realisasi teknisnya dan merujuk titik pemicu yang sudah ada.
+
 ## Instruksi utama untuk Claude AI
 
 Buat rencana gerak dan audio pendukung untuk video edukasi vertikal 9:16. Ikuti tujuh adegan dan urutan narasi di `arahan-video.md`. Dokumen ini adalah pelengkap, bukan storyboard baru.

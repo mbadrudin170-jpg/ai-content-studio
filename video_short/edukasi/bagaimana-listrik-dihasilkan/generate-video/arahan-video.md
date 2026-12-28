@@ -24,6 +24,22 @@ Jika footage nyata belum ditemukan, gunakan placeholder bertuliskan **ASET BELUM
 - Hindari logo, merek, nomor kapasitas, angka tegangan, frekuensi, peta jaringan, atau identitas fasilitas tertentu kecuali sumber dan konteksnya sudah diverifikasi.
 - Jangan menyatukan pembangkit fosil dan nuklir menjadi satu fasilitas. Bila keduanya ditampilkan, gunakan dua shot terpisah sebagai contoh sumber panas.
 
+## Karakter Manusia 3D (tidak ada dalam topik ini)
+Topik ini tidak mengandung karakter manusia; bagian ini tidak diperlukan.
+
+## Gaya Visual (wajib detail)
+- Warna dominan: [diisi sesuai topik].
+- Kecerahan: [diisi sesuai topik].
+- Kontras: [diisi sesuai topik].
+- Tekstur: [diisi sesuai topik].
+- Komposisi frame: [diisi sesuai topik].
+- Jenis transisi: [diisi sesuai topik].
+- Kecepatan gerak kamera: [diisi sesuai topik].
+- Suasama visual keseluruhan: [diisi sesuai topik].
+
+## Berkas adalah Prompt untuk Claude AI
+Berkas ini disusun sebagai prompt untuk Claude AI: instruksi langsung, terstruktur, dan dapat dijalankan. Setiap adegan memiliki fungsi, rentang waktu, kutip voice persis, subjek, aksi, latar, kamera, transisi, dan prompt gambar/video yang jelas. Setiap prompt menyertakan informasi format/ukuran layar (vertikal 9:16 untuk YouTube Shorts) agar Claude tahu orientasi yang harus dibuat. Hindari kalimat ambigu; gunakan spesifikasi visual yang dapat dieksekusi langsung. Path aset sudah dicatat di Referensi Aset.
+
 ## Peta adegan
 
 ### Adegan 1 — Hook: putaran turbin dan generator

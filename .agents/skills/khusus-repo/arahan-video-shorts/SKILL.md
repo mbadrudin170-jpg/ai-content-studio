@@ -75,9 +75,10 @@ Berkas `arahan-video.md` wajib disusun sebagai prompt untuk Claude AI, bukan sek
 
 ## Pemetaan adegan
 
-### Adegan 1 — [Fungsi adegan]
+### Adegan 1 — Hook [Fungsi adegan]
 **Kutipan voice:** "Teks persis dari naskah.md."
 - **Pemicu [aset]:** "[frase pemicu dari voice]." [Tindakan visual].
+- **Visual hook wajib menarik:** visual pertama pada detik 0–3 harus langsung menarik perhatian, relevan dengan isi hook, dan tidak boleh statis, kosong, atau tidak berkaitan dengan hook. Gunakan visual konkret, konflik terlihat, kontras, atau pertanyaan visual yang jelas.
 - Teks layar: "[teks]".
 - [Batasan visual]
 
@@ -133,3 +134,4 @@ Berkas `arahan-video.md` wajib disusun sebagai prompt untuk Claude AI, bukan sek
 - Semua hasil media (gambar, audio, animasi, render) disimpan di luar repository.
 - Pemeriksaan media aktual dilakukan pengguna/operator atau alat yang mampu; Kilo hanya menilai dokumen teks.
 - Berkas `arahan-video.md` wajib berupa prompt untuk Claude AI: instruksi langsung, terstruktur, dan dapat dijalankan, dengan informasi format/ukuran layar (vertikal 9:16 atau horizontal) agar Claude tahu orientasi yang harus dibuat.
+- Adegan 1 (Hook) wajib memiliki visual menarik pada detik 0–3 yang langsung relevan dengan isi hook naskah; dilarang visual statis, kosong, atau tidak berkaitan dengan hook.

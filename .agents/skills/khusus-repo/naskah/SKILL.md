@@ -221,13 +221,23 @@ Daftar label dan urutannya bukan pola wajib. Pilih, ulangi, gabungkan, atau lewa
 
 **Retensi melalui perkembangan segmen:** setiap segmen harus menambah fakta, konteks, bukti, konsekuensi, perubahan pemahaman, atau pertanyaan lanjutan yang relevan. Mini payoff memberi kepuasan kecil agar semua informasi menarik tidak ditahan sampai akhir. Setelah mini payoff, re-hook dapat membuka lapisan cerita baru. Variasikan bentuknya; tidak semua re-hook harus berupa pertanyaan. Tidak semua kalimat harus dramatis atau menjadi pemancing rasa penasaran—kalimat penjelas yang diperlukan tetap boleh tenang dan langsung.
 
-**Payoff dan penutup:** payoff utama membayar pertanyaan/pesan utama pada saat isi sudah siap, bukan pada persentase durasi yang ditetapkan secara kaku. Setelah payoff utama, penutup boleh memberi implikasi, konteks lebih luas, atau re-hook tambahan jika benar-benar menambah nilai. Loop kembali ke hook hanya opsional bila muncul alami; jangan menambahkan loop, sign-off, CTA, cliffhanger, atau kalimat penggantung secara paksa.
+**Payoff dan penutup:** payoff utama membayar pertanyaan/pesan utama pada saat isi sudah siap, bukan pada persentase durasi yang ditetapkan secara kaku. Taruh payoff utama di sekitar 80–90% durasi video (mis. detik 25 dari 30, detik 40 dari 45, detik 50 dari 60), lalu berhenti seketika payoff mendarat. Setelah payoff utama, penutup boleh memberi implikasi, konteks lebih luas, atau re-hook tambahan hanya bila benar-benar menambah nilai narasi; jangan menambahkan sign-off, CTA, cliffhanger, atau kalimat penggantung secara paksa. Akhiri pada konten, bukan pada ucapan terima kasih atau rekap. Referensi bukti: YouTube mengukur kepuasan melalui survei bintang 1–5 (valued watchtime), like, dislike, dan "Not interested"; CTA paksaan dan penambahan waktu tanpa nilai justru menurunkan kepuasan.
 
 **Isi dan pengisi durasi:** pegang satu pesan utama; hindari pengantar panjang, pengulangan, dan kalimat pengisi. Jangan menambah segmen hanya untuk memperpanjang durasi atau memaksa semua waktu terisi suara; beri ruang bagi jeda dan visual. Pastikan setiap segmen saling terhubung secara sebab-akibat atau perkembangan informasi.
 
 **Word budget dan durasi:** tentukan panjang dari pesan utama dan kebutuhan visual, dengan batas YouTube Shorts maksimal 3 menit (180 detik) pada video persegi atau vertikal yang memenuhi syarat. Jangan memperpanjang atau memotong naskah demi mengejar angka durasi. Word budget tetap menjadi estimasi awal: sekitar 60–80 kata untuk 30 detik, 120 kata untuk 45 detik, dan 140–160 kata untuk 60 detik pada kecepatan sekitar 150 kata/menit; ukur kecepatan aktual dengan membaca keras-keras.
 
 **Gaya tutur:** kalimat cenderung ringkas dan mudah diucapkan, tetapi panjangnya boleh bervariasi mengikuti kebutuhan. Gunakan bahasa sederhana, konkret, dan alami. Gunakan koma, titik, tanda tanya, tanda seru, atau tanda pisah untuk ritme; elipsis (`...`) tetap dilarang dalam naskah video pendek. Bangun rasa penasaran lewat isi dan urutan informasi, bukan tanda baca berlebihan, dramatisasi, atau bahasa gaul yang dipaksakan.
+
+## Sinyal kepuasan penonton (YouTube)
+
+YouTube mengukur kepuasan penonton bukan hanya dari durasi tonton, tetapi dari "valued watchtime": waktu tonton yang penonton penilai berharga melalui survei bintang 1–5. Hanya video yang diberi rating 4–5 bintang yang dihitung sebagai valued watchtime. Sinyal kepuasan mencakup survei, like, share, dislike, "Not interested", dan "Don't recommend channel" (YouTube Help; YouTube Insider, 15 Sep 2021).
+
+Implikasi untuk naskah:
+- Janji hook harus dibayar di akhir video; janji yang tidak terpenuhi membuat penonton merasa ditipu dan puasannya turun.
+- Durasi harus sesuai isi; memperpanjang dengan pengisi atau pengulangan justru menurunkan kepuasan.
+- Akhiri segera setelah payoff utama mendarat; jangan tambahkan sign-off, outro, atau rekap yang tidak menambah nilai.
+- CTA paksaan (subscribe, like, komentar wajib) dilarang karena memutus alur dan mengurangi nilai yang diterima penonton.
 
 **Format naskah dan TTS:** `naskah.md` untuk Shorts memakai `## Naskah Berstruktur`, paragraf narasi, dan label fungsi non-ucapan sebelum segmen terkait. Saat menyusun file provider, hapus semua baris label dan gabungkan narasi sesuai urutan menjadi satu blok teks bersih tanpa baris kosong; pertahankan kata, urutan, dan tanda baca. Google AI Studio tetap memakai `Style instructions:` + `Text:`, sedangkan ElevenLabs memakai narasi dan tag resmi inline sesuai skill `audio-voice-over`. Teks layar/caption tetap disusun terpisah sesuai kebutuhan visual; jangan mencampur arahan visual atau produksi ke narasi.
 
