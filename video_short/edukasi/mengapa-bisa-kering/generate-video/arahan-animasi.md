@@ -1,226 +1,173 @@
 # Arahan Animasi dan Audio — Mengapa Bisa Kering
 
-## Orientasi Layar
+## Status dan hubungan dengan storyboard
 
-Vertikal 9:16 (YouTube Shorts). Semua aset gerak dan layout harus sesuai orientasi ini.
+- Status: DRAF TEKNIS — DISELARASKAN DENGAN NASKAH MASTER; BELUM SIAP GENERATE.
+- Format: YouTube Shorts vertikal 9:16.
+- Dokumen storyboard dan urutan visual: arahan-video.md.
+- Sumber ucapan: ../naskah.md; jangan mengubah atau menulis ulang narasi.
+- Fungsi dokumen ini: mengatur perilaku gerak, transisi, musik, ambience, SFX, sinkronisasi, dan mixing. Jangan mengulang atau mengganti keputusan adegan di storyboard.
+- Audio final belum tersedia. Kedua input TTS yang ada masih menggunakan naskah lama. Jangan menetapkan timestamp, durasi frame, atau sinkronisasi final sebelum audio terbaru tersedia.
+- Jangan memulai generate final sebelum TTS terbaru, aset aktual, dan pemeriksaan pra-produksi dinyatakan lulus.
 
-## Berkas adalah Prompt untuk Claude AI
+## Instruksi umum produksi
 
-Berkas ini disusun sebagai prompt untuk Claude AI: instruksi langsung, terstruktur, dan dapat dijalankan, melengkapi `arahan-video.md` dengan perilaku gerak objek, musik latar, ambience, SFX umum, sinkronisasi, dan mixing per adegan, tanpa menggeser pemicu SFX terikat narasi yang sudah dicatat di `arahan-video.md`. Setiap prompt menyertakan informasi format/ukuran layar (vertikal 9:16 untuk YouTube Shorts) agar Claude tahu orientasi yang harus dibuat. Hindari kalimat ambigu; gunakan spesifikasi audio dan gerak yang dapat dieksekusi langsung. Pemicu SFX terikat narasi tidak boleh dipindahkan dari `arahan-video.md`; di sini hanya menjelaskan realisasi teknisnya dan merujuk titik pemicu yang sudah ada.
+Buat video edukasi dokumenter vertikal 9:16 dengan footage nyata dan satu penampang bawah tanah bergaya 2.5D yang konsisten. Gunakan kedalaman berlapis yang halus: permukaan, tanah, lapisan batuan, zona air tanah, sumur, dan pompa. Penampang merupakan ilustrasi konseptual, bukan model geologi lokasi nyata.
 
-## Instruksi produksi
+Jangan menggunakan karakter, gerak kartun, atau efek dramatis. Hindari tampilan diagram 2D datar yang terlalu sederhana; gunakan layer, pencahayaan lembut, parallax terbatas, dan gerak kamera yang stabil agar penampang mudah dipahami. Jangan menambahkan detail geologi, angka, kedalaman, debit, atau durasi recharge yang tidak bersumber.
 
-Buat video YouTube Shorts vertikal 9:16. Durasi akhir mengikuti audio final Riko; perkiraan berdasarkan naskah belum ditetapkan. Angka ini hanya acuan awal.
+Semua gerak harus membantu memahami hubungan sebab-akibat. Jika gerak tidak menambah pemahaman, biarkan visual diam. Hindari zoom digital berlebihan, camera shake, glitch, transisi template, partikel dekoratif, dan gerak air yang tampak seperti sungai bawah tanah.
 
-Ikuti urutan, aset, teks layar, dan pemicu pada arahan-video.md. Dokumen ini hanya mengatur gerak foto, diagram, transisi, musik, ambience, SFX, dan mixing. Jangan menggeser pemicu atau mengubah kutipan narasi. Jangan generate media sebelum T09 berstatus LULUS.
+## Sistem penampang 2.5D
 
-Gunakan pendekatan dokumenter edukasi: footage nyata, foto dokumentasi, dan satu skema penampang air tanah 2D yang konsisten. Gerak pada diagram 2D cukup berupa panah resapan, garis muka air, dan ikon pompa. Jangan membuat animasi karakter atau rekonstruksi 3D karena topik ini menjelaskan proses ilmiah, bukan cerita fiksi.
+Gunakan satu desain yang sama sepanjang video agar penonton mengenali lokasi dan elemen yang sama saat penjelasan berkembang.
 
-## Aset
+Elemen yang boleh digunakan:
+- Permukaan tanah terbuka dan permukaan kedap (jalan/atap).
+- Lapisan tanah dan batuan dengan tekstur berbeda tetapi tanpa nama jenis batuan spesifik.
+- Jalur infiltrasi dari permukaan tanah terbuka.
+- Zona penyimpan air tanah yang digambarkan secara sederhana.
+- Garis muka air tanah.
+- Sumur, pipa, dan pompa.
+- Panah limpasan di permukaan dan panah resapan ke bawah.
 
-- **Foto A — sungai aliran:** asset/[path file aset]
-- **Foto B — tanah/sungai kering:** asset/[path file aset]
-- **Foto C — laut:** asset/[path file aset]
-- **Foto D — sumur/air tanah:** asset/[path file aset]
-- **Foto E — hujan di aspal/jalan:** asset/[path file aset]
-- **Foto F — air mengalir ke saluran:** asset/[path file aset]
-- **Foto G — pompa/sumur:** asset/[path file aset]
-- **Foto H — pencemaran air/sampah:** asset/[path file aset]
-- **Foto I — pengambilan sampel air:** asset/[path file aset]
-- **Skema 2D — penampang air tanah:** asset/[path file skema]
-
-Gunakan file asli. Jangan menempelkan salinan gambar ke dokumen atau menggantinya dengan gambar AI.
+Aturan gerak:
+- Air pada permukaan kedap bergerak menyamping sebagai limpasan.
+- Air pada tanah terbuka meresap ke bawah secara bertahap.
+- Kecepatan pergerakan di lapisan berbeda digambarkan secara kualitatif, bukan dengan angka atau timer.
+- Air yang dipompa bergerak naik melalui pipa.
+- Muka air tanah turun perlahan hanya pada adegan pengambilan air yang melampaui pengisian kembali.
+- Beri label ILUSTRASI/SKEMA PENJELASAN pada penampang.
+- Jangan menampilkan aliran air yang memenuhi semua rongga batuan secara seragam.
 
 ## Musik latar
 
-**Karakter:** dokumenter edukasi ringan, modern, tenang, dan tidak menakutkan. Nada ingin tahu tetapi nyaman untuk didengar.
+**Karakter:** dokumenter edukasi yang tenang, modern, ingin tahu, dan jelas. Musik mendukung rasa penasaran pada hook, lalu memberi ruang bagi penjelasan ilmiah. Hindari kesan bencana atau ancaman.
 
-**Tempo dan intensitas:** tempo sedang dan stabil. Energi cukup untuk menjaga gerak Shorts, tetapi tidak terasa seperti trailer. Hindari beat berat, build-up dramatis, drop, atau ketegangan yang tidak ada dalam materi.
+**Tempo dan tekstur:** tempo sedang dengan denyut ringan dan konsisten. Gunakan tekstur instrumental minimal seperti muted keys, pluck lembut, dan pad atmosfer tipis. Tanpa vokal, lead melody yang ramai, bass berat, riser dramatis, atau drop.
 
-**Kontinuitas:**
-- Musik masuk lembut pada atau sesaat setelah kalimat hook dimulai; jangan menutupi kata pertama.
-- Pertahankan satu tema musik seluruh video tujuh adegan agar terasa satu cerita.
-- Lakukan perubahan tekstur/intensitas kecil pada perpindahan konsep utama, bukan pergantian lagu setiap adegan.
-- Turunkan kepadatan musik selama penjelasan teknis (air tanah, resapan, pemompaan) agar istilah terdengar jelas.
-- Beri sedikit dorongan ritmis saat perbandingan sumber air (laut, air tanah, sungai), lalu tenangkan kembali saat penutup.
-- Akhiri dengan resolusi musik yang natural dan fade pendek setelah kalimat penutup selesai; jangan membuat ending trailer atau loop paksa.
+**Perjalanan musik:**
+- Masuk lembut setelah narasi hook mulai terdengar; jangan menutupi kata pertama.
+- Pertahankan satu tema musik sepanjang enam adegan.
+- Sedikit beri dorongan ritmis ketika jalur limpasan dan resapan dibandingkan.
+- Kurangi kepadatan saat penjelasan lapisan tanah/batuan dan mekanisme muka air tanah.
+- Pada penutup, buat resolusi yang tenang; musik baru fade setelah kalimat terakhir selesai.
 
 **Prompt musik:**
 
-> Create a subtle instrumental background track for a vertical 9:16 Indonesian educational documentary short about water cycle and drought. Use a warm, curious, calm, modern minimal sound with soft plucks, muted keys, and a light atmospheric pad. Moderate steady tempo, restrained pulse, no vocals, no heroic orchestral build, no dramatic risers, no heavy bass drops, and no distracting lead melody. Keep space for a clear spoken Indonesian narrator. Slightly reduce density during technical explanations about groundwater and pumping, add only a gentle rhythmic lift during the comparison of water sources (sea, groundwater, river), then resolve calmly at the final line. Provide clean edit points and a natural short ending.
+> Create a subtle instrumental background track for a vertical 9:16 Indonesian educational documentary short about why a well can remain dry after heavy rain. Use a calm, curious, modern minimal sound with soft muted keys, gentle plucks, and a light atmospheric pad. Keep a moderate steady tempo and restrained pulse. No vocals, no dramatic trailer build, no risers, no heavy bass drops, and no distracting lead melody. Leave generous space for a clearly spoken Indonesian narration. Slightly lift the rhythm during the explanation of surface runoff, then reduce musical density during the groundwater layers and pumping explanation. Resolve naturally and calmly after the final narration line.
 
 ## Ambience
 
-- Gunakan ambience hujan hanya pada adegan hujan di jalan/aspal jika footage memerlukannya.
-- Ambience air mengalir hanya pada adegan sungai dan sumber air.
-- Jangan menumpuk ambience laut, hujan, sungai, dan pompa secara bersamaan.
-- Hentikan atau fade ambience saat lokasi visual berubah.
-- Ambience harus rendah dan tidak menutupi narasi Riko.
+- Adegan hujan/jalan: gunakan ambience hujan yang sesuai dengan footage; sesuaikan perspektif dan intensitas dengan jarak kamera.
+- Adegan penampang bawah tanah: umumnya tanpa ambience realistis. Jangan menambahkan suara gemericik seolah-olah air tanah mengalir seperti sungai.
+- Adegan pompa: gunakan suara pompa hanya jika footage benar-benar memperlihatkan pompa aktif dan suara sumbernya sesuai. Jika memakai diagram, SFX pompa opsional dan sangat halus.
+- Hentikan atau fade ambience saat konteks visual berubah.
+- Jangan menumpuk hujan, limpasan, suara bawah tanah, dan pompa sekaligus.
+- Ambience selalu berada di bawah narasi dan tidak wajib hadir di setiap adegan.
 
 ## SFX umum
 
-- SFX tidak wajib di setiap adegan. Jika suara yang sesuai tidak tersedia atau tidak memberi nilai informasi, lebih baik tidak digunakan.
-- Jika SFX digunakan, pilih suara alami dengan level rendah dan sinkronkan dengan objek yang benar-benar terlihat.
-- Tidak ada pemicu SFX wajib yang saat ini harus mengikuti kata tertentu.
-- Jika kelak SFX terikat kata/frasa ditambahkan, tentukan pemicu dan posisi persisnya terlebih dahulu di arahan-video.md.
+- SFX tidak wajib. Prioritaskan suara alami dari footage jika bersih dan relevan.
+- Hindari whoosh pada setiap cut, impact dramatis, bunyi gelembung, atau suara air sintetis yang memberi gambaran ilmiah keliru.
+- Jika memakai SFX pompa, gunakan hanya ketika pompa terlihat aktif; jangan menambahkan bunyi pompa pada visual yang tidak menampilkan pompa.
+- Jangan menambahkan SFX yang terikat kata/frasa tanpa pemicu yang disetujui di storyboard.
+- Tidak ada SFX yang harus dipaksakan pada setiap adegan.
 
-## Gerak dan transisi per adegan
+## Gerak dan audio per adegan
 
-### Adegan 1 — Paradoks siklus air
+### Adegan 1 — Hook
 
-**Pemicu:** “Air di Bumi terus berputar. Lalu, kenapa manusia masih bisa mengalami kekeringan?”
+**Pemicu narasi:** “Hujan deras, tapi sumur masih kering. Kok bisa?”
 
-**Gerak:**
-- Mulai dengan close-up tekstur tanah kering (Foto B), lalu cut ke aliran air sungai (Foto A).
-- Pada aliran air, gunakan gerak asli footage; jangan menambah pan/zoom digital yang menciptakan kedalaman palsu.
-- Cut kembali singkat ke lokasi kering (Foto B) pada kalimat “kekeringan”.
-- Teks layar “AIR TERUS BERPUTAR?” muncul dengan fade halus, satu baris, maksimal empat kata.
+- Mulai dari gerak alami hujan pada footage. Hindari mempercepat atau memperbanyak butir hujan secara artifisial.
+- Cut ke visual sumur kering/ilustrasi sumur; tahan cukup lama agar kontras terbaca.
+- Jika menggunakan penampang 2.5D, tampilkan garis muka air di bawah jangkauan sumur dengan gerak minimal.
+- Musik masuk lembut setelah kata pertama mulai terdengar.
+- Ambience hujan mengikuti footage dan berhenti/fade saat berpindah ke visual sumur.
+- Jangan menambahkan efek suara dramatis saat kata “kering”.
 
-**Musik latar:** Musik masuk lembut setelah kata pembuka mulai terdengar, intensitas rendah.
+### Adegan 2 — Hujan tidak otomatis masuk ke cadangan
 
-**Ambience:** Tidak diperlukan pada adegan ini.
+**Pemicu narasi:** “Karena air hujan yang jatuh tidak otomatis masuk ke cadangan air tanah.”
 
-**SFX umum:** Tidak ada.
+- Mulai dari permukaan penampang; kamera bergerak turun secara perlahan.
+- Perlihatkan jalur air yang bercabang: sebagian mengalir di permukaan, sebagian meresap ke tanah terbuka.
+- Gerakkan panah dengan jeda agar dua jalur mudah dibedakan.
+- Musik tetap stabil dan tipis; tidak perlu SFX tambahan.
+- Jangan membuat semua air bergerak ke zona air tanah.
 
-**Sinkronisasi dan mixing:** Narasi Riko paling depan. Musik berada jauh di bawah narasi. Tidak ada SFX yang menutupi konsonan kata “kekeringan”.
+### Adegan 3 — Limpasan dari jalan dan atap
 
-### Adegan 2 — Air tersimpan di tempat berbeda
+**Pemicu narasi:** “Kalau hujan jatuh di jalan atau atap, airnya cenderung mengalir di permukaan, bukan meresap ke tanah.”
 
-**Pemicu:** “Masalahnya, air yang ada di Bumi tidak semuanya bisa langsung kita gunakan. Sebagian berada di laut, sebagian tersimpan jauh di bawah tanah, dan sebagian lagi mengalir di sungai.”
+- Pada footage aspal, pertahankan gerak air asli dan gunakan pan mengikuti aliran secara singkat bila framing memungkinkan.
+- Pada penampang, animasikan air bergerak menyamping di atas permukaan kedap; hentikan jalur resapan tepat di bawah bagian kedap.
+- Jika menampilkan tanah terbuka sebagai pembanding, tunjukkan sebagian air dapat meresap di sana.
+- Musik boleh mendapat sedikit dorongan ritmis saat jalur limpasan terlihat, lalu kembali stabil.
+- Ambience hujan hanya selama footage hujan; fade saat masuk ke diagram.
+- Hindari SFX whoosh atau suara saluran yang tidak berasal dari footage.
 
-**Gerak:**
-- Tiga cut bersih: laut (Foto C) → sumur/air tanah (Foto D) → sungai (Foto A).
-- Pada skema penampang tanah 2D, gerakkan kamera perlahan dari permukaan ke lapisan bawah tanah. Panah air hujan meresap ditampilkan perlahan, satu per satu.
-- Teks layar “LAUT • AIR TANAH • SUNGAI” muncul sebagai satu baris, maksimal empat kata per tampilan.
+### Adegan 4 — Infiltrasi melewati lapisan tanah dan batuan
 
-**Musik latar:** Musik stabil, intensitas rendah-ke-sedang.
+**Pemicu narasi:** “Air yang meresap pun masih harus melewati lapisan tanah dan batuan sebelum menambah cadangan air di bawah tanah. Kecepatannya berbeda-beda. Di beberapa lapisan batuan, air bahkan bergerak sangat lambat.”
 
-**Ambience:** Ambience air laut sangat tipis pada shot laut; hilang saat berganti ke sumur dan sungai.
+- Gunakan penampang 2.5D yang sama; kamera mengikuti jalur resapan dari atas ke bawah.
+- Animasi air bergerak bertahap melewati lapisan. Pada lapisan yang digambarkan lebih sulit dilalui, perlambat gerak secara halus.
+- Jangan membuat air menembus batuan secara instan atau mengalir seperti pipa.
+- Saat narator menyebut “Kecepatannya berbeda-beda”, tampilkan dua jalur dengan laju visual berbeda secara kualitatif.
+- Saat “sangat lambat”, tahan gerak sejenak; jangan menampilkan angka waktu atau hitung mundur.
+- Kurangi kepadatan musik agar penjelasan mudah dipahami. Tidak perlu ambience bawah tanah atau SFX tetesan.
 
-**SFX umum:** Tidak ada.
+### Adegan 5 — Pengambilan air dan penurunan muka air tanah
 
-**Sinkronisasi dan mixing:** Setiap cut mengikuti urutan kata narator. Musik tidak boleh mendahului penjelasan sehingga memberi kesimpulan sebelum narator menyatakannya.
+**Pemicu narasi:** “Air tanah juga terus diambil lewat sumur. Kalau pengambilannya lebih cepat daripada air yang masuk kembali ke lapisan penyimpan itu, tinggi air tanah bisa turun sampai airnya tidak lagi terjangkau dari sumur.”
 
-### Adegan 3 — Hujan berkurang
+- Tampilkan pompa dan pipa pada penampang; alirkan air ke atas hanya ketika pengambilan disebut.
+- Ketika perbandingan pengambilan dan pengisian dijelaskan, tampilkan pengisian yang tetap berlangsung tetapi lebih kecil daripada air yang diambil.
+- Turunkan garis muka air tanah secara bertahap dan jelas, sampai berada di bawah titik jangkauan sumur.
+- Jangan membuat muka air turun mendadak atau menghilang seluruhnya.
+- Jika footage pompa aktif digunakan, ambience/SFX pompa harus berasal dari atau cocok dengan visual tersebut. Pada diagram murni, suara pompa boleh dihilangkan.
+- Musik stabil dan lebih tipis; narasi harus paling jelas.
 
-**Pemicu:** “Ketika hujan jauh berkurang selama berminggu-minggu atau berbulan-bulan, aliran sungai dan isi waduk bisa menurun. Air tanah juga lebih sedikit mendapat tambahan dari hujan yang meresap ke dalam tanah.”
+### Adegan 6 — Penutup dan tiga faktor
 
-**Gerak:**
-- Tampilkan sungai/waduk dengan permukaan rendah (Foto B) cukup lama agar terbaca.
-- Pada skema 2D, panah air hujan meresap ke tanah dibuat lebih sedikit (kurangi jumlah panah), bukan dihilangkan total.
-- Garis muka air tanah pada skema diturunkan sedikit untuk menunjukkan berkurangnya cadangan.
-- Teks layar “CADANGAN AIR BERKURANG” muncul sebagai satu baris.
+**Pemicu narasi:** “Jadi, hujan deras tidak menjamin sumur langsung terisi. Yang menentukan juga berapa banyak air yang meresap, seberapa cepat cadangan terisi, dan seberapa banyak air yang diambil.”
 
-**Musik latar:** Musik sedikit menurun intensitas untuk menciptakan suasana ketenangan yang menyendiri, mencerminkan berkurangnya air.
+- Tampilkan kembali penampang yang sama dalam komposisi ringkas.
+- Sorot secara bergantian: jalur resapan, zona penyimpan air tanah, dan pipa pengambilan. Jangan membuat ketiganya menyala bersamaan jika mengganggu keterbacaan.
+- Tahan visual pada rangkuman tiga faktor, lalu kembali ke sumur pada shot akhir.
+- Kurangi gerak kamera menjelang akhir.
+- Musik menyelesaikan frasa secara tenang dan fade setelah narasi selesai.
+- Ambience hujan hanya boleh kembali jika shot akhir memang kembali ke footage hujan; jangan menambahkan suara hujan pada diagram.
 
-**Ambience:** Tidak diperlukan.
+## Sinkronisasi dan mixing
 
-**SFX umum:** Tidak ada.
+### Sinkronisasi
+- Jadikan narasi final hasil TTS sebagai acuan waktu tunggal.
+- Ikuti urutan dan kutipan pada arahan-video.md; jangan menggeser gerak utama ke kalimat sebelum pemicunya.
+- Gerak air, panah, pompa, dan garis muka air harus dimulai ketika narator menjelaskan proses terkait.
+- Gunakan jeda alami narator untuk menahan diagram atau melakukan transisi.
+- Jangan menetapkan timestamp sebelum audio final tersedia.
+- Jika durasi audio berubah, sesuaikan panjang shot dan kecepatan transisi; jangan mempercepat narasi atau menghapus klaim.
 
-**Sinkronisasi dan mixing:** Gerak pada skema disesuaikan dengan kalimat tentang hujan dan resapan. Narasi tetap dominan.
+### Prioritas mixing
+1. **Narasi:** paling jelas, stabil, tanpa clipping, dan dapat dipahami melalui speaker ponsel.
+2. **Musik:** berada di bawah narasi; lakukan ducking ketika narasi aktif, terutama pada penjelasan teknis.
+3. **Ambience:** hanya hadir ketika sesuai dengan lokasi visual; level rendah.
+4. **SFX:** seperlunya, singkat, dan hanya jika menambah pemahaman.
 
-### Adegan 4 — Permukaan kedap
+Jangan menetapkan angka dB sebelum mendengar audio dan menguji hasil mix pada speaker ponsel serta headphone. Periksa agar musik/ambience tidak menutupi konsonan atau istilah penting.
 
-**Pemicu:** “Keadaan bisa semakin sulit ketika banyak lahan berubah menjadi jalan dan bangunan. Air hujan lebih cepat mengalir ke saluran dan sungai, sehingga kesempatan untuk meresap ke tanah berkurang.”
+## Gerbang pemeriksaan T08
 
-**Gerak:**
-- Hujan jatuh di aspal (Foto E), close-up air mengalir di tepi jalan (Foto F).
-- Pan pendek mengikuti air menuju saluran.
-- Pada skema 2D, panah limpasan lebih menonjol daripada panah resapan. Panah resapan berkurang jumlahnya.
-- Teks layar “AIR LEBIH BANYAK MENGALIR” muncul sebagai satu baris.
+- [x] Arahan mengikuti enam bagian naskah master.
+- [x] Dokumen teknis melengkapi storyboard, bukan mengganti kutipan atau urutan adegan.
+- [x] Gerak penampang 2.5D konsisten dan diberi batasan sebagai ilustrasi.
+- [x] Musik, ambience, SFX, sinkronisasi, dan mixing memiliki instruksi yang relevan.
+- [x] Tidak ada timestamp atau angka audio yang dikarang sebelum media tersedia.
+- [ ] TTS terbaru sudah tersedia dan didengarkan.
+- [ ] Aset footage/ilustrasi aktual sudah diperiksa.
+- [ ] Uji sinkronisasi dan hasil mixing sudah dilakukan.
 
-**Musik latar:** Musik sedikit meningkat intensitas untuk mencerminkan eskalasi masalah.
-
-**Ambience:** Ambience hujan pada shot hujan di aspal, fade saat berganti ke skema.
-
-**SFX umum:** Tidak ada.
-
-**Sinkronisasi dan mixing:** Ambience hujan turun dan ambience lainnya masuk secara halus saat berpindah shot. Narasi tetap dominan.
-
-### Adegan 5 — Pemompaan air tanah
-
-**Pemicu:** “Belum lagi air tanah yang terus dipompa. Kalau air yang diambil lebih banyak daripada yang masuk kembali, permukaan air tanah bisa terus turun sampai sumur mengering.”
-
-**Gerak:**
-- Dokumentasi pompa/sumur (Foto G), close-up pompa aktif.
-- Lanjutkan dengan skema penampang; garis muka air tanah turun perlahan saat pompa aktif.
-- Ikon pompa muncul pada skema saat kata “dipompa” diucapkan.
-- Teks layar “DIAMBIL LEBIH CEPAT” muncul sebagai satu baris.
-
-**Musik latar:** Musik stabil, intensitas rendah agar definisi istilah terdengar jelas.
-
-**Ambience:** Tidak diperlukan pada skema konseptual.
-
-**SFX umum:** Tidak ada.
-
-**Sinkronisasi dan mixing:** Garis muka air turun sinkron dengan kalimat tentang pemompaan. Ikon pompa aktif setelah kalimat “air tanah yang terus dipompa” terbaca.
-
-### Adegan 6 — Pencemaran
-
-**Pemicu:** “Ada satu masalah lagi: pencemaran. Air memang tetap berputar, tetapi air yang tercampur limbah belum tentu aman digunakan.”
-
-**Gerak:**
-- Tampilkan contoh pencemaran yang konteksnya terdokumentasi (Foto H) atau sampah terlihat.
-- Tutup dengan pengambilan sampel kualitas air (Foto I).
-- Close-up sampel air; transisi sederhana ke petugas mengambil sampel.
-- Teks layar “KUALITAS AIR JUGA PENTING” muncul sebagai satu baris.
-
-**Musik latar:** Musik sedikit lebih ringan dan tenang untuk membedakan kualitas dari kuantitas.
-
-**Ambience:** Tidak diperlukan.
-
-**SFX umum:** Tidak ada.
-
-**Sinkronisasi dan mixing:** Cut dari contoh pencemaran ke pengambilan sampel mengikuti urutan kalimat narator. Narasi tetap dominan.
-
-### Adegan 7 — Penutup
-
-**Pemicu:** “Jadi, kekeringan bukan berarti air di Bumi menghilang. Persoalannya adalah air bersih tidak selalu tersedia di tempat dan waktu ketika kita membutuhkannya.”
-
-**Gerak:**
-- Kembali ke footage air mengalir (Foto A), lalu tutup pada sumber air yang tenang.
-- Kurangi gerak, tahan frame saat simpulan disampaikan.
-- Teks layar “AIR BERSIH SAAT DIBUTUHKAN” muncul sebagai satu baris.
-
-**Musik latar:** Musik turun perlahan menjelang kalimat penutup selesai, lalu fade pendek.
-
-**Ambience:** Ambience air mengalir rendah pada shot akhir.
-
-**SFX umum:** Tidak ada.
-
-**Sinkronisasi dan mixing:** Musik fade setelah kalimat terakhir, bukan sebelum. Narasi tetap paling jelas hingga akhir video.
-
-## Sinkronisasi, mixing, dan pemeriksaan teknis
-
-### Urutan prioritas mixing
-
-1. **Narasi Riko:** paling jelas, stabil, tanpa clipping, dan seluruh kata mudah dipahami.
-2. **Musik:** selalu di bawah narasi; lakukan ducking otomatis/manual ketika narasi aktif dan lebih banyak diturunkan pada istilah teknis.
-3. **Ambience:** hanya mengisi ruang saat konteks visual sesuai; level rendah dan tidak wajib berlanjut saat diagram.
-4. **SFX:** aksen seperlunya, singkat, tidak menarik perhatian melebihi informasi utama. Hapus SFX yang tidak menambah pemahaman.
-
-Jangan menetapkan angka dB final sebelum mendengar audio dan memeriksa materi sumber. Atur berdasarkan keterbacaan narasi pada speaker ponsel dan headphone.
-
-### Sinkronisasi relatif
-
-- Gunakan kutipan dan pemicu adegan pada arahan-video.md sebagai sumber urutan.
-- Letakkan gerak utama pada kalimat yang menjelaskan aksi tersebut, bukan pada kalimat sebelumnya.
-- Gunakan jeda alami narator untuk menahan diagram atau membiarkan ambience berubah.
-- Timing akhir baru ditetapkan setelah audio final tersedia. Estimasi durasi tidak boleh dipakai sebagai timestamp frame-level.
-- Jika durasi audio final berbeda, sesuaikan panjang shot/gerak tanpa mempercepat narasi atau mengubah urutan fakta.
-
-### Checklist audit T08
-
-- [x] Format vertikal 9:16 dan orientasi tercantum pada instruksi prompt.
-- [x] Dokumen melengkapi, bukan mengulang, storyboard dan prompt pada arahan-video.md.
-- [x] Tujuh adegan memiliki arahan gerak dan audio yang relevan.
-- [x] Musik memiliki karakter, tempo, intensitas, kontinuitas, perubahan, dan titik akhir.
-- [x] Ambience dan SFX umum memiliki konteks serta batas penggunaan.
-- [x] Tidak ada SFX yang dibuat wajib pada kata tertentu tanpa pemicu di arahan-video.md.
-- [x] Sinkronisasi mengikuti kalimat/aksi; timestamp final ditunda sampai audio tersedia.
-- [x] Mixing memprioritaskan narasi dan tidak menetapkan angka level tanpa pengujian.
-- [x] Preferensi dokumenter dan diagram sederhana dipertahankan; tidak memaksakan 3D.
-- [x] Tidak mengklaim audio/visual/video telah digenerate atau diperiksa.
-- [ ] Uji sinkronisasi hasil render dan kualitas audio final belum dilakukan; berada di luar audit dokumen T08 dan memerlukan media final serta pemeriksaan operator.
-
-**Hasil pemeriksaan dokumen T08:** LULUS untuk kelengkapan arahan tertulis per adegan, konsistensi dengan storyboard/naskah, rancangan musik/ambience/SFX, sinkronisasi relatif, dan mixing. Status ini tidak menyatakan media sudah dibuat atau diuji.
+**Status T08:** DRAF TEKNIS TERSELARAS, BELUM LULUS PRA-GENERATE. Kelulusan dokumen tidak berarti audio, aset, atau video telah dibuat maupun diuji.
