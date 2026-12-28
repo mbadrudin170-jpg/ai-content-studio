@@ -17,7 +17,7 @@
 - Menyelaraskan kerangka, TTS AI Studio, TTS ElevenLabs, dan kutipan storyboard. Arahan visual diarahkan ke footage dokumenter dan diagram sederhana, bukan animasi 3D kompleks.
 
 ### Pemeriksaan dan hasil
-- Naskah master berisi 222 kata narasi, tidak termasuk label segmen.
+- Naskah master berisi 227 kata narasi, tidak termasuk label segmen.
 - Teks TTS ElevenLabs dan gabungan bagian Text AI Studio sama persis dengan naskah master setelah label fungsi dipisahkan.
 - Kerangka memuat urutan penjelasan dan estimasi durasi sekitar 90–100 detik.
 - Kutipan storyboard diselaraskan dengan narasi terbaru; prompt footage/keyframe per adegan masih belum lengkap sehingga T07 tetap GAGAL.
