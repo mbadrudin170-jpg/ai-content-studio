@@ -23,3 +23,27 @@ Buat video animasi 3D menggunakan Blender dengan ketentuan:
 Buat satu kode FFmpeg untuk memeriksa kelengkapan dan urutan frame, menggabungkan seluruh gambar tanpa jeda atau duplikasi, memasukkan audio TTS, serta menghasilkan satu video MP4 utuh dengan durasi dan sinkronisasi yang tepat.
 
 Sediakan file Blender, skrip animasi, kode Colab untuk rendering per bagian, dan satu kode final untuk penggabungan video beserta audio. Validasi kelancaran animasi dan hasil akhir sebelum menyatakan selesai.
+
+gunakan seperti ini agar otomatis lewati jika sudah ada jika rendering pakai google colab
+
+```py
+import os
+from google.colab import drive
+
+if not os.path.exists("/content/drive/MyDrive"):
+    drive.mount("/content/drive")
+
+if not os.path.exists("/content/bv/bin/python"):
+    print("Memasang Blender & dependensi...")
+    !apt-get -qq install -y libxi6 libxrender1 libxkbcommon0 libsm6 > /dev/null
+    !pip install -q uv
+    !uv venv -q --clear -p 3.13 /content/bv
+    !uv pip install -q -p /content/bv bpy==5.2.6
+    print("Selesai terpasang!")
+else:
+    print("Blender (/content/bv) sudah siap, melewati instalasi.")
+
+KERJA = "/content/drive/MyDrive/tes_4detik"
+!mkdir -p {KERJA}/frames
+
+```
