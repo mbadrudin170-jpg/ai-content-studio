@@ -41,6 +41,10 @@ Skill ini tidak menetapkan video panjang sebagai master wajib. Clipping dari mat
 
 Jangan mengasumsikan durasi, rasio, platform, atau gaya visual. Tentukan sesuai topik, audiens, kedalaman materi, dan alat yang digunakan. Bahasa Indonesia dan satu pembicara adalah default, kecuali pengguna menentukan lain.
 
+## Posisi subtitle/caption
+
+Untuk video panjang, tempatkan subtitle/caption pada zona 10–20% bagian terbawah frame (rentang diukur dari tepi bawah ke arah atas). Jaga keterbacaan dan hindari tombol/UI platform serta elemen visual penting. Jangan menerapkan posisi Shorts 30–40% bagian terbawah pada video panjang.
+
 ## Alur produksi
 
 ### 1. Tetapkan brief
