@@ -480,19 +480,25 @@ Kategori ditetapkan berdasarkan **fokus utama cerita**. Satu video boleh memilik
 | --------------------------------------- | -------------: | -------------- | -------------- |
 | Penayangan (28 hari)                    |          1.289 | Tidak tersedia | Tidak tersedia |
 | Penayangan (2 jam pertama)              |            705 | Tidak tersedia | Tidak tersedia |
+| Penayangan (24 jam pertama)           |                     1.291 | Tidak tersedia | Tidak tersedia |
 | Penayangan tak dilewati                 | Tidak tersedia | Tidak tersedia | Tidak tersedia |
 | Waktu tonton                            | Tidak tersedia | Tidak tersedia | Tidak tersedia |
 | Rata-rata durasi tonton                 | Tidak tersedia | Tidak tersedia | Tidak tersedia |
 | Rata-rata persentase ditonton (28 hari) |         43,53% | Tidak tersedia | Tidak tersedia |
+| Rata-rata persentase ditonton (24 jam)|                     43,53% | Tidak tersedia | Tidak tersedia |
 | Tetap menonton (2 jam)                  |         52,31% | Tidak tersedia | Tidak tersedia |
+| Tetap menonton (24 jam)               |                     51,13% | Tidak tersedia | Tidak tersedia |
 | Suka                                    |      7 (0,54%) | Tidak tersedia | Tidak tersedia |
+| Suka (24 jam pertama)                 |                          7 | Tidak tersedia | Tidak tersedia |
 | Komentar / berbagi / subscriber         |      0 / 0 / 0 | Tidak tersedia | Tidak tersedia |
 
 **Demografi penonton:** Gender: **Tidak tersedia**. Kelompok usia: **Tidak tersedia**. Data ini hanya tersedia pada level kanal (bagian 3.1), bukan per video.
 
-**Pembacaan data:** Tingkat tetap menonton 52,31% pada 2 jam pertama merupakan yang terendah pada sembilan Shorts. Rata-rata persentase ditonton 43,53% (28 hari) juga relatif rendah. Judul memiliki rentang waktu yang kuat sebagai pemancing rasa ingin tahu, tetapi pembukaan harus segera menjelaskan konflik dan memastikan cerita memenuhi janji judul. Nilai 51,21% pada versi awal merujuk snapshot sebelumnya.
+**Pembacaan data:** Tingkat tetap menonton 52,31% pada 2 jam pertama merupakan yang terendah pada sembilan Shorts. Rata-rata persentase ditonton 43,53% (28 hari) juga relatif rendah. Judul memiliki rentang waktu yang kuat sebagai pemancing rasa ingin tahu, tetapi pembukaan harus segera menjelaskan konflik dan memastikan cerita memenuhi janji judul. Pada jendela 24 jam pertama (snapshot 28 Des 2026, 12:29 WIB) penayangan 1.291, rata-rata persentase ditonton 43,53%, tetap menonton 51,13%, suka 7, dan subscriber 0. Nilai 51,21% pada versi awal merujuk snapshot sebelumnya.
 
 **Data 14 jam pertama (20.05 WIB):** 1.291 penayangan, 4,95 jam waktu tonton, rata-rata durasi 00:25, retensi 43,53%, tetap menonton 51,13%, 7 suka, dan 0 subscriber bersih. Gender dan usia per video: **Tidak tersedia**; hanya data tingkat kanal tersedia.
+
+**Data 24 jam pertama (28 Desember 2026, 12:29 WIB):** 1.291 penayangan, 613 penayangan tak dilewati, rata-rata durasi 00:25, rata-rata persentase ditonton 43,53%, tetap menonton 51,13%, 7 suka, dan 0 subscriber bersih. Gender dan usia per video: **Tidak tersedia**; hanya data tingkat kanal tersedia.
 
 **Pola perbaikan yang perlu diuji:**
 
@@ -672,9 +678,9 @@ Catatan: snapshot 20.05 WIB menyediakan perbandingan normalisasi pada **14 jam p
 **Dipublikasikan:** 24 Desember 2026, 03:24
 
 - Penayangan: **0**.
-- Tayangan (impressions): **87** pada snapshot 20.05 WIB; laporan bagian 3 mencantumkan **85**. Selisih 2 belum dapat dijelaskan; keduanya dengan 0 penayangan dan CTR 0,00%.
+- Tayangan (impressions): **87** pada snapshot 20.05 WIB; laporan bagian 3 dan audit terbaru (28 Des 2026, 12:29 WIB, jendela 24 jam pertama) mencantumkan **85**. Selisih 2 belum dapat dijelaskan; keduanya dengan 0 penayangan dan CTR 0,00%.
 - Rasio klik-tayang dari tayangan: **0,00%**.
-- Jendela: 14 jam pertama pasca-publikasi; data 28 hari per video tidak tersedia.
+- Jendela: 24 jam pertama pasca-publikasi (audit terbaru); data 28 hari per video tidak tersedia.
 - Gender penonton: **Tidak tersedia**.
 - Kelompok usia penonton: **Tidak tersedia**.
 
@@ -786,7 +792,7 @@ Katalog ini menghubungkan statistik Analytics dengan bahan produksi asli. Judul 
 | Kisah perjalanan dan kehidupan manusia           | Berangkat Haji, Baru Pulang 29 Tahun Kemudian!                                   | `RMfxk30WyXs` | Bahan pembelajaran perbaikan; rata-rata 43,53% (28 hari); tetap menonton 52,31% (2 jam); 1.289 (28 hari); 705 (2 jam)                                     | Belum ditemukan di repo; cari dengan judul/ID                                                                                                |
 | Video panjang (belum bernilai)                   | Proklamasi 17 Agustus 1945: Soekarno Baca Naskah di Pegangsaan Timur (panjang)   | `xccbKc3umx4` | 0 penayangan; 87 impressions; CTR 0,00%                                                                                                                   | `konten-sudah-produksi/video_short/proklamasi-1945/` (naskah panjang)                                                                        |
 
-**Catatan snapshot:** Angka "tetap menonton" pada katalog ini memakai 2 jam pertama dari snapshot 27 Des 2026 08.20 WIB; rata-rata ditonton memakai jendela yang tercantum. Data suka/subscriber berasal dari snapshot interaksi sebelumnya dan bukan total kanal 146 suka/1 komentar/3 berbagi. Untuk semua entri, Gender penonton: **Tidak tersedia**; Kelompok usia penonton: **Tidak tersedia**. Data demografi per video tetap tidak tersedia.
+**Catatan snapshot:** Angka "tetap menonton" pada katalog ini memakai 2 jam pertama dari snapshot 27 Des 2026 08.20 WIB; rata-rata ditonton memakai jendela yang tercantum. Data suka/subscriber berasal dari snapshot interaksi sebelumnya dan bukan total kanal 146 suka/1 komentar/3 berbagi. Snapshot terbaru 28 Des 2026, 12:29 WIB (jendela 24 jam pertama per video) telah ditambahkan ke statistik tiap kategori pada bagian 4. Untuk semua entri, Gender penonton: **Tidak tersedia**; Kelompok usia penonton: **Tidak tersedia**. Data demografi per video tetap tidak tersedia.
 
 **Panduan pemilihan rujukan:**
 
