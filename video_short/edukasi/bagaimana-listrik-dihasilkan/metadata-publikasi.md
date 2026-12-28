@@ -48,7 +48,7 @@ Sekitar 60–75 detik. Durasi final mengikuti hasil pembacaan suara dan ruang vi
 
 ## Caption
 
-Teks caption pra-produksi tersedia di `subtitle-caption.md` (227 kata, 57 unit, maksimal empat kata per baris). Kata dan tanda baca telah dicocokkan dengan naskah master serta kedua file TTS. Dokumen belum memiliki timestamp; sinkronisasi aktual menunggu audio final dan pemeriksaan pengguna/operator. Posisi vertikal final juga menunggu penyelesaian perbedaan safe-zone pada arahan visual dan skill video pendek.
+Teks caption pra-produksi tersedia di `subtitle-caption.md` (227 kata, 70 unit, maksimal empat kata per baris). Kata dan tanda baca telah dicocokkan dengan naskah master serta kedua file TTS. Dokumen belum memiliki timestamp; sinkronisasi aktual menunggu audio final dan pemeriksaan pengguna/operator. Posisi vertikal final juga menunggu penyelesaian perbedaan safe-zone pada arahan visual dan skill video pendek.
 
 ## Bahasa
 
