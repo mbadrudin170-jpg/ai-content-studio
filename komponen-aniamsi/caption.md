@@ -1,0 +1,1 @@
+Caption menggunakan satu baris, dengan posisi antara 30%–40% dari bawah layar untuk animasi 6:19.
