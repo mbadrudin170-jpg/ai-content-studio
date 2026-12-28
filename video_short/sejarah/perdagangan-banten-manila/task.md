@@ -7,11 +7,12 @@
 - **Format:** YouTube Shorts mandiri
 - **Playlist:** Sejarah Nusantara
 - **Folder:** `video_short/sejarah/perdagangan-banten-manila/`
-- **Status keseluruhan:** BERJALAN — belum siap generate (`naskah.md` dan `metadata-publikasi.md` belum tersedia; T02 putaran riset kedua belum dilakukan)
-- **Task berikutnya:** T04 — susun draf `naskah.md` berdasarkan `kerangka.md` dan `riset-sumber.md`; setelah draf tersedia, ulangi T02 riset tambahan dan sampaikan rekomendasi pengayaan sebelum audit naskah final.
-- **Task terhambat:** T02 putaran riset kedua (menunggu draf T04); T04 `naskah.md` belum tersedia; T06–T08, T16, dan T19 menunggu naskah final.
+- **Peta task aktif:** T00–T08 dan T16. Produksi media, editing, dan publikasi berada di luar peta task.
+- **Status keseluruhan:** BERJALAN
+- **Task berikutnya:** T04 — susun draf naskah.md berdasarkan kerangka.md dan riset-sumber.md; setelah draf tersedia, ulangi T02 untuk riset tambahan dan sampaikan rekomendasi pengayaan.
+- **Task terhambat:** T02 putaran tambahan menunggu draf T04; T06–T08 dan T16 menunggu naskah final.
 - **Dibuat:** 2026-12-28
-- **Terakhir diperbarui:** 2026-12-28 (Asia/Jakarta)
+- **Terakhir diperbarui:** 28 Desember 2026 (Asia/Jakarta)
 - **Audit terakhir:** T02 riset awal diperbarui pada 2026-12-28 (Asia/Jakarta) setelah PDF penuh artikel BRIN berhasil dibaca (menurut catatan kerja; PDF tidak dapat dibuka langsung via webfetch dalam sesi ini karena content type application/pdf tidak didukung). Klaim Salamat 1678, dua kapal pada 3 Maret 1681, dan 50 bahar/sekitar 12,5 ton lada kini didukung artikel akademik yang merujuk Dagh Register; arah muatan dikoreksi. Entri arsip primer belum dibaca langsung. Pertentangan tanggal 18 Maret vs judul bagian April 1663 dan perbedaan tanggal peristiwa/entri 1678 dicatat. `/audit-konten` dieksekusi pada 2026-12-28 (Asia/Jakarta): `naskah.md` dan `metadata-publikasi.md` tidak ditemukan; kedua file TTS 0 byte (BELUM DIISI); `arahan-video.md` dan `arahan-animasi.md` BELUM DIISI; T02 putaran riset tambahan pasca-draf belum dilakukan karena draf naskah belum ada.
 
 ## Brief Singkat
@@ -26,28 +27,31 @@
 
 ## Daftar Task
 
-| ID  | Task                               | Status            | Bukti / pekerjaan berikutnya                                                                                                   |
-| --- | ---------------------------------- | ----------------- | ------------------------------------------------------------------------------------------------------------------------------ |
-| T00 | Persiapan folder dan task          | **SELESAI**       | Folder dan `task.md` tersedia; keberadaan diverifikasi. Lima artefak awal semuanya tersedia dan diverifikasi: `generate-video/arahan-video.md` (BELUM DIISI, hanya header), `generate-video/arahan-animasi.md` (BELUM DIISI, hanya header), `naskah-generate-audio/generate-aistudio.md` (0 byte, BELUM DIISI), `naskah-generate-audio/generate-elevenlabs.md` (0 byte, BELUM DIISI), `konsep-audio.md` (terisi, T05 SELESAI, voice Riko disetujui pengguna). Tidak ada file baru yang perlu dibuat. |
-| T01 | Brief, audiens, dan sudut cerita   | **SELESAI**       | Format Shorts, sudut perdagangan Banten–Manila, pesan utama, hook kerja, dan payoff dicatat di atas.                           |
-| T02 | Riset dan verifikasi fakta         | **SEDANG DIKERJAKAN** | `riset-sumber.md` tersedia dan terisi (K-01–K-12, S-01–S-06, arah komoditas, jejak pemeriksaan). Riset awal terstruktur baik, tetapi putaran riset kedua wajib setelah draf T04 belum dilakukan karena `naskah.md` belum ada; klaim riset belum dapat dicocokkan dengan naskah. Sumber utama S-01 PDF BRIN tidak dapat dibuka langsung via webfetch (content type application/pdf tidak didukung); verifikasi isi penuh bergantung konfirmasi pengguna/operator. Arsip primer Dagh Register belum dibaca langsung. |
-| T03 | Kerangka cerita                    | **SELESAI**       | `kerangka.md` tersedia. Alur mencakup hook Salamat 1678, arus berangkat/pulang, dua kapal berbeda pada 3 Maret 1681, gangguan pelayaran 1682, payoff, rujukan klaim, dan batas kepastian. |
-| T04 | Naskah master                      | **BELUM DIMULAI / BELUM TERSEDIA** | `naskah.md` tidak ditemukan di folder topik. File wajib untuk Shorts aktif belum tersedia; tidak ada subpemeriksaan naskah (format, akurasi, hook, alur, ejaan, tanda baca, kelayakan suara) yang dapat dilakukan sebelum file dibuat. Kerangka T03 selesai sehingga draf dapat disusun setelah riset. |
-| T05 | Konsep audio dan keputusan voice   | **SELESAI**       | `konsep-audio.md` telah diisi. Pengguna menyetujui Riko (Google AI Studio; Confident and clear; Deep). Audio belum digenerate/diuji; arahan delivery final diselaraskan setelah naskah tersedia. |
-| T06 | Naskah TTS per provider            | **TERTUNDA**      | Kedua file provider tersedia tetapi kosong (0 byte, BELUM DIISI). Menunggu naskah final; voice Riko sudah dipilih.               |
-| T07 | Arahan visual per adegan           | **BELUM DIISI**   | `generate-video/arahan-video.md` tersedia (103 byte, hanya header: Judul, Status, Panduan Kontinuitas, Struktur Adegan, Audit Sinkronisasi) tetapi BELUM DIISI. Menunggu naskah final dan T06 lulus. |
-| T08 | Arahan animasi dan audio pendukung | **BELUM DIISI**   | `generate-video/arahan-animasi.md` tersedia (107 byte, hanya header: Judul, Status, Gerak, Musik dan Ambience, SFX, Sinkronisasi dan Mixing) tetapi BELUM DIISI. Menunggu naskah final, T06, dan T07. |
-| T16 | Metadata publikasi                 | **BELUM TERSEDIA** | `metadata-publikasi.md` tidak ditemukan di folder topik. File wajib untuk Shorts aktif belum tersedia; tidak dapat disusun sebelum naskah final. |
-| T18 | Evaluasi performa dan pembelajaran | **TERTUNDA**      | Menunggu publikasi dan data Analytics pada jendela yang sesuai.                                                                |
-| T19 | Strategi respons penonton          | **TERTUNDA**      | Dikerjakan setelah T04 final; tanpa CTA paksa.                                                                                 |
+Status menggambarkan penyelesaian pekerjaan dokumen/keputusan sesuai kriteria skill manajemen-task-konten. Status SELESAI tidak menyatakan bahwa media telah dibuat atau diperiksa.
 
-## Strategi Respons Penonton (T19)
+| ID | Task | Status | Artefak atau bukti |
+|---|---|---|---|
+| `T00` | Persiapan folder dan task | **SELESAI** | Folder dan task.md tersedia. |
+| `T01` | Brief, audiens, dan sudut cerita | **SELESAI** | Brief, sudut perdagangan Banten–Manila, pesan utama, hook kerja, dan payoff tercatat. |
+| `T02` | Riset awal, tambahan, dan pengayaan temuan | **TERTUNDA** | Riset awal tersedia; putaran riset tambahan dilakukan setelah draf T04 tersedia. Batas sumber primer dan tanggal yang belum direkonsiliasi tetap dicatat. |
+| `T03` | Kerangka cerita | **SELESAI** | kerangka.md tersedia dengan arus komoditas, contoh pelayaran, konteks politik, dan batas klaim. |
+| `T04` | Draf, rekomendasi, dan audit naskah master | **BELUM DIMULAI** | naskah.md belum tersedia; susun draf berdasarkan kerangka dan riset. |
+| `T05` | Konsep audio dan keputusan voice | **SELESAI** | konsep-audio.md mencatat Riko sebagai voice yang disetujui. |
+| `T06` | Penyiapan input TTS | **TERTUNDA** | Siapkan input TTS setelah naskah master final. |
+| `T07` | Penyusunan storyboard | **TERTUNDA** | Susun storyboard tertulis setelah naskah final tersedia. |
+| `T08` | Penyusunan arahan animasi/audio | **TERTUNDA** | Susun arahan gerak/audio setelah storyboard tersedia. |
+| `T16` | Metadata publikasi | **TERTUNDA** | Siapkan metadata publikasi setelah naskah final tersedia. |
+## Aturan Status
 
-- **Alasan Like:** Belum ditetapkan; tentukan dari wawasan sejarah yang benar-benar diberikan naskah final.
-- **Alasan Subscribe:** Hubungkan dengan janji kanal menyajikan cerita sejarah Nusantara berbasis sumber.
-- **Pemicu komentar:** Belum ditetapkan; pilih pertanyaan yang relevan dan tidak mengundang spekulasi.
-- **Penempatan:** Putuskan setelah naskah final; komentar tersemat dapat digunakan bila lebih alami.
-- **Batasan:** Tidak memakai CTA paksa, engagement bait, kontroversi palsu, atau pertanyaan generik.
+- **BELUM DIMULAI:** pekerjaan belum dimulai atau dependensi belum tersedia.
+- **SEDANG DIKERJAKAN:** pekerjaan sedang berlangsung.
+- **PERLU AUDIT:** artefak dokumen sudah ada tetapi perlu diperiksa atau diselaraskan terhadap kriteria skill pemilik.
+- **GAGAL:** hasil dokumen sudah diperiksa tetapi belum memenuhi kriteria; jelaskan masalahnya.
+- **TERTUNDA:** pekerjaan belum dapat dilanjutkan karena dependensi atau keputusan yang belum tersedia; tulis penyebabnya.
+- **SELESAI:** kriteria pekerjaan dokumen/keputusan terpenuhi dan bukti dicatat.
+- **TIDAK BERLAKU:** task memang tidak dibutuhkan; tulis alasannya.
+
+Tidak ada status LULUS atau BELUM DIVERIFIKASI dalam peta task. Status task tidak digunakan untuk menilai media hasil produksi.
 
 ## Catatan Riset Awal dan Batas Kepastian
 
@@ -64,6 +68,9 @@
 
 ## Catatan Progres
 
+> Catatan progres lama di bawah adalah riwayat, bukan ketentuan aktif. Peta aktif hanya T00–T08 dan T16; audit media, pengujian audio, dan verifikasi aset bukan gerbang produksi.
+
+
 - **Status T02:** Riset awal selesai diperbarui. T02 tetap SEDANG DIKERJAKAN karena alur produksi mewajibkan putaran riset tambahan setelah draf naskah T04 tersedia.
 - **Pekerjaan berikutnya:** produksi media sesuai arahan yang telah dikunci, di luar peta task.
 - **Penghambat riset:** Entri primer Dagh Register belum dibaca langsung. Katalog ANRI menunjukkan nomor inventaris dan edisi yang dapat ditelusuri; viewer HathiTrust untuk jilid 1678/1681 tidak berhasil dibuka. Putaran riset kedua harus kembali memeriksa sumber dan memperkaya temuan setelah naskah draf ada.
@@ -75,8 +82,11 @@
 
 ## Aturan Penggunaan
 
-1. Baca dan sinkronkan `task.md` setiap kali ada progres, perubahan artefak, audit, keputusan, kegagalan, atau hambatan.
-2. Keberadaan file tidak membuktikan tugas lulus. Tandai `PERLU AUDIT` bila artefak sudah ada tetapi belum diperiksa.
-3. Jalankan `/audit-konten` sebelum generate.
-4. Teks caption dapat disiapkan di luar peta task atau sebagai bagian dari metadata.
-5. Semua gambar, audio, animasi, subtitle hasil produksi, proyek editing, dan video final disimpan di luar repository.
+1. Baca task.md sebelum melanjutkan pekerjaan pada konten.
+2. Sinkronkan status, bukti/path, hambatan, dependensi, ringkasan operasional, satu task berikutnya, dan tanggal Asia/Jakarta setiap kali ada perubahan atau progres, serta sebelum pekerjaan diakhiri.
+3. Jika riset atau naskah berubah, buka kembali hanya task dokumen turunan yang terdampak menjadi PERLU AUDIT.
+4. Ikuti urutan dan kriteria pada skill manajemen-task-konten serta skill pemilik tahap; jangan membuat gerbang baru.
+5. T05–T08 menyiapkan keputusan dan dokumen teks sesuai kebutuhan. Tidak ada kewajiban membuat atau menguji sampel audio, mendengarkan audio, mengaudit storyboard/animasi sebagai gerbang, atau memverifikasi ketersediaan aset sebelum produksi media.
+6. Produksi media, editing, caption final, dan publikasi berada di luar peta task. Task.md hanya melacak pekerjaan dokumen dan keputusan.
+7. T16 menyiapkan metadata dan teks caption bila diperlukan. Jangan mengklaim timing atau sinkronisasi media telah diperiksa hanya dari teks.
+8. Jangan menandai task selesai hanya karena file ada; pastikan kriteria dokumen/keputusan task terpenuhi.
