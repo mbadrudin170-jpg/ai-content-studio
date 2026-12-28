@@ -120,3 +120,41 @@ Tidak ditemukan perbedaan signifikan antar sumber. Semua sumber sepakat bahwa ma
 - Aman dinyatakan: magnet itu sendiri tidak menghasilkan listrik tanpa gerakan; listrik dihasilkan melalui induksi elektromagnetik ketika ada gerakan relatif antara magnet dan konduktor; Faraday menemukan prinsip ini pada 1831; generator menggunakan magnet untuk mengubah energi gerak menjadi listrik.
 - Harus diberi konteks: magnet adalah komponen dalam generator, bukan sumber listrik mandiri; tanpa gerakan relatif atau perubahan fluks magnetik, tidak ada arus yang dihasilkan; kecepatan gerakan memengaruhi besarnya arus tetapi bukan satu-satunya faktor (jumlah gulungan kawat, kekuatan magnet juga mempengaruhi).
 - Tidak boleh dinyatakan sebagai fakta: magnet 'menghasilkan' listrik dari tanpa gerakan; magnet statis dapat membangkitkan arus listrik; semua listrik berasal dari magnet (terdapat juga sumber lain seperti panel fotovoltaik, baterai, dll).
+
+## R-003 — Generator listrik dan hukum Faraday induksi elektromagnetik
+
+- ID pertanyaan: Q-003
+- Pertanyaan yang dijawab: "bagaimana generator listrik bekerja menurut hukum Faraday"
+- Format video: Video pendek
+- Folder konten: /home/mbadrudin170/ai-content-studio/video_short/edukasi/bagaimana-listrik-dihasilkan/
+- Tanggal riset: 2026-12-28
+- Status riset: Terverifikasi
+
+### Jawaban ringkas
+
+Generator listrik menginduksi emf dengan memutar koil dalam medan magnet, berdasarkan hukum Faraday induksi elektromagnetik. Emf diinduksi ketika fluks magnetik yang menembus koil berubah, dengan emf sebanding dengan jumlah lilitan dan laju perubahan fluks. Fluks magnetik dipengaruhi oleh kekuatan medan magnet, luas loop, dan orientasi loop terhadap medan. Ukuran fisik rotor saja tidak cukup untuk memprediksi keluaran generator; geometri dan desain juga berpengaruh.
+
+### Temuan dan bukti
+
+| ID    | Klaim/temuan                                                                               | Status      | Bukti dan batasan                                                                                                                                                                  |
+|-------|--------------------------------------------------------------------------------------------|-------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| F-001 | Generator menginduksi emf dengan memutar koil dalam medan magnet (hukum Faraday)           | Terverifikasi | OpenStax College Physics 23.5: generator listrik menginduksi emf dengan memutar koil dalam medan magnet. Prinsip umum generator, tidak semua konfigurasi sama.                        |
+| F-002 | Fluks magnetik dipengaruhi oleh medan magnet, luas loop, dan orientasi; emf sebanding dengan laju perubahan fluks dan jumlah lilitan | Terverifikasi | OpenStax University Physics Volume 2, 13.1: emf diinduksi ketika fluks magnetik berubah; sebanding dengan jumlah lilitan dan laju perubahan fluks; fluks dipengaruhi oleh medan, luas, sudut. |
+| F-003 | Ukuran rotor saja tidak cukup untuk memprediksi keluaran generator                        | Terverifikasi | Berdasarkan hukum Faraday (OpenStax): fluks bergantung pada luas loop dan orientasi, bukan hanya ukuran rotor; geometri dan desain mesin juga berpengaruh pada keluaran.                |
+
+### Perbedaan atau kekosongan bukti
+
+- Tidak ada perbedaan signifikan antar sumber tentang hukum Faraday dan prinsip generator.
+- Ukuran fisik rotor tidak disebutkan sebagai faktor tunggal dalam hukum Faraday; luas loop/geometri adalah salah satu unsur fluks.
+
+### Sumber
+
+1. OpenStax, **23.5 Electric Generators — College Physics**: https://openstax.org/books/college-physics/pages/23-5-electric-generators. Diakses 28 Desember 2026. Mendukung: F-001.
+2. OpenStax, **23.2 Faraday's Law of Induction: Lenz's Law — College Physics**: https://openstax.org/books/college-physics/pages/23-2-faradays-law-of-induction-lenzs-law. Diakses 28 Desember 2026. Mendukung: F-001, F-002.
+3. OpenStax, **13.1 Faraday's Law — University Physics Volume 2**: https://openstax.org/books/university-physics-volume-2/pages/13-1-faradays-law. Diakses 28 Desember 2026. Mendukung: F-002, F-003.
+
+### Batas penggunaan
+
+- Aman dinyatakan: generator menginduksi emf dengan memutar koil dalam medan magnet; emf sebanding dengan laju perubahan fluks dan jumlah lilitan; fluks dipengaruhi oleh medan magnet, luas loop, dan orientasi.
+- Harus diberi konteks: ukuran rotor saja tidak cukup untuk memprediksi keluaran; geometri dan desain mesin juga berpengaruh.
+- Tidak boleh dinyatakan sebagai fakta: ukuran rotor yang lebih besar selalu menghasilkan output lebih besar; semua generator memiliki konfigurasi koil yang sama.

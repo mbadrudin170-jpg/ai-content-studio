@@ -134,6 +134,7 @@ Sumber pemerintah Indonesia pada 12 November 2024 menyebut Prasasti Pucangan ber
 | Q06 | Perbedaan Pucangan dan Sangguran                         | `riset/Q06-perbedaan-pucangan-dan-sangguran.answer.md`                | verified |
 | Q07 | Status repatriasi                                        | `riset/Q07-status-repatriasi-prasasti-pucangan.answer.md`             | verified |
 | Q08 | Fungsi sejarah dan legitimasi politik dalam isi prasasti | `riset/Q08-prasasti-sebagai-catatan-sejarah-dan-legitimasi.answer.md` | verified |
+| Q09 | Perkembangan repatriasi Prasasti Pucangan setelah Desember 2026 | `riset/Q09-update-repatriasi-agustus-2026.answer.md` | verified |
 
 ### Sumber akademik tambahan yang dibuka
 

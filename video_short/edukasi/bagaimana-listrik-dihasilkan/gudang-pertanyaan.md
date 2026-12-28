@@ -19,3 +19,13 @@
 - ID riset: R-002
 - Pertanyaan terkait: Q-001/R-001 (pertanyaan tentang generator; magnet adalah komponen dalam generator, bukan sumber listrik sendiri tanpa gerakan relatif)
 - Variasi/Pertanyaan Lanjutan:
+
+## Q-003 — Generator listrik dan hukum Faraday induksi elektromagnetik
+
+- Pertanyaan asli: "bagaimana generator listrik bekerja menurut hukum Faraday"
+- Format video: Video pendek
+- Folder konten: /home/mbadrudin170/ai-content-studio/video_short/edukasi/bagaimana-listrik-dihasilkan/
+- Tanggal dicatat: 2026-12-28
+- Status: Sudah diriset
+- ID riset: R-003
+- Variasi/Pertanyaan Lanjutan:

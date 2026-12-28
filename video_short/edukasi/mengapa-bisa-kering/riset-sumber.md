@@ -17,8 +17,8 @@
 | K-02 | Air hujan yang jatuh pada permukaan kedap seperti jalan, area parkir, dan atap mengalir di permukaan dan tidak meresap langsung ke tanah di bawahnya. | TERVERIFIKASI | EPA menjelaskan limpasan terbentuk ketika hujan mengalir di atas permukaan kedap dan tidak meresap ke tanah. Dampak setempat bergantung pada kondisi tanah, curah hujan, dan penggunaan lahan. Naskah menggunakan contoh jalan dan atap tanpa menyatakan seluruh air selalu mengikuti jalur drainase yang sama. | S-02 |
 | K-03 | Jika air tanah diambil lebih cepat daripada pengisian kembali, permukaan air tanah dapat turun dan sumur dapat menghasilkan lebih sedikit air atau kering. | TERVERIFIKASI | USGS menjelaskan pemompaan terlalu banyak/cepat menurunkan air dalam akuifer dan dapat membuat sumur menghasilkan lebih sedikit air atau kering. Dampaknya bergantung pada kondisi geologi dan hidrologi akuifer. Tidak semua sumur kering disebabkan pemompaan berlebihan. | S-01 |
 
-| K-04 | Beberapa akuifer memerlukan ribuan tahun untuk terisi kembali, dan pengomoran air tanah lebih cepat dari recharge dapat menyebabkan sumur kering, terutama selama kekeringan. | TERVERIFIKASI | EPA menjelaskan bahwa akuifer dalam mungkin memerlukan ribuan tahun untuk terisi kembali, dan penomoran air tanah lebih cepat dari recharge dapat mengakibatkan sumur kering, terutama selama kekeringan. USGS menyatakan penomoran air tanah yang lebih cepat dari recharge dapat mengakibatkan sumur kering. | Angka waktu spesifik (ribuan tahun) bergantung pada jenis akuifer dan kondisi lokal; tidak digunakan sebagai angka pasti dalam narasi. | S-03, S-04 |
-| K-05 | Permukaan kedap (aspal, beton, atap) mencegah presipitasi resap ke akuifer, mengurangi recharge groundwater. | TERVERIFIKASI | EPA menjelaskan bahwa permukaan kedap mencegah presipitasi dari resap ke groundwater, sehingga mengurangi recharge akuifer. | Dampak bergantung pada kondisi setempat, curah hujan, dan tata guna lahan. | S-02, S-03 |
+| K-06 | Beberapa akuifer memerlukan ribuan tahun untuk terisi kembali, dan pengomoran air tanah lebih cepat dari recharge dapat menyebabkan sumur kering, terutama selama kekeringan. | TERVERIFIKASI | EPA menjelaskan bahwa akuifer dalam mungkin memerlukan ribuan tahun untuk terisi kembali, dan penomoran air tanah lebih cepat dari recharge dapat mengakibatkan sumur kering, terutama selama kekeringan. USGS menyatakan penomoran air tanah yang lebih cepat dari recharge dapat mengakibatkan sumur kering. | Angka waktu spesifik (ribuan tahun) bergantung pada jenis akuifer dan kondisi lokal; tidak digunakan sebagai angka pasti dalam narasi. | S-03, S-04 |
+| K-07 | Permukaan kedap (aspal, beton, atap) mencegah presipitasi resap ke akuifer, mengurangi recharge groundwater. | TERVERIFIKASI | EPA menjelaskan bahwa permukaan kedap mencegah presipitasi dari resap ke groundwater, sehingga mengurangi recharge akuifer. | Dampak bergantung pada kondisi setempat, curah hujan, dan tata guna lahan. | S-02, S-03 |
 
 ## Klaim yang tidak digunakan
 
@@ -32,9 +32,9 @@
 | ID | Judul dan penerbit | Tanggal halaman | Status akses | Digunakan untuk |
 |---|---|---|---|---|
 | S-01 | [Aquifers and Groundwater — USGS Water Science School](https://www.usgs.gov/water-science-school/science/aquifers-and-groundwater) | 17 September 2026 | Dibuka dan isi utama diperiksa langsung pada 28 Desember 2026 | K-01, K-03 |
-| S-02 | [Urbanization and Stormwater Runoff — US EPA](https://www.epa.gov/sourcewaterprotection/urbanization-and-stormwater-runoff) | Diperbarui 8 Januari 2026 | Dibuka dan isi utama diperiksa langsung pada 28 Desember 2026 | K-02, K-05 |
-| S-03 | [Ground Water | US EPA](https://www.epa.gov/report-environment/ground-water) | Tidak ditampilkan pada halaman | Dibuka pada 28 Desember 2026 | K-04, K-05 |
-| S-04 | [Groundwater Decline and Depletion | U.S. Geological Survey](https://www.usgs.gov/water-science-school/science/groundwater-decline-and-depletion) | Tidak ditampilkan pada halaman | Dibuka pada 28 Desember 2026 | K-04 |
+| S-02 | [Urbanization and Stormwater Runoff — US EPA](https://www.epa.gov/sourcewaterprotection/urbanization-and-stormwater-runoff) | Diperbarui 8 Januari 2026 | Dibuka dan isi utama diperiksa langsung pada 28 Desember 2026 | K-02, K-07 |
+| S-03 | [Ground Water | US EPA](https://www.epa.gov/report-environment/ground-water) | Tidak ditampilkan pada halaman | Dibuka pada 28 Desember 2026 | K-06, K-07 |
+| S-04 | [Groundwater Decline and Depletion | U.S. Geological Survey](https://www.usgs.gov/water-science-school/science/groundwater-decline-and-depletion) | Tidak ditampilkan pada halaman | Dibuka pada 28 Desember 2026 | K-06 |
 
 ## Catatan metode dan keputusan editorial
 

@@ -50,4 +50,12 @@
 - K-04: R-004.
 - K-05: R-005.
 - K-06: R-006.
+- K-07: R-007.
 - Klaim waktu infiltrasi R-001 tidak digunakan.
+
+## R-007 — Recharge akuifer yang lambat dan dampak permukaan kedap terhadap pengisian groundwater
+
+- ID pertanyaan: Q-006.
+- Status: TERVERIFIKASI.
+- Temuan: beberapa akuifer memerlukan ribuan tahun untuk terisi kembali; pengomoran air tanah lebih cepat dari recharge dapat menyebabkan sumur kering, terutama selama kekeringan. Permukaan kedap (aspal, beton, atap) mencegah presipitasi resap ke akuifer, mengurangi recharge groundwater.
+- Sumber: US EPA, [Ground Water](https://www.epa.gov/report-environment/ground-water), dibuka 28 Desember 2026; USGS, [Groundwater Decline and Depletion](https://www.usgs.gov/water-science-school/science/groundwater-decline-and-depletion), dibuka 28 Desember 2026; US EPA, [Urbanization and Stormwater Runoff](https://www.epa.gov/sourcewaterprotection/urbanization-and-stormwater-runoff), diperbarui 8 Januari 2026, dibuka 28 Desember 2026.
