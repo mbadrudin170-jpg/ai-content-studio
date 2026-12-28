@@ -35,6 +35,7 @@ Untuk video short, setiap topik wajib memiliki file berikut agar konsisten:
 - `riset-sumber.md`
 - `naskah.md`
 - `metadata-publikasi.md`
+- `subtitle-caption.md` — draft teks caption tanpa timestamp, opsional. Jika ada, teks harus persis dengan naskah master dan seluruh teks TTS per provider; timestamp serta sinkronisasi aktual hanya ditentukan setelah audio final tersedia dan diperiksa pengguna/operator. Posisi subtitle/caption untuk Shorts mengikuti zona 30–40% bagian bawah frame, bukan zona 10–20% yang berlaku untuk video panjang.
 - `generate-video/arahan-video.md`
 - `generate-video/arahan-animasi.md`
 - `naskah-generate-audio/generate-aistudio.md`
@@ -83,6 +84,7 @@ Untuk video short, setiap topik wajib memiliki file berikut agar konsisten:
 - `riset-sumber.md`
 - `naskah.md`
 - `metadata-publikasi.md`
+- `subtitle-caption.md` — draft teks caption tanpa timestamp, opsional. Jika ada, teks harus persis dengan naskah master dan seluruh teks TTS per provider; timestamp serta sinkronisasi aktual hanya ditentukan setelah audio final tersedia dan diperiksa pengguna/operator. Posisi subtitle/caption untuk Shorts mengikuti zona 30–40% bagian bawah frame, bukan zona 10–20% yang berlaku untuk video panjang.
 - `generate-video/arahan-video.md`
 - `generate-video/arahan-animasi.md`
 - `naskah-generate-audio/generate-aistudio.md`
