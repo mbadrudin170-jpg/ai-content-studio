@@ -1,146 +1,124 @@
 # Arahan Video — Bagaimana Listrik Dihasilkan
 
-**Status:** DRAFT — belum diaudit keselarasan.
+**Status:** DRAFT — kutipan dan pendekatan visual diperbarui; prompt produksi per adegan belum lengkap dan belum diaudit.
 **Sumber narasi:** `../naskah.md`
 **Format:** Vertikal 9:16, YouTube Shorts.
-**Durasi perkiraan:** 60–75 detik.
-**Gaya visual:** Animasi 3D edukatif dengan potongan melintang mesin dan miniatur diorama pembangkit. Bentuk mekanis harus mudah dipahami, bukan dekorasi yang menutupi prinsip kerja.
+**Durasi perkiraan:** 90–100 detik.
+**Gaya visual:** Dokumenter dan edukatif. Utamakan foto arsip/dokumentasi serta footage nyata pembangkit, turbin, panel surya, jaringan listrik, dan rumah. Gunakan diagram sederhana hanya untuk bagian generator yang tidak terlihat dari footage nyata.
 
-## Arahan utama untuk generator
+## Arahan utama
 
-Baca naskah dan riset sumber sebelum membuat aset. Naskah adalah satu-satunya sumber kata yang diucapkan; kutipan adegan di bawah harus dipertahankan persis. Gunakan visual 3D dengan ruang dan kedalaman, potongan melintang yang bersih, serta urutan gerak yang membantu penonton memahami sebab-akibat. Jangan menambahkan jenis pembangkit, angka, label teknis, atau proses yang tidak didukung riset.
+Naskah adalah satu-satunya sumber kata yang diucapkan. Kutipan voice di setiap adegan harus dipertahankan persis. Visual membantu penonton awam membayangkan proses, bukan menambah penjelasan lisan baru. Jangan menambahkan jenis pembangkit, angka, label teknis, atau proses yang tidak didukung riset.
 
-**Kontinuitas visual:**
-
-- Gunakan satu bahasa visual konsisten: model 3D edukatif, bentuk mesin sederhana namun masuk akal, material logam, tembaga, air, uap, dan kaca yang mudah dibedakan.
-- Generator yang sama dipakai kembali ketika menjelaskan putaran dan induksi elektromagnetik.
-- Gunakan palet biru gelap, biru muda, tembaga, abu-abu metalik, dan aksen kuning untuk aliran energi. Warna hanya penanda visual, bukan klaim fisika.
-- Setiap adegan memiliki satu aksi utama. Hindari kamera berputar cepat atau banyak gerakan sekaligus.
-- Jangan mengandalkan generator gambar untuk menulis teks panjang. Tambahkan label dan caption saat editing.
-- Hindari logo perusahaan, logo lembaga, dokumen palsu, diagram angka tanpa sumber, atau gambaran fasilitas tertentu seolah-olah dokumentasi nyata.
-- Caption vertikal satu baris maksimal empat kata; tempatkan di area aman, tidak memasuki 40% bagian bawah frame.
+**Kontinuitas dan keterbacaan:**
+- Pilih footage dokumenter yang jelas dan relevan; hindari montase cepat yang tidak memberi waktu memahami proses.
+- Untuk bagian generator, gunakan satu diagram potongan sederhana yang konsisten: magnet, gulungan kawat, dan perubahan posisi relatif. Label hanya ditambahkan saat editing.
+- Jangan menganggap semua generator memiliki susunan rotor dan kumparan yang sama; tampilkan sebagai salah satu contoh desain.
+- Gunakan panah atau garis sederhana untuk menandai aliran uap, putaran poros, jalur listrik, dan tahapan jaringan.
+- Hindari visual yang membuat listrik tampak sebagai cahaya yang secara fisik keluar dari kabel.
+- Hindari logo perusahaan/lembaga, angka tanpa sumber, atau fasilitas tertentu yang diberi kesan sebagai dokumentasi lokasi spesifik.
+- Caption maksimal empat kata per baris dan ditempatkan di area aman.
 
 ## Storyboard
 
-### Adegan 1 — Hook: putaran menghasilkan listrik
-
+### Adegan 1 — Hook: putaran turbin menjadi listrik
 **Estimasi:** 0–5 detik.
 
 **Kutipan voice:**
+> Bagaimana putaran turbin bisa menghasilkan listrik? Jawabannya ada di dalam generator.
 
-> Di banyak pembangkit, putaran mesin menghasilkan listrik. Bagaimana caranya?
+- **Fungsi:** Membuka rasa ingin tahu dengan hubungan gerakan dan listrik.
+- **Visual acuan:** Footage turbin atau generator pembangkit sedang beroperasi; tutup dengan gambar generator.
+- **Aksi/fokus:** Perlihatkan mesin berputar, lalu arahkan perhatian ke generator.
+- **Kamera/edit:** Potongan close-up yang tenang; hindari transisi berlebihan.
+- **Prompt footage/keyframe:** BELUM DITULIS.
 
-- **Fungsi:** Membuka dengan hubungan gerak dan listrik.
-- **Visual:** Satu unit generator 3D tampak sebagai mesin tertutup, lalu potongan melintang memperlihatkan rotor berputar di dalam stator. Satu indikator cahaya sederhana muncul pada jalur keluaran untuk menandai adanya arus, bukan sebagai alat ukur kuantitatif.
-- **Aksi utama:** Rotor mulai berputar.
-- **Kamera:** Close-up yang perlahan membuka menjadi potongan melintang.
-- **Batasan:** Jangan menggambarkan listrik sebagai cahaya yang secara fisik keluar dari kabel; indikator hanya simbol visual.
-
-### Adegan 2 — Uap memutar turbin dan generator
-
-**Estimasi:** 5–19 detik.
+### Adegan 2 — Uap memutar turbin
+**Estimasi:** 5–25 detik.
 
 **Kutipan voice:**
+> Di pembangkit listrik tenaga uap, panas mengubah air menjadi uap. Uap mendorong bilah-bilah pada turbin, yaitu mesin yang berputar saat terkena aliran uap. Putaran turbin diteruskan lewat poros, yaitu batang yang menghubungkan turbin dengan generator. Generator mengubah gerakan itu menjadi listrik. Panasnya bisa berasal dari pembakaran bahan bakar atau reaksi nuklir di dalam reaktor.
 
-> Di pembangkit listrik tenaga uap, panas mengubah air menjadi uap bertekanan. Uap ini memutar turbin, lalu poros turbin memutar generator. Panasnya bisa berasal dari pembakaran bahan bakar atau reaksi nuklir di dalam reaktor.
+- **Fungsi:** Menjelaskan urutan panas, uap, turbin, poros, dan generator.
+- **Visual acuan:** Footage pembangkit uap dan turbin; gunakan diagram panah sederhana untuk memperlihatkan hubungan poros dan generator bila footage tidak cukup jelas.
+- **Aksi/fokus:** Uap mendorong bilah turbin; poros meneruskan putaran ke generator.
+- **Kamera/edit:** Mulai dari fasilitas, lanjut ke detail turbin dan generator. Sumber panas fosil dan nuklir boleh ditampilkan sebagai contoh terpisah, bukan satu fasilitas gabungan.
+- **Batasan:** Jangan menggambarkan reaksi nuklir sebagai pembakaran batu bara/gas.
+- **Prompt footage/keyframe:** BELUM DITULIS.
 
-- **Fungsi:** Menjelaskan satu contoh pembangkit termal.
-- **Visual:** Potongan melintang sederhana: air dipanaskan, uap mengalir melalui saluran menuju bilah turbin, lalu poros yang sama menggerakkan generator. Tampilkan dua ilustrasi sumber panas secara bergantian: ruang pembakaran bahan bakar dan reaktor nuklir yang tertutup.
-- **Aksi utama:** Uap mendorong bilah turbin hingga poros berputar.
-- **Kamera:** Tampilan samping teknis, kemudian mendekat ke poros dan generator.
-- **Batasan:** Jangan menampilkan bahan bakar nuklir terbakar. Jangan menggambarkan semua pembangkit listrik sebagai pembangkit uap.
-
-### Adegan 3 — Induksi elektromagnetik di dalam generator
-
-**Estimasi:** 19–29 detik.
-
-**Kutipan voice:**
-
-> Di dalam generator, rotor memutar medan magnet di dekat kumparan kawat. Perubahan medan magnet menimbulkan arus listrik. Proses ini disebut induksi elektromagnetik.
-
-- **Fungsi:** Menjelaskan prinsip fisika yang menghubungkan putaran dengan arus.
-- **Visual:** Potongan melintang generator yang sama. Rotor elektromagnetik berputar di dekat kumparan stator dari kawat tembaga. Garis medan magnet ditampilkan sebagai ilustrasi penjelas; arah geraknya mengikuti putaran rotor. Indikator arus pada rangkaian luar muncul setelah rotor berputar.
-- **Aksi utama:** Rotor berputar relatif terhadap kumparan.
-- **Kamera:** Close-up stabil, cukup lama agar hubungan rotor dan kumparan dapat diamati.
-- **Teks layar opsional:** “Induksi elektromagnetik”.
-- **Batasan:** Garis medan magnet adalah visualisasi konsep, bukan benda yang terlihat mata. Jangan menggambarkan elektron sebagai bola bercahaya yang keluar dari magnet.
-
-### Adegan 4 — Air dan angin dapat menggerakkan turbin langsung
-
-**Estimasi:** 29–37 detik.
+### Adegan 3 — Bagian dalam generator
+**Estimasi:** 25–49 detik.
 
 **Kutipan voice:**
+> Pada salah satu jenis generator, magnet berputar di dekat gulungan kawat. Gulungan ini dibuat dengan melilitkan kawat berkali-kali. Pengaruh magnet di sekitarnya disebut medan magnet. Magnet saja belum menghasilkan arus. Listrik baru muncul saat magnet dan gulungan bergerak terhadap satu sama lain. Gerakan itu membuat medan magnet yang melewati gulungan berubah. Proses ini disebut induksi elektromagnetik.
 
-> Namun, tidak semua pembangkit memakai uap. Air yang mengalir dan angin dapat memutar turbin secara langsung.
+- **Fungsi:** Membuat prinsip induksi dapat dibayangkan tanpa mengharuskan penonton memahami fisika sebelumnya.
+- **Visual acuan:** Diagram sederhana dengan magnet dan gulungan kawat. Tampilkan gulungan sebagai kawat yang dililit beberapa kali; tunjukkan perubahan posisi relatif magnet dan gulungan.
+- **Aksi/fokus:** Magnet dan gulungan bergerak relatif; ilustrasi perubahan medan magnet; indikator arus pada rangkaian luar.
+- **Kamera/edit:** Diagram statis dengan satu gerakan perlahan. Tampilkan label singkat “magnet”, “gulungan kawat”, dan “medan magnet”.
+- **Batasan:** Garis medan magnet adalah visualisasi konsep, bukan benda yang terlihat. Jangan menggambarkan magnet sebagai sumber arus mandiri. Tegaskan bahwa ini salah satu desain generator.
+- **Prompt diagram/keyframe:** BELUM DITULIS.
 
-- **Fungsi:** Memperlihatkan dua sumber gerak mekanis yang berbeda dari uap.
-- **Visual:** Dua panel diorama 3D yang konsisten: aliran air menggerakkan turbin hidroelektrik; angin memutar bilah turbin angin. Keduanya dihubungkan secara visual ke konsep generator, tanpa menyatakan desain keduanya identik.
-- **Aksi utama:** Aliran air dan angin masing-masing memutar turbin.
-- **Kamera:** Dua shot sedang dengan perpindahan sederhana.
-- **Batasan:** Jangan membuat air atau angin berubah langsung menjadi listrik tanpa generator pada desain yang divisualisasikan.
-
-### Adegan 5 — Panel fotovoltaik dan inverter
-
-**Estimasi:** 37–49 detik.
-
-**Kutipan voice:**
-
-> Panel surya bahkan tidak membutuhkan turbin. Sel fotovoltaik mengubah cahaya matahari langsung menjadi listrik arus searah. Inverter kemudian mengubahnya menjadi arus bolak-balik.
-
-- **Fungsi:** Menunjukkan jalur pembangkitan yang tidak memakai turbin.
-- **Visual:** Close-up susunan sel fotovoltaik menerima cahaya. Potongan sel memperlihatkan ilustrasi semikonduktor dan pergerakan elektron secara skematis. Jalur DC masuk ke inverter, lalu keluaran menuju jalur AC.
-- **Aksi utama:** Cahaya mengenai sel, lalu aliran listrik bergerak menuju inverter.
-- **Kamera:** Dari panel ke potongan sel, kemudian ke inverter.
-- **Label opsional:** “Fotovoltaik”, “DC”, “Inverter”, “AC”.
-- **Batasan:** Jangan menampilkan panel surya memutar poros atau turbin. Visual elektron dan aliran arus bersifat skematis, bukan rekaman langsung.
-
-### Adegan 6 — Listrik disalurkan ke rumah
-
-**Estimasi:** 49–62 detik.
+### Adegan 4 — Air dan angin
+**Estimasi:** 49–59 detik.
 
 **Kutipan voice:**
+> Turbin tidak selalu digerakkan uap. Air yang mengalir bisa memutar turbin di pembangkit listrik tenaga air. Angin juga bisa memutar turbin angin.
 
-> Setelah dihasilkan, listrik disalurkan melalui jaringan. Transformator menaikkan tegangan untuk perjalanan jauh, lalu menurunkannya sebelum listrik masuk ke jaringan distribusi menuju rumah.
+- **Fungsi:** Memperlihatkan dua sumber gerak lain.
+- **Visual acuan:** Footage turbin hidroelektrik dan turbin angin.
+- **Aksi/fokus:** Air mengalir memutar turbin air; angin memutar bilah turbin angin.
+- **Kamera/edit:** Dua shot yang cukup panjang untuk mengenali sumber geraknya.
+- **Batasan:** Jangan menggambarkan air atau angin berubah menjadi listrik tanpa sistem generator pada contoh visual.
+- **Prompt footage/keyframe:** BELUM DITULIS.
 
-- **Fungsi:** Menghubungkan pembangkit dengan pemakaian listrik.
-- **Visual:** Alur dari pembangkit menuju transformator di gardu, saluran transmisi, transformator distribusi, dan rumah. Tampilkan dua tahap transformator secara terpisah agar fungsi menaikkan dan menurunkan tegangan mudah dipahami.
-- **Aksi utama:** Jalur listrik bergerak melalui jaringan; indikator tegangan simbolis berubah pada tiap tahap transformator tanpa angka.
-- **Kamera:** Wide shot yang mengikuti jalur dari pembangkit ke permukiman.
-- **Batasan:** Jangan menambahkan angka tegangan, nama gardu, lokasi, atau standar khusus Indonesia yang belum diverifikasi.
+### Adegan 5 — Panel surya
+**Estimasi:** 59–73 detik.
+
+**Kutipan voice:**
+> Panel surya bekerja dengan cara berbeda. Sel di dalam panel mengubah cahaya matahari menjadi listrik arus searah, yaitu listrik yang mengalir satu arah. Inverter mengubahnya menjadi arus bolak-balik, yang arah alirannya berubah-ubah.
+
+- **Fungsi:** Menjelaskan jalur pembangkitan yang tidak memakai turbin.
+- **Visual acuan:** Footage panel surya terkena sinar matahari; diagram sederhana alur panel menuju inverter.
+- **Aksi/fokus:** Cahaya mengenai panel; listrik dari panel menuju inverter.
+- **Kamera/edit:** Close-up panel lalu potongan inverter. Tampilkan perbedaan DC dan AC sebagai label singkat.
+- **Batasan:** Jangan menampilkan panel surya memutar turbin.
+- **Prompt footage/keyframe:** BELUM DITULIS.
+
+### Adegan 6 — Listrik menuju rumah
+**Estimasi:** 73–89 detik.
+
+**Kutipan voice:**
+> Listrik kemudian dikirim melalui kabel. Transformator adalah alat yang mengubah tegangan listrik. Alat ini menaikkan tegangan agar listrik lebih efisien dikirim jauh, lalu menurunkannya lagi sebelum listrik dibagikan ke rumah.
+
+- **Fungsi:** Menghubungkan pembangkitan dengan pemakaian listrik.
+- **Visual acuan:** Footage transformator gardu, saluran transmisi, jaringan distribusi, dan rumah.
+- **Aksi/fokus:** Tampilkan tahap tegangan dinaikkan untuk transmisi jarak jauh dan diturunkan sebelum distribusi.
+- **Kamera/edit:** Ikuti alur dari pembangkit ke jaringan dan permukiman; gunakan diagram panah bila urutan tidak jelas dari footage.
+- **Batasan:** Jangan menambahkan angka tegangan atau menyatakan detail jaringan khusus Indonesia tanpa sumber.
+- **Prompt footage/keyframe:** BELUM DITULIS.
 
 ### Adegan 7 — Payoff
-
-**Estimasi:** 62–70 detik.
+**Estimasi:** 89–98 detik.
 
 **Kutipan voice:**
+> Sumbernya bisa panas, air, angin, atau cahaya matahari. Cara mengubahnya menjadi listrik berbeda-beda. Hasil akhirnya sama: listrik yang kita gunakan setiap hari.
 
-> Jadi, sumber energinya bisa berbeda-beda. Namun, listrik sampai ke kita setelah energi diubah melalui teknologi pembangkit dan disalurkan lewat jaringan.
+- **Fungsi:** Merangkum perbedaan sumber dan jalur pembangkitan.
+- **Visual acuan:** Empat potongan singkat: pembangkit uap, air, angin, dan panel surya; tutup dengan rumah yang menggunakan listrik.
+- **Aksi/fokus:** Perbedaan sumber menuju hasil akhir berupa listrik yang digunakan.
+- **Kamera/edit:** Montage ringkas dengan tempo tenang, lalu tahan pada shot penutup.
+- **Batasan:** Jangan memberi kesan satu rumah hanya menerima listrik dari satu jenis pembangkit.
+- **Prompt footage/keyframe:** BELUM DITULIS.
 
-- **Fungsi:** Menyatukan perbedaan jalur pembangkitan dalam satu pemahaman.
-- **Visual:** Tampilkan ringkasan beberapa sumber energi menuju jalur pembangkitan masing-masing, lalu bergabung ke jaringan listrik dan rumah. Panel surya tetap digambarkan sebagai jalur fotovoltaik tanpa turbin.
-- **Aksi utama:** Alur energi menyatu ke jaringan distribusi.
-- **Kamera:** Tarik perlahan dari diagram jalur ke rumah yang menggunakan lampu.
-- **Batasan:** Jangan memberi kesan semua listrik rumah berasal dari satu pembangkit atau satu jenis sumber energi.
+## Pemeriksaan keselarasan awal
+- [x] Kutipan voice mengikuti naskah master setelah label dipisahkan.
+- [x] Penjelasan istilah turbin, poros, gulungan kawat, medan magnet, arus searah, arus bolak-balik, dan transformator memiliki acuan visual.
+- [x] Contoh rotor pembawa magnet dibatasi sebagai salah satu desain.
+- [x] Visual fotovoltaik tidak memakai turbin.
+- [x] Visual transmisi tidak menambahkan angka atau standar khusus Indonesia.
+- [ ] Prompt footage/keyframe dan gerak/edit per adegan ditulis lengkap.
+- [ ] Riset visual dan lisensi/sumber aset diperiksa.
+- [ ] Audit tahap T07 selesai.
 
-## Pemeriksaan cakupan naskah
-
-| Paragraf naskah | Adegan | Pemeriksaan                                                |
-| --------------- | -----: | ---------------------------------------------------------- |
-| 1               |      1 | Hook dan pertanyaan terwakili.                             |
-| 2               |      2 | Uap, turbin, generator, dan dua asal panas tercakup.       |
-| 3               |      3 | Rotor, medan magnet, kumparan, arus, dan induksi tercakup. |
-| 4               |    4–5 | Turbin air/angin dan jalur fotovoltaik/inverter tercakup.  |
-| 5               |      6 | Jaringan dan fungsi transformator tercakup.                |
-| 6               |      7 | Payoff dan rangkuman tercakup.                             |
-
-## Status audit keselarasan
-
-- [ ] Semua kutipan cocok persis dengan naskah terbaru.
-- [ ] Semua klaim visual cocok dengan riset.
-- [ ] Tidak ada narasi atau angka tambahan.
-- [ ] Jalur fotovoltaik tidak digambarkan menggunakan turbin.
-- [ ] Transformator ditampilkan sesuai fungsi menaikkan/menurunkan tegangan.
-- [ ] Kontinuitas generator dan bahasa visual konsisten.
-- [ ] Audit terpisah tahap 3 selesai.
-
-**Status:** BELUM DIAUDIT. Jangan mulai generate sebelum seluruh pemeriksaan lulus dan pengguna meminta generate.
+**Status:** PERLU AUDIT. Dokumen ini hanya menyelaraskan storyboard dan pendekatan visual dengan naskah baru; belum menjadi paket prompt produksi final dan belum mengizinkan generate.
