@@ -4,31 +4,30 @@
 
 - Format: YouTube Shorts vertikal 9:16.
 - Kategori utama: Edukasi / sains lingkungan.
-- Audiens: Penonton umum; anggap penonton belum memahami siklus air dan air tanah.
-- Sudut cerita: Air di Bumi terus bergerak, tetapi itu tidak menjamin air bersih tersedia di tempat dan waktu yang dibutuhkan.
-- Pertanyaan utama: Jika air di Bumi terus berputar, mengapa kekeringan masih terjadi?
-- Pesan utama: Kekeringan berkaitan dengan berkurangnya ketersediaan air di suatu tempat/waktu, berkurangnya pengisian cadangan, dan kualitas air yang membatasi penggunaan.
-- Batas fakta: Jangan menyamakan pencemaran dengan penyebab langsung kekeringan; jangan menyatakan semua sumur kering karena pemompaan; jangan membuat klaim lokal tanpa data.
+- Audiens: Penonton umum; anggap penonton belum memahami air tanah.
+- Sudut cerita: Hujan deras tidak otomatis membuat sumur kembali berisi.
+- Pertanyaan utama: Mengapa sumur masih bisa kering meskipun hujan turun?
+- Pesan utama: Air hujan tidak seluruhnya meresap; air yang meresap membutuhkan waktu untuk mengisi cadangan air tanah; pengambilan air yang lebih cepat daripada pengisian kembali dapat menurunkan permukaan air tanah.
+- Batas fakta: Jangan menyatakan semua air hujan gagal meresap, semua sumur kering disebabkan pemompaan, atau semua akuifer memiliki laju pengisian yang sama. Jangan membuat klaim lokal tanpa data.
 - Target durasi: Belum ditetapkan. Tentukan setelah uji baca dan TTS; jangan memanjangkan naskah hanya untuk mengejar durasi.
 
 ## Struktur cerita
 
 | Segmen | Fungsi | Isi dan tujuan | Klaim riset | Visual yang mungkin |
 |---|---|---|---|---|
-| Hook | Membuka paradoks | Memancing pertanyaan tentang siklus air dan kekeringan. | K-01 | Kontras footage hujan/air mengalir dengan tanah atau sungai kering. |
-| Konteks | Memberi bekal minimum | Air tersimpan di laut, bawah tanah, dan sungai; tidak semuanya langsung dapat digunakan. | K-01, K-02 | Laut, sungai, sumur; teks singkat “lokasi dan kualitas berbeda”. |
-| Reveal | Menjelaskan dampak kekurangan hujan | Hujan yang jauh berkurang dapat menurunkan aliran sungai/waduk dan mengurangi pengisian air tanah. | K-03 | Sungai/waduk surut; hujan di lahan; skema penampang air tanah sederhana. |
-| Eskalasi | Menambah faktor manusia | Jalan dan bangunan mempercepat limpasan dan mengurangi kesempatan air meresap. | K-04 | Footage hujan di jalan/aspal dan air mengalir ke drainase; diagram sederhana sebelum-sesudah. |
-| Bukti | Memperjelas mekanisme cadangan | Pemompaan yang melampaui pengisian kembali dapat menurunkan muka air tanah dan membuat sumur tidak mengeluarkan air. | K-05 | Sumur dan skema muka air tanah turun; label “SKEMA PENJELASAN”. |
-| Payoff utama | Menambahkan batas kualitas | Pencemaran dapat membuat sumber air tidak aman atau perlu diolah. | K-06 | Air keruh/limbah hanya jika footage benar-benar menggambarkan pencemaran; jangan menyebut air keruh otomatis beracun. |
-| Penutup | Membayar hook | Air tidak menghilang; air bersih tidak selalu tersedia di tempat dan waktu yang dibutuhkan. | Sintesis K-01–K-06 | Kembali ke visual air/sumber air; simpulkan dengan teks singkat. |
+| Hook | Membuka paradoks | Hujan deras, tetapi sumur masih kering. | K-01–K-03 | Hujan deras berganti ke sumur yang airnya rendah/kering. |
+| Konteks | Menetapkan masalah | Air hujan tidak otomatis masuk ke cadangan air tanah. | K-01 | Visual hujan jatuh ke permukaan tanah dan atap. |
+| Reveal | Menjelaskan air yang tidak meresap | Air di jalan dan atap cenderung menjadi limpasan, bukan meresap langsung ke tanah. | K-02 | Perbandingan air di permukaan kedap dan tanah terbuka. |
+| Eskalasi | Menjelaskan jeda pengisian | Air yang meresap bergerak melalui tanah/batuan; kecepatannya berbeda menurut sifat lapisan. | K-01 | Penampang sederhana aliran air ke bawah tanah dengan label “ilustrasi”. |
+| Bukti | Menjelaskan faktor pengambilan | Pemompaan lebih cepat daripada pengisian kembali dapat menurunkan permukaan air tanah hingga sumur tidak lagi menjangkau air. | K-03 | Skema sumur dan permukaan air tanah yang turun. |
+| Penutup | Membayar hook | Hujan deras tidak menjamin sumur langsung terisi; jumlah resapan, laju pengisian, dan pengambilan ikut menentukan. | Sintesis K-01–K-03 | Kembali ke visual sumur; simpulan singkat di layar. |
 
 ## Pemeriksaan alur
 
 - Satu pertanyaan utama dijawab langsung pada penutup.
-- Penyebab alamiah (hujan berkurang) dibedakan dari faktor tata guna lahan dan pemompaan.
-- Pencemaran ditempatkan sebagai masalah kualitas air, bukan penyebab langsung berkurangnya hujan.
-- Setiap segmen menambah informasi; hindari mengulang hook pada bagian tengah.
-- Visual utama berupa footage nyata, foto dokumentasi, teks, dan skema sederhana. Jangan bergantung pada animasi kompleks.
+- Alur bergerak dari air hujan, resapan, pergerakan air bawah tanah, lalu pemompaan.
+- Jangan menyisipkan pencemaran, siklus air global, sungai/waduk, atau kualitas air karena bukan jawaban inti untuk pertanyaan sumur kering.
+- Jangan memberi kesan air hujan yang jatuh di semua jalan dan atap selalu menuju jalur yang sama; jelaskan kecenderungan limpasan pada permukaan kedap.
+- Visual penampang harus diberi label sebagai ilustrasi, bukan gambaran kondisi lokasi tertentu.
 - Kutipan arahan visual harus disalin persis dari naskah.md.
 - Durasi final mengikuti pembacaan dan audio; belum ada timestamp final.

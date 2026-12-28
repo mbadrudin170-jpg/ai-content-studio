@@ -1,18 +1,19 @@
 # Catatan Revisi — Mengapa Bisa Kering
 
-## Revisi utama — Penyelarasan naskah dan riset
+## Revisi utama — Memusatkan cerita pada sumur yang tetap kering
 
-- Masalah sebelumnya: Naskah lama mencampur air limbah, limpasan hujan, infiltrasi, vegetasi, pemompaan air tanah, dan pencemaran tanpa membedakan fungsi masing-masing. Sejumlah pernyataan terlalu mutlak dan beberapa klaim belum didukung riset yang sesuai.
-- Keputusan editorial: Pusat cerita diubah menjadi paradoks ketersediaan air: air terus bergerak dalam siklus, tetapi air bersih tidak selalu tersedia pada tempat dan waktu yang dibutuhkan.
+- Masalah sebelumnya: Naskah membahas kekeringan secara luas, termasuk siklus air global, sungai/waduk, permukaan kedap, pemompaan, dan pencemaran. Hubungan semua bagian dengan pertanyaan utama tentang sumur kering setelah hujan belum cukup langsung.
+- Keputusan editorial: Memusatkan cerita pada satu paradoks yang konkret: hujan turun, tetapi sumur masih bisa kering.
 - Perubahan narasi:
-  - Hook dipadatkan menjadi satu pertanyaan yang langsung mengandung paradoks.
-  - Konteks membedakan lokasi penyimpanan air dan ketersediaan air yang dapat digunakan.
-  - Reveal menjelaskan bahwa berkurangnya hujan dapat menurunkan aliran sungai/waduk dan pengisian air tanah.
-  - Eskalasi memisahkan pengaruh permukaan kedap terhadap limpasan.
-  - Bukti menjelaskan hubungan pemompaan dan pengisian akuifer.
-  - Pencemaran ditempatkan sebagai pembatas kualitas/keterpakaian air, bukan penyebab langsung kekeringan.
-  - Penutup menjawab pertanyaan utama tanpa mengklaim air benar-benar menghilang.
-- Perbaikan akurasi: Kalimat tentang hujan memakai kata “bisa” agar tidak menyatakan semua sungai/waduk selalu merespons dengan cara dan waktu yang sama.
-- Dasar: riset-sumber.md klaim K-01 sampai K-06, terutama USGS dan US EPA.
-- Dampak dokumen: naskah.md, kerangka.md, riset-sumber.md, gudang-riset.md, gudang-pertanyaan.md, arahan visual, arahan animasi, metadata, dan task produksi diselaraskan.
-- Status: Revisi editorial dan pemeriksaan sumber selesai. Belum ada uji baca durasi, pemilihan voice, audio final, aset visual, atau video final.
+  - Hook diubah menjadi “Hujan deras, tapi sumur masih kering. Kok bisa?”
+  - Konteks menjelaskan bahwa air hujan tidak otomatis masuk ke cadangan air tanah.
+  - Reveal menjelaskan limpasan pada permukaan kedap seperti jalan dan atap.
+  - Eskalasi menjelaskan bahwa air yang meresap masih bergerak melalui tanah/batuan dengan kecepatan yang berbeda-beda.
+  - Bukti menjelaskan bahwa pengambilan air yang lebih cepat daripada pengisian kembali dapat menurunkan permukaan air tanah hingga sumur tidak lagi menjangkau air.
+  - Penutup merangkum tiga faktor: jumlah air yang meresap, kecepatan pengisian cadangan, dan jumlah air yang diambil.
+- Materi yang dikeluarkan: pembahasan siklus air global, kekurangan hujan yang menurunkan sungai/waduk, dan pencemaran. Pencemaran tetap relevan sebagai topik kualitas air, tetapi bukan jawaban inti untuk hook ini.
+- Perbaikan akurasi: Naskah tidak menyatakan semua air hujan gagal meresap, semua akuifer memiliki laju pengisian sama, atau semua sumur kering disebabkan pemompaan. Tidak menambahkan angka atau contoh lokal.
+- Dasar: riset-sumber.md klaim K-01 sampai K-03; USGS untuk recharge, pergerakan air tanah, dan pemompaan; US EPA untuk limpasan pada permukaan kedap.
+- File yang diselaraskan: naskah.md, kerangka.md, riset-sumber.md.
+- Belum diselaraskan: file TTS, arahan video/animasi, metadata, dan caption. File-file tersebut perlu diperbarui setelah naskah master disetujui sebagai final.
+- Status: Revisi master, kerangka, dan catatan riset telah disimpan. Belum ada uji baca durasi, generate audio, penilaian aset visual, atau render video.

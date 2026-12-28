@@ -2,28 +2,24 @@
 
 [HOOK]
 
-Air di Bumi terus berputar. Lalu, kenapa manusia masih bisa mengalami kekeringan?
+Hujan deras, tapi sumur masih kering. Kok bisa?
 
 [KONTEKS]
 
-Masalahnya, air yang ada di Bumi tidak semuanya bisa langsung kita gunakan. Sebagian berada di laut, sebagian tersimpan jauh di bawah tanah, dan sebagian lagi mengalir di sungai.
+Karena air hujan yang jatuh tidak otomatis masuk ke cadangan air tanah.
 
 [REVEAL]
 
-Ketika hujan jauh berkurang selama berminggu-minggu atau berbulan-bulan, aliran sungai dan isi waduk bisa menurun. Air tanah juga lebih sedikit mendapat tambahan dari hujan yang meresap ke dalam tanah.
+Kalau hujan jatuh di jalan atau atap, airnya cenderung mengalir di permukaan, bukan meresap ke tanah.
 
 [ESKALASI]
 
-Keadaan bisa semakin sulit ketika banyak lahan berubah menjadi jalan dan bangunan. Air hujan lebih cepat mengalir ke saluran dan sungai, sehingga kesempatan untuk meresap ke tanah berkurang.
+Air yang meresap pun masih harus melewati lapisan tanah dan batuan sebelum menambah cadangan air di bawah tanah. Kecepatannya berbeda-beda. Di beberapa lapisan batuan, air bahkan bergerak sangat lambat.
 
 [BUKTI]
 
-Belum lagi air tanah yang terus dipompa. Kalau air yang diambil lebih banyak daripada yang masuk kembali, permukaan air tanah bisa terus turun sampai sumur mengering.
-
-[PAYOFF UTAMA]
-
-Ada satu masalah lagi: pencemaran. Air memang tetap berputar, tetapi air yang tercampur limbah belum tentu aman digunakan.
+Di sisi lain, air tanah juga terus diambil dari sumur. Kalau air yang diambil lebih banyak daripada yang mengisi kembali lapisan penyimpan air, permukaan air tanah bisa turun sampai sumur tak lagi menjangkau air.
 
 [PENUTUP]
 
-Jadi, kekeringan bukan berarti air di Bumi menghilang. Persoalannya adalah air bersih tidak selalu tersedia di tempat dan waktu ketika kita membutuhkannya.
+Jadi, hujan deras tidak menjamin sumur langsung terisi. Yang menentukan juga berapa banyak air yang meresap, seberapa cepat cadangan terisi, dan seberapa banyak air yang diambil.
