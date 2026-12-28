@@ -7,12 +7,12 @@
 - **Format:** YouTube Shorts mandiri
 - **Playlist:** Sejarah Nusantara
 - **Folder:** `video_short/sejarah/perdagangan-banten-manila/`
-- **Status keseluruhan:** BERJALAN
-- **Task berikutnya:** T04 — susun draf `naskah.md`; setelah draf tersedia, ulangi T02 untuk riset tambahan dan rekomendasi pengayaan.
-- **Task terhambat:** Putaran riset kedua T02 menunggu draf T04. T06–T08 serta T16/T19 mengikuti dependensi produksi; produksi media menunggu T09 LULUS.
+- **Status keseluruhan:** BERJALAN — belum siap generate (T09 GAGAL; `naskah.md` dan `metadata-publikasi.md` belum tersedia; T02 putaran riset kedua belum dilakukan)
+- **Task berikutnya:** T04 — susun draf `naskah.md` berdasarkan `kerangka.md` dan `riset-sumber.md`; setelah draf tersedia, ulangi T02 riset tambahan dan sampaikan rekomendasi pengayaan sebelum audit naskah final.
+- **Task terhambat:** T02 putaran riset kedua (menunggu draf T04); T04 `naskah.md` belum tersedia; T06–T08, T16, dan T19 menunggu naskah final; T09 GAGAL — seluruh dokumen pra-produksi belum lengkap, generate dilarang sebelum LULUS.
 - **Dibuat:** 2026-12-28
 - **Terakhir diperbarui:** 2026-12-28 (Asia/Jakarta)
-- **Audit terakhir:** T02 riset awal diperbarui pada 2026-12-28 (Asia/Jakarta) setelah PDF penuh artikel BRIN berhasil dibaca. Klaim Salamat 1678, dua kapal pada 3 Maret 1681, dan 50 bahar/sekitar 12,5 ton lada kini didukung artikel akademik yang merujuk Dagh Register; arah muatan dikoreksi. Entri arsip primer belum dibaca langsung. Pertentangan tanggal 18 Maret vs judul bagian April 1663 dan perbedaan tanggal peristiwa/entri 1678 dicatat. T09 tetap GAGAL karena dokumen produksi wajib belum lengkap.
+- **Audit terakhir:** T02 riset awal diperbarui pada 2026-12-28 (Asia/Jakarta) setelah PDF penuh artikel BRIN berhasil dibaca (menurut catatan kerja; PDF tidak dapat dibuka langsung via webfetch dalam sesi ini karena content type application/pdf tidak didukung). Klaim Salamat 1678, dua kapal pada 3 Maret 1681, dan 50 bahar/sekitar 12,5 ton lada kini didukung artikel akademik yang merujuk Dagh Register; arah muatan dikoreksi. Entri arsip primer belum dibaca langsung. Pertentangan tanggal 18 Maret vs judul bagian April 1663 dan perbedaan tanggal peristiwa/entri 1678 dicatat. `/audit-konten` dieksekusi pada 2026-12-28 (Asia/Jakarta): T09 GAGAL / BELUM SIAP GENERATE — `naskah.md` dan `metadata-publikasi.md` tidak ditemukan; kedua file TTS 0 byte (BELUM DIISI); `arahan-video.md` dan `arahan-animasi.md` BELUM DIISI; T02 putaran riset tambahan pasca-draf belum dilakukan karena draf naskah belum ada.
 
 ## Brief Singkat
 
@@ -28,7 +28,7 @@
 
 | ID  | Task                               | Status            | Bukti / pekerjaan berikutnya                                                                                                   |
 | --- | ---------------------------------- | ----------------- | ------------------------------------------------------------------------------------------------------------------------------ |
-| T00 | Persiapan folder dan task          | **SELESAI**       | Folder dan `task.md` dibuat pada branch `main`; keberadaan diverifikasi setelah commit. Lima artefak awal dibuat oleh `/audit-konten`: `generate-video/arahan-video.md`, `generate-video/arahan-animasi.md`, `naskah-generate-audio/generate-aistudio.md` (0 byte), `naskah-generate-audio/generate-elevenlabs.md` (0 byte), `konsep-audio.md` — semua status BELUM DIISI. |
+| T00 | Persiapan folder dan task          | **SELESAI**       | Folder dan `task.md` tersedia; keberadaan diverifikasi. Lima artefak awal semuanya tersedia dan diverifikasi: `generate-video/arahan-video.md` (BELUM DIISI, hanya header), `generate-video/arahan-animasi.md` (BELUM DIISI, hanya header), `naskah-generate-audio/generate-aistudio.md` (0 byte, BELUM DIISI), `naskah-generate-audio/generate-elevenlabs.md` (0 byte, BELUM DIISI), `konsep-audio.md` (terisi, T05 SELESAI, voice Riko disetujui pengguna). Tidak ada file baru yang perlu dibuat. |
 | T01 | Brief, audiens, dan sudut cerita   | **SELESAI**       | Format Shorts, sudut perdagangan Banten–Manila, pesan utama, hook kerja, dan payoff dicatat di atas.                           |
 | T02 | Riset dan verifikasi fakta         | **SEDANG DIKERJAKAN** | Riset awal sudah diselaraskan dalam riset-sumber.md berdasarkan PDF penuh artikel BRIN: arah komoditas dikoreksi; Salamat 1677/1678, 80.000 real + 90 ton beras, 3 Maret 1681 (kapal Sultan Ageng 80.000 real; Royal Occident 60.000 real), serta 50 bahar/sekitar 12,5 ton lada didukung artikel yang merujuk edisi Dagh Register. Batasan: arsip primer belum diperiksa langsung; judul bagian artikel menyebut April 1663 sedangkan narasi/kesimpulan menyebut 18 Maret; tanggal peristiwa Salamat (10 Feb) perlu dibedakan dari notasi D.R. 12.2.1678. Putaran riset kedua wajib setelah draf T04 tersedia. |
 | T03 | Kerangka cerita                    | **SELESAI**       | `kerangka.md` tersedia. Alur mencakup hook Salamat 1678, arus berangkat/pulang, dua kapal berbeda pada 3 Maret 1681, gangguan pelayaran 1682, payoff, rujukan klaim, dan batas kepastian. |
