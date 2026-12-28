@@ -1,25 +1,23 @@
-# Naskah Voice — Prasasti Pucangan (Shorts)
+## Naskah Berstruktur
 
 ## Rujukan gaya tutur
 
 Gunakan [Referensi Gaya Tutur — Friendly Conversational Storytelling](../../referensi-gaya-tutur.md) sebagai contoh konkret karakter bahasa yang diharapkan. Ikuti keakraban, kealamian, alur penjelasan, dan ritmenya; jangan menyalin kalimat atau isi contoh. Sesuaikan dengan topik dan audiens, serta tetap verifikasi semua fakta melalui riset.
-
-## Naskah Berstruktur
 
 Tulis narasi lengkap dalam urutan ucapan. Pisahkan menjadi segmen pendek berdasarkan perubahan fungsi cerita; letakkan label non-ucapan pada baris tersendiri tepat sebelum segmen terkait.
 
 Contoh label (pilih sesuai kebutuhan, bukan checklist atau urutan wajib):
 
 - `[HOOK]`
-- `[OPEN LOOP]`
+- `[OPEN-LOOP]`
 - `[KONTEKS]`
 - `[RE-HOOK]`
 - `[REVEAL]`
-- `[MINI PAYOFF]`
+- `[MINI-PAYOFF]`
 - `[ESKALASI]`
 - `[BUKTI]`
-- `[BATAS KEPASTIAN]`
-- `[PAYOFF UTAMA]`
+- `[BATAS-KEPASTIAN]`
+- `[PAYOFF-UTAMA]`
 - `[PENUTUP]`
 
 Re-hook dan mini payoff boleh berulang bila ada perkembangan baru yang layak. Payoff utama harus membayar janji utama; loop kembali ke hook hanya digunakan bila alami. Jangan memaksakan semua label, misteri, cliffhanger, atau CTA.
@@ -38,10 +36,10 @@ Re-hook dan mini payoff boleh berulang bila ada perkembangan baru yang layak. Pa
 [REVEAL]
 [Tulis perkembangan atau pengungkapan.]
 
-[MINI PAYOFF]
+[MINI-PAYOFF]
 [Opsional: berikan jawaban parsial sebelum perkembangan berikutnya.]
 
-[PAYOFF UTAMA]
+[PAYOFF-UTAMA]
 [Tulis jawaban atau pemahaman yang membayar pesan utama.]
 
 [PENUTUP]

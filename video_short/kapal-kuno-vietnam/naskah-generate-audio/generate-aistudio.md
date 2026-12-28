@@ -1,3 +1,5 @@
+# Setiap segmen naskah wajib memiliki Style instructions sebelum Text.
+
 Style instructions:
 
 Speak in Indonesian with natural Indonesian pronunciation. Use a friendly, clear documentary tone that is easy for a general audience to understand on first listen. Keep the opening curious but conversational; lightly emphasize the two structures and their length. Avoid academic or sensational delivery.
