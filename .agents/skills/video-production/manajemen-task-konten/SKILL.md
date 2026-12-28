@@ -1,7 +1,7 @@
 ---
 name: manajemen-task-konten
 description: >-
-  Mengatur peta task konten YouTube Shorts dengan ID T00–T09, T16, dan T18–T19, dependensi, bukti, status, serta sinkronisasi progres. Mengatur riset, penulisan, audit dokumen pra-produksi, dan evaluasi Analytics; produksi media, editing, caption, serta publikasi berada di luar peta task.
+  Mengatur peta task konten YouTube Shorts dengan ID T00–T09 dan T16, dependensi, bukti, status, serta sinkronisasi progres. Mengatur riset, penulisan, audit dokumen pra-produksi, dan evaluasi Analytics; produksi media, editing, caption, serta publikasi berada di luar peta task.
 metadata:
   scope: video-production
   category: workflow
@@ -45,23 +45,23 @@ Gunakan status: `BELUM DIMULAI`, `SEDANG DIKERJAKAN`, `PERLU AUDIT`, `GAGAL`, `T
 
 ## Pembedaan nomor tahap audit dan ID task
 
-- ID task kanonis yang masih berlaku adalah T00–T09, T16, dan T18–T19; ID hanya boleh ditentukan dari peta task dalam skill ini serta pemetaan eksplisit pada command terkait.
+- ID task kanonis yang masih berlaku adalah T00–T09 dan T16; ID hanya boleh ditentukan dari peta task dalam skill ini serta pemetaan eksplisit pada command terkait.
 - Nomor `Tahap 1`, `Tahap 2`, dan seterusnya pada command audit hanya menunjukkan urutan pemeriksaan. Nomor itu bukan nomor task dan tidak boleh dikonversi secara aritmetis menjadi `T01`, `T02`, dan seterusnya; contohnya, Tahap 2 pada audit dapat dipetakan ke T04, sedangkan Tahap 3 dapat dipetakan ke T03.
 - Saat mencatat atau melaporkan hasil audit, pisahkan kolom `Tahap audit` dan `ID task`. Jika hubungan tahap dengan task tidak ditetapkan oleh pemetaan kanonis, jangan menebak; tandai untuk diverifikasi.
 - Task hanya boleh berstatus `SELESAI` setelah seluruh kriteria penyelesaian pada peta task terkait terpenuhi dan bukti diperiksa. Perubahan file saja tidak membuktikan task selesai; jika perubahan membatalkan hasil audit sebelumnya, buka kembali task terdampak menjadi `PERLU AUDIT` sampai audit ulang lulus.
 
 ## Urutan kerja produksi kanonis
 
-Urutan berikut adalah urutan pelaksanaan. ID T00–T09, T16, dan T18–T19 tetap stabil; T02 sengaja dijalankan dua kali dalam satu siklus—riset awal dan riset tambahan setelah draf—tanpa membuat ID task baru.
+Urutan berikut adalah urutan pelaksanaan. ID T00–T09 dan T16 tetap stabil; T02 sengaja dijalankan dua kali dalam satu siklus—riset awal dan riset tambahan setelah draf—tanpa membuat ID task baru.
 
 1. **Persiapan dan fondasi:** T00 → T01 → T02 riset awal → T03 kerangka → T04 draf naskah.
 2. **Putaran riset tambahan setelah draf:** ulangi T02. Baca ulang draf naskah, kerangka, dan sumber yang sudah ada; buka kembali sumber relevan dan cari temuan tambahan. Masukkan bukti terverifikasi ke riset-sumber.md, pisahkan temuan potensial/ketidakpastian, selaraskan rujukan sumber pada kerangka, lalu sampaikan rekomendasi penambahan/perbaikan naskah dengan bukti dan contoh kalimat. Jangan mengedit naskah sebelum pengguna menyetujui usulan.
 3. **Audit dan finalisasi naskah:** setelah usulan diterima/ditolak atau dinyatakan tidak perlu, selesaikan T04 dengan audit penuh memakai skill naskah. Finalkan naskah dan tandai NASKAH_FINAL.
 4. **Persiapan serta audit TTS:** T05 menetapkan/menyetujui voice; T06 menyiapkan seluruh file provider dan memeriksanya terhadap skill audio-voice-over serta dokumentasi resmi provider.
 5. **Arahan visual dan audio:** setelah T06 lulus, T07 menyusun/mengaudit arahan video terhadap skill arahan video; setelah T07 lulus, T08 menyusun/mengaudit arahan animasi/audio terhadap skill arahan animasi.
-6. **Dokumen pendukung pra-produksi:** selesaikan T16 (metadata draft, termasuk caption bila diperlukan) dan T19 (strategi respons penonton). Semua harus berdasarkan naskah dan riset terbaru.
+6. **Dokumen pendukung pra-produksi:** selesaikan T16 (metadata draft, termasuk caption bila diperlukan). Semua harus berdasarkan naskah dan riset terbaru.
 7. **Gerbang terakhir:** T09 menjalankan /audit-konten setelah semua dokumen pra-produksi selesai. T09 harus LULUS sebelum produksi media dimulai.
-8. **Penyelesaian:** produksi media, editing, caption, dan publikasi dilakukan di luar peta task. T18 evaluasi setelah data Analytics tersedia.
+8. **Penyelesaian:** produksi media, editing, caption, dan publikasi dilakukan di luar peta task.
 
 Tujuan urutan ini adalah menyelesaikan riset, seluruh keputusan isi, naskah TTS, metadata, dan arahan audio/visual sebelum produksi media agar tidak bolak-balik mengulang pekerjaan. Jika setelah T09 ada perubahan materi, buka ulang hanya task yang terdampak, audit ulang bagian terkait, dan jangan generate ulang sebelum gerbang yang terdampak kembali LULUS.
 
@@ -151,45 +151,22 @@ Tujuan urutan ini adalah menyelesaikan riset, seluruh keputusan isi, naskah TTS,
 **Fungsi:** periksa `daftar-playlist.md` di root repository terlebih dahulu untuk kategori/playlist. Pilih salah satu yang tersedia bila relevan; jika tidak ada yang relevan, buat kategori baru dan tambahkan ke `daftar-playlist.md`. Siapkan draft judul/deskripsi, hashtag/tag, kategori, playlist, dan caption dari naskah serta riset pada tahap pra-produksi, sebelum T09. Setelah publikasi, sesuaikan metadata dengan hasil akhir hanya berdasarkan perubahan atau konfirmasi yang diberikan pengguna; Kilo Code tidak menonton video final.
 **Selesai jika:** metadata-publikasi.md siap diaudit dan dikonfirmasi berdasarkan informasi publikasi yang diberikan pengguna; Kilo tidak memeriksa video final.
 
-### T19 — Strategi respons penonton (Like, Subscribe, Komentar)
-
-**Tujuan:** merancang alasan yang wajar bagi penonton untuk mengapresiasi video, mengikuti channel, dan ikut berdiskusi tanpa membuat narasi terasa seperti iklan atau permintaan interaksi.
-
-**Fungsi:** setelah naskah master T04 final, catat strategi untuk tiga respons:
-
-- **Like:** tentukan nilai yang benar-benar diterima penonton, misalnya wawasan baru, penjelasan yang membantu, pengalaman yang terasa dekat, atau emosi yang layak diapresiasi. Like harus menjadi akibat dari kualitas/nilai konten, bukan diminta berulang kali.
-- **Subscribe:** jelaskan alasan penonton layak mengikuti channel berdasarkan janji konten dan pola nilai yang memang dapat dijaga secara konsisten. Jangan menjanjikan jenis, jadwal, atau kelanjutan konten yang belum pasti.
-- **Komentar:** susun pertanyaan diskusi yang tumbuh dari isi video dan mengundang pendapat/pengalaman bermakna. Bila pertanyaan akan mengganggu alur narasi, tempatkan sebagai komentar tersemat; bila tidak ada diskusi yang relevan, tulis alasan dan jangan memaksakan pertanyaan.
-
-Secara default, jangan memasukkan CTA lisan seperti permintaan like/subscribe/komentar ke naskah. Biarkan cerita dan payoff menyampaikan nilainya. CTA hanya boleh dipakai bila benar-benar relevan, alami, dan tidak menggantikan isi. Hindari engagement bait, kontroversi palsu, pertanyaan generik, iming-iming hadiah untuk interaksi, atau instruksi komentar satu kata.
-
-**Selesai jika:** alasan Like, alasan Subscribe, dan pemicu komentar atau alasan tidak menggunakannya dicatat pada bagian T19 di `task.md`; semuanya sesuai isi dan kemampuan channel, tanpa klaim performa yang dijamin.
-
 ### T09 — Audit akhir kesiapan sebelum generate
 
 **Tujuan:** menjadi gerbang terakhir setelah seluruh persiapan dan pemeriksaan skill selesai, agar tidak perlu mengulang generate akibat dokumen yang berubah.
 
-**Fungsi:** jalankan /audit-konten setelah T02 putaran tambahan dan rekomendasi selesai, T04 naskah final lulus skill, T05 keputusan voice disetujui, T06 seluruh TTS lulus skill audio, T07 arahan video lulus skill, T08 arahan animasi/audio lulus skill, serta T16 dan T19 selesai. Audit memeriksa keselarasan dokumen secara keseluruhan; command ini bersifat pemeriksaan, bukan tempat melakukan riset tambahan atau mengubah naskah. T09 wajib LULUS sebelum produksi media dimulai.
+**Fungsi:** jalankan /audit-konten setelah T02 putaran tambahan dan rekomendasi selesai, T04 naskah final lulus skill, T05 keputusan voice disetujui, T06 seluruh TTS lulus skill audio, T07 arahan video lulus skill, T08 arahan animasi/audio lulus skill, serta T16 selesai. Audit memeriksa keselarasan dokumen secara keseluruhan; command ini bersifat pemeriksaan, bukan tempat melakukan riset tambahan atau mengubah naskah. T09 wajib LULUS sebelum produksi media dimulai.
 
 **Selesai jika:** seluruh pemeriksaan wajib LULUS, tidak ada konflik/keputusan tertunda, dan bukti audit akhir tercatat.
-
-### T18 — Evaluasi performa dan pembelajaran
-
-**Tujuan:** menggunakan hasil publikasi untuk memperbaiki konten berikutnya.
-**Fungsi:** setelah data tersedia, baca `standar-konten-per-kategori.md` dan pilih benchmark sesuai kategori serta jenis video. Bandingkan video pada umur publikasi, jendela waktu, sumber traffic, dan skala penayangan yang sepadan. Untuk Shorts, periksa viewed-versus-swiped-away, engaged views, audience retention, titik penurunan/kenaikan, replay, average percentage viewed, likes, komentar, shares, dan subscriber; untuk video panjang, gunakan CTR, impressions, watch time, dan retensi video panjang secara terpisah. Jangan mencampur metrik atau benchmark Shorts dengan video panjang. Analisis isi hanya dari dokumen teks yang dapat dibaca, seperti naskah, kerangka, teks TTS, storyboard/arahan adegan tertulis, arahan animasi tertulis, dan metadata. Jangan membuka, mengunduh, memutar, atau memeriksa audio/gambar/animasi/subtitle hasil render/thumbnail/video final, termasuk melalui tautan eksternal. Jangan menyimpulkan kualitas suara, visual aktual, sinkronisasi render, atau penyebab spesifik timestamp dari media yang tidak diperiksa; petakan waktu retensi ke dokumen teks hanya bila bukti waktunya jelas, selain itu nyatakan sebagai hipotesis. Gunakan hanya demografi tingkat video untuk kesimpulan individual; data tingkat kanal harus diberi label dan tidak boleh dipakai sebagai pengganti. Catat data, tanggal pengambilan, jendela, perbandingan, dokumen teks yang dirujuk, temuan, hipotesis, dan batasan pada `catatan-revisi.md`. Jika standar kategori belum memuat kategori terkait, catat kekosongan dan jangan membuat benchmark dari asumsi.
-
-Definisi views publik, engaged views, stayed to watch, dan cara membaca like rate mengikuti bagian **Metrik engagement, views publik, dan like rate** pada `.agents/skills/khusus-repo/video-pendek-produksi/SKILL.md`; jangan memakai views publik sebagai pengganti engaged views.
-
-**Selesai jika:** data performa dan benchmark yang sebanding ditinjau, keterbatasan serta temuan/hipotesis dicatat, dan keputusan pembelajaran untuk konten berikutnya ditulis.
 
 ## Dependensi dan pembukaan ulang
 
 - T01 mendahului riset awal T02, T03, dan draf T04. Riset awal T02 menjadi dasar T03 dan T04 draf.
 - Setelah T04 draf tersedia, T02 wajib diulang untuk riset tambahan, pembaruan riset-sumber.md, penyelarasan sumber kerangka, dan rekomendasi pengayaan naskah. T04 tidak boleh ditandai final sebelum putaran ini selesai dan keputusan pengguna atas rekomendasi dicatat.
-- T04 final harus lulus skill naskah sebelum T05 dan T19 difinalkan.
+- T04 final harus lulus skill naskah sebelum T05 difinalkan.
 - T05 (keputusan voice) mendahului T06; T06 wajib lulus skill audio-voice-over sebelum T07.
 - T07 wajib lulus skill arahan video sebelum T08; T08 wajib lulus skill arahan animasi/audio.
-- T16 (metadata draft, termasuk caption bila diperlukan) dan T19 (strategi respons) juga wajib selesai sebelum T09.
+- T16 (metadata draft, termasuk caption bila diperlukan) wajib selesai sebelum T09.
 - T09 adalah gerbang akhir pra-produksi dan wajib LULUS sebelum produksi media.
 - Produksi visual/audio, editing, subtitle/caption, dan publikasi dilakukan di luar peta task setelah gerbang pra-produksi terpenuhi.
 - T18 dilakukan setelah publikasi dan data Analytics tersedia.
