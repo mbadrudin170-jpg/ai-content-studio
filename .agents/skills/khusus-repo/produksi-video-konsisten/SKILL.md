@@ -187,10 +187,10 @@ Keluaran `LULUS` atau `GAGAL` beserta daftar temuan spesifik: lokasi file/adegan
 
 Hanya setelah Fase Produksi C berstatus LULUS dan hanya untuk cakupan yang diminta:
 
-Produksi visual/footage/animasi dilakukan di luar peta task setelah T09 LULUS. Gunakan arahan-video.md dan arahan-animasi.md yang telah dikunci. Jika menggunakan renderer/kode, periksa dependensi, helper, koordinat, waktu, dan kontrak renderer yang benar-benar ada. Simpan aset di luar repository.
-3. Gunakan arahan animasi/audio untuk musik latar, ambience, SFX, sinkronisasi, dan mixing. Terapkan titik mulai, durasi, transisi, fade, dan level sesuai arahan. Jangan menggeser pemicu SFX yang ditentukan di arahan video.
-Editing/perakitan dilakukan di luar peta task setelah audio dan visual siap. Sinkronkan voice-over, musik, ambience, SFX, dan visual; edit sesuai format yang secara eksplisit dipilih pengguna. Pemeriksaan media aktual dilakukan pengguna/operator atau alat yang mampu.
-5. Simpan seluruh media hasil generate dan editing secara lokal di luar repository, simpan skrip Python sebagai teks di repository, dan buat skill referensi per video bila media dihasilkan. Laporkan jalur dan bukti output yang benar-benar ada. Jika alat gagal atau dependensi hilang, laporkan apa yang gagal dan apa yang masih dibutuhkan; jangan klaim render/generate berhasil.
+1. Produksi visual/footage/animasi dilakukan di luar peta task setelah Fase Produksi C dan T09 berstatus LULUS. Gunakan arahan-video.md dan arahan-animasi.md yang telah dikunci. Jika menggunakan renderer/kode, periksa dependensi, helper, koordinat, waktu, dan kontrak renderer yang benar-benar ada.
+2. Gunakan arahan animasi/audio untuk musik latar, ambience, SFX, sinkronisasi, dan mixing. Terapkan titik mulai, durasi, transisi, fade, dan level sesuai arahan. Jangan menggeser pemicu SFX yang ditentukan di arahan video.
+3. Editing/perakitan dilakukan di luar peta task setelah audio dan visual siap. Sinkronkan voice-over, musik, ambience, SFX, dan visual; edit sesuai format yang secara eksplisit dipilih pengguna. Pemeriksaan media aktual dilakukan pengguna/operator atau alat yang mampu.
+4. Simpan seluruh media hasil generate dan editing secara lokal di luar repository, simpan skrip Python sebagai teks di repository, dan buat skill referensi per video bila media dihasilkan. Laporkan jalur dan bukti output yang benar-benar ada. Jika alat gagal atau dependensi hilang, laporkan apa yang gagal dan apa yang masih dibutuhkan; jangan klaim render/generate berhasil.
 
 "Generate" dalam konteks Claude bisa berarti menghasilkan teks produksi, prompt, atau kode referensi. Itu bukan berarti media biner sudah ada. Bedakan jelas: teks produksi di repository, aset media lokal di luar repository, hasil render final. Jangan samakan ketiganya.
 
