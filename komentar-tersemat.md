@@ -9,7 +9,7 @@ Panduan umum: komentar tersemat dipasang untuk mengundang diskusi yang bermakna 
 **Contoh topik:** angklung, alat musik tradisional, nilai budaya.
 
 **Komentar tersemat:**
-Konten apa lagi yang ingin kalian semua kami buat mengenai topik warisan budaya ini? Silakan kirim usulan Anda di komentar ya.
+Konten apa lagi yang ingin kalian semua kami buat mengenai topik warisan budaya ini? Silakan kirim usulan Anda di komentar ya. Silahkan subscribe untuk mendapatkan notifikasi video nya.
 
 **Mengapa relevan:** mengundang penonton mengusulkan topik konten selanjutnya yang relevan dengan warisan budaya.
 
