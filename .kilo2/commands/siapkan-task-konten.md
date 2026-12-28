@@ -97,10 +97,10 @@ Jangan mengklaim telah memeriksa aset lokal yang tidak dapat diakses. Catat kete
 6. T05 menetapkan voice; T06 menyiapkan seluruh teks TTS dan mengauditnya dengan skill audio-voice-over.
 7. Setelah T06 lulus, T07 menyusun/mengaudit arahan video; setelah T07 lulus, T08 menyusun/mengaudit arahan animasi/audio.
 8. T16 menyiapkan metadata draft (termasuk caption bila diperlukan) dan T19 mencatat strategi respons penonton. Selesaikan keduanya sebelum T09.
-10. Setelah T09 LULUS, produksi media dan editing dilakukan di luar peta task sesuai kebutuhan.
-11. Publikasi dilakukan di luar peta task; T18 evaluasi setelah data Analytics tersedia.
+9. Setelah T09 LULUS, produksi media, editing, dan publikasi dilakukan di luar peta task sesuai kebutuhan.
+10. T18 evaluasi setelah publikasi dan data Analytics tersedia.
 
-Subtitle tidak boleh disalin langsung dari naskah master atau teks TTS tanpa mendengarkan audio final. Detail pemeriksaan media aktual dilakukan pengguna/operator; Kilo hanya memeriksa kata/ejaan sebagai teks.
+Teks caption dapat disiapkan dari naskah master atau teks TTS. Pemeriksaan timing dan sinkronisasi terhadap audio final dilakukan pengguna/operator atau alat yang mampu; Kilo hanya memeriksa kata/ejaan sebagai teks.
 
 ## Format laporan
 
