@@ -1,57 +1,78 @@
 # Metadata Publikasi — Mengapa Bisa Kering
 
-Status: DRAF DISINKRONKAN DENGAN NASKAH TERBARU; BELUM DIAUDIT DAN BELUM DISETUJUI UNTUK PUBLIKASI.
+Status: DRAF METADATA TERSELARAS; BELUM DISETUJUI UNTUK PUBLIKASI.
 
-## Judul utama
+## Alasan penonton perlu menonton
 
-Hujan Deras, Kenapa Sumur Masih Kering?
+Penonton akan memahami mengapa hujan deras belum tentu membuat sumur kembali berisi: air perlu meresap dan melewati lapisan tanah/batuan, sementara air tanah juga terus diambil.
 
-## Alternatif judul
+## Judul YouTube Shorts
 
-1. Kenapa Hujan Tidak Langsung Mengisi Sumur?
-2. Air Hujan ke Mana? Ini Alasan Sumur Tetap Kering
+**Pilihan utama — gunakan sebagai judul publikasi:**
 
-## Deskripsi
+Hujan Deras, Kenapa Sumur Tetap Kering?
 
-Hujan deras tidak otomatis membuat sumur terisi. Air yang jatuh di jalan atau atap cenderung mengalir di permukaan, sementara air yang meresap masih harus melewati lapisan tanah dan batuan sebelum menambah cadangan air tanah. Di saat yang sama, air tanah terus diambil lewat sumur. Jika pengambilannya lebih cepat daripada pengisian kembali, permukaan air tanah dapat turun sampai airnya tidak lagi terjangkau dari sumur.
+**Alternatif:**
 
-Video ini menjelaskan tiga hal yang ikut menentukan: berapa banyak air yang meresap, seberapa cepat cadangan air tanah terisi kembali, dan seberapa banyak air yang diambil.
+1. Kenapa Hujan Tak Langsung Mengisi Sumur?
+2. Air Hujan ke Mana Saat Sumur Masih Kering?
+
+## Deskripsi YouTube Shorts
+
+**Pilihan utama — gunakan sebagai deskripsi publikasi:**
+
+Hujan deras belum tentu membuat sumur kembali berisi. Air hujan yang jatuh di jalan atau atap cenderung mengalir di permukaan. Air yang meresap pun masih perlu melewati tanah dan batuan, sementara cadangan air tanah terus diambil. Tiga proses ini ikut menentukan apakah air bisa kembali terjangkau dari sumur.
+
+#SumurKering #HujanDeras #AirTanah #ResapanAir
+
+**Alternatif:**
+
+Air hujan tidak otomatis masuk ke cadangan air tanah. Ada air yang mengalir di permukaan, ada yang bergerak melewati lapisan tanah dan batuan, dan ada air tanah yang terus diambil lewat sumur. Itulah sebabnya hujan deras tidak menjamin sumur langsung terisi.
+
+#AirTanah #Sumur #LimpasanAir #EdukasiSains
+
+## Tag YouTube
+
+sumur kering, hujan deras, air tanah, cadangan air tanah, resapan air, infiltrasi air, limpasan air hujan, muka air tanah, pengambilan air tanah, sumur saat musim hujan
 
 ## Kategori
 
-Fenomena alam dan ilmu pengetahuan.
+Pendidikan
 
-## Tag
+## Playlist
 
-sumur kering, hujan deras, air tanah, cadangan air tanah, resapan air, infiltrasi, limpasan air hujan, pemompaan air tanah, akuifer, edukasi sains
+Edukasi
 
-## Hashtag
+Playlist ini tercantum pada daftar-playlist.md di root repository.
 
-#SumurKering #HujanDeras #AirTanah
+## Platform target
 
-## Teks sampul / teks pembuka
-
-“HUJAN DERAS, SUMUR KERING?”
-
-Status: usulan, belum diuji.
+YouTube Shorts.
 
 ## Caption
 
-Draf pemenggalan caption tersedia di caption-draf.md. Teks sudah diselaraskan dengan naskah master, tetapi timing final menunggu audio final dan pemeriksaan pengguna/operator.
+Teks caption pra-produksi tersedia di caption-draf.md. Caption sudah diselaraskan dengan urutan naskah dan maksimal empat kata per tampilan; timing final menunggu audio yang benar-benar digunakan.
 
-- Maksimal satu baris dan empat kata per tampilan.
 - Posisi pada zona 30–40% bagian terbawah frame, dihitung dari tepi bawah ke arah atas.
 - Hindari area tombol dan antarmuka YouTube.
 - Jangan membuat timing berdasarkan perkiraan durasi naskah.
 
-## Playlist
+## Bahasa
 
-Belum ditentukan. Pilih playlist yang benar-benar tersedia di kanal sebelum publikasi.
+Bahasa Indonesia.
 
 ## Batas klaim
 
 - Jangan menambahkan klaim lokasi tertentu, angka kekeringan, atau pernyataan bahwa satu penyebab berlaku untuk semua sumur.
 - Gunakan kata “cenderung” untuk limpasan dari jalan/atap, sesuai naskah.
-- Jangan menyatakan semua air hujan gagal meresap atau semua air yang meresap langsung mencapai akuifer.
+- Jangan menyatakan semua air hujan gagal meresap atau semua air yang meresap langsung mencapai lapisan penyimpan.
 - Jangan menyatakan semua sumur kering disebabkan pemompaan berlebihan.
-- Judul dan deskripsi harus tetap sejalan dengan naskah serta riset.
+- Jangan memasukkan materi lama tentang siklus air global, sungai/waduk, atau pencemaran karena tidak menjadi bagian naskah final.
+
+## Komentar Tersemat
+
+Belum disiapkan. Tidak ada CTA lisan dalam naskah.
+
+## Status
+
+**T16 DRAF METADATA SELESAI.** Tiga kandidat judul (utama dan dua alternatif), dua deskripsi, empat hashtag pada deskripsi utama, sepuluh tag, kategori Pendidikan, dan playlist Edukasi sudah disiapkan. Metadata belum disetujui untuk publikasi; timing caption tetap menunggu audio final.
