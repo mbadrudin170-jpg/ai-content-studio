@@ -40,7 +40,7 @@ Uap, air, dan angin dapat memutar turbin, lalu putarannya diteruskan ke generato
 
 ## Tag YouTube
 
-listrik, generator listrik, turbin, induksi elektromagnetik, bagaimana listrik dihasilkan, energi listrik, panel surya, energi terbarukan
+listrik, generator listrik, turbin, induksi elektromagnetik, bagaimana listrik dihasilkan, energi listrik, panel surya, energi terbarukan, pembangkit listrik, magnet gulungan kawat
 
 ## Kategori
 

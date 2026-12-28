@@ -90,6 +90,38 @@ Catatan: jangan memakai referensi `tag_voice.md` di root; file itu sudah tidak a
 - Jangan memasukkan arahan visual, musik, ambience, SFX adegan, atau editing ke file TTS.
 - Simpan audio hasil generate dan media di luar repository.
 
+## Format File generate-aistudio.md
+
+File `generate-aistudio.md` berisi satu atau lebih pasangan berulang `Style instructions:` dan `Text:`. Setiap pasangan mengarahkan satu potongan narasi, dan urutan pasangan harus sama dengan urutan narasi di `naskah.md` bagian `Naskah TTS`.
+
+Struktur tiap pasangan:
+
+- Label `Style instructions:` pada baris tersendiri, diikuti baris kosong, lalu isi instruksi delivery dalam satu paragraf utuh. Tulis dalam bahasa Inggris dan nyatakan secara eksplisit bahwa narasi yang diucapkan menggunakan bahasa Indonesia dengan pelafalan alami.
+- Label `Text:` pada baris tersendiri, diikuti baris kosong, lalu isi narasi dalam satu paragraf utuh. Tulis dalam bahasa Indonesia. Tidak ada paragraf tambahan atau baris kosong di dalam satu blok `Text:`.
+- Tidak ada baris kosong di dalam satu blok `Style instructions:` atau satu blok `Text:`.
+- Gabungan seluruh bagian `Text:` harus membentuk narasi lengkap, setia fakta, makna, kronologi, dan alur `naskah.md`, tanpa penambahan atau pengurangan makna.
+- Bagian `Style instructions:` adalah instruksi produksi dan tidak boleh ikut dibacaan. Jangan menaruh nama pembicara, nomor segmen, instruksi pemilihan suara, atau catatan teknis di sini.
+- Voice Google AI Studio dipilih melalui kontrol Voice/Speaker resmi pada UI, bukan melalui penyebutan nama di `Style instructions:`. Pilih voice yang sama pada setiap generasi terpisah.
+
+Contoh format:
+  ```text
+  Style instructions:
+
+  Speak in Indonesian with natural Indonesian pronunciation. [instruksi delivery detail dan operasional]
+
+  Text:
+
+  [narasi dalam bahasa Indonesia, satu paragraf utuh]
+
+  Style instructions:
+
+  [instruksi delivery bagian berikutnya]
+
+  Text:
+
+  [narasi bagian berikutnya]
+  ```
+
 ## Pembagian tanggung jawab
 
 - `naskah.md`: naskah master/faktual; sumber kebenaran isi, fakta, konteks, dan alur.

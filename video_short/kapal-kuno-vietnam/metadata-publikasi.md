@@ -21,7 +21,7 @@ Di dasar sebuah kolam ikan di Bac Ninh, Vietnam, ditemukan dua struktur kayu ber
 - **Kategori YouTube:** Pendidikan
 - **Platform target:** YouTube Shorts (vertikal 9:16)
 - **Durasi estimasi:** Sekitar 138 detik (2 menit 18 detik) pada 120 kata per menit berdasarkan 276 kata; durasi final mengikuti audio.
-- **Tag:** Ha Man, Hà Mãn, Bac Ninh, Bắc Ninh, Vietnam, Viet Nam, kapal kuno, arkeologi
+- **Tag:** Ha Man, Hà Mãn, Bac Ninh, Bắc Ninh, Vietnam, Viet Nam, kapal kuno, arkeologi, pengujian radiokarbon, abad II Masehi
 - **Playlist:** Sejarah dan Penjelajah
 - **Sumber:** Lihat riset-sumber.md untuk laporan VASS, VietnamPlus/VNA, Tuoi Tre, VietnamNet, dan portal resmi pariwisata Bac Ninh.
 

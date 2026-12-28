@@ -25,8 +25,8 @@
 
 ## Tag
 
-[Isi tag YouTube hanya bila ada variasi ejaan/nama/istilah yang umum salah; jika tidak ada, biarkan kosong.]
-<!-- Menurut panduan resmi YouTube, tag berperan minimal dalam penemuan konten dan terutama berguna untuk variasi ejaan yang umum salah. Jangan mengejar jumlah tag atau menjadikannya strategi utama SEO. Kolom Tag berbeda dari hashtag di Deskripsi. -->
+[Isi tag YouTube minimal 10 entri, kata kunci dan istilah topik relevan, dipisah koma, tanpa #. Tag wajib diisi, tidak boleh kosong. Jika tidak cukup variasi ejaan atau istilah, tanya pengguna sebelum melanjutkan.]
+<!-- Tag wajib minimal 10 entri, pemisah koma, tanpa #. Berbeda dari hashtag di Deskripsi. Jangan biarkan kosong. -->
 
 ## Kategori
 

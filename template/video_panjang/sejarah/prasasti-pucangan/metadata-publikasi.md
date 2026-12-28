@@ -14,7 +14,7 @@
 
 ## Tag
 
-[Isi daftar tag (kolom Tag), dipisah dari hashtag deskripsi]
+[Isi tag YouTube minimal 10 entri, kata kunci dan istilah topik relevan, dipisah koma, tanpa #. Tag wajib diisi, tidak boleh kosong. Jika tidak cukup variasi ejaan atau istilah, tanya pengguna sebelum melanjutkan.]
 
 ## Kategori
 
