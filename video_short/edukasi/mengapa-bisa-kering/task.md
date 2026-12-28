@@ -7,9 +7,9 @@
 - **Playlist:** Edukasi (tersedia di `daftar-playlist.md`)
 - **Format:** YouTube Shorts mandiri
 - **Folder:** video_short/edukasi/mengapa-bisa-kering
-- **Status keseluruhan:** TERHAMBAT — T00–T08, T13, T16, dan T19 SELESAI. T09 masih GAGAL dan perlu audit akhir sebelum ada izin generate media.
+- **Status keseluruhan:** TERHAMBAT — T00–T08, T13, T16, dan T19 SELESAI. T09 berstatus PERLU AUDIT; belum ada izin generate media sampai audit akhir LULUS.
 - **Task berikutnya:** T09 — jalankan `/audit-konten` untuk mengaudit seluruh dokumen pra-produksi, termasuk `metadata-publikasi.md`, `generate-video/subtitle-caption.md`, dan strategi T19 di `task.md`. Catat hasil serta bukti audit; jangan generate sebelum T09 LULUS.
-- **Task terhambat:** T09 masih berstatus GAGAL dari pemeriksaan sebelumnya dan belum diaudit ulang setelah T16 serta T19 selesai. Tidak ada izin generate media sebelum audit akhir LULUS.
+- **Task terhambat:** T09 belum diaudit ulang setelah T16 serta T19 selesai; statusnya PERLU AUDIT. Tidak ada izin generate media sebelum audit akhir LULUS.
 - **Dibuat:** 2026-12-27
 - **Terakhir diperbarui:** 28 Desember 2026 (Asia/Jakarta)
 
