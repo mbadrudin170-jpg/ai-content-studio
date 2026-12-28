@@ -30,7 +30,7 @@ Semua topik video panjang harus mengikuti pola dan standar ini, termasuk topik y
 
 Untuk video short, setiap topik wajib memiliki file berikut agar konsisten:
 
-- `task.md` — peta task T00–T09 dan T11–T19 untuk tujuan, fungsi, dependensi, status, bukti, dan langkah berikutnya.
+- `task.md` — peta task T00–T09, T16, dan T18–T19 untuk tujuan, fungsi, dependensi, status, bukti, dan langkah berikutnya.
 - `kerangka.md`
 - `riset-sumber.md`
 - `naskah.md`
@@ -78,7 +78,7 @@ Urutan prioritas:
 
 Untuk video short, setiap topik wajib memiliki file berikut agar konsisten:
 
-- `task.md` — peta task T00–T09 dan T11–T19 untuk tujuan, fungsi, dependensi, status, bukti, dan langkah berikutnya.
+- `task.md` — peta task T00–T09, T16, dan T18–T19 untuk tujuan, fungsi, dependensi, status, bukti, dan langkah berikutnya.
 - `kerangka.md`
 - `riset-sumber.md`
 - `naskah.md`
@@ -101,7 +101,7 @@ Prioritas isi: naskah untuk ucapan, riset untuk fakta, `arahan-video.md` untuk s
 
 ## Peta task wajib untuk setiap konten
 
-Setiap folder topik Shorts wajib memiliki `task.md`. Sebelum produksi atau melanjutkan topik yang belum memiliki peta kerja, gunakan command `/siapkan-task-konten`. Skill `.agents/skills/video-production/manajemen-task-konten/SKILL.md` adalah sumber definisi T00–T09 dan T11–T19: tujuan, fungsi, dependensi, bukti, kriteria selesai, dan pembukaan ulang task ketika materi berubah.
+Setiap folder topik Shorts wajib memiliki `task.md`. Sebelum produksi atau melanjutkan topik yang belum memiliki peta kerja, gunakan command `/siapkan-task-konten`. Skill `.agents/skills/video-production/manajemen-task-konten/SKILL.md` adalah sumber definisi T00–T09, T16, dan T18–T19: tujuan, fungsi, dependensi, bukti, kriteria selesai, dan pembukaan ulang task ketika materi berubah.
 
 Task adalah kendali progres SOP, bukan pengganti file produksi atau hasil audit. Keberadaan file tidak membuktikan task selesai. `task.md` wajib dibaca sebelum pekerjaan konten dilanjutkan dan diperbarui setiap kali ada perubahan artefak, hasil audit, progres, keputusan, kegagalan, atau hambatan; sinkronisasi wajib dilakukan sebelum pekerjaan diakhiri, tanpa menunggu pengguna memintanya. Perbarui bukan hanya baris status, tetapi juga bukti/path, ringkasan status keseluruhan, satu tindakan berikutnya, hambatan/dependensi, dan tanggal pembaruan. Pilih task berikutnya berdasarkan urutan dependensi; jangan arahkan pengguna ke task hilir yang masih terblokir. Jika file sumber berubah, buka kembali status task turunannya yang terdampak menjadi PERLU AUDIT dan audit ulang. Gunakan `/audit-konten` untuk memeriksa gerbang pra-generate, dan jangan mulai generate sebelum T09 berstatus selesai dengan bukti audit LULUS.
 
@@ -121,7 +121,7 @@ Aturan produksi subtitle: gunakan audio final yang sudah disetujui sebagai acuan
 - `arahan-animasi.md` menampung prinsip gerak, musik latar, ambience, SFX umum, realisasi teknis SFX terikat narasi, sinkronisasi, mixing. Namun jika SFX harus muncul tepat pada kata/frasa tertentu yang diucapkan narator, pemicu dan posisi presisinya wajib ditentukan di `arahan-video.md`. Jangan menaruh arahan audio adegan tersebut di `naskah-generate-audio/`.
 - Arahan video harus menyalin kutipan voice secara persis sebagai penanda sinkronisasi. Tidak ada narasi/dialog/tokoh/lokasi/angka/detail baru yang hanya ada di arahan video.
 - Produksi wajib mengikuti empat fase produksi secara berurutan: naskah, arahan video, analisis keselarasan, lalu generate dan editing. Jangan mengerjakan naskah dan arahan visual bolak-balik selama naskah masih direvisi.
-- Nama `Fase Produksi A–D` hanya menandai empat gerbang pada skill ini; label tersebut berbeda dari nomor `Tahap 1–7` pada `/audit-konten` dan ID task kanonis `T00–T09 dan T11–T19`. Jangan menyamakan atau mengonversi ketiganya.
+- Nama `Fase Produksi A–D` hanya menandai empat gerbang pada skill ini; label tersebut berbeda dari nomor `Tahap 1–7` pada `/audit-konten` dan ID task kanonis `T00–T09, T16, dan T18–T19`. Jangan menyamakan atau mengonversi ketiganya.
 - Generate visual tidak boleh dimulai sebelum Fase Produksi C (Analisis keselarasan) berstatus `LULUS`; pembuatan audio voice-over, bila diperlukan, dikelola di luar peta task dan bukan prasyarat generate visual. Keberadaan naskah dan arahan tidak berarti aset visual/audio sudah siap.
 - Semua hasil generate dan editing disimpan lokal di luar repository: voice-over, aset gambar/animasi, video panjang hasil render, Shorts hasil clipping. Repository hanya untuk teks dan dokumentasi produksi.
 - Setiap generate video yang menghasilkan media mengikuti tiga keluaran: video di luar repository, kode Python di repository sebagai teks, dan skill referensi per video. Generate non-Python atau tanpa renderer dinyatakan sebagai pengecualian yang jelas.
@@ -158,7 +158,7 @@ Aturan produksi subtitle: gunakan audio final yang sudah disetujui sebagai acuan
 2. Siapkan seluruh file provider pada naskah-generate-audio/, lalu audit masing-masing terhadap skill audio-voice-over dan dokumentasi/tag resmi provider. Periksa kesetiaan fakta/makna, kelancaran lisan, pemisahan arahan delivery dari teks ucapan, konsistensi teks antar-provider, serta dukungan tag/sintaks. Semua provider harus memiliki maksud performa universal yang sama.
 3. **Jangan susun/finalkan arahan video sebelum seluruh naskah TTS final dan lulus audit skill.** Setelah TTS final, susun dan audit arahan-video.md menggunakan skill arahan video. Pastikan kutipan, timing, dan pemicu SFX terikat cocok dengan ucapan yang benar-benar akan dihasilkan.
 4. Setelah arahan video lulus, susun dan audit arahan-animasi.md menggunakan skill arahan animasi. Dokumen ini hanya melengkapi gerak, musik, ambience, SFX umum, realisasi teknis SFX terikat narasi, sinkronisasi, dan mixing. Jangan menduplikasi storyboard atau menggeser pemicu SFX di arahan video.
-5. Selesaikan T13 (teks subtitle/caption), T16 (draft metadata), dan T19 (strategi respons penonton) sebelum audit akhir. T19 harus selaras dengan naskah final dan tidak memaksakan CTA.
+5. Selesaikan T16 (metadata dan caption bila diperlukan) dan T19 (strategi respons penonton) sebelum audit akhir. T19 harus selaras dengan naskah final dan tidak memaksakan CTA.
 6. Tandai T05–T08 sebagai selesai hanya setelah masing-masing artefak diperiksa terhadap skill pemiliknya; keberadaan file saja tidak cukup.
 
 ### Fase Produksi C — Analisis keselarasan
@@ -187,9 +187,9 @@ Keluaran `LULUS` atau `GAGAL` beserta daftar temuan spesifik: lokasi file/adegan
 
 Hanya setelah Fase Produksi C berstatus LULUS dan hanya untuk cakupan yang diminta:
 
-1. **T12 — Generate visual/footage/animasi setelah T09 LULUS.** Gunakan arahan-video.md dan arahan-animasi.md yang telah dikunci. Jika menggunakan renderer/kode, periksa dependensi, helper, koordinat, waktu, dan kontrak renderer yang benar-benar ada. Pembuatan audio voice-over, bila diperlukan, dikelola di luar peta task dan bukan prasyarat T12. Simpan aset di luar repository.
+Produksi visual/footage/animasi dilakukan di luar peta task setelah T09 LULUS. Gunakan arahan-video.md dan arahan-animasi.md yang telah dikunci. Jika menggunakan renderer/kode, periksa dependensi, helper, koordinat, waktu, dan kontrak renderer yang benar-benar ada. Simpan aset di luar repository.
 3. Gunakan arahan animasi/audio untuk musik latar, ambience, SFX, sinkronisasi, dan mixing. Terapkan titik mulai, durasi, transisi, fade, dan level sesuai arahan. Jangan menggeser pemicu SFX yang ditentukan di arahan video.
-4. **T14 — Assemble dan edit** setelah audio dan visual siap. Sinkronkan voice-over, musik, ambience, SFX, dan visual; edit sesuai format yang secara eksplisit dipilih pengguna. Pemeriksaan media aktual dilakukan pengguna/operator atau alat yang mampu; Kilo hanya mencatat laporan pemeriksaan.
+Editing/perakitan dilakukan di luar peta task setelah audio dan visual siap. Sinkronkan voice-over, musik, ambience, SFX, dan visual; edit sesuai format yang secara eksplisit dipilih pengguna. Pemeriksaan media aktual dilakukan pengguna/operator atau alat yang mampu.
 5. Simpan seluruh media hasil generate dan editing secara lokal di luar repository, simpan skrip Python sebagai teks di repository, dan buat skill referensi per video bila media dihasilkan. Laporkan jalur dan bukti output yang benar-benar ada. Jika alat gagal atau dependensi hilang, laporkan apa yang gagal dan apa yang masih dibutuhkan; jangan klaim render/generate berhasil.
 
 "Generate" dalam konteks Claude bisa berarti menghasilkan teks produksi, prompt, atau kode referensi. Itu bukan berarti media biner sudah ada. Bedakan jelas: teks produksi di repository, aset media lokal di luar repository, hasil render final. Jangan samakan ketiganya.
@@ -251,7 +251,7 @@ Setiap revisi bermakna pada materi suatu konten harus memiliki jejak pembelajara
 
 - [ ] `AGENTS.md`, `README.md`, `MEMORI.md` bila ada, semua `.agents/rules/`, materi topik relevan sudah dibaca.
 - [ ] Semua skill relevan dimuat dan diterapkan; keterbatasan bila ada skill tidak dapat dibaca dijelaskan.
-- [ ] Setiap topik Shorts memiliki `task.md`; status T00–T09 dan T11–T19, bukti, dan task berikutnya sesuai kondisi nyata.
+- [ ] Setiap topik Shorts memiliki `task.md`; status T00–T09, T16, dan T18–T19, bukti, dan task berikutnya sesuai kondisi nyata.
 - [ ] Brief, audiens, sudut pandang, cakupan, bahasa, jumlah pembicara, durasi, format jelas; asumsi/klarifikasi penting ditangani.
 - [ ] `konsep-audio.md` tersedia di root setiap folder topik; bila belum ada, buat kerangka minimal sebelum audit. Jangan menetapkan voice sebagai final tanpa persetujuan pengguna.
 - [ ] Format `naskah.md` sesuai konten: Shorts memakai `Naskah Berstruktur` dengan label non-ucapan sebelum segmen dan narasi yang tetap akurat; video panjang legacy memakai `Peta Struktur Cerita` + `Naskah TTS`. Semua file provider bersih dari baris label dan hanya memuat teks ucapan.
