@@ -218,7 +218,7 @@ Setelah TTS final, susun/periksa arahan-video.md menggunakan skill arahan video.
 Setelah arahan video lulus, susun/periksa arahan-animasi.md menggunakan skill arahan animasi. Dokumen ini melengkapi storyboard dengan gerak, musik, ambience, SFX umum, realisasi teknis SFX terikat narasi, sinkronisasi, dan mixing. Pemicu SFX yang terikat pada ucapan tidak boleh dipindahkan dari arahan-video.md.
 
 ### 10. Lengkapi dokumen pendukung dan audit akhir
-Selesaikan teks subtitle/caption terhadap naskah/TTS, draft metadata, dan T19. Setelah semua dokumen pra-produksi dan pemeriksaan skill di atas selesai, jalankan /audit-konten sebagai gerbang terakhir. Jangan mengulang audit final ketika dokumen masih berubah; bila ada perubahan, buka kembali task terkait dan audit ulang.
+Selesaikan draft metadata termasuk teks caption bila diperlukan, serta T19. Setelah semua dokumen pra-produksi dan pemeriksaan skill di atas selesai, jalankan /audit-konten sebagai gerbang terakhir. Jangan mengulang audit final ketika dokumen masih berubah; bila ada perubahan, buka kembali task terkait dan audit ulang.
 
 ### 11. Generate dan editing
 Setelah T09 LULUS, produksi visual/audio dan editing dapat dilakukan di luar peta task berdasarkan arahan final. Jangan generate audio/video untuk menguji draf. Simpan semua media di luar repository.
