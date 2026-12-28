@@ -1,7 +1,7 @@
 ---
 name: arahan-animasi-shorts
 description: >-
-  Skill ini mengatur pembuatan dan pengauditan berkas `arahan-animasi.md` untuk YouTube Shorts mandiri di folder `video_short/`. Dokumen ini disusun sebagai prompt untuk Claude AI: instruksi langsung, terstruktur, dan dapat dijalankan, melengkapi `arahan-video.md` dengan perilaku gerak objek, musik latar, ambience, SFX umum, realisasi teknis SFX, sinkronisasi, dan mixing per adegan, tanpa menggeser pemicu SFX terikat narasi yang sudah dicatat di `arahan-video.md`. Setiap gerak dan animasi harus menggunakan gaya 3D atau 2,5D; animasi 2D datar dilarang. Karakter manusia 2,5D wajib memiliki depth sheet per bagian (wajang, rambut, torso) dengan median, relief, dan peran bagian (`surface`, `unit`, `rear`) agar tidak tampak seperti kapsul datar. Setiap prompt wajib menyertakan informasi format/ukuran layar (vertikal atau horizontal) agar Claude tahu orientasi yang harus dibuat. Pemicu: saat menyusun, memeriksa, atau merevisi `arahan-animasi.md` setelah `arahan-video.md` lulus audit, dalam alur produksi Shorts (T08). Cakupan: musik, ambience, SFX umum, sinkronisasi audio, mixing, dan referensi aset gerak untuk video pendek vertikal 9:16. Tidak mencakup storyboard, prompt visual, komposisi kamera, atau detail visual yang sudah ada di `arahan-video.md`, serta tidak mencakup produksi video panjang (`video_panjang/`).
+  Skill ini mengatur penyusunan berkas `arahan-animasi.md` untuk YouTube Shorts mandiri di folder `video_short/`. Dokumen ini disusun sebagai prompt untuk Claude AI: instruksi langsung, terstruktur, dan dapat dijalankan, melengkapi `arahan-video.md` dengan perilaku gerak objek, musik latar, ambience, SFX umum, realisasi teknis SFX, sinkronisasi, dan mixing per adegan, tanpa menggeser pemicu SFX terikat narasi yang sudah dicatat di `arahan-video.md`. Setiap gerak dan animasi harus menggunakan gaya 3D atau 2,5D; animasi 2D datar dilarang. Karakter manusia 2,5D wajib memiliki depth sheet per bagian (wajang, rambut, torso) dengan median, relief, dan peran bagian (`surface`, `unit`, `rear`) agar tidak tampak seperti kapsul datar. Setiap prompt wajib menyertakan informasi format/ukuran layar (vertikal atau horizontal) agar Claude tahu orientasi yang harus dibuat. Pemicu: saat menyusun, memeriksa, atau merevisi `arahan-animasi.md` setelah `arahan-video.md` tersedia, dalam alur produksi Shorts (T08). Cakupan: musik, ambience, SFX umum, sinkronisasi audio, mixing, dan referensi aset gerak untuk video pendek vertikal 9:16. Tidak mencakup storyboard, prompt visual, komposisi kamera, atau detail visual yang sudah ada di `arahan-video.md`, serta tidak mencakup produksi video panjang (`video_panjang/`).
 metadata:
   scope: khusus-repo
   category: video-production
@@ -24,7 +24,7 @@ Dokumen ini adalah pelengkap `arahan-video.md`, bukan penggantinya. Tidak boleh 
 ## Langkah
 
 1. Baca `naskah.md` (sumber kebenaran semua ucapan) dan pastikan sudah ditandai `NASKAH_FINAL`.
-2. Baca `arahan-video.md` dan pastikan audit keselarasan sudah `LULUS`. Catat pemicu SFX terikat narasi yang sudah ada di sana.
+2. Baca `arahan-video.md` dan catat pemicu SFX terikat narasi yang sudah ditentukan.
 3. Susun `arahan-animasi.md` dengan elemen berikut per adegan:
    - Musik latar: genre, suasana, tempo, intensitas, bagian mulai/berhenti, transisi antarbagian.
    - Ambience: suara lingkungan, lokasi, intensitas, kontinuitas, kapan berubah.
@@ -33,7 +33,6 @@ Dokumen ini adalah pelengkap `arahan-video.md`, bukan penggantinya. Tidak boleh 
    - Sinkronisasi: posisi mulai, durasi, titik puncak, berhenti, fade, hubungan dengan aksi visual. Untuk SFX terikat narasi, ikuti pemicu persis di `arahan-video.md`; rincian durasi/fade boleh ditambahkan di sini tanpa menggeser pemicu.
    - Mixing: prioritas dan keseimbangan narasi, musik, ambience, SFX; narasi harus tetap jelas.
 4. Gunakan timestamp atau rentang relatif adegan yang jelas. Jangan mengarang timestamp final sebelum durasi media diketahui.
-5. Jalankan pemeriksaan sinkronisasi: semua kutip cocok persis dengan `naskah.md`, tidak ada narasi baru di arahan, SFX terikat narasi tidak digeser pemicunya, visual tidak menambah klaim tidak didukung.
 6. Simpan semua hasil media (gambar, audio, animasi, render) di luar repository.
 
 ## Karakter Manusia 2,5D (hindari bentuk kapsul datar)
@@ -94,7 +93,6 @@ Aturan format:
 ## Pemicu penggunaan
 
 - Menyusun, memeriksa, atau merevisi `arahan-animasi.md` untuk topik `video_short/`.
-- Setelah `arahan-video.md` lulus audit, sebelum langkah generate/editing media.
 - Dalam alur produksi Shorts T08 (arahan animasi/audio dan audit skill).
 
 ## Yang tidak dilakukan
