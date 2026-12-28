@@ -44,8 +44,85 @@ Sebelum membuat metadata dari template, muat skill pemeliharaan-template dan pas
 11. Video panjang legacy: platform publikasi hanya YouTube dan Facebook. Jangan membuat metadata Shorts/TikTok untuk video panjang. Aturan platform lain hanya diterapkan bila pengguna secara eksplisit memintanya.
 12. Facebook: tag dimasukkan langsung ke deskripsi; jangan membuat bagian tag terpisah.
 13. Deskripsi metadata tidak boleh memuat detail produksi (format, bahasa, durasi, dll.); hanya ringkasan isi dan kata kunci.
-14. YouTube: kolom Tag wajib diisi dengan kata kunci dan istilah topik yang relevan (pemisah koma, tanpa `#`). Tag berperan minimal dalam penemuan konten menurut YouTube, tetapi tetap diisi untuk membantu variasi ejaan dan pemetaan topik. Jangan biarkan kolom Tag kosong hanya karena tidak ada variasi ejaan umum, dan jangan menuliskan alasan panjang tentang keterlupakan pengisian. Isi hanya variasi ejaan/nama/istilah yang memang relevan dengan topik video. Jangan mengisi 10 tag demi memenuhi kuota atau menganggap tag sebagai strategi utama SEO.
+14. YouTube: kolom Tag wajib diisi dengan minimal 10 kata kunci dan istilah topik yang relevan, dalam format pemisah koma tanpa `#` (contoh: `kata kunci 1, kata kunci 2, variasi ejaan 3, istilah topik 4, ...`). Format ini wajib diikuti ketat. Tag berperan minimal dalam penemuan konten menurut YouTube, tetapi tetap diisi untuk membantu variasi ejaan dan pemetaan topik. Jangan biarkan kolom Tag kosong hanya karena tidak ada variasi ejaan umum, dan jangan menuliskan alasan panjang tentang keterlupakan pengisian. Jika tidak ada variasi ejaan atau istilah yang relevan, tanya pengguna sebelum melanjutkan; jangan biarkan kosong atau mengisi kata kunci generik. Isi hanya variasi ejaan/nama/istilah yang memang relevan dengan topik video. Tag wajib mencapai minimal 10 entri; jangan menganggap tag sebagai strategi utama SEO, tetapi tetap wajib diisi hingga terpenuhi.
 15. Komentar tersemat: bila komentar tersemat dipasang, teks komentar lengkap wajib disimpan di file metadata publikasi topik (misal `metadata-publikasi.md`) sebagai bagian dari metadata T16, sebelum T09. Isi komentar tersemat harus mematuhi seluruh aturan di `komentar-tersemat.md`: menyapa semua penonton secara inklusif, relevan langsung dengan isi video dan playlist, partisipasi opsional tanpa paksaan ("silakan"/"kalau kalian mau", bukan "wajib"/"harus"), tidak memaksa jawaban satu kata, tidak mengandung engagement bait, kontroversi palsu, iming-iming hadiah, atau CTA generik. Komentar tersemat digunakan sebagai alternatif bila pertanyaan akan mengganggu alur narasi video; tidak boleh ada CTA lisan dalam naskah. Saat audit metadata (T16 dan T09), komentar tersemat harus diperiksa terhadap aturan `komentar-tersemat.md` dan hasil pemeriksaan dicatat.
+
+## Contoh Format File Metadata
+
+Berikut contoh struktur lengkap file metadata publikasi untuk konten YouTube Shorts:
+
+```markdown
+# Metadata Publikasi — [Nama Topik]
+
+## Alasan penonton perlu menonton
+
+[Satu kalimat yang menjelaskan nilai cerita yang akan dipahami penonton setelah menonton.]
+
+## Judul YouTube Shorts
+
+**Pilihan utama — gunakan sebagai judul publikasi:**
+
+[Judul utama]
+
+**Alternatif:**
+
+1. [Judul alternatif 1]
+2. [Judul alternatif 2]
+
+## Deskripsi YouTube Shorts
+
+**Pilihan utama — gunakan sebagai deskripsi publikasi:**
+
+[Deskripsi singkat yang menjelaskan mengapa cerita layak diketahui, tanpa menyalin naskah.]
+
+#Hashtag1 #Hashtag2 #Hashtag3 #Hashtag4 #Hashtag5
+
+**Alternatif:**
+
+[Deskripsi alternatif dengan sudut berbeda.]
+
+## Tag YouTube (wajib 10 tag, format: kata kunci/istilah dipisah koma, tanpa #)
+
+kata kunci 1, kata kunci 2, variasi ejaan 3, istilah topik 4, istilah topik 5, kata kunci 6, kata kunci 7, variasi ejaan 8, istilah topik 9, istilah topik 10
+
+## Kategori
+
+Pendidikan
+
+## Playlist
+
+[Nama playlist]
+
+Playlist ini sudah tersedia pada `daftar-playlist.md`; tidak perlu membuat playlist baru.
+
+## Platform target
+
+YouTube Shorts.
+
+## Caption
+
+[Opsional] Teks caption pra-produksi tersedia di `subtitle-caption.md`: [jumlah kata] kata, [jumlah unit] unit, maksimal empat kata per baris. Posisi caption untuk Shorts: zona 30–40% bagian terbawah frame.
+
+## Bahasa
+
+Bahasa Indonesia.
+
+## Komentar Tersemat (jika dipasang)
+
+**Komentar tersemat:**
+
+[Teks komentar sesuai aturan `komentar-tersemat.md`: menyapa semua penonton, relevan topik, partisipasi opsional, tidak ada CTA generik.]
+
+**Mengapa relevan:**
+
+[Alasan komentar relevan dengan topik dan playlist.]
+
+## Status
+
+**T16 SELESAI untuk metadata draft.** Judul, deskripsi, hashtag, tag, kategori, playlist, serta komentar tersemat (jika ada) telah ditetapkan. Dokumen ini tidak berarti video siap dipublikasikan: timestamp/sinkronisasi caption masih menunggu audio final dan T09 audit pra-generate belum dijalankan.
+```
+
+Catatan: bagian `Playlist`, `Durasi perkiraan`, `Caption`, `Bahasa`, `Sumber naskah`, dan `Komentar Tersemat` diisi bila relevan. `Tag` wajib selalu diisi sesuai aturan 14 dan tidak boleh dikosongkan. Jika tidak ada variasi ejaan atau istilah yang relevan, tanya pengguna sebelum melanjutkan; jangan biarkan kosong atau mengisi kata kunci generik.
 
 ## Standar Daya Tarik Judul dan Deskripsi
 
