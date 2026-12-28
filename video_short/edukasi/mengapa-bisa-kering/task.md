@@ -18,7 +18,7 @@
 - Pesan utama: hasilnya dipengaruhi jumlah air yang meresap, kecepatan pengisian cadangan melalui tanah/batuan, dan jumlah air tanah yang diambil.
 - Batas fakta: jangan menyatakan semua air hujan gagal meresap, semua sumur kering disebabkan pemompaan, atau semua akuifer memiliki laju pengisian yang sama. Jangan membuat klaim lokal tanpa data.
 - Arah visual: footage hujan dan limpasan, dipadukan dengan satu penampang bawah tanah 2.5D yang konsisten untuk menjelaskan infiltrasi, lapisan tanah/batuan, cadangan air tanah, sumur, pompa, dan muka air. Semua penampang harus diberi label ILUSTRASI/SKEMA PENJELASAN.
-- Batas produksi: dokumen storyboard dan arahan animasi bukan bukti aset atau media sudah dibuat. Jangan generate sebelum T09 lulus dan aset yang diperlukan diperoleh serta diperiksa.
+- Batas produksi: dokumen storyboard dan arahan animasi bukan bukti aset atau media sudah dibuat. Jangan generate video final sebelum audio TTS dan aset aktual diperoleh serta diperiksa; lakukan pemeriksaan pra-generate setelah seluruh dokumen lulus.
 
 ## Status Task
 
@@ -51,14 +51,13 @@
 
 ## Urutan pekerjaan tersisa
 
-1. Temukan/baca skill audio-voice-over yang benar jika tersedia, lalu tuntaskan audit teknis kedua input TTS terhadap standar provider. Kesamaan teks dan urutan dengan naskah master sudah diverifikasi.
-2. Setelah T06 lulus, audit storyboard T07 dan arahan animasi T08 secara berurutan.
-3. Periksa metadata dan caption T16 terhadap naskah master serta standar metadata; tentukan playlist hanya dari daftar playlist kanal yang benar-benar tersedia.
-4. Jalankan pemeriksaan pra-generate setelah seluruh dokumen wajib lulus.
-5. Peroleh aset hujan, limpasan, pompa, visual sumur kering, dan penampang 2.5D; unduh/periksa frame, crop 9:16, lisensi, kredit, serta kesesuaian konteks sebelum produksi visual.
-6. Setelah T09 lulus dan aset siap, generate audio dengan Riko atas instruksi terpisah, dengarkan dan periksa pelafalan/ritme; audio final menjadi acuan timing.
-7. Setelah audio final dan arahan siap, generate visual/video dan lakukan pemeriksaan hasil render oleh operator.
-8. Evaluasi Analytics setelah publikasi; jangan mengarang metrik yang belum tersedia.
+1. Generate sampel TTS di Google AI Studio dengan memilih Riko melalui kontrol Voice/Speaker. Jika multi-pasangan style-text tidak didukung, buat enam generasi terpisah dengan pengaturan dasar dan voice yang sama.
+2. Dengarkan seluruh audio; periksa pelafalan, tempo, jeda, kelengkapan narasi, dan kualitas suara. Revisi input hanya jika hasil dengar menunjukkan masalah.
+3. Periksa dan siapkan aset hujan, limpasan, pompa, visual sumur kering, serta penampang 2.5D. Validasi isi frame, crop 9:16, lisensi, kredit, dan kesesuaian konteks.
+4. Audit sinkronisasi storyboard dan arahan animasi terhadap audio serta aset aktual; tentukan timing hanya setelah audio final tersedia.
+5. Finalisasi caption dan timing dari audio final, lalu jalankan pemeriksaan pra-generate untuk narasi, aset, hak penggunaan, orientasi, subtitle, gerak, musik, ambience, SFX, dan mixing.
+6. Setelah seluruh gerbang lulus, generate video dan periksa hasil render secara visual serta audio.
+7. Evaluasi Analytics setelah publikasi; jangan mengarang metrik yang belum tersedia.
 
 ## Catatan sinkronisasi — 28 Desember 2026
 
@@ -69,5 +68,5 @@
 - caption-draf.md diperbarui dengan pemenggalan maksimal empat kata per tampilan; timing belum ditentukan.
 - metadata-publikasi.md diperbarui dengan judul, deskripsi, tag, hashtag, dan teks sampul yang sesuai dengan hook serta tiga mekanisme utama.
 - aset-visual.md dibersihkan dari rencana lama tentang sungai kering, siklus air global, dan pencemaran. Kandidat yang tersisa adalah hujan di aspal, limpasan jalan, aktivitas pompa, dan referensi diagram air tanah. Aset sumur kering dan penampang 2.5D tetap merupakan kebutuhan yang belum terpenuhi.
-- arahan-video.md dan arahan-animasi.md sudah mengikuti enam bagian naskah master, tetapi belum diaudit ulang setelah input TTS diperbarui. Tidak ada audio, gambar, animasi, atau video yang digenerate dalam pekerjaan ini.
+- arahan-video.md telah lulus audit kutipan terhadap naskah dan kedua input TTS; arahan-animasi.md telah lulus audit kelengkapan dokumen. Audio, gambar, animasi, dan video belum digenerate dalam pekerjaan ini.
 - T06 lulus untuk audit dokumen input TTS; T07 lulus untuk audit storyboard dan kesesuaian kutipan; T08 lulus untuk audit dokumen animasi; T16 lulus untuk draf metadata/caption. Kelulusan dokumen tidak berarti audio, aset, atau video telah dibuat dan diuji.
