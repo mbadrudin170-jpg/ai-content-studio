@@ -2,28 +2,28 @@
 
 [HOOK]
 
-Bagaimana putaran turbin bisa berubah menjadi listrik? Jawabannya ada di dalam generator.
+Bagaimana putaran turbin bisa menghasilkan listrik? Jawabannya ada di dalam generator.
 
 [KONTEKS]
 
-Di pembangkit listrik tenaga uap, panas membuat air berubah menjadi uap bertekanan. Uap itu mendorong turbin sampai berputar. Poros turbin lalu menggerakkan generator. Panasnya bisa berasal dari pembakaran bahan bakar atau reaksi nuklir di dalam reaktor.
+Di pembangkit listrik tenaga uap, panas mengubah air menjadi uap. Uap mendorong bilah-bilah pada turbin, yaitu mesin yang berputar saat terkena aliran uap. Putaran turbin diteruskan lewat poros, yaitu batang yang menghubungkan turbin dengan generator. Generator mengubah gerakan itu menjadi listrik. Panasnya bisa berasal dari pembakaran bahan bakar atau reaksi nuklir di dalam reaktor.
 
 [REVEAL]
 
-Pada salah satu desain generator, rotor membawa magnet yang berputar di dekat kumparan kawat. Magnetnya sendiri tidak menghasilkan arus. Arus muncul ketika magnet dan kumparan bergerak relatif, sehingga medan magnet yang menembus kumparan berubah. Proses ini disebut induksi elektromagnetik.
+Pada salah satu jenis generator, magnet berputar di dekat gulungan kawat. Gulungan ini dibuat dengan melilitkan kawat berkali-kali. Pengaruh magnet di sekitarnya disebut medan magnet. Magnet saja belum menghasilkan arus. Listrik baru muncul saat magnet dan gulungan bergerak terhadap satu sama lain. Gerakan itu membuat medan magnet yang melewati gulungan berubah. Proses ini disebut induksi elektromagnetik.
 
 [RE-HOOK]
 
-Uap bukan satu-satunya sumber gerak. Air yang mengalir dan angin juga bisa memutar turbin secara langsung.
+Turbin tidak selalu digerakkan uap. Air yang mengalir bisa memutar turbin di pembangkit listrik tenaga air. Angin juga bisa memutar turbin angin.
 
 [MINI PAYOFF]
 
-Panel surya punya cara berbeda. Sel fotovoltaik mengubah cahaya matahari langsung menjadi listrik arus searah. Inverter lalu mengubahnya menjadi arus bolak-balik.
+Panel surya bekerja dengan cara berbeda. Sel di dalam panel mengubah cahaya matahari menjadi listrik arus searah, yaitu listrik yang mengalir satu arah. Inverter mengubahnya menjadi arus bolak-balik, yang arah alirannya berubah-ubah.
 
 [BUKTI]
 
-Listrik yang dihasilkan masih harus dikirim ke pengguna. Transformator menaikkan tegangan agar pengiriman jarak jauh lebih efisien, lalu menurunkannya sebelum listrik masuk ke jaringan distribusi menuju rumah.
+Listrik kemudian dikirim melalui kabel. Transformator adalah alat yang mengubah tegangan listrik. Alat ini menaikkan tegangan agar listrik lebih efisien dikirim jauh, lalu menurunkannya lagi sebelum listrik dibagikan ke rumah.
 
 [PAYOFF UTAMA]
 
-Sumbernya bisa panas, air, angin, atau cahaya matahari. Jalurnya berbeda. Hasil akhirnya: listrik yang bisa kita gunakan.
+Sumbernya bisa panas, air, angin, atau cahaya matahari. Cara mengubahnya menjadi listrik berbeda-beda. Hasil akhirnya sama: listrik yang kita gunakan setiap hari.
