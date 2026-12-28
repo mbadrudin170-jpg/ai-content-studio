@@ -2,12 +2,12 @@
 
 ## Status dan hubungan dengan storyboard
 
-- Status: DRAF TEKNIS — DISELARASKAN DENGAN NASKAH MASTER; BELUM SIAP GENERATE.
+- Status: AUDIT DOKUMEN LULUS — MENUNGGU AUDIO FINAL DAN AUDIT ASET.
 - Format: YouTube Shorts vertikal 9:16.
 - Dokumen storyboard dan urutan visual: arahan-video.md.
 - Sumber ucapan: ../naskah.md; jangan mengubah atau menulis ulang narasi.
 - Fungsi dokumen ini: mengatur perilaku gerak, transisi, musik, ambience, SFX, sinkronisasi, dan mixing. Jangan mengulang atau mengganti keputusan adegan di storyboard.
-- Audio final belum tersedia. Kedua input TTS yang ada masih menggunakan naskah lama. Jangan menetapkan timestamp, durasi frame, atau sinkronisasi final sebelum audio terbaru tersedia.
+- Audio final belum tersedia. Kedua input TTS kini sudah diselaraskan dengan naskah master; audio final belum tersedia. Jangan menetapkan timestamp, durasi frame, atau sinkronisasi final sebelum audio terbaru tersedia.
 - Jangan memulai generate final sebelum TTS terbaru, aset aktual, dan pemeriksaan pra-produksi dinyatakan lulus.
 
 ## Instruksi umum produksi
@@ -170,4 +170,4 @@ Jangan menetapkan angka dB sebelum mendengar audio dan menguji hasil mix pada sp
 - [ ] Aset footage/ilustrasi aktual sudah diperiksa.
 - [ ] Uji sinkronisasi dan hasil mixing sudah dilakukan.
 
-**Status T08:** DRAF TEKNIS TERSELARAS, BELUM LULUS PRA-GENERATE. Kelulusan dokumen tidak berarti audio, aset, atau video telah dibuat maupun diuji.
+**Status audit dokumen T08:** LULUS. Arahan gerak, audio pendukung, sinkronisasi, dan mixing sudah disiapkan sesuai enam adegan. **Gerbang generate video:** BELUM LULUS karena audio final, aset aktual, dan uji sinkronisasi/mixing belum tersedia.
