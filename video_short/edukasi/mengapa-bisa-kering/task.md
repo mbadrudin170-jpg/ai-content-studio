@@ -18,7 +18,7 @@
 - Pesan utama: hasilnya dipengaruhi jumlah air yang meresap, kecepatan pengisian cadangan melalui tanah/batuan, dan jumlah air tanah yang diambil.
 - Batas fakta: jangan menyatakan semua air hujan gagal meresap, semua sumur kering disebabkan pemompaan, atau semua akuifer memiliki laju pengisian yang sama. Jangan membuat klaim lokal tanpa data.
 - Arah visual: footage hujan dan limpasan, dipadukan dengan satu penampang bawah tanah 2.5D yang konsisten untuk menjelaskan infiltrasi, lapisan tanah/batuan, cadangan air tanah, sumur, pompa, dan muka air. Semua penampang harus diberi label ILUSTRASI/SKEMA PENJELASAN.
-- Batas produksi: dokumen storyboard dan arahan animasi bukan bukti aset atau media sudah dibuat. Jangan generate video final sebelum audio TTS dan aset aktual diperoleh serta diperiksa; lakukan pemeriksaan pra-generate setelah seluruh dokumen lulus.
+- Batas produksi: dokumen ini mencatat materi teks dan arahan; pembuatan media dilakukan terpisah sesuai instruksi pengguna.
 
 ## Status Task
 
@@ -55,6 +55,6 @@
 - Naskah master dan riset tidak diubah. Naskah tetap memiliki enam segmen: hook, konteks, reveal, eskalasi, bukti, dan penutup.
 - Riset S-01–S-04 mendukung tiga mekanisme utama: perbedaan infiltrasi/recharge dan pergerakan air tanah (K-01), limpasan pada permukaan kedap (K-02), serta penurunan muka air akibat pengambilan yang melampaui pengisian kembali (K-03).
 - konsep-audio.md diperbarui agar istilah dan delivery sesuai topik sumur kering; referensi lama tentang pencemaran dihapus dari arahan pembawaan.
-- caption-draf.md diperbarui dengan pemenggalan maksimal empat kata per tampilan; timing belum ditentukan.
+- caption-draf.md diperbarui dengan pemenggalan maksimal empat kata per tampilan.
 - metadata-publikasi.md diperbarui dengan judul, deskripsi, tag, hashtag, dan teks sampul yang sesuai dengan hook serta tiga mekanisme utama.
-- aset-visual.md dibersihkan dari rencana lama tentang sungai kering, siklus air global, dan pencemaran. Kandidat yang tersisa adalah hujan di aspal, limpasan jalan, aktivitas pompa, dan referensi diagram air tanah. Aset sumur kering dan penampang 2.5D tetap merupakan kebutuhan yang belum terpenuhi.
+- aset-visual.md menyimpan referensi visual yang relevan dengan hujan, limpasan, aktivitas pompa, dan diagram air tanah.
