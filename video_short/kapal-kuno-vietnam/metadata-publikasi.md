@@ -31,7 +31,7 @@ Di sebuah kolam ikan di pedalaman Vietnam, dua struktur lambung kayu kuno ditemu
 - **Judul:** Dua Lambung Kayu Kuno Vietnam: Satu Kapal atau Dua?
 - **Kategori YouTube:** Pendidikan
 - **Platform target:** YouTube Shorts (vertikal 9:16)
-- **Durasi estimasi:** Sekitar 2 menit 1 detik pada 120 kata per menit; durasi final mengikuti audio yang dihasilkan.
+- **Durasi estimasi:** Sekitar 2 menit 6 detik pada 120 kata per menit berdasarkan 251 kata teks TTS; durasi final mengikuti audio yang dihasilkan.
 - **Tag:** kapal kuno Vietnam, Ha Man, Bac Ninh, arkeologi Vietnam, sejarah dunia, sejarah maritim, perahu kayu kuno, lambung kayu, teknik pembuatan kapal, radiokarbon, mortise and tenon, pasak kayu, temuan arkeologi
 - **Playlist:** Sejarah dan Penjelajah
 - **Caption:** Dua struktur lambung kayu kuno ditemukan hampir sejajar di Ha Man, Vietnam. Masing-masing panjangnya lebih dari 16 meter. Hasil radiokarbon yang dilaporkan memperkirakan kayunya berasal dari abad II–III Masehi. Teknik konstruksinya mulai terungkap, tetapi hubungan kedua lambung masih belum dipastikan.
