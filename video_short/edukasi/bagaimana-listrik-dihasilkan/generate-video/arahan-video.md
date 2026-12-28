@@ -3,7 +3,7 @@
 **Status:** ARAHAN VISUAL LENGKAP — siap diaudit pada gerbang T07; belum mengizinkan generate.
 **Sumber narasi:** `../naskah.md`; teks ucapan telah dicocokkan dengan gabungan bagian `Text:` AI Studio dan narasi ElevenLabs.
 **Format:** YouTube Shorts vertikal 9:16.
-**Durasi perkiraan:** 90–100 detik; sesuaikan setelah audio final tersedia.
+**Durasi perkiraan:** 90–98 detik; sesuaikan setelah audio final tersedia.
 **Gaya:** Dokumenter edukatif, realistis, bersih, mudah dibaca. Utamakan footage nyata dan foto dokumentasi. Diagram 2D sederhana hanya untuk konsep generator dan alur listrik yang tidak dapat dijelaskan dengan footage.
 
 ## Instruksi produksi utama
@@ -28,14 +28,14 @@ Jika footage nyata belum ditemukan, gunakan placeholder bertuliskan **ASET BELUM
 Topik ini tidak mengandung karakter manusia; bagian ini tidak diperlukan.
 
 ## Gaya Visual (wajib detail)
-- Warna dominan: [diisi sesuai topik].
-- Kecerahan: [diisi sesuai topik].
-- Kontras: [diisi sesuai topik].
-- Tekstur: [diisi sesuai topik].
-- Komposisi frame: [diisi sesuai topik].
-- Jenis transisi: [diisi sesuai topik].
-- Kecepatan gerak kamera: [diisi sesuai topik].
-- Suasama visual keseluruhan: [diisi sesuai topik].
+- Warna dominan: dokumenter natural dan diagram 2D sederhana.
+- Kecerahan: dokumenter natural dan diagram 2D sederhana.
+- Kontras: dokumenter natural dan diagram 2D sederhana.
+- Tekstur: dokumenter natural dan diagram 2D sederhana.
+- Komposisi frame: dokumenter natural dan diagram 2D sederhana.
+- Jenis transisi: dokumenter natural dan diagram 2D sederhana.
+- Kecepatan gerak kamera: dokumenter natural dan diagram 2D sederhana.
+- Suasama visual keseluruhan: dokumenter natural dan diagram 2D sederhana.
 
 ## Berkas adalah Prompt untuk Claude AI
 Berkas ini disusun sebagai prompt untuk Claude AI: instruksi langsung, terstruktur, dan dapat dijalankan. Setiap adegan memiliki fungsi, rentang waktu, kutip voice persis, subjek, aksi, latar, kamera, transisi, dan prompt gambar/video yang jelas. Setiap prompt menyertakan informasi format/ukuran layar (vertikal 9:16 untuk YouTube Shorts) agar Claude tahu orientasi yang harus dibuat. Hindari kalimat ambigu; gunakan spesifikasi visual yang dapat dieksekusi langsung. Path aset sudah dicatat di Referensi Aset.
@@ -47,7 +47,7 @@ Berkas ini disusun sebagai prompt untuk Claude AI: instruksi langsung, terstrukt
 **Estimasi:** 0–5 detik.
 **Kutipan voice persis:**
 
-> Bagaimana putaran turbin bisa menghasilkan listrik? Jawabannya ada di dalam generator.
+> Turbin hanya berputar. Tapi bagaimana putaran itu bisa berubah menjadi listrik yang menyalakan lampu di rumah kita?
 
 **Fungsi:** Menampilkan hubungan yang memancing rasa ingin tahu: mesin berputar, tetapi listrik tidak terlihat.
 
@@ -247,32 +247,6 @@ Berkas ini disusun sebagai prompt untuk Claude AI: instruksi langsung, terstrukt
 
 **Batas fakta:** Jangan memberi kesan semua sumber berada di satu lokasi atau satu rumah hanya disuplai oleh satu pembangkit. Jangan menambahkan angka bauran energi atau klaim dominasi sumber tertentu.
 
-### Adegan 8 — Penutup: refleksi dan penghargaan energi
-
-**Estimasi:** 98–100 detik.
-**Kutipan voice persis:**
-
-> Panas, air, angin, atau matahari—keempatnya bisa menjadi listrik yang menghidupi rumah kita setiap hari. Memahami sumbernya membantu kita menghargai energi yang kita pakai setiap hari.
-
-**Fungsi:** Memberikan kesan akhir yang mengaitkan kembali ke hook tanpa menambahkan klaim baru atau CTA paksa.
-
-**Visual dan pemicu pergantian:**
-1. Pada “Panas, air, angin, atau matahari”: empat potongan dokumenter berurutan—pembangkit uap, aliran air/pembangkit hidro, turbin angin, panel surya. Beri waktu singkat yang seimbang untuk mengenali tiap sumber.
-2. Pada “keempatnya bisa menjadi listrik yang menghidupi rumah kita setiap hari”: transisi ke shot rumah dengan lampu menyala, pencahayaan hangat.
-3. Pada “Memahami sumbernya membantu kita menghargai energi yang kita pakai setiap hari”: tahan shot rumah sejenak, akhiri kalimat terakhir dengan jelas.
-
-**Kamera/edit:** Montage empat sumber dengan cut bersih, lalu satu shot penutup stabil. Ritme melambat pada kalimat terakhir. Jangan tambahkan CTA visual atau ajakan yang tidak ada dalam naskah.
-
-**Prompt pencarian footage:**
-- `documentary steam power plant exterior turbine facility`
-- `documentary hydroelectric dam flowing water power station`
-- `documentary wind turbines landscape rotating blades`
-- `documentary solar photovoltaic panels in sunlight`
-- `documentary residential home using electricity warm interior lights`
-
-**Transisi/akhir:** Akhiri pada rumah dengan pencahayaan natural. Tidak perlu loop paksa atau CTA.
-
-**Batas fakta:** Jangan memberi kesan semua sumber berada di satu lokasi atau satu rumah hanya disuplai oleh satu pembangkit. Jangan menambahkan angka bauran energi atau klaim dominasi sumber tertentu. Jangan menambahkan CTA visual.
 
 ## Daftar aset dan status pemeriksaan
 
