@@ -1,7 +1,7 @@
 ---
 name: produksi-video-konsisten
 description: >-
-  Wajib dibaca saat menyusun, menulis, merevisi, atau menyiapkan produksi konten video agar urutan kerja, pembagian file, verifikasi fakta naskah, pembaruan progres task.md, dan batas repository konsisten dengan AGENTS.md. Setiap pekerjaan pada konten wajib membaca serta menyinkronkan task.md terkait setelah perubahan dan sebelum pekerjaan diakhiri, termasuk status, bukti, hambatan, dependensi, dan satu tindakan berikutnya. Untuk proyek ini, YouTube Shorts mandiri dari topik baru adalah jalur produksi aktif dan default; satu peristiwa dapat memiliki beberapa Shorts dengan sudut berbeda. Materi video panjang diperlakukan sebagai legacy dan hanya ditangani bila pengguna secara eksplisit memintanya atau meminta clipping dari materi yang sudah tersedia. Pembuatan dan penggunaan media dilakukan di luar repository; status task hanya mencatat pekerjaan dokumen dan keputusan pengguna. Skill ini menjadi gerbang umum dan tidak menggantikan skill riset, naskah, metadata, audio, maupun arahan visual.
+  Wajib dibaca saat menyusun, menulis, merevisi, atau menyiapkan produksi konten video agar urutan kerja, pembagian file, verifikasi fakta naskah, pembaruan progres task.md, dan batas repository konsisten dengan AGENTS.md. Setiap pekerjaan pada konten wajib membaca serta menyinkronkan task.md terkait setelah perubahan dan sebelum pekerjaan diakhiri, termasuk status, bukti, hambatan, dependensi, dan satu tindakan berikutnya. Untuk proyek ini, YouTube Shorts mandiri dari topik baru adalah jalur produksi aktif dan default; satu peristiwa dapat memiliki beberapa Shorts dengan sudut berbeda. Materi video panjang diperlakukan sebagai legacy dan hanya ditangani bila pengguna secara eksplisit memintanya atau meminta clipping dari materi yang sudah tersedia. Pembuatan dan penggunaan media dilakukan di luar repository; status task hanya mencatat pekerjaan dokumen dan keputusan pengguna. Skill ini menjadi panduan umum dan tidak menggantikan skill riset, naskah, metadata, audio, maupun arahan visual.
 metadata:
   scope: khusus-repo
   category: video-production
@@ -74,7 +74,7 @@ Urutan prioritas:
 1. Permintaan pengguna + brief disepakati: tujuan, audiens, sudut pandang, cakupan, bahasa, jumlah pembicara, durasi, format, batasan.
 2. `AGENTS.md`, `README.md`, `MEMORI.md` bila ada, semua `.agents/rules/`, `topik/README.md` bila ada, materi topik relevan.
 3. `.agents/rules/SKILL_INDEX.md` dan seluruh `SKILL.md` relevan. Baca versi repository saat ini, jangan andalkan ingatan.
-4. Model rujukan produksi video panjang: `pola standar/` — `brief.md` (ejaan tokoh, format 16:9 + Shorts 9:16, safe zone UI, tag klaim, larangan mengarang biografi, penanda `[ILUSTRASI AI]`), `naskah.md` (sumber kebenaran ucapan), `kerangka.md` (pembagian bagian + durasi), `riset-sumber.md` (klaim terverifikasi), `arahan-video.md` (panduan kontinuitas + struktur per adegan + pemeriksaan sinkronisasi `LULUS`/`GAGAL`). Semua topik video panjang harus mengikuti pola dan standar ini, termasuk topik yang sudah ada (mis. `gajah-mada`) yang perlu diperbarui agar konsisten dengan `pola standar/`.
+4. Model rujukan produksi video panjang: `pola standar/` — `brief.md` (ejaan tokoh, format 16:9 + Shorts 9:16, safe zone UI, tag klaim, larangan mengarang biografi, penanda `[ILUSTRASI AI]`), `naskah.md` (sumber kebenaran ucapan), `kerangka.md` (pembagian bagian + durasi), `riset-sumber.md` (klaim terverifikasi), `arahan-video.md` (panduan kontinuitas dan struktur per adegan). Semua topik video panjang harus mengikuti pola dan standar ini, termasuk topik yang sudah ada (mis. `gajah-mada`) yang perlu diperbarui agar konsisten dengan `pola standar/`.
 
 Untuk video short, setiap topik wajib memiliki file berikut agar konsisten:
 
@@ -124,7 +124,7 @@ Caption dapat disusun dari naskah master atau teks TTS sesuai kebutuhan; timing 
 - Format `naskah.md` mengikuti jenis konten: Shorts aktif memakai `Naskah Berstruktur` dengan label fungsi non-ucapan pada baris tersendiri sebelum setiap segmen; video panjang legacy memakai `Peta Struktur Cerita` dan `Naskah TTS`. Pada Shorts, baris label tidak dibacakan dan harus dihapus saat menyusun file provider; jangan masukkan metadata, timestamp, label pembicara, arahan emosi/visual/kamera/musik/efek suara, prompt, catatan produksi/riset, atau tag audio ke narasi. Pada video panjang legacy, heading dan label struktur hanya boleh berada di peta, sedangkan `Naskah TTS` hanya kata-kata yang diucapkan.
 - `arahan-animasi.md` menampung prinsip gerak, musik latar, ambience, SFX umum, realisasi teknis SFX terikat narasi, sinkronisasi, mixing. Namun jika SFX harus muncul tepat pada kata/frasa tertentu yang diucapkan narator, pemicu dan posisi presisinya wajib ditentukan di `arahan-video.md`. Jangan menaruh arahan audio adegan tersebut di `naskah-generate-audio/`.
 - Arahan video harus menyalin kutipan voice secara persis sebagai penanda sinkronisasi. Tidak ada narasi/dialog/tokoh/lokasi/angka/detail baru yang hanya ada di arahan video.
-- Produksi wajib mengikuti empat fase produksi secara berurutan: naskah, arahan video, analisis keselarasan, lalu generate dan editing. Jangan mengerjakan naskah dan arahan visual bolak-balik selama naskah masih direvisi.
+- Produksi mengikuti urutan kerja sesuai cakupan permintaan: finalisasi naskah, penyiapan dokumen pendukung, lalu generate dan editing bila diminta. Jangan mengerjakan naskah dan arahan visual bolak-balik selama naskah masih direvisi.
 - Fase produksi menandai urutan kerja; ID task kanonis adalah T00–T08 dan T16.
 - Produksi audio dan visual dilakukan sesuai kebutuhan serta instruksi pengguna. Tidak ada verifikasi aset atau audit media sebagai gerbang generate.
 - File input TTS disimpan di `naskah-generate-audio/` sesuai provider yang digunakan.
@@ -173,8 +173,7 @@ Produksi audio, visual, animasi, dan editing dilakukan sesuai kebutuhan serta in
 - Bila pengguna hanya meminta menambahkan/memeriksa informasi, jangan edit dulu; tunjukkan bukti dan usulan kalimat, lalu tunggu persetujuan. Setelah persetujuan, perbarui naskah dan file riset terkait bersamaan dalam satu perubahan; jangan ubah arahan video/arahan voice/file produksi lain kecuali terdampak dan disepakati. Periksa/perbarui `kerangka.md` bila struktur/alur naskah berubah; perbaikan ejaan/tanda baca tanpa perubahan struktur/alur tidak menuntut perubahan kerangka.
 - Jika perubahan naskah memengaruhi struktur besar/keseluruhan makna, evaluasi ulang seluruh arahan video, bukan hanya satu adegan.
 - Jika hanya arahan visual yang berubah, jangan ubah naskah tanpa alasan; perbarui bagian arahan yang terdampak.
--  Jangan biarkan status `LULUS` lama tetap ada di catatan kerja.
-- Perbarui catatan kerja dengan riwayat revisi, status baru, temuan audit sesuai. Jangan menimpa status lama tanpa penjelasan.
+- Perbarui catatan kerja dengan riwayat revisi, status dokumen, dan keputusan yang relevan.
 
 ## Jalur Shorts
 
@@ -218,7 +217,7 @@ Setiap revisi bermakna pada materi suatu konten harus memiliki jejak pembelajara
 12. Jangan mencatat usulan yang belum diterapkan seolah-olah sudah menjadi hasil. Jangan mengarang penyebab, bukti, atau dampak; tandai hal yang masih berupa dugaan atau belum diuji.
 13. Jangan menimpa riwayat sebelumnya. Tambahkan entri baru secara kronologis dan kelompokkan perubahan yang berasal dari satu rangkaian revisi.
 14. Gunakan catatan per konten sebagai bahan evaluasi lintas konten. Hanya pelajaran berulang dan tervalidasi yang layak dirangkum menjadi standar pada skill terkait; jangan menyalin seluruh riwayat ke skill.
-15. Revisi naskah tetap mengikuti kaskade dampak dan audit yang berlaku. Catatan revisi tidak menggantikan pembaruan `kerangka.md`, `riset-sumber.md`, arahan video, atau pembatalan status audit bila file-file tersebut terdampak.
+15. Revisi naskah mengikuti kaskade dampak. Catatan revisi tidak menggantikan pembaruan `kerangka.md`, `riset-sumber.md`, atau arahan video yang terdampak.
 
 ## Pemeriksaan akhir sebelum melaporkan selesai
 
