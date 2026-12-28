@@ -4,7 +4,7 @@
 Di dasar sebuah kolam ikan di Vietnam, ditemukan dua struktur kayu berbentuk badan kapal. Masing-masing panjangnya lebih dari 16 meter. Keduanya tersusun hampir sejajar. Namun, apakah keduanya bagian dari satu kapal?
 
 [KONTEKS]
-Temuan ini berada di Bac Ninh, wilayah pedalaman Vietnam. Para peneliti menguji kayunya dengan metode radiokarbon, yaitu cara memperkirakan usia bahan seperti kayu. Hasil dari dua laboratorium di Australia dan Jepang memperkirakan kayu itu berasal dari abad kedua hingga ketiga Masehi. Hasil tersebut diumumkan dalam konferensi arkeologi pada Desember 2026.
+Temuan ini berada di Bac Ninh, wilayah pedalaman Vietnam. Para peneliti menguji kayunya dengan metode radiokarbon, yaitu cara memperkirakan usia bahan seperti kayu. Hasil dari dua laboratorium di Australia dan Jepang, memperkirakan kayu itu berasal dari abad kedua hingga ketiga Masehi. Hasil tersebut diumumkan dalam konferensi arkeologi pada Desember 2026.
 
 [REVEAL]
 Menurut klasifikasi sementara Institut Arkeologi Vietnam, dasar setiap struktur dibuat dari batang pohon yang bagian tengahnya dikeruk, mirip membuat lesung. Sisi badannya kemudian ditinggikan dengan papan kayu. Papan-papan itu disatukan melalui sambungan: bagian kayu masuk ke lubang, lalu dikunci dengan pasak kayu.
