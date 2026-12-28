@@ -36,6 +36,18 @@ Dokumen ini adalah pelengkap `arahan-video.md`, bukan penggantinya. Tidak boleh 
 5. Jalankan pemeriksaan sinkronisasi: semua kutip cocok persis dengan `naskah.md`, tidak ada narasi baru di arahan, SFX terikat narasi tidak digeser pemicunya, visual tidak menambah klaim tidak didukung.
 6. Simpan semua hasil media (gambar, audio, animasi, render) di luar repository.
 
+## Karakter Manusia 2,5D (hindari bentuk kapsul datar)
+
+Jika karakter manusia dianimasi dalam gaya 2,5D, wajib memenuhi syarat berikut agar tidak terlihat seperti layer datar yang digeser (kapsul datar):
+
+- Jangan hanya geser seluruh layer karakter ke kanan-kiri. Berikan depth sheet (gambar keabuan yang menunjukkan sejauh mana setiap titik berada di depan) pada setiap bagian karakter: wajah, rambut, torso, dan bagian tubuh lainnya.
+- Berbeda-bedakan gerak tiap titik berdasarkan kedalamannya; titik di depan bergerak lebih jauh daripada titik di belakang, sehingga tercipta parallax yang dibaca mata sebagai volume padat.
+- Deklarasikan peran setiap bagian: `surface` untuk bagian yang merambat (wajang, rambut), `unit` untuk bagian kecil yang mempertahankan bentuk (mata, mulut, alis), dan `rear` untuk bagian belakang dengan gerak kontras terpisah.
+- Atur `median` (kedalaman referensi bagian) dan `relief` (variasi kedalaman dalam bagian) agar wajah, telinga, dan mata tidak bertabrakan atau menimpa salah saat berputar.
+- Batasan 2,5D: ini adalah projeksi, tidak ada perubahan pencahayaan atau siluet seperti 3D penuh. Rentang putaran default ±15 derajat yaw dan ±12 derajat pitch; putaran lebih luas membutuhkan gambar alternatif yang dideklarasikan.
+
+Sumber: depth-driven 2.5D rigging interface (firejune.io, 2 November 2026).
+
 ## Format Berkas arahan-animasi.md
 
 Berkas `video_short/<topik>/generate-video/arahan-animasi.md` menggunakan struktur berikut per adegan. Setiap adegan ditangani dalam satu blok tersendiri dengan heading adegan.
@@ -91,3 +103,4 @@ Aturan format:
 - Jika adegan tidak membutuhkan elemen musik/ambience/SFX, nyatakan tidak diperlukan daripada mengisi paksa.
 - Musik harus mendukung emosi narasi tanpa memaksakan suasana yang tidak sesuai.
 - Narasi harus tetap jelas; elemen pendukung tidak boleh menutupinya.
+- Jika karakter manusia dianimasi dalam gaya 2,5D, wajib menyertakan depth sheet per bagian (wajang, rambut, torso, dst.) dengan median dan relief yang ditetapkan, serta deklarasi peran bagian (`surface`, `unit`, `rear`) agar karakter tidak tampak seperti kapsul datar.

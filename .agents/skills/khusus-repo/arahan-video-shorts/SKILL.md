@@ -42,6 +42,19 @@ Setiap `arahan-video.md` untuk `video_short/` wajib mengikuti struktur berikut:
 - Foto tidak menunjukkan detail tertentu; jangan memberi kesan sebaliknya.
 - Diagram harus berlabel SKEMA PENJELASAN.
 
+## Karakter Manusia 3D (hindari bentuk kapsul)
+
+Jika adegan mengandung karakter manusia dalam gaya 3D, wajib memenuhi syarat berikut agar bentuk tidak seperti kapsul atau tabung seragam:
+
+- Jangan bangun tubuh dari satu silinder atau kubus tunggal. Blokir bagian besar terpisah (kotak untuk dada/punggung, kotak untuk pinggul, silinder untuk lengan/kaki, bola untuk kepala), lalu gabungkan dan bentuk ulang agar siluetnya sesuai referensi depan dan samping.
+- Gunakan referensi foto dari banyak sudut (depan, samping, belakang). Periksa profil agar bahu, dada, pinggang, dan bokong memiliki kontur bervariasi, bukan tabung rata.
+- Terapkan retopologi dengan edge loop di sendi dan sekitar wajah: mata, mulut, bahu, siku, pergelangan tangan, pinggang, lutut, pergelangan kaki. Minimal tiga loop di setiap sendi sebagai titik awal sehingga kulit memiliki geometri untuk melipat saat dianimasi tanpa runtuh.
+- Hindari pole (vertex dengan lebih/kurang dari 4 edge) di area yang bereformasi. Pole di siku dalam akan mencubit setiap kali lengan ditekan. Gunakan segitiga hanya di area datar dan kaku, jika perlu.
+- Model dalam A-pose (lengan turun 45 derajat), bukan T-pose, agar deformasi bahu lebih rapi setelah rig ditambahkan.
+- Uji deformasi: siku dan lutut hingga 90 derajat, angkat lengan di atas kepala, putar pergelangan tangan. Cari volume loss, candy-wrapper twisting, dan shoulder collapse. Jika ditemukan, tambah loop pendukung atau perbaiki bobot rig.
+
+Sumber: dokumentasi edge loop Blender 5.4 Manual dan panduan pemodelan manusia 3D (verifikasi 8 Desember 2026).
+
 ## Gaya Visual (wajib detail)
 
 - Deskripsi gaya visual harus detail dan operasional: warna dominan, kecerahan, kontras, tekstur, komposisi frame, jenis transisi, kecepatan gerak kamera (jika ada), dan suasama visual keseluruhan.
