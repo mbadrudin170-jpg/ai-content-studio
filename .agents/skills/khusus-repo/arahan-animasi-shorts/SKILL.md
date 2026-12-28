@@ -32,7 +32,7 @@ Dokumen ini adalah pelengkap `arahan-video.md`, bukan penggantinya. Tidak boleh 
    - Gerak dan animasi: harus menggunakan gaya 3D atau 2,5D; animasi 2D datar dilarang. Terapkan pada referensi aset gerak (Foto A/Foto B) dengan pan/zoom, crop, durasi gerak, dan transisi sesuai urutan di `arahan-video.md`.
    - Sinkronisasi: posisi mulai, durasi, titik puncak, berhenti, fade, hubungan dengan aksi visual. Untuk SFX terikat narasi, ikuti pemicu persis di `arahan-video.md`; rincian durasi/fade boleh ditambahkan di sini tanpa menggeser pemicu.
    - Mixing: prioritas dan keseimbangan narasi, musik, ambience, SFX; narasi harus tetap jelas.
-4. Gunakan timestamp atau rentang relatif adegan yang jelas. Jangan mengarang timestamp final sebelum durasi media diketahui.
+4. Gunakan rentang relatif adegan untuk menjelaskan urutan dan durasi perkiraan; detail durasi dapat disesuaikan saat produksi.
 6. Simpan semua hasil media (gambar, audio, animasi, render) di luar repository.
 
 ## Karakter Manusia 2,5D (hindari bentuk kapsul datar)
@@ -70,7 +70,7 @@ Vertikal 9:16 (YouTube Shorts). Semua aset gerak dan layout harus sesuai orienta
 
 ## Adegan 1: <judul singkat adegan>
 
-- Waktu/rangka: rentang relatif adegan (mis. 0–7 detik), tidak timestamp final sebelum durasi media diketahui.
+- Waktu/rangka: gunakan rentang relatif adegan (mis. awal, tengah, akhir) atau durasi perkiraan.
 - Musik latar: genre, suasana, tempo, intensitas, bagian mulai/berhenti, transisi antarbagian.
 - Ambience: suara lingkungan, lokasi, intensitas, kontinuitas, kapan berubah.
 - SFX umum: suara aksi/peristiwa tanpa pemicu kata narator presisi (mis. langkah kaki, objek bergerak).
@@ -93,13 +93,13 @@ Aturan format:
 ## Pemicu penggunaan
 
 - Menyusun, memeriksa, atau merevisi `arahan-animasi.md` untuk topik `video_short/`.
-- Dalam alur produksi Shorts T08 (arahan animasi/audio dan audit skill).
+- Dalam alur produksi Shorts T08 (penyusunan arahan animasi/audio).
 
 ## Yang tidak dilakukan
 
 - Jangan mengulang isi `arahan-video.md` (storyboard, prompt, komposisi, kamera, detail visual).
 - Jangan memindahkan atau menggeser pemicu SFX terikat narasi dari `arahan-video.md` ke sini.
-- Jangan menentukan timestamp final sebelum durasi media final diketahui.
+
 - Jangan menyimpan biner media (gambar, audio, video) di repository.
 - Jangan menggunakan skill ini untuk `video_panjang/`; gunakan skill `arahan-animasi` untuk video panjang.
 
