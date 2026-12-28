@@ -8,7 +8,7 @@
 - Folder: video_short/edukasi/mengapa-bisa-kering
 - Terakhir diperbarui: 28 Desember 2026 (Asia/Jakarta)
 - Status keseluruhan: TERHAMBAT — DOKUMEN TURUNAN SUDAH DISELARASKAN, TETAPI AUDIT T06–T09 BELUM LULUS DAN ASET VISUAL BELUM TERSEDIA/TERVERIFIKASI. Input kedua provider, konsep audio, caption, dan metadata kini mengikuti naskah terbaru. Audio belum digenerate/didengarkan; aset belum diunduh/diperiksa; storyboard dan arahan animasi masih memerlukan audit berurutan setelah T06.
-- Task berikutnya: T06 — audit kedua file input TTS terhadap naskah master, skill audio-voice-over, dan dokumentasi tag provider. Pastikan teks ucapan kedua provider sama; jangan generate audio sebelum audit dokumen lulus.
+- Task berikutnya: T06 — selesaikan audit teknis kedua input TTS terhadap skill audio-voice-over dan dokumentasi provider. Kesamaan teks dengan naskah master sudah diverifikasi; audio belum digenerate/didengarkan. Skill audio-voice-over tidak ditemukan pada lokasi yang dapat diakses, sehingga audit khusus skill tersebut masih terbuka.
 - Task terhambat: T07 menunggu T06 lulus; T08 menunggu T07 lulus; T09 menunggu audit T06, T07, T08, dan T16. Produksi visual juga menunggu aset sumur kering dan penampang 2.5D yang belum tersedia serta belum diperiksa.
 
 ## Brief Singkat
@@ -30,7 +30,7 @@
 | T03 | Kerangka cerita | SELESAI | Enam bagian cerita mengikuti naskah master di kerangka.md. |
 | T04 | Naskah master | NASKAH_FINAL | Naskah tentang hujan deras dan sumur kering dipertahankan setelah putaran riset tambahan; tidak ada pengayaan tambahan yang layak. |
 | T05 | Voice dan konsep audio | SELESAI | Riko, Google AI Studio, dipilih sebagai voice utama kanal. Sampel khusus naskah ini belum digenerate/didengarkan. |
-| T06 | Input TTS provider | PERLU AUDIT | generate-aistudio.md dan generate-elevenlabs.md kini diturunkan dari enam bagian naskah master. Audit kesetiaan teks, Style instructions Bahasa Indonesia, serta tag ElevenLabs masih harus dilakukan. |
+| T06 | Input TTS provider | TEKS TERSINKRONISASI — AUDIT TEKNIS TERTUNDA | Kedua file sudah diperiksa terhadap naskah.md: enam bagian ucapan sama persis dan urutannya terjaga. Instruksi Google AI Studio menyebut bahasa Indonesia; tag ElevenLabs memakai [curious], [thoughtful], dan [peaceful]. Audit khusus skill audio-voice-over belum dapat diselesaikan karena skill tersebut tidak ditemukan pada repository/lokasi yang dapat diakses. Audio belum digenerate atau diuji dengar. |
 | T07 | Storyboard dan arahan visual | TERTUNDA | arahan-video.md sudah memiliki enam adegan dan kutipan sesuai naskah master, tetapi audit formal menunggu T06 lulus. Aset sumur kering dan penampang 2.5D belum tersedia/terverifikasi. |
 | T08 | Arahan gerak dan audio pendukung | TERTUNDA | arahan-animasi.md sudah memuat gerak, musik, ambience, SFX, sinkronisasi, dan mixing untuk enam adegan; audit formal menunggu T07 lulus dan belum diuji terhadap audio/aset aktual. |
 | T16 | Metadata dan caption | PERLU AUDIT | metadata-publikasi.md dan caption-draf.md telah diselaraskan dengan naskah terbaru; periksa judul, deskripsi, tag, kategori, playlist, dan urutan kata. Timing caption menunggu audio final. |
@@ -52,7 +52,7 @@
 
 ## Urutan pekerjaan tersisa
 
-1. Audit kedua file TTS terhadap naskah master, skill audio-voice-over, dan dokumentasi provider; pastikan teks ucapan sama dan style/tag tidak mengubah makna.
+1. Temukan/baca skill audio-voice-over yang benar jika tersedia, lalu tuntaskan audit teknis kedua input TTS terhadap standar provider. Kesamaan teks dan urutan dengan naskah master sudah diverifikasi.
 2. Setelah T06 lulus, audit storyboard T07 dan arahan animasi T08 secara berurutan.
 3. Periksa metadata dan caption T16 terhadap naskah master serta standar metadata; tentukan playlist hanya dari daftar playlist kanal yang benar-benar tersedia.
 4. Jalankan /audit-konten untuk T09 setelah semua dokumen wajib lulus.
@@ -65,10 +65,10 @@
 
 - Naskah master dan riset tidak diubah. Naskah tetap memiliki enam segmen: hook, konteks, reveal, eskalasi, bukti, dan penutup.
 - Riset S-01–S-04 mendukung tiga mekanisme utama: perbedaan infiltrasi/recharge dan pergerakan air tanah (K-01), limpasan pada permukaan kedap (K-02), serta penurunan muka air akibat pengambilan yang melampaui pengisian kembali (K-03).
-- generate-aistudio.md dan generate-elevenlabs.md diperbarui mengikuti kata dan urutan naskah master. Voice utama tetap Riko; ElevenLabs tetap alternatif dan voice-nya belum dipilih.
+- generate-aistudio.md dan generate-elevenlabs.md telah diperiksa: teks ucapan keduanya sama persis dengan enam bagian naskah master dan urutannya terjaga. Voice utama tetap Riko; ElevenLabs tetap alternatif dan voice-nya belum dipilih. Instruksi Google AI Studio menetapkan bahasa narasi Indonesia; ElevenLabs memakai tag delivery [curious], [thoughtful], dan [peaceful].
 - konsep-audio.md diperbarui agar istilah dan delivery sesuai topik sumur kering; referensi lama tentang pencemaran dihapus dari arahan pembawaan.
 - caption-draf.md diperbarui dengan pemenggalan maksimal empat kata per tampilan; timing belum ditentukan.
 - metadata-publikasi.md diperbarui dengan judul, deskripsi, tag, hashtag, dan teks sampul yang sesuai dengan hook serta tiga mekanisme utama.
 - aset-visual.md dibersihkan dari rencana lama tentang sungai kering, siklus air global, dan pencemaran. Kandidat yang tersisa adalah hujan di aspal, limpasan jalan, aktivitas pompa, dan referensi diagram air tanah. Aset sumur kering dan penampang 2.5D tetap merupakan kebutuhan yang belum terpenuhi.
 - arahan-video.md dan arahan-animasi.md sudah mengikuti enam bagian naskah master, tetapi belum diaudit ulang setelah input TTS diperbarui. Tidak ada audio, gambar, animasi, atau video yang digenerate dalam pekerjaan ini.
-- Status T06, T07, T08, T16, dan T09 belum dinyatakan lulus hanya berdasarkan perubahan dokumen.
+- Teks input TTS telah tersinkronisasi, tetapi T06 belum dinyatakan lulus penuh karena skill audio-voice-over yang dirujuk tidak berhasil ditemukan dan audio belum diuji dengar. Status T07, T08, T16, dan T09 juga belum dinyatakan lulus hanya berdasarkan perubahan dokumen.
