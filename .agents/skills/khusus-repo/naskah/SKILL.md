@@ -225,7 +225,7 @@ Tanda baca berfungsi sebagai arahan pembacaan: jeda, intonasi, penekanan, arah p
 
 ## Naskah video pendek
 
-**Tujuan dan satu pesan utama:** inti, cepat dipahami, nyaman didengar. Pilih satu ide inti saja; hindari banyak topik sekaligus. Untuk YouTube Shorts, durasi maksimum adalah 3 menit (180 detik) pada video persegi atau vertikal yang memenuhi syarat; jangan melebihi batas atau memperpanjang naskah hanya untuk mendekatinya. Keputusan format (satu Shorts, serial Shorts, video panjang) dan pembagian materi mengikuti `video-pendek-produksi`. Jika pendek diambil dari video panjang master, gunakan segmen naskah master secara persis tanpa mengubah kata-kata; jangan meringkas/parafrasekan narasi master.
+**Tujuan dan satu pesan utama:** inti, cepat dipahami, nyaman didengar. Pilih satu ide inti saja; hindari banyak topik sekaligus. Untuk YouTube Shorts, durasi maksimum internal channel adalah 2,5 menit (150 detik) pada video persegi atau vertikal. YouTube platform mengizinkan hingga 3 menit, tetapi batas diatur lebih ketat; jangan melebihi 2,5 menit atau memperpanjang naskah hanya untuk mendekatinya. Keputusan format (satu Shorts, serial Shorts, video panjang) dan pembagian materi mengikuti `video-pendek-produksi`. Jika pendek diambil dari video panjang master, gunakan segmen naskah master secara persis tanpa mengubah kata-kata; jangan meringkas/parafrasekan narasi master.
 
 **Komposisi mikro (micro-storytelling):** tulis Shorts sebagai rangkaian segmen pendek yang masing-masing punya fungsi jelas dan membuat alur terus bergerak. Letakkan label dalam tanda kurung siku pada baris tersendiri tepat sebelum segmen terkait di `Naskah Berstruktur`. Label yang dapat dipilih antara lain:
 

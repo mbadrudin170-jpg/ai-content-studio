@@ -87,10 +87,10 @@ Sebelum naskah dinyatakan final:
 
 ## Fleksibilitas Durasi dan Pembagian Konten Shorts
 
-Untuk YouTube Shorts, durasi maksimum adalah 3 menit (180 detik) untuk video persegi atau vertikal yang memenuhi ketentuan platform. Durasi tepat 3 menit masih berada dalam batas; jangan membuat video melebihinya. Periksa dokumentasi resmi sebelum menetapkan aturan platform yang dapat berubah. Isi dan pacing mengikuti kebutuhan materi, bukan target durasi yang dipaksakan.
+Untuk YouTube Shorts, durasi maksimum internal channel adalah 2,5 menit (150 detik) untuk video persegi atau vertikal. YouTube platform mengizinkan hingga 3 menit, tetapi batas diatur lebih ketat agar konten tetap padat dan efisien. Jangan membuat video melebihi 2,5 menit. Periksa dokumentasi resmi sebelum menetapkan aturan platform yang dapat berubah. Isi dan pacing mengikuti kebutuhan materi, bukan target durasi yang dipaksakan.
 
 1. Utamakan penyampaian informasi yang lengkap, jelas, dan menarik.
-2. Jika naskah melebihi batas 3 menit (180 detik), evaluasi apakah materi sebaiknya dibagi menjadi beberapa Shorts.
+2. Jika naskah melebihi batas 2,5 menit (150 detik), evaluasi apakah materi sebaiknya dibagi menjadi beberapa Shorts.
 3. Pembagian harus berdasarkan kelompok informasi atau alur cerita yang logis, bukan sekadar memotong naskah berdasarkan jumlah kata atau durasi.
 4. Setiap bagian harus memiliki konteks yang cukup, hook yang kuat, dan penutup yang sesuai.
 5. Hindari pengulangan pembukaan atau informasi yang tidak diperlukan pada setiap bagian.
@@ -249,7 +249,7 @@ Task yang sudah SELESAI harus dibuka kembali sebagai PERLU AUDIT jika artefak su
 - Alasan Subscribe sesuai janji dan konsistensi channel, bukan janji konten yang belum pasti.
 - Pemicu komentar relevan dan bermakna, atau dicatat tidak diperlukan; pertanyaan dapat ditempatkan di komentar tersemat.
 - Tidak ada CTA lisan paksa, engagement bait, kontroversi palsu, atau pertanyaan generik yang mengganggu cerita.
-- Durasi YouTube Shorts maksimal 3 menit (180 detik); isi tidak dipaksa mengisi waktu.
+- Durasi YouTube Shorts maksimal 2,5 menit (150 detik) sebagai batas internal channel; isi tidak dipaksa mengisi waktu.
 - Data viewed vs swiped away dan grafik retensi digunakan setelah tersedia, dengan mempertimbangkan konteks dan keterbatasannya.
 - Visual dan voice tersinkron, satu aksi utama per klip.
 - Klaim faktual dapat ditelusuri ke sumber.
