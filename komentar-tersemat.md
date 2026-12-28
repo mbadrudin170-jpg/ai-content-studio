@@ -88,6 +88,7 @@ Kisah perjalanan apa lagi yang ingin kalian lihat dibahas di sini? Tulis usulan 
 - Setiap komentar harus menyapa semua penonton secara inklusif (misalnya "kalian semua") dan mengajak mereka ikut berdiskusi.
 - Keterlibatan bersifat opsional: gunakan "silakan" atau "kalau kalian mau", bukan "wajib", "harus", atau permintaan yang terasa menekan.
 - Hindari kata "komentar dulu", "like dulu", atau iming-iming hadiah.
+- Peringatan subscribe di akhir komentar diperbolehkan sebagai penutup terpisah, tetapi jangan menyatukannya dengan pertanyaan inti atau membuatnya terasa seperti syarat untuk berkomentar. Pertanyaan tetap harus bersifat opsional dan tidak menekan.
 - Jangan memaksa jawaban satu kata.
 - Jika tidak ada pertanyaan yang bermakna untuk video tersebut, jangan memasang komentar tersemat.
 - Komentar tersemat digunakan sebagai alternatif bila pertanyaan akan mengganggu alur narasi video.
