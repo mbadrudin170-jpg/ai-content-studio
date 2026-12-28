@@ -2,7 +2,13 @@
 
 [HOOK]
 
-Turbin hanya berputar. Tapi bagaimana putaran itu bisa berubah menjadi listrik yang menyalakan lampu di rumah kita?
+
+naskah : Turbin hanya berputar. 
+animasi : tampilkan banyak turbin yang sedang berputar di tengah laut berwarna putih, dan laur yang sedang ada ombak dan tertiup angin.
+
+naskah:Tapi
+animasi : tampilkan animasi yang menampilkan tanda tanya besar dibelakang animasi 
+ bagaimana putaran itu bisa berubah menjadi listrik yang menyalakan lampu di rumah kita?
 
 [KONTEKS]
 
