@@ -58,7 +58,7 @@ YouTube Shorts.
 
 ## Durasi perkiraan
 
-Sekitar 60–75 detik. Ini masih perkiraan berdasarkan dokumen produksi, bukan durasi audio/video final.
+Sekitar 90–100 detik, mengikuti estimasi kerangka dan rentang adegan storyboard (0–98 detik). Ini masih perkiraan berdasarkan dokumen produksi, bukan durasi audio/video final.
 
 ## Caption
 
