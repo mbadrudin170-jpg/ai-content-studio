@@ -13,9 +13,26 @@
 
 ## Prinsip visual
 - Gunakan foto asli, peta lokasi sederhana, skema penampang 2D, dan teks layar.
+- Setiap elemen gerak dan animasi harus menggunakan gaya 3D atau 2,5D; animasi 2D datar dilarang.
 - Jangan menghubungkan kedua struktur, membuat kapal lengkap, atau menggambarkan dugaan sebagai fakta.
 - Foto tidak menunjukkan detail sambungan atau fragmen tumbuhan; jangan memberi kesan sebaliknya.
 - Diagram harus berlabel SKEMA PENJELASAN.
+
+## Karakter Manusia 3D (tidak ada dalam topik ini)
+Topik ini tidak mengandung karakter manusia; bagian ini tidak diperlukan.
+
+## Gaya Visual (wajib detail)
+- Warna dominan: natural, netral, coklat kayu, hijau tumbuhan, abu-abu beton kolam ikan.
+- Kecerahan: pencahayaan siang hari natural, tanpa grading sinematik berlebihan.
+- Kontras: tinggi antara struktur kayu dan latar belakang untuk menjaga keterbacaan detail tekstur kayu.
+- Tekstur: permukaan kayu kusam dan berulur, beton kolam halus, daun/rumput terlihat lembut.
+- Komposisi frame: subjek utama (dua struktur) di tengah frame, aman untuk caption zona 30–40% bawah.
+- Jenis transisi: cut bersih antara adegan, fade ringan untuk peta lokasi.
+- Kecepatan gerak kamera: pan dan zoom sangat ringan, tidak ada gerak cepat yang mengganggu fokus struktur.
+- Suasama visual keseluruhan: dokumenter arkeologis, tenang, objektif, tidak dramatisasi.
+
+## Berkas adalah Prompt untuk Claude AI
+Berkas ini disusun sebagai prompt untuk Claude AI: instruksi langsung, terstruktur, dan dapat dijalankan. Setiap adegan memiliki fungsi, rentang waktu, kutip voice persis, subjek, aksi, latar, kamera, transisi, dan prompt gambar/video yang jelas. Setiap prompt menyertakan informasi format/ukuran layar (vertikal 9:16 untuk YouTube Shorts) agar Claude tahu orientasi yang harus dibuat. Hindari kalimat ambigu; gunakan spesifikasi visual yang dapat dieksekusi langsung. Path aset (Foto A, Foto B) sudah dicatat di Referensi Aset.
 
 ## Pemetaan adegan
 
