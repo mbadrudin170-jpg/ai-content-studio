@@ -48,3 +48,30 @@
 - Naskah master, kedua input TTS, kerangka, storyboard, dan caption diselaraskan.
 - Riset-sumber.md dan gudang-riset.md tidak diubah karena klaim sudah tercakup oleh K5.
 - Caption dihitung ulang dari seluruh narasi, termasuk segmen penutup; setiap unit berisi maksimal empat kata.
+
+## Revisi 28 Desember 2026 — Audit akhir dan penghapusan penutup berulang
+
+### Temuan audit
+- Segmen [PENUTUP] mengulang gagasan [PAYOFF-UTAMA] bahwa berbagai sumber energi menghasilkan listrik yang digunakan setiap hari.
+- Kalimat penutup tidak menambahkan fakta atau perspektif baru, sehingga memperpanjang akhir tanpa memperkuat pesan.
+- Teks TTS sebelumnya masih memuat hook/penutup versi lama; storyboard memiliki adegan penutup kedelapan yang tidak lagi diperlukan.
+
+### Keputusan dan perubahan
+- Atas persetujuan pengguna, segmen [PENUTUP] dihapus. Video berakhir pada [PAYOFF-UTAMA].
+- Naskah final menjadi tujuh segmen. Kerangka, Google AI Studio, ElevenLabs, storyboard, arahan animasi/audio, metadata, dan caption diperbarui agar mengikuti narasi final.
+- Storyboard dan arahan animasi kini memiliki tujuh adegan. Adegan payoff menjadi adegan akhir; tidak ada adegan refleksi tambahan.
+- Gaya visual yang sebelumnya berupa placeholder diisi dengan arahan dokumenter natural dan diagram 2D sederhana.
+- Caption dibuat ulang dari naskah final, maksimal empat kata per unit, tanpa timestamp.
+
+### Pemeriksaan
+- Jumlah narasi final: 241 kata.
+- Jumlah unit caption: 61; seluruh unit maksimal empat kata.
+- Gabungan tujuh bagian Text AI Studio dan narasi ElevenLabs cocok persis dengan naskah master setelah tag delivery diabaikan.
+- Ketujuh kutipan voice storyboard cocok dengan segmen terkait pada naskah master.
+- Arahan gerak/audio mengikuti tujuh adegan dan tidak lagi memiliki instruksi adegan kedelapan.
+- K5 di riset-sumber.md tetap mendukung penjelasan bahwa putaran turbin air menggerakkan generator; tidak ada klaim baru sehingga file riset tidak diubah.
+- Timestamp caption, durasi audio aktual, dan sinkronisasi media belum diperiksa karena audio/video belum dibuat.
+
+### Status
+- T04, T06, T07, T08, dan T16 selesai untuk dokumen dan keputusan tertulis.
+- Penyelesaian ini tidak menyatakan audio/video sudah digenerate, didengar, ditonton, atau siap dipublikasikan.
