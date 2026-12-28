@@ -5,7 +5,7 @@
 - **Tanggal verifikasi:** 28 Desember 2026 (Asia/Jakarta).
 - **Cakupan:** mekanisme umum siklus air, limpasan, infiltrasi, pengisian air tanah, pemompaan, hubungan air tanah dengan sungai, serta mutu air.
 - **Batas geografis:** bukti yang diperiksa menjelaskan mekanisme umum. Belum ada data hidrogeologi, curah hujan, muka air tanah, atau kualitas air untuk lokasi tertentu di Indonesia yang diperiksa dalam riset ini.
-- **Status:** matriks klaim diperbarui setelah putaran riset tambahan pasca-draf usulan T04; klaim C-001–C-015 dan sumber S-01–S-14 dipetakan beserta batas penggunaannya. Naskah master belum diubah.
+- **Status:** matriks klaim C-001–C-015 dan sumber S-01–S-14 telah dipakai untuk menyusun serta mengaudit naskah final T04. Tidak ada fakta atau sumber baru yang ditambahkan saat penerapan; peta klaim per segmen diselaraskan di bawah.
 
 ## Ringkasan temuan
 
@@ -27,7 +27,7 @@ Pencemaran terutama menjelaskan **mutu/kelayakan air**, bukan otomatis menjelask
 | C-004 | Permukaan kedap air seperti jalan, parkiran, dan atap bangunan dapat memperbesar limpasan karena air tidak meresap pada permukaan tersebut. | [FAKTA] | US EPA menjelaskan limpasan terbentuk ketika hujan mengalir di atas permukaan kedap air dan tidak meresap ke tanah. USGS menerangkan jalan/permukaan kedap mengalirkan air ke drainase yang menuju sungai. S-02, S-05. | Jangan menyatakan semua air dari atap/jalan pasti menuju sungai yang sama atau tidak pernah mengalami infiltrasi di tempat lain. Rumuskan sebagai “sebagian air hujan dapat mengalir melalui saluran ke sungai”. |
 | C-005 | Limpasan dari kawasan terbangun dapat membawa sampah, bahan kimia, sedimen, dan polutan ke badan air. | [FAKTA] | US EPA menyatakan stormwater runoff dapat membawa trash, chemicals, dan dirt/sediment ke streams, lakes, and groundwater. USGS juga mencantumkan chemicals, sediment, dan sewage pada limpasan. S-01, S-05. | Klaim ini mendukung hubungan limpasan dengan kualitas air. Jangan menyamakan polusi limpasan dengan penyebab langsung sumur kering. |
 | C-006 | Besarnya infiltrasi dipengaruhi karakteristik hujan, tekstur/struktur tanah, kejenuhan, tutupan lahan, dan kemiringan. | [FAKTA] | USGS merinci intensitas/durasi presipitasi, tanah liat vs tanah berpasir, tanah yang sudah jenuh, vegetasi/permukaan kedap, dan kemiringan sebagai faktor. FAO menjelaskan laju infiltrasi awal lebih tinggi pada tanah kering lalu melambat dan bergantung pada tekstur serta struktur tanah. S-02, S-03. | Jangan menyederhanakan menjadi “hujan terlalu sebentar selalu gagal meresap”. Dampaknya juga bergantung pada intensitas, kondisi tanah, kemiringan, dan karakter lokasi. |
-| C-007 | Sebagian air yang meresap tetap berada di tanah dangkal; sebagian lain bergerak lebih dalam dan mengisi akuifer. | [FAKTA] | USGS menyatakan air yang meresap dapat tertahan di lapisan tanah dangkal, sedangkan sebagian masuk lebih dalam dan mengisi akuifer. S-02. | Air yang masuk ke tanah tidak otomatis menjadi air sumur. Sumur mengambil air dari akuifer yang dapat ditembus/dialiri dan harus berada pada kedalaman yang sesuai. |
+| C-007 | Sebagian air yang meresap tetap berada di tanah dangkal dan dapat digunakan tumbuhan atau kembali ke atmosfer; sebagian lain bergerak lebih dalam dan mengisi akuifer. | [FAKTA] | USGS menjelaskan sebagian air infiltrasi tetap di lapisan tanah dangkal, digunakan tanaman, dan dapat kembali ke atmosfer melalui evapotranspirasi; sebagian lain bergerak lebih dalam untuk mengisi akuifer. S-02. | Air yang masuk ke tanah tidak otomatis menjadi air sumur. Sumur mengambil air dari akuifer yang dapat ditembus/dialiri dan harus berada pada kedalaman yang sesuai. |
 | C-008 | Tidak ada satu waktu universal yang berlaku untuk semua air hujan meresap atau untuk seluruh akuifer terisi kembali. | [FAKTA] | FAO menyajikan laju infiltrasi dasar berbeda menurut tanah: pasir <30 mm/jam; sandy loam 20–30; loam 10–20; clay loam 5–10; clay 1–5. USGS menyatakan laju dan waktu pengisian air tanah bervariasi; akuifer dalam dapat membutuhkan waktu sangat lama. S-03, S-08. | Angka FAO merupakan laju dasar dalam mm/jam, bukan waktu tunggal yang berlaku bagi semua hujan. Jangan ubah angka tersebut menjadi hitungan menit tanpa volume, metode, dan kondisi pengujian yang jelas. |
 | C-009 | Dalam tes drainpipe AHDB, air uji pada kedalaman sekitar 10 cm habis meresap dalam 2–5 menit pada tanah ringan/sedang yang sehat; tanah liat berat dengan struktur buruk dapat memerlukan 20 menit atau lebih. | [FAKTA] | AHDB menguraikan diameter/panjang pipa, volume air sekitar 800 ml untuk kedalaman uji 10 cm, dan hasil interpretasi 2–5 menit atau ≥20 menit. S-04. | Ini hasil tes drainpipe untuk menilai infiltrasi tanah pada konteks pertanian, bukan waktu hujan meresap ke semua jenis tanah, bukan waktu menuju akuifer, dan bukan waktu sumur terisi. |
 | C-010 | Vegetasi dan hutan dapat memperlambat limpasan serta mendukung infiltrasi/retensi, tetapi dampak bersih terhadap jumlah air yang tersisa di tanah bergantung pada kondisi; pohon juga menggunakan air melalui evapotranspirasi. | [KLAIM CATATAN] | USGS menyebut vegetasi memperlambat limpasan dan memberi waktu bagi air untuk meresap. FAO menjelaskan akar dan lapisan organik hutan mendorong infiltrasi/retensi, tetapi hutan juga menggunakan air dan evapotranspirasi lebih tinggi; dalam perbandingan tertentu hutan mengembalikan lebih sedikit air ke tanah daripada padang rumput/lahan budidaya. S-02, S-06. | Jangan menyatakan “semakin banyak pohon pasti semakin banyak cadangan air tanah” atau “pohon adalah spons air tanah” tanpa konteks jenis vegetasi, tanah, iklim, topografi, skala, dan tujuan pengelolaan. Lebih aman menyebut vegetasi membantu memperlambat limpasan dan melindungi tanah; dampaknya terhadap cadangan air berbeda-beda. |
@@ -48,19 +48,26 @@ Pencemaran terutama menjelaskan **mutu/kelayakan air**, bukan otomatis menjelask
 7. **“Pencemaran membuat sumur kering.”** Tidak didukung sebagai hubungan sebab langsung. Pencemaran membuat air tidak layak/aman digunakan; penurunan muka air tanah membuat air sumur berkurang atau tidak terjangkau.
 8. **“Cadangan belum sempat ketahan.”** Istilah tidak jelas dan tidak memiliki definisi hidrologi operasional. Sebut air di tanah dangkal, air tanah/akuifer, atau aliran dasar sungai sesuai maksud sebenarnya.
 
-## Usulan penyelarasan naskah — belum diterapkan
+## Pemetaan klaim pada naskah terapan
 
-Usulan berikut hanya contoh kalimat berbasis bukti untuk dipertimbangkan pada T01/T03/T04. Tidak ada perubahan pada naskah.md dalam pekerjaan T02 ini.
+Naskah final yang disetujui pengguna diterapkan pada 28 Desember 2026. Penerapan ini tidak menambahkan fakta baru; semua kalimat faktual ditautkan ke matriks klaim C-001–C-015. Pengecekan langsung terhadap sumber USGS dilakukan kembali pada tanggal yang sama untuk klaim inti.
 
-| Lokasi naskah | Arah perbaikan | Contoh kalimat usulan |
-|---|---|---|
-| [HOOK] | Ringkas, tetap memuat paradoks inti. | “Air terus berputar. Sumur kok bisa kering?” |
-| [KONTEKS] | Bedakan siklus air global dengan ketersediaan lokal. | “Air di Bumi terus bergerak dan tersimpan di banyak tempat. Tapi jumlah, waktu, lokasi, dan kualitas air yang bisa kita gunakan tidak selalu sama.” |
-| [KONTEKS] pencemaran | Posisikan pencemaran sebagai masalah kualitas. | “Air yang sudah digunakan tidak otomatis kembali ke sumur sebagai air bersih. Jika limbah tidak dikelola dengan baik, sumber air bisa tercemar.” |
-| [REVEAL] limpasan | Hindari klaim semua air masuk got. | “Di kawasan yang banyak jalan dan atap, sebagian air hujan mengalir ke saluran dan sungai, alih-alih meresap di tempat itu.” |
-| [BUKTI] vegetasi/infiltrasi | Gunakan mekanisme dan batas kondisi. | “Vegetasi dapat memperlambat limpasan dan memberi waktu bagi air untuk meresap. Namun, hasilnya bergantung pada tanah, kemiringan, kejenuhan, serta karakter hujan.” |
-| [PAYOFF_UTAMA] sumur/sungai | Jelaskan pengisian akuifer dan hubungan sungai dengan air tanah secara bersyarat. | “Sumur bisa mengering ketika air tanah diambil lebih cepat daripada pengisian kembali akuifer. Muka air tanah turun, dan pada wilayah yang terhubung, aliran dasar sungai juga dapat berkurang.” |
-| [PENUTUP] | Akhiri dengan insight, tanpa memaksakan tiga ajakan. | Pertahankan penutup untuk diputuskan setelah sudut dan payoff T01/T03 disepakati. |
+| Segmen naskah | Klaim yang digunakan | Sumber/bukti | Batas penggunaan |
+|---|---|---|---|
+| [HOOK] | Pertanyaan tentang sumur yang tetap kering meskipun hujan turun. | C-014; S-14 | Hook adalah pertanyaan yang dibayar oleh penjelasan tentang posisi muka air dan jangkauan pompa; bukan klaim bahwa semua sumur kering dengan penyebab sama. |
+| [KONTEKS] | Tidak semua hujan meresap; sebagian menjadi limpasan permukaan. | C-004, C-006; S-02, S-05 | Hanya menyebut sebagian air mengalir di permukaan. Tidak mengklaim seluruh limpasan selalu menuju sungai tertentu. |
+| [REVEAL] | Sebagian air tetap di tanah dangkal, digunakan tanaman atau kembali ke atmosfer; sebagian bergerak lebih dalam dan mengisi akuifer. | C-007, C-010; S-02, S-06, S-13 | Air dangkal tidak otomatis tersedia bagi sumur. Pengisian akuifer berbeda menurut kondisi hidrogeologi. |
+| [RE-HOOK] | Air yang telah mencapai akuifer tetap dapat berkurang. | C-011, C-015; S-07, S-11–S-13 | Pengurangan dikaitkan dengan pengambilan air tanah; jangan digeneralisasi ke semua lokasi atau semua akuifer. |
+| [ESKALASI] | Pemompaan yang lebih cepat daripada pengisian kembali dapat menurunkan muka air tanah. | C-011, C-015; S-07, S-11–S-13 | Mekanisme umum yang didukung sumber; bukan diagnosis penyebab sumur di lokasi tertentu. |
+| [PAYOFF UTAMA] | Sumur dapat berhenti mengeluarkan air ketika muka air berada di bawah posisi tempat pompa mengambil air; kondisi ini tidak otomatis berarti seluruh akuifer kosong. | C-014, C-015; S-12, S-14 | Definisi operasional sumur kering dari USGS. Jangan menjanjikan kapan air kembali tersedia. |
+| [PENUTUP] | Hujan perlu mencapai akuifer, dan pengambilan perlu diimbangi pengisian kembali. | Sintesis C-007, C-011, C-014; S-02, S-07, S-14 | Ringkasan sebab-akibat yang telah dibuktikan; bukan klaim bahwa hujan deras selalu memulihkan sumur. |
+
+### Pemeriksaan ulang sumber untuk klaim inti
+
+- **S-02 — USGS, “Infiltration and the Water Cycle” (17 September 2026):** dibuka langsung pada 28 Desember 2026. Bagian yang diperiksa menjelaskan bahwa sebagian air infiltrasi tertahan di tanah dangkal, sebagian bergerak lebih dalam dan mengisi akuifer; air dangkal digunakan tanaman dan dapat kembali ke atmosfer melalui evapotranspirasi; pemompaan yang lebih cepat daripada pengisian alami dapat menurunkan water table dan membuat sumur kering. [Sumber](https://www.usgs.gov/water-science-school/science/infiltration-and-water-cycle).
+- **S-07 — USGS, “Groundwater Decline and Depletion” (17 September 2026):** dibuka langsung pada 28 Desember 2026. Bagian yang diperiksa menyatakan pemompaan lebih cepat daripada recharge dapat menurunkan water table dan mengeringkan sumur. [Sumber](https://www.usgs.gov/water-science-school/science/groundwater-decline-and-depletion).
+- **S-14 — USGS, “Water Use Questions & Answers” (6 September 2019):** dibuka langsung pada 28 Desember 2026. Bagian “What makes a groundwater well go dry?” mendefinisikan sumur kering ketika level air turun di bawah pump intake, dan menjelaskan air dapat kembali ketika recharge meningkat atau pemompaan berkurang. [Sumber](https://www.usgs.gov/water-science-school/science/water-use-questions-answers).
+- Sumber S-11–S-13 tetap menjadi dukungan tambahan untuk konteks pemompaan, penyimpanan air tanah, dan fluktuasi muka air. Tidak ada angka lokal atau diagnosis lokasi yang dimasukkan ke naskah.
 
 ## Sumber yang dibuka langsung
 
@@ -103,6 +110,6 @@ Tanggal pemeriksaan seluruh sumber: **28 Desember 2026 (Asia/Jakarta)**. “Tida
 
 ## Rekomendasi dan keputusan lanjutan
 
-1. Gunakan kerangka T03 yang disesuaikan dengan C-014 dan C-015 sebagai dasar draf T04.
+1. Kerangka T03 telah diselaraskan dengan naskah final T04 dan peta klaim pada bagian sebelumnya; gunakan versi tersebut sebagai acuan untuk tahap produksi berikutnya.
 2. Pertahankan pencemaran, sungai, dan pembahasan vegetasi sebagai topik di luar alur utama.
-3. Naskah master belum diubah. Draf usulan dan rekomendasi telah disiapkan untuk ditinjau; perubahan isi `naskah.md` tetap menunggu persetujuan pengguna.
+3. Naskah master telah diperbarui dan berstatus NASKAH_FINAL setelah disetujui pengguna. Klaim pada setiap segmen sudah dipetakan; tidak ada diagnosis lokasi atau fakta baru yang ditambahkan. Tahap berikutnya mengikuti task.md, dimulai dari T05 (konsep audio dan keputusan voice).
