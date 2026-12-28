@@ -1,46 +1,36 @@
-# Metadata Publikasi — Dua Lambung Kayu Kuno Ha Man, Vietnam
+# Metadata Publikasi — Dua Struktur Kayu Kuno Ha Man, Vietnam
 
 ## Alternatif Judul
 
-1. **Utama — Dua Lambung Kayu Kuno Vietnam: Satu Kapal atau Dua?**
-   - Sudut: pertanyaan arkeologi yang menjadi benang utama cerita.
-   - Alasan dipilih: spesifik, mudah dipahami, dan tidak mengunci hubungan kedua lambung sebagai fakta.
-2. **Dua Lambung Kayu Kuno Ditemukan di Pedalaman Vietnam**
-   - Sudut: fakta lokasi dan keunikan temuan.
-   - Kelebihan: langsung memberi konteks; rasa penasaran lebih ringan.
-3. **Teknik Apa yang Terungkap dari Dua Lambung Kayu Kuno Ini?**
-   - Sudut: teknik konstruksi yang mulai diketahui dari sisa struktur.
-   - Kelebihan: menonjolkan nilai pengetahuan tanpa menyatakan bentuk akhir kapal sudah diketahui.
+1. **Utama — Dua Struktur Kayu Kuno Vietnam: Apakah Ini Satu Kapal?**
+   - Sudut: pertanyaan utama yang memang belum terjawab.
+2. **Dua Struktur Kayu Kuno Ditemukan di Pedalaman Vietnam**
+   - Sudut: lokasi dan keunikan temuan.
+3. **Bagaimana Dua Struktur Kapal Kuno Ini Dibuat?**
+   - Sudut: teknik konstruksi yang dapat dijelaskan dari sisa temuan.
 
-## Alternatif Deskripsi
+## Deskripsi Utama
 
-**Utama:**
-
-Dua struktur lambung kayu ditemukan hampir sejajar di Ha Man, Bac Ninh, Vietnam. Masing-masing panjangnya lebih dari 16 meter. Hasil penanggalan radiokarbon yang dipaparkan pada konferensi 22 Desember 2026 memperkirakan kayunya berasal dari abad II–III Masehi. Klasifikasi sementara sudah diajukan, tetapi hubungan kedua lambung dan bentuk lengkapnya masih menjadi pertanyaan.
-
-#kapalkuno #arkeologi #vietnam #sejarah #temuanarkeologi
-
-**Alternatif:**
-
-Di sebuah kolam ikan di pedalaman Vietnam, dua struktur lambung kayu kuno ditemukan dalam posisi hampir sejajar. Teknik sambungan dan pasak kayunya mulai mengungkap cara pembuatannya. Namun, para peneliti belum memastikan apakah kedua lambung itu membentuk satu kapal atau memiliki hubungan lain.
+Di dasar sebuah kolam ikan di Bac Ninh, Vietnam, ditemukan dua struktur kayu berbentuk badan kapal. Masing-masing panjangnya lebih dari 16 meter. Hasil pengujian radiokarbon yang dilaporkan pada Desember 2026 memperkirakan kayunya berasal dari abad II–III Masehi. Cara pembuatannya mulai dipahami, tetapi hubungan kedua struktur dan bentuk lengkapnya masih belum diketahui.
 
 #kapalkuno #arkeologi #vietnam #sejarah #temuanarkeologi
 
 ## Metadata Terpilih
 
-- **Judul:** Dua Lambung Kayu Kuno Vietnam: Satu Kapal atau Dua?
+- **Judul:** Dua Struktur Kayu Kuno Vietnam: Apakah Ini Satu Kapal?
 - **Kategori YouTube:** Pendidikan
 - **Platform target:** YouTube Shorts (vertikal 9:16)
-- **Durasi estimasi:** Sekitar 2 menit 6 detik pada 120 kata per menit berdasarkan 251 kata teks TTS; durasi final mengikuti audio yang dihasilkan.
-- **Tag:** Ha Man, Hà Mãn, Bac Ninh, Bắc Ninh, Vietnam, Viet Nam
+- **Durasi estimasi:** Sekitar 140 detik pada 120 kata per menit berdasarkan 279 kata; durasi final mengikuti audio.
+- **Tag:** Ha Man, Hà Mãn, Bac Ninh, Bắc Ninh, Vietnam, Viet Nam, kapal kuno, arkeologi
 - **Playlist:** Sejarah dan Penjelajah
-- **Caption:** Dua struktur lambung kayu kuno ditemukan hampir sejajar di Ha Man, Vietnam. Masing-masing panjangnya lebih dari 16 meter. Hasil radiokarbon yang dilaporkan memperkirakan kayunya berasal dari abad II–III Masehi. Teknik konstruksinya mulai terungkap, tetapi hubungan kedua lambung masih belum dipastikan.
-- **Sumber:** Lihat `riset-sumber.md` — terutama VASS, VietnamPlus/VNA (24 Desember 2026), Tuoi Tre (24 Desember 2026), VietnamNet Global, dan portal resmi pariwisata Bac Ninh (22 Desember 2026).
+- **Caption:** Dua struktur kayu berbentuk badan kapal ditemukan hampir sejajar di Ha Man, Vietnam. Masing-masing lebih dari 16 meter. Hasil radiokarbon yang dilaporkan memperkirakan kayunya berasal dari abad II–III Masehi. Cara pembuatannya mulai terungkap, tetapi hubungan kedua struktur belum dipastikan.
+- **Sumber:** Lihat riset-sumber.md untuk laporan VASS, VietnamPlus/VNA, Tuoi Tre, VietnamNet, dan portal resmi pariwisata Bac Ninh.
 
 ## Batas Klaim Metadata
 
-- Rentang abad II–III Masehi adalah estimasi radiokarbon kayu yang dilaporkan pada konferensi 22 Desember 2026, bukan penanggalan pasti kapal.
-- Gunakan istilah dua struktur/lambung kayu; jangan menetapkan bahwa keduanya pasti satu kapal, dua kapal, katamaran, ponton, atau kapal double-hulled.
-- Klasifikasi perahu lesung dengan sisi papan yang ditinggikan merupakan klasifikasi sementara Institut Arkeologi Vietnam.
+- Estimasi abad II–III Masehi berlaku pada kayu yang diuji, bukan tanggal pasti kapal.
+- Gunakan istilah dua struktur kayu/badan kapal; jangan menyatakan keduanya pasti satu kapal, dua kapal terpisah, ponton, atau kapal berlambung ganda.
+- Klasifikasi konstruksi VASS masih sementara.
 - Fragmen tumbuhan bukan bukti otomatis muatan kapal.
-- Status warisan nasional dan UNESCO masih berupa usulan/rekomendasi, bukan pengakuan atau nominasi resmi.
+- Fungsi belum diketahui; penggunaan upacara/keagamaan masih hipotesis.
+- Perlindungan nasional dan kemungkinan pengajuan ke UNESCO masih berupa usulan, bukan pengakuan resmi.
