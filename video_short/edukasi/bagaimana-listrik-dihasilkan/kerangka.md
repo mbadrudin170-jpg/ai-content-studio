@@ -29,7 +29,6 @@ Penonton dapat memahami hubungan antara putaran turbin, generator, panel surya, 
 - **Tujuan:** Memberi contoh jalur pembangkitan yang mudah divisualisasikan.
 - **Narasi:** Panas membuat air berubah menjadi uap bertekanan. Uap mendorong turbin sampai berputar, lalu porosnya menggerakkan generator. Panas dapat berasal dari pembakaran bahan bakar atau reaksi nuklir di dalam reaktor.
 - **Durasi perkiraan:** 6–20 detik.
-- **Durasi perkiraan:** 5–19 detik.
 - **Klaim terkait:** Turbin uap dan generator.
 
 ### 3. Cara kerja generator
@@ -62,7 +61,7 @@ Penonton dapat memahami hubungan antara putaran turbin, generator, panel surya, 
 
 ### 7. Payoff
 
-- **Tujuan:** Merangkum bahwa sumber energi dan teknologi pembangkitan berbeda, tetapi energi dikonversi lalu listrik disalurkan.
+- **Tujuan:** Merangkum perbedaan jalur pembangkitan dan hasil akhirnya bagi pengguna.
 - **Narasi:** Sumbernya bisa panas, air, angin, atau cahaya matahari. Jalurnya berbeda. Hasil akhirnya: listrik yang bisa kita gunakan.
 - **Durasi perkiraan:** 64–73 detik.
 
