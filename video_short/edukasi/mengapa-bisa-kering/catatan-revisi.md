@@ -1,15 +1,18 @@
 # Catatan Revisi — Mengapa Bisa Kering
 
-## Revisi: Perkuat kaitan dan alur naskah agar lebih memicu penonton
+## Revisi utama — Penyelarasan naskah dan riset
 
-- Masalah/masukan: Naskah asli memiliki pengulangan kaitan (baris 1 dan 5 both menanyakan kenapa kering), hook terlalu panjang dengan tiga pertanyaan sekaligus, gaya terlalu formal seperti ensiklopedia, dan payoff tidak nyambung ke pembuka. Hal ini melemahkan daya pemicu penonton pada 0–3 detik pertama. Revisi kedua mempermudah bahasa agar lebih natural dan mudah dipahami.
-- Penyebab: Struktur naskah belum mengikuti standar hook 0–3 detik dan alur storytelling video pendek dari skill `video-pendek-produksi` dan `naskah`. Kata-kata terlalu formal menyulitkan penonton baru memahami isi dengan cepat di layar ponsel.
-- Perubahan:
-  - Hook disederhanakan menjadi satu pertanyaan langsung followed by kontras konkret: "Kok bisa kering? Sudah dikembalikan ke tanah, kenapa sumur tetap kering dan sungai tetap mencair?"
-  - Kalimat pengulangan "Jika air sudah kembali ke tanah, kenapa masih kering?" dihapus.
-  - Bahasa diganti menjadi lebih conversational: "pakai air" bukan "menggunakan air", "masak" bukan "memasak", "pohon" bukan "vegetasi", "sulit diambil" bukan "sulit diakses", "tempat penampung air" bukan "cekungan air alami", "kembali ke tempat yang bisa kita gunakan" bukan "dalam siklusnya".
-  - Kalimat lebih pendek dan variatif untuk ucapan yang lebih natural; tanda baca ekspresif tanpa elipsis.
-  - Payoff diubah agar nyambung ke inti pembuka dengan kontras "air tidak hilang tapi belum segera bisa dipakai lagi."
-- Hasil: Naskah lebih padat, bahasa lebih natural dan mudah dipahami, setiap kalimat menambah informasi baru, dan payoff memutar kembali ke pertanyaan pembuka agar mendorong replay.
-- Pelajaran: Hook harus satu pertanyaan atau pernyataan konkret saja; hindari mengulang kaitan dengan kata berbeda di bagian tengah naskah. Gunakan bahasa sehari-hari yang mudah diucap dan dipahami penonton baru di platform mobile.
-- Status evaluasi: perlu diuji
+- Masalah sebelumnya: Naskah lama mencampur air limbah, limpasan hujan, infiltrasi, vegetasi, pemompaan air tanah, dan pencemaran tanpa membedakan fungsi masing-masing. Sejumlah pernyataan terlalu mutlak dan beberapa klaim belum didukung riset yang sesuai.
+- Keputusan editorial: Pusat cerita diubah menjadi paradoks ketersediaan air: air terus bergerak dalam siklus, tetapi air bersih tidak selalu tersedia pada tempat dan waktu yang dibutuhkan.
+- Perubahan narasi:
+  - Hook dipadatkan menjadi satu pertanyaan yang langsung mengandung paradoks.
+  - Konteks membedakan lokasi penyimpanan air dan ketersediaan air yang dapat digunakan.
+  - Reveal menjelaskan bahwa berkurangnya hujan dapat menurunkan aliran sungai/waduk dan pengisian air tanah.
+  - Eskalasi memisahkan pengaruh permukaan kedap terhadap limpasan.
+  - Bukti menjelaskan hubungan pemompaan dan pengisian akuifer.
+  - Pencemaran ditempatkan sebagai pembatas kualitas/keterpakaian air, bukan penyebab langsung kekeringan.
+  - Penutup menjawab pertanyaan utama tanpa mengklaim air benar-benar menghilang.
+- Perbaikan akurasi: Kalimat tentang hujan memakai kata “bisa” agar tidak menyatakan semua sungai/waduk selalu merespons dengan cara dan waktu yang sama.
+- Dasar: riset-sumber.md klaim K-01 sampai K-06, terutama USGS dan US EPA.
+- Dampak dokumen: naskah.md, kerangka.md, riset-sumber.md, gudang-riset.md, gudang-pertanyaan.md, arahan visual, arahan animasi, metadata, dan task produksi diselaraskan.
+- Status: Revisi editorial dan pemeriksaan sumber selesai. Belum ada uji baca durasi, pemilihan voice, audio final, aset visual, atau video final.
