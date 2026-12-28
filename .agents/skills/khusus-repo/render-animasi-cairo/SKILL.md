@@ -184,27 +184,7 @@ Jangan menganggap nama, parameter, atau implementasi helper di atas pasti tersed
 - Simpan semua hasil generate dan editing secara lokal di luar repository; path video dilaporkan, tidak disimpan di repo.
 - Jangan membuat folder `shorts/` di repository.
 - Jangan ubah `.kilo2/kilo2.json` tanpa instruksi eksplisit.
-- Jangan commit tanpa persetujuan eksplisit pengguna.
-
-## Alur kerja
-
-### Saat membuat referensi visual
-
-1. Baca `AGENTS.md`, aturan repository, skill terkait, serta materi topik yang relevan.
-2. Baca `arahan-video.md` dan dokumen visual yang sudah ada agar tidak membuat desain yang bertentangan.
-3. Tentukan subjek dan detail visual yang harus konsisten.
-4. Periksa helper renderer yang benar-benar tersedia sebelum menulis potongan kode.
-5. Buat/perbarui dokumen Markdown yang berisi deskripsi, aturan konsistensi, potongan kode konkret, dan prompt Claude Code; bila video dihasilkan, buat juga skrip Python lengkap dan skill referensi per video.
-6. Periksa keterkaitan nama fungsi, parameter, konstanta, helper, dan contoh pemakaian.
-7. Pastikan dokumen tidak memuat klaim bahwa kode sudah diuji jika belum dijalankan.
-
-### Saat membuat skrip atau merender
-
-1. Pastikan pengguna memang meminta implementasi atau rendering.
-2. Baca semua referensi Markdown dan arahan visual yang relevan.
-3. Periksa dependensi, helper, serta renderer aktual.
-4. Implementasikan fungsi karakter/objek dan adegan sesuai referensi.
-5. Periksa sinkronisasi narasi dan kontinuitas visual.
+- Jangan commit tanpa persetujuan ekal.
 6. Simpan skrip Python sebagai teks di repository (mis. `visual/<slug>_render.py`).
 7. Jalankan pemeriksaan atau render hanya jika alat dan dependensi tersedia.
 8. Simpan seluruh hasil media di luar repository dan buat skill referensi per video bila video dihasilkan.

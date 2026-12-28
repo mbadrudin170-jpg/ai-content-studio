@@ -1,27 +1,12 @@
 ---
 name: metadata-publikasi-video
-description: >-
-  Gunakan saat membuat, memeriksa, atau merevisi metadata publikasi YouTube Shorts, terutama judul, deskripsi, hashtag, tag, kategori, playlist, dan caption. Skill ini mengarahkan AI menemukan alasan penonton perlu menonton, memilih sudut emosi yang benar-benar didukung isi, membuat beberapa alternatif judul dan deskripsi, lalu membandingkan daya tarik, kejelasan, relevansi, dan kejujurannya. Skill ini memastikan metadata menarik tanpa clickbait dan tidak menambah klaim di luar naskah serta riset yang telah diverifikasi. Platform lain hanya disiapkan bila diminta secara eksplisit.
+description: Gunakan saat membuat, memeriksa, atau merevisi metadata publikasi YouTube Shorts, terutama judul, deskripsi, hashtag, tag, kategori, playlist, dan caption. Skill ini mengarahkan AI menemukan alasan penonton perlu menonton, memilih sudut emosi yang benar-benar didukung isi, membuat beberapa alternatif judul dan deskripsi, lalu membandingkan daya tarik, kejelasan, relevansi, dan kejujurannya. Skill ini memastikan metadata menarik tanpa clickbait dan tidak menambah klaim di luar naskah serta riset yang telah diverifikasi. Platform lain hanya disiapkan bila diminta secara eksplisit.
 metadata:
   scope: khusus-repo
   category: video-production
 ---
 
 # Skill Metadata Publikasi Video
-
-## Pola standar wajib
-
-Folder `pola standar/` adalah model rujukan WAJIB untuk metadata **semua konten di folder `video_panjang/`** (semua topik, termasuk `gajah-mada` dan topik baru). Setiap file di setiap topik `video_panjang/` harus mengikuti pola, struktur, dan standar file yang ditetapkan di `pola standar/`, agar konsisten sepenuhnya sebagai rujukan tunggal.
-
-Pola file yang harus diikuti di setiap topik `video_panjang/`:
-
-- `brief.md` — frontmatter (`topic`, `format`, `stance`, `output_pair`) sebagai dasar judul dan deskripsi;
-- `metadata.md` — metadata publikasi (judul, deskripsi, tag, kategori, playlist, caption);
-- `naskah.md` — sumber kebenaran ucapan; judul/deskripsi tidak boleh menambahkan klaim di luar naskah final;
-- `kerangka.md` — struktur bagian sebagai referensi topik dan cakupan metadata;
-- `riset-sumber.md` — klaim terverifikasi sebagai batas klaim yang boleh dimasukkan ke metadata.
-
-Topik yang sudah ada (`gajah-mada`) yang belum lengkap terhadap pola di atas wajib diperbarui agar konsisten dengan model `pola standar/`.
 
 ## Tujuan
 
@@ -48,8 +33,6 @@ Sebelum membuat metadata dari template, muat skill pemeliharaan-template dan pas
 15. Komentar tersemat: bila komentar tersemat dipasang, teks komentar lengkap wajib disimpan di file metadata publikasi topik (misal `metadata-publikasi.md`) sebagai bagian dari metadata T16, sebelum T09. Isi komentar tersemat harus mematuhi seluruh aturan di `komentar-tersemat.md`: menyapa semua penonton secara inklusif, relevan langsung dengan isi video dan playlist, partisipasi opsional tanpa paksaan ("silakan"/"kalau kalian mau", bukan "wajib"/"harus"), tidak memaksa jawaban satu kata, tidak mengandung engagement bait, kontroversi palsu, iming-iming hadiah, atau CTA generik. Komentar tersemat digunakan sebagai alternatif bila pertanyaan akan mengganggu alur narasi video; tidak boleh ada CTA lisan dalam naskah. Saat audit metadata (T16 dan T09), komentar tersemat harus diperiksa terhadap aturan `komentar-tersemat.md` dan hasil pemeriksaan dicatat.
 
 ## Contoh Format File Metadata
-
-Berikut contoh struktur lengkap file metadata publikasi untuk konten YouTube Shorts:
 
 ```markdown
 # Metadata Publikasi — [Nama Topik]
@@ -136,7 +119,7 @@ Cari alasan yang memang didukung materi: fakta mengejutkan atau jarang diketahui
 
 ### 2. Pilih sudut emosi yang sesuai
 
-Pilih emosi berdasarkan isi, bukan memaksakan formula. Sudut yang dapat digunakan antara lain rasa penasaran, keterkejutan, empati, kekaguman, kekhawatiran yang beralasan, atau rasa ingin memahami. Untuk berita, jangan mengeksploitasi ketakutan, kemarahan, tragedi, korban, atau penderitaan demi klik. Jangan membuat dugaan terdengar sebagai fakta.
+Pilih emosi berdasarkan isi, bukan memaksakan formula. Sudut yang dapat digunakan antara lain rasa penasaran, keterkejutan, empati, kekagaman, kekhawatiran yang beralasan, atau rasa ingin memahami. Untuk berita, jangan mengeksploitasi ketakutan, kemarahan, tragedi, korban, atau penderitaan demi klik. Jangan membuat dugaan terdengar sebagai fakta.
 
 ### 3. Buat alternatif judul
 

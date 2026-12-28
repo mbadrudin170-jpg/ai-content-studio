@@ -1,7 +1,6 @@
 ---
 name: arahan-animasi-shorts
-description: >-
-  Skill ini mengatur penyusunan berkas `arahan-animasi.md` untuk YouTube Shorts mandiri di folder `video_short/`. Dokumen ini disusun sebagai prompt untuk Claude AI: instruksi langsung, terstruktur, dan dapat dijalankan, melengkapi `arahan-video.md` dengan perilaku gerak objek, musik latar, ambience, SFX umum, realisasi teknis SFX, sinkronisasi, dan mixing per adegan, tanpa menggeser pemicu SFX terikat narasi yang sudah dicatat di `arahan-video.md`. Setiap gerak dan animasi harus menggunakan gaya 3D atau 2,5D; animasi 2D datar dilarang. Karakter manusia 2,5D wajib memiliki depth sheet per bagian (wajang, rambut, torso) dengan median, relief, dan peran bagian (`surface`, `unit`, `rear`) agar tidak tampak seperti kapsul datar. Setiap prompt wajib menyertakan informasi format/ukuran layar (vertikal atau horizontal) agar Claude tahu orientasi yang harus dibuat. Pemicu: saat menyusun, memeriksa, atau merevisi `arahan-animasi.md` setelah `arahan-video.md` tersedia, dalam alur produksi Shorts (T08). Cakupan: musik, ambience, SFX umum, sinkronisasi audio, mixing, dan referensi aset gerak untuk video pendek vertikal 9:16. Tidak mencakup storyboard, prompt visual, komposisi kamera, atau detail visual yang sudah ada di `arahan-video.md`, serta tidak mencakup produksi video panjang (`video_panjang/`).
+description: Skill ini mengatur penyusunan berkas `arahan-animasi.md` untuk YouTube Shorts mandiri di folder `video_short/`. Dokumen ini disusun sebagai prompt untuk Claude AI: instruksi langsung, terstruktur, dan dapat dijalankan, melengkapi `arahan-video.md` dengan perilaku gerak objek, musik latar, ambience, SFX umum, realisasi teknis SFX, sinkronisasi, dan mixing per adegan, tanpa menggeser pemicu SFX terikat narasi yang sudah dicatat di `arahan-video.md`. Setiap gerak dan animasi harus menggunakan gaya 3D atau 2,5D; animasi 2D datar dilarang. Karakter manusia 2,5D wajib memiliki depth sheet per bagian (wajang, rambut, torso) dengan median, relief, dan peran bagian (`surface`, `unit`, `rear`) agar tidak tampak seperti kapsul datar. Setiap prompt wajib menyertakan informasi format/ukuran layar (vertikal atau horizontal) agar Claude tahu orientasi yang harus dibuat. Pemicu: saat menyusun, memeriksa, atau merevisi `arahan-animasi.md` setelah `arahan-video.md` tersedia, dalam alur produksi Shorts (T08). Cakupan: musik, ambience, SFX umum, sinkronisasi audio, mixing, dan referensi aset gerak untuk video pendek vertikal 9:16. Tidak mencakup storyboard, prompt visual, komposisi kamera, atau detail visual yang sudah ada di `arahan-video.md`, serta tidak mencakup produksi video panjang (`video_panjang/`).
 metadata:
   scope: khusus-repo
   category: video-production
@@ -85,6 +84,7 @@ Vertikal 9:16 (YouTube Shorts). Semua aset gerak dan layout harus sesuai orienta
 ```
 
 Aturan format:
+
 - Tidak boleh mengulang kutip voice, storyboard, prompt gambar/keyframe, komposisi kamera, atau detail visual yang sudah ada di `arahan-video.md`.
 - Jika adegan tidak membutuhkan elemen musik/ambience/SFX, nyatakan "Tidak diperlukan" daripada mengisi paksa.
 - Setiap adegan harus mencantumkan orientasi layar (minimal sekali di awal berkas) agar generator tahu orientasi 9:16.
@@ -99,7 +99,6 @@ Aturan format:
 
 - Jangan mengulang isi `arahan-video.md` (storyboard, prompt, komposisi, kamera, detail visual).
 - Jangan memindahkan atau menggeser pemicu SFX terikat narasi dari `arahan-video.md` ke sini.
-
 - Jangan menyimpan biner media (gambar, audio, video) di repository.
 - Jangan menggunakan skill ini untuk `video_panjang/`; gunakan skill `arahan-animasi` untuk video panjang.
 

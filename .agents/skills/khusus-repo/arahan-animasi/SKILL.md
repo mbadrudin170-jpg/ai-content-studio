@@ -8,22 +8,6 @@ metadata:
 
 # Skill Arahan Visual Video Panjang
 
-## Pola standar wajib
-
-Folder `pola standar/generate-video/arahan-video.md` adalah model rujukan WAJIB untuk **semua konten di folder `video_panjang/`** (semua topik, termasuk `gajah-mada` dan topik baru). Setiap file di setiap topik `video_panjang/` harus mengikuti pola, struktur, dan standar file yang ditetapkan di `pola standar/`, agar konsisten sepenuhnya sebagai rujukan tunggal.
-
-Pola file yang harus diikuti di setiap topik `video_panjang/`:
-
-- `brief.md` — ejaan tokoh standar (Ibnu Battuta, Rihla, Ibn Juzayy), format YouTube long-form 16:9 + Shorts 9:16, safe zone UI YouTube, tag klaim `[FAKTA]` / `[KLAIM CATATAN]` / `[BELUM TERKONFIRMASI]`, larangan mengarang detail biografi, penanda `[ILUSTRASI AI]` untuk rekonstruksi;
-- `naskah.md` — sumber kebenaran semua ucapan, gaya percakapan Bahasa Indonesia;
-- `kerangka.md` — pembagian bagian dengan tujuan, durasi perkiraan, dan sumber klaim;
-- `riset-sumber.md` — klaim terverifikasi dengan status, bukti, batasan, dan sumber yang dibuka langsung;
-- `metadata.md` — metadata publikasi (judul, deskripsi, tag, kategori, playlist, caption);
-- `generate-video/arahan-video.md` — panduan kontinuitas (karakter pada tiga usia, pakaian, lokasi, palet warna, bahasa kamera, visual abstrak, musik, ambience), struktur per adegan (kutipan voice persis, subjek dan aksi, ekspresi/bahasa tubuh, latar dan suasana, pencahayaan/warna, kamera/komposisi, gerakan animasi, transisi, prompt gambar/keyframe, prompt video, batasan), dan pemeriksaan sinkronisasi dengan status `LULUS`/`GAGAL`;
-- `generate-video/arahan-animasi.md` — pelengkap gerak objek, musik latar, ambience, SFX umum, realisasi teknis SFX, sinkronisasi, mixing.
-
-Topik yang sudah ada (`gajah-mada`) yang belum lengkap terhadap pola di atas wajib diperbarui agar konsisten dengan model `pola standar/`.
-
 ## Tujuan
 
 Mengubah naskah voice final menjadi rencana visual yang dapat diproduksi, konsisten, dan menarik sepanjang durasi video panjang. Arahan harus membangun satu pengalaman visual yang utuh, bukan kumpulan adegan yang tidak saling terhubung.
@@ -179,7 +163,6 @@ Pemeriksaan mandiri pada tahap pembuatan arahan bukan pengganti tahap 3, yaitu a
 
 File ini hanya berisi teks arahan dan prompt. Simpan semua hasil gambar, audio, animasi, dan render secara lokal di luar repository.
 
-
 ## Penggunaan file aset dan gerak foto
 
 - Gunakan path file aset yang sudah dicatat di `arahan-video.md`; jangan menempelkan gambar ke `arahan-animasi.md`, menggandakan file, atau membuat ulang foto dokumentasi dengan AI.
@@ -187,4 +170,3 @@ File ini hanya berisi teks arahan dan prompt. Simpan semua hasil gambar, audio, 
 - Jika satu foto muncul berulang, jelaskan gerak/framing untuk setiap kemunculan sesuai fungsi narasi. Gerak digital tidak boleh mengubah isi, bentuk, perspektif, atau konteks bukti pada foto.
 - Bila aset tidak menunjukkan detail yang disebut narator, jangan menambahkan detail melalui generative fill atau animasi yang membuatnya tampak sebagai dokumentasi. Gunakan teks atau diagram berlabel **SKEMA PENJELASAN** jika diperlukan.
 - Jika timing audio final belum tersedia, gunakan pemicu kalimat dari `arahan-video.md` dan tandai durasi sebagai perkiraan; finalisasi gerak setelah audio final diketahui.
-

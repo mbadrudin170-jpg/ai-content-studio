@@ -1,7 +1,6 @@
 ---
 name: kode-animasi
-description: >-
-  Wajib digunakan saat menulis, memodifikasi, mendebug, atau mengaudit kode animasi untuk engine video berbasis TypeScript/React/Three.js/Remotion, termasuk timeline, staging, kamera, set/props, karakter dan lip-sync, renderer, serta pemeriksaan frame. Skill ini memandu pemisahan data waktu dari perilaku, fungsi waktu deterministik, sinkronisasi suara dan kata, serta verifikasi batas frame tanpa mengarang API helper. Pemakaian ini tetap pada level kode dan struktur, bukan keputusan visual atau audio. Bukan untuk arahan visual, renderer Python Cairo, atau orkestrasi generate media; gunakan skill arahan dan renderer Cairo untuk itu.
+description: Wajib digunakan saat menulis, memodifikasi, mendebug, atau mengaudit kode animasi untuk engine video berbasis TypeScript/React/Three.js/Remotion, termasuk timeline, staging, kamera, set/props, karakter dan lip-sync, renderer, serta pemeriksaan frame. Skill ini memandu pemisahan data waktu dari perilaku, fungsi waktu deterministik, sinkronisasi suara dan kata, serta verifikasi batas frame tanpa mengarang API helper. Pemakaian ini tetap pada level kode dan struktur, bukan keputusan visual atau audio. Bukan untuk arahan visual, renderer Python Cairo, atau orkestrasi generate media; gunakan skill arahan dan renderer Cairo untuk itu.
 metadata:
   scope: khusus-repo
   category: coding

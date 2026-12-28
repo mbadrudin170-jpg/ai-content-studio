@@ -3,7 +3,13 @@
 
 set -euo pipefail
 
-BASE_DIR="/home/mbadrudin170/ai-content-studio/referensi_github"
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+BASE_DIR="$(cd "$SCRIPT_DIR/.." && pwd)/referensi_github"
+
+if [[ ! -d "$BASE_DIR" ]]; then
+    echo "Direktori referensi_github tidak ditemukan: $BASE_DIR" >&2
+    exit 1
+fi
 
 for dir in "$BASE_DIR"/*/; do
     name="$(basename "$dir")"
