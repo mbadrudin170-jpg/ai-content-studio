@@ -3,10 +3,9 @@
 ## Dasar penyusunan
 
 - Sumber ucapan: naskah master terbaru di naskah.md.
-- Teks ini disusun dari narasi revisi untuk penonton umum.
-- Total: 279 kata, 24 kelompok caption.
+- Total teks ucapan: 276 kata, dibagi menjadi 23 kelompok caption.
 - Setiap kelompok maksimal 12 kata, maksimal 4 kata per baris, dan maksimal 3 baris.
-- Nomor kelompok hanya penanda editing, bukan bagian dari ucapan.
+- Urutan kata dan tanda baca mengikuti naskah; nomor kelompok hanya penanda editing.
 
 ## Batas penggunaan
 
@@ -15,119 +14,116 @@ Ini adalah draft teks caption tanpa timestamp, bukan berkas SRT/VTT dan bukan bu
 ## Urutan caption
 
 **01**
-## Naskah Berstruktur Di
-dasar sebuah kolam ikan
-di Vietnam, ditemukan dua
+Di dasar sebuah kolam
+ikan di Vietnam, ditemukan
+dua struktur kayu berbentuk
 
 **02**
-struktur kayu berbentuk badan
-kapal. Masing-masing panjangnya lebih
-dari 16 meter. Keduanya
+badan kapal. Masing-masing panjangnya
+lebih dari 16 meter.
+Keduanya tersusun hampir sejajar.
 
 **03**
-tersusun hampir sejajar. Namun,
-apakah keduanya bagian dari
-satu kapal? Temuan ini
+Namun, apakah keduanya bagian
+dari satu kapal? Temuan
+ini berada di Bac
 
 **04**
-berada di Bac Ninh,
-wilayah pedalaman Vietnam. Para
-peneliti menguji kayunya dengan
+Ninh, wilayah pedalaman Vietnam.
+Para peneliti menguji kayunya
+dengan metode radiokarbon, yaitu
 
 **05**
-metode radiokarbon, yaitu cara
-memperkirakan usia bahan seperti
-kayu. Hasil dari dua
+cara memperkirakan usia bahan
+seperti kayu. Hasil dari
+dua laboratorium di Australia
 
 **06**
-laboratorium di Australia dan
-Jepang memperkirakan kayu itu
-berasal dari abad kedua
+dan Jepang memperkirakan kayu
+itu berasal dari abad
+kedua hingga ketiga Masehi.
 
 **07**
-hingga ketiga Masehi. Hasil
-tersebut diumumkan dalam konferensi
-arkeologi pada Desember 2026.
+Hasil tersebut diumumkan dalam
+konferensi arkeologi pada Desember
+2026. Menurut klasifikasi sementara
 
 **08**
-Menurut klasifikasi sementara Institut
-Arkeologi Vietnam, dasar setiap
-struktur dibuat dari batang
+Institut Arkeologi Vietnam, dasar
+setiap struktur dibuat dari
+batang pohon yang bagian
 
 **09**
-pohon yang bagian tengahnya
-dikeruk, mirip membuat lesung.
-Sisi badannya kemudian ditinggikan
+tengahnya dikeruk, mirip membuat
+lesung. Sisi badannya kemudian
+ditinggikan dengan papan kayu.
 
 **10**
-dengan papan kayu. Papan-papan
-itu disatukan melalui sambungan:
-bagian kayu masuk ke
+Papan-papan itu disatukan melalui
+sambungan: bagian kayu masuk
+ke lubang, lalu dikunci
 
 **11**
-lubang, lalu dikunci dengan
-pasak kayu. Teknik pembuatannya
-mulai terlihat. Namun, bentuk
+dengan pasak kayu. Teknik
+pembuatannya mulai terlihat. Namun,
+bentuk dan hubungan kedua
 
 **12**
-dan hubungan kedua struktur
-ini masih belum jelas.
-Sebagian ahli menduga keduanya
+struktur ini masih belum
+jelas. Sebagian ahli menduga
+keduanya merupakan dua bagian
 
 **13**
-merupakan dua bagian yang
-dipakai bersama dalam satu
-kapal. Tetapi, dugaan itu
+yang dipakai bersama dalam
+satu kapal. Tetapi, dugaan
+itu belum menjadi kesimpulan.
 
 **14**
-belum menjadi kesimpulan. Sisa-sisa
-yang ditemukan juga mengisyaratkan
-pernah ada bagian tambahan
+Sisa-sisa yang ditemukan juga
+mengisyaratkan pernah ada bagian
+tambahan di atasnya. Bagian
 
 **15**
-di atasnya. Bagian itu
-sudah hilang. Di dalam
-kedua struktur ditemukan lebih
+itu sudah hilang. Di
+dalam kedua struktur ditemukan
+lebih dari lima ribu
 
 **16**
-dari lima ribu potongan
-biji, buah, dan bahan
-tumbuhan. Namun, temuan itu
+potongan biji, buah, dan
+bahan tumbuhan. Namun, temuan
+itu belum membuktikan bahwa
 
 **17**
-belum membuktikan bahwa kedua
-struktur tersebut pernah dipakai
-untuk mengangkut barang. Kegunaan
+kedua struktur tersebut pernah
+dipakai untuk mengangkut barang.
+Kegunaan kapal ini juga
 
 **18**
-kapal ini juga belum
-diketahui. Ada dugaan kapal
-tersebut dipakai untuk upacara
+belum diketahui. Ada dugaan
+kapal tersebut dipakai untuk
+upacara atau kegiatan keagamaan,
 
 **19**
-atau kegiatan keagamaan, tetapi
-dugaan itu belum terbukti.
-Para peneliti mengusulkan agar
+tetapi dugaan itu belum
+terbukti. Para peneliti mengusulkan
+agar lokasi penemuan ini
 
 **20**
-lokasi penemuan ini dilindungi
-sebagai peninggalan sejarah nasional.
-Penelitian lanjutan diharapkan bisa
+dilindungi sebagai peninggalan sejarah
+nasional. Penelitian lanjutan diharapkan
+bisa mendukung pengajuan situs
 
 **21**
-mendukung pengajuan situs ke
-daftar Warisan Dunia UNESCO.
-Namun, pengakuan resmi belum
+ke daftar Warisan Dunia
+UNESCO. Namun, pengakuan resmi
+belum diberikan. Jadi, kita
 
 **22**
-diberikan. Jadi, kita mulai
-mengetahui cara dasar kedua
-struktur ini dibuat. Tetapi,
+mulai mengetahui cara dasar
+kedua struktur ini dibuat.
+Tetapi, apakah keduanya memang
 
 **23**
-apakah keduanya memang bagian
-dari satu kapal, dan
-seperti apa bentuk lengkapnya,
-
-**24**
-masih belum terjawab.
+bagian dari satu kapal,
+dan seperti apa bentuk
+lengkapnya, masih belum terjawab.
