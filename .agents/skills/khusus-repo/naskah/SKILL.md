@@ -424,3 +424,35 @@ Naskah harus mudah diikuti tanpa melihat layar, cakupan cukup, tidak mengulang, 
 - Menandai `NASKAH_FINAL` di dalam file voice, atau tidak mencatat status di catatan kerja.
 - Merevisi naskah setelah arahan/video audit lulus tanpa membatalkan status audit dan mengaudit ulang.
 - Menambahkan jumlah kata/kalimat hanya untuk memenuhi target durasi.
+
+## Checklist validasi sebelum finalisasi naskah
+
+Sebelum menandai naskah sebagai `NASKAH_FINAL`, verifikasi semua item berikut:
+
+**Format dan struktur**
+- [ ] File `naskah.md` untuk Shorts diawali langsung dengan `## Naskah Berstruktur`, tidak diawali dengan header lain seperti `# naskah-voice.md`.
+- [ ] File `naskah.md` untuk Shorts tidak menggunakan format `## Peta Struktur Cerita` + `## Naskah TTS` (format video panjang legacy).
+- [ ] Label fungsi non-ucapan berada pada baris tersendiri, di dalam tanda kurung siku, tepat sebelum segmen yang ditandai.
+- [ ] Label tidak dimasukkan ke teks provider TTS; semua baris label dibuang sebelum generate.
+
+**Label dan konsistensi**
+- [ ] Label yang digunakan berasal dari daftar standar: `[HOOK]`, `[OPEN LOOP]`, `[KONTEKS]`, `[RE-HOOK]`, `[REVEAL]`, `[MINI PAYOFF]`, `[ESKALASI]`, `[BUKTI]`, `[BATAS KEPASTIAN]`, `[PAYOFF UTAMA]`, `[PENUTUP]`.
+- [ ] Label kustom disengajakan agar tidak ambigu dengan sinkronisasi arahan visual.
+- [ ] Pemisah label (spasi, garis bawah, atau tanda hubung) konsisten dalam satu file; jangan mencampur.
+
+**Isi segmen**
+- [ ] Setiap segmen menambah fakta, konteks, bukti, konsekuensi, perubahan pemahaman, atau pertanyaan lanjutan yang relevan.
+- [ ] Tidak ada kalimat pengisi atau pengulangan hanya untuk memperpanjang durasi.
+- [ ] Elipsis (`...`) tidak digunakan dalam naskah video pendek.
+
+**Payoff dan penutup**
+- [ ] `[PAYOFF UTAMA]` membayar janji hook dan pertanyaan utama setelah isi siap, tidak pada persentase durasi yang ditetapkan secara kaku.
+- [ ] `[PAYOFF UTAMA]` tidak berakhir dengan kata-kata yang menahan janji atau menyatakan "belum terjawab" tanpa alasan cerita.
+- [ ] `[PENUTUP]` hanya muncul bila benar-benar menambah implikasi, konteks lebih luas, atau re-hook tambahan yang bernilai narasi.
+- [ ] `[PENUTUP]` tidak hanya mengulang isi `[PAYOFF UTAMA]`.
+- [ ] Tidak ada sign-off, CTA, cliffhanger, atau kalimat penggantung secara paksa setelah payoff utama.
+- [ ] Tidak ada ajakan subscribe, like, atau komentar wajib dalam narasi.
+
+**CTA dan ajakan**
+- [ ] Tidak ada CTA lisan yang memutus alur narasi.
+- [ ] Jika ada CTA, itu satu kalimat, opsional, dan hanya bila alami menurut alur cerita.
