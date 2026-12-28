@@ -3,7 +3,7 @@
 - **Pembaruan:** 28 Desember 2026 (Asia/Jakarta)
 - **Topik:** Dua struktur lambung kayu kuno yang ditemukan di Ha Man, Bac Ninh, Vietnam.
 - **Format:** YouTube Shorts mandiri, vertikal 9:16.
-- **Estimasi durasi naskah:** sekitar 2 menit 1 detik pada 120 kata/menit; sekitar 1 menit 48 detik pada 135 kata/menit. Ini perkiraan, bukan target wajib.
+- **Estimasi durasi:** teks TTS berisi 251 kata; sekitar 2 menit 6 detik pada 120 kata/menit atau 1 menit 52 detik pada 135 kata/menit. Naskah master berisi 242 kata karena angka/tanggal dieja dalam teks TTS. Ini perkiraan, bukan target wajib; durasi final mengikuti audio.
 - **Audiens:** Penonton umum yang tertarik sejarah, arkeologi, dan teknologi masyarakat kuno.
 - **Satu pesan utama:** Dua struktur lambung kayu berukuran besar memperlihatkan teknik konstruksi yang kompleks, tetapi hubungan antara keduanya dan fungsi aslinya belum dapat dipastikan.
 - **Sudut cerita:** Misteri hubungan dua lambung sejajar—VASS sementara mengklasifikasikan temuan sebagai *dugout with extended plank sides*, sedangkan interpretasi ponton dan kapal berlambung ganda tetap merupakan interpretasi, bukan klasifikasi final.
