@@ -49,6 +49,20 @@ Friendly bukan berarti memakai bahasa gaul berlebihan, slang, candaan paksa, hip
 
 **Uji sebelum final:** baca naskah seolah-olah sedang menjelaskan topik kepada seorang teman. Pastikan terdengar akrab tanpa dibuat-buat, mengalir saat diucapkan, setiap bagian tetap memberi informasi, dan rasa penasaran tumbuh dari isi cerita. Revisi kalimat yang terasa seperti bahasa laporan, terlalu kaku, terlalu gaul, atau hanya dramatis tanpa menambah informasi.
 
+## Kesetiaan pada makna, bukan redaksi riset
+
+Riset menetapkan batas kebenaran informasi, bukan bentuk kalimat yang harus ditiru. **Naskah tidak wajib memakai kata, istilah, susunan kalimat, atau bahasa baku yang sama dengan sumber.** Penulis bebas menerjemahkan penjelasan akademis menjadi bahasa percakapan yang sederhana dan mudah dipahami saat didengar, selama makna faktualnya tetap setara.
+
+- Verifikasi apakah inti pernyataan dalam naskah benar-benar didukung sumber; jangan mensyaratkan sumber memakai redaksi yang sama atau mencari kutipan yang identik dengan kalimat narasi.
+- Ubah istilah teknis menjadi penjelasan sehari-hari bila maknanya dapat dipertahankan. Jika istilah penting untuk pemahaman berikutnya, sebutkan setelah gambaran sederhananya.
+- Kalimat boleh dipecah, digabung, dipindah, dipadatkan, atau dijelaskan ulang. Urutan narasi juga boleh berbeda dari urutan sumber jika alur baru tetap akurat dan konteks penting tidak hilang.
+- Penyederhanaan boleh menghilangkan kerumitan bahasa, bukan syarat, batasan, ukuran, pelaku, waktu, tingkat kepastian, atau hubungan sebab-akibat yang mengubah arti klaim.
+- Analogi dan contoh ilustratif boleh dipakai untuk membantu pemahaman. Jangan menyajikannya sebagai kejadian atau bukti nyata; jelaskan batas analogi jika berisiko membuat pendengar salah memahami proses.
+- Bedakan klaim faktual baru dari parafrasa penjelas. Klaim faktual baru tetap perlu bukti; parafrasa tidak memerlukan sumber dengan redaksi identik, tetapi harus dapat ditelusuri ke bukti yang mendukung maknanya.
+- Jika satu kalimat sederhana memuat beberapa pernyataan faktual, periksa masing-masing maknanya. Jika kalimat terlalu sulit disederhanakan tanpa kehilangan ketepatan, pecah menjadi beberapa kalimat atau beri konteks, bukan kembali ke bahasa akademis yang kaku.
+
+**Uji akhir:** apakah orang awam dapat memahami penjelasan setelah mendengarnya sekali, dan apakah penjelasan itu tetap menyampaikan hal yang sama dengan bukti? Jika ya, redaksi percakapan tersebut layak digunakan meskipun tidak menyerupai bahasa sumber.
+
 ## Format wajib `naskah.md` untuk penulis dan Claude
 
 Untuk **YouTube Shorts aktif**, gunakan satu bagian `## Naskah Berstruktur`. Tulis seluruh narasi dalam urutan ucapan, dibagi menjadi segmen yang masing-masing punya fungsi. Letakkan label fungsi dalam tanda kurung siku pada baris tersendiri tepat sebelum segmen yang ditandainya. Contoh label: `[HOOK]`, `[OPEN LOOP]`, `[KONTEKS]`, `[RE-HOOK]`, `[REVEAL]`, `[MINI PAYOFF]`, `[ESKALASI]`, `[BUKTI]`, `[BATAS KEPASTIAN]`, `[PAYOFF UTAMA]`, dan `[PENUTUP]`. Pilih hanya label yang benar-benar berguna; daftar ini bukan checklist dan urutan maupun jumlah segmen tidak ditetapkan.
