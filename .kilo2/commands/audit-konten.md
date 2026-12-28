@@ -14,7 +14,7 @@ Contoh pemanggilan:
 - `/audit-konten video_panjang/sejarah-batik`
 - `/audit-konten video_short/edukasi/angklung`
 
-Perintah ini adalah **audit dan diskusi kesiapan** sekaligus **perbaikan langsung** untuk masalah yang dapat diperbaiki secara aman dan deterministik. Perintah tetap bukan perintah produksi dan tidak boleh men-generate audio, gambar, animasi, atau video. Perintah boleh membuat lima kerangka file awal pada Bagian 4, memperbarui status, bukti, dan catatan T01–T19 di `task.md` yang sudah ada, serta langsung memperbaiki temuan yang tidak membutuhkan keputusan pengguna, tidak mengubah fakta/makna, dan tidak memerlukan sumber eksternal baru. Masalah yang membutuhkan keputusan pengguna, sumber baru, atau perubahan makna harus dilaporkan sebagai temuan dan tidak boleh diperbaiki otomatis. Jika `task.md` belum ada, laporkan dan minta pengguna menjalankan `/siapkan-task-konten`; jangan membuatnya dari command audit.
+Perintah ini adalah **audit dan diskusi kesiapan** sekaligus **perbaikan langsung** untuk masalah yang dapat diperbaiki secara aman dan deterministik. Perintah tetap bukan perintah produksi dan tidak boleh men-generate audio, gambar, animasi, atau video. Perintah boleh membuat lima kerangka file awal pada Bagian 4, memperbarui status, bukti, dan catatan task yang berlaku di `task.md` yang sudah ada, serta langsung memperbaiki temuan yang tidak membutuhkan keputusan pengguna, tidak mengubah fakta/makna, dan tidak memerlukan sumber eksternal baru. Masalah yang membutuhkan keputusan pengguna, sumber baru, atau perubahan makna harus dilaporkan sebagai temuan dan tidak boleh diperbaiki otomatis. Jika `task.md` belum ada, laporkan dan minta pengguna menjalankan `/siapkan-task-konten`; jangan membuatnya dari command audit.
 
 YouTube Shorts adalah format produksi aktif dan jalur default untuk topik baru. Shorts dibuat mandiri; clipping dari materi video panjang lama hanya dilakukan bila pengguna secara khusus memintanya. Folder `video_panjang/` merupakan arsip/legacy untuk audit atau pemeliharaan atas permintaan eksplisit, bukan master atau prasyarat produksi Shorts.
 
@@ -129,7 +129,7 @@ Nomor `Tahap 1–7` pada Bagian 7 hanya menunjukkan urutan pemeriksaan, bukan ID
 - File wajib tidak tersedia → BELUM DIMULAI.
 - Pemeriksaan media aktual yang belum dilaporkan pengguna/operator → pertahankan status task terkait; jangan mencoba membuka atau memutar aset.
 
-`/audit-konten` hanya memeriksa dokumen teks dan berhenti pada kesiapan pra-generate. T10–T15 bukan objek pemeriksaan command ini: jangan membuka, mengunduh, memutar, menonton, atau menilai media hasil generate/editing; jangan mengubah status T10–T15 dan jangan menjadikannya syarat kelulusan audit dokumen T09. Kilo hanya boleh mencatat hasil pemeriksaan media jika pengguna memberikan laporan dan meminta status task diperbarui. Jangan menandai T17/T18 selesai tanpa bukti publikasi/data. Perubahan sumber membatalkan status audit task turunannya.
+`/audit-konten` hanya memeriksa dokumen teks dan berhenti pada kesiapan pra-generate. T11–T15 bukan objek pemeriksaan command ini: jangan membuka, mengunduh, memutar, menonton, atau menilai media hasil generate/editing; jangan mengubah status T11–T15 dan jangan menjadikannya syarat kelulusan audit dokumen T09. Kilo hanya boleh mencatat hasil pemeriksaan media jika pengguna memberikan laporan dan meminta status task diperbarui. Jangan menandai T17/T18 selesai tanpa bukti publikasi/data. Perubahan sumber membatalkan status audit task turunannya.
 
 Gunakan status berikut secara konsisten:
 
