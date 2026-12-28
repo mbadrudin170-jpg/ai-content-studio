@@ -59,6 +59,15 @@ Friendly bukan berarti memakai bahasa gaul berlebihan, slang, candaan paksa, hip
 - Nilai setiap paragraf dengan membacanya keras-keras. Jika terasa wajar hanya saat dibaca dalam hati, atau terdengar seperti sedang mengajar dari buku, tulis ulang bentuk tuturannya lalu periksa lagi akurasi dan hubungan antargagasannya.
 - Kata sehari-hari, sapaan, dan penanda keakraban boleh digunakan saat sesuai karakter narator dan konteks. Tidak ada kata gaul atau ungkapan tertentu yang wajib muncul; jangan memaksakan "nggak", "kok", "nah", atau "ya" pada setiap bagian.
 
+**Uji pemahaman audiens awam (wajib untuk naskah yang ditujukan kepada penonton umum):**
+- Anggap pendengar belum mengenal istilah khusus bidang tersebut, kecuali brief menyatakan audiensnya memang memiliki pengetahuan teknis.
+- Saat istilah teknis pertama kali diperlukan, dahulukan gambaran proses atau fungsi dengan kata sehari-hari, lalu sebut istilahnya bila istilah itu berguna untuk memahami kelanjutan. Jangan mempertahankan istilah hanya demi terlihat ilmiah; istilah yang tidak menambah pemahaman boleh dihilangkan.
+- Jelaskan peran istilah dalam proses yang sedang diceritakan, bukan sekadar memberi definisi kamus. Definisi tidak boleh bergantung pada istilah teknis lain yang belum dijelaskan. Jika sebuah istilah tetap diperlukan, uraikan istilah itu juga atau ubah kalimat agar dapat dipahami tanpa pengetahuan sebelumnya.
+- Perkenalkan satu konsep baru pada satu waktu. Jika beberapa bagian teknis harus disebut berurutan, hubungkan dengan tindakan, urutan, atau sebab-akibat yang konkret; jangan menumpuk nama komponen dan definisinya dalam satu kalimat panjang.
+- Sederhanakan cara menjelaskan, bukan fakta. Jangan mengubah hubungan sebab-akibat, menghapus syarat penting, atau memakai analogi yang membuat proses seolah-olah sama dengan benda sehari-hari. Jika memakai analogi, pastikan batas kemiripannya jelas dan tidak menyesatkan.
+- Lakukan uji dengar tanpa bantuan visual: setelah mendengar sekali, apakah orang awam dapat menjelaskan kembali apa yang bergerak/berubah, apa penyebabnya, dan apa hasilnya? Tandai istilah, kata ganti, atau lompatan proses yang membuat pendengar harus menebak; lalu perbaiki sebelum final.
+- Jangan menganggap istilah sudah dipahami hanya karena pernah dijelaskan. Periksa apakah penjelasannya sendiri memakai jargon baru, terlalu abstrak, atau terlalu padat untuk ditangkap dalam sekali dengar.
+
 Untuk naskah Shorts, gunakan `template/video_short/referensi-gaya-tutur.md` sebagai contoh rasa bahasa bila file tersedia. Ambil karakter penyampaian yang akrab, percakapan, dan informatif; jangan menyalin kalimat, kata khas, susunan segmen, atau gaya kasualnya secara mekanis. Referensi tersebut bukan sumber fakta dan bukan pola wajib untuk semua topik.
 
 ## Format wajib `naskah.md` untuk penulis dan Claude
