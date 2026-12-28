@@ -388,3 +388,54 @@ Konferensi internasional "Di tích thuyền cổ phát hiện tại Hà Mãn, ph
 - Aman dinyatakan: 20 laporan ilmiah dari 6 negara; tiga sesi konferensi; jenis kayu táu mật/lim xanh/sến mật; vét cháy tercatat; klasifikasi sementara "độc mộc cơi ván"; rencana penelitian lanjutan VASS; Bellwood (ANU) belum kunjungi situs.
 - Harus diberi konteks: semua data berasal dari laporan berita resmi konferensi, bukan laporan C14 asli atau jurnal peer-reviewed; rencana penelitian adalah rencana, bukan hasil.
 - Tidak boleh dinyatakan sebagai fakta: nomor sampel C14, metode kalibrasi, margin kesalahan; usia abad XI–XIV M sebagai fakta (pendapat ahli yang bertentangan); fungsi pasti kapal; struktur atas yang spesifik; hubungan akhir dua badan kapal.
+
+## R-007 — Analisis botanik dan hipotesis fungsi ritual ("water tower") dari Konferensi Arkeologi ke-61, 20 Oktober 2026
+
+- ID pertanyaan: Q-006
+- Pertanyaan yang dijawab: "apakah ada analisis botanik baru dan hipotesis fungsi ritual untuk lambung kuno Ha Man"
+- Format video: Video pendek
+- Folder konten: /home/mbadrudin170/ai-content-studio/video_short/kapal-kuno-vietnam/
+- Tanggal riset: 2026-12-28
+- Status riset: Sebagian terverifikasi (analisis terverifikasi, hipotesis ritual belum dikonfirmasi)
+
+### Jawaban ringkas
+
+Analisis sedimen di dalam lambung kuno Ha Man mengidentifikasi minimal 20 unit taksonomi tumbuhan, yang digunakan untuk mendiskusikan lingkungan, barang yang diangkut, dan konektivitas zona ekologis. Tim penelitian juga mengajukan hipotesis penggunaan lambung sebagai "water tower" (menara air) untuk keperluan ritual, bukan transportasi, serta tiga hipotesis usia: (1) lanjutan teknik periode Dong Son di Vietnam, (2) abad ke-11–14 M (dinasti Trần), (3) bukan periode Lê atau Nguyễn. Tidak ada satu hipotesis yang mendapat konsensi.
+
+### Temuan dan bukti
+
+| ID    | Klaim/temuan                                                               | Status              | Bukti dan batasan                                                                                                                                                                                                 |
+|-------|----------------------------------------------------------------------------|---------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| F-001 | Minimal 20 unit taksonomi tumbuhan diidentifikasi dari analisis sedimen    | Terverifikasi       | Báo Tiền Phong (worldculturefestival.vn), 20 Okt 2026: kelompok penelitian Ha Man menganalisis agregat tumbuhan dari sedimen lambung. Keanekaragaman digunakan untuk diskusi lingkungan dan barang yang diangkut; perlu membedakan tumbuhan yang diangkut dari yang mengakumulasi karena faktor lingkungan. |
+| F-002 | Hipotesis "water tower" untuk keperluan ritual, bukan transportasi         | Hipotesis; belum dikonfirmasi | Báo Tiền Phong (20 Okt 2026): tim penelitian menyoroti kemungkinan penggunaan sebagai "water tower" untuk ritual berdasarkan interpretasi struktur rangkai pasangan. Ini adalah hipotesis, bukan bukti konfirmasi. Jangan nyatakan sebagai fakta. |
+| F-003 | Tiga hipotesis usia: lanjutan Dong Son / abad 11–14 M Trần / bukan Lê-Nguyen | Hipotesis; belum ada kesepakatan | Báo Tiền Phong (20 Okt 2026): tim mengajukan tiga hipotesis usia berdasarkan struktur, bahan, dan pembanding. Tidak ada satu hipotesis yang mendapat konsensi; hasil C14 abad II–III M tetap merupakan hasil terbaru yang dilaporkan. |
+| F-004 | Metode penyiapan sampel C14: rendam air tisul/asam/alkali, kering 105°C, reaksi kimia untuk benzene, ukur radioaktivitas C-14 | Terverifikasi sebagai deskripsi metodologi | Báo Tiền Phong (20 Okt 2026): Assoc. Prof. Dr. Nguyễn Quang Miên menjelaskan metode pada Konferensi Arkeologi ke-60, 2025. Deskripsi metode laboratorium, bukan hasil C14 itu sendiri. |
+
+### Perbedaan atau kekosongan bukti
+
+- Hipotesis "water tower" dan ketiga hipotesis usia belum memiliki kesepakatan ahli; jangan menyajikan salah satu sebagai fakta.
+- Analisis botanik belum memberikan bukti tentang jenis komoditas atau kargo spesifik yang diangkut.
+- Laporan C14 asli dari ANU dan University of Tokyo belum ditemukan secara publik.
+
+### Sumber
+
+1. Báo Tiền Phong (worldculturefestival.vn): "Unexpected discovery of an ancient boat nearly 2,000 years old in Bac Ninh," 20 Okt 2026. Jenis: laporan berita (sekunder, merujuk Konferensi Arkeologi ke-61 dan presentasi kelompok penelitian Ha Man). Mendukung: F-001, F-002, F-003, F-004. URL: https://worldculturefestival.vn/en/phat-hien-bat-ngo-ve-thuyen-co-gan-2-000-tuoi-o-bac-ninh
+
+### Batas penggunaan
+
+- Aman dinyatakan: minimal 20 unit taksonomi tumbuhan diidentifikasi dari analisis sedimen; tiga hipotesis usia diajukan tim penelitian; metode penyiapan sampel C14 dijelaskan oleh Dr. Nguyễn Quang Miên.
+- Harus diberi konteks: hipotesis "water tower" untuk ritual belum dikonfirmasi; ketiga hipotesis usia belum ada kesepakatan; analisis botanik belum menentukan komoditas spesifik.
+- Tidak boleh dinyatakan sebagai fakta: lambung adalah "water tower" untuk ritual; usia abad 11–14 M sebagai fakta; jenis komoditas atau kargo spesifik berdasarkan analisis botanik.
+
+## R-008 — Situs baru dalam daftar verifikasi: worldculturefestival.vn dan baophapluat.vn
+
+- ID pertanyaan: Q-007
+- Pertanyaan yang dijawab: "status verifikasi situs worldculturefestival.vn dan baophapluat.vn sebagai sumber riset"
+- Format video: Video pendek
+- Folder konten: /home/mbadrudin170/ai-content-studio/video_short/kapal-kuno-vietnam/
+- Tanggal riset: 2026-12-28
+- Status riset: Dalam proses verifikasi
+
+### Jawaban ringkas
+
+worldculturefestival.vn adalah situs berita budaya Vietnam yang menerbitkan artikel tentang penemuan thuyền cổ Bac Ninh pada 20 Oktober 2026, merujuk Báo Tiền Phong. baophapluat.vn (Báo Pháp luật Việt Nam) menerbitkan laporan resmi konferensi internasional thuyền cổ Hà Mãn pada 23 Desember 2026. Kedua situs belum memiliki data pendiri/asal/tanggal didirikan yang diverifikasi dari halaman resmi About/Tentang Kami, sehingga masih dalam proses verifikasi dan belum dimasukkan ke tabel utama daftar-situs-terpercaya.md.

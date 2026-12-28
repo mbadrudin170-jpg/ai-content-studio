@@ -36,3 +36,23 @@
 - ID riset: R-005
 - Pertanyaan terkait: Q-001/R-001, Q-002/R-002, Q-003/R-003, Q-004/R-004 (topik sama: kapal kuno Bac Ninh, tetapi cakupan lokasi geografis berbeda)
 - Variasi/Pertanyaan Lanjutan:
+
+## Q-006 — Analisis botanik dan hipotesis fungsi ritual ("water tower") dari Konferensi Arkeologi ke-61, 20 Oktober 2026
+
+- Pertanyaan asli: "apakah ada analisis botanik baru dan hipotesis fungsi ritual untuk lambung kuno Ha Man"
+- Format video: Video pendek
+- Folder konten: /home/mbadrudin170/ai-content-studio/video_short/kapal-kuno-vietnam/
+- Tanggal dicatat: 2026-12-28
+- Status: Sudah diriset
+- ID riset: R-007
+- Variasi/Pertanyaan Lanjutan:
+
+## Q-007 — Status verifikasi situs worldculturefestival.vn dan baophapluat.vn sebagai sumber riset
+
+- Pertanyaan asli: "status verifikasi situs worldculturefestival.vn dan baophapluat.vn sebagai sumber riset"
+- Format video: Video pendek
+- Folder konten: /home/mbadrudin170/ai-content-studio/video_short/kapal-kuno-vietnam/
+- Tanggal dicatat: 2026-12-28
+- Status: Dalam proses verifikasi
+- ID riset: R-008
+- Variasi/Pertanyaan Lanjutan:
