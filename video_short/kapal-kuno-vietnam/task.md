@@ -7,9 +7,9 @@
 - **Format:** YouTube Shorts mandiri
 - **Folder:** video_short/kapal-kuno-vietnam
 - **Peta task aktif:** T00–T08 dan T16. Produksi media, editing, dan publikasi berada di luar peta task.
-- **Status keseluruhan:** BERJALAN
-- **Task berikutnya:** T06 — periksa ulang dua dokumen provider TTS terhadap naskah master terbaru.
-- **Task terhambat:** T06 dan T07 perlu pemeriksaan tekstual setelah revisi; T08 menunggu T07; T16 perlu pemeriksaan ulang durasi metadata.
+- **Status keseluruhan:** SELESAI — seluruh task dokumen aktif T00–T08 dan T16 terpenuhi; produksi media dan publikasi berada di luar peta task.
+- **Task berikutnya:** Produksi media (di luar peta task ini), jika akan dilanjutkan.
+- **Task terhambat:** Tidak ada task dokumen aktif yang terhambat.
 - **Dibuat:** 2026-12-27
 - **Terakhir diperbarui:** 28 Desember 2026 (Asia/Jakarta)
 
@@ -34,10 +34,10 @@ Status menggambarkan penyelesaian pekerjaan dokumen/keputusan sesuai kriteria sk
 | `T03` | Kerangka cerita | **SELESAI** | kerangka.md mengikuti alur tujuh segmen dan batas kepastian. |
 | `T04` | Draf, rekomendasi, dan audit naskah master | **SELESAI** | naskah.md diperbarui menjadi tujuh segmen dan 281 kata; teks diperiksa terhadap riset dan skill naskah. |
 | `T05` | Konsep audio dan keputusan voice | **SELESAI** | konsep-audio.md mencatat Riko sebagai voice yang disetujui. |
-| `T06` | Penyiapan input TTS | **PERLU AUDIT** | Kedua file provider telah diselaraskan secara tekstual; pemeriksaan akhir teks masih diperlukan. Ini bukan pengujian audio. |
-| `T07` | Penyusunan storyboard | **PERLU AUDIT** | Kutipan dan adegan arahan-video.md telah diselaraskan; perlu pemeriksaan akhir terhadap naskah terbaru. |
-| `T08` | Penyusunan arahan animasi/audio | **TERTUNDA** | Periksa setelah T07 selesai agar pemicu gerak/audio tetap mengikuti storyboard terbaru. |
-| `T16` | Metadata publikasi | **PERLU AUDIT** | Deskripsi dan estimasi durasi diperbarui; lakukan pemeriksaan akhir terhadap naskah master. |
+| `T06` | Penyiapan input TTS | **SELESAI** | Teks kedua provider dibandingkan dengan naskah master; isi narasi cocok setelah tag delivery ElevenLabs diabaikan. Format enam pasangan Style instructions + Text Google AI Studio juga konsisten. Audio aktual tidak termasuk kriteria task dokumen. |
+| `T07` | Penyusunan storyboard | **SELESAI** | Tujuh kutipan voice pada arahan-video.md cocok satu per satu dengan tujuh segmen naskah master; urutan adegan, batas fakta, format 9:16, dan posisi subtitle Shorts 30–40% bagian bawah konsisten. |
+| `T08` | Penyusunan arahan animasi/audio | **SELESAI** | Arahan animasi mengikuti tujuh adegan storyboard, tidak menggeser pemicu narasi, tidak membuat rekonstruksi spekulatif, dan menunda timestamp/mixing final sampai audio tersedia. |
+| `T16` | Metadata publikasi | **SELESAI** | Judul, deskripsi, tag, kategori, playlist, komentar tersemat, batas klaim, dan estimasi 141 detik (2 menit 21 detik) sesuai naskah 281 kata pada 120 kata/menit. |
 
 ## Aturan Status
 
@@ -55,9 +55,9 @@ Tidak ada status LULUS atau BELUM DIVERIFIKASI dalam peta task. Status task tida
 
 > Catatan progres lama di bawah adalah riwayat, bukan ketentuan aktif. Peta aktif hanya T00–T08 dan T16; audit media, pengujian audio, dan verifikasi aset bukan gerbang produksi.
 
-- **Progres terbaru (28 Desember 2026):** Naskah direvisi berdasarkan persetujuan pengguna. Teks master berjumlah 281 kata, tujuh segmen, dengan estimasi sekitar 2 menit 21 detik pada 120 kata/menit. Kerangka, kedua file provider TTS, storyboard, metadata, dan catatan revisi diselaraskan. T06 dan T07 tetap PERLU AUDIT untuk pemeriksaan akhir tekstual; T08 tertunda sampai T07 selesai; T16 perlu pemeriksaan akhir metadata.
+- **Progres terbaru (28 Desember 2026):** Pemeriksaan akhir T06, T07, T08, dan T16 selesai. Teks ElevenLabs dan Google AI Studio cocok dengan tujuh segmen naskah master; tujuh kutipan storyboard cocok satu per satu; arahan animasi mengikuti storyboard; metadata konsisten dengan 281 kata dan estimasi 141 detik. Seluruh task dokumen aktif T00–T08 dan T16 kini SELESAI. Produksi audio/video, editing, pemeriksaan media aktual, dan publikasi berada di luar peta task ini.
 - **Keputusan fakta:** Radiokarbon memperkirakan usia kayu yang diuji, bukan tanggal pasti pembuatan kapal. Interpretasi ponton adalah pendapat sebagian ahli; klasifikasi Institut Arkeologi Vietnam bersifat sementara. Belum ada bukti yang memastikan kedua lambung pernah disatukan. Fragmen tumbuhan bukan bukti muatan, dan fungsi belum diketahui.
-- **Batas pemeriksaan:** Tidak ada audio yang digenerate atau didengarkan. Pelafalan, tempo, delivery Riko, dan timing visual belum diverifikasi.
+- **Batas pemeriksaan:** Audio dan video aktual belum dibuat atau diperiksa. Karena itu pelafalan, tempo, delivery Riko, kualitas visual, subtitle final, sinkronisasi, dan durasi hasil render belum dapat dinilai. Penyelesaian task dokumen tidak berarti video siap upload.
 - **Catatan historis:** Catatan progres lama yang menyebut jumlah kata, jumlah segmen, atau versi teks terdahulu merupakan riwayat dan tidak menggantikan naskah.md terbaru.
 
 ## Aturan Penggunaan
