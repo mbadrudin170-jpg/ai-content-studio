@@ -54,7 +54,7 @@ Sebelum memilih sudut, menulis, atau merevisi Shorts, baca `standar-konten-per-k
 
 Gunakan benchmark sebagai konteks pengambilan keputusan, bukan resep untuk menyalin video yang berhasil. Pilih pola berdasarkan kesamaan fokus cerita, jenis audiens, umur publikasi, jendela pengukuran, dan metrik yang dinilai. Statistik usia/gender tingkat kanal hanya konteks umum; jangan menebak demografi penonton video individual atau membentuk stereotip. Jangan menjadikan satu video, satu metrik, atau satu snapshot sebagai standar mutlak.
 
-Setelah publikasi, evaluasi melalui T18 dan catat pelajaran pada `catatan-revisi.md`. Hanya temuan yang berulang dan tervalidasi yang dinaikkan menjadi instruksi permanen pada skill ini; angka terbaru dan benchmark tetap disimpan pada `standar-konten-per-kategori.md`.
+Setelah publikasi, catat pelajaran pada `catatan-revisi.md`. Hanya temuan yang berulang dan tervalidasi yang dinaikkan menjadi instruksi permanen pada skill ini; angka terbaru dan benchmark tetap disimpan pada `standar-konten-per-kategori.md`.
 
 ## Standar hook dan retensi audiens
 

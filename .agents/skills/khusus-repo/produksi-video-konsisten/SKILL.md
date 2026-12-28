@@ -121,7 +121,7 @@ Aturan produksi subtitle: gunakan audio final yang sudah disetujui sebagai acuan
 - `arahan-animasi.md` menampung prinsip gerak, musik latar, ambience, SFX umum, realisasi teknis SFX terikat narasi, sinkronisasi, mixing. Namun jika SFX harus muncul tepat pada kata/frasa tertentu yang diucapkan narator, pemicu dan posisi presisinya wajib ditentukan di `arahan-video.md`. Jangan menaruh arahan audio adegan tersebut di `naskah-generate-audio/`.
 - Arahan video harus menyalin kutipan voice secara persis sebagai penanda sinkronisasi. Tidak ada narasi/dialog/tokoh/lokasi/angka/detail baru yang hanya ada di arahan video.
 - Produksi wajib mengikuti empat fase produksi secara berurutan: naskah, arahan video, analisis keselarasan, lalu generate dan editing. Jangan mengerjakan naskah dan arahan visual bolak-balik selama naskah masih direvisi.
-- Nama `Fase Produksi A–D` hanya menandai empat gerbang pada skill ini; label tersebut berbeda dari nomor `Tahap 1–7` pada `/audit-konten` dan ID task kanonis `T00–T09, T16, dan T18–T19`. Jangan menyamakan atau mengonversi ketiganya.
+- Nama `Fase Produksi A–D` hanya menandai empat gerbang pada skill ini; label tersebut berbeda dari nomor `Tahap 1–7` pada `/audit-konten` dan ID task kanonis `T00–T09 dan T16`. Jangan menyamakan atau mengonversi ketiganya.
 - Generate visual tidak boleh dimulai sebelum Fase Produksi C (Analisis keselarasan) berstatus `LULUS`; pembuatan audio voice-over, bila diperlukan, dikelola di luar peta task dan bukan prasyarat generate visual. Keberadaan naskah dan arahan tidak berarti aset visual/audio sudah siap.
 - Semua hasil generate dan editing disimpan lokal di luar repository: voice-over, aset gambar/animasi, video panjang hasil render, Shorts hasil clipping. Repository hanya untuk teks dan dokumentasi produksi.
 - Setiap generate video yang menghasilkan media mengikuti tiga keluaran: video di luar repository, kode Python di repository sebagai teks, dan skill referensi per video. Generate non-Python atau tanpa renderer dinyatakan sebagai pengecualian yang jelas.
@@ -158,7 +158,7 @@ Aturan produksi subtitle: gunakan audio final yang sudah disetujui sebagai acuan
 2. Siapkan seluruh file provider pada naskah-generate-audio/, lalu audit masing-masing terhadap skill audio-voice-over dan dokumentasi/tag resmi provider. Periksa kesetiaan fakta/makna, kelancaran lisan, pemisahan arahan delivery dari teks ucapan, konsistensi teks antar-provider, serta dukungan tag/sintaks. Semua provider harus memiliki maksud performa universal yang sama.
 3. **Jangan susun/finalkan arahan video sebelum seluruh naskah TTS final dan lulus audit skill.** Setelah TTS final, susun dan audit arahan-video.md menggunakan skill arahan video. Pastikan kutipan, timing, dan pemicu SFX terikat cocok dengan ucapan yang benar-benar akan dihasilkan.
 4. Setelah arahan video lulus, susun dan audit arahan-animasi.md menggunakan skill arahan animasi. Dokumen ini hanya melengkapi gerak, musik, ambience, SFX umum, realisasi teknis SFX terikat narasi, sinkronisasi, dan mixing. Jangan menduplikasi storyboard atau menggeser pemicu SFX di arahan video.
-5. Selesaikan T16 (metadata dan caption bila diperlukan) dan T19 (strategi respons penonton) sebelum audit akhir. T19 harus selaras dengan naskah final dan tidak memaksakan CTA.
+5. Selesaikan T16 (metadata dan caption bila diperlukan) sebelum audit akhir.
 6. Tandai T05–T08 sebagai selesai hanya setelah masing-masing artefak diperiksa terhadap skill pemiliknya; keberadaan file saja tidak cukup.
 
 ### Fase Produksi C — Analisis keselarasan
@@ -251,7 +251,7 @@ Setiap revisi bermakna pada materi suatu konten harus memiliki jejak pembelajara
 
 - [ ] `AGENTS.md`, `README.md`, `MEMORI.md` bila ada, semua `.agents/rules/`, materi topik relevan sudah dibaca.
 - [ ] Semua skill relevan dimuat dan diterapkan; keterbatasan bila ada skill tidak dapat dibaca dijelaskan.
-- [ ] Setiap topik Shorts memiliki `task.md`; status T00–T09, T16, dan T18–T19, bukti, dan task berikutnya sesuai kondisi nyata.
+- [ ] Setiap topik Shorts memiliki `task.md`; status T00–T09 dan T16, bukti, dan task berikutnya sesuai kondisi nyata.
 - [ ] Brief, audiens, sudut pandang, cakupan, bahasa, jumlah pembicara, durasi, format jelas; asumsi/klarifikasi penting ditangani.
 - [ ] `konsep-audio.md` tersedia di root setiap folder topik; bila belum ada, buat kerangka minimal sebelum audit. Jangan menetapkan voice sebagai final tanpa persetujuan pengguna.
 - [ ] Format `naskah.md` sesuai konten: Shorts memakai `Naskah Berstruktur` dengan label non-ucapan sebelum segmen dan narasi yang tetap akurat; video panjang legacy memakai `Peta Struktur Cerita` + `Naskah TTS`. Semua file provider bersih dari baris label dan hanya memuat teks ucapan.
