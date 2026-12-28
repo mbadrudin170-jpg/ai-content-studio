@@ -1,6 +1,7 @@
 ---
 name: manajemen-task-konten
 description: >-
+  Mengatur peta task konten YouTube Shorts dengan ID T00–T09, T16, dan T18–T19, dependensi, bukti, status, serta sinkronisasi progres. Mengatur riset, penulisan, audit dokumen pra-produksi, dan evaluasi Analytics; produksi media, editing, caption, serta publikasi berada di luar peta task.
 metadata:
   scope: video-production
   category: workflow
@@ -59,10 +60,10 @@ Urutan berikut adalah urutan pelaksanaan. ID T00–T09, T16, dan T18–T19 tetap
 4. **Persiapan serta audit TTS:** T05 menetapkan/menyetujui voice; T06 menyiapkan seluruh file provider dan memeriksanya terhadap skill audio-voice-over serta dokumentasi resmi provider.
 5. **Arahan visual dan audio:** setelah T06 lulus, T07 menyusun/mengaudit arahan video terhadap skill arahan video; setelah T07 lulus, T08 menyusun/mengaudit arahan animasi/audio terhadap skill arahan animasi.
 6. **Dokumen pendukung pra-produksi:** selesaikan T16 (metadata draft, termasuk caption bila diperlukan) dan T19 (strategi respons penonton). Semua harus berdasarkan naskah dan riset terbaru.
-7. **Gerbang terakhir:** T09 menjalankan /audit-konten setelah semua langkah dokumen di atas selesai. T09 harus LULUS sebelum satu pun media digenerate.
-9. **Penyelesaian dan distribusi:** editing/perakitan di luar peta task → publikasi di luar peta task → T18 evaluasi.
+7. **Gerbang terakhir:** T09 menjalankan /audit-konten setelah semua dokumen pra-produksi selesai. T09 harus LULUS sebelum produksi media dimulai.
+8. **Penyelesaian:** produksi media, editing, caption, dan publikasi dilakukan di luar peta task. T18 evaluasi setelah data Analytics tersedia.
 
-Tujuan urutan ini adalah menyelesaikan riset, seluruh keputusan isi, naskah TTS, dan arahan audio/visual sebelum generate agar tidak bolak-balik mengulang media. Jika setelah T09 ada perubahan materi, buka ulang hanya task yang terdampak, audit ulang bagian terkait, dan jangan generate ulang sebelum gerbang yang terdampak kembali LULUS.
+Tujuan urutan ini adalah menyelesaikan riset, seluruh keputusan isi, naskah TTS, metadata, dan arahan audio/visual sebelum produksi media agar tidak bolak-balik mengulang pekerjaan. Jika setelah T09 ada perubahan materi, buka ulang hanya task yang terdampak, audit ulang bagian terkait, dan jangan generate ulang sebelum gerbang yang terdampak kembali LULUS.
 
 ## Peta task dan fungsi setiap task
 
@@ -202,10 +203,10 @@ Definisi views publik, engaged views, stayed to watch, dan cara membaca like rat
 4. Setelah draf T04 tersedia, ulangi T02 untuk riset tambahan; tambahkan bukti yang telah diperiksa ke riset-sumber.md, lalu sampaikan rekomendasi pengayaan naskah tanpa mengedit sebelum persetujuan.
 5. Setelah keputusan rekomendasi selesai, audit dan finalkan T04 memakai skill naskah; lalu selesaikan T05/T06 dengan audit skill audio, T07 dengan audit skill arahan video, dan T08 dengan audit skill arahan animasi/audio.
 6. Selesaikan T16 dan T19 sebelum menjalankan T09. Jangan generate media selama dokumen pra-produksi masih disusun atau direvisi.
-7. Jalankan T09 hanya setelah semua dokumen pra-produksi lengkap; T09 LULUS menjadi izin mulai generate.
-7. Sebelum mengakhiri pekerjaan, jalankan prosedur **Sinkronisasi wajib**: perbarui seluruh baris task yang terdampak, ringkasan operasional, task berikutnya, hambatan, dan tanggal pembaruan.
-8. Setelah audit, sinkronkan T09 serta task dokumen yang diperiksa; buka kembali task turunan yang terdampak perubahan.
-9. Laporkan kesiapan hanya untuk tahap yang seluruh task wajibnya selesai.
+7. Jalankan T09 hanya setelah semua dokumen pra-produksi lengkap; T09 LULUS menjadi gerbang sebelum produksi media.
+8. Sebelum mengakhiri pekerjaan, jalankan prosedur **Sinkronisasi wajib**: perbarui seluruh baris task yang terdampak, ringkasan operasional, task berikutnya, hambatan, dan tanggal pembaruan.
+9. Setelah audit, sinkronkan T09 serta task dokumen yang diperiksa; buka kembali task turunan yang terdampak perubahan.
+10. Laporkan kesiapan hanya untuk tahap yang seluruh task wajibnya selesai.
 
 ## Pemicu penggunaan
 
@@ -220,7 +221,6 @@ Definisi views publik, engaged views, stayed to watch, dan cara membaca like rat
 - Tidak otomatis menulis naskah, generate, editing, upload, atau publikasi karena task dibuat.
 - Tidak menyimpan media atau subtitle hasil produksi di repository.
 - Tidak membuka, memutar, mendengarkan, atau menonton media hasil produksi.
-- Tidak menjalankan pemeriksaan audio pemeriksaan audio atau video; keduanya `TIDAK BERLAKU` dalam alur Kilo.
 - Tidak mengubah status SELESAI tanpa kriteria dan bukti.
 - Tidak memindahkan atau mengganti nama folder topik lama hanya untuk mengikuti contoh.
 
@@ -232,6 +232,6 @@ Definisi views publik, engaged views, stayed to watch, dan cara membaca like rat
 4. Status, bukti, ringkasan operasional, satu task berikutnya, dan hambatan diperbarui setelah perubahan artefak, audit, revisi, keputusan, kegagalan, atau konfirmasi progres.
 5. Keberadaan artefak tidak sama dengan kelulusan audit.
 6. Setelah draf naskah, wajib lakukan putaran riset tambahan dan sampaikan rekomendasi pengayaan sebelum audit final naskah. Naskah master, semua TTS per provider, arahan video, dan arahan animasi/audio harus diperiksa terhadap skill pemilik masing-masing sebelum T09. Audit pra-generate wajib LULUS sebelum generate visual; pembuatan audio, bila diperlukan, dikelola di luar peta task. Jangan generate media untuk menguji draft.
-7. Teks subtitle/caption dapat disiapkan sebagai bagian dari metadata T16; pemeriksaan sinkronisasi media dilakukan pengguna/operator atau alat yang mampu.
+7. Teks subtitle/caption, bila diperlukan, dapat disiapkan sebagai bagian dari metadata T16. Pemeriksaan sinkronisasi media dilakukan pengguna/operator atau alat yang mampu.
 8. Semua media serta file editing disimpan di luar repository.
-10. Strategi T19 harus berasal dari nilai cerita dan janji channel yang realistis; jangan memaksakan CTA atau mengakali interaksi.
+9. Strategi T19 harus berasal dari nilai cerita dan janji channel yang realistis; jangan memaksakan CTA atau mengakali interaksi.
