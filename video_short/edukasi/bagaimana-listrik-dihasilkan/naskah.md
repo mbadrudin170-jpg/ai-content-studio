@@ -27,7 +27,3 @@ Listrik kemudian dikirim melalui kabel. Transformator adalah alat yang mengubah 
 [PAYOFF-UTAMA]
 
 Sumbernya bisa panas, air, angin, atau cahaya matahari. Cara mengubahnya menjadi listrik berbeda-beda. Hasil akhirnya sama: listrik yang kita gunakan setiap hari.
-
-[PENUTUP]
-
-Jadi, listrik yang kita gunakan setiap hari sebenarnya berasal dari energi alam yang diubah melalui berbagai teknologi.
