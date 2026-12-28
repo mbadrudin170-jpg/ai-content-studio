@@ -35,9 +35,24 @@ Topik yang sudah ada (`gajah-mada`) yang belum lengkap terhadap pola di atas waj
 
 Menghasilkan naskah voice utuh, akurat, runtut, terdengar seperti seseorang berbicara langsung ke pendengar. Berlaku untuk video panjang (pembahasan bertahap) dan pendek (satu pesan utama + hook cepat). Naskah ditulis untuk didengar, bukan dibaca: dirancang berdasarkan bagaimana kalimat terdengar diucapkan, bukan tampilannya. Termasuk peracikan final dan pemeriksaan ritme suara berdasarkan teks.
 
+## Naskah sebagai pintu gerbang konten
+
+Naskah adalah pintu gerbang yang menentukan apakah konten menarik atau tidak bagi penonton. Waktu penonton adalah aset berharga yang sudah dihabiskan hanya untuk menonton video; naskah yang lembut, berbelit-belat, atau tidak berpayoff justru membuang waktu itu.
+
+Oleh karena itu, usahakan semaksimal mungkin untuk meluangkan waktu sebanyak yang dibutuhkan dalam menyusun naskah. Jangan menyelesaikan naskah terburu-buru hanya untuk memenuhi target durasi atau tenggat waktu. Setiap kalimat harus memenuhi janji hook, memberikan nilai baru, atau membawa penonton menuju payoff utama. **Setiap detik narasi harus layak dengan waktu yang dihabiskan penonton untuk menonton; jika sebuah detik tidak menambah nilai, hapus atau perbaiki.** Jika naskah belum membuat penonton merasa waktu mereka tidak sia-sia setelah menonton, revisi lagi sebelum melanjutkan ke arahan video atau generate audio.
+
+Setiap revisi bermakna pada naskah wajib dicatat di `catatan-revisi.md` pada folder konten yang sama sesuai aturan di bagian **Catatan revisi dan pembelajaran per konten**.
+
 ## Gaya tutur default wajib
 
 Untuk setiap naskah yang ditulis Kilo, gunakan gaya **friendly, natural, dan informative storytelling** sebagai default, baik untuk YouTube Shorts aktif maupun video panjang legacy. Terapapkan gaya lain hanya bila pengguna secara eksplisit memintanya. Narasi harus terasa seperti seseorang yang memahami topiknya sedang menceritakan hal menarik kepada teman: akrab dan mudah diikuti, tetapi tetap berbobot, akurat, dan informatif.
+
+**Naskah wajib:** friendly, mudah dipahami orang awam, dan menarik. Ini bukan opsi, tetapi kewajiban pada setiap naskah yang disusun. Setiap naskah harus:
+- **Friendly:** bahasa tutur hangat, akrab, dan dekat dengan pendengar.
+- **Mudah dipahami orang awam:** hindari jargon, istilah teknis yang tidak diperlukan, dan kalimat rumit. Jelaskan konsep baru satu per satu dengan kata sehari-hari.
+- **Menarik:** setiap segmen harus membuat penonton ingin terus menonton melalui fakta, kontras, konsekuensi, atau pengungkapan yang bernilai.
+
+Referensi bukti: YouTube mengukur kepuasan penonton melalui survei bintang 1–5 (valued watchtime); naskah yang tidak memuaskan justru menurunkan rekomendasi konten.
 
 - **Friendly (akrab):** gunakan bahasa tutur yang hangat dan dekat dengan pendengar. Jangan memaksakan sapaan, menyebut "guys", atau berbicara langsung kepada penonton di setiap bagian.
 - **Natural (alami):** susun kalimat seperti ucapan manusia, dengan pilihan kata sehari-hari yang tepat, transisi wajar, dan variasi ritme. Jangan terdengar seperti sedang membacakan artikel, makalah, laporan, ensiklopedia, atau naskah penyiar berita.
@@ -443,6 +458,7 @@ Sebelum menandai naskah sebagai `NASKAH_FINAL`, verifikasi semua item berikut:
 **Isi segmen**
 - [ ] Setiap segmen menambah fakta, konteks, bukti, konsekuensi, perubahan pemahaman, atau pertanyaan lanjutan yang relevan.
 - [ ] Tidak ada kalimat pengisi atau pengulangan hanya untuk memperpanjang durasi.
+- [ ] **Setiap detik narasi harus bernilai bagi penonton; detik yang tidak menambah nilai harus dihapus atau diperbaiki.**
 - [ ] Elipsis (`...`) tidak digunakan dalam naskah video pendek.
 
 **Payoff dan penutup**
