@@ -90,7 +90,6 @@ Berkas `arahan-video.md` wajib disusun sebagai prompt untuk Claude AI, bukan sek
 3. Susun header: status kerja, sumber ucapan dari naskah.md, format 9:16, dan arah visual.
 5. Tentukan prinsip visual dan gaya visual (wajib detail): foto asli, peta sederhana, skema penampang 2D, teks layar, larangan dugaan sebagai fakta, label SKEMA PENJELASAN pada diagram, serta deskripsi gaya visual detail per adegan (warna, kecerahan, kontras, tekstur, komposisi, transisi, gerak kamera, suasama).
 6. Susun pemetaan adegan per adegan:
-   - Kutip voice disalin persis dari `naskah.md` (tidak ada parafrase).
    - Pemicu aset ditandai dengan frase pemicu dari voice.
    - Teks layar singkat dan relevan.
    - Batasan visual (jangan tampilkan rekonstruksi, ilustrasi spekulatif, dst.).

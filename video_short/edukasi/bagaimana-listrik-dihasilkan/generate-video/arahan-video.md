@@ -14,16 +14,17 @@ Arahan visual:
 - Format vertikal 9:16 dengan visual animasi 3D atau 2,5D.
 
 Kutipan narasi:
-Tapi
+Tapi bagaimana putaran itu bisa berubah menjadi listrik yang menyalakan lampu di rumah kita?
 
 Arahan visual:
 
-- tampilkan tanda 
-
-
-naskah:
-animasi : tampilkan animasi yang menampilkan tanda tanya besar dibelakang animasi
-bagaimana putaran itu bisa berubah menjadi listrik yang menyalakan lampu di rumah kita?
+- Tampilkan tanda tanya besar 3D berwarna kuning di tengah layar, di belakang animasi turbin yang masih berputar.
+- Tanda tanya muncul dengan efek memantul kecil, kemudian berdiri diam.
+- Turbin putih terus berputar di tengah laut dengan ombak bergerak di sekitarnya.
+- Kamera perlahan mendekati tanda tanya sambil turbin tetap terlihat di latar belakang.
+- Format vertikal 9:16 dengan visual animasi 3D atau 2,5D.naskah:
+  animasi : tampilkan animasi yang menampilkan tanda tanya besar dibelakang animasi
+  bagaimana putaran itu bisa berubah menjadi listrik yang menyalakan lampu di rumah kita?
 
 [KONTEKS]
 
