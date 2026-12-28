@@ -48,7 +48,8 @@
 - K-01 pada riset-sumber.md: R-005 (mekanisme pengisian dan pergerakan air tanah).
 - K-02: R-004 (limpasan dari permukaan kedap).
 - K-03: R-005 (pengambilan air tanah dan penurunan muka air).
-- K-06 dan K-07: R-007 (klaim tambahan yang tidak menjadi klaim utama dalam narasi); K-07 juga berkaitan dengan R-004.
+- K-06: R-007 (waktu pengisian kembali akuifer dan risiko sumur kering akibat pengambilan yang melampaui recharge).
+- K-07: R-004 (permukaan kedap, limpasan, dan berkurangnya infiltrasi).
 - R-002 hanya menjadi konteks umum siklus air, bukan bukti utama untuk klaim-klaim tersebut.
 - R-006 membahas pencemaran/kualitas air dan tidak mendukung klaim tentang sumur kering akibat pengambilan air tanah.
 - Klaim waktu infiltrasi R-001 tidak digunakan.
@@ -57,5 +58,5 @@
 
 - ID pertanyaan: Q-006.
 - Status: TERVERIFIKASI.
-- Temuan: beberapa akuifer memerlukan ribuan tahun untuk terisi kembali; pengambilan air tanah lebih cepat daripada recharge dapat menyebabkan sumur kering, terutama selama kekeringan. Permukaan kedap (aspal, beton, atap) mencegah presipitasi resap ke akuifer, mengurangi recharge groundwater.
+- Temuan: beberapa akuifer dalam dapat memerlukan ribuan tahun untuk terisi kembali; pengambilan air tanah lebih cepat daripada recharge dapat menyebabkan sumur kering, terutama selama kekeringan. Permukaan kedap seperti aspal, beton, dan atap mengurangi infiltrasi air hujan ke tanah dan dapat mengurangi pengisian air tanah; besarnya dampak bergantung pada kondisi setempat. Bagian tentang permukaan kedap dipetakan ke R-004, bukan R-007.
 - Sumber: US EPA, [Ground Water](https://www.epa.gov/report-environment/ground-water), dibuka 28 Desember 2026; USGS, [Groundwater Decline and Depletion](https://www.usgs.gov/water-science-school/science/groundwater-decline-and-depletion), dibuka 28 Desember 2026; US EPA, [Urbanization and Stormwater Runoff](https://www.epa.gov/sourcewaterprotection/urbanization-and-stormwater-runoff), diperbarui 8 Januari 2026, dibuka 28 Desember 2026.
