@@ -5,7 +5,7 @@ Status: Voice dipilih dan disetujui pengguna
 ## Kebutuhan Suara
 
 - Peran narator: pencerita dokumenter yang mendekatkan sejarah pada pendengar, menyampaikan fakta arkeologi dengan nada rasa ingin tahu dan informatif, tidak terlalu dramatis.
-- Gender yang direkomendasikan: belum diputuskan; sajikan kandidat laki-laki dan perempuan agar dapat dibandingkan.
+- Atribut voice terpilih: Masculine; Confident and clear; Deep (sesuai katalog referensi-voice.md).
 - Karakter suara yang dicari: artikulasi jelas, pitch sedang hingga rendah, kematangan menengah, tenang namun tidak datar, enak didengar untuk durasi sekitar 2 menit.
 - Alasan: naskah sejarah/dokumenter membutuhkan kejelasan dan wibawa tanpa drama berlebihan, sesuai arahan style yang sudah ada di generate-aistudio.md.
 
@@ -21,7 +21,7 @@ Status: Pilihan dikunci — Riko
 | Tari   | Perempuan | Confident and clear | Medium       | Narator informatif dan percaya diri, alternatif gender perempuan.              |
 | Gacrux | Perempuan | Mature              | Middle       | Dokumenter dengan kesan dewasa, cocok untuk materi sejarah.                    |
 
-Rekomendasi utama untuk diuji: Riko (karakter percaya diri dan jelas, pitch deep, sesuai kategori dokumenter/sejarah di referensi-voice.md).
+Voice yang dipilih untuk digunakan: Riko (karakter percaya diri dan jelas, pitch deep, sesuai kategori dokumenter/sejarah di referensi-voice.md).
 
 ## Keputusan Voice
 
