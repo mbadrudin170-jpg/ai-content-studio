@@ -2,110 +2,107 @@
 
 ## Status dan sumber kebenaran
 
-- Status: STORYBOARD OPERASIONAL DRAF; BELUM SIAP GENERATE.
-- Format: YouTube Shorts vertikal 9:16.
-- Sumber narasi: ../naskah.md. Kutipan di bawah harus tetap sama persis dengan naskah master.
-- Sumber fakta: ../riset-sumber.md.
-- Sumber kandidat media: ../aset-visual.md.
-- Voice: Riko, Google AI Studio; audio final belum tersedia.
-- Durasi dan timing: ditetapkan setelah audio final tersedia.
-- Aset media: baru shortlist URL dan lisensi; file belum diunduh/diperiksa.
+- Status: DRAF STORYBOARD — SUDAH DISELARASKAN DENGAN NASKAH MASTER; BELUM SIAP GENERATE.
+- Format: YouTube Shorts, vertikal 9:16.
+- Sumber narasi tunggal: ../naskah.md. Semua kutipan voice di bawah disalin persis; jangan parafrase, memotong klausa, atau mengubah urutan.
+- Dasar fakta: ../riset-sumber.md, terutama K-01 (recharge dan pergerakan air tanah), K-02 (limpasan permukaan kedap), dan K-03 (pemompaan serta penurunan muka air tanah).
+- Referensi kandidat media: ../aset-visual.md.
+- Voice yang direncanakan: Riko, Google AI Studio. File TTS yang tersedia masih berisi naskah lama; audio final untuk naskah ini belum tersedia.
+- Timing, durasi shot, dan sinkronisasi frame-level baru ditetapkan setelah TTS terbaru digenerate dan didengarkan.
+- Aset belum siap: shortlist belum berarti file sudah diunduh, diperiksa, dan lolos lisensi. Visual sumur kering serta penampang 2.5D yang sesuai perlu disediakan/dibuat; jangan menganggapnya sudah tersedia.
 
-## Konsep visual menyeluruh
+## Konsep visual
 
-Buat satu video dokumenter edukasi yang dibangun terutama dari footage nyata, foto dokumentasi, teks layar singkat, dan satu skema penampang air tanah 2D. Tidak perlu karakter, rekonstruksi 3D, atau animasi kompleks. Skema 2D dipilih karena proses pengisian dan penurunan muka air tanah tidak dapat terlihat langsung dari footage biasa; beri label SKEMA PENJELASAN.
+Bangun satu cerita visual yang menjawab paradoks: hujan deras tidak otomatis mengisi sumur. Gunakan footage nyata untuk hujan dan limpasan, lalu gunakan satu penampang bawah tanah bergaya 2.5D yang konsisten untuk menjelaskan infiltrasi, lapisan tanah/batuan, cadangan air tanah, sumur, pompa, dan perubahan muka air.
 
-Gunakan footage yang benar-benar memperlihatkan air, sungai, jalan saat hujan, sumur, dan pencemaran. Variasikan framing dengan crop, pan, dan cut sederhana. Jangan memakai satu klip berulang terlalu sering. Materi dari luar Indonesia harus diperlakukan sebagai ilustrasi fenomena umum, bukan dokumentasi kondisi lokal.
+Penampang 2.5D adalah ilustrasi penjelas, bukan rekonstruksi geologi atau kondisi sumur di Indonesia/Cilegon. Beri label **ILUSTRASI** atau **SKEMA PENJELASAN** setiap kali penampang tampil. Jangan menambahkan angka kedalaman, skala, durasi recharge, jenis batuan spesifik, atau data lokal yang tidak ada di riset.
 
-## Panduan kontinuitas
+Hindari karakter fiktif dan dramatisasi bencana. Jangan menggunakan footage sungai kering, waduk, laut, atau pencemaran karena tidak menjawab naskah ini. Jangan gunakan P-05 sebagai bukti sumur kering: aset itu hanya menggambarkan aktivitas mengambil air dari sumur.
 
-- Palet: warna air dan tanah alami; hindari grading ekstrem yang membuat kondisi terlihat lebih parah.
-- Kamera: wide untuk lingkungan, medium untuk sumur/aktivitas, close-up untuk aliran air dan permukaan jalan.
-- Gerak: cut, pan, atau zoom ringan; hindari glitch, shake dekoratif, transisi berlebihan, dan animasi 3D.
-- Grafik: satu desain penampang tanah yang konsisten dari adegan 3 sampai 5; gunakan panah resapan, garis muka air tanah, dan ikon pompa seperlunya.
-- Label diagram: SKEMA PENJELASAN.
-- Teks layar: maksimal empat kata per tampilan, satu baris, kontras tinggi.
-- Subtitle Shorts: satu baris maksimal empat kata per tampilan; tempatkan pada zona 30–40% bagian terbawah frame, dihitung dari tepi bawah ke arah atas; pastikan tidak menutupi objek utama dan UI YouTube.
-- Jangan tampilkan angka, nama lokasi, atau label data yang tidak terdapat pada riset.
+## Bahasa visual dan tata letak
 
-## Adegan 1 — Paradoks siklus air
+- Komposisi utama: vertikal 9:16; objek penting berada di area aman tengah dan tidak terpotong saat crop.
+- Gaya: dokumenter edukasi, natural, bersih, kontras cukup, tidak terlalu sinematik atau menakutkan.
+- Palet: warna tanah dan batu alami; air biru transparan secukupnya. Jangan membuat air bawah tanah terlihat seperti sungai besar yang mengalir bebas.
+- Kamera: wide/medium untuk konteks hujan dan sumur; close-up untuk air di permukaan; gerak kamera stabil dan seperlunya.
+- Teks penekanan: maksimal empat kata per tampilan, singkat, tidak mengulang seluruh narasi.
+- Subtitle Shorts: ikuti ucapan secara akurat, pecah menjadi frasa pendek yang mudah dibaca, dan tempatkan pada zona 30–40% bagian terbawah frame (diukur dari tepi bawah ke arah atas). Jaga agar tidak menutupi sumur, aliran air, garis muka air, atau elemen penting serta tidak bertabrakan dengan UI YouTube.
+- Subtitle berbeda fungsi dari teks penekanan; jangan memaksa seluruh subtitle maksimal empat kata jika itu merusak pemenggalan alami.
+- Jangan menampilkan label, angka, atau klaim yang tidak terdapat dalam naskah/riset.
 
-**Kutipan voice:** “Air di Bumi terus berputar. Lalu, kenapa manusia masih bisa mengalami kekeringan?”
+## Adegan 1 — Hook: hujan deras, sumur tetap kering
 
-- Fungsi: menunjukkan fenomena kering sejak awal lalu memunculkan paradoks.
-- Visual utama: mulai dengan sungai/permukaan air yang surut (P-01 atau U-01), potong ke air sungai mengalir (P-02), lalu kembali singkat ke tanah/sungai kering.
-- Teks layar: “AIR TERUS BERPUTAR?”
-- Kamera/gerak: close-up tekstur tanah kering → cut ke aliran air → cut kembali ke lokasi kering.
-- Batasan: jangan menyiratkan semua klip berasal dari tempat sama; jangan menggunakan visual banjir atau bencana yang tidak dibahas.
+**Kutipan voice:** “Hujan deras, tapi sumur masih kering. Kok bisa?”
 
-## Adegan 2 — Air tersimpan di tempat berbeda
+- Fungsi: langsung memperlihatkan kontradiksi yang menjadi pertanyaan utama.
+- Visual utama: mulai dari hujan deras menghantam jalan beraspal (kandidat P-03), lalu cut tegas ke visual sumur yang tidak mengeluarkan air atau penampang sumur dengan muka air berada di bawah jangkauan sumur.
+- Kebutuhan aset: P-03 baru kandidat dan perlu diperiksa crop 9:16. Belum ada aset terkonfirmasi yang menunjukkan sumur kering; siapkan footage yang benar-benar sesuai atau ilustrasi 2.5D yang jelas berlabel ILUSTRASI. P-05 bukan bukti sumur kering.
+- Teks penekanan: “HUJAN DERAS, SUMUR KERING?”
+- Kamera: close-up butir hujan di aspal; cut ke bibir sumur/pompa yang tidak mengalir; tahan sebentar pada kontras.
+- Batasan: jangan membuat kesan footage hujan dan sumur berasal dari lokasi yang sama. Jangan menyebut lokasi atau penyebab lokal.
 
-**Kutipan voice:** “Masalahnya, air yang ada di Bumi tidak semuanya bisa langsung kita gunakan. Sebagian berada di laut, sebagian tersimpan jauh di bawah tanah, dan sebagian lagi mengalir di sungai.”
+## Adegan 2 — Hujan tidak otomatis menjadi cadangan air tanah
 
-- Fungsi: menjelaskan perbedaan lokasi air.
-- Visual utama: footage laut, sumur/air tanah, dan sungai secara bergantian. Gunakan satu skema penampang tanah sederhana saat menyebut air bawah tanah.
-- Teks layar: “LAUT • AIR TANAH • SUNGAI”.
-- Kamera/gerak: tiga cut bersih; pada skema, gerakkan kamera perlahan dari permukaan ke lapisan bawah tanah.
-- Batasan: jangan menggambarkan seluruh air laut dapat diminum; skema bukan peta geologi lokasi nyata.
+**Kutipan voice:** “Karena air hujan yang jatuh tidak otomatis masuk ke cadangan air tanah.”
 
-## Adegan 3 — Hujan berkurang
+- Fungsi: memberi jawaban awal dan membuka penjelasan jalur air.
+- Visual utama: transisi dari permukaan yang terkena hujan ke penampang 2.5D. Tampilkan beberapa jalur air: sebagian mengalir di permukaan, sebagian dapat meresap melalui tanah.
+- Teks penekanan: “TIDAK LANGSUNG MERESAP”
+- Kamera/gerak: kamera turun perlahan dari permukaan menuju lapisan tanah; tampilkan jalur limpasan dan infiltrasi secara terpisah.
+- Batasan: jangan menggambarkan seluruh air hujan sebagai limpasan atau seluruh air yang meresap langsung mencapai akuifer.
 
-**Kutipan voice:** “Ketika hujan jauh berkurang selama berminggu-minggu atau berbulan-bulan, aliran sungai dan isi waduk bisa menurun. Air tanah juga lebih sedikit mendapat tambahan dari hujan yang meresap ke dalam tanah.”
+## Adegan 3 — Air di jalan dan atap menjadi limpasan
 
-- Fungsi: menjelaskan berkurangnya pasokan dan pengisian cadangan.
-- Visual utama: sungai/waduk dengan permukaan rendah (P-01/U-01), lalu skema sederhana air hujan meresap ke tanah.
-- Teks layar: “CADANGAN AIR BERKURANG”.
-- Kamera/gerak: tahan visual air surut cukup lama agar terbaca; pada skema, panah air masuk ke tanah dibuat lebih sedikit, bukan dihilangkan total.
-- Batasan: jangan memberi angka penurunan atau menyatakan semua waduk dan akuifer merespons serentak.
+**Kutipan voice:** “Kalau hujan jatuh di jalan atau atap, airnya cenderung mengalir di permukaan, bukan meresap ke tanah.”
 
-## Adegan 4 — Permukaan kedap
+- Fungsi: memperlihatkan mengapa lokasi jatuhnya hujan memengaruhi jalur air.
+- Visual utama: hujan di aspal (P-03) dan air mengalir di tepi jalan menuju saluran (P-04). Jika tidak ada footage atap yang sesuai, jangan pura-pura menampilkan atap; gunakan teks/diagram yang mewakili contoh atap.
+- Teks penekanan: “JADI LIMPASAN”
+- Kamera/gerak: close-up permukaan jalan; pan pendek mengikuti air yang mengalir di permukaan. Pada penampang 2.5D, permukaan kedap dibuat berbeda secara visual dari tanah terbuka.
+- Batasan: gunakan kata “cenderung” sesuai naskah. Jangan menyatakan semua air pasti masuk drainase atau sungai. Jangan menyamakan limpasan dengan air yang hilang dari Bumi.
 
-**Kutipan voice:** “Keadaan bisa semakin sulit ketika banyak lahan berubah menjadi jalan dan bangunan. Air hujan lebih cepat mengalir ke saluran dan sungai, sehingga kesempatan untuk meresap ke tanah berkurang.”
+## Adegan 4 — Air yang meresap melewati tanah dan batuan
 
-- Fungsi: memperlihatkan perubahan jalur air hujan.
-- Visual utama: hujan jatuh di aspal (P-03), close-up air mengalir di tepi jalan (P-04), kemudian skema panah limpasan dan resapan.
-- Teks layar: “AIR LEBIH BANYAK MENGALIR”.
-- Kamera/gerak: pan pendek mengikuti air menuju saluran; pada skema, panah limpasan lebih menonjol daripada panah resapan.
-- Batasan: jangan mengklaim semua air di jalan selalu sampai ke sungai; jangan menyamakan limpasan dengan hilangnya air dari Bumi.
+**Kutipan voice:** “Air yang meresap pun masih harus melewati lapisan tanah dan batuan sebelum menambah cadangan air di bawah tanah. Kecepatannya berbeda-beda. Di beberapa lapisan batuan, air bahkan bergerak sangat lambat.”
 
-## Adegan 5 — Pemompaan air tanah
+- Fungsi: menjelaskan bahwa infiltrasi dan penambahan cadangan air tanah bukan proses seketika.
+- Visual utama: lanjutkan penampang 2.5D yang sama. Tampilkan tetesan/air meresap dari permukaan tanah terbuka, bergerak melewati beberapa lapisan tanah dan batuan, lalu sebagian mencapai zona penyimpan air tanah.
+- Teks penekanan berurutan: “MELEWATI LAPISAN” lalu “LAJUNYA BERBEDA”
+- Kamera/gerak: gerak kamera turun perlahan mengikuti jalur resapan. Perlihatkan perbedaan kecepatan secara kualitatif: gerak lebih lambat pada lapisan tertentu, tanpa angka atau stopwatch.
+- Batasan: jangan menggambarkan air bergerak cepat menembus semua lapisan. Jangan menyebut semua batuan memperlambat air dengan cara yang sama. Jangan menambahkan angka waktu atau kedalaman; laju bergantung pada sifat material dan kondisi akuifer.
 
-**Kutipan voice:** “Belum lagi air tanah yang terus dipompa. Kalau air yang diambil lebih banyak daripada yang masuk kembali, permukaan air tanah bisa terus turun sampai sumur mengering.”
+## Adegan 5 — Pengambilan air dapat melampaui pengisian kembali
 
-- Fungsi: menunjukkan bahwa pengambilan air dapat melampaui pengisian kembali.
-- Visual utama: dokumentasi pompa/sumur (U-03); gunakan P-05 hanya sebagai gambaran aktivitas mengambil air. Lanjutkan dengan skema garis muka air tanah turun di sekitar sumur.
-- Teks layar: “DIAMBIL LEBIH CEPAT”.
-- Kamera/gerak: close-up pompa → skema penampang; garis muka air turun perlahan saat pompa aktif.
-- Batasan: diagram diberi label SKEMA PENJELASAN; jangan menyatakan semua sumur kering karena pemompaan.
+**Kutipan voice:** “Air tanah juga terus diambil lewat sumur. Kalau pengambilannya lebih cepat daripada air yang masuk kembali ke lapisan penyimpan itu, tinggi air tanah bisa turun sampai airnya tidak lagi terjangkau dari sumur.”
 
-## Adegan 6 — Pencemaran
+- Fungsi: menjelaskan mekanisme yang dapat membuat sumur tidak lagi menjangkau air.
+- Visual utama: tampilkan sumur dan pompa pada penampang 2.5D. Air dipompa ke permukaan; garis muka air tanah turun secara bertahap hingga berada di bawah titik pengambilan/intake sumur.
+- Kandidat dokumentasi: U-03 untuk pompa air tanah; P-05 hanya untuk aktivitas mengambil air dari sumur. Periksa konteks visual sebelum dipakai.
+- Teks penekanan: “DIAMBIL LEBIH CEPAT”
+- Kamera/gerak: medium shot pompa, lalu kembali ke penampang. Aktifkan aliran naik di pipa saat narator menyebut pengambilan; turunkan muka air saat perbandingan pengambilan dan pengisian dijelaskan.
+- Batasan: diagram harus berlabel ILUSTRASI. Jangan menyatakan semua sumur kering karena pemompaan. Jangan menampilkan angka debit, kedalaman, atau jumlah sumur tanpa sumber.
 
-**Kutipan voice:** “Ada satu masalah lagi: pencemaran. Air memang tetap berputar, tetapi air yang tercampur limbah belum tentu aman digunakan.”
+## Adegan 6 — Jawaban dan rangkuman
 
-- Fungsi: membedakan jumlah air dari kualitas air.
-- Visual utama: gunakan U-04 untuk contoh pencemaran yang konteksnya terdokumentasi, atau P-06 untuk sampah terlihat; tutup dengan U-05 sebagai gambaran pengambilan sampel kualitas air.
-- Teks layar: “KUALITAS AIR JUGA PENTING”.
-- Kamera/gerak: close-up sampel air; transisi sederhana ke petugas mengambil sampel.
-- Batasan: warna/keruh/sampah bukan pengganti uji kualitas; jangan menyebut satu air tertentu tidak aman tanpa hasil pemeriksaan.
+**Kutipan voice:** “Jadi, hujan deras tidak menjamin sumur langsung terisi. Yang menentukan juga berapa banyak air yang meresap, seberapa cepat cadangan terisi, dan seberapa banyak air yang diambil.”
 
-## Adegan 7 — Penutup
+- Fungsi: membayar hook dan merangkum tiga faktor penentu.
+- Visual utama: rangkai ulang penampang yang sama dalam tampilan bersih: air meresap, cadangan terisi, dan air diambil lewat sumur. Akhiri dengan kembali ke visual sumur dari adegan pembuka.
+- Teks penekanan berurutan: “JUMLAH RESAPAN” → “LAJU PENGISIAN” → “JUMLAH PENGAMBILAN”
+- Kamera/gerak: tahan penampang saat tiga faktor disebut; tutup dengan frame sumur dan hujan sebagai pengikat visual, bukan seolah-olah hujan langsung mengisi sumur.
+- Batasan: jangan menambahkan solusi, ajakan, atau klaim baru. Penutup tidak boleh menyimpulkan bahwa hujan tidak berguna untuk mengisi air tanah.
 
-**Kutipan voice:** “Jadi, kekeringan bukan berarti air di Bumi menghilang. Persoalannya adalah air bersih tidak selalu tersedia di tempat dan waktu ketika kita membutuhkannya.”
+## Pemeriksaan storyboard
 
-- Fungsi: menjawab pertanyaan pembuka.
-- Visual utama: kembali ke footage air mengalir (P-02), lalu tutup pada sumber air yang tenang.
-- Teks layar: “AIR BERSIH SAAT DIBUTUHKAN”.
-- Kamera/gerak: kurangi gerak, tahan frame saat simpulan disampaikan.
-- Batasan: jangan menambahkan solusi, ajakan, atau klaim baru.
+- [x] Enam adegan mengikuti enam bagian naskah master: hook, konteks, reveal, eskalasi, bukti, penutup.
+- [x] Kutipan voice disalin persis dan berurutan dari ../naskah.md.
+- [x] Tidak ada adegan siklus air global, kekeringan sungai/waduk, atau pencemaran yang tidak ada di naskah.
+- [x] P-05 tidak diperlakukan sebagai bukti sumur kering.
+- [x] Penampang bawah tanah diperlakukan sebagai ilustrasi, bukan data lokasi.
+- [x] Subtitle Shorts diarahkan ke zona 30–40% dari bawah.
+- [ ] File footage dan ilustrasi sudah diunduh/dibuat serta diperiksa frame demi frame.
+- [ ] Lisensi, kredit, dan crop 9:16 seluruh aset sudah diverifikasi.
+- [ ] TTS terbaru sudah digenerate dan didengarkan.
+- [ ] Durasi shot dan sinkronisasi final sudah diuji terhadap audio final.
 
-## Pemeriksaan sinkronisasi
-
-- [x] Semua kutipan voice disalin dari naskah master.
-- [x] Urutan visual mengikuti alur naskah.
-- [x] Visual tidak menambah klaim faktual.
-- [x] Caption Shorts dibatasi satu baris, maksimal empat kata, zona 30–40% dari bawah.
-- [ ] File aset sudah diunduh dan diperiksa.
-- [ ] Lisensi dan kredit setiap file media sudah dicatat.
-- [ ] Timing disesuaikan dengan audio final.
-- [ ] Pemeriksaan crop 9:16 selesai.
-- Status: BELUM LULUS untuk generate sampai aset aktual dan audio final diperiksa.
+**Gerbang generate:** BELUM LULUS. Dokumen storyboard telah mengikuti naskah master, tetapi TTS yang tersedia masih versi lama dan aset aktual belum lolos pemeriksaan. Jangan generate video final sebelum kedua hal tersebut diselesaikan.
