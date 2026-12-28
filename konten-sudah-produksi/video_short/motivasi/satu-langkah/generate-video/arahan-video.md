@@ -1,8 +1,38 @@
 # Arahan Video — Satu Langkah, Episode 01
 
-**Status:** DRAF — belum menjadi arahan final dan belum diaudit.
-**Sumber ucapan:** `naskah.md`
-**Format:** Vertikal 9:16; susun visual dengan ruang aman untuk antarmuka Shorts/Reels/TikTok.
+## Header
+- Status kerja: DRAF — belum menjadi arahan final dan belum diaudit.
+- Sumber ucapan: naskah.md
+- Format: Vertikal 9:16; susun visual dengan ruang aman untuk antarmuka Shorts/Reels/TikTok.
+- Durasi akhir mengikuti audio; rentang waktu hanya perkiraan.
+- Gunakan foto dokumentasi di folder asset/; jangan menyalin atau membuat ulang foto dengan AI.
+
+## Referensi aset
+- **Foto A — [deskripsi aset]:** asset/[path file aset]
+- **Foto B — [deskripsi aset]:** asset/[path file aset]
+
+## Prinsip visual
+- Gunakan foto asli, peta lokasi sederhana, skema penampang 2D, dan teks layar.
+- Setiap elemen gerak dan animasi harus menggunakan gaya 3D atau 2,5D; animasi 2D datar dilarang.
+- Jangan menghubungkan elemen yang tidak disebut naskah, membuat ilustrasi lengkap, atau menggambarkan dugaan sebagai fakta.
+- Foto tidak menunjukkan detail tertentu; jangan memberi kesan sebaliknya.
+- Diagram harus berlabel SKEMA PENJELASAN.
+
+## Karakter Manusia 3D (tidak ada dalam topik ini)
+Topik ini tidak mengandung karakter manusia; bagian ini tidak diperlukan.
+
+## Gaya Visual (wajib detail)
+- Warna dominan: awal cenderung redup dan sedikit dingin; setelah Raka mulai bergerak, cahaya menjadi lebih hangat.
+- Kecerahan: pencahayaan pagi redup pada awal, kemudian lebih hangat saat Raka bergerak.
+- Kontras: cukup tinggi agar karakter dan properti terbaca jelas di layar ponsel.
+- Tekstur: pakaian, sepatu, kalender, dan permukaan kamar terlihat konsisten.
+- Komposisi frame: subjek utama di tengah frame, aman untuk caption zona 30–40% bawah.
+- Jenis transisi: cut bersih antara adegan, perpindahan waktu melalui perubahan halaman kalender.
+- Kecepatan gerak kamera: gerakan halus, tidak ada gerak cepat yang mengganggu fokus.
+- Suasama visual keseluruhan: sinematik ringan, refleksif, mendukung suasana motivasi tanpa dramatisasi berlebihan.
+
+## Berkas adalah Prompt untuk Claude AI
+Berkas ini disusun sebagai prompt untuk Claude AI: instruksi langsung, terstruktur, dan dapat dijalankan. Setiap adegan memiliki fungsi, rentang waktu, kutip voice persis, subjek, aksi, latar, kamera, transisi, dan prompt gambar/video yang jelas. Setiap prompt menyertakan informasi format/ukuran layar (vertikal 9:16 untuk YouTube Shorts) agar Claude tahu orientasi yang harus dibuat. Hindari kalimat ambigu; gunakan spesifikasi visual yang dapat dieksekusi langsung. Path aset sudah dicatat di Referensi Aset.
 
 ## Panduan Kontinuitas
 
@@ -99,3 +129,10 @@
 - Semua kutipan di atas harus dibandingkan kata demi kata dengan `naskah.md` sebelum status arahan diubah menjadi final.
 - Cakupan visual masih berupa draf; audit terpisah belum dilakukan.
 - Status audit: LULUS.
+
+## Pemeriksaan
+- [ ] Semua kutipan cocok persis dengan kedua TTS.
+- [ ] Semua pemicu visual sesuai urutan ucapan.
+- [ ] Adegan 1 (Hook) memiliki visual menarik pada detik 0–3 yang relevan dengan isi hook.
+- [ ] Isi visual aset belum diperiksa; path aset tersedia dan batas penggunaan tetap harus diverifikasi saat pemeriksaan media.
+- [ ] Timing akhir menunggu audio final.
