@@ -8,7 +8,7 @@
 - **Folder:** [path folder topik]
 - **Status keseluruhan:** BELUM DIMULAI
 - **Urutan produksi:** T02 riset → T03 kerangka → T04 naskah → T05 voice → T06 TTS → T07 arahan video → T08 arahan animasi/audio → T16 metadata/caption bila diperlukan → T19 → T09 audit pra-produksi. Produksi media, editing, dan publikasi dilakukan di luar peta task.
-- **Pekerjaan berikutnya:** produksi media sesuai arahan yang telah dikunci, di luar peta task.
+- **Task berikutnya:** mulai task pertama yang belum selesai sesuai dependensi; produksi media, editing, dan publikasi dilakukan di luar peta task.
 - **Task terhambat:** [ID task + alasan / Tidak ada]
 - **Dibuat:** [YYYY-MM-DD]
 - **Terakhir diperbarui:** [YYYY-MM-DD, Asia/Jakarta]
@@ -80,7 +80,7 @@ Lengkapi setelah T04 (naskah master) final dan sebelum T09 (audit pra-generate).
 4. Tetapkan voice pada T05, lalu siapkan dan audit seluruh file TTS T06 terhadap skill audio-voice-over.
 5. Setelah T06 lulus, audit T07 terhadap skill arahan video; setelah T07 lulus, audit T08 terhadap skill arahan animasi/audio.
 6. Selesaikan T16 dan T19. Baru jalankan T09 sebagai audit akhir.
-7. Setelah T09 LULUS, produksi visual dapat melakukan generate visual/video; lanjutkan editing editing. Pembuatan audio voice-over, bila diperlukan, dikelola di luar peta task dan bukan prasyarat produksi visual.
+7. Setelah T09 LULUS, produksi visual/audio, editing, caption, dan publikasi dilakukan di luar peta task sesuai kebutuhan.
 
 ## Aturan Penggunaan
 
@@ -93,6 +93,6 @@ Lengkapi setelah T04 (naskah master) final dan sebelum T09 (audit pra-generate).
 7. Draft `metadata-publikasi.md` perlu tersedia saat audit pra-generate. Pembaruan setelah produksi hanya berdasarkan informasi final yang diberikan pengguna; Kilo tidak menonton video.
 8. Jangan menganggap task publikasi selesai sebelum URL dan tanggal publikasi benar-benar tersedia.
 9. Selesaikan T19 setelah T04 final dan sebelum T09; jaga strategi respons tetap alami dan jangan memasukkan CTA lisan secara otomatis. Urutan audit skill wajib: T04 naskah → T06 TTS → T07 arahan video → T08 arahan animasi/audio.
-10. Setelah T09 LULUS, lakukan produksi visual generate visual/video, lalu editing editing/perakitan. Pembuatan audio voice-over, bila diperlukan, dikelola di luar peta task. status produksi visual dan editing hanya diperbarui berdasarkan konfirmasi pengguna.
+10. Produksi media, editing, caption, dan publikasi dilakukan di luar peta task. Catat lokasi output hanya sebagai informasi, bukan status task.
 
 > Template ini harus disalin ke folder topik, lalu identitas, brief, status, bukti, ringkasan operasional, dan task berikutnya disesuaikan. Jangan mengisi status SELESAI berdasarkan contoh.
