@@ -71,6 +71,10 @@ Berikut situs yang terdaftar di `riset-sumber.md` pada salah satu topik namun be
 46. Integrated Publishing / NEETS Module 05 (electriciantraining.tpub.com)
 47. Báo Pháp luật Việt Nam (baophapluat.vn)
 48. VietnamNet Global (vietnamnet.vn)
+49. worldculturefestival.vn
+50. theprint.in
+51. journal.uinjkt.ac.id
+52. detik.com
 
 ## Aturan
 

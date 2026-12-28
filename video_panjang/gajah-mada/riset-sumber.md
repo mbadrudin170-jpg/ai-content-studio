@@ -25,9 +25,9 @@
 ### Klaim 3 — Sumpah Palapa
 
 **Klaim:** Saat diangkat Patih Amangkubhumi (1336 M), Gajah Mada mengucapkan Sumpah Palapa yang tercatat di Pararaton: ia tidak akan menikmati kesenangan/istirahat sebelum menaklukkan Nusantara, dengan daftar wilayah Gurun, Seram, Tanjungpura, Haru, Pahang, Dompo, Bali, Sunda, Palembang, Tumasik.
-**Status:** Terverifikasi (sebagai catatan Pararaton).
-**Sumber:** Wikipedia id "Gajah Mada"; Pararaton.
-**Batasan:** Sumpah Palapa adalah catatan sastra Jawa Pertengahan; sejumlah pendapat meragukan sumpahnya.
+**Status:** Terverifikasi (sebagai catatan Pararaton; kesahihannya diragukan oleh beberapa ahli).
+**Sumber:** Wikipedia id "Gajah Mada"; Pararaton; Detik.com, "Mengulik Sumpah Palapa Gajah Mada yang Diragukan Kesahihannya" (7 Des 2021).
+**Batasan:** Sumpah Palapa adalah catatan sastra Jawa Pertengahan yang ditulis abad ke-16 (ratusan tahun setelah era Gajah Mada). Wibisono, pemerhati sejarah Majapahit, meragukan adanya sumpah tersebut karena sumbernya berasal dari tahun 1600-an, bahasa yang dipakai adalah Jawa peralihan (bukan Jawa Kuno pada masa Gajah Mada), dan Pararaton bukan sumber primer. BPCB Jatim menempatkan prasasti sebagai sumber paling sahih, diikuti Negarakertagama, Pararaton, lalu kidung. Sumpah Palapa tidak ada di prasasti maupun Negarakertagama.
 
 ### Klaim 4 — Ekspansi
 
@@ -82,4 +82,4 @@
 
 **Klaim:** Tidak ada sumber primer yang secara eksplisit menyebutkan agama pribadi Gajah Mada. Agama kingdom Majapahit adalah Siwa-Buddha (sinkretisme Hindu-Buddha). Asosiasi modern (Saiwa Hindu, pemuja Siwa melalui deifikasi sebagai Bima) adalah interpretasi, bukan bukti langsung tentang keyakinan pribadi.
 **Status:** Terverifikasi (keterbatasan bukti dikonfirmasi).
-**Sumber:** en.wikipedia.org/wiki/Gajah_Mada; id.wikipedia.org/wiki/Gajah_Mada; majapost.com/2026/02/gajah-mada-mahapatih-legendaris.html; liputan6.com (Benarkah Gajah Mada Pemeluk Islam?).
+**Sumber:** en.wikipedia.org/wiki/Gajah_Mada; id.wikipedia.org/wiki/Gajah_Mada; majapost.com/2026/02/gajah-mada-mahapatih-legendaris.html; liputan6.com (Benarkah Gajah Mada Pemeluk Islam?); detik.com, "Mengulik Sumpah Palapa Gajah Mada yang Diragukan Kesahihannya" (7 Des 2021).

@@ -66,6 +66,7 @@ Sumber pemerintah Indonesia pada 12 November 2024 menyebut Prasasti Pucangan ber
 - **7 Juni 2026:** Menteri Luar Negeri Sugiono menyampaikan bahwa pembicaraan repatriasi berlangsung, tetapi proses di India juga melibatkan kewenangan pemerintah kota Kolkata. Laporan Tirto menyebut upaya telah dilakukan sejak 2018 dan masih berada pada tahap negosiasi serta penelitian bersama. Sumber: https://tirto.id/menlu-ungkap-kendala-pemulangan-prasasti-pucangan-dari-india-hxtm
 - **23 Juli 2026:** ANTARA melaporkan Presiden Indonesia telah menyampaikan keinginan pemulangan kepada Perdana Menteri India saat kunjungan PM India ke Indonesia pada awal Juli 2026; pemerintah menyatakan telah bersurat. Sumber: https://www.antaranews.com/berita/5662748/pemerintah-upayakan-benda-budaya-indonesia-kembali-ke-tanah-air
 - **10 Desember 2026:** ANTARA melaporkan pemerintah masih mengupayakan pemulangan Prasasti Pucangan melalui kerja sama Kementerian Kebudayaan dan Kementerian Luar Negeri. Sumber: https://www.antaranews.com/berita/5913655/pemerintah-upayakan-pemulangan-prasasti-penting-dari-luar-negeri
+- **7 Agustus 2026:** Menteri Kebudayaan Indonesia Fadli Zon dan Menteri Kebudayaan India Gajendra Singh Shekhawat mengonfirmasi rencana aksi bersama untuk pemulangan benda-benda budaya di sela-sela pertemuan BRICS di Bhopal, termasuk pembahasan tentang pengembalian Prasasti Pucangan. Deklarasi Bhopal meliputi komitmen untuk mengembalikan properti budaya yang diambil melalui pencurian atau cara ilegal. Sumber: ThePrint, 13 Agustus 2026; ANTARA, 7 Agustus 2026.
 
 **Status yang aman untuk narasi per 26 Desember 2026:** Prasasti Pucangan masih berada di India dan upaya pemulangannya masih berlangsung. Jangan menyatakan telah dikembalikan atau sudah ada tanggal pemulangan.
 
@@ -96,6 +97,8 @@ Sumber pemerintah Indonesia pada 12 November 2024 menyebut Prasasti Pucangan ber
    - https://tirto.id/menlu-ungkap-kendala-pemulangan-prasasti-pucangan-dari-india-hxtm
 5. **ANTARA (10 Desember 2026)** — pembaruan paling baru yang ditemukan mengenai upaya pemulangan.
    - https://www.antaranews.com/berita/5913655/pemerintah-upayakan-pemulangan-prasasti-penting-dari-luar-negeri
+6. **ThePrint (13 Agustus 2026)** — Anirudh Kanisetti, "Why India must return the British loot in its museums". Membahas permintaan resmi Indonesia untuk pengembalian Prasasti Pucangan dari India, pertemuan bilateral Fadli Zon dan Gajendra Singh Shekhawat di Bhopal (7 Agustus 2026), Deklarasi BRICS tentang kebudayaan, dan komitmen mengembalikan properti budaya yang diambil secara ilegal. Juga menyebutkan Leiden Plates yang telah dikembalikan India tiga bulan sebelumnya.
+   - https://theprint.in/opinion/india-return-british-loot-museums-indonesia-pucangan-stone/3013258/
 
 ## Pertanyaan Riset Lanjutan
 
