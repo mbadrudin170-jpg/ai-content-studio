@@ -1,7 +1,6 @@
 ---
 name: manajemen-task-konten
 description: >-
-  Gunakan saat menyiapkan, memperbarui, atau mengevaluasi `task.md` sebagai peta SOP setiap konten YouTube Shorts. Skill ini mendefinisikan task T00–T09 dan T11–T19, dependensi, bukti, status, dan kriteria selesai dari brief hingga evaluasi Analytics. Setiap pekerjaan pada konten wajib menyinkronkan task.md setelah perubahan dan sebelum pekerjaan diakhiri. Alur wajib mencakup riset awal, draf naskah, putaran riset tambahan setelah draf, rekomendasi pengayaan naskah, audit naskah, audit TTS per provider, audit arahan video, audit arahan animasi/audio, dan audit kesiapan sebelum generate. Gunakan ketika pengguna memilih ide, meminta daftar tugas, menentukan pekerjaan berikutnya, mencatat progres, atau memeriksa hambatan produksi. Untuk alur Kilo Code, T12 dan T14 hanya dilacak berdasarkan konfirmasi pengguna; T11 dan T15 ditandai `TIDAK BERLAKU`, sedangkan T13 hanya memeriksa teks subtitle/caption tanpa validasi sinkronisasi dengan audio atau video. Kilo tidak membuka, memutar, mendengarkan, atau menonton media hasil produksi. Skill ini mengatur dependensi dan pencatatan progres; pekerjaan teknis produksi tetap mengikuti skill spesifik tanpa menugaskan Kilo memeriksa media.
 metadata:
   scope: video-production
   category: workflow
@@ -45,24 +44,23 @@ Gunakan status: `BELUM DIMULAI`, `SEDANG DIKERJAKAN`, `PERLU AUDIT`, `GAGAL`, `T
 
 ## Pembedaan nomor tahap audit dan ID task
 
-- ID task kanonis yang masih berlaku adalah T00–T09 dan T11–T19; ID hanya boleh ditentukan dari peta task dalam skill ini serta pemetaan eksplisit pada command terkait.
+- ID task kanonis yang masih berlaku adalah T00–T09, T16, dan T18–T19; ID hanya boleh ditentukan dari peta task dalam skill ini serta pemetaan eksplisit pada command terkait.
 - Nomor `Tahap 1`, `Tahap 2`, dan seterusnya pada command audit hanya menunjukkan urutan pemeriksaan. Nomor itu bukan nomor task dan tidak boleh dikonversi secara aritmetis menjadi `T01`, `T02`, dan seterusnya; contohnya, Tahap 2 pada audit dapat dipetakan ke T04, sedangkan Tahap 3 dapat dipetakan ke T03.
 - Saat mencatat atau melaporkan hasil audit, pisahkan kolom `Tahap audit` dan `ID task`. Jika hubungan tahap dengan task tidak ditetapkan oleh pemetaan kanonis, jangan menebak; tandai untuk diverifikasi.
 - Task hanya boleh berstatus `SELESAI` setelah seluruh kriteria penyelesaian pada peta task terkait terpenuhi dan bukti diperiksa. Perubahan file saja tidak membuktikan task selesai; jika perubahan membatalkan hasil audit sebelumnya, buka kembali task terdampak menjadi `PERLU AUDIT` sampai audit ulang lulus.
 
 ## Urutan kerja produksi kanonis
 
-Urutan berikut adalah urutan pelaksanaan. ID T00–T09 dan T11–T19 tetap stabil; T02 sengaja dijalankan dua kali dalam satu siklus—riset awal dan riset tambahan setelah draf—tanpa membuat ID task baru.
+Urutan berikut adalah urutan pelaksanaan. ID T00–T09, T16, dan T18–T19 tetap stabil; T02 sengaja dijalankan dua kali dalam satu siklus—riset awal dan riset tambahan setelah draf—tanpa membuat ID task baru.
 
 1. **Persiapan dan fondasi:** T00 → T01 → T02 riset awal → T03 kerangka → T04 draf naskah.
 2. **Putaran riset tambahan setelah draf:** ulangi T02. Baca ulang draf naskah, kerangka, dan sumber yang sudah ada; buka kembali sumber relevan dan cari temuan tambahan. Masukkan bukti terverifikasi ke riset-sumber.md, pisahkan temuan potensial/ketidakpastian, selaraskan rujukan sumber pada kerangka, lalu sampaikan rekomendasi penambahan/perbaikan naskah dengan bukti dan contoh kalimat. Jangan mengedit naskah sebelum pengguna menyetujui usulan.
 3. **Audit dan finalisasi naskah:** setelah usulan diterima/ditolak atau dinyatakan tidak perlu, selesaikan T04 dengan audit penuh memakai skill naskah. Finalkan naskah dan tandai NASKAH_FINAL.
 4. **Persiapan serta audit TTS:** T05 menetapkan/menyetujui voice; T06 menyiapkan seluruh file provider dan memeriksanya terhadap skill audio-voice-over serta dokumentasi resmi provider.
 5. **Arahan visual dan audio:** setelah T06 lulus, T07 menyusun/mengaudit arahan video terhadap skill arahan video; setelah T07 lulus, T08 menyusun/mengaudit arahan animasi/audio terhadap skill arahan animasi.
-6. **Dokumen pendukung pra-produksi:** selesaikan T13 (teks subtitle/caption), T16 (metadata draft), dan T19 (strategi respons penonton). Semua harus berdasarkan naskah dan riset terbaru.
+6. **Dokumen pendukung pra-produksi:** selesaikan T16 (metadata draft, termasuk caption bila diperlukan) dan T19 (strategi respons penonton). Semua harus berdasarkan naskah dan riset terbaru.
 7. **Gerbang terakhir:** T09 menjalankan /audit-konten setelah semua langkah dokumen di atas selesai. T09 harus LULUS sebelum satu pun media digenerate.
-8. **Produksi media:** setelah T09 LULUS, T12 generate visual/footage/animasi mengikuti arahan yang telah dikunci. Pembuatan audio voice-over, bila diperlukan, dikelola di luar peta task dan tidak menjadi prasyarat T12. T11 dan T15 tetap TIDAK BERLAKU karena Kilo tidak memeriksa media.
-9. **Penyelesaian dan distribusi:** T14 editing/perakitan → T17 publikasi → T18 evaluasi.
+9. **Penyelesaian dan distribusi:** editing/perakitan di luar peta task → publikasi di luar peta task → T18 evaluasi.
 
 Tujuan urutan ini adalah menyelesaikan riset, seluruh keputusan isi, naskah TTS, dan arahan audio/visual sebelum generate agar tidak bolak-balik mengulang media. Jika setelah T09 ada perubahan materi, buka ulang hanya task yang terdampak, audit ulang bagian terkait, dan jangan generate ulang sebelum gerbang yang terdampak kembali LULUS.
 
@@ -146,12 +144,6 @@ Tujuan urutan ini adalah menyelesaikan riset, seluruh keputusan isi, naskah TTS,
 
 **Selesai jika:** arahan pelengkap mematuhi skill, selaras dengan arahan video dan narasi, tidak menduplikasi storyboard, serta hasil pemeriksaan dicatat.
 
-### T13 — Penyiapan teks subtitle/caption
-
-**Tujuan:** menyiapkan teks subtitle/caption yang konsisten dengan narasi tertulis.
-**Fungsi:** selesaikan pada tahap pra-produksi setelah naskah master dan teks TTS final, tetapi sebelum T09 dan sebelum generate media. Kilo hanya boleh menyusun atau memeriksa teks subtitle/caption sebagai teks, dengan membandingkan kata dan ejaan terhadap `naskah.md` atau file TTS. Jangan membuka atau mendengar audio/video, jangan memeriksa berkas media, dan jangan menyatakan timestamp atau sinkronisasi aktual sudah benar.
-**Selesai jika:** teks subtitle/caption tersedia dan kesesuaian kata/ejaannya dengan sumber teks dicatat; sinkronisasi media tidak termasuk kriteria Kilo.
-
 ### T16 — Metadata publikasi
 
 **Tujuan:** menyiapkan metadata yang akurat dan menarik.
@@ -176,39 +168,9 @@ Secara default, jangan memasukkan CTA lisan seperti permintaan like/subscribe/ko
 
 **Tujuan:** menjadi gerbang terakhir setelah seluruh persiapan dan pemeriksaan skill selesai, agar tidak perlu mengulang generate akibat dokumen yang berubah.
 
-**Fungsi:** jalankan /audit-konten setelah T02 putaran tambahan dan rekomendasi selesai, T04 naskah final lulus skill, T05 keputusan voice disetujui, T06 seluruh TTS lulus skill audio, T07 arahan video lulus skill, T08 arahan animasi/audio lulus skill, serta T13, T16, dan T19 selesai. Audit memeriksa keselarasan dokumen secara keseluruhan; command ini bersifat pemeriksaan, bukan tempat melakukan riset tambahan atau mengubah naskah. T09 wajib LULUS sebelum T12 dimulai.
+**Fungsi:** jalankan /audit-konten setelah T02 putaran tambahan dan rekomendasi selesai, T04 naskah final lulus skill, T05 keputusan voice disetujui, T06 seluruh TTS lulus skill audio, T07 arahan video lulus skill, T08 arahan animasi/audio lulus skill, serta T16 dan T19 selesai. Audit memeriksa keselarasan dokumen secara keseluruhan; command ini bersifat pemeriksaan, bukan tempat melakukan riset tambahan atau mengubah naskah. T09 wajib LULUS sebelum produksi media dimulai.
 
 **Selesai jika:** seluruh pemeriksaan wajib LULUS, tidak ada konflik/keputusan tertunda, dan bukti audit akhir tercatat.
-
-### T11 — Tidak digunakan: pemeriksaan audio
-
-**Tujuan:** mencatat bahwa pemeriksaan audio tidak termasuk cakupan Kilo Code.
-**Fungsi:** tandai `TIDAK BERLAKU` dengan alasan Kilo Code tidak membuka atau memutar audio. Jangan meminta file, tautan, atau lokasi audio untuk diperiksa.
-**Selesai jika:** task dicatat `TIDAK BERLAKU` dengan alasan tersebut.
-
-### T12 — Generate visual dan animasi
-
-**Tujuan:** mencatat tahap pembuatan aset visual dan animasi sesuai arahan tertulis.
-**Fungsi:** lakukan setelah T09 LULUS, menggunakan `arahan-video.md` serta `arahan-animasi.md` yang sudah dikunci. Tahap generate dilakukan di luar audit dokumen Kilo. Kilo tidak membuka, melihat, memutar, atau menilai gambar, footage, keyframe, maupun animasi. Status dan lokasi output hanya dicatat berdasarkan konfirmasi pengguna. Jangan mengubah arahan saat generate berlangsung kecuali ada masalah yang terbukti.
-**Selesai jika:** pengguna mengonfirmasi hasil generate selesai; Kilo tidak memverifikasi isi media.
-
-### T14 — Editing dan perakitan video
-
-**Tujuan:** mencatat tahap perakitan hasil audio, visual, animasi, subtitle, musik, dan efek oleh proses editing di luar audit Kilo.
-**Fungsi:** Kilo tidak membuka proyek editing, tidak memutar video hasil render, dan tidak memeriksa sinkronisasi media. Status penyelesaian hanya dicatat setelah pengguna mengonfirmasi tahap editing selesai.
-**Selesai jika:** pengguna mengonfirmasi proses editing selesai; Kilo tidak memverifikasi video hasil render.
-
-### T15 — Tidak digunakan: pemeriksaan video
-
-**Tujuan:** mempertahankan ID task T00–T09 dan T11–T19 tanpa menugaskan pemeriksaan media kepada Kilo.
-**Fungsi:** tandai `TIDAK BERLAKU` dengan alasan Kilo Code tidak membuka atau menonton video final. Jangan meminta file, tautan, atau lokasi video untuk diperiksa.
-**Selesai jika:** task dicatat `TIDAK BERLAKU` dengan alasan tersebut.
-
-### T17 — Publikasi dan pencatatan
-
-**Tujuan:** memastikan konten benar-benar dipublikasikan dan dapat dilacak.
-**Fungsi:** unggah/jadwalkan hanya sesuai instruksi. Catat platform, URL, tanggal, judul final, dan lokasi aset.
-**Selesai jika:** publikasi terlihat di platform dan URL/tanggal tercatat.
 
 ### T18 — Evaluasi performa dan pembelajaran
 
@@ -219,7 +181,6 @@ Definisi views publik, engaged views, stayed to watch, dan cara membaca like rat
 
 **Selesai jika:** data performa dan benchmark yang sebanding ditinjau, keterbatasan serta temuan/hipotesis dicatat, dan keputusan pembelajaran untuk konten berikutnya ditulis.
 
-
 ## Dependensi dan pembukaan ulang
 
 - T01 mendahului riset awal T02, T03, dan draf T04. Riset awal T02 menjadi dasar T03 dan T04 draf.
@@ -227,11 +188,9 @@ Definisi views publik, engaged views, stayed to watch, dan cara membaca like rat
 - T04 final harus lulus skill naskah sebelum T05 dan T19 difinalkan.
 - T05 (keputusan voice) mendahului T06; T06 wajib lulus skill audio-voice-over sebelum T07.
 - T07 wajib lulus skill arahan video sebelum T08; T08 wajib lulus skill arahan animasi/audio.
-- T13 (teks subtitle/caption), T16 (metadata draft), dan T19 (strategi respons) juga wajib selesai sebelum T09.
-- T09 adalah gerbang akhir pra-produksi dan wajib LULUS sebelum T12.
-- T12 generate visual/video dilakukan setelah T09 LULUS. Pembuatan audio, bila diperlukan, tidak dilacak sebagai task dan tidak menjadi prasyarat generate visual.
-- T11 dan T15 `TIDAK BERLAKU`; keduanya bukan pekerjaan aktif maupun gerbang produksi.
-- T14 dilakukan setelah T12 dan setelah seluruh bahan editing yang diperlukan tersedia; T14 mendahului T17 dan tidak memerlukan pemeriksaan video oleh Kilo.
+- T16 (metadata draft, termasuk caption bila diperlukan) dan T19 (strategi respons) juga wajib selesai sebelum T09.
+- T09 adalah gerbang akhir pra-produksi dan wajib LULUS sebelum produksi media.
+- Produksi visual/audio, editing, subtitle/caption, dan publikasi dilakukan di luar peta task setelah gerbang pra-produksi terpenuhi.
 - T18 dilakukan setelah publikasi dan data Analytics tersedia.
 - Perubahan riset, naskah, TTS/audio, atau arahan visual membatalkan status task turunannya sesuai dampak. Tandai PERLU AUDIT dan tulis alasan.
 
@@ -242,9 +201,8 @@ Definisi views publik, engaged views, stayed to watch, dan cara membaca like rat
 3. Periksa dokumen teks dan data yang tersedia; untuk pemeriksaan media aktual, jangan membuka atau memutarnya. Catat hanya hasil yang dilaporkan pengguna/operator.
 4. Setelah draf T04 tersedia, ulangi T02 untuk riset tambahan; tambahkan bukti yang telah diperiksa ke riset-sumber.md, lalu sampaikan rekomendasi pengayaan naskah tanpa mengedit sebelum persetujuan.
 5. Setelah keputusan rekomendasi selesai, audit dan finalkan T04 memakai skill naskah; lalu selesaikan T05/T06 dengan audit skill audio, T07 dengan audit skill arahan video, dan T08 dengan audit skill arahan animasi/audio.
-6. Selesaikan T13, T16, dan T19 sebelum menjalankan T09. Jangan generate media selama dokumen pra-produksi masih disusun atau direvisi.
+6. Selesaikan T16 dan T19 sebelum menjalankan T09. Jangan generate media selama dokumen pra-produksi masih disusun atau direvisi.
 7. Jalankan T09 hanya setelah semua dokumen pra-produksi lengkap; T09 LULUS menjadi izin mulai generate.
-8. Setelah T09 LULUS, lakukan T12 generate visual/video; lanjutkan T14 editing setelah seluruh bahan yang diperlukan tersedia. Pembuatan audio, bila diperlukan, dikelola di luar peta task.
 7. Sebelum mengakhiri pekerjaan, jalankan prosedur **Sinkronisasi wajib**: perbarui seluruh baris task yang terdampak, ringkasan operasional, task berikutnya, hambatan, dan tanggal pembaruan.
 8. Setelah audit, sinkronkan T09 serta task dokumen yang diperiksa; buka kembali task turunan yang terdampak perubahan.
 9. Laporkan kesiapan hanya untuk tahap yang seluruh task wajibnya selesai.
@@ -262,20 +220,18 @@ Definisi views publik, engaged views, stayed to watch, dan cara membaca like rat
 - Tidak otomatis menulis naskah, generate, editing, upload, atau publikasi karena task dibuat.
 - Tidak menyimpan media atau subtitle hasil produksi di repository.
 - Tidak membuka, memutar, mendengarkan, atau menonton media hasil produksi.
-- Tidak menjalankan pemeriksaan audio T11 atau video T15; keduanya `TIDAK BERLAKU` dalam alur Kilo.
-- Tidak memverifikasi sinkronisasi subtitle terhadap audio/video pada T13; T13 hanya menangani teks.
+- Tidak menjalankan pemeriksaan audio pemeriksaan audio atau video; keduanya `TIDAK BERLAKU` dalam alur Kilo.
 - Tidak mengubah status SELESAI tanpa kriteria dan bukti.
 - Tidak memindahkan atau mengganti nama folder topik lama hanya untuk mengikuti contoh.
 
 ## Aturan wajib
 
 1. Setiap folder konten aktif memiliki satu `task.md`.
-2. ID task yang masih berlaku (T00–T09 dan T11–T19) tetap stabil; task yang tidak berlaku diberi alasan, bukan dihapus.
+2. ID task yang masih berlaku adalah T00–T09, T16, dan T18–T19. Jangan membuat ID task untuk produksi media, editing, caption, atau publikasi.
 3. Setiap pekerjaan pada konten wajib membaca dan menyinkronkan `task.md` sebelum pekerjaan dilanjutkan dan sebelum pekerjaan diakhiri; pembaruan tidak menunggu permintaan khusus pengguna.
 4. Status, bukti, ringkasan operasional, satu task berikutnya, dan hambatan diperbarui setelah perubahan artefak, audit, revisi, keputusan, kegagalan, atau konfirmasi progres.
 5. Keberadaan artefak tidak sama dengan kelulusan audit.
 6. Setelah draf naskah, wajib lakukan putaran riset tambahan dan sampaikan rekomendasi pengayaan sebelum audit final naskah. Naskah master, semua TTS per provider, arahan video, dan arahan animasi/audio harus diperiksa terhadap skill pemilik masing-masing sebelum T09. Audit pra-generate wajib LULUS sebelum generate visual; pembuatan audio, bila diperlukan, dikelola di luar peta task. Jangan generate media untuk menguji draft.
-7. T13 hanya memeriksa atau menyiapkan teks subtitle/caption terhadap naskah/TTS tertulis. Kilo tidak memeriksa audio/video atau sinkronisasi aktual.
+7. Teks subtitle/caption dapat disiapkan sebagai bagian dari metadata T16; pemeriksaan sinkronisasi media dilakukan pengguna/operator atau alat yang mampu.
 8. Semua media serta file editing disimpan di luar repository.
-9. T15 `TIDAK BERLAKU` untuk Kilo dan bukan gerbang produksi/publikasi. Status T12 dan T14 hanya diperbarui berdasarkan konfirmasi pengguna; publikasi selesai hanya setelah T17 memiliki bukti.
 10. Strategi T19 harus berasal dari nilai cerita dan janji channel yang realistis; jangan memaksakan CTA atau mengakali interaksi.
