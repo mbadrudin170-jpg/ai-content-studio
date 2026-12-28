@@ -86,6 +86,7 @@ Aturan format:
 ## Aturan wajib
 
 - Setiap `arahan-animasi.md` untuk `video_short/` harus menyertakan informasi format/ukuran layar (vertikal 9:16 atau horizontal) agar generator tahu orientasi.
+- Setiap gerak dan animasi harus menggunakan gaya 3D atau 2,5D; animasi 2D datar dilarang.
 - Arahan audio adalah rencana produksi/editing, bukan teks TTS dan bukan instruksi untuk mengubah kata naskah.
 - Jika adegan tidak membutuhkan elemen musik/ambience/SFX, nyatakan tidak diperlukan daripada mengisi paksa.
 - Musik harus mendukung emosi narasi tanpa memaksakan suasana yang tidak sesuai.
