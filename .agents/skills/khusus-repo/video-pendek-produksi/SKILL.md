@@ -25,7 +25,7 @@ Folder `pola standar/` dan struktur di `video_panjang/` adalah standar kompatibi
 
 Untuk video pendek, setiap topik wajib memiliki file berikut agar konsisten:
 
-- `task.md` — peta task produksi T00–T19.
+- `task.md` — peta task produksi sesuai peta kanonis T00–T09 dan T11–T19.
 - `kerangka.md`
 - `riset-sumber.md`
 - `naskah.md`
@@ -221,7 +221,7 @@ Setelah arahan video lulus, susun/periksa arahan-animasi.md menggunakan skill ar
 Selesaikan teks subtitle/caption terhadap naskah/TTS, draft metadata, dan T19. Setelah semua dokumen pra-produksi dan pemeriksaan skill di atas selesai, jalankan /audit-konten sebagai gerbang terakhir. Jangan mengulang audit final ketika dokumen masih berubah; bila ada perubahan, buka kembali task terkait dan audit ulang.
 
 ### 11. Generate dan editing
-Hanya setelah T09 LULUS, lakukan T10 generate audio voice-over. Setelah audio final, lakukan T12 generate visual/footage/animasi berdasarkan arahan final, lalu T14 editing/perakitan. Jangan generate audio/video untuk menguji draf. Simpan semua media di luar repository.
+Setelah T09 LULUS, T12 dapat melakukan generate visual/footage/animasi berdasarkan arahan final, lalu T14 editing/perakitan. Pembuatan audio voice-over, bila diperlukan, dikelola di luar peta task dan bukan prasyarat T12. Jangan generate audio/video untuk menguji draf. Simpan semua media di luar repository.
 
 ## File proyek
 
@@ -240,7 +240,7 @@ Jangan buat folder generik `shorts/` atau simpan media di repository. Materi tek
 
 Setiap topik Shorts wajib memiliki task.md. Sebelum memulai materi baru, panggil /siapkan-task-konten; untuk pekerjaan berjalan, baca dan lanjutkan task yang tersedia. Muat .agents/skills/video-production/manajemen-task-konten/SKILL.md untuk arti ID, status, bukti, dan dependensi.
 
-Urutan kerja bukan sekadar urutan nomor task: T02 riset awal → T03 kerangka → T04 draf naskah → T02 riset tambahan setelah draf → rekomendasi pengayaan naskah dan keputusan pengguna → T04 audit skill naskah/finalisasi → T05 keputusan voice → T06 naskah TTS dan audit skill audio → T07 arahan video dan audit skill → T08 arahan animasi/audio dan audit skill → T13/T16/T19 → T09 audit akhir → T10 generate audio → T12 generate visual setelah audio final → T14 editing → T17 publikasi → T18 evaluasi. T02 memang dikunjungi dua kali; jangan membuat ID task baru.
+Urutan kerja bukan sekadar urutan nomor task: T02 riset awal → T03 kerangka → T04 draf naskah → T02 riset tambahan setelah draf → rekomendasi pengayaan naskah dan keputusan pengguna → T04 audit skill naskah/finalisasi → T05 keputusan voice → T06 naskah TTS dan audit skill audio → T07 arahan video dan audit skill → T08 arahan animasi/audio dan audit skill → T13/T16/T19 → T09 audit akhir → T12 generate visual → T14 editing; pembuatan audio, bila diperlukan, dikelola di luar peta task → T17 publikasi → T18 evaluasi. T02 memang dikunjungi dua kali; jangan membuat ID task baru.
 
 T13 hanya menyiapkan atau memeriksa teks subtitle/caption terhadap naskah/TTS tertulis. Pemeriksaan kata dan ejaan tidak sama dengan validasi timing/sinkronisasi media. Pemeriksaan subtitle terhadap audio final dilakukan pengguna/operator atau alat lain yang mampu.
 
