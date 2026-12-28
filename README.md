@@ -55,7 +55,7 @@ Setiap folder topik Shorts yang sedang diproduksi wajib memiliki satu file `task
 
 Sebelum mulai produksi atau menyiapkan folder baru, jalankan `/siapkan-task-konten`. Jalankan `/audit-konten` sebelum generate. Audit Kilo hanya memeriksa dokumen teks dan data Analytics; Kilo tidak membuka, memutar, atau menilai audio, gambar, animasi, subtitle hasil render, thumbnail, maupun video final. Pemeriksaan media aktual—termasuk kecocokan subtitle dengan audio final—dilakukan pengguna/operator atau alat lain yang mampu. Kilo hanya mencatat hasil pemeriksaan tersebut berdasarkan informasi yang diberikan.
 
-Rincian fungsi T00–T19 dan aturan status ada pada `.agents/skills/video-production/manajemen-task-konten/SKILL.md`. Indeks dan catatan pemeriksaan template ada pada `template/README.md`; prosedur audit dan sinkronisasinya diatur oleh skill `pemeliharaan-template`.
+Rincian fungsi T00–T09 dan T16 dan aturan status ada pada `.agents/skills/video-production/manajemen-task-konten/SKILL.md`. Indeks dan catatan pemeriksaan template ada pada `template/README.md`; prosedur audit dan sinkronisasinya diatur oleh skill `pemeliharaan-template`.
 
 ## Persiapan sebelum produksi
 
@@ -70,7 +70,7 @@ Setelah ide dipilih, sebelum membuat folder topik atau menyalin file, AI wajib m
 5. **Audit naskah master:** setelah keputusan rekomendasi selesai, periksa seluruh naskah terhadap skill naskah—akurasi, struktur, hook, alur, gaya tutur, ejaan, tanda baca, dan kelayakan suara—lalu finalkan.
 6. **Naskah TTS:** tetapkan voice, siapkan semua file provider, dan audit menggunakan skill audio-voice-over serta dokumentasi resmi provider. Selesaikan ini sebelum arahan visual.
 7. **Arahan produksi:** audit arahan-video.md memakai skill arahan video; setelah lulus, audit arahan-animasi.md memakai skill arahan animasi.
-8. **Dokumen pendukung dan audit akhir:** selesaikan teks subtitle/caption, metadata draft, dan T19. Jalankan /audit-konten sebagai gerbang terakhir setelah semua dokumen dan pemeriksaan skill selesai. Audit ini memeriksa dokumen; bukan tempat melakukan riset tambahan atau mengubah naskah.
+8. **Dokumen pendukung dan audit akhir:** selesaikan teks subtitle/caption dan metadata draft. Jalankan /audit-konten sebagai gerbang terakhir setelah semua dokumen dan pemeriksaan skill selesai. Audit ini memeriksa dokumen; bukan tempat melakukan riset tambahan atau mengubah naskah.
 9. **Generate dan editing:** setelah T09 LULUS, generate audio terlebih dahulu. Setelah audio final, generate visual/video, lalu lakukan editing/perakitan. Jangan generate untuk menguji draf atau arahan yang belum final.
 
 Jika naskah berubah setelah TTS atau arahan visual dibuat, buka kembali hanya task turunannya yang terdampak, sinkronkan artefak, dan audit ulang sebelum generate. Jangan menggunakan status LULUS lama untuk materi yang sudah berubah.
