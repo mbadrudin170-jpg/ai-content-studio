@@ -70,6 +70,10 @@ Jangan menimpa atau menghapus isi yang sudah ada. Tambahkan catatan baru di bawa
 - Jangan commit, push, atau memicu workflow dari command ini.
 - Jangan menyimpan token, password, atau secret pada command.
 
+## Instruksi tambahan: mencari sebanyak banyaknya
+
+Selama proses riset, agent wajib mencari sebanyak banyaknya di setiap langkah pencarian dan verifikasi. Tindakan mencari dilakukan sebagai bagian dari alur kerja command ini dan tidak dibatasi oleh jumlah pencarian atau jumlah sumber yang dibuka.
+
 ## Verifikasi dan laporan
 
 Sebelum selesai, pastikan:
