@@ -1,10 +1,10 @@
 ---
 name: naskah
 description: >-
-  Gunakan saat menyusun, menulis, meracik, merevisi, mengaudit, atau memeriksa naskah voice-over YouTube Shorts maupun video panjang legacy, termasuk mengolah bahan riset dan kerangka menjadi narasi serta menyiapkan naskah.md.
-  Skill ini mengatur workflow dari pemilihan poin penting, penentuan inti dan urutan cerita, pemilihan hook utama, evaluasi kebutuhan re-hook, perencanaan payoff, hingga audit hubungan rasa penasaran dengan jawabannya.
+  Gunakan saat menyusun, menulis, meracik, merevisi, mengaudit, atau memeriksa naskah voice-over YouTube Shorts maupun video panjang legacy, termasuk mengolah bahan riset dan kerangka menjadi narasi serta menyiapkan `naskah.md`.
+  Skill ini memandu pemilihan gagasan, sudut dan urutan cerita, hook, re-hook, payoff, serta pemeriksaan hubungan rasa penasaran dengan jawabannya.
+  Skill ini menjaga akurasi, gaya tutur friendly-natural, ritme, tanda baca, durasi, dan konsistensi naskah dengan kerangka serta riset; termasuk memperbaiki transisi yang terasa generik dan membangun ciri narasi melalui hubungan gagasan, bukan penggantian kata penghubung secara mekanis.
   Untuk Shorts, komposisi micro-storytelling dan label fungsi mengikuti kebutuhan cerita, bukan jumlah atau urutan tetap; label non-ucapan dihapus saat menyiapkan teks TTS.
-  Skill ini juga menjaga akurasi klaim, gaya tutur, ritme, tanda baca, durasi, serta konsistensi naskah dengan kerangka dan riset.
   Pengaturan voice, provider, dan tag audio mengikuti skill audio-voice-over.
 metadata:
   scope: khusus-repo
@@ -46,6 +46,8 @@ Untuk setiap naskah yang ditulis Kilo, gunakan gaya **friendly, natural, dan inf
 - **Sesuaikan emosi dengan topik:** cerita menarik boleh terasa antusias; topik serius tetap hangat, tenang, dan menghormati konteks. Tidak semua kalimat harus dramatis atau penuh penekanan.
 
 Friendly bukan berarti memakai bahasa gaul berlebihan, slang, candaan paksa, hiperbola, kalimat sok akrab, atau ungkapan sensasional. Natural juga bukan berarti menghilangkan ketepatan tata bahasa atau membuat kalimat asal-asalan. Hindari dua ekstrem: terlalu formal seperti laporan dan terlalu santai sampai mengurangi kredibilitas.
+
+**Pembeda transisi dan ciri khas narasi:** Jika pengguna menginginkan narasi yang tidak terdengar seperti kebiasaan umum kreator lain, jangan membangun pembeda hanya dengan menghindari satu kata penghubung lalu menggantinya satu-banding-satu dengan sinonim yang sama-sama lazim. Susun hubungan gagasannya terlebih dahulu—misalnya kontras, sebab-akibat, urutan, perubahan fokus, atau konsekuensi—lalu tentukan apakah hubungan itu perlu dinyatakan dengan kata penghubung atau sudah jelas dari susunan kalimat. Variasikan cara berpindah antargagasan dan ritme kalimat; jangan menciptakan satu frasa pengganti untuk diulang sebagai ciri khas. Kata penghubung yang disorot bukan larangan mutlak, tetapi jangan jadikan kata atau frasa populer sebagai penopang otomatis setiap transisi. Ciri khas narasi sebaiknya terasa dari keseluruhan alur dan cara informasi diperkenalkan, bukan hanya dari satu kata.
 
 **Uji sebelum final:** baca naskah seolah-olah sedang menjelaskan topik kepada seorang teman, bukan sedang membacakan tulisan. Periksa bukan hanya pilihan katanya, tetapi juga bentuk kalimat, transisi, dan cara informasi diperkenalkan. Jika terdengar seperti artikel, laporan, daftar fakta, atau buku pelajaran ketika diucapkan, susun ulang menjadi bahasa tutur yang lebih langsung dan akrab tanpa mengubah fakta. Jangan sekadar menambahkan kata "nah", "kok", "begini", atau penanda santai lain untuk membuatnya tampak friendly.
 

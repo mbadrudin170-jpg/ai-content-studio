@@ -80,6 +80,8 @@ Lengkapi setelah T04 (naskah master) final dan sebelum T09 (audit pra-generate).
 
 - **Eksplorasi re-hook berulang (28 Desember 2026):** pada percakapan, dicoba susunan dengan dua re-hook yang memiliki arah berbeda: re-hook pertama mempersempit rasa penasaran ke mekanisme generator, lalu penjelasannya memberi kemajuan; re-hook berikutnya menggeser fokus ke perbedaan cara pembangkit lain menghasilkan listrik. Pembelajaran ini ditambahkan ke skill naskah sebagai kriteria opsional: re-hook berulang harus mengembangkan rasa penasaran ke dimensi lain yang masih terkait, bukan mengulang pertanyaan yang sama. Jumlah dua re-hook tidak dijadikan pola wajib. Naskah master, kerangka, file TTS, dan arahan produksi tidak diubah; T04 tetap tertunda.
 
+- **Pembeda transisi (28 Desember 2026):** pengguna menilai kata penghubung “tapi” sudah umum dipakai kreator dan meminta ciri narasi yang lebih berbeda. Prinsip yang disetujui: pembeda dibangun dari hubungan gagasan, alur perpindahan, variasi bentuk transisi, dan ritme; bukan dengan melarang satu kata atau menggantinya secara mekanis dengan sinonim populer. Panduan ini diterapkan pada Skill `naskah`. Naskah master, kerangka, file TTS, dan arahan produksi tidak diubah; dampak penerapannya pada naskah berikutnya belum diuji. T04 tetap tertunda karena keputusan pengayaan faktual terpisah masih diperlukan.
+
 ## Aturan Penggunaan
 
 1. Kerjakan task mengikuti urutan dan dependensi pada skill `manajemen-task-konten`.
