@@ -7,20 +7,20 @@
 - **Format:** YouTube Shorts mandiri
 - **Folder:** video_short/edukasi/bagaimana-listrik-dihasilkan
 - **Peta task aktif:** T00–T08 dan T16. Produksi media, editing, dan publikasi berada di luar peta task.
-- **Status keseluruhan:** BERJALAN
-- **Task berikutnya:** T04 — audit ulang naskah.md setelah revisi penjelasan turbin air, lalu selaraskan T06–T08 dan T16 yang terdampak.
-- **Task terhambat:** T04 menunggu audit ulang; T06–T08 dan T16 perlu diselaraskan setelah T04 selesai.
+- **Status keseluruhan:** SELESAI — seluruh task dokumen aktif T00–T08 dan T16 terpenuhi; produksi media dan publikasi berada di luar peta task.
+- **Task berikutnya:** Produksi media (di luar peta task ini), jika akan dilanjutkan.
+- **Task terhambat:** Tidak ada task dokumen aktif yang terhambat.
 - **Dibuat:** 2026-12-27
 - **Terakhir diperbarui:** 28 Desember 2026 (Asia/Jakarta)
 
 ## Brief Singkat
 
-- **Tujuan video:** [isi]
-- **Audiens:** [isi]
-- **Sudut cerita:** [isi]
-- **Satu pesan utama:** [isi]
-- **Payoff yang harus diterima penonton:** [isi]
-- **Batasan atau keputusan penting:** [isi]
+- **Tujuan video:** Menjelaskan bagaimana beberapa sumber energi diubah menjadi listrik dan disalurkan ke rumah.
+- **Audiens:** Penonton umum tanpa latar belakang teknik elektro.
+- **Sudut cerita:** Menelusuri perubahan putaran turbin menjadi listrik, lalu membandingkannya dengan panel surya.
+- **Satu pesan utama:** Sumber energi berbeda dapat diubah menjadi listrik melalui proses yang berbeda.
+- **Payoff yang harus diterima penonton:** Panas, air, angin, dan cahaya matahari dapat menghasilkan listrik melalui teknologi masing-masing.
+- **Batasan atau keputusan penting:** Tidak menyamakan semua desain generator; tidak menambahkan angka teknis atau klaim bauran energi tanpa sumber.
 
 ## Daftar Task
 
@@ -32,12 +32,12 @@ Status menggambarkan penyelesaian pekerjaan dokumen/keputusan sesuai kriteria sk
 | `T01` | Brief, audiens, dan sudut cerita | **SELESAI** | Brief dan sudut cerita tercatat pada kerangka.md. |
 | `T02` | Riset awal, tambahan, dan pengayaan temuan | **SELESAI** | Putaran riset awal dan tambahan pascadraf tercatat di riset-sumber.md; batas klaim didukung EIA dan OpenStax. |
 | `T03` | Kerangka cerita | **SELESAI** | kerangka.md tersedia dan mengikuti alur naskah. |
-| `T04` | Draf, rekomendasi, dan audit naskah master | **PERLU AUDIT** | naskah.md memiliki 8 segmen dan 227 kata; segmen [PENUTUP] ditambahkan setelah pemeriksaan sebelumnya, sehingga audit naskah perlu diulang. |
+| `T04` | Draf, rekomendasi, dan audit naskah master | **SELESAI** | Naskah master final berisi tujuh segmen dan 241 kata; penutup yang mengulang payoff dihapus, klaim diperiksa terhadap riset, dan alur tetap utuh. |
 | `T05` | Konsep audio dan keputusan voice | **SELESAI** | konsep-audio.md mencatat Gero sebagai voice yang disetujui. |
-| `T06` | Penyiapan input TTS | **PERLU AUDIT** | Input Google AI Studio dan ElevenLabs perlu dicocokkan ulang setelah audit T04. |
-| `T07` | Penyusunan storyboard | **PERLU AUDIT** | arahan-video.md perlu diselaraskan dengan naskah terbaru. |
-| `T08` | Penyusunan arahan animasi/audio | **PERLU AUDIT** | arahan-animasi.md perlu diselaraskan dengan arahan video terbaru. |
-| `T16` | Metadata publikasi | **PERLU AUDIT** | metadata-publikasi.md perlu diperiksa kembali terhadap naskah terbaru, terutama estimasi durasi dan caption bila terdampak. |
+| `T06` | Penyiapan input TTS | **SELESAI** | Tujuh bagian Text AI Studio dan narasi ElevenLabs cocok persis dengan tujuh segmen naskah master setelah tag delivery diabaikan. Audio aktual belum dibuat/didengar. |
+| `T07` | Penyusunan storyboard | **SELESAI** | Tujuh kutipan voice cocok dengan naskah master; adegan penutup terpisah dihapus, jumlah adegan dan arahan visual diselaraskan. Pemilihan aset aktual berada di luar task dokumen. |
+| `T08` | Penyusunan arahan animasi/audio | **SELESAI** | Arahan gerak/audio mengikuti tujuh adegan storyboard; instruksi jumlah adegan dan akhir musik diselaraskan. Media aktual belum dibuat atau diuji. |
+| `T16` | Metadata publikasi | **SELESAI** | Metadata tetap sesuai dengan naskah final; caption disusun ulang menjadi 241 kata dalam 61 unit maksimal empat kata. Timestamp tetap menunggu audio final. |
 ## Aturan Status
 
 - **BELUM DIMULAI:** pekerjaan belum dimulai atau dependensi belum tersedia.
@@ -51,13 +51,15 @@ Status menggambarkan penyelesaian pekerjaan dokumen/keputusan sesuai kriteria sk
 Tidak ada status LULUS atau BELUM DIVERIFIKASI dalam peta task. Status task tidak digunakan untuk menilai media hasil produksi.
 ## Catatan Progres
 
+- **Audit ulang dan sinkronisasi (28 Desember 2026):** Pengguna menyetujui penghapusan segmen [PENUTUP] karena mengulang [PAYOFF-UTAMA]. Naskah final kini tujuh segmen; kedua input TTS, tujuh adegan storyboard, arahan gerak/audio, metadata, dan caption telah diselaraskan. Caption diperbarui dari narasi final; tidak ada timestamp karena audio aktual belum tersedia. T04, T06, T07, T08, dan T16 SELESAI untuk artefak dokumen. Tidak ada klaim riset baru; K5 tetap mendukung penjelasan turbin air. Audio/video aktual belum dibuat, didengar, ditonton, atau diuji.
+
 > Catatan progres lama di bawah adalah riwayat, bukan ketentuan aktif. Peta aktif hanya T00–T08 dan T16; audit media, pengujian audio, dan verifikasi aset bukan gerbang produksi.
 
 
 - **Penghambat saat ini:** Footage aktual belum dipilih dan lisensinya belum diverifikasi; aset eksternal wajib diperiksa sebelum digunakan pada produksi visual.
 - **Keputusan yang ditunggu:** Tidak ada keputusan voice yang tertunda; Gero sudah dipilih dan disetujui. Model TTS akan mengikuti pilihan pada saat generate.
 - **Lokasi aset produksi lokal:** [belum ditentukan]
-- **Catatan perubahan:** Revisi 28 Desember 2026 pada [RE-HOOK] memperjelas bahwa putaran turbin air menggerakkan generator; redaksi diselaraskan pada naskah, kerangka, kedua input TTS, storyboard, dan caption. Klaim didukung K5 di riset-sumber.md; riset tidak diubah. T04 dan task turunan yang terdampak tetap PERLU AUDIT. Audit dan putaran riset tambahan 28 Desember 2026. Riset awal K1–K8 tetap didukung; T02 kini SELESAI setelah draf diperiksa ulang bersama gudang-riset.md dan sumber relevan dibuka langsung. K9–K13 ditambahkan pada riset-sumber.md: generator mengubah energi, magnet diam relatif kumparan tidak menginduksi arus, laju gerak relatif memengaruhi emf pada eksperimen sederhana, konfigurasi rotor/stator memiliki variasi, dan keluaran tidak dapat diprediksi hanya dari ukuran rotor. OpenStax memperjelas bahwa fluks magnetik mencakup medan, luas loop, dan orientasi; sehingga klaim ukuran rotor tidak boleh dibuat mutlak. Daftar situs terpercaya ditambah OpenStax dan Integrated Publishing/NEETS dalam daftar verifikasi. Rekomendasi pengayaan satu kalimat tentang magnet bukan sumber listrik mandiri sudah disiapkan, tetapi naskah tidak diubah dan keputusan menunggu pengguna pada T04. Naskah 144 kata cocok dengan kerangka dan estimasi storyboard 70 detik; teks narasi pada master, AI Studio, ElevenLabs, dan kutipan storyboard cocok setelah label fungsi dihapus. Konsep audio awalnya memuat lima kandidat yang menunggu pilihan; keputusan dan status terbaru dicatat pada progres pemilihan voice 28 Desember 2026. Arahan video memiliki cakupan adegan dan batas fakta yang baik, tetapi gagal kelengkapan prompt per adegan. Arahan animasi/audio masih berupa prinsip umum, belum menjadi rencana per adegan yang dapat dijalankan. Metadata masih DRAFT; tag generik tidak cocok dengan aturan tag opsional, tetapi skill metadata juga memiliki konflik internal antara ketentuan tag wajib dan opsional. Playlist Edukasi tersedia tetapi belum dipilih, dan caption belum dibuat. T19 tetap SELESAI. Tidak ada media audio/visual yang diperiksa atau dihasilkan; status – tidak diubah oleh pekerjaan T02 ini. Berkas naskah/kerangka produksi tidak diubah.
+- **Catatan perubahan:** Revisi 28 Desember 2026 pada [RE-HOOK] memperjelas bahwa putaran turbin air menggerakkan generator; klaim didukung K5 di riset-sumber.md. Audit berikutnya menghapus [PENUTUP] karena mengulang payoff, lalu menyelaraskan naskah, kerangka, kedua input TTS, storyboard tujuh adegan, arahan animasi/audio, metadata, dan caption. Riset tidak diubah karena tidak ada klaim faktual baru. T04, T06, T07, T08, dan T16 telah diperiksa ulang setelah penutup dihapus dan seluruh dokumen turunan diselaraskan; seluruh task dokumen aktif SELESAI. Audit dan putaran riset tambahan 28 Desember 2026. Riset awal K1–K8 tetap didukung; T02 kini SELESAI setelah draf diperiksa ulang bersama gudang-riset.md dan sumber relevan dibuka langsung. K9–K13 ditambahkan pada riset-sumber.md: generator mengubah energi, magnet diam relatif kumparan tidak menginduksi arus, laju gerak relatif memengaruhi emf pada eksperimen sederhana, konfigurasi rotor/stator memiliki variasi, dan keluaran tidak dapat diprediksi hanya dari ukuran rotor. OpenStax memperjelas bahwa fluks magnetik mencakup medan, luas loop, dan orientasi; sehingga klaim ukuran rotor tidak boleh dibuat mutlak. Daftar situs terpercaya ditambah OpenStax dan Integrated Publishing/NEETS dalam daftar verifikasi. Rekomendasi pengayaan satu kalimat tentang magnet bukan sumber listrik mandiri sudah disiapkan, tetapi naskah tidak diubah dan keputusan menunggu pengguna pada T04. Naskah 144 kata cocok dengan kerangka dan estimasi storyboard 70 detik; teks narasi pada master, AI Studio, ElevenLabs, dan kutipan storyboard cocok setelah label fungsi dihapus. Konsep audio awalnya memuat lima kandidat yang menunggu pilihan; keputusan dan status terbaru dicatat pada progres pemilihan voice 28 Desember 2026. Arahan video memiliki cakupan adegan dan batas fakta yang baik, tetapi gagal kelengkapan prompt per adegan. Arahan animasi/audio masih berupa prinsip umum, belum menjadi rencana per adegan yang dapat dijalankan. Metadata masih DRAFT; tag generik tidak cocok dengan aturan tag opsional, tetapi skill metadata juga memiliki konflik internal antara ketentuan tag wajib dan opsional. Playlist Edukasi tersedia tetapi belum dipilih, dan caption belum dibuat. T19 tetap SELESAI. Tidak ada media audio/visual yang diperiksa atau dihasilkan; status – tidak diubah oleh pekerjaan T02 ini. Berkas naskah/kerangka produksi tidak diubah.
 
 - **Masukan gaya tutur (28 Desember 2026):** draf awal dinilai belum cukup friendly karena masih terasa seperti penjelasan buku pelajaran. Skill `naskah` diperkuat dengan uji bahasa tutur yang memeriksa bentuk kalimat, transisi, pengenalan istilah teknis, dan pembacaan keras; referensi `template/video_short/referensi-gaya-tutur.md` kini ditautkan sebagai contoh karakter penyampaian, bukan pola yang harus disalin. Versi revisi friendly baru ditampilkan di percakapan dan belum diterapkan ke `naskah.md`; `kerangka.md`, file TTS, dan arahan produksi belum diubah. Status T04 tetap tertunda menunggu keputusan final atas naskah dan usulan pengayaan faktual.
 
