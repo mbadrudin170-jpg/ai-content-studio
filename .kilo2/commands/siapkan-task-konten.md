@@ -48,7 +48,7 @@ Sebelum menyalin file, pastikan skill pemeliharaan-template telah memeriksa selu
 1. Baca file secara lengkap.
 2. Pertahankan status, brief, keputusan, bukti, dan catatan pengguna.
 3. Jangan mengganti seluruh file dengan template. Tambahkan task yang benar-benar hilang tanpa menghapus catatan lama, termasuk baris T19 dan bagian Strategi Respons Penonton.
-4. Jika struktur berbeda dari T00–T19, petakan informasi terlebih dahulu dan jelaskan perbedaannya.
+4. Jika struktur berbeda dari T00–T09 dan T11–T19, petakan informasi terlebih dahulu dan jelaskan perbedaannya.
 5. Selalu ubah T11 dan T15 menjadi `TIDAK BERLAKU` dengan alasan Kilo tidak memeriksa audio/video. Ubah T13 menjadi penyiapan/pemeriksaan teks subtitle saja, tanpa sinkronisasi media. Pertahankan status dan catatan task lainnya.
 6. Ubah status SELESAI hanya setelah konfirmasi pengguna atau bukti teks yang memang dapat diperiksa Kilo.
 
