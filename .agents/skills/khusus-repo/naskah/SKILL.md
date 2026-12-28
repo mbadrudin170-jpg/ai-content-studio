@@ -83,6 +83,20 @@ Friendly bukan berarti memakai bahasa gaul berlebihan, slang, candaan paksa, hip
 - Lakukan uji dengar tanpa bantuan visual: setelah mendengar sekali, apakah orang awam dapat menjelaskan kembali apa yang bergerak/berubah, apa penyebabnya, dan apa hasilnya? Tandai istilah, kata ganti, atau lompatan proses yang membuat pendengar harus menebak; lalu perbaiki sebelum final.
 - Jangan menganggap istilah sudah dipahami hanya karena pernah dijelaskan. Periksa apakah penjelasannya sendiri memakai jargon baru, terlalu abstrak, atau terlalu padat untuk ditangkap dalam sekali dengar.
 
+## Kesetiaan pada makna, bukan redaksi riset
+
+Riset menetapkan batas kebenaran informasi, bukan bentuk kalimat yang harus ditiru. **Naskah tidak wajib memakai kata, istilah, susunan kalimat, atau bahasa baku yang sama dengan sumber.** Penulis bebas menerjemahkan penjelasan akademis menjadi bahasa percakapan yang sederhana dan mudah dipahami saat didengar, selama makna faktualnya tetap setara.
+
+- Verifikasi apakah inti pernyataan dalam naskah benar-benar didukung sumber; jangan mensyaratkan sumber memakai redaksi yang sama atau mencari kutipan yang identik dengan kalimat narasi.
+- Ubah istilah teknis menjadi penjelasan sehari-hari bila maknanya dapat dipertahankan. Jika istilah penting untuk pemahaman berikutnya, sebutkan setelah gambaran sederhananya.
+- Kalimat boleh dipecah, digabung, dipindah, dipadatkan, atau dijelaskan ulang. Urutan narasi juga boleh berbeda dari urutan sumber jika alur baru tetap akurat dan konteks penting tidak hilang.
+- Penyederhanaan boleh menghilangkan kerumitan bahasa, bukan syarat, batasan, ukuran, pelaku, waktu, tingkat kepastian, atau hubungan sebab-akibat yang mengubah arti klaim.
+- Analogi dan contoh ilustratif boleh dipakai untuk membantu pemahaman. Jangan menyajikannya sebagai kejadian atau bukti nyata; jelaskan batas analogi jika berisiko membuat pendengar salah memahami proses.
+- Bedakan klaim faktual baru dari parafrasa penjelas. Klaim faktual baru tetap perlu bukti; parafrasa tidak memerlukan sumber dengan redaksi identik, tetapi harus dapat ditelusuri ke bukti yang mendukung maknanya.
+- Jika satu kalimat sederhana memuat beberapa pernyataan faktual, periksa masing-masing maknanya. Jika kalimat terlalu sulit disederhanakan tanpa kehilangan ketepatan, pecah menjadi beberapa kalimat atau beri konteks, bukan kembali ke bahasa akademis yang kaku.
+
+**Uji akhir:** apakah orang awam dapat memahami penjelasan setelah mendengarnya sekali, dan apakah penjelasan itu tetap menyampaikan hal yang sama dengan bukti? Jika ya, redaksi percakapan tersebut layak digunakan meskipun tidak menyerupai bahasa sumber.
+
 Untuk naskah Shorts, gunakan `template/video_short/referensi-gaya-tutur.md` sebagai contoh rasa bahasa bila file tersedia. Ambil karakter penyampaian yang akrab, percakapan, dan informatif; jangan menyalin kalimat, kata khas, susunan segmen, atau gaya kasualnya secara mekanis. Referensi tersebut bukan sumber fakta dan bukan pola wajib untuk semua topik.
 
 ## Format wajib `naskah.md` untuk penulis dan Claude
