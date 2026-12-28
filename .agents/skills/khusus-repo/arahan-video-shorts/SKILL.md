@@ -1,7 +1,7 @@
 ---
 name: arahan-video-shorts
 description: >-
-  Skill ini mengatur pembuatan, pemeriksaan, dan revisi berkas `arahan-video.md` untuk YouTube Shorts mandiri di folder `video_short/`. Berkas ini menyusun storyboard visual per adegan dengan kutip voice persis dari `naskah.md`, pemicu foto/peta/diagram, teks layar, dan batasan visual agar konsisten dengan naskah final dan riset. Setiap elemen gerak dan animasi harus menggunakan gaya 3D atau 2,5D. Karakter manusia 3D wajib dibangun dengan edge loop di sendi, referensi multi-sudut, dan tidak boleh menggunakan silinder tunggal agar tidak berbentuk kapsul. Pemicu: saat menyusun, memeriksa, atau merevisi `arahan-video.md` setelah naskah dan TTS final, sebelum langkah arahan animasi/audio (T07 dalam alur produksi Shorts). Cakupan: header status, referensi aset, prinsip visual, karakter manusia 3D, pemetaan adegan, dan checklist pemeriksaan sinkronisasi. Tidak mencakup musik, ambience, SFX, mixing, atau gerak animasi (kewajiban `arahan-animasi-shorts`), serta tidak mencakup produksi video panjang (`video_panjang/`).
+  Skill ini mengatur pembuatan, pemeriksaan, dan revisi berkas `arahan-video.md` untuk YouTube Shorts mandiri di folder `video_short/`. Berkas ini disusun sebagai prompt untuk Claude AI: instruksi langsung, terstruktur, dan dapat dijalankan, dengan storyboard visual per adegan, kutip voice persis dari `naskah.md`, pemicu foto/peta/diagram, teks layar, dan batasan visual agar konsisten dengan naskah final dan riset. Setiap elemen gerak dan animasi harus menggunakan gaya 3D atau 2,5D. Karakter manusia 3D wajib dibangun dengan edge loop di sendi, referensi multi-sudut, dan tidak boleh menggunakan silinder tunggal agar tidak berbentuk kapsul. Setiap prompt wajib menyertakan informasi format/ukuran layar (vertikal atau horizontal) agar Claude tahu orientasi yang harus dibuat. Pemicu: saat menyusun, memeriksa, atau merevisi `arahan-video.md` setelah naskah dan TTS final, sebelum langkah arahan animasi/audio (T07 dalam alur produksi Shorts). Cakupan: header status, referensi aset, prinsip visual, karakter manusia 3D, pemetaan adegan, dan checklist pemeriksaan sinkronisasi. Tidak mencakup musik, ambience, SFX, mixing, atau gerak animasi (kewajiban `arahan-animasi-shorts`), serta tidak mencakup produksi video panjang (`video_panjang/`).
 metadata:
   scope: khusus-repo
   category: video-production
@@ -63,6 +63,16 @@ Sumber: dokumentasi edge loop Blender 5.4 Manual dan panduan pemodelan manusia 3
 - Gaya visual harus mendukung emosi narasi dan tidak boleh bersaing dengan narasi suara.
 - Bagian ini wajib diisi untuk setiap `arahan-video.md`; kosongkan dengan "Tidak ada gaya khusus" hanya jika benar-benar tidak ada perlakuan visual tertentu.
 
+## Berkas adalah Prompt untuk Claude AI
+
+Berkas `arahan-video.md` wajib disusun sebagai prompt untuk Claude AI, bukan sekadar catatan produksi:
+
+- Instruksi langsung, terstruktur, dan dapat dijalankan oleh Claude tanpa penafsiran tambahan.
+- Setiap adegan memiliki fungsi, rentang waktu, kutip voice persis, subjek, aksi, latar, kamera, transisi, dan prompt gambar/video yang jelas.
+- Setiap prompt wajib menyertakan informasi format/ukuran layar (vertikal 9:16 atau horizontal) agar Claude tahu orientasi yang harus dibuat.
+- Hindari kalimat ambigu atau terlalu umum; gunakan spesifikasi visual yang dapat dieksekusi langsung.
+- Jika ada elemen yang bergantung pada aset eksternal (foto, peta, diagram), sebutkan path aset yang sudah dicatat agar Claude dapat mereferensikannya.
+
 ## Pemetaan adegan
 
 ### Adegan 1 — [Fungsi adegan]
@@ -122,3 +132,4 @@ Sumber: dokumentasi edge loop Blender 5.4 Manual dan panduan pemodelan manusia 3
 - Format layar adalah vertikal 9:16 untuk YouTube Shorts.
 - Semua hasil media (gambar, audio, animasi, render) disimpan di luar repository.
 - Pemeriksaan media aktual dilakukan pengguna/operator atau alat yang mampu; Kilo hanya menilai dokumen teks.
+- Berkas `arahan-video.md` wajib berupa prompt untuk Claude AI: instruksi langsung, terstruktur, dan dapat dijalankan, dengan informasi format/ukuran layar (vertikal 9:16 atau horizontal) agar Claude tahu orientasi yang harus dibuat.
