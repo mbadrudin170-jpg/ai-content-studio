@@ -58,11 +58,11 @@ YouTube Shorts.
 
 ## Durasi perkiraan
 
-Sekitar 90–100 detik, mengikuti estimasi kerangka dan rentang adegan storyboard (0–98 detik). Ini masih perkiraan berdasarkan dokumen produksi, bukan durasi audio/video final.
+Sekitar 90–98 detik, mengikuti estimasi kerangka dan rentang adegan storyboard (0–98 detik). Ini masih perkiraan berdasarkan dokumen produksi, bukan durasi audio/video final.
 
 ## Caption
 
-Teks caption pra-produksi tersedia di `subtitle-caption.md`: 258 kata, 65 unit, maksimal empat kata per baris. Teks, urutan, ejaan, dan tanda baca telah dicocokkan dengan naskah master serta kedua file TTS.
+Teks caption pra-produksi tersedia di `subtitle-caption.md`: 241 kata, 61 unit, maksimal empat kata per baris. Teks, urutan, ejaan, dan tanda baca telah dicocokkan dengan naskah master serta kedua file TTS setelah segmen penutup berulang dihapus.
 
 **Posisi caption ditetapkan:** untuk Shorts, gunakan zona 30–40% bagian terbawah frame. Timestamp dan sinkronisasi tetap menunggu audio final; posisi final harus menghindari tombol/UI platform dan objek utama.
 
