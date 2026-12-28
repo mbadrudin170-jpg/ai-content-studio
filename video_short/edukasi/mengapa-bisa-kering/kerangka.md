@@ -48,7 +48,7 @@
 |---|---|---|---|---|
 | 1. **[HOOK]** | Membuka paradoks yang dekat dengan pengalaman sehari-hari. | Hujan turun, tetapi sumur tetap bisa kering. | Membuka pertanyaan utama yang dijawab sepanjang video. | Pertanyaan pembuka; makna sumur kering dijelaskan melalui C-014. |
 | 2. **[KONTEKS]** | Menunjukkan bahwa air hujan tidak semuanya masuk ke tanah. | Sebagian air mengalir di permukaan, sedangkan sebagian lainnya meresap. | Memberi alasan pertama mengapa hujan tidak otomatis mengisi air tanah. | C-004, C-006; S-02, S-05. |
-| 3. **[REVEAL]** | Memperlihatkan bahwa meresap ke tanah belum sama dengan mengisi akuifer. | Sebagian air tetap di lapisan tanah atas, digunakan tanaman, atau kembali ke udara. Hanya sebagian bergerak lebih dalam dan mengisi lapisan tanah/batuan yang menyimpan serta mengalirkan air (akuifer). | Menambahkan pemahaman: air yang masuk ke tanah belum tentu mencapai tempat air tanah tersimpan. | C-007, C-010; S-02, S-06, S-13. |
+| 3. **[REVEAL]** | Memperlihatkan bahwa meresap ke tanah belum sama dengan mengisi akuifer. | Sebagian air tetap di lapisan tanah atas, digunakan tanaman, atau kembali ke udara. Sebagian lainnya bergerak lebih dalam dan masuk ke lapisan tanah atau batuan yang dapat menyimpan sekaligus mengalirkan air (akuifer). | Menambahkan pemahaman: air yang masuk ke tanah belum tentu mencapai tempat air tanah tersimpan. | C-007, C-010; S-02, S-06, S-13. |
 | 4. **[RE-HOOK]** | Membuka konflik kedua setelah penonton memahami proses pengisian. | Air yang sudah mencapai akuifer pun masih dapat berkurang. | Menggeser rasa penasaran dari perjalanan air hujan ke pengambilan air tanah. | C-011, C-015; S-07, S-11–S-13. |
 | 5. **[ESKALASI]** | Menjelaskan bagaimana pengambilan air memperbesar masalah. | Jika pemompaan berlangsung lebih cepat daripada pengisian kembali, muka air tanah dapat turun. | Menyiapkan penjelasan konkret tentang mengapa pompa tidak lagi memperoleh air. | C-011, C-015; S-07, S-11–S-13. |
 | 6. **[PAYOFF UTAMA]** | Menjawab arti sumur kering secara operasional. | Ketika muka air turun melewati posisi tempat pompa mengambil air, pompa tidak dapat menjangkaunya. Sumur dapat berhenti mengeluarkan air; hal ini tidak otomatis berarti seluruh akuifer kosong. | Membayar hook sekaligus meluruskan kesalahpahaman tentang sumur kering. | C-014, C-015; S-12, S-14. |
@@ -93,7 +93,7 @@ Bagian ini hanya jangkar visual tingkat konsep, bukan storyboard final atau prom
 
 ## 7. Perkiraan ritme dan durasi
 
-- **Perkiraan rancangan:** sekitar 60 detik pada tempo sekitar 150 kata per menit; durasi aktual mengikuti tempo voice-over dan jeda.
+- **Perkiraan rancangan:** sekitar 75 detik pada tempo sekitar 150 kata per menit; durasi aktual mengikuti tempo voice-over dan jeda.
 - Hook harus langsung masuk ke pertanyaan utama dalam 0–3 detik sesuai standar umum Shorts.
 - Penjelasan infiltrasi dan akuifer menjadi inti; jangan memperpanjangnya dengan tabel angka uji tanah.
 - Bagian eskalasi pemompaan harus punya ruang yang cukup agar hubungan sebab-akibat dapat dipahami.
@@ -105,7 +105,7 @@ Bagian ini hanya jangkar visual tingkat konsep, bukan storyboard final atau prom
 |---|---|---|---|
 | [HOOK] | C-014 | S-14 | Hook berupa pertanyaan; jangan menggeneralisasi bahwa semua sumur kering karena penyebab yang sama. |
 | [KONTEKS] | C-004, C-006 | S-02, S-05 | Sebut sebagian air sebagai limpasan dan sebagian meresap; jangan menyatakan seluruh air hujan di permukaan kedap pasti langsung masuk sungai. |
-| [REVEAL] | C-007, C-010 | S-02, S-06, S-13 | Air yang meresap tidak otomatis menjadi air sumur. Sebagian berada di tanah dangkal dan digunakan tanaman atau kembali ke atmosfer; sebagian lain mencapai akuifer. Jangan menggambarkan vegetasi sebagai jaminan peningkatan cadangan air tanah. |
+| [REVEAL] | C-007, C-010 | S-02, S-06, S-13 | Air yang meresap tidak otomatis menjadi air sumur. Sebagian berada di tanah dangkal dan digunakan tanaman atau kembali ke atmosfer; sebagian lain bergerak lebih dalam dan mengisi akuifer. Jangan menggambarkan vegetasi sebagai jaminan peningkatan cadangan air tanah. |
 | [RE-HOOK] | C-011, C-015 | S-07, S-11–S-13 | Air tanah di akuifer dapat berkurang akibat pengambilan; jangan digeneralisasi ke semua lokasi atau semua akuifer. |
 | [ESKALASI] | C-011, C-015 | S-07, S-11–S-13 | Pemompaan yang melampaui pengisian kembali dapat menurunkan muka air tanah; bukan satu-satunya penyebab semua sumur kering. |
 | [PAYOFF UTAMA] | C-014, C-015 | S-12, S-14 | Sumur disebut kering ketika muka air turun di bawah posisi masuk pompa. Ini tidak otomatis berarti seluruh akuifer kosong; jangan menjanjikan kapan air akan pulih. |
