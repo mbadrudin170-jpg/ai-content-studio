@@ -1,57 +1,129 @@
-# Arahan Animasi — Kapal Kuno Vietnam Abad II–III Masehi
+# Arahan Animasi — Dua Lambung Kayu Kuno Ha Man
 
 ## Instruksi produksi
 
-Buat video YouTube Shorts vertikal 9:16 dengan durasi mengikuti audio final (perkiraan sekitar dua menit). Dokumen ini hanya mengatur perlakuan gerak dan audio pendukung; urutan visual, kutipan voice, pemilihan foto, serta pemicu visual utama mengikuti `arahan-video.md`.
+Buat video YouTube Shorts vertikal 9:16. Durasi akhir mengikuti audio final; perkiraan sekitar dua menit hanya acuan awal.
 
-**Gunakan foto yang sudah tersedia; jangan membuat ulang atau mengganti foto dengan gambar AI.** Referensi file:
-- Foto A: `asset/1R9BcDJHKEBCoUJWn0PT-H8xxCzf3yrxg7XobXRCDB0ifgJHnBzd2Grf5b46f6GszBFh3QRTanYWHWZ-nH1XALd4c6VQoEvYji20EY7Ho3f5ercUWWXuouKLDELTUJnrbDNJEI34tMi5WGelxd9hYlet6YI7JTqyGX0lD6g4ffU.jpeg`
-- Foto B: `asset/TusWVRaSOmyowemRQWPDKd2qwUPgNa1Xq3yc4A8z_T35p4PPBGhBhNjSDsGkDn6JqPFJW0355jt6MWKWr8SMeMGoMpsAXSpr3EwoCZt7iRFhB_13CihgSXiOqfXL2zK1nx-ZVQwTDklcBrH14mQWs526bwye72vj1aWe186wvi0jFbZjbNAMh0ozBTFWKkqT.jpeg`
+Dokumen ini mengatur gerak foto, diagram, transisi, musik, ambience, SFX, dan mixing. Urutan visual, pemilihan aset, teks layar, serta pemicu kemunculan setiap visual tetap mengikuti `arahan-video.md`. Jangan menggeser pemicu atau mengubah kutipan narasi.
 
-## Gerak foto dan elemen grafis
+Gunakan pendekatan dokumenter sederhana: foto asli, peta sederhana, diagram 2D yang sudah ditentukan di storyboard, dan gerak pan/zoom ringan. Tidak perlu membuat adegan 3D atau rekonstruksi kapal. Jangan generate media sebelum T09 berstatus LULUS.
 
-- **Foto A:** gunakan pan/zoom digital perlahan saat hook, re-hook, bukti, batas kepastian, dan payoff. Setiap kemunculan boleh memakai crop berbeda, tetapi jangan mengubah perspektif atau bentuk objek dengan generative fill.
-- **Foto B:** gunakan gerak pan/zoom yang lembut saat lokasi, pemeriksaan arkeologi, dan usulan perlindungan situs. Hindari gerakan kamera buatan yang membuat seolah-olah kamera bergerak di lokasi.
-- **Peta Bac Ninh:** animasikan penanda lokasi dan garis penunjuk sederhana. Jangan membuat rute pelayaran atau peta geografis historis yang tidak didukung sumber.
-- **Skema konstruksi:** tampilkan lapisan diagram secara bertahap saat narasi menjelaskan dasar kayu, papan sisi, lubang-purus, dan pasak. Pertahankan label "SKEMA PENJELASAN"; jangan meniru detail yang tidak tampak dalam foto sebagai bukti visual.
-- **Penanda dua struktur:** boleh menyorot masing-masing lambung pada Foto A secara bergantian. Jangan menghubungkan keduanya menjadi satu kapal atau menganimasikan keduanya bergerak sebagai ponton/kapal ganda.
-- **Teks angka dan istilah:** kemunculan teks singkat mengikuti frasa narator. Hindari efek berlebihan; teks hanya membantu penonton menangkap lokasi, estimasi masa, panjang, dan batas ketidakpastian.
-- **Tidak perlu membuat animasi fragmen tumbuhan, muatan kapal, upacara, atau kapal lengkap.** Folder aset tidak memiliki dokumentasi foto khusus untuk hal-hal tersebut dan fungsinya belum dipastikan.
+## Aset yang digunakan
+
+- **Foto A — dua struktur lambung kayu:** `asset/1R9BcDJHKEBCoUJWn0PT-H8xxCzf3yrxg7XobXRCDB0ifgJHnBzd2Grf5b46f6GszBFh3QRTanYWHWZ-nH1XALd4c6VQoEvYji20EY7Ho3f5ercUWWXuouKLDELTUJnrbDNJEI34tMi5WGelxd9hYlet6YI7JTqyGX0lD6g4ffU.jpeg`
+- **Foto B — pemeriksaan arkeologi:** `asset/TusWVRaSOmyowemRQWPDKd2qwUPgNa1Xq3yc4A8z_T35p4PPBGhBhNjSDsGkDn6JqPFJW0355jt6MWKWr8SMeMGoMpsAXSpr3EwoCZt7iRFhB_13CihgSXiOqfXL2zK1nx-ZVQwTDklcBrH14mQWs526bwye72vj1aWe186wvi0jFbZjbNAMh0ozBTFWKkqT.jpeg`
+
+Gunakan file tersebut langsung. Jangan menempelkan salinan gambar ke dokumen atau mengganti foto dengan gambar AI.
+
+## Gerak dan transisi per adegan
+
+Semua nomor adegan dan pemicu di bawah merujuk pada adegan dengan nomor sama di `arahan-video.md`. Gerak dimulai setelah visual tampil; jangan mengubah urutan atau durasi ucapan.
+
+### Adegan 1 — Hook | Foto A
+
+**Pemicu:** “Di dasar sebuah kolam ikan di Vietnam,”
+
+- Mulai dengan seluruh Foto A agar dua struktur lambung terlihat bersamaan.
+- Lakukan zoom-in perlahan dan sangat ringan; jaga kedua lambung tetap utuh di dalam frame sampai pertanyaan hook selesai.
+- Jangan membuat garis penghubung, efek bergerak, atau gerakan yang menyiratkan dua struktur sedang berlayar.
+
+### Adegan 2 — Lokasi dan penanggalan | Foto B dan peta
+
+**Pemicu Foto B:** “Temuan ini berada di Bac Ninh,”
+
+- Tampilkan Foto B dengan framing cukup lebar agar aktivitas pemeriksaan dan struktur yang sedang diukur tetap terlihat. Gunakan pan sangat ringan; jangan membuat gerakan kamera seolah-olah foto dokumentasi sedang direkam secara langsung.
+
+**Pemicu peta:** “kawasan pedalaman Delta Sungai Merah”
+
+- Munculkan peta secara sederhana melalui fade.
+- Animasi cukup berupa penanda Bac Ninh dan garis penunjuk lokasi. Jangan menambahkan rute pelayaran, batas wilayah historis, atau gerak perjalanan yang tidak didukung sumber.
+- Saat masuk ke ucapan “Penanggalan radiokarbon dari dua laboratorium independen,” pindah secara tenang ke teks estimasi umur sesuai `arahan-video.md`. Jangan membuat animasi angka seolah tanggalnya pasti.
+
+### Adegan 3 — Klasifikasi dan konstruksi | Foto A dan diagram
+
+**Pemicu Foto A:** “Institut Arkeologi Vietnam sementara mengklasifikasikannya sebagai perahu lesung dengan sisi papan yang ditinggikan.”
+
+- Tampilkan Foto A dengan gerak minimal sebagai konteks struktur asli.
+
+**Pemicu diagram:** “Artinya, bagian dasarnya dibuat dari batang kayu yang dikeruk.”
+
+- Ganti ke diagram penampang 2D yang sudah ditentukan di `arahan-video.md`, dengan label **SKEMA PENJELASAN**.
+- Tampilkan dasar kayu terlebih dahulu, kemudian sisi papan secara bertahap. Gerak hanya menjelaskan hubungan umum dasar dan sisi; jangan menambahkan jumlah papan, ukuran, bentuk penampang rinci, atau konstruksi yang tidak dinyatakan sumber.
+- Ketika narator menyebut “lubang dan purus” lalu “pasak kayu”, cukup munculkan/highlight label teks secara bergantian. Jangan menganimasikan bentuk sambungan, posisi purus, jumlah pasak, atau cara pemasangan secara rinci karena storyboard tidak menetapkan bentuk teknis spesifiknya.
+- Diagram tetap jelas sebagai ilustrasi penjelasan, bukan foto atau rekonstruksi autentik.
+
+### Adegan 4 — Re-hook dan interpretasi | Foto A
+
+**Pemicu:** “Tapi, teknik itu belum menjawab bentuk kapal sebenarnya.”
+
+- Kembalikan Foto A dalam tampilan lebar.
+- Sorot lambung pertama, kemudian lambung kedua secara bergantian memakai garis tepi tipis atau perubahan crop yang lembut.
+- Jangan menggambar penghubung antarlambung, menyatukan keduanya, atau membuat keduanya bergerak sebagai satu kapal/ponton.
+- Saat narator menyebut interpretasi ahli, cukup gunakan teks layar dari `arahan-video.md`; jangan munculkan ilustrasi ponton atau kapal berlambung ganda.
+
+### Adegan 5 — Fragmen tumbuhan | Foto A
+
+**Pemicu:** “Di dalam kedua lambung ditemukan lebih dari lima ribu fragmen biji, buah, dan bahan tumbuhan.”
+
+- Tampilkan kembali Foto A secara utuh atau hampir utuh dan tahan komposisi.
+- Gunakan teks layar sesuai `arahan-video.md`. Jangan zoom ke bagian dalam seolah fragmen tumbuhan tampak pada foto.
+- Jangan menambahkan animasi biji, buah, partikel tumbuhan, peti, atau muatan kapal.
+
+### Adegan 6 — Batas kepastian fungsi | Foto A
+
+**Pemicu:** “Fungsi kapal ini juga belum diketahui.”
+
+- Pertahankan Foto A dengan gerak nyaris diam.
+- Biarkan teks “Fungsi belum diketahui” tampil sederhana. Jangan gunakan ikon atau animasi ritual, agama, perdagangan, pelayaran, maupun peperangan.
+
+### Adegan 7 — Usulan perlindungan | Foto B
+
+**Pemicu:** “Tim peneliti mengusulkan perlindungan situs sebagai peninggalan arkeologi nasional.”
+
+- Tampilkan Foto B dengan framing lebar dan stabil.
+- Gunakan teks layar sesuai `arahan-video.md`. Hindari efek stempel, lencana, atau animasi pengesahan yang dapat memberi kesan status nasional/UNESCO sudah diberikan.
+
+### Adegan 8 — Payoff | Foto A
+
+**Pemicu:** “Jadi, teknik pembuatan kedua lambung mulai terungkap.”
+
+- Kembali ke Foto A. Mulai dari crop yang masih menampilkan kedua lambung, lalu zoom-out perlahan hingga keduanya terlihat utuh.
+- Tahan komposisi pada kalimat terakhir agar pertanyaan yang belum terjawab mendapat ruang.
+- Akhiri setelah kata-kata payoff selesai; jangan menambahkan visual kapal lengkap atau jawaban spekulatif.
 
 ## Musik latar
 
-- Karakter: instrumental ambient dokumenter, tenang, ingin tahu, sedikit misterius; hindari musik epik atau heroik.
-- Tempo: lambat hingga sedang, tanpa hentakan yang mengganggu artikulasi.
-- Mulai: sejak hook, volume rendah.
-- Perkembangan: sedikit naik saat re-hook tentang dua interpretasi, lalu kembali tenang pada batas kepastian.
-- Akhir: turunkan perlahan pada payoff; sisakan ruang untuk kalimat terakhir.
-- Musik tidak boleh memberi kesan bahwa fungsi kapal, bentuk lengkap, atau hubungan kedua lambung telah terpecahkan.
+- Gunakan satu musik instrumental ambient dokumenter yang tenang, ringan, dan sedikit membangun rasa ingin tahu.
+- Mulai sejak hook dengan intensitas rendah.
+- Naikkan intensitas sedikit pada adegan 4 ketika dua interpretasi disebut, tetapi hindari musik tegang, epik, atau dramatis yang menyiratkan misteri sudah terpecahkan.
+- Kembalikan musik ke suasana tenang pada adegan 5–7.
+- Turunkan perlahan menjelang payoff dan akhiri dengan fade setelah kalimat terakhir selesai.
+- Musik tidak boleh menutupi artikulasi narator.
 
 ## Ambience
 
-- Ambience lokasi penggalian sangat halus dan netral; tidak perlu menambahkan suara ombak, laut, kapal berlayar, atau sungai deras.
-- Ambience dapat muncul tipis pada adegan foto penggalian dan menghilang saat diagram teknis ditampilkan.
-- Jangan membuat ambience seolah-olah foto dokumentasi direkam langsung saat ini.
+**Tidak diperlukan.** Aset yang tersedia berupa foto dokumentasi, bukan rekaman suara lokasi. Ambience penggalian sintetis berisiko membuat foto tampak seperti rekaman langsung atau menambahkan suasana yang tidak terdokumentasi. Jangan menambahkan suara ombak, sungai deras, aktivitas penggalian, keramaian, atau suara kapal.
 
 ## Efek suara
 
-- SFX umum tidak wajib. Jika digunakan, batasi pada whoosh sangat lembut untuk transisi peta/diagram dan bunyi penekanan ringan saat label informasi muncul.
-- Tidak ada SFX yang harus mengikuti kata/frasa narator secara presisi pada rancangan saat ini.
-- Jangan menambahkan bunyi kayu dipukul, kapal bergerak, air, ritual, atau aktivitas pengangkutan seolah-olah itu kejadian yang diketahui.
-- Jika kelak SFX presisi ditambahkan, tentukan kata/frasa dan titik masuknya di `arahan-video.md`; file ini hanya menjelaskan aset, level, fade, dan mixing tanpa menggeser pemicu.
+**Tidak ada SFX wajib.** Gunakan transisi visual sederhana tanpa whoosh atau bunyi penekanan. Jangan menambahkan suara kayu dipukul, pasak dipasang, kapal bergerak, air, ritual, atau pengangkutan seolah kejadian tersebut diketahui.
+
+Jika kelak SFX yang terikat pada kata/frasa narator benar-benar diperlukan, pemicu dan titik masuknya harus ditetapkan lebih dulu di `arahan-video.md`. Dokumen ini hanya boleh menjelaskan realisasi teknis dan mixing tanpa menggeser pemicu tersebut.
 
 ## Sinkronisasi dan mixing
 
-- Ikuti urutan adegan 1–8 pada `arahan-video.md`; jangan mengubah urutan foto A dan B.
-- Pan/zoom foto dimulai setelah foto muncul dan bergerak perlahan selama narasi terkait. Jangan memotong foto sebelum informasi utama sempat dibaca.
-- Musik berada jauh di bawah narasi; ambience lebih rendah daripada musik. SFX, bila ada, hanya aksen singkat.
-- Tidak ada timestamp audio final sebelum voice-over selesai dibuat dan durasi aktual diketahui. Sesuaikan durasi transisi, gerak, serta fade setelah audio final tersedia.
-- Akhiri musik dan ambience dengan fade lembut setelah kalimat payoff selesai.
+- Ikuti pemicu kalimat pada `arahan-video.md`; nomor adegan di dokumen ini hanya mengatur gerak dan audio pendukung.
+- Gunakan potongan langsung atau crossfade sederhana. Hindari transisi panjang yang membuat foto dokumentasi tertahan terlalu lama atau menutupi informasi.
+- Narasi menjadi elemen audio utama. Musik harus jauh di bawah narasi dan diturunkan lagi saat artikulasi perlu lebih jelas.
+- Karena ambience dan SFX tidak diperlukan, jangan menambahkan track tersebut hanya untuk mengisi ruang audio.
+- Jangan menetapkan timestamp, durasi gerak, atau titik fade final sebelum audio voice-over tersedia. Setelah audio final dibuat, sesuaikan pergantian visual dengan jeda dan panjang ucapan tanpa mengubah urutan storyboard.
+- Akhiri musik setelah kalimat payoff selesai.
 
-## Batasan
+## Batasan produksi
 
-- Jangan mengubah, mengganti, atau mengarang isi foto A dan B.
-- Jangan menambahkan kapal lengkap, layar, dayung, awak, muatan, laut, atau adegan penggunaan kapal.
-- Jangan memberi kesan UNESCO atau status warisan nasional telah disahkan.
-- Jangan menganggap diagram sebagai foto asli atau bukti detail arkeologi.
-- Arahan ini tidak menyatakan media sudah digenerate, didengar, atau ditonton.
+- Jangan mengubah isi, bentuk, perspektif, atau konteks Foto A dan Foto B.
+- Jangan membuat ulang foto dokumentasi, kapal lengkap, layar, dayung, awak, muatan, laut, atau adegan penggunaan kapal.
+- Jangan menambahkan detail konstruksi yang tidak ditetapkan riset dan storyboard.
+- Jangan menampilkan fragmen tumbuhan, upacara, perdagangan, atau fungsi kapal sebagai fakta.
+- Jangan memberi kesan perlindungan nasional atau nominasi/pengakuan UNESCO sudah disahkan.
+- Arahan ini adalah rencana produksi tertulis; belum menyatakan audio, animasi, atau video telah dibuat maupun diperiksa.
