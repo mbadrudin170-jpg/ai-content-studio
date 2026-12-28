@@ -39,13 +39,15 @@ Berkas ini disusun sebagai prompt untuk Claude AI: instruksi langsung, terstrukt
 ### Adegan 1 — Hook
 **Kutipan voice:** "Di dasar sebuah kolam ikan di Vietnam, ditemukan dua struktur kayu berbentuk badan kapal. Masing-masing panjangnya lebih dari 16 meter. Keduanya tersusun hampir sejajar. Namun, apakah keduanya bagian dari satu kapal?"
 - **Pemicu Foto A:** “Di dasar sebuah kolam ikan di Vietnam,”. Tampilkan kedua struktur secara utuh.
+- **Animasi hook:** Gerakan 3D atau 2,5D menarik pada detik 0–3 untuk memikat perhatian penonton; dilarang visual statis, kosong, atau tidak berkaitan dengan hook.
 - Teks layar: “Dua struktur kayu kuno” dan “Masing-masing lebih dari 16 meter”.
 - Jangan tampilkan rekonstruksi kapal.
 
-### Adegan 2 — Lokasi dan penanggalan
+### Adegan 2 — Lokasi dan penanggalan (re-hook)
 **Kutipan voice:** "Temuan ini berada di Bac Ninh, wilayah pedalaman Vietnam. Para peneliti menguji kayunya dengan metode radiokarbon, yaitu cara memperkirakan usia bahan seperti kayu. Hasil dari dua laboratorium di Australia dan Jepang memperkirakan kayu itu berasal dari abad kedua hingga ketiga Masehi. Hasil tersebut diumumkan dalam konferensi arkeologi pada Desember 2026."
 - **Pemicu Foto B:** “Temuan ini berada di Bac Ninh,” sebagai dokumentasi pemeriksaan.
 - **Pemicu peta:** “wilayah pedalaman Vietnam.” Tandai Bac Ninh secara sederhana.
+- **Animasi re-hook:** Gerakan visual 3D atau 2,5D menarik untuk memikat kembali perhatian penonton setelah hook awal; dilarang visual statis.
 - Saat menyebut metode radiokarbon, tampilkan penjelasan singkat: “Uji untuk memperkirakan usia kayu”.
 - Teks umur: “Perkiraan usia kayu: abad II–III M”. Jangan menyebutnya tanggal pasti kapal.
 

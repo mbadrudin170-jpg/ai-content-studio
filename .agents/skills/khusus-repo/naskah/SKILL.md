@@ -213,7 +213,7 @@ Tanda baca berfungsi sebagai arahan pembacaan: jeda, intonasi, penekanan, arah p
 
 ## Konsistensi format label fungsi
 
-Label fungsi dalam `Naskah Berstruktur` harus menggunakan format yang konsisten dalam satu file `naskah.md`. Label multi-kata dapat ditulis dengan spasi (mis. `[BATAS KEPASTIAN]`), garis bawah (mis. `[BATAS_KEPASTIAN]`), atau tanda hubung (mis. `[BATAS-KEPASTIAN]`). Semua label dalam satu file harus menggunakan pemisah yang sama; jangan mencampur spasi, garis bawah, dan tanda hubung dalam satu file. Pilihan pemisah (spasi, garis bawah, atau tanda hubung) adalah keputusan yang harus konsisten dalam satu naskah; skill ini tidak memaksakan satu pemisah, tetapi memaksa konsistensi dalam satu naskah agar pemicu sinkronisasi dan kutipan arahan visual tidak ambigu.
+Label fungsi dalam `Naskah Berstruktur` harus menggunakan format yang konsisten dalam satu file `naskah.md`. Label multi-kata wajib menggunakan tanda hubung (`-`) sebagai pemisah, misal `[BATAS-KEPASTIAN]`, `[OPEN-LOOP]`, `[MINI-PAYOFF]`, `[PAYOFF-UTAMA]`. Spasi dan garis bawah (`_`) dilarang. Semua label dalam satu file harus menggunakan tanda hubung yang sama; jangan mencampur pemisah. Skill ini memaksakan tanda hubung agar pemicu sinkronisasi dan kutipan arahan visual tidak ambigu.
 
 Daftar label dan urutannya bukan pola wajib. Pilih, ulangi, gabungkan, atau lewati fungsi sesuai materi. Re-hook boleh muncul beberapa kali, termasuk setelah mini payoff atau payoff utama, hanya bila ada informasi baru yang benar-benar layak dibuka. Pastikan payoff utama tetap menyelesaikan janji utama; jangan membuka loop baru hanya untuk menunda penyelesaian.
 
@@ -436,9 +436,9 @@ Sebelum menandai naskah sebagai `NASKAH_FINAL`, verifikasi semua item berikut:
 - [ ] Label tidak dimasukkan ke teks provider TTS; semua baris label dibuang sebelum generate.
 
 **Label dan konsistensi**
-- [ ] Label yang digunakan berasal dari daftar standar: `[HOOK]`, `[OPEN LOOP]`, `[KONTEKS]`, `[RE-HOOK]`, `[REVEAL]`, `[MINI PAYOFF]`, `[ESKALASI]`, `[BUKTI]`, `[BATAS KEPASTIAN]`, `[PAYOFF UTAMA]`, `[PENUTUP]`.
+- [ ] Label yang digunakan berasal dari daftar standar: `[HOOK]`, `[OPEN-LOOP]`, `[KONTEKS]`, `[RE-HOOK]`, `[REVEAL]`, `[MINI-PAYOFF]`, `[ESKALASI]`, `[BUKTI]`, `[BATAS-KEPASTIAN]`, `[PAYOFF-UTAMA]`, `[PENUTUP]`.
 - [ ] Label kustom disengajakan agar tidak ambigu dengan sinkronisasi arahan visual.
-- [ ] Pemisah label (spasi, garis bawah, atau tanda hubung) konsisten dalam satu file; jangan mencampur.
+- [ ] Pemisah label wajib tanda hubung (`-`); spasi dan garis bawah (`_`) dilarang. Jangan mencampur pemisah dalam satu file.
 
 **Isi segmen**
 - [ ] Setiap segmen menambah fakta, konteks, bukti, konsekuensi, perubahan pemahaman, atau pertanyaan lanjutan yang relevan.
@@ -456,3 +456,9 @@ Sebelum menandai naskah sebagai `NASKAH_FINAL`, verifikasi semua item berikut:
 **CTA dan ajakan**
 - [ ] Tidak ada CTA lisan yang memutus alur narasi.
 - [ ] Jika ada CTA, itu satu kalimat, opsional, dan hanya bila alami menurut alur cerita.
+
+**Isi dan batasan naskah.md**
+- [ ] `naskah.md` hanya berisi kata-kata yang diucapkan; tidak ada catatan produksi, arahan visual/kamera, musik, efek suara, metadata, timestamp, atau tag audio di dalamnya.
+- [ ] Hal yang bukan ucapan (arahan visual, metadata, teks layar, catatan produksi) diletakkan di file terpisah (`arahan-video.md`, `naskah-generate-audio/`, dst.), bukan di `naskah.md`.
+- [ ] Default satu pembicara, Bahasa Indonesia, audiens umum, gaya tutur alami, kecuali pengguna menentukan lain.
+- [ ] Satu pesan utama per video; tidak mencampur banyak pesan ke satu Shorts.

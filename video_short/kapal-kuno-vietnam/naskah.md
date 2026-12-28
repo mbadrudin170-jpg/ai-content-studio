@@ -15,11 +15,11 @@ Teknik pembuatannya mulai terlihat. Namun, bentuk dan hubungan kedua struktur in
 [BUKTI]
 Di dalam kedua struktur ditemukan lebih dari lima ribu potongan biji, buah, dan bahan tumbuhan. Namun, temuan itu belum membuktikan bahwa kedua struktur tersebut pernah dipakai untuk mengangkut barang.
 
-[BATAS KEPASTIAN]
+[BATAS-KEPASTIAN]
 Kegunaan kapal ini juga belum diketahui. Ada dugaan kapal tersebut dipakai untuk upacara atau kegiatan keagamaan, tetapi dugaan itu belum terbukti.
 
-[KONTEKS TAMBAHAN]
+[KONTEKS]
 Para peneliti mengusulkan agar lokasi penemuan ini dilindungi sebagai peninggalan sejarah nasional. Penelitian lanjutan diharapkan bisa mendukung pengajuan situs ke daftar Warisan Dunia UNESCO. Namun, pengakuan resmi belum diberikan.
 
-[PAYOFF UTAMA]
+[PAYOFF-UTAMA]
 Jadi, kita mulai mengetahui cara dasar kedua struktur ini dibuat. Tetapi, apakah keduanya memang bagian dari satu kapal, dan seperti apa bentuk lengkapnya, masih belum terjawab.

@@ -89,7 +89,10 @@ Untuk video short, setiap topik wajib memiliki file berikut agar konsisten:
 - `generate-video/arahan-animasi.md`
 - `naskah-generate-audio/generate-aistudio.md`
 - `naskah-generate-audio/generate-elevenlabs.md`
-  Untuk video short, model rujukan WAJIB adalah `video_short/sejarah/ibnu-battuta-short/`. Setiap topik video short harus mengikuti struktur dan standar file yang ditetapkan di folder tersebut (kerangka.md, riset-sumber.md, naskah.md, metadata-publikasi.md, generate-video/arahan-video.md, generate-video/arahan-animasi.md, naskah-generate-audio/generate-aistudio.md dan generate-elevenlabs.md) agar konsisten sepenuhnya sebagai rujukan tunggal.5. `naskah.md` sebagai sumber kebenaran semua kata yang diucapkan.
+
+  Untuk video short, model rujukan WAJIB adalah `video_short/sejarah/ibnu-battuta-short/`. Setiap topik video short harus mengikuti struktur dan standar file yang ditetapkan di folder tersebut (kerangka.md, riset-sumber.md, naskah.md, metadata-publikasi.md, generate-video/arahan-video.md, generate-video/arahan-animasi.md, naskah-generate-audio/generate-aistudio.md dan generate-elevenlabs.md) agar konsisten sepenuhnya sebagai rujukan tunggal.
+
+5. `naskah.md` sebagai sumber kebenaran semua kata yang diucapkan.
 
 6. `riset-sumber.md` dan sumber terverifikasi untuk fakta, angka, tanggal, konteks, batasan.
 7. `arahan-video.md` sumber utama storyboard/visual/pemicu SFX wajib tepat mengikuti kata/frasa narator; `arahan-animasi.md` pelengkap gerak objek, realisasi teknis SFX, musik latar, ambience, SFX umum, sinkronisasi, mixing; `naskah-generate-audio/` file TTS final per provider; catatan kerja/metadata sumber status/produksi.
@@ -125,6 +128,7 @@ Aturan produksi subtitle: gunakan audio final yang sudah disetujui sebagai acuan
 - Produksi wajib mengikuti empat fase produksi secara berurutan: naskah, arahan video, analisis keselarasan, lalu generate dan editing. Jangan mengerjakan naskah dan arahan visual bolak-balik selama naskah masih direvisi.
 - Nama `Fase Produksi A–D` hanya menandai empat gerbang pada skill ini; label tersebut berbeda dari nomor `Tahap 1–7` pada `/audit-konten` dan ID task kanonis `T00–T09 dan T16`. Jangan menyamakan atau mengonversi ketiganya.
 - Generate visual tidak boleh dimulai sebelum Fase Produksi C (Analisis keselarasan) berstatus `LULUS`; pembuatan audio voice-over, bila diperlukan, dikelola di luar peta task dan bukan prasyarat generate visual. Keberadaan naskah dan arahan tidak berarti aset visual/audio sudah siap.
+- File provider TTS di `naskah-generate-audio/` harus selalu tersedia untuk semua konten (Shorts maupun video panjang), baik sebagai berkas kosong 0 byte sebelum materi TTS siap, maupun berisi narasi final setelah TTS selesai. Keberadaan berkas tidak berarti audio sudah digenerate; pembuatan audio voice-over tetap bukan prasyarat generate visual. Saat `/audit-konten` dijalankan, berkas baru dibuat kosong (0 byte) dengan status `BELUM DIISI`, bukan dianggap hilang. Isi file TTS hanya diisi ketika materi TTS siap dan diverifikasi.
 - Semua hasil generate dan editing disimpan lokal di luar repository: voice-over, aset gambar/animasi, video panjang hasil render, Shorts hasil clipping. Repository hanya untuk teks dan dokumentasi produksi.
 - Setiap generate video yang menghasilkan media mengikuti tiga keluaran: video di luar repository, kode Python di repository sebagai teks, dan skill referensi per video. Generate non-Python atau tanpa renderer dinyatakan sebagai pengecualian yang jelas.
 - Jangan membuat folder `shorts/` di repository. Materi teks Shorts mandiri berada di dalam folder topiknya. Jangan mengunggah media besar ke Git/GitHub.
