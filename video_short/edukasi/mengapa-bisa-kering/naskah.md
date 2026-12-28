@@ -1,21 +1,28 @@
-# naskah-voice.md
+# Naskah — Mengapa Bisa Kering
+
+- **Status:** NASKAH_FINAL
+- **Format:** YouTube Shorts
+- **Terakhir diperbarui:** 28 Desember 2026 (Asia/Jakarta)
 
 ## Naskah Berstruktur
 
 [HOOK]
-Pernah kepikiran nggak, kok bisa kekeringan padahal air di Bumi itu nggak pernah hilang?
+Hujan turun, tapi sumur tetap bisa kering. Kok bisa?
 
 [KONTEKS]
-Air bekas mandi, cuci, dan masak tetap ikut muter kok. Cuma begitu kecampur limbah, airnya nggak otomatis balik jadi air bersih di sumur kita.
+Ternyata, air hujan yang jatuh ke tanah nggak semuanya meresap. Sebagian mengalir di permukaan. Dan air yang meresap pun belum tentu sampai jauh ke bawah.
 
 [REVEAL]
-Nah, di sini sering ketukarnya. Limbah bikin air gampang tercemar, sementara hujan di jalan, atap, sama beton malah ngebut ke got lalu ke sungai.
+Sebagian air masih berada di lapisan tanah atas. Ada yang diserap tanaman, ada juga yang kembali ke udara. Hanya sebagian yang bergerak lebih dalam, sampai ke lapisan tanah dan batuan yang bisa menyimpan sekaligus mengalirkan air. Lapisan ini disebut akuifer.
 
-[BUKTI]
-Vegetasi dan tanah resapan sebenarnya bantu banget ngerem hujan biar sempat masuk. Tapi ya, tetap kalah kalau hujannya kependekan atau tanahnya udah keburu penuh.
+[RE-HOOK]
+Tapi, air yang sudah sampai ke akuifer pun masih bisa berkurang.
 
-[PAYOFF_UTAMA]
-Jadi sumur kering dan sungai surut itu bukan cuma karena hujan telat. Ada juga pompa air tanah yang nyedot lebih cepat dari isiannya, pencemaran, plus cadangan yang belum sempat ketahan.
+[ESKALASI]
+Saat air tanah dipompa lebih cepat daripada pengisian kembalinya, permukaan air tanah bisa semakin turun.
+
+[PAYOFF UTAMA]
+Kalau permukaan air di sumur turun melewati bagian tempat pompa mengambil air, pompa tak bisa lagi menjangkaunya. Sumur pun bisa berhenti mengeluarkan air, meskipun bukan berarti seluruh akuifer sudah kosong.
 
 [PENUTUP]
-Yuk, jagain resapan, rawat kualitas air, dan pakai seperlunya. Biar pas kemarau nanti, sumur kita masih ada napasnya.
+Jadi, hujan deras belum tentu membuat sumur langsung terisi. Airnya harus mencapai akuifer, sementara air yang diambil juga perlu diimbangi dengan pengisian kembali.
