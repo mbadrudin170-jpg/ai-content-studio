@@ -8,8 +8,8 @@
 - **Playlist:** Sejarah Nusantara
 - **Folder:** `video_short/sejarah/perdagangan-banten-manila/`
 - **Status keseluruhan:** BERJALAN
-- **Pekerjaan berikutnya:** produksi media sesuai arahan yang telah dikunci, di luar peta task.
-- **Task terhambat:** Putaran riset kedua T02 menunggu draf T04. T06–T08 serta T16/T19 mengikuti dependensi produksi; generate tetap menunggu T09 LULUS.
+- **Task berikutnya:** T04 — susun draf `naskah.md`; setelah draf tersedia, ulangi T02 untuk riset tambahan dan rekomendasi pengayaan.
+- **Task terhambat:** Putaran riset kedua T02 menunggu draf T04. T06–T08 serta T16/T19 mengikuti dependensi produksi; produksi media menunggu T09 LULUS.
 - **Dibuat:** 2026-12-28
 - **Terakhir diperbarui:** 2026-12-28 (Asia/Jakarta)
 - **Audit terakhir:** T02 riset awal diperbarui pada 2026-12-28 (Asia/Jakarta) setelah PDF penuh artikel BRIN berhasil dibaca. Klaim Salamat 1678, dua kapal pada 3 Maret 1681, dan 50 bahar/sekitar 12,5 ton lada kini didukung artikel akademik yang merujuk Dagh Register; arah muatan dikoreksi. Entri arsip primer belum dibaca langsung. Pertentangan tanggal 18 Maret vs judul bagian April 1663 dan perbedaan tanggal peristiwa/entri 1678 dicatat. T09 tetap GAGAL karena dokumen produksi wajib belum lengkap.
