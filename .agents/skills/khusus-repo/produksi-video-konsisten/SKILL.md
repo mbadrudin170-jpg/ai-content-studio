@@ -270,7 +270,7 @@ Setiap revisi bermakna pada materi suatu konten harus memiliki jejak pembelajara
 - [ ] Retensi dicek: hook 0–3 detik, janji awal dibayar, segmen mikro memberi perkembangan bernilai, re-hook/mini payoff tidak dipaksakan, serta pacing dan penutup terasa alami; tidak ada interval pattern interrupt atau loop wajib.
 - [ ] Word budget terpenuhi: sekitar 60–80 kata untuk 30 detik, 120 kata untuk 45 detik, 140–160 kata untuk 60 detik (pada kecepatan ~150 kata/menit), diukur dengan membaca keras-keras.
 - [ ] Payoff utama membayar pesan/pertanyaan utama pada saat yang tepat; loop hanya dipakai bila alami, tanpa target persentase durasi atau Next/Loop wajib.
-- [ ] Teks layar di frame pertama memperkuat hook; setiap kalimat caption maksimal 6–15 kata; posisi teks aman dari 20% bawah frame dan tepi kanan.
+- [ ] Teks layar di frame pertama memperkuat hook; setiap kalimat caption maksimal 6–15 kata; posisi subtitle/caption mengikuti standar berdasarkan format: Shorts pada zona 30–40% bagian terbawah frame, sedangkan video panjang pada zona 10–20% bagian terbawah. Jangan menyamakan kedua format.
 
 ## Batas repository dan tindakan dilarang
 
