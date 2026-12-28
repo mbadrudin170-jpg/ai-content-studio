@@ -2,7 +2,7 @@ Style instructions:
 The spoken narration must be in Indonesian, with natural Indonesian pronunciation. Open with friendly curiosity and a clear question. Deliver the answer calmly, with a short natural pause after the question. Avoid theatrical excitement.
 
 Text:
-Bagaimana putaran turbin bisa menghasilkan listrik? Jawabannya ada di dalam generator.
+Turbin hanya berputar. Tapi bagaimana putaran itu bisa berubah menjadi listrik yang menyalakan lampu di rumah kita?
 
 Style instructions:
 The spoken narration must be in Indonesian, with natural Indonesian pronunciation. Explain the steam-powered process in everyday language. Keep the cause-and-effect sequence clear and conversational. Give a slight pause around the explanation of the shaft and generator.
@@ -32,10 +32,10 @@ Style instructions:
 The spoken narration must be in Indonesian, with natural Indonesian pronunciation. Explain the electricity delivery sequence steadily and clearly. Give gentle emphasis to the transformer raising and then lowering voltage. Finish warmly and confidently, with natural pauses and no call to action.
 
 Text:
-Listrik kemudian dikirim melalui kabel. Transformator adalah alat yang mengubah tegangan listrik. Alat ini menaikkan tegangan agar listrik lebih efisien dikirim jauh, lalu menurunkannya lagi sebelum listrik dibagikan ke rumah. Sumbernya bisa panas, air, angin, atau cahaya matahari. Cara mengubahnya menjadi listrik berbeda-beda. Hasil akhirnya sama: listrik yang kita gunakan setiap hari.
+Listrik kemudian dikirim melalui kabel. Transformator adalah alat yang mengubah tegangan listrik. Alat ini menaikkan tegangan agar listrik lebih efisien dikirim jauh, lalu menurunkannya lagi sebelum listrik dibagikan ke rumah.
 
 Style instructions:
 The spoken narration must be in Indonesian, with natural Indonesian pronunciation. Close warmly and reflectively, connecting back to the opening question about turbines. Maintain a calm, appreciative tone without any call to action.
 
 Text:
-Panas, air, angin, atau matahari—keempatnya bisa menjadi listrik yang menghidupi rumah kita setiap hari. Memahami sumbernya membantu kita menghargai energi yang kita pakai setiap hari.
+Sumbernya bisa panas, air, angin, atau cahaya matahari. Cara mengubahnya menjadi listrik berbeda-beda. Hasil akhirnya sama: listrik yang kita gunakan setiap hari.
