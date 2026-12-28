@@ -1,20 +1,19 @@
 Buat video animasi 3D menggunakan Blender dengan ketentuan:
 
-- Resolusi: 1920 × 1080 (Full HD, rasio 16:9).
-- Frame rate: 24 FPS.
-- Durasi: tentukan sesuai kebutuhan proyek.
+- Resolusi 1920 × 1080 (Full HD, 16:9).
+- Frame rate 24 FPS.
+- Durasi mengikuti durasi audio TTS.
+- Visual dan gerakan animasi harus sinkron dengan narasi.
 
-**Strategi rendering:**
+**Rendering Google Colab:**
 
-1. Hitung total frame berdasarkan durasi × FPS.
-2. Bagi pekerjaan rendering menjadi beberapa bagian berdasarkan rentang frame, bukan memecah file proyek Blender.
-3. Pastikan setiap bagian menggunakan pengaturan scene, kamera, pencahayaan, material, dan kualitas render yang konsisten.
-4. Simpan hasil setiap bagian secara terpisah dengan nomor frame asli agar urutannya tidak berubah.
-5. Gunakan mekanisme pemeriksaan hasil render. Frame yang sudah selesai dan valid tidak perlu dirender ulang.
-6. Jika satu bagian gagal, bagian lain yang sudah berjalan harus tetap dilanjutkan. Simpan status dan log setiap bagian agar proses dapat diteruskan hanya dari bagian yang gagal.
-7. Jalankan beberapa bagian secara bersamaan hanya jika sumber daya GPU, VRAM, dan CPU mencukupi. Jangan memaksakan paralelisme jika justru memperlambat rendering.
-8. Setelah seluruh bagian selesai, periksa kelengkapan frame, urutan, dan duplikasi sebelum penggabungan.
-9. Gabungkan seluruh frame menjadi satu video dengan resolusi dan FPS yang benar. Masukkan audio satu kali pada proses pembuatan video final.
-10. Verifikasi video akhir dapat diputar, durasinya sesuai, dan tidak ada frame yang hilang.
+- Bagi frame menjadi beberapa bagian agar dapat dirender bersamaan menggunakan beberapa sesi/GPU.
+- Pastikan rentang frame setiap bagian berurutan, tidak tumpang tindih, dan tidak ada frame yang terlewat.
+- Setiap gambar wajib memiliki nama berurutan dan konsisten, misalnya `frame_0000.png`, `frame_0001.png`, dan seterusnya, meskipun dirender di bagian berbeda.
+- Animasi antarbagiannya harus menyambung mulus tanpa gerakan patah-patah atau perubahan kondisi scene.
+- Sediakan checkpoint agar rendering bisa dilanjutkan tanpa mengulang frame yang sudah selesai.
 
-Jangan menyatakan pekerjaan selesai sebelum seluruh hasil render dan video final berhasil diverifikasi.
+**Penggabungan video:**
+Buat satu kode FFmpeg untuk memeriksa kelengkapan dan urutan frame, menggabungkan seluruh gambar tanpa jeda atau duplikasi, memasukkan audio TTS, dan menghasilkan satu video MP4 utuh dengan durasi serta sinkronisasi yang tepat.
+
+Sediakan file Blender, skrip animasi, kode Colab untuk rendering per bagian, dan satu kode final untuk penggabungan video beserta audio. Validasi kelancaran animasi dan hasil akhir sebelum menyatakan selesai.
