@@ -30,8 +30,8 @@
 | T05 | Voice dan konsep audio | SELESAI | Voice Riko, Google AI Studio; karakter Confident and clear, pitch Deep. Catatan pemilihan speaker diselaraskan: voice dipilih melalui kontrol Voice/Speaker resmi, bukan dengan menyebut nama di Style instructions. Sampel khusus naskah ini belum digenerate/didengarkan. |
 | T06 | Input TTS provider | PERLU AUDIT | Kedua file TTS masih berisi narasi lama tentang siklus air/kekeringan umum dan tidak cocok dengan `naskah.md` final. Susun ulang dari naskah final, periksa kesetiaan isi, style per segmen, bahasa instruksi AI Studio, dan tag resmi ElevenLabs. Belum ada audio hasil generate. |
 | T07 | Storyboard dan arahan visual | TERTUNDA | `arahan-video.md` masih memuat tujuh adegan dan kutipan dari naskah lama; harus disusun ulang setelah T06 lulus. Aset kandidat belum diunduh/diperiksa. |
-| T08 | Arahan gerak dan audio pendukung | SELESAI | generate-video/arahan-animasi.md direvisi lengkap untuk tujuh adegan dengan musik latar, ambience, SFX umum, gerak diagram 2D, sinkronisasi relatif, dan mixing sesuai skill arahan-animasi-shorts. Dokumen berupa prompt untuk Claude AI dengan orientasi layar vertikal 9:16. Finalisasi timing menunggu audio final. |
-| T16 | Metadata dan caption | DRAF | metadata-publikasi.md diperbarui; caption-draf.md dibuat, tetapi timing menunggu audio final. |
+| T08 | Arahan gerak dan audio pendukung | TERTUNDA | `arahan-animasi.md` masih mengikuti adegan dan narasi versi lama; sinkronkan setelah T07 diperbarui. Timing final menunggu audio final. |
+| T16 | Metadata dan caption | PERLU AUDIT | `metadata-publikasi.md` dan `caption-draf.md` masih mengikuti naskah lama. Perbarui metadata dan teks caption dari naskah final; timing caption menunggu audio final. |
 
 ## File yang menjadi sumber kerja
 
@@ -59,7 +59,7 @@
 8. Evaluasi Analytics setelah publikasi; jangan mengarang metrik yang belum tersedia.
 
 
-## Catatan Audit dan Rekonsiliasi — 28 Desember 2026
+## Catatan Audit Sebelum Putaran Riset Tambahan — 28 Desember 2026
 
 - Koreksi temuan audit sebelumnya: `riset-sumber.md` ternyata tersedia. Pernyataan sebelumnya bahwa file tersebut hilang adalah keliru dan tidak lagi berlaku.
 - Pemetaan klaim di `gudang-riset.md` telah diperbaiki: K-01 → R-005; K-02 → R-004; K-03 → R-005; K-06 → R-007; K-07 → R-004. R-006 tetap khusus membahas pencemaran/kualitas air dan tidak menjadi bukti penyebab sumur kering.
