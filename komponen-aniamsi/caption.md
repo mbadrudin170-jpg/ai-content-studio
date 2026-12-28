@@ -1,1 +1,1 @@
-Caption menggunakan satu baris. Posisi antara 30%–40% dari bawah layar untuk animasi 6:19 (Shorts); antara 10%–20% dari bawah layar untuk video panjang.
+Caption satu baris tanpa background, ukuran teks tidak terlalu besar namun tetap mudah dibaca. Kata yang diucapkan narasi bedakan warnanya, sesuaikan dengan warna segmen agar mudah dibaca. Posisi antara 30%–40% dari bawah layar untuk animasi 6:19 (Shorts); antara 10%–20% dari bawah layar untuk video panjang.
