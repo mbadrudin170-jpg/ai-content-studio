@@ -2,12 +2,12 @@
 
 ## Status dan sumber kebenaran
 
-- Status: DRAF STORYBOARD — SUDAH DISELARASKAN DENGAN NASKAH MASTER; BELUM SIAP GENERATE.
+- Status: AUDIT DOKUMEN LULUS — NASKAH DAN KEDUA INPUT TTS SUDAH SELARAS; MENUNGGU AUDIO FINAL DAN AUDIT ASET.
 - Format: YouTube Shorts, vertikal 9:16.
 - Sumber narasi tunggal: ../naskah.md. Semua kutipan voice di bawah disalin persis; jangan parafrase, memotong klausa, atau mengubah urutan.
 - Dasar fakta: ../riset-sumber.md, terutama K-01 (recharge dan pergerakan air tanah), K-02 (limpasan permukaan kedap), dan K-03 (pemompaan serta penurunan muka air tanah).
 - Referensi kandidat media: ../aset-visual.md.
-- Voice yang direncanakan: Riko, Google AI Studio. File TTS yang tersedia masih berisi naskah lama; audio final untuk naskah ini belum tersedia.
+- Voice yang direncanakan: Riko, Google AI Studio. Kedua file input TTS sudah diselaraskan dan teksnya cocok dengan naskah master; audio final untuk naskah ini belum tersedia.
 - Timing, durasi shot, dan sinkronisasi frame-level baru ditetapkan setelah TTS terbaru digenerate dan didengarkan.
 - Aset belum siap: shortlist belum berarti file sudah diunduh, diperiksa, dan lolos lisensi. Visual sumur kering serta penampang 2.5D yang sesuai perlu disediakan/dibuat; jangan menganggapnya sudah tersedia.
 
@@ -102,7 +102,8 @@ Hindari karakter fiktif dan dramatisasi bencana. Jangan menggunakan footage sung
 - [x] Subtitle Shorts diarahkan ke zona 30–40% dari bawah.
 - [ ] File footage dan ilustrasi sudah diunduh/dibuat serta diperiksa frame demi frame.
 - [ ] Lisensi, kredit, dan crop 9:16 seluruh aset sudah diverifikasi.
-- [ ] TTS terbaru sudah digenerate dan didengarkan.
+- [x] Kedua input TTS sudah diperbarui; kutipan storyboard cocok persis dengan naskah master dan kedua input TTS.
+- [ ] Audio TTS terbaru sudah digenerate dan didengarkan.
 - [ ] Durasi shot dan sinkronisasi final sudah diuji terhadap audio final.
 
-**Gerbang generate:** BELUM LULUS. Dokumen storyboard telah mengikuti naskah master, tetapi TTS yang tersedia masih versi lama dan aset aktual belum lolos pemeriksaan. Jangan generate video final sebelum kedua hal tersebut diselesaikan.
+**Status audit dokumen T07:** LULUS. Enam kutipan cocok persis dengan naskah master dan kedua input TTS. **Gerbang generate video:** BELUM LULUS karena audio belum digenerate/didengarkan dan aset aktual, lisensi, kredit, serta crop belum diperiksa.
