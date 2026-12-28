@@ -38,7 +38,6 @@
 | T07 | Arahan visual per adegan           | **TERTUNDA**      | `generate-video/arahan-video.md` tersedia tetapi BELUM DIISI. Menunggu naskah final.                                           |
 | T08 | Arahan animasi dan audio pendukung | **TERTUNDA**      | `generate-video/arahan-animasi.md` tersedia tetapi BELUM DIISI. Menunggu naskah dan arahan visual.                              |
 | T09 | Audit kesiapan sebelum generate    | **GAGAL**         | Kerangka dan konsep audio tersedia, tetapi `naskah.md`, `metadata-publikasi.md`, kedua file provider TTS, arahan video, dan arahan animasi belum tersedia atau masih BELUM DIISI. Audit ulang wajib setelah dokumen lengkap; generate tidak boleh dimulai sebelum LULUS. |
-| T10 | Generate audio voice-over          | **TERTUNDA**      | Menunggu T09 LULUS dan instruksi; status hanya berdasarkan konfirmasi pengguna.                                                |
 | T11 | Pemeriksaan audio oleh Kilo        | **TIDAK BERLAKU** | Kilo tidak membuka atau memutar audio.                                                                                         |
 | T12 | Generate visual dan animasi        | **TERTUNDA**      | Menunggu T09 LULUS dan instruksi; status hanya berdasarkan konfirmasi pengguna.                                                |
 | T13 | Penyiapan teks subtitle/caption    | **TERTUNDA**      | Menunggu naskah/TTS; Kilo hanya memeriksa teks, bukan sinkronisasi media.                                                      |
@@ -86,5 +85,5 @@
 1. Baca dan sinkronkan `task.md` setiap kali ada progres, perubahan artefak, audit, keputusan, kegagalan, atau hambatan.
 2. Keberadaan file tidak membuktikan tugas lulus. Tandai `PERLU AUDIT` bila artefak sudah ada tetapi belum diperiksa.
 3. Jalankan `/audit-konten` sebelum generate; T09 harus LULUS.
-4. T11 dan T15 `TIDAK BERLAKU` untuk Kilo. T10, T12, dan T14 hanya diperbarui berdasarkan konfirmasi pengguna; T13 hanya mencakup teks subtitle/caption.
+4. T11 dan T15 `TIDAK BERLAKU` untuk Kilo. T12 dan T14 hanya diperbarui berdasarkan konfirmasi pengguna; T13 hanya mencakup teks subtitle/caption.
 5. Semua gambar, audio, animasi, subtitle hasil produksi, proyek editing, dan video final disimpan di luar repository.
