@@ -14,7 +14,7 @@ Nah, di sini sering ketukarnya. Limbah bikin air gampang tercemar, sementara huj
 [BUKTI]
 Vegetasi dan tanah resapan sebenarnya bantu banget ngerem hujan biar sempat masuk. Tapi ya, tetap kalah kalau hujannya kependekan atau tanahnya udah keburu penuh.
 
-[PAYOFF_UTAMA]
+[PAYOFF UTAMA]
 Jadi sumur kering dan sungai surut itu bukan cuma karena hujan telat. Ada juga pompa air tanah yang nyedot lebih cepat dari isiannya, pencemaran, plus cadangan yang belum sempat ketahan.
 
 [PENUTUP]
