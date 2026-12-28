@@ -1,1 +1,1 @@
-buatkan video animasi 3D , 1080, 24 fps
+buatkan video animasi 3D , 1080, 24 fps, pecah file menjadi beberapa bagian agar bisa di jalanakn bersamaan dan menjaga agar ketika satu bagian gagal yang lainnya tetap jalan jadi tinggal mulai dari yang gagal saja, setelah semua bagian di rendering baru di gabung kan menjadi seubah video 
