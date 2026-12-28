@@ -10,7 +10,7 @@ Masalahnya, air yang ada di Bumi tidak semuanya bisa langsung kita gunakan. Seba
 
 [REVEAL]
 
-Ketika hujan berkurang selama berminggu-minggu atau berbulan-bulan, sungai mulai surut. Cadangan air tanah juga tidak mendapat cukup tambahan dari air hujan yang meresap ke dalam tanah.
+Ketika hujan jauh berkurang selama berminggu-minggu atau berbulan-bulan, aliran sungai dan isi waduk bisa menurun. Air tanah juga lebih sedikit mendapat tambahan dari hujan yang meresap ke dalam tanah.
 
 [ESKALASI]
 
