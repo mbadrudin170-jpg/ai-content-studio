@@ -7,8 +7,8 @@
 - **Format:** YouTube Shorts mandiri, vertikal 9:16.
 - **Audiens:** Penonton umum tanpa latar belakang teknik elektro.
 - **Satu pesan utama:** Sumber energi yang berbeda dapat diubah menjadi listrik melalui teknologi yang berbeda; generator mengubah gerakan menjadi listrik, sedangkan panel fotovoltaik mengubah cahaya langsung menjadi listrik.
-- **Durasi target:** Sekitar 90–100 detik. Penjelasan istilah sengaja diberi ruang agar dapat dipahami saat didengar sekali.
-- **Status:** Naskah master telah direvisi untuk audiens awam. Teks TTS diselaraskan secara tekstual; arahan visual harus diperbarui dan diaudit sebelum produksi.
+- **Durasi target:** Sekitar 90–98 detik. Penjelasan istilah sengaja diberi ruang agar dapat dipahami saat didengar sekali.
+- **Status:** Naskah master final setelah penghapusan penutup berulang; tujuh segmen narasi menjadi sumber untuk TTS dan storyboard.
 - **Sumber naskah:** Topik baru, bukan clipping dari video panjang.
 
 ## Alasan penonton perlu menonton
