@@ -1,7 +1,7 @@
 ---
 name: arahan-video-shorts
 description: >-
-  Skill ini mengatur pembuatan, pemeriksaan, dan revisi berkas `arahan-video.md` untuk YouTube Shorts mandiri di folder `video_short/`. Berkas ini menyusun storyboard visual per adegan dengan kutip voice persis dari `naskah.md`, pemicu foto/peta/diagram, teks layar, dan batasan visual agar konsisten dengan naskah final dan riset. Pemicu: saat menyusun, memeriksa, atau merevisi `arahan-video.md` setelah naskah dan TTS final, sebelum langkah arahan animasi/audio (T07 dalam alur produksi Shorts). Cakupan: header status, referensi aset, prinsip visual, pemetaan adegan, dan checklist pemeriksaan sinkronisasi. Tidak mencakup musik, ambience, SFX, mixing, atau gerak animasi (kewajiban `arahan-animasi-shorts`), serta tidak mencakup produksi video panjang (`video_panjang/`).
+  Skill ini mengatur pembuatan, pemeriksaan, dan revisi berkas `arahan-video.md` untuk YouTube Shorts mandiri di folder `video_short/`. Berkas ini menyusun storyboard visual per adegan dengan kutip voice persis dari `naskah.md`, pemicu foto/peta/diagram, teks layar, dan batasan visual agar konsisten dengan naskah final dan riset. Setiap elemen gerak dan animasi harus menggunakan gaya 3D atau 2,5D. Pemicu: saat menyusun, memeriksa, atau merevisi `arahan-video.md` setelah naskah dan TTS final, sebelum langkah arahan animasi/audio (T07 dalam alur produksi Shorts). Cakupan: header status, referensi aset, prinsip visual, pemetaan adegan, dan checklist pemeriksaan sinkronisasi. Tidak mencakup musik, ambience, SFX, mixing, atau gerak animasi (kewajiban `arahan-animasi-shorts`), serta tidak mencakup produksi video panjang (`video_panjang/`).
 metadata:
   scope: khusus-repo
   category: video-production
@@ -37,9 +37,18 @@ Setiap `arahan-video.md` untuk `video_short/` wajib mengikuti struktur berikut:
 
 ## Prinsip visual
 - Gunakan foto asli, peta lokasi sederhana, skema penampang 2D, dan teks layar.
+- Setiap elemen gerak dan animasi harus menggunakan gaya 3D atau 2,5D; animasi 2D datar dilarang.
 - Jangan menghubungkan elemen yang tidak disebut naskah, membuat ilustrasi lengkap, atau menggambarkan dugaan sebagai fakta.
 - Foto tidak menunjukkan detail tertentu; jangan memberi kesan sebaliknya.
 - Diagram harus berlabel SKEMA PENJELASAN.
+
+## Gaya Visual (wajib detail)
+
+- Deskripsi gaya visual harus detail dan operasional: warna dominan, kecerahan, kontras, tekstur, komposisi frame, jenis transisi, kecepatan gerak kamera (jika ada), dan suasama visual keseluruhan.
+- Setiap adegan dapat memiliki gaya visual yang berbeda jika cerita memerlukannya, tetapi harus dijelaskan secara spesifik dan dapat diterapkan dalam produksi.
+- Dilarang menggunakan deskripsi umum seperti "modern", "clean", atau "dramatis" tanpa menjelaskan bagaimana hal tersebut terlihat dalam frame.
+- Gaya visual harus mendukung emosi narasi dan tidak boleh bersaing dengan narasi suara.
+- Bagian ini wajib diisi untuk setiap `arahan-video.md`; kosongkan dengan "Tidak ada gaya khusus" hanya jika benar-benar tidak ada perlakuan visual tertentu.
 
 ## Pemetaan adegan
 
@@ -66,7 +75,7 @@ Setiap `arahan-video.md` untuk `video_short/` wajib mengikuti struktur berikut:
 2. Pastikan TTS (Google AI Studio dan ElevenLabs) sudah final dan sinkron dengan `naskah.md`.
 3. Susun header: status kerja, sumber ucapan, format 9:16, durasi mengikuti audio, aturan aset.
 4. Catat referensi aset (Foto A, Foto B, dst.) dengan path file aset yang sudah dicatat; jangan menempelkan gambar ke berkas ini.
-5. Tentukan prinsip visual: foto asli, peta sederhana, skema penampang 2D, teks layar, larangan dugaan sebagai fakta, label SKEMA PENJELASAN pada diagram.
+5. Tentukan prinsip visual dan gaya visual (wajib detail): foto asli, peta sederhana, skema penampang 2D, teks layar, larangan dugaan sebagai fakta, label SKEMA PENJELASAN pada diagram, serta deskripsi gaya visual detail per adegan (warna, kecerahan, kontras, tekstur, komposisi, transisi, gerak kamera, suasama).
 6. Susun pemetaan adegan per adegan:
    - Kutip voice disalin persis dari `naskah.md` (tidak ada parafrase).
    - Pemicu aset ditandai dengan frase pemicu dari voice.
@@ -96,6 +105,7 @@ Setiap `arahan-video.md` untuk `video_short/` wajib mengikuti struktur berikut:
 - Setiap kutip voice harus cocok persis dengan `naskah.md` dan kedua dokumen TTS.
 - Setiap adegan harus memiliki pemicu aset yang terkait dengan frase voice yang tepat.
 - Semua diagram harus berlabel SKEMA PENJELASAN.
+- Bagian Gaya Visual wajib diisi secara detail dan operasional; tidak boleh kosong atau hanya menggunakan kata sifat umum tanpa penjelasan visual.
 - Format layar adalah vertikal 9:16 untuk YouTube Shorts.
 - Semua hasil media (gambar, audio, animasi, render) disimpan di luar repository.
 - Pemeriksaan media aktual dilakukan pengguna/operator atau alat yang mampu; Kilo hanya menilai dokumen teks.
