@@ -93,7 +93,7 @@ Bagian ini hanya jangkar visual tingkat konsep, bukan storyboard final atau prom
 
 ## 7. Perkiraan ritme dan durasi
 
-- **Perkiraan rancangan:** sekitar 75 detik pada tempo sekitar 150 kata per menit; durasi aktual mengikuti tempo voice-over dan jeda.
+- **Perkiraan rancangan:** sekitar 70 detik pada tempo sekitar 150 kata per menit; durasi aktual mengikuti tempo voice-over dan jeda.
 - Hook harus langsung masuk ke pertanyaan utama dalam 0–3 detik sesuai standar umum Shorts.
 - Penjelasan infiltrasi dan akuifer menjadi inti; jangan memperpanjangnya dengan tabel angka uji tanah.
 - Bagian eskalasi pemompaan harus punya ruang yang cukup agar hubungan sebab-akibat dapat dipahami.
