@@ -40,7 +40,7 @@ Uap, air, dan angin dapat memutar turbin, lalu putarannya diteruskan ke generato
 
 ## Tag YouTube
 
-Tidak diisi. Tidak ditemukan variasi ejaan umum yang perlu dibantu oleh kolom Tag. Istilah topik sudah digunakan secara alami pada judul dan deskripsi. Kolom Tag bersifat opsional dan tidak perlu dipenuhi dengan kata kunci generik.
+listrik, generator listrik, turbin, induksi elektromagnetik, bagaimana listrik dihasilkan, energi listrik, panel surya, energi terbarukan
 
 ## Kategori
 
@@ -76,4 +76,4 @@ Bahasa Indonesia.
 
 ## Status
 
-**T16 SELESAI untuk metadata draft.** Judul utama, deskripsi utama, alternatif, hashtag, kategori, playlist, keputusan tidak mengisi Tag, serta standar posisi caption Shorts 30–40% bagian terbawah telah ditetapkan. Dokumen ini tidak berarti video siap dipublikasikan: timestamp/sinkronisasi caption masih menunggu audio final dan T09 audit pra-generate belum dijalankan.
+**T16 SELESAI untuk metadata draft.** Judul utama, deskripsi utama, alternatif, hashtag, tag, kategori, playlist, serta standar posisi caption Shorts 30–40% bagian terbawah telah ditetapkan. Dokumen ini tidak berarti video siap dipublikasikan: timestamp/sinkronisasi caption masih menunggu audio final dan T09 audit pra-generate belum dijalankan.
