@@ -8,17 +8,23 @@ Turbin hanya berputar.
 
 # Arahan visual:
 
-- Tampilkan beberapa turbin angin lepas pantai berwarna putih yang berdiri kokoh di tengah laut.
-- Tiang utama dan bilah turbin berwarna putih bersih.
-- Bagian fondasi atau struktur transisi di sekitar permukaan laut berwarna kuning cerah. Struktur bawahnya tetap berlanjut ke dalam air.
-- Semua turbin harus berdiri tegak lurus dan stabil. Ombak tidak boleh membuat tiang miring, bergoyang, naik, turun, atau berpindah posisi.
-- Bilah-bilah turbin berputar secara halus dan konsisten.
-- Gambarkan suasana laut berangin melalui gelombang yang bergerak secara dinamis.
-- Ketika ombak menghantam fondasi di sekitar permukaan laut, tampilkan percikan air dan buih putih yang menyebar secara alami.
-- Permukaan laut bergerak mengikuti gelombang, sementara fondasi dan turbin tetap kokoh.
+- Buat lingkungan animasi 3D fotorealistis yang memperlihatkan beberapa turbin angin lepas pantai berdiri di tengah laut terbuka.
+- Gunakan satu turbin sebagai objek utama di bagian tengah frame, dengan dua atau tiga turbin lain terlihat lebih kecil di kejauhan untuk memberikan kesan luasnya ladang angin lepas pantai.
+- Bangun bentuk turbin berdasarkan referensi struktur nyata: menara utama berbentuk silinder tinggi berwarna putih, nacelle di bagian atas, dan tiga bilah turbin yang terpasang pada hub.
+- Gunakan bagian transition piece berbentuk silinder baja berwarna kuning cerah tepat di bawah menara, di sekitar permukaan laut.
+- Perlihatkan platform melingkar, pagar pengaman, dan tangga akses pada bagian transition piece apabila terlihat dari sudut kamera.
+- Transition piece harus terlihat sebagai komponen terpisah yang menghubungkan menara dengan monopile. Monopile menerus ke bawah air sebagai bagian fondasi yang tertanam di dasar laut. Jangan menggambarkan seluruh struktur bawah sebagai satu bagian kuning tanpa sambungan.
+- Pastikan seluruh menara dan fondasi berdiri tegak dan kokoh. Ombak tidak boleh membuat struktur miring, bergoyang, naik, turun, atau berpindah posisi.
+- Bilah turbin berputar secara halus dan konsisten pada poros hub. Gerakannya harus terlihat alami mengikuti hembusan angin, bukan berputar secara acak atau terlalu cepat.
+- Gambarkan suasana laut berangin melalui permukaan air yang membentuk gelombang dinamis dan bergerak secara alami.
+- Ketika gelombang mencapai transition piece, tampilkan buih putih dan percikan air secara realistis di sekitar titik kontak. Jangan membuat percikan seperti ledakan atau gelombang badai.
+- Gunakan material baja dengan permukaan realistis, pantulan cahaya alami, serta sedikit variasi warna pada permukaan laut.
 - Gunakan langit biru muda keabu-abuan dengan awan putih keabu-abuan dan pencahayaan siang hari yang lembut. Suasana berangin, tetapi bukan badai.
-- Mulai dengan pemandangan luas beberapa turbin, kemudian kamera perlahan mendekati salah satu turbin. Turbin lainnya tetap terlihat di kejauhan.
-- Format vertikal 9:16 dengan visual animasi 3D.
+- Mulai dengan kamera wide shot dari sudut tiga perempat yang memperlihatkan beberapa turbin dan hubungan seluruhnya dengan permukaan laut.
+- Gerakkan kamera perlahan mendekati salah satu turbin utama. Turbin tersebut semakin terlihat jelas, sementara turbin lain tetap berada di kejauhan sebagai latar.
+- Akhiri shot dengan komposisi medium-wide yang masih memperlihatkan menara, bilah, dan bagian transition piece berwarna kuning.
+- Gunakan animasi 3D sepenuhnya dengan bentuk, material, pencahayaan, pergerakan objek, dan simulasi air yang realistis.
+- Format vertikal 9:16.
 
 # Kutipan narasi:
 
@@ -26,14 +32,15 @@ Tapi bagaimana putaran itu bisa berubah menjadi listrik yang menyalakan lampu di
 
 # Arahan visual:
 
-- Tampilkan tanda tanya besar 3D berwarna kuning di tengah layar, di belakang animasi turbin yang masih berputar.
-- Tanda tanya muncul dengan efek memantul kecil, kemudian berdiri diam.
-- Turbin putih terus berputar di tengah laut dengan ombak bergerak di sekitarnya.
-- Kamera perlahan mendekati tanda tanya sambil turbin tetap terlihat di latar belakang.
-- Format vertikal 9:16 dengan visual animasi 3D atau 2,5D.naskah:
-  animasi : tampilkan animasi yang menampilkan tanda tanya besar dibelakang animasi
-  bagaimana putaran itu bisa berubah menjadi listrik yang menyalakan lampu di rumah kita?
-
+- Lanjutkan dari komposisi terakhir shot turbin sebelumnya. Pertahankan desain turbin, posisi objek, warna, pencahayaan, kondisi laut, dan arah perputaran bilah.
+- Tampilkan tanda tanya besar berbentuk objek 3D berwarna kuning cerah di belakang turbin utama, sedikit bergeser ke sisi kanan agar tidak menutupi bentuk menara dan bilah.
+- Buat tanda tanya memiliki volume dan ketebalan nyata dengan permukaan kuning yang sedikit mengilap, tetapi tidak mengeluarkan cahaya berlebihan.
+- Kemunculan tanda tanya menggunakan gerakan membesar secara bertahap dengan sedikit pantulan halus, kemudian berhenti dalam posisi stabil.
+- Pertahankan turbin utama sebagai objek yang tetap terlihat jelas di depan tanda tanya. Bilah turbin terus berputar, sementara ombak dan buih air tetap bergerak secara alami.
+- Gerakkan kamera perlahan mendekati tanda tanya dengan tetap mempertahankan turbin sebagai bagian penting dari komposisi.
+- Akhiri dengan tanda tanya terlihat jelas dan turbin masih dapat dikenali di belakangnya. Tahan komposisi sejenak sebelum berpindah ke adegan berikutnya.
+- Seluruh objek, tanda tanya, lingkungan, pencahayaan, dan pergerakan kamera dibuat dalam satu lingkungan animasi 3D.
+- Format vertikal 9:16.
 [KONTEKS]
 
 Di pembangkit listrik tenaga uap, panas mengubah air menjadi uap. Uap mendorong bilah-bilah pada turbin, yaitu mesin yang berputar saat terkena aliran uap. Putaran turbin diteruskan lewat poros, yaitu batang yang menghubungkan turbin dengan generator. Generator mengubah gerakan itu menjadi listrik. Panasnya bisa berasal dari pembakaran bahan bakar atau reaksi nuklir di dalam reaktor.
