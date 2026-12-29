@@ -1,11 +1,6 @@
 ---
 name: naskah
-description: >-
-  Gunakan saat menyusun, menulis, meracik, merevisi, mengaudit, atau memeriksa naskah voice-over YouTube Shorts maupun video panjang legacy, termasuk mengolah bahan riset dan kerangka menjadi narasi serta menyiapkan `naskah.md`.
-  Skill ini memandu pemilihan gagasan, sudut dan urutan cerita, hook, re-hook, payoff, serta pemeriksaan hubungan rasa penasaran dengan jawabannya.
-  Skill ini menjaga akurasi, gaya tutur friendly-natural, ritme, tanda baca, durasi, dan konsistensi naskah dengan kerangka serta riset; termasuk memperbaiki transisi yang terasa generik dan membangun ciri narasi melalui hubungan gagasan, bukan penggantian kata penghubung secara mekanis.
-  Untuk Shorts, komposisi micro-storytelling dan label fungsi mengikuti kebutuhan cerita, bukan jumlah atau urutan tetap; label non-ucapan dihapus saat menyiapkan teks TTS.
-  Pengaturan voice, provider, dan tag audio mengikuti skill audio-voice-over.
+description: Gunakan saat menyusun, menulis, meracik, merevisi, mengaudit, atau memeriksa naskah voice-over YouTube Shorts maupun video panjang legacy, termasuk mengolah bahan riset dan kerangka menjadi narasi serta menyiapkan `naskah.md`. Skill ini memandu pemilihan gagasan, sudut dan urutan cerita, hook, re-hook, payoff, serta pemeriksaan hubungan rasa penasaran dengan jawabannya. Skill ini menjaga akurasi, gaya tutur friendly-natural, ritme, tanda baca, durasi, dan konsistensi naskah dengan kerangka serta riset; termasuk memperbaiki transisi yang terasa generik dan membangun ciri narasi melalui hubungan gagasan, bukan penggantian kata penghubung secara mekanis. Untuk Shorts, komposisi micro-storytelling dan label fungsi mengikuti kebutuhan cerita, bukan jumlah atau urutan tetap; label non-ucapan dihapus saat menyiapkan teks TTS. Pengaturan voice, provider, dan tag audio mengikuti skill audio-voice-over.
 metadata:
   scope: khusus-repo
   category: audio-production
@@ -45,7 +40,7 @@ Setiap revisi bermakna pada naskah wajib dicatat di `catatan-revisi.md` pada fol
 
 ## Gaya tutur default wajib
 
-Untuk setiap naskah yang ditulis Kilo, gunakan gaya **friendly, natural, dan informative storytelling** sebagai default, baik untuk YouTube Shorts aktif maupun video panjang legacy. Terapapkan gaya lain hanya bila pengguna secara eksplisit memintanya. Narasi harus terasa seperti seseorang yang memahami topiknya sedang menceritakan hal menarik kepada teman: akrab dan mudah diikuti, tetapi tetap berbobot, akurat, dan informatif.
+Untuk setiap naskah yang ditulis Kilo, gunakan gaya **friendly, natural, dan informative storytelling** sebagai default, baik untuk YouTube Shorts aktif maupun video panjang legacy. Terapkan gaya lain hanya bila pengguna secara eksplisit memintanya. Narasi harus terasa seperti seseorang yang memahami topiknya sedang menceritakan hal menarik kepada teman: akrab dan mudah diikuti, tetapi tetap berbobot, akurat, dan informatif.
 
 **Naskah wajib:** friendly, mudah dipahami orang awam, dan menarik. Ini bukan opsi, tetapi kewajiban pada setiap naskah yang disusun. Setiap naskah harus:
 
@@ -177,7 +172,7 @@ Jika pengguna hanya meminta informasi ditambah/diperiksa, jangan langsung ubah f
 - Ikuti `AGENTS.md` dan struktur topik. Default Bahasa Indonesia, satu pembicara, audiens umum, gaya tutur alami, kecuali pengguna menentukan lain. Jika banyak karakter, identitas pembicara jelas di arahan visual/dokumen produksi, bukan di file naskah voice.
 - Model rujukan naskah voice video panjang: `pola standar/naskah.md` — satu pembicara, Bahasa Indonesia, gaya percakapan, `Peta Struktur Cerita` berisi penanda dan rentang bagian non-ucapan, sedangkan `Naskah TTS` hanya kata-kata yang diucapkan tanpa label/metadata/timestamp/arahan/visual/sumber/catatan produksi/tag audio; struktur pembuka–pengembangan–penutup proporsional.
 
-- Sebelum membuat folder dari template atau mengubah pola naskah, muat skill pemeliharaan-template; pastikan template naskah mengikuti preferensi yang disetujui, standar kanal, dan prosedur naskah yang berlaku.
+Sebelum membuat folder dari template atau mengubah pola naskah, muat skill pemeliharaan-template; pastikan template naskah mengikuti preferensi yang disetujui, standar kanal, dan prosedur naskah yang berlaku.
 
 ## Prinsip dasar
 
@@ -343,162 +338,20 @@ Ikuti urutan keputusan berikut. Mulailah dari memahami materi dan membangun alur
    - Jumlah dan posisi re-hook tidak ditetapkan. Boleh berulang, hanya sekali, atau tidak diperlukan jika perkembangan cerita sudah cukup kuat. Jangan memasang re-hook pada setiap paragraf atau pada jarak yang seragam; dua kali bukan pola wajib.
    - Hasil tahap ini: titik re-hook yang memang diperlukan, beserta alasan dan perkembangan cerita yang mengikutinya.
 
-7. **Rencanakan payoff dan penyelesaian rasa penasaran.**
-   - Periksa janji hook utama serta rasa penasaran yang sengaja dibangun oleh re-hook atau open loop.
-   - Untuk setiap rasa penasaran yang bermakna, tentukan bagian cerita yang akan memberi jawaban, pengungkapan, akibat, atau penyelesaian yang sesuai.
-   - Beberapa rasa penasaran boleh tetap terbuka bersamaan dan dijawab pada tahap berbeda. Jawaban juga boleh diberikan bertahap; satu payoff dapat menyelesaikan lebih dari satu rasa penasaran.
-   - Selama jawaban ditunda, narasi tetap harus memberi perkembangan yang bernilai. Jangan menumpuk pertanyaan tanpa informasi baru atau menunda jawaban hanya untuk memperpanjang video.
-   - Pastikan payoff utama memenuhi janji utama cerita. Jika suatu rasa penasaran tidak memiliki jawaban yang didukung bukti, ubah cara membukanya, berikan batas kepastian, atau hilangkan janji tersebut.
-   - Catat hubungan pembuka dan penyelesaiannya seperlunya pada kerangka atau catatan kerja yang sudah tersedia. Jangan membuat file baru hanya untuk memetakan hook-payoff.
-   - Hasil tahap ini: jalur penyelesaian yang jelas untuk rasa penasaran utama dan pendukung.
+7. **Tulis narasi dari segmen ke segmen.**
+   - Mulai dari hook utama, tulis setiap segmen sesuai fungsi dan label yang dipilih.
+   - Pastikan setiap kalimat mengikuti gaya tutur dan ritme yang ditetapkan.
+   - Gabungkan segmen dengan transisi yang natural; hindari lompatan tiba-tiba yang membingungkan.
+   - Hasil tahap ini: draf naskah lengkap sesuai alur dan hook.
 
-8. **Tulis narasi lengkap mengikuti alur yang sudah dirancang.**
-   - Rangkai poin penting menjadi ucapan yang alami, runtut, dan nyaman didengar.
-   - Bangun transisi yang membuat hubungan antartahap terasa wajar. Narasi tidak harus selalu dramatis; bagian penjelas tetap perlu memberi informasi yang jelas.
-   - Setiap segmen harus mendukung inti cerita, memberi nilai, mengembangkan perkembangan sebelumnya, atau membawa penonton menuju tahap berikutnya.
-   - Gunakan label fungsi yang sudah tersedia pada Naskah Berstruktur hanya ketika label tersebut membantu memahami fungsi segmen. Jangan menganggap seluruh daftar label wajib dipakai.
-   - Jangan menambahkan istilah, label, urutan, atau definisi elemen narasi baru sebagai standar tanpa membahas dan menyepakatinya terlebih dahulu.
-   - Hasil tahap ini: draf Naskah Berstruktur yang utuh.
+8. **Periksa dan revisi naskah.**
+   - Periksa kembali seluruh naskah terhadap standar naskah yang wajib diterapkan di atas.
+   - Periksa ejaan, tanda baca, ritme, dan kelayakan suara.
+   - Periksa apakah semua klaim didukung riset dan tidak ada klaim melampaui bukti.
+   - Revisi sesuai temuan, lalu tandai NASKAH_FINAL setelah audit lulus.
 
-9. **Audit hubungan hook, perkembangan narasi, dan payoff.**
-   - Baca naskah dari awal sampai akhir seolah-olah pendengar belum mengetahui ceritanya.
-   - Telusuri setiap hook, re-hook, dan open loop yang benar-benar membangun rasa penasaran: di bagian mana dibuka, bagaimana narasi mengembangkannya, dan di bagian mana diselesaikan.
-   - Tandai dan perbaiki masalah berikut:
-     - rasa penasaran yang tidak mendapatkan jawaban atau penyelesaian;
-     - jawaban ada, tetapi tidak memenuhi janji yang dibangun;
-     - jawaban terlalu lama ditunda tanpa perkembangan yang bernilai;
-     - re-hook menjanjikan sesuatu yang tidak dikembangkan oleh narasi berikutnya;
-     - hook tidak sesuai dengan inti atau bukti cerita;
-     - beberapa rasa penasaran membuat cerita kehilangan arah utama.
-   - Periksa juga akurasi, kelogisan urutan, kecukupan konteks, transisi, pengulangan, kepadatan, durasi, gaya tutur, dan kenyamanan saat dibacakan.
-   - Jika masalah berada pada alur, perbaiki urutan atau pemilihan poin; jangan otomatis menambah hook baru sebagai solusi.
-   - Hasil tahap ini: naskah yang alurnya jelas, rasa penasarannya terjaga, dan janji ceritanya dibayar.
-
-10. **Finalisasi naskah.**
-    - Periksa kembali label non-ucapan dan pastikan format Naskah Berstruktur sesuai aturan.
-    - Jika perubahan naskah mengubah struktur atau urutan cerita, perbarui kerangka.md agar tetap sesuai.
-    - Siapkan teks provider TTS dengan membuang label dan mempertahankan kata, urutan, serta tanda baca narasi secara persis, mengikuti skill audio-voice-over.
-    - Tandai status NASKAH_FINAL di catatan kerja di luar file voice.
-    - Jangan mulai membuat atau memperbarui arahan video selama naskah masih direvisi. Jika naskah berubah setelah arahan tersedia atau audit keselarasan lulus, ikuti aturan pembatalan status dan audit ulang.
-
-### Video panjang legacy
-
-Untuk materi video panjang yang memang diminta secara eksplisit, pertahankan format Peta Struktur Cerita dan Naskah TTS. Baca brief, kerangka, serta riset; susun perkembangan pembahasan secara bertahap; tentukan pembuka, konteks, pendalaman, penjelasan atau puncak utama, dan penyelesaian secara proporsional; lalu tulis dan audit naskah sebagai satu alur utuh. Jangan menerapkan batas hook 0–3 detik, label Shorts, atau pola mikro Shorts secara otomatis pada video panjang. Pertahankan model arsip dan ketentuan video panjang yang sudah berlaku.
-
-### Batas workflow
-
-- Workflow ini mengatur proses penyusunan narasi, bukan menggantikan workflow produksi Shorts secara keseluruhan.
-- Definisi formal, daftar label, dan taksonomi elemen narasi tidak diperluas atau diubah hanya melalui workflow ini. Pembaruan definisi atau istilah harus dibahas dan disepakati terlebih dahulu.
-- Tidak ada jumlah hook, re-hook, open loop, mini payoff, atau jarak kemunculan yang diwajibkan.
-- Jangan membuat file tambahan untuk workflow ini. Gunakan kerangka dan catatan kerja yang sudah menjadi bagian proses produksi.
-
-## Catatan revisi dan pembelajaran per konten
-
-Setiap revisi bermakna pada naskah atau materi produksi wajib dicatat di `catatan-revisi.md` pada folder konten yang sama.
-
-**Catatan ini wajib dipakai sebagai masukan kerja, bukan hanya diisi sebagai arsip:**
-
-1. Saat mulai mengerjakan konten, cari dan baca `catatan-revisi.md` di folder konten tersebut. Jika belum ada, lanjutkan tanpa membuat file kosong; buat ketika revisi bermakna pertama benar-benar terjadi. Untuk konten baru yang belum punya catatan, periksa catatan konten lain hanya jika topik, format, atau masalahnya relevan.
-2. Sebelum menyusun atau merevisi naskah, pilih pelajaran terdahulu yang relevan dan terapkan pada keputusan konkret. Jangan menyalin semua catatan atau memaksakan pelajaran yang tidak sesuai konteks.
-3. Setelah revisi bermakna diterapkan, perbarui catatan pada folder konten yang sama. Catat perubahan dan hasil yang benar-benar dapat diamati; jika belum ada data atau pengujian, tulis bahwa dampaknya belum diketahui.
-4. Pada evaluasi konten berikutnya, periksa apakah pelajaran sebelumnya berhasil mencegah masalah atau perlu diperbaiki. Jika pelajaran tidak lagi relevan atau terbukti keliru, tandai dengan alasan; jangan hapus riwayatnya.
-5. Saat pola serupa muncul pada beberapa konten, bandingkan bukti dan konteksnya. Usulkan pembaruan skill hanya jika pelajaran cukup berulang, dapat diterapkan lintas konten, dan tidak bertentangan dengan aturan yang lebih tinggi. Setelah skill diperbarui, catatan per konten tetap dipertahankan sebagai jejak kasus.
-6. Sebelum menyusun naskah untuk konten baru, baca `.agents/knowledge/revisi/indeks.md` jika tersedia, lalu baca rangkuman kategori yang sesuai. Terapkan prinsip tervalidasi; gunakan temuan sementara sebagai pertimbangan yang perlu diuji, bukan aturan mutlak. Buka catatan sumber jika konteks kasus diperlukan.
-7. Setelah catatan revisi bertambah atau pola lintas konten perlu disintesis, jalankan `/rangkum-revisi`. Jangan menyalin seluruh riwayat ke skill atau mengubah rangkuman tanpa memeriksa sumber aslinya.
-
-8. Sebelum merevisi, periksa apakah `catatan-revisi.md` sudah ada. Jika belum, buat file tersebut; jangan menaruh riwayat revisi di root repository atau mencampurnya ke `naskah.md`.
-9. Catat setelah revisi benar-benar diterapkan, bukan sekadar usulan yang belum disetujui. Setiap entri memuat masalah/masukan, penyebab yang ditemukan, arah dan perubahan yang diterapkan, hasil evaluasi, serta pelajaran yang dapat dipakai pada konten berikutnya.
-10. Catat revisi yang memengaruhi hook, pesan, alur, sebab-akibat, karakter, emosi, akurasi, retensi, struktur, atau kualitas produksi. Koreksi typo, format, dan tanda baca kecil yang tidak mengubah makna tidak perlu menjadi entri tersendiri.
-11. Gunakan bukti dari naskah, masukan pengguna, riset, atau hasil evaluasi. Bedakan penyebab yang terkonfirmasi dari dugaan; jangan mengarang alasan atau mengklaim hasil performa yang belum diukur.
-12. Pertahankan riwayat lama dan tambahkan entri baru secara kronologis. Jika beberapa perubahan merupakan satu rangkaian revisi, kelompokkan dalam satu entri agar catatan tidak terpecah-pecah.
-13. Tulis pelajaran yang spesifik dan dapat digunakan ulang. Jangan otomatis mengubah satu kasus menjadi aturan umum; pola yang berulang dan sudah tervalidasi dapat diusulkan untuk dirangkum ke skill terkait.
-14. Setelah revisi, pastikan catatan menjelaskan hasil akhir dan hal yang masih perlu diuji. Catatan revisi adalah sumber pembelajaran per konten, bukan pengganti riset, kerangka, atau status audit.
-
-Format entri yang disarankan:
-
-```markdown
-## Revisi: <fokus perubahan>
-
-- Masalah/masukan:
-- Penyebab:
-- Perubahan:
-- Hasil:
-- Pelajaran:
-- Status evaluasi: <terverifikasi / perlu diuji>
-```
-
-## Pemeriksaan akhir
-
-Naskah harus mudah diikuti tanpa melihat layar, cakupan cukup, tidak mengulang, tidak terasa artikel, dan tidak menyampaikan klaim melampaui bukti. Pastikan gaya default friendly, natural, dan informative storytelling terasa akrab tanpa dibuat-buat, nyaman diucapkan, tetap informatif, serta tidak bergeser menjadi terlalu formal atau terlalu gaul. Untuk Shorts, periksa satu pesan utama, hook 0–3 detik, komposisi segmen mikro yang fungsional, variasi re-hook/mini payoff hanya bila relevan, serta payoff utama yang membayar janji cerita. Telusuri setiap hook, re-hook, dan open loop yang bermakna ke bagian pengembangan dan penyelesaiannya; perbaiki rasa penasaran yang tidak terjawab, payoff yang tidak memadai, penundaan tanpa perkembangan, atau re-hook yang tidak diikuti narasi sesuai janjinya. Tidak ada pengisi atau elipsis. Setiap segmen harus menambah nilai atau mengantar perkembangan berikutnya; tidak semua kalimat harus dramatis. `naskah.md` Shorts memakai `Naskah Berstruktur` dengan label non-ucapan sebelum segmen; teks provider dibuat dengan membuang label dan mempertahankan narasi persis dalam satu blok tanpa baris kosong. `generate-aistudio.md` memakai `Style instructions:` + `Text:`, sedangkan `generate-elevenlabs.md` memakai narasi dan tag resmi inline. Untuk video panjang legacy, pertahankan `Peta Struktur Cerita` dan `Naskah TTS`. Periksa ritme dari sudut pendengar: variasi kalimat, jeda, intonasi, penekanan, serta tanda baca yang tidak berlebihan atau monoton.
-
-## Batas repository
-
-- `naskah.md` teks produksi; simpan di folder topik sesuai struktur repository.
-- Kerangka/timestamp/catatan revisi/status `NASKAH_FINAL` disimpan di luar file voice.
-- Audio/gambar/animasi/video disimpan lokal di luar repository.
-- Jangan menaruh media biner di repository dan jangan membuat folder `shorts/`.
-
-## Gotchas
-
-- Memasukkan label seperti `[HOOK]` atau `[RE-HOOK]` ke teks provider TTS; pada Shorts label hanya menjadi penanda di `Naskah Berstruktur` dan wajib dibuang sebelum generate. Pada video panjang legacy, heading serta label struktur tetap hanya berada di `Peta Struktur Cerita`, bukan di `Naskah TTS`.
-- Memakai tanda baca berlebihan/acak sehingga pembacaan terasa tersendat, atau sebaliknya hanya tata bahasa formal sehingga naskah terasa artikel yang harus dibaca.
-- Membuat semua kalimat dramatis dengan elipsis/seru/tanya, sehingga narasi kehilangan ketenangan, kredibilitas, ritme alami. **Khusus video pendek, elipsis tidak boleh digunakan sama sekali.**
-- Menggunakan elipsis dalam naskah video pendek sehingga menghasilkan jeda panjang dan mengganggu kesinambungan narasi.
-- Memisahkan paragraf pada file `naskah-generate-audio/` sehingga narasi terputus menjadi beberapa blok; paragraf pada `naskah.md` justru diizinkan untuk keterbacaan.
-- Menyalin pola contoh secara mekanis tanpa menyesuaikan isi/suasana/kebutuhan pendengar.
-- Menganggap kalimat benar tata bahasa otomatis nyaman didengar; atau lupa memeriksa ritme suara, pengucapan, dan kata yang berpotensi salah dibaca.
-- Mengklaim kualitas pembacaan sudah diuji melalui audio padahal pemeriksaan hanya berdasarkan teks.
-- Memparafrasekan/meringkas/mengubah naskah master untuk pendek; atau menambah narasi baru yang hanya ada di catatan produksi.
-- Memaksakan durasi, mengisi waktu dengan pengulangan, atau memotong konteks penting agar naskah lebih singkat.
-- Mengarang fakta/angka/tanggal/nama/kutipan/sumber/detail kejadian; memakai klaim belum terverifikasi karena terdengar menarik.
-- Mempertahankan kata mentah yang kaku hanya karena pengguna menulisnya, padahal maksudnya bisa diungkap lebih alami.
-- Memakai bahasa gaul/dramatisasi berlebihan/CTA otomatis tanpa kebutuhan.
-- Mengubah karakter/pembicara tanpa alasan.
-- Menandai `NASKAH_FINAL` di dalam file voice, atau tidak mencatat status di catatan kerja.
-- Merevisi naskah setelah arahan/video audit lulus tanpa membatalkan status audit dan mengaudit ulang.
-- Menambahkan jumlah kata/kalimat hanya untuk memenuhi target durasi.
-
-## Checklist validasi sebelum finalisasi naskah
-
-Sebelum menandai naskah sebagai `NASKAH_FINAL`, verifikasi semua item berikut:
-
-**Format dan struktur**
-
-- [ ] File `naskah.md` untuk Shorts diawali langsung dengan `## Naskah Berstruktur`, tidak diawali dengan header lain seperti `# naskah-voice.md`.
-- [ ] File `naskah.md` untuk Shorts tidak menggunakan format `## Peta Struktur Cerita` + `## Naskah TTS` (format video panjang legacy).
-- [ ] Label fungsi non-ucapan berada pada baris tersendiri, di dalam tanda kurung siku, tepat sebelum segmen yang ditandai.
-- [ ] Label tidak dimasukkan ke teks provider TTS; semua baris label dibuang sebelum generate.
-
-**Label dan konsistensi**
-
-- [ ] Label yang digunakan berasal dari daftar standar: `[HOOK]`, `[OPEN-LOOP]`, `[KONTEKS]`, `[RE-HOOK]`, `[REVEAL]`, `[MINI-PAYOFF]`, `[ESKALASI]`, `[BUKTI]`, `[BATAS-KEPASTIAN]`, `[PAYOFF-UTAMA]`, `[PENUTUP]`.
-- [ ] Label kustom disengajakan agar tidak ambigu dengan sinkronisasi arahan visual.
-- [ ] Pemisah label wajib tanda hubung (`-`); spasi dan garis bawah (`_`) dilarang. Jangan mencampur pemisah dalam satu file.
-
-**Isi segmen**
-
-- [ ] Setiap segmen menambah fakta, konteks, bukti, konsekuensi, perubahan pemahaman, atau pertanyaan lanjutan yang relevan.
-- [ ] Tidak ada kalimat pengisi atau pengulangan hanya untuk memperpanjang durasi.
-- [ ] **Setiap detik narasi harus bernilai bagi penonton; detik yang tidak menambah nilai harus dihapus atau diperbaiki.**
-- [ ] Elipsis (`...`) tidak digunakan dalam naskah video pendek.
-
-**Payoff dan penutup**
-
-- [ ] `[PAYOFF-UTAMA]` membayar janji hook dan pertanyaan utama setelah isi siap, tidak pada persentase durasi yang ditetapkan secara kaku.
-- [ ] `[PAYOFF-UTAMA]` tidak berakhir dengan kata-kata yang menahan janji atau menyatakan "belum terjawab" tanpa alasan cerita.
-- [ ] `[PENUTUP]` hanya muncul bila benar-benar menambah implikasi, konteks lebih luas, atau re-hook tambahan yang bernilai narasi.
-- [ ] `[PENUTUP]` tidak hanya mengulang isi `[PAYOFF-UTAMA]`.
-- [ ] Tidak ada sign-off, CTA, cliffhanger, atau kalimat penggantung secara paksa setelah payoff utama.
-- [ ] Tidak ada ajakan subscribe, like, atau komentar wajib dalam narasi.
-
-**CTA dan ajakan**
-
-- [ ] Tidak ada CTA lisan yang memutus alur narasi.
-- [ ] Jika ada CTA, itu satu kalimat, opsional, dan hanya bila alami menurut alur cerita.
-
-**Isi dan batasan naskah.md**
-
-- [ ] `naskah.md` hanya berisi kata-kata yang diucapkan; tidak ada catatan produksi, arahan visual/kamera, musik, efek suara, metadata, timestamp, atau tag audio di dalamnya.
-- [ ] Hal yang bukan ucapan (arahan visual, metadata, teks layar, catatan produksi) diletakkan di file terpisah (`arahan-video.md`, `naskah-generate-audio/`, dst.), bukan di `naskah.md`.
-- [ ] Default satu pembicara, Bahasa Indonesia, audiens umum, gaya tutur alami, kecuali pengguna menentukan lain.
-- [ ] Satu pesan utama per video; tidak mencampur banyak pesan ke satu Shorts.
+9. **Siapkan file provider TTS.**
+   - Buang semua baris label dari `Naskah Berstruktur`.
+   - Gabungkan narasi sesuai urutan menjadi satu blok teks bersih tanpa baris kosong.
+   - Simpan ke `generate-aistudio.md` (pasangan `Style instructions:` + `Text:`) atau `generate-elevenlabs.md` (narasi + tag resmi inline) sesuai provider.
+   - Pastikan teks TTS identik dengan narasi `naskah.md` tanpa mengubah kata, urutan, atau makna.
