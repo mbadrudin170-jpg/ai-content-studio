@@ -23,6 +23,7 @@ Command ini bukan perintah produksi. Jangan membuat audio, gambar, animasi, atau
 Baca `AGENTS.md`, `README.md`, `MEMORI.md` bila tersedia, seluruh aturan lokal, indeks skill, dan `task.md` target.
 
 Muat skill:
+
 - `.agents/skills/khusus-repo/verifikasi-fakta-dan-sumber/SKILL.md`
 - `.agents/skills/khusus-repo/naskah/SKILL.md`
 - `.agents/skills/khusus-repo/produksi-video-konsisten/SKILL.md`
@@ -33,11 +34,11 @@ Jika task.md tidak tersedia, laporkan dan minta pengguna menjalankan `/siapkan-t
 
 ## Cakupan
 
-| Dokumen | Fokus |
-|---|---|
-| `riset-sumber.md` | Klaim, bukti yang benar-benar dibaca, konteks, batasan, dan sumber. |
-| `naskah.md` | Akurasi, hook, alur, retensi, bahasa lisan, ejaan, tanda baca, dan format. |
-| `kerangka.md` | Kesesuaian struktur dan urutan dengan naskah terbaru. |
+| Dokumen                                 | Fokus                                                                         |
+| --------------------------------------- | ----------------------------------------------------------------------------- |
+| `riset-sumber.md`                       | Klaim, bukti yang benar-benar dibaca, konteks, batasan, dan sumber.           |
+| `naskah.md`                             | Akurasi, hook, alur, retensi, bahasa lisan, ejaan, tanda baca, dan format.    |
+| `kerangka.md`                           | Kesesuaian struktur dan urutan dengan naskah terbaru.                         |
 | `metadata-publikasi.md` / `metadata.md` | Judul, deskripsi, hashtag/tag, kategori, playlist, dan caption bila tersedia. |
 
 ## Urutan audit
@@ -52,6 +53,7 @@ Untuk revisi substantif, tampilkan kutipan asli dan usulan pengganti lengkap bes
 ## Sinkronisasi task.md
 
 Sinkronkan hanya task dokumen yang diperiksa:
+
 - T02 untuk riset.
 - T03 untuk kerangka.
 - T04 untuk naskah.

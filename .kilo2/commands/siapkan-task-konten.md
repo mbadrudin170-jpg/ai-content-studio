@@ -81,7 +81,6 @@ Periksa khusus:
 - Produksi media dan editing berlangsung di luar peta task. Kilo tidak membuka atau memeriksa media hasil produksi. Caption dapat disiapkan di luar peta task atau disertakan dalam metadata T16.
 - T16: `metadata-publikasi.md`.
 
-
 ## Urutan dan dependensi
 
 1. T00 menyiapkan target dan task.
@@ -93,7 +92,6 @@ Periksa khusus:
 7. T07 menyusun storyboard; T08 menyusun arahan animasi/audio sebagai dokumen pendukung.
 8. T16 menyiapkan metadata draft dan caption bila diperlukan.
 9. Produksi media dan editing dilakukan di luar peta task sesuai instruksi pengguna.
-
 
 ## Format laporan
 

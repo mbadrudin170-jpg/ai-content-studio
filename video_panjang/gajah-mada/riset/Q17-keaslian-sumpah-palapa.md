@@ -23,6 +23,7 @@
 ### Kesahihan sumber Pararaton
 
 [KLAIM CATATAN] Wibisono, pemerhati sejarah Majapahit, meragukan adanya Sumpah Palapa karena:
+
 - Sumber berasal dari kata-kata pada tahun 1600-an (Pararaton ditulis abad ke-16, ratusan tahun setelah era Gajah Mada yang wafat pada 1364 M).
 - Bahasa yang dipakai adalah Jawa peralihan antara Jawa Kuno dengan Jawa Baru, bukan bahasa pada masa Gajah Mada.
 - Jedanya sangat lama antara kejadian dan pencatatan.

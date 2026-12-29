@@ -26,18 +26,19 @@
 
 Status menggambarkan penyelesaian pekerjaan dokumen/keputusan sesuai kriteria skill manajemen-task-konten. Status SELESAI tidak menyatakan bahwa media telah dibuat atau diperiksa.
 
-| ID | Task | Status | Artefak atau bukti |
-|---|---|---|---|
-| `T00` | Persiapan folder dan task | **SELESAI** | Struktur folder dan task.md tersedia. |
-| `T01` | Brief, audiens, dan sudut cerita | **SELESAI** | Brief dan sudut cerita tercatat pada kerangka.md. |
-| `T02` | Riset awal, tambahan, dan pengayaan temuan | **SELESAI** | Putaran riset awal dan tambahan pascadraf tercatat di riset-sumber.md; batas klaim didukung EIA dan OpenStax. |
-| `T03` | Kerangka cerita | **SELESAI** | kerangka.md tersedia dan mengikuti alur naskah. |
-| `T04` | Draf, rekomendasi, dan audit naskah master | **SELESAI** | Naskah master final berisi tujuh segmen dan 241 kata; penutup yang mengulang payoff dihapus, klaim diperiksa terhadap riset, dan alur tetap utuh. |
-| `T05` | Konsep audio dan keputusan voice | **SELESAI** | konsep-audio.md mencatat Gero sebagai voice yang disetujui. |
-| `T06` | Penyiapan input TTS | **SELESAI** | Tujuh bagian Text AI Studio dan narasi ElevenLabs cocok persis dengan tujuh segmen naskah master setelah tag delivery diabaikan. Audio aktual belum dibuat/didengar. |
-| `T07` | Penyusunan storyboard | **SELESAI** | Tujuh kutipan voice cocok dengan naskah master; adegan penutup terpisah dihapus, jumlah adegan dan arahan visual diselaraskan. Pemilihan aset aktual berada di luar task dokumen. |
-| `T08` | Penyusunan arahan animasi/audio | **SELESAI** | Arahan gerak/audio mengikuti tujuh adegan storyboard; instruksi jumlah adegan dan akhir musik diselaraskan. Media aktual belum dibuat atau diuji. |
-| `T16` | Metadata publikasi | **SELESAI** | Metadata tetap sesuai dengan naskah final; caption disusun ulang menjadi 241 kata dalam 61 unit maksimal empat kata. Timestamp tetap menunggu audio final. |
+| ID    | Task                                       | Status      | Artefak atau bukti                                                                                                                                                                |
+| ----- | ------------------------------------------ | ----------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `T00` | Persiapan folder dan task                  | **SELESAI** | Struktur folder dan task.md tersedia.                                                                                                                                             |
+| `T01` | Brief, audiens, dan sudut cerita           | **SELESAI** | Brief dan sudut cerita tercatat pada kerangka.md.                                                                                                                                 |
+| `T02` | Riset awal, tambahan, dan pengayaan temuan | **SELESAI** | Putaran riset awal dan tambahan pascadraf tercatat di riset-sumber.md; batas klaim didukung EIA dan OpenStax.                                                                     |
+| `T03` | Kerangka cerita                            | **SELESAI** | kerangka.md tersedia dan mengikuti alur naskah.                                                                                                                                   |
+| `T04` | Draf, rekomendasi, dan audit naskah master | **SELESAI** | Naskah master final berisi tujuh segmen dan 241 kata; penutup yang mengulang payoff dihapus, klaim diperiksa terhadap riset, dan alur tetap utuh.                                 |
+| `T05` | Konsep audio dan keputusan voice           | **SELESAI** | konsep-audio.md mencatat Gero sebagai voice yang disetujui.                                                                                                                       |
+| `T06` | Penyiapan input TTS                        | **SELESAI** | Tujuh bagian Text AI Studio dan narasi ElevenLabs cocok persis dengan tujuh segmen naskah master setelah tag delivery diabaikan. Audio aktual belum dibuat/didengar.              |
+| `T07` | Penyusunan storyboard                      | **SELESAI** | Tujuh kutipan voice cocok dengan naskah master; adegan penutup terpisah dihapus, jumlah adegan dan arahan visual diselaraskan. Pemilihan aset aktual berada di luar task dokumen. |
+| `T08` | Penyusunan arahan animasi/audio            | **SELESAI** | Arahan gerak/audio mengikuti tujuh adegan storyboard; instruksi jumlah adegan dan akhir musik diselaraskan. Media aktual belum dibuat atau diuji.                                 |
+| `T16` | Metadata publikasi                         | **SELESAI** | Metadata tetap sesuai dengan naskah final; caption disusun ulang menjadi 241 kata dalam 61 unit maksimal empat kata. Timestamp tetap menunggu audio final.                        |
+
 ## Aturan Status
 
 - **BELUM DIMULAI:** pekerjaan belum dimulai atau dependensi belum tersedia.
@@ -49,12 +50,12 @@ Status menggambarkan penyelesaian pekerjaan dokumen/keputusan sesuai kriteria sk
 - **TIDAK BERLAKU:** task memang tidak dibutuhkan; tulis alasannya.
 
 Tidak ada status LULUS atau BELUM DIVERIFIKASI dalam peta task. Status task tidak digunakan untuk menilai media hasil produksi.
+
 ## Catatan Progres
 
 - **Audit ulang dan sinkronisasi (28 Desember 2026):** Pengguna menyetujui penghapusan segmen [PENUTUP] karena mengulang [PAYOFF-UTAMA]. Naskah final kini tujuh segmen; kedua input TTS, tujuh adegan storyboard, arahan gerak/audio, metadata, dan caption telah diselaraskan. Caption diperbarui dari narasi final; tidak ada timestamp karena audio aktual belum tersedia. T04, T06, T07, T08, dan T16 SELESAI untuk artefak dokumen. Tidak ada klaim riset baru; K5 tetap mendukung penjelasan turbin air. Audio/video aktual belum dibuat, didengar, ditonton, atau diuji.
 
 > Catatan progres lama di bawah adalah riwayat, bukan ketentuan aktif. Peta aktif hanya T00–T08 dan T16; audit media, pengujian audio, dan verifikasi aset bukan gerbang produksi.
-
 
 - **Penghambat saat ini:** Footage aktual belum dipilih dan lisensinya belum diverifikasi; aset eksternal wajib diperiksa sebelum digunakan pada produksi visual.
 - **Keputusan yang ditunggu:** Tidak ada keputusan voice yang tertunda; Gero sudah dipilih dan disetujui. Model TTS akan mengikuti pilihan pada saat generate.

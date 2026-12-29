@@ -1,6 +1,7 @@
 # Arahan Animasi — Prasasti Pucangan (Shorts)
 
 ## Berkas adalah Prompt untuk Claude AI
+
 Berkas ini disusun sebagai prompt untuk Claude AI: instruksi langsung, terstruktur, dan dapat dijalankan, melengkapi `arahan-video.md` dengan perilaku gerak objek, musik latar, ambience, SFX umum, sinkronisasi, dan mixing per adegan, tanpa menggeser pemicu SFX terikat narasi yang sudah dicatat di `arahan-video.md`. Setiap prompt menyertakan informasi format/ukuran layar (vertikal 9:16 untuk YouTube Shorts) agar Claude tahu orientasi yang harus dibuat. Hindari kalimat ambigu; gunakan spesifikasi audio dan gerak yang dapat dieksekusi langsung. Pemicu SFX terikat narasi tidak boleh dipindahkan dari `arahan-video.md`; di sini hanya menjelaskan realisasi teknisnya dan merujuk titik pemicu yang sudah ada.
 
 Status: DIISI

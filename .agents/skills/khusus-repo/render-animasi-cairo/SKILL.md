@@ -185,6 +185,7 @@ Jangan menganggap nama, parameter, atau implementasi helper di atas pasti tersed
 - Jangan membuat folder `shorts/` di repository.
 - Jangan ubah `.kilo2/kilo2.json` tanpa instruksi eksplisit.
 - Jangan commit tanpa persetujuan ekal.
+
 6. Simpan skrip Python sebagai teks di repository (mis. `visual/<slug>_render.py`).
 7. Jalankan pemeriksaan atau render hanya jika alat dan dependensi tersedia.
 8. Simpan seluruh hasil media di luar repository dan buat skill referensi per video bila video dihasilkan.

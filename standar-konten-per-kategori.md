@@ -147,23 +147,23 @@ Kategori ditetapkan berdasarkan **fokus utama cerita**. Satu video boleh memilik
 **Dipublikasikan:** 26 Desember 2026, 02:23  
 **Jendela pengukuran:** 2 jam pertama (26 Desember 2026); data 28 hari masih Belum masuk.
 
-| Metrik                                |                      Hasil | Gender         | Usia           |
-| ------------------------------------- | -------------------------: | -------------- | -------------- |
-| Penayangan (28 hari)                  |                Belum masuk | Tidak tersedia | Tidak tersedia |
-| Penayangan (2 jam pertama)            |                        618 | Tidak tersedia | Tidak tersedia |
-| Penayangan (24 jam pertama)           |                     2.090 | Tidak tersedia | Tidak tersedia |
-| Penayangan tak dilewati               |             Tidak tersedia | Tidak tersedia | Tidak tersedia |
-| Waktu tonton                          |             Tidak tersedia | Tidak tersedia | Tidak tersedia |
-| Rata-rata durasi tonton               |             Tidak tersedia | Tidak tersedia | Tidak tersedia |
-| Rata-rata persentase ditonton (2 jam) |                     71,97% | Tidak tersedia | Tidak tersedia |
-| Rata-rata persentase ditonton (24 jam)|                     79,35% | Tidak tersedia | Tidak tersedia |
-| Tetap menonton (2 jam)                |                     74,70% | Tidak tersedia | Tidak tersedia |
-| Tetap menonton (24 jam)               |                     77,65% | Tidak tersedia | Tidak tersedia |
-| Suka                                  |                          6 | Tidak tersedia | Tidak tersedia |
-| Suka (24 jam pertama)                 |                         47 | Tidak tersedia | Tidak tersedia |
-| Komentar / berbagi                    | 1 (0,34%) / Tidak tersedia | Tidak tersedia | Tidak tersedia |
-| Subscriber                            |                          0 | Tidak tersedia | Tidak tersedia |
-| Subscriber (24 jam pertama)           |                        +2 | Tidak tersedia | Tidak tersedia |
+| Metrik                                 |                      Hasil | Gender         | Usia           |
+| -------------------------------------- | -------------------------: | -------------- | -------------- |
+| Penayangan (28 hari)                   |                Belum masuk | Tidak tersedia | Tidak tersedia |
+| Penayangan (2 jam pertama)             |                        618 | Tidak tersedia | Tidak tersedia |
+| Penayangan (24 jam pertama)            |                      2.090 | Tidak tersedia | Tidak tersedia |
+| Penayangan tak dilewati                |             Tidak tersedia | Tidak tersedia | Tidak tersedia |
+| Waktu tonton                           |             Tidak tersedia | Tidak tersedia | Tidak tersedia |
+| Rata-rata durasi tonton                |             Tidak tersedia | Tidak tersedia | Tidak tersedia |
+| Rata-rata persentase ditonton (2 jam)  |                     71,97% | Tidak tersedia | Tidak tersedia |
+| Rata-rata persentase ditonton (24 jam) |                     79,35% | Tidak tersedia | Tidak tersedia |
+| Tetap menonton (2 jam)                 |                     74,70% | Tidak tersedia | Tidak tersedia |
+| Tetap menonton (24 jam)                |                     77,65% | Tidak tersedia | Tidak tersedia |
+| Suka                                   |                          6 | Tidak tersedia | Tidak tersedia |
+| Suka (24 jam pertama)                  |                         47 | Tidak tersedia | Tidak tersedia |
+| Komentar / berbagi                     | 1 (0,34%) / Tidak tersedia | Tidak tersedia | Tidak tersedia |
+| Subscriber                             |                          0 | Tidak tersedia | Tidak tersedia |
+| Subscriber (24 jam pertama)            |                         +2 | Tidak tersedia | Tidak tersedia |
 
 **Demografi penonton:** Gender: **Tidak tersedia**. Kelompok usia: **Tidak tersedia**. Data ini hanya tersedia pada level kanal (bagian 3.1), bukan per video.
 
@@ -200,15 +200,15 @@ Kategori ditetapkan berdasarkan **fokus utama cerita**. Satu video boleh memilik
 | --------------------------------------- | -------------: | -------------- | -------------- |
 | Penayangan (28 hari)                    |          1.028 | Tidak tersedia | Tidak tersedia |
 | Penayangan (2 jam pertama)              |            305 | Tidak tersedia | Tidak tersedia |
-| Penayangan (24 jam pertama)           |                     1.213 | Tidak tersedia | Tidak tersedia |
+| Penayangan (24 jam pertama)             |          1.213 | Tidak tersedia | Tidak tersedia |
 | Waktu tonton                            | Tidak tersedia | Tidak tersedia | Tidak tersedia |
 | Rata-rata durasi tonton                 | Tidak tersedia | Tidak tersedia | Tidak tersedia |
 | Rata-rata persentase ditonton (28 hari) |         81,62% | Tidak tersedia | Tidak tersedia |
-| Rata-rata persentase ditonton (24 jam)|                     78,39% | Tidak tersedia | Tidak tersedia |
+| Rata-rata persentase ditonton (24 jam)  |         78,39% | Tidak tersedia | Tidak tersedia |
 | Tetap menonton (2 jam)                  |         72,54% | Tidak tersedia | Tidak tersedia |
-| Tetap menonton (24 jam)               |                     71,61% | Tidak tersedia | Tidak tersedia |
+| Tetap menonton (24 jam)                 |         71,61% | Tidak tersedia | Tidak tersedia |
 | Suka                                    |             12 | Tidak tersedia | Tidak tersedia |
-| Suka (24 jam pertama)                 |                         15 | Tidak tersedia | Tidak tersedia |
+| Suka (24 jam pertama)                   |             15 | Tidak tersedia | Tidak tersedia |
 | Subscriber                              |              0 | Tidak tersedia | Tidak tersedia |
 
 **Demografi penonton:** Gender: **Tidak tersedia**. Kelompok usia: **Tidak tersedia**. Data ini hanya tersedia pada level kanal (bagian 3.1), bukan per video.
@@ -246,16 +246,16 @@ Kategori ditetapkan berdasarkan **fokus utama cerita**. Satu video boleh memilik
 | --------------------------------------- | -------------------------: | -------------- | -------------- |
 | Penayangan (28 hari)                    |                      1.368 | Tidak tersedia | Tidak tersedia |
 | Penayangan (2 jam pertama)              |                        356 | Tidak tersedia | Tidak tersedia |
-| Penayangan (24 jam pertama)           |                     1.433 | Tidak tersedia | Tidak tersedia |
+| Penayangan (24 jam pertama)             |                      1.433 | Tidak tersedia | Tidak tersedia |
 | Penayangan tak dilewati                 |             Tidak tersedia | Tidak tersedia | Tidak tersedia |
 | Waktu tonton                            |             Tidak tersedia | Tidak tersedia | Tidak tersedia |
 | Rata-rata durasi tonton                 |             Tidak tersedia | Tidak tersedia | Tidak tersedia |
 | Rata-rata persentase ditonton (28 hari) |                     66,51% | Tidak tersedia | Tidak tersedia |
-| Rata-rata persentase ditonton (24 jam)|                     66,29% | Tidak tersedia | Tidak tersedia |
+| Rata-rata persentase ditonton (24 jam)  |                     66,29% | Tidak tersedia | Tidak tersedia |
 | Tetap menonton (2 jam)                  |                     63,24% | Tidak tersedia | Tidak tersedia |
-| Tetap menonton (24 jam)               |                     59,92% | Tidak tersedia | Tidak tersedia |
+| Tetap menonton (24 jam)                 |                     59,92% | Tidak tersedia | Tidak tersedia |
 | Suka                                    |                 19 (1,39%) | Tidak tersedia | Tidak tersedia |
-| Suka (24 jam pertama)                 |                         20 | Tidak tersedia | Tidak tersedia |
+| Suka (24 jam pertama)                   |                         20 | Tidak tersedia | Tidak tersedia |
 | Komentar / berbagi                      | 1 (0,07%) / Tidak tersedia | Tidak tersedia | Tidak tersedia |
 | Subscriber                              |                 +1 (0,07%) | Tidak tersedia | Tidak tersedia |
 
@@ -296,16 +296,16 @@ Kategori ditetapkan berdasarkan **fokus utama cerita**. Satu video boleh memilik
 | --------------------------------------- | -------------: | -------------- | -------------- |
 | Penayangan (28 hari)                    |          1.273 | Tidak tersedia | Tidak tersedia |
 | Penayangan (2 jam pertama)              |             51 | Tidak tersedia | Tidak tersedia |
-| Penayangan (24 jam pertama)           |                     1.264 | Tidak tersedia | Tidak tersedia |
+| Penayangan (24 jam pertama)             |          1.264 | Tidak tersedia | Tidak tersedia |
 | Penayangan tak dilewati                 | Tidak tersedia | Tidak tersedia | Tidak tersedia |
 | Waktu tonton                            | Tidak tersedia | Tidak tersedia | Tidak tersedia |
 | Rata-rata durasi tonton                 | Tidak tersedia | Tidak tersedia | Tidak tersedia |
 | Rata-rata persentase ditonton (28 hari) |         49,23% | Tidak tersedia | Tidak tersedia |
-| Rata-rata persentase ditonton (24 jam)|                     49,33% | Tidak tersedia | Tidak tersedia |
+| Rata-rata persentase ditonton (24 jam)  |         49,33% | Tidak tersedia | Tidak tersedia |
 | Tetap menonton (2 jam)                  |         81,82% | Tidak tersedia | Tidak tersedia |
-| Tetap menonton (24 jam)               |                     67,13% | Tidak tersedia | Tidak tersedia |
+| Tetap menonton (24 jam)                 |         67,13% | Tidak tersedia | Tidak tersedia |
 | Suka                                    |             19 | Tidak tersedia | Tidak tersedia |
-| Suka (24 jam pertama)                 |                         19 | Tidak tersedia | Tidak tersedia |
+| Suka (24 jam pertama)                   |             19 | Tidak tersedia | Tidak tersedia |
 | Komentar / berbagi / subscriber         |      0 / 0 / 0 | Tidak tersedia | Tidak tersedia |
 
 **Demografi penonton:** Gender: **Tidak tersedia**. Kelompok usia: **Tidak tersedia**. Data ini hanya tersedia pada level kanal (bagian 3.1), bukan per video.
@@ -343,16 +343,16 @@ Kategori ditetapkan berdasarkan **fokus utama cerita**. Satu video boleh memilik
 | --------------------------------------- | -------------: | -------------- | -------------- |
 | Penayangan (28 hari)                    |          1.288 | Tidak tersedia | Tidak tersedia |
 | Penayangan (2 jam pertama)              |            583 | Tidak tersedia | Tidak tersedia |
-| Penayangan (24 jam pertama)           |                     1.265 | Tidak tersedia | Tidak tersedia |
+| Penayangan (24 jam pertama)             |          1.265 | Tidak tersedia | Tidak tersedia |
 | Penayangan tak dilewati                 | Tidak tersedia | Tidak tersedia | Tidak tersedia |
 | Waktu tonton                            | Tidak tersedia | Tidak tersedia | Tidak tersedia |
 | Rata-rata durasi tonton                 | Tidak tersedia | Tidak tersedia | Tidak tersedia |
 | Rata-rata persentase ditonton (28 hari) |         64,04% | Tidak tersedia | Tidak tersedia |
-| Rata-rata persentase ditonton (24 jam)|                     62,26% | Tidak tersedia | Tidak tersedia |
+| Rata-rata persentase ditonton (24 jam)  |         62,26% | Tidak tersedia | Tidak tersedia |
 | Tetap menonton (2 jam)                  |         64,08% | Tidak tersedia | Tidak tersedia |
-| Tetap menonton (24 jam)               |                     63,24% | Tidak tersedia | Tidak tersedia |
+| Tetap menonton (24 jam)                 |         63,24% | Tidak tersedia | Tidak tersedia |
 | Suka                                    |     16 (1,24%) | Tidak tersedia | Tidak tersedia |
-| Suka (24 jam pertama)                 |                         16 | Tidak tersedia | Tidak tersedia |
+| Suka (24 jam pertama)                   |             16 | Tidak tersedia | Tidak tersedia |
 | Subscriber                              |     +3 (0,23%) | Tidak tersedia | Tidak tersedia |
 
 **Demografi penonton:** Gender: **Tidak tersedia**. Kelompok usia: **Tidak tersedia**. Data ini hanya tersedia pada level kanal (bagian 3.1), bukan per video.
@@ -390,14 +390,14 @@ Kategori ditetapkan berdasarkan **fokus utama cerita**. Satu video boleh memilik
 | --------------------------------------- | -------------: | -------------- | -------------- |
 | Penayangan (28 hari)                    |          1.253 | Tidak tersedia | Tidak tersedia |
 | Penayangan (2 jam pertama)              |            175 | Tidak tersedia | Tidak tersedia |
-| Penayangan (24 jam pertama)           |                     1.240 | Tidak tersedia | Tidak tersedia |
+| Penayangan (24 jam pertama)             |          1.240 | Tidak tersedia | Tidak tersedia |
 | Rata-rata durasi tonton                 | Tidak tersedia | Tidak tersedia | Tidak tersedia |
 | Rata-rata persentase ditonton (28 hari) |         35,19% | Tidak tersedia | Tidak tersedia |
-| Rata-rata persentase ditonton (24 jam)|                     35,21% | Tidak tersedia | Tidak tersedia |
+| Rata-rata persentase ditonton (24 jam)  |         35,21% | Tidak tersedia | Tidak tersedia |
 | Tetap menonton (2 jam)                  |         57,58% | Tidak tersedia | Tidak tersedia |
-| Tetap menonton (24 jam)               |                     58,77% | Tidak tersedia | Tidak tersedia |
+| Tetap menonton (24 jam)                 |         58,77% | Tidak tersedia | Tidak tersedia |
 | Suka                                    |             16 | Tidak tersedia | Tidak tersedia |
-| Suka (24 jam pertama)                 |                         17 | Tidak tersedia | Tidak tersedia |
+| Suka (24 jam pertama)                   |             17 | Tidak tersedia | Tidak tersedia |
 | Subscriber                              |             +2 | Tidak tersedia | Tidak tersedia |
 
 **Demografi penonton:** Gender: **Tidak tersedia**. Kelompok usia: **Tidak tersedia**. Data ini hanya tersedia pada level kanal (bagian 3.1), bukan per video.
@@ -435,14 +435,14 @@ Kategori ditetapkan berdasarkan **fokus utama cerita**. Satu video boleh memilik
 | --------------------------------------- | -------------: | -------------- | -------------- |
 | Penayangan (28 hari)                    |          1.261 | Tidak tersedia | Tidak tersedia |
 | Penayangan (2 jam pertama)              |            463 | Tidak tersedia | Tidak tersedia |
-| Penayangan (24 jam pertama)           |                     1.243 | Tidak tersedia | Tidak tersedia |
+| Penayangan (24 jam pertama)             |          1.243 | Tidak tersedia | Tidak tersedia |
 | Rata-rata durasi tonton                 | Tidak tersedia | Tidak tersedia | Tidak tersedia |
 | Rata-rata persentase ditonton (28 hari) |         33,17% | Tidak tersedia | Tidak tersedia |
-| Rata-rata persentase ditonton (24 jam)|                     33,23% | Tidak tersedia | Tidak tersedia |
+| Rata-rata persentase ditonton (24 jam)  |         33,23% | Tidak tersedia | Tidak tersedia |
 | Tetap menonton (2 jam)                  |         62,36% | Tidak tersedia | Tidak tersedia |
-| Tetap menonton (24 jam)               |                     64,75% | Tidak tersedia | Tidak tersedia |
+| Tetap menonton (24 jam)                 |         64,75% | Tidak tersedia | Tidak tersedia |
 | Suka                                    |      8 (0,63%) | Tidak tersedia | Tidak tersedia |
-| Suka (24 jam pertama)                 |                          8 | Tidak tersedia | Tidak tersedia |
+| Suka (24 jam pertama)                   |              8 | Tidak tersedia | Tidak tersedia |
 | Subscriber                              |              0 | Tidak tersedia | Tidak tersedia |
 
 **Demografi penonton:** Gender: **Tidak tersedia**. Kelompok usia: **Tidak tersedia**. Data ini hanya tersedia pada level kanal (bagian 3.1), bukan per video.
@@ -480,16 +480,16 @@ Kategori ditetapkan berdasarkan **fokus utama cerita**. Satu video boleh memilik
 | --------------------------------------- | -------------: | -------------- | -------------- |
 | Penayangan (28 hari)                    |          1.289 | Tidak tersedia | Tidak tersedia |
 | Penayangan (2 jam pertama)              |            705 | Tidak tersedia | Tidak tersedia |
-| Penayangan (24 jam pertama)           |                     1.291 | Tidak tersedia | Tidak tersedia |
+| Penayangan (24 jam pertama)             |          1.291 | Tidak tersedia | Tidak tersedia |
 | Penayangan tak dilewati                 | Tidak tersedia | Tidak tersedia | Tidak tersedia |
 | Waktu tonton                            | Tidak tersedia | Tidak tersedia | Tidak tersedia |
 | Rata-rata durasi tonton                 | Tidak tersedia | Tidak tersedia | Tidak tersedia |
 | Rata-rata persentase ditonton (28 hari) |         43,53% | Tidak tersedia | Tidak tersedia |
-| Rata-rata persentase ditonton (24 jam)|                     43,53% | Tidak tersedia | Tidak tersedia |
+| Rata-rata persentase ditonton (24 jam)  |         43,53% | Tidak tersedia | Tidak tersedia |
 | Tetap menonton (2 jam)                  |         52,31% | Tidak tersedia | Tidak tersedia |
-| Tetap menonton (24 jam)               |                     51,13% | Tidak tersedia | Tidak tersedia |
+| Tetap menonton (24 jam)                 |         51,13% | Tidak tersedia | Tidak tersedia |
 | Suka                                    |      7 (0,54%) | Tidak tersedia | Tidak tersedia |
-| Suka (24 jam pertama)                 |                          7 | Tidak tersedia | Tidak tersedia |
+| Suka (24 jam pertama)                   |              7 | Tidak tersedia | Tidak tersedia |
 | Komentar / berbagi / subscriber         |      0 / 0 / 0 | Tidak tersedia | Tidak tersedia |
 
 **Demografi penonton:** Gender: **Tidak tersedia**. Kelompok usia: **Tidak tersedia**. Data ini hanya tersedia pada level kanal (bagian 3.1), bukan per video.

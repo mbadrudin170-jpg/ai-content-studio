@@ -23,6 +23,7 @@ Buat video animasi 3D menggunakan Blender dengan ketentuan:
 **3. Penggabungan video**
 
 Buat satu kode FFmpeg untuk:
+
 - Memeriksa kelengkapan dan urutan frame.
 - Menggabungkan seluruh gambar tanpa jeda atau duplikasi.
 - Memasukkan audio TTS.

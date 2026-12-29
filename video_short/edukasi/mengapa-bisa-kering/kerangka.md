@@ -13,14 +13,14 @@
 
 ## Struktur cerita
 
-| Segmen | Fungsi | Isi dan tujuan | Klaim riset | Visual yang mungkin |
-|---|---|---|---|---|
-| Hook | Membuka paradoks | Hujan deras, tetapi sumur masih kering. | K-01–K-03 | Hujan deras berganti ke sumur yang airnya rendah/kering. |
-| Konteks | Menetapkan masalah | Air hujan tidak otomatis masuk ke cadangan air tanah. | K-01 | Visual hujan jatuh ke permukaan tanah dan atap. |
-| Reveal | Menjelaskan air yang tidak meresap | Air di jalan dan atap cenderung menjadi limpasan, bukan meresap langsung ke tanah. | K-02 | Perbandingan air di permukaan kedap dan tanah terbuka. |
-| Eskalasi | Menjelaskan jeda pengisian | Air yang meresap bergerak melalui tanah/batuan; kecepatannya berbeda menurut sifat lapisan. | K-01 | Penampang sederhana aliran air ke bawah tanah dengan label “ilustrasi”. |
-| Bukti | Menjelaskan faktor pengambilan | Pemompaan lebih cepat daripada pengisian kembali dapat menurunkan permukaan air tanah hingga sumur tidak lagi menjangkau air. | K-03 | Skema sumur dan permukaan air tanah yang turun. |
-| Penutup | Membayar hook | Hujan deras tidak menjamin sumur langsung terisi; jumlah resapan, laju pengisian, dan pengambilan ikut menentukan. | Sintesis K-01–K-03 | Kembali ke visual sumur; simpulan singkat di layar. |
+| Segmen   | Fungsi                             | Isi dan tujuan                                                                                                                | Klaim riset        | Visual yang mungkin                                                     |
+| -------- | ---------------------------------- | ----------------------------------------------------------------------------------------------------------------------------- | ------------------ | ----------------------------------------------------------------------- |
+| Hook     | Membuka paradoks                   | Hujan deras, tetapi sumur masih kering.                                                                                       | K-01–K-03          | Hujan deras berganti ke sumur yang airnya rendah/kering.                |
+| Konteks  | Menetapkan masalah                 | Air hujan tidak otomatis masuk ke cadangan air tanah.                                                                         | K-01               | Visual hujan jatuh ke permukaan tanah dan atap.                         |
+| Reveal   | Menjelaskan air yang tidak meresap | Air di jalan dan atap cenderung menjadi limpasan, bukan meresap langsung ke tanah.                                            | K-02               | Perbandingan air di permukaan kedap dan tanah terbuka.                  |
+| Eskalasi | Menjelaskan jeda pengisian         | Air yang meresap bergerak melalui tanah/batuan; kecepatannya berbeda menurut sifat lapisan.                                   | K-01               | Penampang sederhana aliran air ke bawah tanah dengan label “ilustrasi”. |
+| Bukti    | Menjelaskan faktor pengambilan     | Pemompaan lebih cepat daripada pengisian kembali dapat menurunkan permukaan air tanah hingga sumur tidak lagi menjangkau air. | K-03               | Skema sumur dan permukaan air tanah yang turun.                         |
+| Penutup  | Membayar hook                      | Hujan deras tidak menjamin sumur langsung terisi; jumlah resapan, laju pengisian, dan pengambilan ikut menentukan.            | Sintesis K-01–K-03 | Kembali ke visual sumur; simpulan singkat di layar.                     |
 
 ## Pemeriksaan alur
 

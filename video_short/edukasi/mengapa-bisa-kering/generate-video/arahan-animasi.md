@@ -23,6 +23,7 @@ Semua gerak harus membantu memahami hubungan sebab-akibat. Jika gerak tidak mena
 Gunakan satu desain yang sama sepanjang video agar penonton mengenali lokasi dan elemen yang sama saat penjelasan berkembang.
 
 Elemen yang boleh digunakan:
+
 - Permukaan tanah terbuka dan permukaan kedap (jalan/atap).
 - Lapisan tanah dan batuan dengan tekstur berbeda tetapi tanpa nama jenis batuan spesifik.
 - Jalur infiltrasi dari permukaan tanah terbuka.
@@ -32,6 +33,7 @@ Elemen yang boleh digunakan:
 - Panah limpasan di permukaan dan panah resapan ke bawah.
 
 Aturan gerak:
+
 - Air pada permukaan kedap bergerak menyamping sebagai limpasan.
 - Air pada tanah terbuka meresap ke bawah secara bertahap.
 - Kecepatan pergerakan di lapisan berbeda digambarkan secara kualitatif, bukan dengan angka atau timer.
@@ -47,6 +49,7 @@ Aturan gerak:
 **Tempo dan tekstur:** tempo sedang dengan denyut ringan dan konsisten. Gunakan tekstur instrumental minimal seperti muted keys, pluck lembut, dan pad atmosfer tipis. Tanpa vokal, lead melody yang ramai, bass berat, riser dramatis, atau drop.
 
 **Perjalanan musik:**
+
 - Masuk lembut setelah narasi hook mulai terdengar; jangan menutupi kata pertama.
 - Pertahankan satu tema musik sepanjang enam adegan.
 - Sedikit beri dorongan ritmis ketika jalur limpasan dan resapan dibandingkan.
@@ -144,6 +147,7 @@ Aturan gerak:
 ## Sinkronisasi dan mixing
 
 ### Sinkronisasi
+
 - Jadikan narasi final hasil TTS sebagai acuan waktu tunggal.
 - Ikuti urutan dan kutipan pada arahan-video.md; jangan menggeser gerak utama ke kalimat sebelum pemicunya.
 - Gerak air, panah, pompa, dan garis muka air harus dimulai ketika narator menjelaskan proses terkait.
@@ -152,6 +156,7 @@ Aturan gerak:
 - Jika durasi audio berubah, sesuaikan panjang shot dan kecepatan transisi; jangan mempercepat narasi atau menghapus klaim.
 
 ### Prioritas mixing
+
 1. **Narasi:** paling jelas, stabil, tanpa clipping, dan dapat dipahami melalui speaker ponsel.
 2. **Musik:** berada di bawah narasi; lakukan ducking ketika narasi aktif, terutama pada penjelasan teknis.
 3. **Ambience:** hanya hadir ketika sesuai dengan lokasi visual; level rendah.

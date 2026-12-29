@@ -14,13 +14,13 @@
 
 Kandidat berikut berasal dari katalog `referensi-voice.md`. Atribut dicatat sesuai katalog, bukan hasil penilaian audio.
 
-| Voice | Gender pada katalog | Persona | Pitch | Catatan |
-|---|---|---|---|---|
-| Gero | Masculine | Clear and friendly | Low | **Dipilih pengguna.** Paling sesuai dengan kebutuhan penyampaian yang jelas dan ramah. |
-| Charon | Masculine | Informative | Lower | Alternatif dengan karakter informatif. |
-| Iapetus | Masculine | Clear | Lower middle | Alternatif yang mengutamakan kejelasan. |
-| Fola | Feminine | Clear and friendly | Medium | Alternatif dengan karakter jelas dan bersahabat. |
-| Enya | Feminine | Direct and professional | Medium | Alternatif dengan penyampaian langsung dan profesional. |
+| Voice   | Gender pada katalog | Persona                 | Pitch        | Catatan                                                                                |
+| ------- | ------------------- | ----------------------- | ------------ | -------------------------------------------------------------------------------------- |
+| Gero    | Masculine           | Clear and friendly      | Low          | **Dipilih pengguna.** Paling sesuai dengan kebutuhan penyampaian yang jelas dan ramah. |
+| Charon  | Masculine           | Informative             | Lower        | Alternatif dengan karakter informatif.                                                 |
+| Iapetus | Masculine           | Clear                   | Lower middle | Alternatif yang mengutamakan kejelasan.                                                |
+| Fola    | Feminine            | Clear and friendly      | Medium       | Alternatif dengan karakter jelas dan bersahabat.                                       |
+| Enya    | Feminine            | Direct and professional | Medium       | Alternatif dengan penyampaian langsung dan profesional.                                |
 
 ## Keputusan voice
 

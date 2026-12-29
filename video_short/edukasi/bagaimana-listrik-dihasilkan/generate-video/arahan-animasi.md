@@ -7,6 +7,7 @@
 **Arah produksi:** dokumenter nyata sebagai visual utama, gerak digital halus pada footage/foto, dan diagram 2D sederhana hanya untuk konsep yang tidak tampak. Jangan menambahkan animasi 3D kompleks hanya demi efek.
 
 ## Berkas adalah Prompt untuk Claude AI
+
 Berkas ini disusun sebagai prompt untuk Claude AI: instruksi langsung, terstruktur, dan dapat dijalankan, melengkapi `arahan-video.md` dengan perilaku gerak objek, musik latar, ambience, SFX umum, sinkronisasi, dan mixing per adegan, tanpa menggeser pemicu SFX terikat narasi yang sudah dicatat di `arahan-video.md`. Setiap prompt menyertakan informasi format/ukuran layar (vertikal 9:16 untuk YouTube Shorts) agar Claude tahu orientasi yang harus dibuat. Hindari kalimat ambigu; gunakan spesifikasi audio dan gerak yang dapat dieksekusi langsung. Pemicu SFX terikat narasi tidak boleh dipindahkan dari `arahan-video.md`; di sini hanya menjelaskan realisasi teknisnya dan merujuk titik pemicu yang sudah ada.
 
 ## Instruksi utama untuk Claude AI
@@ -41,6 +42,7 @@ Buat rencana gerak dan audio pendukung untuk video edukasi vertikal 9:16. Ikuti 
 **Tempo dan intensitas:** tempo sedang dan stabil. Energi cukup untuk menjaga gerak Shorts, tetapi tidak terasa seperti trailer. Hindari beat berat, build-up dramatis, drop, atau ketegangan yang tidak ada dalam materi.
 
 **Kontinuitas:**
+
 - Musik masuk setelah hook mulai terbaca; jangan menutupi kata pertama.
 - Pertahankan satu tema musik sepanjang video agar tujuh adegan terasa satu cerita.
 - Lakukan perubahan tekstur/intensitas kecil pada perpindahan konsep, bukan pergantian lagu setiap adegan.
@@ -75,12 +77,14 @@ SFX tidak harus hadir di setiap adegan. Jika suara yang sesuai tidak tersedia at
 **Pemicu:** mengikuti kutipan hook persis pada storyboard.
 
 **Gerak:**
+
 - Pertahankan rotasi asli mesin pada footage; jangan menambahkan putaran digital pada bagian yang tidak bergerak.
 - Bila footage generator statis, biarkan statis. Perbedaan turbin bergerak dan generator sebagai mesin tujuan sudah cukup untuk membangun pertanyaan.
 - Jangan tambahkan kilatan, aliran cahaya, atau efek listrik keluar dari generator.
 - Potong ke shot berikutnya secara tegas, bukan transisi glitch atau zoom cepat.
 
 **Audio:**
+
 - Mulai dengan room tone industri yang sangat tipis jika footage memperlihatkan ruang mesin.
 - Tambahkan low mechanical hum lembut di bawah shot mesin; hindari suara putaran yang terlalu keras.
 - Musik masuk pelan setelah kata pembuka mulai terdengar, lalu stabil.
@@ -94,6 +98,7 @@ SFX tidak harus hadir di setiap adegan. Jika suara yang sesuai tidak tersedia at
 **Pemicu:** pergantian shot mengikuti frasa panas, uap, bilah turbin, poros, generator, lalu sumber panas.
 
 **Gerak:**
+
 - Pada footage uap, pertahankan gerak uap asli. Jangan membuat aliran uap muncul dari pipa yang tidak mengeluarkannya.
 - Pada footage turbin, pertahankan arah dan kecepatan putaran asli. Bila menggunakan diagram poros, gerakkan turbin dan poros sebagai satu rangkaian mekanis yang terhubung; generator mengikuti poros tanpa gerak yang terputus.
 - Pada diagram urutan energi, tampilkan panah satu per satu: sumber panas → uap → turbin → poros → generator. Jangan animasikan semua panah sekaligus.
@@ -101,6 +106,7 @@ SFX tidak harus hadir di setiap adegan. Jika suara yang sesuai tidak tersedia at
 - Tahan diagram beberapa saat setelah hubungan poros–generator terbaca; jangan langsung memotong sebelum penonton memahami.
 
 **Audio:**
+
 - Ambience ruang mesin tipis menjadi dasar pada footage pembangkit.
 - Desis uap lembut hanya saat uap terlihat; fade cepat ketika shot berganti ke poros/generator.
 - Low mechanical hum dapat berlanjut dari turbin ke generator untuk memberi kontinuitas.
@@ -115,6 +121,7 @@ SFX tidak harus hadir di setiap adegan. Jika suara yang sesuai tidak tersedia at
 **Pemicu:** mengikuti urutan kalimat pada kutipan voice adegan 3.
 
 **Gerak:**
+
 1. Mulai dari magnet dan gulungan dalam posisi yang jelas. Tahan sebentar agar penonton mengenali kedua komponen.
 2. Gerakkan magnet perlahan relatif terhadap gulungan yang tetap. Jangan menggerakkan magnet dan gulungan bersamaan dengan kecepatan sama.
 3. Saat gulungan dijelaskan, gunakan sorotan tipis yang mengikuti beberapa lilitan. Jangan menggandakan gulungan atau membuat kawat tumbuh tanpa akhir.
@@ -125,6 +132,7 @@ SFX tidak harus hadir di setiap adegan. Jika suara yang sesuai tidak tersedia at
 8. Tahan diagram akhir sejenak saat istilah induksi elektromagnetik disebut agar penonton sempat menghubungkan nama dengan proses.
 
 **Audio:**
+
 - Tidak perlu ambience pembangkit atau suara mesin nyata selama diagram konseptual.
 - Musik ditipiskan paling jelas di adegan ini, terutama ketika istilah “medan magnet” dan “induksi elektromagnetik” diucapkan.
 - SFX gerak magnet tidak wajib. Jika digunakan, cukup bunyi geser mekanis yang sangat halus dan abstrak, bukan suara magnet menarik logam atau percikan listrik.
@@ -138,12 +146,14 @@ SFX tidak harus hadir di setiap adegan. Jika suara yang sesuai tidak tersedia at
 **Pemicu:** cut sesuai frasa “Air” dan “Angin”.
 
 **Gerak:**
+
 - Pada footage hidro, pertahankan aliran air yang benar-benar terekam. Jangan menambah pusaran atau mengubah arah aliran.
 - Pada footage turbin angin, pertahankan rotasi bilah asli. Jangan mempercepat gerak agar tampak lebih dramatis.
 - Jika foto digunakan, cukup satu pan/zoom lembut ke sumber air atau bilah turbin; jangan membuat bilah bergerak dari foto.
 - Cut dari air ke angin secara bersih untuk menegaskan sumber penggerak yang berbeda.
 
 **Audio:**
+
 - Gunakan ambience air natural selama shot hidro dan fade sebelum shot angin.
 - Gunakan ambience angin tipis pada shot turbin angin. Hindari suara badai, siulan ekstrem, atau desiran yang mengganggu.
 - Musik mendapat sedikit dorongan ritmis saat berpindah dari air ke angin, tanpa menambah layer dramatis.
@@ -157,6 +167,7 @@ SFX tidak harus hadir di setiap adegan. Jika suara yang sesuai tidak tersedia at
 **Pemicu:** pergantian mengikuti frasa panel surya, sel, arus searah, inverter, arus bolak-balik.
 
 **Gerak:**
+
 - Pada footage panel, gunakan gerak asli atau pan/zoom digital sangat ringan. Jangan menganimasikan panel seolah-olah berputar atau membuka.
 - Pada diagram, tampilkan simbol cahaya menuju panel, lalu panah keluaran satu arah. Jangan membuat sinar matahari berubah menjadi petir atau cahaya di kabel.
 - Saat inverter muncul, transisikan panah DC menjadi simbol gelombang AC melalui satu perubahan yang jelas. Pertahankan posisi panel dan inverter agar alur mudah diikuti.
@@ -164,6 +175,7 @@ SFX tidak harus hadir di setiap adegan. Jika suara yang sesuai tidak tersedia at
 - Tahan diagram sesaat setelah perubahan DC ke AC selesai.
 
 **Audio:**
+
 - Ambience luar ruang yang sangat tipis pada footage panel; tidak perlu suara matahari atau efek sci-fi.
 - Saat diagram tampil, ambience turun/hilang agar visual terasa bersih.
 - Bunyi elektronik lembut boleh dipakai sekali saat perubahan simbol pada inverter, tetapi opsional dan sangat rendah. Tidak perlu bunyi saat panel menerima cahaya.
@@ -177,6 +189,7 @@ SFX tidak harus hadir di setiap adegan. Jika suara yang sesuai tidak tersedia at
 **Pemicu:** pergantian mengikuti kabel, transformator, menaikkan tegangan, menurunkan tegangan, rumah.
 
 **Gerak:**
+
 - Pada footage menara/kabel, gunakan gerak kamera asli atau pan perlahan mengikuti bentang jaringan. Jangan menambahkan garis cahaya bergerak di kabel.
 - Pada diagram, gerakkan panah secara bertahap dari pembangkit ke transformator penaik, jaringan transmisi, transformator penurun, lalu distribusi/rumah.
 - Bedakan dua fungsi transformator dengan label dan posisi diagram, bukan dengan angka atau efek ukuran yang dramatis.
@@ -184,6 +197,7 @@ SFX tidak harus hadir di setiap adegan. Jika suara yang sesuai tidak tersedia at
 - Pada shot rumah, pertahankan adegan natural. Lampu boleh terlihat menyala jika memang ada di footage; jangan tambahkan kilatan listrik di kabel.
 
 **Audio:**
+
 - Ambience luar ruang sangat tipis pada shot jaringan.
 - Tidak perlu dengung tegangan tinggi, suara listrik mendesis, petir, atau percikan.
 - Pada diagram, kurangi ambience dan pertahankan musik tipis.
@@ -197,6 +211,7 @@ SFX tidak harus hadir di setiap adegan. Jika suara yang sesuai tidak tersedia at
 **Pemicu:** empat cut mengikuti urutan kata “panas, air, angin, atau cahaya matahari”, lalu shot rumah pada payoff.
 
 **Gerak:**
+
 - Pertahankan tiap footage sumber energi sebagai shot terpisah; jangan menggabungkan semua sumber menjadi satu fasilitas.
 - Gunakan cut bersih dengan durasi yang cukup seimbang untuk panas/uap, air, angin, dan panel surya.
 - Pada grid perbandingan, elemen masuk sederhana dan berhenti stabil. Jangan membuat ikon bergerak atau berputar tanpa tujuan.
@@ -205,13 +220,13 @@ SFX tidak harus hadir di setiap adegan. Jika suara yang sesuai tidak tersedia at
 - Jangan menambahkan CTA, tombol subscribe, atau animasi logo.
 
 **Audio:**
+
 - Ambience masing-masing sumber hanya muncul selama shot sumbernya dan tidak saling tumpang tindih berlebihan.
 - Musik sedikit lebih terbuka pada montage empat sumber, lalu kembali tenang saat rumah tampil.
 - Gunakan room tone rumah yang hangat dan rendah bila tersedia.
 - Fade musik setelah kalimat payoff selesai, bukan sebelum kata terakhir.
 
 **Sinkronisasi dan mixing:** empat shot mengikuti urutan narasi. Transisi ke rumah terjadi pada frasa hasil akhirnya sama. Jangan memotong shot penutup sebelum seluruh narasi selesai.
-
 
 ## Sinkronisasi, mixing, dan pemeriksaan teknis
 

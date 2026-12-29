@@ -26,18 +26,18 @@
 
 Status menggambarkan penyelesaian pekerjaan dokumen/keputusan sesuai kriteria skill manajemen-task-konten. Status SELESAI tidak menyatakan bahwa media telah dibuat atau diperiksa.
 
-| ID | Task | Status | Artefak atau bukti |
-|---|---|---|---|
-| `T00` | Persiapan folder dan task | **SELESAI** | Folder topik dan task.md tersedia. |
-| `T01` | Brief, audiens, dan sudut cerita | **SELESAI** | Brief, audiens, sudut cerita, pesan utama, payoff, dan batas fakta tercatat. |
-| `T02` | Riset awal, tambahan, dan pengayaan temuan | **SELESAI** | Riset awal dan tambahan pascadraf dicatat di riset-sumber.md; ketidakpastian umur C14 dan klasifikasi struktur tetap dinyatakan. |
-| `T03` | Kerangka cerita | **SELESAI** | kerangka.md mengikuti alur tujuh segmen dan batas kepastian. |
-| `T04` | Draf, rekomendasi, dan audit naskah master | **SELESAI** | naskah.md diperbarui menjadi tujuh segmen dan 281 kata; teks diperiksa terhadap riset dan skill naskah. |
-| `T05` | Konsep audio dan keputusan voice | **SELESAI** | konsep-audio.md mencatat Riko sebagai voice yang disetujui. |
-| `T06` | Penyiapan input TTS | **SELESAI** | Teks kedua provider dibandingkan dengan naskah master; isi narasi cocok setelah tag delivery ElevenLabs diabaikan. Format enam pasangan Style instructions + Text Google AI Studio juga konsisten. Audio aktual tidak termasuk kriteria task dokumen. |
-| `T07` | Penyusunan storyboard | **SELESAI** | Tujuh kutipan voice pada arahan-video.md cocok satu per satu dengan tujuh segmen naskah master; urutan adegan, batas fakta, format 9:16, dan posisi subtitle Shorts 30–40% bagian bawah konsisten. |
-| `T08` | Penyusunan arahan animasi/audio | **SELESAI** | Arahan animasi mengikuti tujuh adegan storyboard, tidak menggeser pemicu narasi, tidak membuat rekonstruksi spekulatif, dan menunda timestamp/mixing final sampai audio tersedia. |
-| `T16` | Metadata publikasi | **SELESAI** | Judul, deskripsi, tag, kategori, playlist, komentar tersemat, batas klaim, dan estimasi 141 detik (2 menit 21 detik) sesuai naskah 281 kata pada 120 kata/menit. |
+| ID    | Task                                       | Status      | Artefak atau bukti                                                                                                                                                                                                                                    |
+| ----- | ------------------------------------------ | ----------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `T00` | Persiapan folder dan task                  | **SELESAI** | Folder topik dan task.md tersedia.                                                                                                                                                                                                                    |
+| `T01` | Brief, audiens, dan sudut cerita           | **SELESAI** | Brief, audiens, sudut cerita, pesan utama, payoff, dan batas fakta tercatat.                                                                                                                                                                          |
+| `T02` | Riset awal, tambahan, dan pengayaan temuan | **SELESAI** | Riset awal dan tambahan pascadraf dicatat di riset-sumber.md; ketidakpastian umur C14 dan klasifikasi struktur tetap dinyatakan.                                                                                                                      |
+| `T03` | Kerangka cerita                            | **SELESAI** | kerangka.md mengikuti alur tujuh segmen dan batas kepastian.                                                                                                                                                                                          |
+| `T04` | Draf, rekomendasi, dan audit naskah master | **SELESAI** | naskah.md diperbarui menjadi tujuh segmen dan 281 kata; teks diperiksa terhadap riset dan skill naskah.                                                                                                                                               |
+| `T05` | Konsep audio dan keputusan voice           | **SELESAI** | konsep-audio.md mencatat Riko sebagai voice yang disetujui.                                                                                                                                                                                           |
+| `T06` | Penyiapan input TTS                        | **SELESAI** | Teks kedua provider dibandingkan dengan naskah master; isi narasi cocok setelah tag delivery ElevenLabs diabaikan. Format enam pasangan Style instructions + Text Google AI Studio juga konsisten. Audio aktual tidak termasuk kriteria task dokumen. |
+| `T07` | Penyusunan storyboard                      | **SELESAI** | Tujuh kutipan voice pada arahan-video.md cocok satu per satu dengan tujuh segmen naskah master; urutan adegan, batas fakta, format 9:16, dan posisi subtitle Shorts 30–40% bagian bawah konsisten.                                                    |
+| `T08` | Penyusunan arahan animasi/audio            | **SELESAI** | Arahan animasi mengikuti tujuh adegan storyboard, tidak menggeser pemicu narasi, tidak membuat rekonstruksi spekulatif, dan menunda timestamp/mixing final sampai audio tersedia.                                                                     |
+| `T16` | Metadata publikasi                         | **SELESAI** | Judul, deskripsi, tag, kategori, playlist, komentar tersemat, batas klaim, dan estimasi 141 detik (2 menit 21 detik) sesuai naskah 281 kata pada 120 kata/menit.                                                                                      |
 
 ## Aturan Status
 

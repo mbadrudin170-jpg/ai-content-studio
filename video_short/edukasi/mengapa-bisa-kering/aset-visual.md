@@ -13,18 +13,18 @@ Status: SHORTLIST AWAL TERKAIT NASKAH TERBARU; FILE MEDIA BELUM DIUNDUH DAN DIPE
 
 ## Shortlist footage Pexels
 
-| ID | Kegunaan | Aset dan detail yang ditemukan | URL | Status |
-|---|---|---|---|---|
-| P-03 | Hook dan adegan limpasan | Heavy Rains Falling Over An Asphalt Road; halaman mencatat 1920×1080, durasi 19 detik. | https://www.pexels.com/video/heavy-rains-falling-over-an-asphalt-road-3999397/ | Kandidat untuk hujan di jalan; unduh, cek frame, dan uji crop 9:16 belum dilakukan. |
-| P-04 | Limpasan di jalan | Raining on Street; deskripsi halaman menyebut air hujan mengalir di tepi jalan. | https://www.pexels.com/video/raining-on-street-12244080/ | Kandidat untuk aliran permukaan; unduh dan cek frame belum dilakukan. |
-| P-05 | Aktivitas mengambil air dari sumur | People Pumping Water from Well; halaman mencatat 1920×1080, durasi 23 detik. | https://www.pexels.com/video/people-pumping-water-from-well-12108855/ | Hanya ilustrasi aktivitas mengambil air; bukan bukti sumur kering atau penurunan muka air tanah. |
+| ID   | Kegunaan                           | Aset dan detail yang ditemukan                                                         | URL                                                                            | Status                                                                                           |
+| ---- | ---------------------------------- | -------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------ |
+| P-03 | Hook dan adegan limpasan           | Heavy Rains Falling Over An Asphalt Road; halaman mencatat 1920×1080, durasi 19 detik. | https://www.pexels.com/video/heavy-rains-falling-over-an-asphalt-road-3999397/ | Kandidat untuk hujan di jalan; unduh, cek frame, dan uji crop 9:16 belum dilakukan.              |
+| P-04 | Limpasan di jalan                  | Raining on Street; deskripsi halaman menyebut air hujan mengalir di tepi jalan.        | https://www.pexels.com/video/raining-on-street-12244080/                       | Kandidat untuk aliran permukaan; unduh dan cek frame belum dilakukan.                            |
+| P-05 | Aktivitas mengambil air dari sumur | People Pumping Water from Well; halaman mencatat 1920×1080, durasi 23 detik.           | https://www.pexels.com/video/people-pumping-water-from-well-12108855/          | Hanya ilustrasi aktivitas mengambil air; bukan bukti sumur kering atau penurunan muka air tanah. |
 
 ## Shortlist dokumentasi USGS
 
-| ID | Kegunaan | Aset/halaman | URL | Status |
-|---|---|---|---|---|
-| U-02 | Referensi diagram air tanah, muka air, dan sumur | Groundwater Photo Gallery; galeri memuat contoh cone of depression, water table, dan sumur yang muka airnya turun hingga kering. | https://www.usgs.gov/water-science-school/science/groundwater-photo-gallery | Pilih gambar spesifik yang sesuai; halaman galeri bukan aset final. Unduh dan periksa lisensi/kredit setiap gambar terpilih. |
-| U-03 | Dokumentasi pemompaan air tanah | Groundwater Pump. | https://www.usgs.gov/media/images/groundwater-pump | Kandidat dokumentasi pompa; periksa gambar, resolusi, konteks, kredit, dan keterangan Public Domain pada halaman aset saat digunakan. |
+| ID   | Kegunaan                                         | Aset/halaman                                                                                                                     | URL                                                                         | Status                                                                                                                                |
+| ---- | ------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| U-02 | Referensi diagram air tanah, muka air, dan sumur | Groundwater Photo Gallery; galeri memuat contoh cone of depression, water table, dan sumur yang muka airnya turun hingga kering. | https://www.usgs.gov/water-science-school/science/groundwater-photo-gallery | Pilih gambar spesifik yang sesuai; halaman galeri bukan aset final. Unduh dan periksa lisensi/kredit setiap gambar terpilih.          |
+| U-03 | Dokumentasi pemompaan air tanah                  | Groundwater Pump.                                                                                                                | https://www.usgs.gov/media/images/groundwater-pump                          | Kandidat dokumentasi pompa; periksa gambar, resolusi, konteks, kredit, dan keterangan Public Domain pada halaman aset saat digunakan. |
 
 ## Kebutuhan visual yang belum tersedia
 
@@ -34,14 +34,14 @@ Status: SHORTLIST AWAL TERKAIT NASKAH TERBARU; FILE MEDIA BELUM DIUNDUH DAN DIPE
 
 ## Rencana penggunaan per adegan
 
-| Adegan | Pilihan utama | Cadangan/pelengkap | Catatan akurasi |
-|---|---|---|---|
-| 1 — Hujan deras, sumur tetap kering | P-03 lalu visual sumur kering | Ilustrasi sumur pada penampang 2.5D | Kedua sumber visual tidak boleh memberi kesan berasal dari lokasi yang sama. Visual sumur kering harus benar-benar sesuai atau jelas diberi label ilustrasi. |
-| 2 — Hujan tidak otomatis menjadi cadangan | Penampang 2.5D | Diagram sederhana yang dibuat khusus | Pisahkan jalur limpasan dan infiltrasi; jangan membuat semua air hujan masuk ke akuifer. |
-| 3 — Limpasan dari jalan dan atap | P-03 dan P-04 | Penampang 2.5D | Jangan menampilkan atap jika tidak ada aset yang sesuai; gunakan skema berlabel ilustrasi. Jangan menyatakan semua limpasan pasti menuju drainase/sungai. |
-| 4 — Air melewati tanah dan batuan | Penampang 2.5D yang sama | Diagram lapisan sederhana | Tunjukkan variasi laju secara kualitatif, bukan angka atau waktu universal. |
-| 5 — Pengambilan air menurunkan muka air | U-03 atau P-05 untuk aktivitas pompa; penampang 2.5D untuk mekanisme | U-02 setelah memilih gambar yang relevan | Footage pompa hanya menggambarkan pengambilan; penurunan muka air harus dijelaskan melalui diagram, bukan disimpulkan dari footage. |
-| 6 — Penutup dan tiga faktor | Penampang 2.5D yang sama, lalu kembali ke sumur | P-03 sebagai transisi hujan jika sesuai | Sorot resapan, pengisian cadangan, dan pengambilan; jangan menambahkan klaim baru. |
+| Adegan                                    | Pilihan utama                                                        | Cadangan/pelengkap                       | Catatan akurasi                                                                                                                                              |
+| ----------------------------------------- | -------------------------------------------------------------------- | ---------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| 1 — Hujan deras, sumur tetap kering       | P-03 lalu visual sumur kering                                        | Ilustrasi sumur pada penampang 2.5D      | Kedua sumber visual tidak boleh memberi kesan berasal dari lokasi yang sama. Visual sumur kering harus benar-benar sesuai atau jelas diberi label ilustrasi. |
+| 2 — Hujan tidak otomatis menjadi cadangan | Penampang 2.5D                                                       | Diagram sederhana yang dibuat khusus     | Pisahkan jalur limpasan dan infiltrasi; jangan membuat semua air hujan masuk ke akuifer.                                                                     |
+| 3 — Limpasan dari jalan dan atap          | P-03 dan P-04                                                        | Penampang 2.5D                           | Jangan menampilkan atap jika tidak ada aset yang sesuai; gunakan skema berlabel ilustrasi. Jangan menyatakan semua limpasan pasti menuju drainase/sungai.    |
+| 4 — Air melewati tanah dan batuan         | Penampang 2.5D yang sama                                             | Diagram lapisan sederhana                | Tunjukkan variasi laju secara kualitatif, bukan angka atau waktu universal.                                                                                  |
+| 5 — Pengambilan air menurunkan muka air   | U-03 atau P-05 untuk aktivitas pompa; penampang 2.5D untuk mekanisme | U-02 setelah memilih gambar yang relevan | Footage pompa hanya menggambarkan pengambilan; penurunan muka air harus dijelaskan melalui diagram, bukan disimpulkan dari footage.                          |
+| 6 — Penutup dan tiga faktor               | Penampang 2.5D yang sama, lalu kembali ke sumur                      | P-03 sebagai transisi hujan jika sesuai  | Sorot resapan, pengisian cadangan, dan pengambilan; jangan menambahkan klaim baru.                                                                           |
 
 ## Lisensi dan pemeriksaan hak
 

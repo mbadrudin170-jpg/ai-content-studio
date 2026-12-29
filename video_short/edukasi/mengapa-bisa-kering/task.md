@@ -25,18 +25,19 @@
 
 Status menggambarkan penyelesaian pekerjaan dokumen/keputusan sesuai kriteria skill manajemen-task-konten. Status SELESAI tidak menyatakan bahwa media telah dibuat atau diperiksa.
 
-| ID | Task | Status | Artefak atau bukti |
-|---|---|---|---|
-| `T00` | Persiapan folder dan task | **SELESAI** | Folder topik dan task.md tersedia. |
-| `T01` | Brief, audiens, dan sudut cerita | **SELESAI** | Brief, sudut cerita, pesan utama, dan batas klaim tercatat di task dan kerangka.md. |
-| `T02` | Riset awal, tambahan, dan pengayaan temuan | **SELESAI** | Sumber S-01–S-04 diperiksa ulang; K-01–K-03 dan batas klaim tercatat di riset-sumber.md. |
-| `T03` | Kerangka cerita | **SELESAI** | kerangka.md memuat enam bagian cerita yang selaras dengan naskah master. |
-| `T04` | Draf, rekomendasi, dan audit naskah master | **SELESAI** | naskah.md final memuat hook, konteks, reveal, eskalasi, bukti, dan penutup. |
-| `T05` | Konsep audio dan keputusan voice | **SELESAI** | konsep-audio.md memuat kebutuhan suara dan arahan pembawaan topik. |
-| `T06` | Penyiapan input TTS | **SELESAI** | Input TTS Google AI Studio dan ElevenLabs disiapkan; catatan sebelumnya menyatakan narasi sinkron dengan master. |
-| `T07` | Penyusunan storyboard | **SELESAI** | arahan-video.md disiapkan sebagai storyboard tertulis. |
-| `T08` | Penyusunan arahan animasi/audio | **SELESAI** | arahan-animasi.md disiapkan sebagai arahan gerak dan audio pendukung. |
-| `T16` | Metadata publikasi | **SELESAI** | metadata-publikasi.md dan caption-draf.md disiapkan; posisi caption Shorts mengikuti standar 30–40% bagian terbawah. |
+| ID    | Task                                       | Status      | Artefak atau bukti                                                                                                   |
+| ----- | ------------------------------------------ | ----------- | -------------------------------------------------------------------------------------------------------------------- |
+| `T00` | Persiapan folder dan task                  | **SELESAI** | Folder topik dan task.md tersedia.                                                                                   |
+| `T01` | Brief, audiens, dan sudut cerita           | **SELESAI** | Brief, sudut cerita, pesan utama, dan batas klaim tercatat di task dan kerangka.md.                                  |
+| `T02` | Riset awal, tambahan, dan pengayaan temuan | **SELESAI** | Sumber S-01–S-04 diperiksa ulang; K-01–K-03 dan batas klaim tercatat di riset-sumber.md.                             |
+| `T03` | Kerangka cerita                            | **SELESAI** | kerangka.md memuat enam bagian cerita yang selaras dengan naskah master.                                             |
+| `T04` | Draf, rekomendasi, dan audit naskah master | **SELESAI** | naskah.md final memuat hook, konteks, reveal, eskalasi, bukti, dan penutup.                                          |
+| `T05` | Konsep audio dan keputusan voice           | **SELESAI** | konsep-audio.md memuat kebutuhan suara dan arahan pembawaan topik.                                                   |
+| `T06` | Penyiapan input TTS                        | **SELESAI** | Input TTS Google AI Studio dan ElevenLabs disiapkan; catatan sebelumnya menyatakan narasi sinkron dengan master.     |
+| `T07` | Penyusunan storyboard                      | **SELESAI** | arahan-video.md disiapkan sebagai storyboard tertulis.                                                               |
+| `T08` | Penyusunan arahan animasi/audio            | **SELESAI** | arahan-animasi.md disiapkan sebagai arahan gerak dan audio pendukung.                                                |
+| `T16` | Metadata publikasi                         | **SELESAI** | metadata-publikasi.md dan caption-draf.md disiapkan; posisi caption Shorts mengikuti standar 30–40% bagian terbawah. |
+
 ## Aturan Status
 
 - **BELUM DIMULAI:** pekerjaan belum dimulai atau dependensi belum tersedia.
@@ -68,10 +69,10 @@ Tidak ada status LULUS atau BELUM DIVERIFIKASI dalam peta task. Status task tida
 Tidak ada task dokumen yang tertunda. Pembuatan media, editing, dan publikasi dilakukan terpisah sesuai instruksi pengguna.
 
 Produksi media, editing, caption final, dan publikasi dilakukan terpisah sesuai instruksi pengguna; bukan task dalam peta ini.
+
 ## Catatan sinkronisasi — 28 Desember 2026
 
 > Catatan progres lama di bawah adalah riwayat, bukan ketentuan aktif. Peta aktif hanya T00–T08 dan T16; audit media, pengujian audio, dan verifikasi aset bukan gerbang produksi.
-
 
 - Naskah master dan riset tidak diubah. Naskah tetap memiliki enam segmen: hook, konteks, reveal, eskalasi, bukti, dan penutup.
 - Riset S-01–S-04 mendukung tiga mekanisme utama: perbedaan infiltrasi/recharge dan pergerakan air tanah (K-01), limpasan pada permukaan kedap (K-02), serta penurunan muka air akibat pengambilan yang melampaui pengisian kembali (K-03).

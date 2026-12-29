@@ -17,13 +17,13 @@ Status: KONSEP AWAL SELESAI — voice dipilih pengguna; arahan delivery final di
 
 **Pilihan pengguna: Riko.** Kandidat lain dicatat sebagai pembanding, bukan pilihan yang masih menunggu keputusan.
 
-| Voice | Gender | Persona | Pitch | Peran dalam perbandingan |
-|---|---|---|---|---|
-| **Riko** | Masculine | Confident and clear | Deep | Voice terpilih; identitas utama yang dipertahankan. |
-| Charon | Masculine | Informative | Lower | Pembanding dengan karakter dokumenter-informatif. |
-| Rasalgethi | Masculine | Informative | Middle | Pembanding informatif dengan pitch menengah. |
-| Enya | Feminine | Direct and professional | Medium | Pembanding karakter profesional. |
-| Tari | Feminine | Confident and clear | Medium | Pembanding kejelasan dan ketegasan penyampaian. |
+| Voice      | Gender    | Persona                 | Pitch  | Peran dalam perbandingan                            |
+| ---------- | --------- | ----------------------- | ------ | --------------------------------------------------- |
+| **Riko**   | Masculine | Confident and clear     | Deep   | Voice terpilih; identitas utama yang dipertahankan. |
+| Charon     | Masculine | Informative             | Lower  | Pembanding dengan karakter dokumenter-informatif.   |
+| Rasalgethi | Masculine | Informative             | Middle | Pembanding informatif dengan pitch menengah.        |
+| Enya       | Feminine  | Direct and professional | Medium | Pembanding karakter profesional.                    |
+| Tari       | Feminine  | Confident and clear     | Medium | Pembanding kejelasan dan ketegasan penyampaian.     |
 
 ## Keputusan Voice
 

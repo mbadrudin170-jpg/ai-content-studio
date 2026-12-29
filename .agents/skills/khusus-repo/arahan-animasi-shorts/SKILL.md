@@ -32,7 +32,7 @@ Dokumen ini adalah pelengkap `arahan-video.md`, bukan penggantinya. Tidak boleh 
    - Sinkronisasi: posisi mulai, durasi, titik puncak, berhenti, fade, hubungan dengan aksi visual. Untuk SFX terikat narasi, ikuti pemicu persis di `arahan-video.md`; rincian durasi/fade boleh ditambahkan di sini tanpa menggeser pemicu.
    - Mixing: prioritas dan keseimbangan narasi, musik, ambience, SFX; narasi harus tetap jelas.
 4. Gunakan rentang relatif adegan untuk menjelaskan urutan dan durasi perkiraan; detail durasi dapat disesuaikan saat produksi.
-6. Simpan semua hasil media (gambar, audio, animasi, render) di luar repository.
+5. Simpan semua hasil media (gambar, audio, animasi, render) di luar repository.
 
 ## Karakter Manusia 2,5D (hindari bentuk kapsul datar)
 

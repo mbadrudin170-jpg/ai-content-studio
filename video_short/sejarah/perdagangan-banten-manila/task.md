@@ -29,18 +29,19 @@
 
 Status menggambarkan penyelesaian pekerjaan dokumen/keputusan sesuai kriteria skill manajemen-task-konten. Status SELESAI tidak menyatakan bahwa media telah dibuat atau diperiksa.
 
-| ID | Task | Status | Artefak atau bukti |
-|---|---|---|---|
-| `T00` | Persiapan folder dan task | **SELESAI** | Folder dan task.md tersedia. |
-| `T01` | Brief, audiens, dan sudut cerita | **SELESAI** | Brief, sudut perdagangan Banten–Manila, pesan utama, hook kerja, dan payoff tercatat. |
-| `T02` | Riset awal, tambahan, dan pengayaan temuan | **TERTUNDA** | Riset awal tersedia; putaran riset tambahan dilakukan setelah draf T04 tersedia. Batas sumber primer dan tanggal yang belum direkonsiliasi tetap dicatat. |
-| `T03` | Kerangka cerita | **SELESAI** | kerangka.md tersedia dengan arus komoditas, contoh pelayaran, konteks politik, dan batas klaim. |
-| `T04` | Draf, rekomendasi, dan audit naskah master | **BELUM DIMULAI** | naskah.md belum tersedia; susun draf berdasarkan kerangka dan riset. |
-| `T05` | Konsep audio dan keputusan voice | **SELESAI** | konsep-audio.md mencatat Riko sebagai voice yang disetujui. |
-| `T06` | Penyiapan input TTS | **TERTUNDA** | Siapkan input TTS setelah naskah master final. |
-| `T07` | Penyusunan storyboard | **TERTUNDA** | Susun storyboard tertulis setelah naskah final tersedia. |
-| `T08` | Penyusunan arahan animasi/audio | **TERTUNDA** | Susun arahan gerak/audio setelah storyboard tersedia. |
-| `T16` | Metadata publikasi | **TERTUNDA** | Siapkan metadata publikasi setelah naskah final tersedia. |
+| ID    | Task                                       | Status            | Artefak atau bukti                                                                                                                                        |
+| ----- | ------------------------------------------ | ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `T00` | Persiapan folder dan task                  | **SELESAI**       | Folder dan task.md tersedia.                                                                                                                              |
+| `T01` | Brief, audiens, dan sudut cerita           | **SELESAI**       | Brief, sudut perdagangan Banten–Manila, pesan utama, hook kerja, dan payoff tercatat.                                                                     |
+| `T02` | Riset awal, tambahan, dan pengayaan temuan | **TERTUNDA**      | Riset awal tersedia; putaran riset tambahan dilakukan setelah draf T04 tersedia. Batas sumber primer dan tanggal yang belum direkonsiliasi tetap dicatat. |
+| `T03` | Kerangka cerita                            | **SELESAI**       | kerangka.md tersedia dengan arus komoditas, contoh pelayaran, konteks politik, dan batas klaim.                                                           |
+| `T04` | Draf, rekomendasi, dan audit naskah master | **BELUM DIMULAI** | naskah.md belum tersedia; susun draf berdasarkan kerangka dan riset.                                                                                      |
+| `T05` | Konsep audio dan keputusan voice           | **SELESAI**       | konsep-audio.md mencatat Riko sebagai voice yang disetujui.                                                                                               |
+| `T06` | Penyiapan input TTS                        | **TERTUNDA**      | Siapkan input TTS setelah naskah master final.                                                                                                            |
+| `T07` | Penyusunan storyboard                      | **TERTUNDA**      | Susun storyboard tertulis setelah naskah final tersedia.                                                                                                  |
+| `T08` | Penyusunan arahan animasi/audio            | **TERTUNDA**      | Susun arahan gerak/audio setelah storyboard tersedia.                                                                                                     |
+| `T16` | Metadata publikasi                         | **TERTUNDA**      | Siapkan metadata publikasi setelah naskah final tersedia.                                                                                                 |
+
 ## Aturan Status
 
 - **BELUM DIMULAI:** pekerjaan belum dimulai atau dependensi belum tersedia.
@@ -70,7 +71,6 @@ Tidak ada status LULUS atau BELUM DIVERIFIKASI dalam peta task. Status task tida
 
 > Catatan progres lama di bawah adalah riwayat, bukan ketentuan aktif. Peta aktif hanya T00–T08 dan T16; audit media, pengujian audio, dan verifikasi aset bukan gerbang produksi.
 
-
 - **Status T02:** Riset awal selesai diperbarui. T02 tetap SEDANG DIKERJAKAN karena alur produksi mewajibkan putaran riset tambahan setelah draf naskah T04 tersedia.
 - **Pekerjaan berikutnya:** produksi media sesuai arahan yang telah dikunci, di luar peta task.
 - **Penghambat riset:** Entri primer Dagh Register belum dibaca langsung. Katalog ANRI menunjukkan nomor inventaris dan edisi yang dapat ditelusuri; viewer HathiTrust untuk jilid 1678/1681 tidak berhasil dibuka. Putaran riset kedua harus kembali memeriksa sumber dan memperkaya temuan setelah naskah draf ada.
@@ -78,7 +78,6 @@ Tidak ada status LULUS atau BELUM DIVERIFIKASI dalam peta task. Status task tida
 - **Keputusan voice:** Riko (Google AI Studio; Confident and clear; Deep) telah dipilih dan disetujui pengguna pada 2026-12-28. T05 selesai; audio belum digenerate atau diuji. Tidak ada keputusan tambahan yang menghalangi T03.
 - **Lokasi aset produksi lokal:** Belum ada. Semua media nantinya disimpan di luar repository.
 - **Catatan perubahan:** riset-sumber.md diperbarui dengan pembacaan PDF penuh BRIN, koreksi arah perdagangan, pemisahan Salamat dan Royal Occident, tabel real 1681, ketidakkonsistenan tanggal 1663, perbedaan tanggal 10 Februari/entri D.R. 12.2.1678, dan keterbatasan pemeriksaan langsung arsip primer. konsep-audio.md diisi dan Riko ditetapkan sebagai voice setelah persetujuan pengguna. kerangka.md dibuat pada T03 dengan hook Salamat, perjalanan dua arah, pembanding dua kapal 1681, konteks gangguan pelayaran, payoff, serta sumber dan batas klaim.
-
 
 ## Aturan Penggunaan
 

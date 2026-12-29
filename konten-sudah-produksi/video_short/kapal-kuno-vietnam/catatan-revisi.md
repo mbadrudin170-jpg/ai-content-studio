@@ -10,7 +10,7 @@
 ## Revisi: Audit dan finalisasi naskah setelah rekonsiliasi riset
 
 - Masalah/masukan: Naskah lama menyebut dua lambung sebagai kapal berlambung ganda yang dihubungkan dan berfungsi seperti ponton; menyatakan fungsi ritual/agama sebagai dugaan yang lebih kuat daripada bukti; menyiratkan hasil temuan tumbuhan sebagai kompartemen muatan; dan menyebut status UNESCO dengan redaksi terlalu pasti.
-- Penyebab: Naskah lama mengikuti interpretasi tahap awal. Laporan konferensi 22 Desember 2026 mempertahankan klasifikasi sementara VASS sebagai *dugout with extended plank sides*, sementara ahli lain memiliki interpretasi ponton/kapal berlambung ganda. Hubungan tepat dua lambung, fungsi, serta bentuk struktur atas belum ditetapkan. Hasil C14 terbaru yang dilaporkan adalah abad II–III M, sedangkan status nasional/UNESCO masih berupa usulan.
+- Penyebab: Naskah lama mengikuti interpretasi tahap awal. Laporan konferensi 22 Desember 2026 mempertahankan klasifikasi sementara VASS sebagai _dugout with extended plank sides_, sementara ahli lain memiliki interpretasi ponton/kapal berlambung ganda. Hubungan tepat dua lambung, fungsi, serta bentuk struktur atas belum ditetapkan. Hasil C14 terbaru yang dilaporkan adalah abad II–III M, sedangkan status nasional/UNESCO masih berupa usulan.
 - Perubahan: Naskah master disusun ulang dengan sudut utama misteri hubungan dua lambung. Usia ditulis sebagai estimasi radiokarbon yang dilaporkan dua laboratorium independen di Australia dan Jepang pada konferensi 22 Desember 2026. Klasifikasi VASS diberi label sementara; teknik sambungan dijelaskan tanpa menganggap bentuk lengkap kapal telah diketahui; lebih dari 5.000 fragmen tumbuhan tidak disebut sebagai kargo; fungsi ritual/agama dijaga sebagai hipotesis; pengajuan warisan nasional/UNESCO disebut sebagai usulan. Format Shorts memakai label fungsi terpisah dan tidak menggunakan elipsis atau CTA lisan.
 - Hasil: naskah.md kini selaras dengan riset-sumber.md dan kerangka.md. Naskah berjumlah sekitar 225 kata, estimasi baca sekitar 1 menit 53 detik pada 120 kata/menit. Belum ada audio final atau data performa untuk menguji kualitas pembacaan dan retensi.
 - Pelajaran: Dalam cerita arkeologi, pisahkan temuan fisik, klasifikasi sementara lembaga, interpretasi ahli, dan hipotesis fungsi. Jangan menjadikan fragmen yang ditemukan di dalam artefak sebagai bukti muatan, dan jangan menyamakan rekomendasi status warisan dengan pengakuan resmi.
@@ -19,14 +19,13 @@
 ## Revisi: Penyederhanaan bahasa tutur dan penguatan payoff
 
 - **Tanggal:** 28 Desember 2026
-- **Masalah/masukan:** Hook "di bawah sebuah kolam ikan" terasa kurang tepat untuk menggambarkan lokasi di dasar kolam. Penjelasan klasifikasi *dugout with extended plank sides* masih terdengar seperti definisi buku. Keterangan tentang struktur atas belum mudah dibayangkan. Bagian payoff sebelumnya lebih banyak berisi usulan UNESCO sehingga tidak langsung menjawab pertanyaan utama tentang hubungan dua lambung. Kedua file TTS juga masih menggunakan naskah lama.
+- **Masalah/masukan:** Hook "di bawah sebuah kolam ikan" terasa kurang tepat untuk menggambarkan lokasi di dasar kolam. Penjelasan klasifikasi _dugout with extended plank sides_ masih terdengar seperti definisi buku. Keterangan tentang struktur atas belum mudah dibayangkan. Bagian payoff sebelumnya lebih banyak berisi usulan UNESCO sehingga tidak langsung menjawab pertanyaan utama tentang hubungan dua lambung. Kedua file TTS juga masih menggunakan naskah lama.
 - **Dasar pemeriksaan:** Klaim utama diperiksa ulang terhadap laporan VietnamPlus/VNA (24 Desember 2026), Tuoi Tre (24 Desember 2026), dan VietnamNet (laporan konferensi 22 Desember 2026). Penanggalan abad II–III M, dua lambung lebih dari 16 meter, klasifikasi sementara VASS, pendapat ponton, sambungan kayu, struktur atas yang hilang, fragmen tumbuhan, fungsi yang belum diketahui, dan usulan perlindungan tetap sesuai batas bukti. Tidak ada klaim faktual baru yang ditambahkan; riset-sumber.md dipertahankan.
 - **Perubahan:** Hook diubah menjadi "di dasar sebuah kolam ikan"; klasifikasi dijelaskan melalui bentuk dasar kayu yang dikeruk dan sisi papan; interpretasi ponton/kapal berlambung ganda tetap dibatasi; struktur atas dijelaskan sebagai bagian yang disimpulkan dari komponen tersisa; usulan nasional/UNESCO dipindahkan menjadi konteks tambahan; payoff akhir dikembalikan pada pertanyaan apakah kedua lambung merupakan bagian dari satu kapal dan seperti apa bentuk lengkapnya.
 - **Sinkronisasi:** kerangka.md, generate-aistudio.md, dan generate-elevenlabs.md diturunkan ulang dari naskah yang sama. Google AI Studio memakai lima pasangan Style instructions: + Text: dan mencantumkan Riko pada setiap blok. ElevenLabs memakai tag [curious] dan [thoughtful] yang tercantum dalam dokumentasi resmi ElevenLabs; setelah tag dihapus, narasinya sama dengan naskah master.
 - **Hasil audit teks:** Naskah berisi 242 kata dalam 8 segmen, estimasi sekitar 2:01 pada 120 kata/menit. Tidak ada elipsis atau CTA lisan. Konsistensi teks lintas provider lulus pemeriksaan tekstual. Dukungan UI/model Google AI Studio untuk beberapa pasangan berulang belum diuji; jangan menganggap format tersebut sudah teruji. Audio aktual, pelafalan, tempo, dan delivery Riko belum diverifikasi dengan mendengarkan.
 - **Dampak ke task:** T04 diaudit ulang; T06 dibuka sebagai PERLU AUDIT sampai dukungan pasangan berulang pada UI/model aktif dipastikan; T07–T08 tetap tertunda karena arahan visual/audio belum diselaraskan dengan teks baru; T09 tetap GAGAL sampai seluruh gerbang pra-generate lulus.
 - **Status evaluasi:** Revisi teks lulus pemeriksaan isi dan konsistensi; hasil suara dan performa penonton masih perlu diuji.
-
 
 ## Revisi: Pemisahan input Google AI Studio per potongan narasi
 
@@ -37,7 +36,6 @@
 - Pelajaran: Jangan mengandalkan penyebutan nama voice dalam prompt untuk memilih speaker. Untuk AI Studio, pilih voice lewat kontrol resmi; gunakan satu pasangan style-teks per generasi bila dukungan beberapa pasangan dalam satu input belum dipastikan. Arahan style dibuat ringkas, dalam bahasa Inggris, dan eksplisit menyebut bahasa Indonesia sebagai bahasa yang diucapkan.
 - Status evaluasi: Format dan kesesuaian teks lintas provider terverifikasi; konsistensi suara aktual, pelafalan, tempo, dan delivery masih perlu diuji oleh pengguna/operator setelah gerbang pra-generate LULUS.
 
-
 ## Revisi: Penguatan hook, alur misteri, dan payoff
 
 - **Tanggal:** 28 Desember 2026
@@ -46,7 +44,6 @@
 - **Perubahan:** Hook langsung menampilkan dua struktur dan pertanyaan apakah keduanya bagian dari satu kapal. Konteks usia dipadatkan. Teknik pembuatan dijelaskan dengan bahasa tutur. Re-hook membedakan klasifikasi sementara VASS dari interpretasi ponton. Bagian usulan nasional/UNESCO dihapus dari narasi utama agar fokus cerita tidak terpecah. Payoff dibatasi pada teknik pembuatan dan estimasi usia kayu, lalu menegaskan hubungan serta fungsi yang masih terbuka.
 - **Hasil:** naskah.md dan kerangka.md diselaraskan menjadi tujuh segmen cerita. Tidak ada klaim bahwa kedua lambung saling terhubung, dan tidak ada klaim bahwa temuan tumbuhan merupakan muatan. Teks TTS, storyboard, arahan animasi, dan metadata perlu diaudit ulang sebelum digunakan.
 - **Status evaluasi:** Audit teks naskah dan kerangka selesai; kualitas audio, retensi, serta performa publikasi belum diuji.
-
 
 ## Revisi: Penyederhanaan bahasa tutur dan penajaman payoff
 

@@ -136,11 +136,11 @@ Generator listrik menginduksi emf dengan memutar koil dalam medan magnet, berdas
 
 ### Temuan dan bukti
 
-| ID    | Klaim/temuan                                                                               | Status      | Bukti dan batasan                                                                                                                                                                  |
-|-------|--------------------------------------------------------------------------------------------|-------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| F-001 | Generator menginduksi emf dengan memutar koil dalam medan magnet (hukum Faraday)           | Terverifikasi | OpenStax College Physics 23.5: generator listrik menginduksi emf dengan memutar koil dalam medan magnet. Prinsip umum generator, tidak semua konfigurasi sama.                        |
+| ID    | Klaim/temuan                                                                                                                         | Status        | Bukti dan batasan                                                                                                                                                                             |
+| ----- | ------------------------------------------------------------------------------------------------------------------------------------ | ------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| F-001 | Generator menginduksi emf dengan memutar koil dalam medan magnet (hukum Faraday)                                                     | Terverifikasi | OpenStax College Physics 23.5: generator listrik menginduksi emf dengan memutar koil dalam medan magnet. Prinsip umum generator, tidak semua konfigurasi sama.                                |
 | F-002 | Fluks magnetik dipengaruhi oleh medan magnet, luas loop, dan orientasi; emf sebanding dengan laju perubahan fluks dan jumlah lilitan | Terverifikasi | OpenStax University Physics Volume 2, 13.1: emf diinduksi ketika fluks magnetik berubah; sebanding dengan jumlah lilitan dan laju perubahan fluks; fluks dipengaruhi oleh medan, luas, sudut. |
-| F-003 | Ukuran rotor saja tidak cukup untuk memprediksi keluaran generator                        | Terverifikasi | Berdasarkan hukum Faraday (OpenStax): fluks bergantung pada luas loop dan orientasi, bukan hanya ukuran rotor; geometri dan desain mesin juga berpengaruh pada keluaran.                |
+| F-003 | Ukuran rotor saja tidak cukup untuk memprediksi keluaran generator                                                                   | Terverifikasi | Berdasarkan hukum Faraday (OpenStax): fluks bergantung pada luas loop dan orientasi, bukan hanya ukuran rotor; geometri dan desain mesin juga berpengaruh pada keluaran.                      |
 
 ### Perbedaan atau kekosongan bukti
 

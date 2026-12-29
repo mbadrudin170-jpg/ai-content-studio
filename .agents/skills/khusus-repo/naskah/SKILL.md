@@ -48,6 +48,7 @@ Setiap revisi bermakna pada naskah wajib dicatat di `catatan-revisi.md` pada fol
 Untuk setiap naskah yang ditulis Kilo, gunakan gaya **friendly, natural, dan informative storytelling** sebagai default, baik untuk YouTube Shorts aktif maupun video panjang legacy. Terapapkan gaya lain hanya bila pengguna secara eksplisit memintanya. Narasi harus terasa seperti seseorang yang memahami topiknya sedang menceritakan hal menarik kepada teman: akrab dan mudah diikuti, tetapi tetap berbobot, akurat, dan informatif.
 
 **Naskah wajib:** friendly, mudah dipahami orang awam, dan menarik. Ini bukan opsi, tetapi kewajiban pada setiap naskah yang disusun. Setiap naskah harus:
+
 - **Friendly:** bahasa tutur hangat, akrab, dan dekat dengan pendengar.
 - **Mudah dipahami orang awam:** hindari jargon, istilah teknis yang tidak diperlukan, dan kalimat rumit. Jelaskan konsep baru satu per satu dengan kata sehari-hari.
 - **Menarik:** setiap segmen harus membuat penonton ingin terus menonton melalui fakta, kontras, konsekuensi, atau pengungkapan yang bernilai.
@@ -67,6 +68,7 @@ Friendly bukan berarti memakai bahasa gaul berlebihan, slang, candaan paksa, hip
 **Uji sebelum final:** baca naskah seolah-olah sedang menjelaskan topik kepada seorang teman, bukan sedang membacakan tulisan. Periksa bukan hanya pilihan katanya, tetapi juga bentuk kalimat, transisi, dan cara informasi diperkenalkan. Jika terdengar seperti artikel, laporan, daftar fakta, atau buku pelajaran ketika diucapkan, susun ulang menjadi bahasa tutur yang lebih langsung dan akrab tanpa mengubah fakta. Jangan sekadar menambahkan kata "nah", "kok", "begini", atau penanda santai lain untuk membuatnya tampak friendly.
 
 **Pemeriksaan bahasa tutur untuk penjelasan, terutama topik teknis:**
+
 - Mulai dari proses atau gambaran yang mudah dibayangkan pendengar; perkenalkan istilah teknis pada saat dibutuhkan dan jelaskan dengan bahasa sederhana. Jangan menumpuk beberapa definisi formal secara berurutan.
 - Utamakan kata kerja yang jelas dan susunan kalimat yang wajar saat diucapkan. Kurangi bentuk nominalisasi, kalimat pasif, atau frasa abstrak jika membuat penjelasan terasa seperti teks pelajaran; ubah hanya bila makna dan ketepatan faktanya tetap terjaga.
 - Hubungkan informasi sebagai alur penjelasan, bukan deretan fakta. Gunakan transisi percakapan seperlunya untuk menunjukkan urutan, sebab-akibat, perbedaan, atau perubahan bahasan; jangan memakai satu frasa transisi berulang di setiap paragraf.
@@ -75,6 +77,7 @@ Friendly bukan berarti memakai bahasa gaul berlebihan, slang, candaan paksa, hip
 - Kata sehari-hari, sapaan, dan penanda keakraban boleh digunakan saat sesuai karakter narator dan konteks. Tidak ada kata gaul atau ungkapan tertentu yang wajib muncul; jangan memaksakan "nggak", "kok", "nah", atau "ya" pada setiap bagian.
 
 **Uji pemahaman audiens awam (wajib untuk naskah yang ditujukan kepada penonton umum):**
+
 - Anggap pendengar belum mengenal istilah khusus bidang tersebut, kecuali brief menyatakan audiensnya memang memiliki pengetahuan teknis.
 - Saat istilah teknis pertama kali diperlukan, dahulukan gambaran proses atau fungsi dengan kata sehari-hari, lalu sebut istilahnya bila istilah itu berguna untuk memahami kelanjutan. Jangan mempertahankan istilah hanya demi terlihat ilmiah; istilah yang tidak menambah pemahaman boleh dihilangkan.
 - Jelaskan peran istilah dalam proses yang sedang diceritakan, bukan sekadar memberi definisi kamus. Definisi tidak boleh bergantung pada istilah teknis lain yang belum dijelaskan. Jika sebuah istilah tetap diperlukan, uraikan istilah itu juga atau ubah kalimat agar dapat dipahami tanpa pengetahuan sebelumnya.
@@ -263,6 +266,7 @@ Daftar label dan urutannya bukan pola wajib. Pilih, ulangi, gabungkan, atau lewa
 YouTube mengukur kepuasan penonton bukan hanya dari durasi tonton, tetapi dari "valued watchtime": waktu tonton yang penonton penilai berharga melalui survei bintang 1–5. Hanya video yang diberi rating 4–5 bintang yang dihitung sebagai valued watchtime. Sinyal kepuasan mencakup survei, like, share, dislike, "Not interested", dan "Don't recommend channel" (YouTube Help; YouTube Insider, 15 Sep 2021).
 
 Implikasi untuk naskah:
+
 - Janji hook harus dibayar di akhir video; janji yang tidak terpenuhi membuat penonton merasa ditipu dan puasannya turun.
 - Durasi harus sesuai isi; memperpanjang dengan pengisi atau pengulangan justru menurunkan kepuasan.
 - Akhiri segera setelah payoff utama mendarat; jangan tambahkan sign-off, outro, atau rekap yang tidak menambah nilai.
@@ -459,23 +463,27 @@ Naskah harus mudah diikuti tanpa melihat layar, cakupan cukup, tidak mengulang, 
 Sebelum menandai naskah sebagai `NASKAH_FINAL`, verifikasi semua item berikut:
 
 **Format dan struktur**
+
 - [ ] File `naskah.md` untuk Shorts diawali langsung dengan `## Naskah Berstruktur`, tidak diawali dengan header lain seperti `# naskah-voice.md`.
 - [ ] File `naskah.md` untuk Shorts tidak menggunakan format `## Peta Struktur Cerita` + `## Naskah TTS` (format video panjang legacy).
 - [ ] Label fungsi non-ucapan berada pada baris tersendiri, di dalam tanda kurung siku, tepat sebelum segmen yang ditandai.
 - [ ] Label tidak dimasukkan ke teks provider TTS; semua baris label dibuang sebelum generate.
 
 **Label dan konsistensi**
+
 - [ ] Label yang digunakan berasal dari daftar standar: `[HOOK]`, `[OPEN-LOOP]`, `[KONTEKS]`, `[RE-HOOK]`, `[REVEAL]`, `[MINI-PAYOFF]`, `[ESKALASI]`, `[BUKTI]`, `[BATAS-KEPASTIAN]`, `[PAYOFF-UTAMA]`, `[PENUTUP]`.
 - [ ] Label kustom disengajakan agar tidak ambigu dengan sinkronisasi arahan visual.
 - [ ] Pemisah label wajib tanda hubung (`-`); spasi dan garis bawah (`_`) dilarang. Jangan mencampur pemisah dalam satu file.
 
 **Isi segmen**
+
 - [ ] Setiap segmen menambah fakta, konteks, bukti, konsekuensi, perubahan pemahaman, atau pertanyaan lanjutan yang relevan.
 - [ ] Tidak ada kalimat pengisi atau pengulangan hanya untuk memperpanjang durasi.
 - [ ] **Setiap detik narasi harus bernilai bagi penonton; detik yang tidak menambah nilai harus dihapus atau diperbaiki.**
 - [ ] Elipsis (`...`) tidak digunakan dalam naskah video pendek.
 
 **Payoff dan penutup**
+
 - [ ] `[PAYOFF-UTAMA]` membayar janji hook dan pertanyaan utama setelah isi siap, tidak pada persentase durasi yang ditetapkan secara kaku.
 - [ ] `[PAYOFF-UTAMA]` tidak berakhir dengan kata-kata yang menahan janji atau menyatakan "belum terjawab" tanpa alasan cerita.
 - [ ] `[PENUTUP]` hanya muncul bila benar-benar menambah implikasi, konteks lebih luas, atau re-hook tambahan yang bernilai narasi.
@@ -484,10 +492,12 @@ Sebelum menandai naskah sebagai `NASKAH_FINAL`, verifikasi semua item berikut:
 - [ ] Tidak ada ajakan subscribe, like, atau komentar wajib dalam narasi.
 
 **CTA dan ajakan**
+
 - [ ] Tidak ada CTA lisan yang memutus alur narasi.
 - [ ] Jika ada CTA, itu satu kalimat, opsional, dan hanya bila alami menurut alur cerita.
 
 **Isi dan batasan naskah.md**
+
 - [ ] `naskah.md` hanya berisi kata-kata yang diucapkan; tidak ada catatan produksi, arahan visual/kamera, musik, efek suara, metadata, timestamp, atau tag audio di dalamnya.
 - [ ] Hal yang bukan ucapan (arahan visual, metadata, teks layar, catatan produksi) diletakkan di file terpisah (`arahan-video.md`, `naskah-generate-audio/`, dst.), bukan di `naskah.md`.
 - [ ] Default satu pembicara, Bahasa Indonesia, audiens umum, gaya tutur alami, kecuali pengguna menentukan lain.

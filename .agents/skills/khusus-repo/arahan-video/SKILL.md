@@ -94,7 +94,6 @@ Setiap arahan visual harus mempertahankan perhatian penonton dari detik pertama 
 - Adegan: fungsi, durasi perkiraan, kutipan voice persis, subjek/aksi, ekspresi, latar/suasana, pencahayaan/warna, kamera/komposisi, gerakan animasi, transisi, prompt gambar/keyframe, prompt video, batasan/kontinuitas. Jika ada SFX sinkron tepat dengan ucapan, cantumkan kata/frasa pemicu, titik masuk relatif terhadap ucapan, karakter suara, durasi/jeda, serta hubungan dengan aksi. Jangan taruh detail teknis implementasi/mixing panjang di sini.
 - Nuansa visual per paragraf/kalimat: pemetaan ucapan ke suasana/aksi visual, bila digunakan untuk sinkronisasi halus.
 
-
 ## Penggunaan aset dokumentasi yang sudah tersedia
 
 Jika folder aset topik sudah berisi foto, gambar, atau footage yang relevan:
@@ -107,4 +106,3 @@ Jika folder aset topik sudah berisi foto, gambar, atau footage yang relevan:
 6. Bedakan bukti foto asli, diagram/skema penjelasan, stok, dan ilustrasi/rekonstruksi AI. Beri label yang jelas pada visual ilustratif; jangan menyajikannya sebagai dokumentasi asli.
 7. Jika detail yang dibutuhkan tidak ada dalam aset, nyatakan bahwa aset belum tersedia. Jangan mengklaim foto menunjukkan detail yang tidak tampak atau menggantinya dengan gambar generatif yang seolah-olah dokumentasi temuan.
 8. Jangan menyisipkan gambar atau preview media ke dalam `arahan-video.md`; file arahan harus tetap ringan dan cukup berisi path, pemicu kemunculan, fungsi visual, gerak/framing, serta batas faktualnya.
-

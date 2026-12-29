@@ -34,13 +34,13 @@ Gunakan status: `BELUM DIMULAI`, `SEDANG DIKERJAKAN`, `PERLU AUDIT`, `GAGAL`, `T
 ### Prosedur sinkronisasi
 
 1. Baca `task.md` lengkap sebelum bekerja. Jangan mengandalkan ringkasan percakapan atau status lama.
-3. Perbarui baris setiap task yang terdampak: status, artefak/path bukti, hasil pemeriksaan, alasan gagal/tertunda, dan dependensi yang berubah. Pertahankan status task yang tidak terdampak.
-4. Jika sumber berubah, buka kembali status task turunan yang benar-benar terdampak menjadi `PERLU AUDIT`; bila pekerjaan belum dapat dimulai karena dependensi gagal atau keputusan belum ada, gunakan `TERTUNDA` dan tulis penyebabnya. Jangan mengubah `GAGAL` menjadi selesai sebelum perbaikan dan pemeriksaan ulang.
-5. Perbarui ringkasan operasional di bagian identitas: status keseluruhan, tepat satu task berikutnya dengan tindakan konkret dan artefak/path yang harus dikerjakan, task terhambat beserta alasannya, serta tanggal pembaruan dalam zona waktu Asia/Jakarta.
-6. Pilih task berikutnya berdasarkan urutan kerja dokumen dan keputusan yang masih diperlukan; jangan membuat gerbang baru di luar peta task.
-7. Hitung status keseluruhan dari task dokumen: `TERHAMBAT` bila keputusan atau dependensi dokumen belum ada; `SIAP DILANJUTKAN` bila dokumen yang dibutuhkan telah disiapkan; `SELESAI` bila seluruh task dokumen yang berlaku selesai; selain itu nyatakan `BERJALAN` atau `BELUM DIMULAI`.
-8. Jika satu perubahan memengaruhi beberapa konten, perbarui setiap `task.md` dari konten yang benar-benar terdampak. Jangan memperbarui task konten lain yang tidak berkaitan.
-9. Jika file `task.md` tidak dapat diubah karena akses atau konflik, laporkan path dan penyebabnya secara eksplisit; jangan menyatakan sinkronisasi selesai.
+2. Perbarui baris setiap task yang terdampak: status, artefak/path bukti, hasil pemeriksaan, alasan gagal/tertunda, dan dependensi yang berubah. Pertahankan status task yang tidak terdampak.
+3. Jika sumber berubah, buka kembali status task turunan yang benar-benar terdampak menjadi `PERLU AUDIT`; bila pekerjaan belum dapat dimulai karena dependensi gagal atau keputusan belum ada, gunakan `TERTUNDA` dan tulis penyebabnya. Jangan mengubah `GAGAL` menjadi selesai sebelum perbaikan dan pemeriksaan ulang.
+4. Perbarui ringkasan operasional di bagian identitas: status keseluruhan, tepat satu task berikutnya dengan tindakan konkret dan artefak/path yang harus dikerjakan, task terhambat beserta alasannya, serta tanggal pembaruan dalam zona waktu Asia/Jakarta.
+5. Pilih task berikutnya berdasarkan urutan kerja dokumen dan keputusan yang masih diperlukan; jangan membuat gerbang baru di luar peta task.
+6. Hitung status keseluruhan dari task dokumen: `TERHAMBAT` bila keputusan atau dependensi dokumen belum ada; `SIAP DILANJUTKAN` bila dokumen yang dibutuhkan telah disiapkan; `SELESAI` bila seluruh task dokumen yang berlaku selesai; selain itu nyatakan `BERJALAN` atau `BELUM DIMULAI`.
+7. Jika satu perubahan memengaruhi beberapa konten, perbarui setiap `task.md` dari konten yang benar-benar terdampak. Jangan memperbarui task konten lain yang tidak berkaitan.
+8. Jika file `task.md` tidak dapat diubah karena akses atau konflik, laporkan path dan penyebabnya secara eksplisit; jangan menyatakan sinkronisasi selesai.
 
 ## Pembedaan nomor tahap audit dan ID task
 
@@ -76,6 +76,7 @@ Gunakan status: `BELUM DIMULAI`, `SEDANG DIKERJAKAN`, `PERLU AUDIT`, `GAGAL`, `T
 **Tujuan:** membangun dasar fakta yang kuat sebelum penulisan, lalu menguji kembali draf naskah dengan riset tambahan agar detail penting tidak terlewat dan klaim tidak melampaui bukti.
 
 **Fungsi:**
+
 1. **Riset awal:** sebelum kerangka dan draf naskah, kumpulkan sumber primer/sekunder, buka sumber asli, verifikasi klaim inti, dan catat konteks, batasan, tanggal kejadian/publikasi/pembaruan, serta independensi sumber.
 2. **Putaran riset tambahan setelah draf naskah tersedia:** baca ulang draf naskah.md, kerangka.md, dan seluruh riset-sumber.md; periksa kembali tautan yang relevan dan cari sumber tambahan yang dapat memberi bukti, konteks, detail penting, sudut pandang berbeda, atau temuan potensial yang belum tercakup.
 3. Tambahkan hasil yang benar-benar diperiksa ke file riset-sumber.md yang sudah ada. Pisahkan klaim terverifikasi, klaim yang perlu konteks, belum terkonfirmasi, bertentangan, dan temuan potensial. Catat judul, penerbit/penulis, tanggal, URL, tanggal pemeriksaan, bukti, dan batasan. Jangan membuat file riset terpisah atau mencatat hasil pencarian sebagai bukti.
@@ -96,6 +97,7 @@ Gunakan status: `BELUM DIMULAI`, `SEDANG DIKERJAKAN`, `PERLU AUDIT`, `GAGAL`, `T
 **Tujuan:** menghasilkan naskah master yang akurat, menarik saat didengar, dan telah diperiksa terhadap skill penulisan setelah putaran riset tambahan.
 
 **Fungsi:**
+
 1. Susun draf naskah.md berdasarkan riset awal dan kerangka.md; tetapkan satu pesan utama, hook kuat 0–3 detik, alur yang masuk akal, serta payoff tanpa CTA yang tidak diperlukan.
 2. Setelah draf tersedia, selesaikan putaran riset tambahan T02 dan sampaikan rekomendasi temuan yang layak ditambahkan/diperjelas/dikoreksi. Jangan menyebut draf sebagai final sebelum putaran ini selesai.
 3. Terapkan hanya perubahan isi yang telah disetujui pengguna. Jika tidak ada tambahan yang disetujui atau memang tidak ada temuan relevan, pertahankan naskah dan catat keputusan tersebut.
@@ -143,8 +145,6 @@ Gunakan status: `BELUM DIMULAI`, `SEDANG DIKERJAKAN`, `PERLU AUDIT`, `GAGAL`, `T
 **Fungsi:** periksa `daftar-playlist.md` di root repository terlebih dahulu untuk kategori/playlist. Pilih salah satu yang tersedia bila relevan; jika tidak ada yang relevan, buat kategori baru dan tambahkan ke `daftar-playlist.md`. Siapkan draft judul/deskripsi, hashtag/tag, kategori, playlist, dan caption dari naskah serta riset pada tahap pra-produksi. Setelah publikasi, sesuaikan metadata dengan hasil akhir hanya berdasarkan perubahan atau konfirmasi yang diberikan pengguna; Kilo Code tidak menonton video final.
 **Selesai jika:** metadata-publikasi.md telah disiapkan sesuai informasi publikasi yang tersedia.
 
-
-
 ## Dependensi dan pembukaan ulang
 
 - T01 mendahului T02, T03, dan draf T04.
@@ -160,7 +160,7 @@ Gunakan status: `BELUM DIMULAI`, `SEDANG DIKERJAKAN`, `PERLU AUDIT`, `GAGAL`, `T
 2. Baca task.md; bila belum ada, gunakan /siapkan-task-konten.
 3. Setelah draf T04 tersedia, ulangi T02 untuk riset tambahan dan sampaikan rekomendasi pengayaan.
 4. Finalkan T04 setelah keputusan rekomendasi selesai.
-6. Sinkronkan status dokumen dan task berikutnya.
+5. Sinkronkan status dokumen dan task berikutnya.
 
 ## Pemicu penggunaan
 
@@ -185,5 +185,5 @@ Gunakan status: `BELUM DIMULAI`, `SEDANG DIKERJAKAN`, `PERLU AUDIT`, `GAGAL`, `T
 3. Setiap pekerjaan pada konten wajib membaca dan menyinkronkan `task.md` sebelum pekerjaan dilanjutkan dan sebelum pekerjaan diakhiri; pembaruan tidak menunggu permintaan khusus pengguna.
 4. Status, bukti, ringkasan operasional, satu task berikutnya, dan hambatan diperbarui setelah perubahan artefak, audit, revisi, keputusan, kegagalan, atau konfirmasi progres.
 5. Keberadaan artefak tidak sama dengan kelulusan audit.
-7. Teks subtitle/caption, bila diperlukan, dapat disiapkan sebagai bagian dari metadata T16. Pemeriksaan sinkronisasi media dilakukan pengguna/operator atau alat yang mampu.
-8. Semua media serta file editing disimpan di luar repository.
+6. Teks subtitle/caption, bila diperlukan, dapat disiapkan sebagai bagian dari metadata T16. Pemeriksaan sinkronisasi media dilakukan pengguna/operator atau alat yang mampu.
+7. Semua media serta file editing disimpan di luar repository.

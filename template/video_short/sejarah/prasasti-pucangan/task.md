@@ -26,18 +26,18 @@
 
 Status menggambarkan penyelesaian pekerjaan dokumen/keputusan sesuai kriteria skill manajemen-task-konten. Status SELESAI tidak menyatakan bahwa media telah dibuat atau diperiksa.
 
-| ID | Task | Status | Artefak atau bukti |
-|---|---|---|---|
-| `T00` | Persiapan folder dan task | **BELUM DIMULAI** | [isi artefak, bukti, atau pekerjaan yang diperlukan] |
-| `T01` | Brief, audiens, dan sudut cerita | **BELUM DIMULAI** | [isi artefak, bukti, atau pekerjaan yang diperlukan] |
+| ID    | Task                                       | Status            | Artefak atau bukti                                   |
+| ----- | ------------------------------------------ | ----------------- | ---------------------------------------------------- |
+| `T00` | Persiapan folder dan task                  | **BELUM DIMULAI** | [isi artefak, bukti, atau pekerjaan yang diperlukan] |
+| `T01` | Brief, audiens, dan sudut cerita           | **BELUM DIMULAI** | [isi artefak, bukti, atau pekerjaan yang diperlukan] |
 | `T02` | Riset awal, tambahan, dan pengayaan temuan | **BELUM DIMULAI** | [isi artefak, bukti, atau pekerjaan yang diperlukan] |
-| `T03` | Kerangka cerita | **BELUM DIMULAI** | [isi artefak, bukti, atau pekerjaan yang diperlukan] |
+| `T03` | Kerangka cerita                            | **BELUM DIMULAI** | [isi artefak, bukti, atau pekerjaan yang diperlukan] |
 | `T04` | Draf, rekomendasi, dan audit naskah master | **BELUM DIMULAI** | [isi artefak, bukti, atau pekerjaan yang diperlukan] |
-| `T05` | Konsep audio dan keputusan voice | **BELUM DIMULAI** | [isi artefak, bukti, atau pekerjaan yang diperlukan] |
-| `T06` | Penyiapan input TTS | **BELUM DIMULAI** | [isi artefak, bukti, atau pekerjaan yang diperlukan] |
-| `T07` | Penyusunan storyboard | **BELUM DIMULAI** | [isi artefak, bukti, atau pekerjaan yang diperlukan] |
-| `T08` | Penyusunan arahan animasi/audio | **BELUM DIMULAI** | [isi artefak, bukti, atau pekerjaan yang diperlukan] |
-| `T16` | Metadata publikasi | **BELUM DIMULAI** | [isi artefak, bukti, atau pekerjaan yang diperlukan] |
+| `T05` | Konsep audio dan keputusan voice           | **BELUM DIMULAI** | [isi artefak, bukti, atau pekerjaan yang diperlukan] |
+| `T06` | Penyiapan input TTS                        | **BELUM DIMULAI** | [isi artefak, bukti, atau pekerjaan yang diperlukan] |
+| `T07` | Penyusunan storyboard                      | **BELUM DIMULAI** | [isi artefak, bukti, atau pekerjaan yang diperlukan] |
+| `T08` | Penyusunan arahan animasi/audio            | **BELUM DIMULAI** | [isi artefak, bukti, atau pekerjaan yang diperlukan] |
+| `T16` | Metadata publikasi                         | **BELUM DIMULAI** | [isi artefak, bukti, atau pekerjaan yang diperlukan] |
 
 ## Aturan Status
 

@@ -1,6 +1,7 @@
 # Arahan Video — Gajah Mada dan Sumpah Palapa (Shorts)
 
 ## Header
+
 - Status kerja: DIISI — siap diaudit pada gerbang T07.
 - Sumber ucapan: naskah.md; kutipan telah dicocokkan dengan dokumen TTS.
 - Format: YouTube Shorts vertikal 9:16.
@@ -8,10 +9,12 @@
 - Gunakan foto dokumentasi di folder asset/; jangan menyalin atau membuat ulang foto dengan AI.
 
 ## Referensi aset
+
 - **Foto A — [deskripsi aset]:** asset/[path file aset]
 - **Foto B — [deskripsi aset]:** asset/[path file aset]
 
 ## Prinsip visual
+
 - Gunakan foto asli, peta lokasi sederhana, skema penampang 2D, dan teks layar.
 - Setiap elemen gerak dan animasi harus menggunakan gaya 3D atau 2,5D; animasi 2D datar dilarang.
 - Jangan menghubungkan elemen yang tidak disebut naskah, membuat ilustrasi lengkap, atau menggambarkan dugaan sebagai fakta.
@@ -19,9 +22,11 @@
 - Diagram harus berlabel SKEMA PENJELASAN.
 
 ## Karakter Manusia 3D (tidak ada dalam topik ini)
+
 Topik ini tidak mengandung karakter manusia; bagian ini tidak diperlukan.
 
 ## Gaya Visual (wajib detail)
+
 - Warna dominan: [diisi sesuai topik].
 - Kecerahan: [diisi sesuai topik].
 - Kontras: [diisi sesuai topik].
@@ -32,6 +37,7 @@ Topik ini tidak mengandung karakter manusia; bagian ini tidak diperlukan.
 - Suasama visual keseluruhan: [diisi sesuai topik].
 
 ## Berkas adalah Prompt untuk Claude AI
+
 Berkas ini disusun sebagai prompt untuk Claude AI: instruksi langsung, terstruktur, dan dapat dijalankan. Setiap adegan memiliki fungsi, rentang waktu, kutip voice persis, subjek, aksi, latar, kamera, transisi, dan prompt gambar/video yang jelas. Setiap prompt menyertakan informasi format/ukuran layar (vertikal 9:16 untuk YouTube Shorts) agar Claude tahu orientasi yang harus dibuat. Hindari kalimat ambigu; gunakan spesifikasi visual yang dapat dieksekusi langsung. Path aset sudah dicatat di Referensi Aset.
 
 ## Tujuan dan sumber
@@ -219,6 +225,7 @@ Vertical 9:16 restrained historical documentary closing illustration, an old Jav
 - [ ] Video vertikal 9:16, 1080 × 1920, 30 fps.
 
 ## Pemeriksaan
+
 - [ ] Semua kutipan cocok persis dengan kedua TTS.
 - [ ] Semua pemicu visual sesuai urutan ucapan.
 - [ ] Adegan 1 (Hook) memiliki visual menarik pada detik 0–3 yang relevan dengan isi hook.

@@ -67,12 +67,12 @@ Hook adalah prioritas utama pembuka Shorts. Tujuannya membuat penonton segera me
 5. **Susun komposisi mikro yang fleksibel.** Pecah naskah menjadi segmen berfungsi dengan label seperti `[HOOK]`, `[OPEN LOOP]`, `[KONTEKS]`, `[RE-HOOK]`, `[REVEAL]`, `[MINI PAYOFF]`, `[ESKALASI]`, `[BUKTI]`, `[BATAS KEPASTIAN]`, `[PAYOFF UTAMA]`, dan `[PENUTUP]`. Ini contoh label, bukan daftar wajib atau urutan baku.
 6. **Hook harus terpenuhi oleh visual menarik.** Setiap kalimat hook 0–3 detik di `naskah.md` wajib dijawab oleh arahan visual di `arahan-video.md` yang menarik perhatian segera: visual konkret, konflik terlihat, kontras, atau pertanyaan visual yang jelas. Jangan membuka hook dengan visual statis, kosong, atau tidak berkaitan langsung dengan isi hook. Visual hook harus membuat penonton berhenti menggulir dan memahami mengapa topik ini layak ditonton dalam detik pertama.
 7. **Re-hook boleh berulang.** Buka rasa penasaran baru setelah konteks, reveal, atau mini payoff, termasuk setelah payoff utama bila ada informasi lanjutan yang benar-benar bernilai. Variasikan bentuknya; tidak semua re-hook berupa pertanyaan.
-7. **Setiap segmen harus bergerak maju.** Segmen perlu menambah fakta, konteks, bukti, konsekuensi, perubahan pemahaman, atau pertanyaan yang akan dibayar. Tidak setiap kalimat harus dramatis atau menjadi pemancing; hindari pengulangan dan sensasi palsu.
-8. **Payoff utama menyelesaikan janji utama.** Letakkan saat informasi sudah cukup, tanpa target persentase durasi yang kaku. Loop ke hook dan penutup tambahan hanya digunakan bila alami; jangan menunda jawaban atau memaksa cliffhanger.
-9. **Jaga akurasi dan relevansi.** Gunakan detail konkret yang didukung riset, bukan hiperbola, clickbait, atau pertanyaan yang bisa ditempelkan ke topik apa pun.
-10. **Jangan menyamakan padat dengan terburu-buru.** Variasikan panjang dan ritme kalimat; beri ruang jeda dan visual tanpa mempertahankan bagian yang tidak memberi nilai.
-11. **Word budget.** Target sekitar 60–80 kata untuk 30 detik, 120 kata untuk 45 detik, 140–160 kata untuk 60 detik (pada kecepatan ~150 kata/menit). Ukur kecepatan bicara dengan membaca keras-keras; jangan mengandalkan rata-rata umum.
-12. **Teks layar dan caption.** Teks layar pada frame pertama memperkuat hook. Setiap kalimat caption maksimal 6–15 kata. Tempatkan caption pada zona 30–40% bagian terbawah frame (rentang diukur dari tepi bawah ke arah atas), tetap aman dari tombol/UI platform dan tepi kanan.
+8. **Setiap segmen harus bergerak maju.** Segmen perlu menambah fakta, konteks, bukti, konsekuensi, perubahan pemahaman, atau pertanyaan yang akan dibayar. Tidak setiap kalimat harus dramatis atau menjadi pemancing; hindari pengulangan dan sensasi palsu.
+9. **Payoff utama menyelesaikan janji utama.** Letakkan saat informasi sudah cukup, tanpa target persentase durasi yang kaku. Loop ke hook dan penutup tambahan hanya digunakan bila alami; jangan menunda jawaban atau memaksa cliffhanger.
+10. **Jaga akurasi dan relevansi.** Gunakan detail konkret yang didukung riset, bukan hiperbola, clickbait, atau pertanyaan yang bisa ditempelkan ke topik apa pun.
+11. **Jangan menyamakan padat dengan terburu-buru.** Variasikan panjang dan ritme kalimat; beri ruang jeda dan visual tanpa mempertahankan bagian yang tidak memberi nilai.
+12. **Word budget.** Target sekitar 60–80 kata untuk 30 detik, 120 kata untuk 45 detik, 140–160 kata untuk 60 detik (pada kecepatan ~150 kata/menit). Ukur kecepatan bicara dengan membaca keras-keras; jangan mengandalkan rata-rata umum.
+13. **Teks layar dan caption.** Teks layar pada frame pertama memperkuat hook. Setiap kalimat caption maksimal 6–15 kata. Tempatkan caption pada zona 30–40% bagian terbawah frame (rentang diukur dari tepi bawah ke arah atas), tetap aman dari tombol/UI platform dan tepi kanan.
 
 ### Cara menguji hook
 
@@ -175,16 +175,21 @@ Saat mengevaluasi konten berikutnya, gunakan hasil baru untuk menguji kembali pe
 ## Alur produksi
 
 ### 1. Tetapkan brief dan sudut
+
 Tentukan tujuan, audiens, topik, satu pesan utama, format Shorts, dan batas durasi. Baca catatan revisi yang relevan. Pilih sudut mandiri yang didukung bukti.
 
 ### 2. Riset awal dan kerangka
+
 Gunakan skill verifikasi-fakta-dan-sumber untuk mengumpulkan sumber primer/sekunder, membuka sumber asli, memverifikasi klaim inti, mencatat batasan, dan menyusun riset-sumber.md. Susun kerangka.md berdasarkan riset awal sebelum membuat draf naskah.
 
 ### 3. Tulis draf naskah
+
 Gunakan skill naskah untuk menyusun draf naskah.md dari riset dan kerangka. Draf belum dinyatakan final; fungsinya juga menjadi bahan untuk menguji apakah masih ada fakta, konteks, atau temuan yang terlewat.
 
 ### 4. Riset tambahan setelah draf tersedia
+
 Ulangi pemeriksaan T02 setelah draf naskah dibuat:
+
 - Baca ulang draf naskah.md, kerangka.md, dan seluruh riset-sumber.md.
 - Periksa kembali sumber relevan yang sudah dicatat dan cari sumber tambahan bila ada klaim, konteks, detail, atau sudut cerita yang perlu diuji.
 - Tambahkan hanya bukti dan temuan yang benar-benar diperiksa ke riset-sumber.md yang sudah ada. Pisahkan fakta terverifikasi, klaim perlu konteks, temuan potensial, hal belum terkonfirmasi, dan pertentangan.
@@ -192,24 +197,31 @@ Ulangi pemeriksaan T02 setelah draf naskah dibuat:
 - Jangan membuat file riset pengganti atau memasukkan hasil pencarian saja sebagai bukti.
 
 ### 5. Rekomendasikan pengayaan naskah
+
 Setelah putaran riset tambahan, sampaikan apakah ada informasi yang layak ditambahkan, diperjelas, atau dikoreksi dalam naskah. Setiap usulan harus menyebut lokasi naskah, bukti/sumber, alasan nilai ceritanya, batasan, dan contoh kalimat. Bila tidak ada tambahan yang layak, katakan demikian. Jangan mengubah naskah.md sebelum pengguna menyetujui usulan yang mengubah isi. Setelah disetujui, sinkronkan riset dan naskah bersama; selaraskan kerangka bila struktur berubah.
 
 ### 6. Audit dan finalisasi naskah master
+
 Setelah rekomendasi diputuskan, periksa seluruh naskah.md memakai skill naskah, bukan hanya memeriksa klaim. Audit format Shorts, fungsi label, hook 0–3 detik, alur micro-storytelling, re-hook/mini-payoff bila relevan, kelengkapan konteks, payoff, gaya tutur, kenyamanan didengar, ejaan, tanda baca, dan kesesuaian fakta dengan riset. Perbaiki hanya sesuai keputusan yang telah disetujui, lalu tandai NASKAH_FINAL setelah audit lulus.
 
 ### 7. Siapkan dan audit naskah TTS
+
 Setelah naskah final dan keputusan voice tersedia, gunakan audio-voice-over untuk menyusun dan memeriksa semua file provider. Audit kesetiaan fakta/makna, kelancaran lisan, pemisahan Style instructions: dan Text: Google AI Studio, konsistensi teks antar-provider, serta tag/sintaks resmi. Baca dokumentasi provider yang relevan. Teks TTS harus final sebelum arahan video dibuat.
 
 ### 8. Susun dan audit arahan video
+
 Setelah TTS final, susun/periksa arahan-video.md menggunakan skill arahan video. Pastikan seluruh narasi tercakup, kutipan dan pemicu SFX tepat pada teks ucapan final, fakta visual didukung riset, serta fungsi adegan, urutan, kamera, prompt, dan kontinuitas jelas.
 
 ### 9. Susun dan audit arahan animasi/audio
+
 Setelah arahan video lulus, susun/periksa arahan-animasi.md menggunakan skill arahan animasi. Dokumen ini melengkapi storyboard dengan gerak, musik, ambience, SFX umum, realisasi teknis SFX terikat narasi, sinkronisasi, dan mixing. Pemicu SFX yang terikat pada ucapan tidak boleh dipindahkan dari arahan-video.md.
 
 ### 10. Lengkapi dokumen pendukung dan audit akhir
+
 Selesaikan draft metadata termasuk teks caption bila diperlukan. Setelah semua dokumen pra-produksi dan pemeriksaan skill di atas selesai, jalankan /audit-konten sebagai gerbang terakhir. Jangan mengulang audit final ketika dokumen masih berubah; bila ada perubahan, buka kembali task terkait dan audit ulang.
 
 ### 11. Generate dan editing
+
 Setelah T09 LULUS, produksi visual/audio dan editing dapat dilakukan di luar peta task berdasarkan arahan final. Jangan generate audio/video untuk menguji draf. Simpan semua media di luar repository.
 
 ## File proyek

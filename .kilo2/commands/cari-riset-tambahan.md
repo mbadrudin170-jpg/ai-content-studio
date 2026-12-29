@@ -12,6 +12,7 @@ Command ini melakukan pencarian riset tambahan untuk semua topik konten video sh
 Command menerima argumen setelah nama slash command. Gunakan seluruh teks setelah `/cari-riset-tambahan` sebagai permintaan utama.
 
 Pertahankan:
+
 - Folder/topik konten yang akan ditambahi riset (misalnya `video_short/kapal-kuno-vietnam/`). Bisa dikosongkan untuk memproses semua topik.
 - Topik atau klaim spesifik yang ingin diteliti tambahan.
 - Batas geografis, periode waktu, atau subjek yang relevan.
@@ -30,10 +31,11 @@ Sebelum bekerja, baca file berikut:
 6. Jika topik berada di bawah `video_short/` atau `video_panjang/`, periksa apakah ada folder `pertanyaan/` dan `riset/` dengan pasangan `Qxx`.
 
 Skill yang wajib dimuat sebelum menjalankan riset:
+
 - `verifikasi-fakta-dan-sumber` untuk setiap klaim faktual (seluruh konten).
 - `video-pendek-produksi` jika topik berada di bawah `video_short/`.
 - `video-panjang-produksi` jika topik berada di bawah `video_panjang/`.
-Muat skill yang sesuai dengan format konten topik; jika topik mencakup kedua format, muat keduanya.
+  Muat skill yang sesuai dengan format konten topik; jika topik mencakup kedua format, muat keduanya.
 
 ## Lokasi penyimpanan hasil
 
@@ -48,7 +50,7 @@ PRINSIP WAJIB: Hanya tambah baru. Jangan menimpa, mengganti, menghapus, atau men
 
 ## Alur kerja riset tambahan
 
-1. **Tentukan topik dan folder konten.** 
+1. **Tentukan topik dan folder konten.**
    - Jika pengguna menyebutkan folder topik spesifik (misalnya `video_short/kapal-kuno-vietnam/`), validasi bahwa folder tersebut benar-benar satu folder proyek konten topik spesifik di bawah `video_short/` atau `video_panjang/`, bukan root kategori itu sendiri.
    - Jika tidak ada folder topik spesifik, daftarkan SEMUA folder topik yang ada di bawah `video_short/` dan `video_panjang/` (setiap subfolder langsung di bawah masing-masing root adalah satu topik). Proses riset akan dijalankan untuk setiap folder topik tersebut secara berurutan, tidak hanya satu yang dipilih.
 2. **Baca riset yang sudah ada (hanya baca, jangan ubah).** Pahami klaim yang sudah terverifikasi, sumber yang sudah dibuka, dan kekosongan bukti yang sudah dicatat untuk setiap topik. Riset yang sudah ada adalah pembanding dan tidak boleh diubah.
