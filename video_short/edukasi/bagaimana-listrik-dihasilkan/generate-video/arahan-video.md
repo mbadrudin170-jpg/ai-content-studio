@@ -41,6 +41,7 @@ Tapi bagaimana putaran itu bisa berubah menjadi listrik yang menyalakan lampu di
 - Akhiri dengan tanda tanya terlihat jelas dan turbin masih dapat dikenali di belakangnya. Tahan komposisi sejenak sebelum berpindah ke adegan berikutnya.
 - Seluruh objek, tanda tanya, lingkungan, pencahayaan, dan pergerakan kamera dibuat dalam satu lingkungan animasi 3D.
 - Format vertikal 9:16.
+
 [KONTEKS]
 
 Di pembangkit listrik tenaga uap, panas mengubah air menjadi uap. Uap mendorong bilah-bilah pada turbin, yaitu mesin yang berputar saat terkena aliran uap. Putaran turbin diteruskan lewat poros, yaitu batang yang menghubungkan turbin dengan generator. Generator mengubah gerakan itu menjadi listrik. Panasnya bisa berasal dari pembakaran bahan bakar atau reaksi nuklir di dalam reaktor.
