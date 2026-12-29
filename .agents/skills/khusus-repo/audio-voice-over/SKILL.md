@@ -10,7 +10,7 @@ metadata:
 
 ## Tujuan
 
-File di dalam `naskah-generate-audio/` adalah input generate TTS. Untuk Google AI Studio, `generate-aistudio.md` memisahkan arahan style dari teks yang dibacakan menggunakan pasangan `Style instructions:` dan `Text:`. Pasangan ini boleh diulang untuk beberapa potongan narasi agar delivery berubah sesuai konteks, termasuk pada tingkat kalimat, frasa, atau kata tertentu. Gunakan satu atau beberapa pasangan `Style instructions:` dan `Text:` sesuai pembagian narasi. Jika provider membatasi satu pasangan per generasi, pisahkan segmen dengan voice dan pengaturan dasar yang sama. Untuk provider lain, gunakan kontrol resmi yang sesuai.
+File di dalam `naskah-generate-audio/` adalah input generate TTS. Untuk Google AI Studio, `generate-aistudio.md` memisahkan arahan style dari teks yang dibacaan menggunakan pasangan `Style instructions:` dan `Text:`. Pasangan ini boleh diulang untuk beberapa potongan narasi agar delivery berubah sesuai konteks, termasuk pada tingkat kalimat, frasa, atau kata tertentu. Gunakan satu atau beberapa pasangan `Style instructions:` dan `Text:` sesuai pembagian narasi. Jika provider membatasi satu pasangan per generasi, pisahkan segmen dengan voice dan pengaturan dasar yang sama. Untuk provider lain, gunakan kontrol resmi yang sesuai.
 
 `naskah.md` adalah naskah master yang memiliki `Peta Struktur Cerita` dan bagian `Naskah TTS`. Seluruh bagian `Text:` dalam `generate-aistudio.md` diturunkan berurutan hanya dari `Naskah TTS`, dengan penyesuaian diksi, susunan, panjang kalimat, dan tanda baca agar alami saat diucapkan; peta struktur tidak boleh ikut dibacaan. Gabungan seluruh bagian `Text:` harus mempertahankan narasi lengkap tanpa perubahan fakta, makna, atau urutan. Arahan `Style instructions:` tidak ikut dibacaan. Untuk AI Studio, utamakan pasangan style-teks per bagian dan jangan memakai tag inline sebagai keharusan. Folder `tag/` tetap menjadi dokumentasi referensi resmi jika suatu provider/model memang memerlukan atau pengguna meminta tag.
 
@@ -120,7 +120,7 @@ Struktur tiap pasangan:
 
 ### Arahan universal (sumber maksud)
 
-Satu naskah boleh memiliki beberapa file provider. Semua file harus mengikuti maksud performa universal yang sama: suasana utama, perkembangan emosi, tujuan penyampaian, titik perubahan delivery yang memang diperlukan, penekanan, tempo/karakter, jeda, vokalisasi, dan keberlanjutan. Yang boleh berbeda hanya sintaks, format tag, dan mekanisme pengaturan yang diwajibkan provider. Jangan membuat interpretasi emosi atau intensitas yang berbeda hanya karena provider berbeda.
+Satu naskah boleh memiliki beberapa file provider. Semua file harus mengikuti maksud performa universal yang sama: suasama utama, perkembangan emosi, tujuan penyampaian, titik perubahan delivery yang memang diperlukan, penekanan, tempo/karakter, jeda, vokalisasi, dan keberlanjutan. Yang boleh berbeda hanya sintaks, format tag, dan mekanisme pengaturan yang diwajibkan provider. Jangan membuat interpretasi emosi atau intensitas yang berbeda hanya karena provider berbeda.
 
 Model arahan universal untuk setiap bagian naskah:
 
@@ -203,11 +203,7 @@ Jangan menambahkan vokalisasi atau efek suara yang tidak sesuai adegan. Jangan m
 - Dilarang menggunakan elipsis/titik tiga (`...` atau `…`) di `naskah-generate-audio/generate-aistudio.md` maupun file `naskah-generate-audio/`.
 - Jangan mengganti elipsis dengan tanda baca berulang seperti `,,`, `!!!`, atau kombinasi tanda baca dekoratif.
 - Gunakan koma untuk jeda singkat, titik untuk mengakhiri kalimat, tanda tanya untuk intonasi pertanyaan, dan tanda seru hanya untuk penekanan yang sesuai konteks.
-- Atur ritme dengan memecah kalimat terlalu panjang dan menyusun ulang kalimat agar alami saat diucapkan. `naskah.md` memakai paragraf pada batas alur yang wajar; bagian `Text:` dan file ElevenLabs tidak memakai paragraf dan tetap satu blok, sedangkan `generate-aistudio.md` memakai dua bagian berlabel.
-- Pilih perkiraan durasi berdasarkan kecepatan bicara realistis, bukan asumsi cepat. Untuk naskah Bahasa Indonesia, gunakan kisaran ± 130–140 kata/menit untuk perkiraan awal dan verifikasi setelah generate; naskah 125 kata kira-kira 50–60 detik pada kecepatan itu.
-- Tulis semua angka sebagai kata (huruf) pada file siap-generate TTS, termasuk tahun, jumlah, dan ukuran, agar pelafalan natural dan sesuai TTS. Pengecualian: untuk Google AI Studio, angka boleh tetap dalam bentuk digit karena model sudah menangani pelafalan angka dengan baik; cukup pastikan angka ditulis jelas dan tidak ambigu.
-
-- Terapkan aturan ini untuk semua provider. Jika naskah master memakai elipsis, adaptasikan tanda bacanya di `naskah-generate-audio/generate-aistudio.md` tanpa mengubah makna.
+- Atur ritme dengan memecah kalimat terlalu panjang dan menyusun ulang kalimat agar alami saat diucapkan. `naskah.md` memakai paragraf pada batas alur yang wajar; bagian `Text:` dan file ElevenLabs tidak memakai paragraf dan tetap satu blok, sedangkan `generate-aistudio.md` memakai dua bagian berlabel. Jika pendek dari naskah master panjang, patuhi aturan pemotongan naskah master; jangan ubah kata-kata naskah master hanya demi menyesuaikan tanda baca, kecuali aturan proyek mengizinkan revisi.
 
 ## Paragraf, jeda, dan pemakaian tag
 
@@ -223,7 +219,7 @@ Pemilihan suara narator dilakukan setelah naskah, audiens, dan karakter penyampa
 
 Pertimbangkan secara berurutan:
 
-1. **Peran narator:** tentukan apakah narator berperan sebagai pencerita yang dekat dengan pendengar, pengamat dokumenter, penyampai informasi, atau suara dramatik.
+1. **Peran narator:** tentukan apakah narator berperan sebagai pencereta yang dekat dengan pendengar, pengamat dokumenter, penyampai informasi, atau suara dramatik.
 2. **Karakter cerita:** identifikasi suasana dominan, tingkat keintiman, bobot informasi, intensitas konflik, dan perjalanan emosi dari pembukaan hingga penutup.
 3. **Karakter suara yang dibutuhkan:** tentukan kualitas yang dicari, seperti artikulasi jelas, warna/timbre, pitch, kematangan, kehangatan, ketegasan, fleksibilitas emosi, dan kenyamanan didengar. Gender adalah salah satu atribut, bukan penentu tunggal.
 4. **Kecocokan dengan style:** perkirakan apakah kandidat dapat membawakan arahan delivery secara alami tanpa terdengar dibuat-buat atau monoton.
@@ -299,7 +295,7 @@ Status: Menunggu pilihan pengguna
 6. Pastikan teks ucapan identik dengan bagian `Text:` dari `generate-aistudio.md` dan tidak ada arahan style yang ikut dibacaan. Jangan memasukkan JSON/konfigurasi API, instruksi pemilihan voice, arahan visual, musik, ambience, SFX adegan, atau catatan editing pada bagian `Text:` yang dibacaan.
 7. Periksa apakah arahan style cocok dengan isi, tidak monoton, tidak berlebihan, dan berubah hanya ketika situasi narasi memerlukannya.
 8. Verifikasi setiap tag atau mekanisme style terhadap dokumentasi provider. Jika tidak didukung, jangan mengarang pengganti; laporkan keterbatasannya.
-9. Jika ada lebih dari satu file provider, bandingkan semuanya dari sisi maksud performa, suasana utama, perubahan delivery, penekanan, tempo, jeda, dan vokalisasi. Hanya sintaks/format/mekanisme yang boleh berbeda; perbaiki perbedaan makna. Periksa sinkronisasi dengan naskah dan, bila struktur berubah, perbarui `kerangka.md`.
+9. Jika ada lebih dari satu file provider, bandingkan semuanya dari sisi maksud performa, suasama utama, perubahan delivery, penekanan, tempo, jeda, dan vokalisasi. Hanya sintaks/format/mekanisme yang boleh berbeda; perbaiki perbedaan makna. Periksa sinkronisasi dengan naskah dan, bila struktur berubah, perbarui `kerangka.md`.
 
 ## Standar penulisan input TTS
 
@@ -348,7 +344,7 @@ Status: Menunggu pilihan pengguna
 - Merekomendasikan nama/atribut voice tanpa membaca `referensi-voice.md`, menebak gender/pitch yang belum tercantum, atau menganggap rekomendasi AI sebagai persetujuan pengguna.
 - Tidak mencatat kandidat dan status pilihan di `konsep-audio.md`, atau memasukkan catatan pemilihan voice ke teks yang dibacaan.
 - Membuat arahan style terlalu umum, memaksakan perubahan tanpa kebutuhan naratif, atau memotong audio menjadi klip kata/kalimat terlalu kecil hingga ritmenya patah.
-- Tidak mencantumkan nama voice yang dipilih pada salah satu blok `Style instructions:`, atau mengubah/menyingkat nama voice antarblok sehingga identitas narator tidak konsisten.
+- Tidak cantumkan nama voice yang dipilih pada salah satu blok `Style instructions:`, atau mengubah/menyingkat nama voice antarblok sehingga identitas narator tidak konsisten.
 - Menambah vokalisasi atau tag hanya agar dialog terdengar dramatis.
 - Memasukkan musik, ambience, atau SFX eksternal ke dalam file TTS. SFX eksternal yang terikat tepat pada ucapan harus ditandai di `arahan-video.md` dan direalisasikan melalui `arahan-animasi.md`; SFX umum, musik, dan ambience dikelola di `arahan-animasi.md`.
 - Mengandalkan `tag_voice.md` yang sudah tidak ada.

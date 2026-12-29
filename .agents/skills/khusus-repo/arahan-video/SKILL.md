@@ -92,7 +92,7 @@ Setiap arahan visual harus mempertahankan perhatian penonton dari detik pertama 
 - Prompt utama untuk generator/Claude AI: instruksi menjaga naskah sebagai sumber kebenaran dan meminta prompt per adegan, bukan satu prompt untuk video utuh.
 - Struktur bagian: nama bagian, adegan yang tercakup, tujuan bagian.
 - Adegan: fungsi, durasi perkiraan, kutipan voice persis, subjek/aksi, ekspresi, latar/suasana, pencahayaan/warna, kamera/komposisi, gerakan animasi, transisi, prompt gambar/keyframe, prompt video, batasan/kontinuitas. Jika ada SFX sinkron tepat dengan ucapan, cantumkan kata/frasa pemicu, titik masuk relatif terhadap ucapan, karakter suara, durasi/jeda, serta hubungan dengan aksi. Jangan taruh detail teknis implementasi/mixing panjang di sini.
-- Nuansa visual per paragraf/kalimat: pemetaan ucapan ke suasana/aksi visual, bila digunakan untuk sinkronisasi halus.
+- Nuansa visual per paragraf/kalimat: pemetaan ucapan ke suasama/aksi visual, bila digunakan untuk sinkronisasi halus.
 
 ## Penggunaan aset dokumentasi yang sudah tersedia
 

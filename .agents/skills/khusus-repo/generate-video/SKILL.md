@@ -114,6 +114,6 @@ Sertakan skill yang dipakai, input final yang dipakai, alat/command generate, da
 - Membiarkan audio/visual tumpang tindih, terpotong, atau tidak sinkron.
 - Mengarang durasi/resolusi/lisensi/output yang tidak diketahui.
 - Melaporkan selesai tanpa menyebut alat, output, dan batasan.
-- Menganggap generate selesai hanya karena video ada, tanpa kode Python atau skill referensi per video.
+- Menganggap generate selesai hanya karena video ada, tanpa kode Python dan skill referensi per video.
 - Menyimpan skrip Python sebagai biner/arsip atau tidak melaporkan path-nya.
 - Membuat skill referensi per video tanpa mendaftarkannya ke indeks atau tanpa deskripsi frontmatter konsisten.

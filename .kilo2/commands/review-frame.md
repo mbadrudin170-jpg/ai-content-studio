@@ -7,15 +7,15 @@ Buat kode Python rendering satu frame statis Blender Cycles di Google Colab untu
 
 **Resolusi dan rasio**
 
-- Resolusi 360p. Rasio 16:9 untuk video panjang, 9:16 untuk video short.
+- Resolusi 360p. Rasio 16:9 (video panjang) atau 9:16 (video short).
 - Jika pengguna menentukan waktu dalam detik, gunakan untuk menentukan satu nomor frame.
 - Jangan merender frame tambahan atau berurutan.
 
 **Blender**
 
 - Unduh Blender 5.3.1 dari `https://download.blender.org/release/Blender5.3/blender-5.3.1-linux-x64.tar.xz`; lewati jika sudah ada. Jangan scraping (risiko HTTP 403 di Colab).
-- Di Blender 5.3.x jangan pakai 'NISHITA' untuk sky_type; gunakan 'SINGLE_SCATTERING', 'MULTIPLE_SCATTERING', 'PREETHAM', atau 'HOSEK_WILKIE'.
-- Pastikan world "World" tersedia; buat baru jika belum ada.
+- Di Blender 5.3.x jangan pakai `NISHITA` untuk `sky_type`; gunakan `SINGLE_SCATTERING`, `MULTIPLE_SCATTERING`, `PREETHAM`, atau `HOSEK_WILKIE`.
+- Pastikan world `World` tersedia; buat baru jika belum ada.
 - Tambahkan `scene.render.image_settings.file_format = 'PNG'`.
 
 **Kode Google Colab**

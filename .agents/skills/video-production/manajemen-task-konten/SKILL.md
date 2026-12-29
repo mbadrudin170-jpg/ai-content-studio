@@ -1,7 +1,6 @@
 ---
 name: manajemen-task-konten
-description: >-
-  Mengatur peta task konten YouTube Shorts dengan ID T00–T08 dan T16, dependensi, bukti, status, serta sinkronisasi progres. Mengatur riset, penulisan, audit dokumen pra-produksi, dan evaluasi Analytics; produksi media, editing, caption, serta publikasi berada di luar peta task.
+description: Mengatur peta task konten YouTube Shorts dengan ID T00–T08 dan T16, dependensi, bukti, status, serta sinkronisasi progres. Mengatur riset, penulisan, audit dokumen pra-produksi, dan evaluasi Analytics; produksi media, editing, caption, serta publikasi berada di luar peta task.
 metadata:
   scope: video-production
   category: workflow
@@ -77,8 +76,8 @@ Gunakan status: `BELUM DIMULAI`, `SEDANG DIKERJAKAN`, `PERLU AUDIT`, `GAGAL`, `T
 
 **Fungsi:**
 
-1. **Riset awal:** sebelum kerangka dan draf naskah, kumpulkan sumber primer/sekunder, buka sumber asli, verifikasi klaim inti, dan catat konteks, batasan, tanggal kejadian/publikasi/pembaruan, serta independensi sumber.
-2. **Putaran riset tambahan setelah draf naskah tersedia:** baca ulang draf naskah.md, kerangka.md, dan seluruh riset-sumber.md; periksa kembali tautan yang relevan dan cari sumber tambahan yang dapat memberi bukti, konteks, detail penting, sudut pandang berbeda, atau temuan potensial yang belum tercakup.
+1. Riset awal: sebelum kerangka dan draf naskah, kumpulkan sumber primer/sekunder, buka sumber asli, verifikasi klaim inti, dan catat konteks, batasan, tanggal kejadian/publikasi/pembaruan, serta independensi sumber.
+2. Putaran riset tambahan setelah draf naskah tersedia: baca ulang draf naskah.md, kerangka.md, dan seluruh riset-sumber.md; periksa kembali tautan yang relevan dan cari sumber tambahan yang dapat memberi bukti, konteks, detail penting, sudut pandang berbeda, atau temuan potensial yang belum tercakup.
 3. Tambahkan hasil yang benar-benar diperiksa ke file riset-sumber.md yang sudah ada. Pisahkan klaim terverifikasi, klaim yang perlu konteks, belum terkonfirmasi, bertentangan, dan temuan potensial. Catat judul, penerbit/penulis, tanggal, URL, tanggal pemeriksaan, bukti, dan batasan. Jangan membuat file riset terpisah atau mencatat hasil pencarian sebagai bukti.
 4. Cocokkan ulang semua sumber yang disebut di kerangka.md dan klaim yang digunakan naskah.md dengan riset-sumber.md. Sumber yang tidak ditemukan atau tidak mendukung klaim harus ditandai dan ditangani.
 5. Setelah putaran tambahan, sarankan apakah ada temuan yang layak ditambahkan, memperjelas, atau mengoreksi naskah. Untuk setiap saran, sebutkan lokasi, bukti/sumber, alasan manfaat cerita, batasan klaim, dan contoh kalimat. Jika tidak ada tambahan yang layak, nyatakan secara eksplisit bahwa naskah tidak perlu diperkaya.
@@ -101,7 +100,7 @@ Gunakan status: `BELUM DIMULAI`, `SEDANG DIKERJAKAN`, `PERLU AUDIT`, `GAGAL`, `T
 1. Susun draf naskah.md berdasarkan riset awal dan kerangka.md; tetapkan satu pesan utama, hook kuat 0–3 detik, alur yang masuk akal, serta payoff tanpa CTA yang tidak diperlukan.
 2. Setelah draf tersedia, selesaikan putaran riset tambahan T02 dan sampaikan rekomendasi temuan yang layak ditambahkan/diperjelas/dikoreksi. Jangan menyebut draf sebagai final sebelum putaran ini selesai.
 3. Terapkan hanya perubahan isi yang telah disetujui pengguna. Jika tidak ada tambahan yang disetujui atau memang tidak ada temuan relevan, pertahankan naskah dan catat keputusan tersebut.
-4. Setelah keputusan rekomendasi selesai, audit seluruh naskah.md menggunakan skill .agents/skills/khusus-repo/naskah/SKILL.md: format Shorts, label fungsi, akurasi/konteks, struktur cerita, hook, alur, retensi, gaya tutur, kejelasan, ejaan, tanda baca, ritme, dan kelayakan suara. Perbaiki temuan yang telah disetujui dan audit ulang.
+4. Setelah keputusan rekomendasi selesai, audit seluruh naskah.md menggunakan skill `.agents/skills/khusus-repo/naskah/SKILL.md`: format Shorts, label fungsi, akurasi/konteks, struktur cerita, hook, alur, retensi, gaya tutur, kejelasan, ejaan, tanda baca, ritme, dan kelayakan suara. Perbaiki temuan yang telah disetujui dan audit ulang.
 5. Jika perubahan fakta sudah disetujui, pastikan naskah.md dan riset-sumber.md sinkron; jika struktur/alur berubah, selaraskan kerangka.md.
 6. Tandai NASKAH_FINAL hanya setelah semua keputusan dan pemeriksaan skill selesai.
 
@@ -142,7 +141,9 @@ Gunakan status: `BELUM DIMULAI`, `SEDANG DIKERJAKAN`, `PERLU AUDIT`, `GAGAL`, `T
 ### T16 — Metadata publikasi
 
 **Tujuan:** menyiapkan metadata yang akurat dan menarik.
+
 **Fungsi:** periksa `daftar-playlist.md` di root repository terlebih dahulu untuk kategori/playlist. Pilih salah satu yang tersedia bila relevan; jika tidak ada yang relevan, buat kategori baru dan tambahkan ke `daftar-playlist.md`. Siapkan draft judul/deskripsi, hashtag/tag, kategori, playlist, dan caption dari naskah serta riset pada tahap pra-produksi. Setelah publikasi, sesuaikan metadata dengan hasil akhir hanya berdasarkan perubahan atau konfirmasi yang diberikan pengguna; Kilo Code tidak menonton video final.
+
 **Selesai jika:** metadata-publikasi.md telah disiapkan sesuai informasi publikasi yang tersedia.
 
 ## Dependensi dan pembukaan ulang
