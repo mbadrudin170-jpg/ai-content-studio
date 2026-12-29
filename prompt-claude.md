@@ -8,6 +8,7 @@ Buat video animasi 3D menggunakan Blender dengan ketentuan:
 - Visual dan gerakan animasi sinkron dengan narasi. Buat semaksimal mungkin agar menarik dan enak dilihat.
 - Tanyakan apakah rendering di Claude langsung atau Google Colab.
 - Wajib menggunakan Blender Cycles versi terbaru dan install dependensi yang dibutuhkan.
+- Prioritaskan kualitas atas kecepatan rendering; jangan mengorbankan kualitas untuk mempercepat render.
 
 **2. Rendering Google Colab**
 
