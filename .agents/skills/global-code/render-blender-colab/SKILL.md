@@ -72,6 +72,7 @@ except Exception as e:
 7. Verifikasi file render ada dan ukuran > 0 bytes di /content.
 8. Salin file ke Drive review-frame dengan shutil.copy2.
 9. Verifikasi file di Drive ada dan ukuran > 0 bytes.
+10. Tampilkan gambar hasil render di output Colab dengan `from IPython.display import display` dan `from PIL import Image; display(Image.open(path_file))` setelah verifikasi file berhasil.
 
 ## Pemicu penggunaan
 
@@ -111,6 +112,8 @@ except Exception as e:
   MULTIPLE_SCATTERING, PREETHAM, atau HOSEK_WILKIE.
 - Pastikan world World tersedia; buat baru jika belum ada.
 - Tambahkan scene.render.image_settings.file_format = 'PNG'.
+- Di Blender 5.3.1, `MusgraveTexture` tidak memiliki atribut `scale`; jangan menggunakan `tex.scale` pada tekstur node. Gunakan plane dengan subsurf atau pendekatan lain tanpa tekstur displasi yang tidak kompatibel dengan Blender 5.3.x.
+- Setelah verifikasi file render dan salinan Drive berhasil, tampilkan gambar di output Colab dengan `from IPython.display import display` dan `from PIL import Image; display(Image.open(path_file))` agar pengguna dapat meninjau visual langsung.
 
 ### Troubleshooting verifikasi Drive
 
