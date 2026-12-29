@@ -8,24 +8,24 @@ Turbin hanya berputar.
 
 # Arahan visual:
 
-- Buat lingkungan animasi 3D fotorealistis yang memperlihatkan beberapa turbin angin lepas pantai berdiri di tengah laut terbuka.
-- Gunakan satu turbin sebagai objek utama di bagian tengah frame, dengan dua atau tiga turbin lain terlihat lebih kecil di kejauhan untuk memberikan kesan luasnya ladang angin lepas pantai.
-- Bangun bentuk turbin berdasarkan referensi struktur nyata: menara utama berbentuk silinder tinggi berwarna putih, nacelle di bagian atas, dan tiga bilah turbin yang terpasang pada hub.
-- Gunakan bagian transition piece berbentuk silinder baja berwarna kuning cerah tepat di bawah menara, di sekitar permukaan laut.
-- Perlihatkan platform melingkar, pagar pengaman, dan tangga akses pada bagian transition piece apabila terlihat dari sudut kamera.
-- Transition piece harus terlihat sebagai komponen terpisah yang menghubungkan menara dengan monopile. Monopile menerus ke bawah air sebagai bagian fondasi yang tertanam di dasar laut. Jangan menggambarkan seluruh struktur bawah sebagai satu bagian kuning tanpa sambungan.
-- Pastikan seluruh menara dan fondasi berdiri tegak dan kokoh. Ombak tidak boleh membuat struktur miring, bergoyang, naik, turun, atau berpindah posisi.
-- Bilah turbin berputar secara halus dan konsisten pada poros hub. Gerakannya harus terlihat alami mengikuti hembusan angin, bukan berputar secara acak atau terlalu cepat.
-- Gambarkan suasana laut berangin melalui permukaan air yang membentuk gelombang dinamis dan bergerak secara alami.
-- Ketika gelombang mencapai transition piece, tampilkan buih putih dan percikan air secara realistis di sekitar titik kontak. Jangan membuat percikan seperti ledakan atau gelombang badai.
-- Gunakan material baja dengan permukaan realistis, pantulan cahaya alami, serta sedikit variasi warna pada permukaan laut.
-- Gunakan langit biru alami pada siang hari, bukan langit abu-abu mendung. Buat gradasi warna yang halus: biru lebih muda dan sedikit pucat di dekat cakrawala, lalu semakin biru dan sedikit lebih pekat ke arah bagian atas frame. Jangan membuat seluruh langit memakai satu warna biru datar atau seragam.
-- Tambahkan awan putih tipis yang tersebar tidak merata, dengan beberapa kelompok awan putih keabu-abuan yang lebih tebal dan lembut. Sisakan area langit biru yang cukup luas agar suasana tetap cerah dan terbuka; awan tidak boleh menutupi seluruh langit atau membentuk badai.
-- Gunakan pencahayaan siang yang cerah tetapi tetap natural. Pastikan warna biru langit memengaruhi pantulan dan nuansa warna permukaan laut secara masuk akal, tanpa mengubah warna putih menara atau kuning transition piece. Suasana tetap berangin, tetapi bukan badai.
-- Mulai dengan kamera wide shot dari sudut tiga perempat yang memperlihatkan beberapa turbin dan hubungan seluruhnya dengan permukaan laut.
-- Gerakkan kamera perlahan mendekati salah satu turbin utama. Turbin tersebut semakin terlihat jelas, sementara turbin lain tetap berada di kejauhan sebagai latar.
-- Akhiri shot dengan komposisi medium-wide yang masih memperlihatkan menara, bilah, dan bagian transition piece berwarna kuning.
-- Gunakan animasi 3D sepenuhnya dengan bentuk, material, pencahayaan, pergerakan objek, dan simulasi air yang realistis.
+- Buat lingkungan animasi 3D fotorealistis berupa ladang turbin angin lepas pantai yang sangat luas. Tampilkan puluhan turbin dalam banyak barisan yang memanjang dari area foreground hingga cakrawala.
+- Ladang turbin harus memenuhi bidang kamera dari kiri ke kanan dan dari depan ke belakang. Jangan jadikan satu turbin sebagai satu-satunya objek utama dengan hanya dua atau tiga turbin kecil sebagai hiasan di kejauhan.
+- Susun turbin dalam barisan yang teratur dengan jarak antarturbin yang masuk akal. Gunakan perspektif yang kuat: turbin di foreground tampak besar dan jelas, sedangkan turbin di kejauhan semakin kecil secara bertahap. Hindari susunan acak, saling bertumpuk secara tidak masuk akal, atau jarak yang terlalu rapat hingga fondasinya bertabrakan.
+- Tempatkan kamera di area ladang turbin atau sedikit lebih tinggi dari permukaan laut, menghadap sepanjang beberapa barisan turbin. Pastikan turbin terlihat memenuhi sisi kiri, tengah, dan kanan frame. Sebagian turbin foreground boleh terpotong tepi frame agar skala ladang terasa luas.
+- Setiap turbin memiliki menara silinder tinggi berwarna putih, nacelle di puncak menara, hub, dan tiga bilah. Pertahankan proporsi dan struktur turbin angin lepas pantai yang realistis.
+- Pada turbin yang cukup dekat dengan kamera, tampilkan transition piece baja berwarna kuning di antara menara dan monopile. Tambahkan platform melingkar, pagar pengaman, dan tangga akses sebagai detail struktural. Jangan memaksakan detail kecil pada turbin yang sangat jauh.
+- Transition piece harus terlihat sebagai komponen terpisah yang menghubungkan menara dengan monopile. Monopile menerus ke bawah air sebagai fondasi yang tertanam di dasar laut; jangan menggambarkan seluruh fondasi sebagai satu bagian kuning tanpa sambungan.
+- Pastikan semua menara dan fondasi berdiri tegak dan kokoh. Ombak tidak boleh membuat struktur miring, bergoyang, naik, turun, atau berpindah posisi.
+- Putar bilah seluruh turbin secara halus dan konsisten pada poros hub. Berikan sedikit variasi fase putaran antarturbin agar ladang tidak terlihat bergerak serempak seperti salinan identik. Jangan membuat bilah berputar acak, tersentak, atau terlalu cepat.
+- Gambarkan laut terbuka dengan gelombang yang bergerak alami dan variasi permukaan air yang realistis. Di sekitar fondasi turbin yang dekat kamera, tampilkan buih putih dan percikan kecil ketika gelombang menyentuh struktur. Jangan membuat laut seperti badai atau ledakan.
+- Gunakan material baja dan cat putih dengan detail permukaan realistis, pantulan cahaya alami, serta variasi warna laut yang halus.
+- Gunakan langit biru alami pada siang hari dengan gradasi halus: lebih muda dan sedikit pucat di dekat cakrawala, lalu semakin biru dan sedikit lebih pekat ke bagian atas frame. Hindari warna biru datar yang seragam.
+- Tambahkan awan putih tipis yang tersebar tidak merata serta beberapa kelompok awan putih keabu-abuan yang lebih tebal dan lembut. Sisakan area langit biru yang luas; awan tidak boleh menutupi seluruh langit atau membentuk suasana badai.
+- Gunakan pencahayaan siang yang cerah tetapi natural. Pantulan warna langit pada laut harus masuk akal, tanpa mengubah warna putih menara atau kuning transition piece.
+- Mulai dengan wide shot yang langsung memperlihatkan kepadatan ladang turbin. Dalam satu pandangan harus terlihat banyak turbin berjejer, bukan hanya satu turbin terisolasi.
+- Gerakkan kamera perlahan menyusuri arah barisan dan sedikit masuk lebih dalam ke ladang turbin. Pertahankan banyak turbin tetap terlihat sepanjang gerakan; jangan melakukan push-in hingga hanya satu turbin memenuhi frame.
+- Akhiri shot dengan komposisi wide atau medium-wide yang masih memperlihatkan beberapa barisan turbin sekaligus. Turbin terdekat harus cukup jelas untuk memperlihatkan menara, bilah, dan transition piece kuning, sementara barisan turbin lain tetap memenuhi latar.
+- Seluruh turbin, laut, langit, awan, pencahayaan, dan gerakan kamera dibuat sebagai animasi 3D sepenuhnya dengan bentuk, material, skala, dan pergerakan yang realistis.
 - Format vertikal 9:16.
 
 # Kutipan narasi:
