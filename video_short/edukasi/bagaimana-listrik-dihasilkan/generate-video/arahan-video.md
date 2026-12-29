@@ -2,20 +2,24 @@
 
 [HOOK]
 
-Kutipan narasi:
+# Kutipan narasi:
+
 Turbin hanya berputar.
 
-Arahan visual:
+# Arahan visual:
+
 - Tampilkan beberapa turbin angin berwarna putih di tengah laut.
 - Bilah-bilah turbin berputar, sementara ombak laut bergerak dan menghasilkan buih putih.
 - Gambarkan suasana laut yang berangin melalui gerakan ombak dan putaran turbin.
 - Gunakan kamera yang perlahan mendekati salah satu turbin agar tampil lebih menarik.
 - Format vertikal 9:16 dengan visual animasi 3D,
+- tiang turbin nya harus terendam air laut walaupun air laut nya sedang tertiup angin atau ombak.
 
-Kutipan narasi:
+# Kutipan narasi:
+
 Tapi bagaimana putaran itu bisa berubah menjadi listrik yang menyalakan lampu di rumah kita?
 
-Arahan visual:
+# Arahan visual:
 
 - Tampilkan tanda tanya besar 3D berwarna kuning di tengah layar, di belakang animasi turbin yang masih berputar.
 - Tanda tanya muncul dengan efek memantul kecil, kemudian berdiri diam.

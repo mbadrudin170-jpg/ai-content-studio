@@ -66,8 +66,6 @@ Berikan ketiga informasi itu, lalu saya akan buat kode lengkap sesuai aturan: ce
 
 ## User
 
-
-
 ---
 
 ## Assistant
@@ -83,8 +81,6 @@ File terlampir `arahan-video.md` berisi arahan visual untuk Shorts 9:16 tentang 
 ---
 
 ## User
-
-
 
 ---
 
@@ -119,4 +115,3 @@ Berikan:
 Saya tidak akan mengarang nilai ini. Jika Anda tidak yakin berkas `.blend` mana yang ada, saya bisa mencarinya di repository terlebih dahulu.
 
 ---
-
