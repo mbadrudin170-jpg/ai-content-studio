@@ -3,6 +3,8 @@ description: Buat kode Python rendering satu frame statis Blender Cycles di Goog
 agent: code
 ---
 
+- baca terlebih dahulu file `AGENTS.md` lalu patuhi semua perintah dan aturan yang ada di file itu.
+
 Tujuan: render satu frame statis Blender Cycles di Google Colab untuk review cepat. Tanpa animasi berurutan dan tanpa video.
 
 Resolusi dan rasio:
