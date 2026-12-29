@@ -1,7 +1,6 @@
 ---
 name: video-panjang-produksi
-description: >-
-  Gunakan hanya ketika pengguna secara eksplisit meminta membuat, melanjutkan, atau memelihara materi video panjang pada folder legacy `video_panjang/`. Skill ini mengatur brief, riset, kerangka, naskah, storyboard, audio, audit keselarasan, generate, dan editing untuk format video panjang. Video panjang bukan format utama atau jalur default proyek ini; produksi aktif adalah YouTube Shorts mandiri dari topik baru. Skill ini tidak mengatur produksi Shorts mandiri dan tidak boleh digunakan untuk menyimpulkan bahwa Shorts harus menunggu video panjang master; gunakan `video-pendek-produksi` untuk Shorts.
+description: Gunakan hanya ketika pengguna secara eksplisit meminta membuat, melanjutkan, atau memelihara materi video panjang pada folder legacy `video_panjang/`. Skill ini mengatur brief, riset, kerangka, naskah, storyboard, audio, audit keselarasan, generate, dan editing untuk format video panjang. Video panjang bukan format utama atau jalur default proyek ini; produksi aktif adalah YouTube Shorts mandiri dari topik baru. Skill ini tidak mengatur produksi Shorts mandiri dan tidak boleh digunakan untuk menyimpulkan bahwa Shorts harus menunggu video panjang master; gunakan `video-pendek-produksi` untuk Shorts.
 metadata:
   scope: khusus-repo
   category: video-production

@@ -1,7 +1,6 @@
 ---
 name: verifikasi-fakta-dan-sumber
-description: >-
-  Wajib digunakan saat menemukan, memilih, meneliti, menulis, memeriksa, atau merevisi ide dan materi video faktual, termasuk berita/peristiwa terbaru, sejarah, sains, kesehatan, keuangan, angka, kutipan, dan klaim dari pengguna. Untuk berita, skill ini mengatur pemeriksaan silang laporan dari media berbeda yang independen, penelusuran sumber primer, serta pembedaan tanggal kejadian, tanggal publikasi, dan tanggal pembaruan. Skill ini memastikan setiap klaim dibatasi oleh bukti, konteks, waktu, dan sumber asli yang benar-benar diperiksa. Gunakan juga saat memeriksa judul, hook, teks layar, deskripsi, atau metadata yang memuat klaim faktual; skill ini tidak menggantikan panduan penulisan naskah atau metadata.
+description: Wajib digunakan saat menemukan, memilih, meneliti, menulis, memeriksa, atau merevisi ide dan materi video faktual, termasuk berita/peristiwa terbaru, sejarah, sains, kesehatan, keuangan, angka, kutipan, dan klaim dari pengguna. Untuk berita, skill ini mengatur pemeriksaan silang laporan dari media berbeda yang independen, penelusuran sumber primer, serta pembedaan tanggal kejadian, tanggal publikasi, dan tanggal pembaruan. Skill ini memastikan setiap klaim dibatasi oleh bukti, konteks, waktu, dan sumber asli yang benar-benar diperiksa. Gunakan juga saat memeriksa judul, hook, teks layar, deskripsi, atau metadata yang memuat klaim faktual; skill ini tidak menggantikan panduan penulisan naskah atau metadata.
 metadata:
   scope: khusus-repo
   category: research

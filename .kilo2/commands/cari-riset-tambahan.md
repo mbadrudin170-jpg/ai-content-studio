@@ -78,7 +78,7 @@ PRINSIP WAJIB: Hanya tambah baru. Jangan menimpa, mengganti, menghapus, atau men
 
 ## Instruksi tambahan: mencari sebanyak banyaknya untuk masing-masing konten
 
-Selama proses riset untuk setiap topik konten yang diproses, agent wajib mencari sebanyak banyaknya di setiap langkah pencarian dan verifikasi. Tindakan mencari dilakukan sebagai bagian dari alur kerja command ini dan tidak dibatasi oleh jumlah pencarian atau jumlah sumber yang dibuka. Instruksi ini berlaku untuk masing-masing konten secara individu—jika diproses banyak topik, masing-masing topik harus mendapatkan pencauan yang mencukupi dan tidak boleh dilewati atau dicampur dengan topik lain.
+Selama proses riset untuk setiap topik konten yang diproses, agent wajib mencari sebanyak banyaknya di setiap langkah pencarian dan verifikasi. Tindakan mencari dilakukan sebagai bagian dari alur kerja command ini dan tidak dibatasi oleh jumlah pencarian atau jumlah sumber yang dibuka. Instruksi ini berlaku untuk masing-masing konten secara individu—jika diproses banyak topik, masing-masing topik harus mendapatkan pencarian yang mencukupi dan tidak boleh dilewati atau dicampur dengan topik lain.
 
 ## Verifikasi dan laporan
 

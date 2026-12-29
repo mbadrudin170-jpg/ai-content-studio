@@ -124,7 +124,9 @@ Setiap temuan harus memiliki sumber spesifik dan status pemeriksaan. Temuan pote
 - Frontmatter lengkap: `id`, `title`, `status`, `target_section`, `shorts_candidate`, `answer_file`.
 - Status konsisten antara pertanyaan dan jawaban.
 - Tag klaim konsisten: `[FAKTA]`, `[KLAIM CATATAN]`, `[BELUM TERKONFIRMASI]`, `[ILUSTRASI AI]`.
-- Setiap klaim di jawaban dan temuan potensial dapat ditelusuri ke sumber yang dibuka.\n- Sumber dibaca secara menyeluruh, bukan hanya bagian yang menjawab pertanyaan.\n- Temuan potensial berada di file riset pasangan, terpisah dari jawaban langsung.
+- Setiap klaim di jawaban dan temuan potensial dapat ditelusuri ke sumber yang dibuka.
+- Sumber dibaca secara menyeluruh, bukan hanya bagian yang menjawab pertanyaan.
+- Temuan potensial berada di file riset pasangan, terpisah dari jawaban langsung.
 - Sinkronisasi ke `riset-sumber.md` dilakukan untuk setiap jawaban.
 - Tidak ada klaim yang melampaui bukti.
 - Pertanyaan ditulis dalam bahasa audiens.

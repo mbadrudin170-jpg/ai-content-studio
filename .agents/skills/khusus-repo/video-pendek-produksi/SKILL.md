@@ -1,7 +1,6 @@
 ---
 name: video-pendek-produksi
-description: >-
-  Gunakan saat merancang, menulis, merevisi, meninjau, atau mengevaluasi YouTube Shorts mandiri dari topik baru, termasuk berita dan peristiwa faktual. Skill ini mengatur satu pesan utama, hook 0–3 detik, komposisi micro-storytelling yang fleksibel, re-hook berulang bila didukung cerita, mini-payoff, payoff utama, serta respons penonton tanpa CTA paksa. Setiap hook wajib terpenuhi oleh visual menarik di `arahan-video.md`. Gunakan untuk memilih sudut, menyusun struktur naskah, melakukan riset tambahan setelah draf, menyampaikan rekomendasi pengayaan sebelum mengaudit naskah, memeriksa TTS sebelum arahan video, mengaudit arahan video lalu arahan animasi/audio, atau membaca Analytics; format label naskah mengikuti skill `naskah`, sedangkan verifikasi klaim mengikuti skill `verifikasi-fakta-dan-sumber`. Kilo Code hanya menilai dokumen teks dan data; pemeriksaan media hasil render tetap dilakukan pengguna/operator atau alat yang mampu. Shorts mandiri adalah jalur aktif; clipping materi lama hanya bila diminta.
+description: Gunakan saat merancang, menulis, merevisi, meninjau, atau mengevaluasi YouTube Shorts mandiri dari topik baru, termasuk berita dan peristiwa faktual. Skill ini mengatur satu pesan utama, hook 0–3 detik, komposisi micro-storytelling yang fleksibel, re-hook berulang bila didukung cerita, mini-payoff, payoff utama, serta respons penonton tanpa CTA paksa. Setiap hook wajib terpenuhi oleh visual menarik di `arahan-video.md`. Gunakan untuk memilih sudut, menyusun struktur naskah, melakukan riset tambahan setelah draf, menyampaikan rekomendasi pengayaan sebelum mengaudit naskah, memeriksa TTS sebelum arahan video, mengaudit arahan video lalu arahan animasi/audio, atau membaca Analytics; format label naskah mengikuti skill `naskah`, sedangkan verifikasi klaim mengikuti skill `verifikasi-fakta-dan-sumber`. Kilo Code hanya menilai dokumen teks dan data; pemeriksaan media hasil render tetap dilakukan pengguna/operator atau alat yang mampu. Shorts mandiri adalah jalur aktif; clipping materi lama hanya bila diminta.
 metadata:
   scope: khusus-repo
   category: video-production
@@ -146,7 +145,6 @@ Gunakan data performa setelah tersedia untuk mendiagnosis naskah, bukan untuk me
 - **Like** pada halaman Content tab didefinisikan sebagai perubahan total like (selisih like dan dislike); gunakan definisi dan periode yang sama saat membandingkan.
 - **Like rate** sebaiknya dihitung sebagai like per 1.000 engaged views, bukan like per views publik. Views publik yang diisi co-views/putaran ulang bisa membuat like rate terlihat lebih rendah daripada penonton sebenarnya.
 - Like adalah satu sinyal di antara banyak sinyal; like rate tinggi tidak otomatis berarti jangkauan besar. Satu dataset kanal yang dipublikasikan menunjukkan like rate tertinggi sering berasosiasi dengan views lebih rendah, kemungkinan karena audiensnya lebih sempit/fan-heavy. Perlakukan ini sebagai petunjuk, bukan bukti sebab-akibat dan bukan target universal.
-- Jika views di bawah median kanal dan like rate di bawah biasa, periksa hook dan retensi; jika views di bawah median tetapi like rate di atas biasa, itu sering favorit penggemar—uji hook yang lebih luas; jika views di atas median dan like rate di bawah biasa, itu biasanya breakout normal; kombinasi di atas biasa adalah studi yang menarik tetapi jangan dijadikan aturan. Ini heuristik dari satu dataset kanal, bukan hukum algoritma.
 - Share, loop, dan subscriber menjalani jalur yang berbeda: share membuka jalur baru, loop menambah putaran, dan subscriber berubah lebih lambat. Jangan menyamakan like dengan reach.
 - Halaman publik dan tab Earn dapat bergeser 24–72 jam; jangan menilai sebelum data terproses. Bandingkan format, umur publikasi, jendela, dan skala penayangan yang sepadan; gunakan beberapa video sebanding, bukan satu video atau satu snapshot.
 
@@ -239,7 +237,7 @@ Jangan buat folder generik `shorts/` atau simpan media di repository. Materi tek
 
 ## Manajemen task produksi
 
-Setiap topik Shorts wajib memiliki task.md. Sebelum memulai materi baru, panggil /siapkan-task-konten; untuk pekerjaan berjalan, baca dan lanjutkan task yang tersedia. Muat .agents/skills/video-production/manajemen-task-konten/SKILL.md untuk arti ID, status, bukti, dan dependensi.
+Setiap topik Shorts wajib memiliki task.md. Sebelum memulai materi baru, panggil /siapkan-task-konten; untuk pekerjaan berjalan, baca dan lanjutkan task yang tersedia. Muat `.agents/skills/video-production/manajemen-task-konten/SKILL.md` untuk arti ID, status, bukti, dan dependensi.
 
 Urutan kerja bukan sekadar urutan nomor task: T02 riset awal → T03 kerangka → T04 draf naskah → T02 riset tambahan setelah draf → rekomendasi pengayaan naskah dan keputusan pengguna → T04 audit skill naskah/finalisasi → T05 keputusan voice → T06 naskah TTS dan audit skill audio → T07 arahan video dan audit skill → T08 arahan animasi/audio dan audit skill → T16 metadata/caption bila diperlukan → T09 audit akhir → produksi media, editing, serta publikasi di luar peta task. T02 memang dikunjungi dua kali; jangan membuat ID task baru.
 

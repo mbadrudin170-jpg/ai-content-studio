@@ -154,5 +154,9 @@ Setiap klaim dalam jawaban harus ditandai dengan salah satu tag berikut:
 - Mencampur pertanyaan dan jawaban dalam satu berkas.
 - Tidak menandai visual/animasi sebagai `[ILUSTRASI AI]`.
 - Tidak membaca `brief.md`, `daftar-situs-terpercaya.md`, dan `sortir-kata/` sebelum menulis jawaban.
-- Menganggap klaim terverifikasi hanya karena terdengar masuk akal.\n- Hanya membaca cuplikan yang menjawab pertanyaan dan melewatkan informasi penting lain dalam sumber.\n- Tidak mencatat temuan potensial konten di file riset yang sedang dikerjakan.\n- Mencampur temuan potensial dengan jawaban langsung sehingga asal dan fungsinya tidak jelas.\n- Memperlakukan semua temuan potensial sebagai fakta terverifikasi atau otomatis memasukkannya ke naskah.
+- Menganggap klaim terverifikasi hanya karena terdengar masuk akal.
+- Hanya membaca cuplikan yang menjawab pertanyaan dan melewatkan informasi penting lain dalam sumber.
+- Tidak mencatat temuan potensial konten di file riset yang sedang dikerjakan.
+- Mencampur temuan potensial dengan jawaban langsung sehingga asal dan fungsinya tidak jelas.
+- Memperlakukan semua temuan potensial sebagai fakta terverifikasi atau otomatis memasukkannya ke naskah.
 - Tidak menjelaskan konflik sumber jika ada.

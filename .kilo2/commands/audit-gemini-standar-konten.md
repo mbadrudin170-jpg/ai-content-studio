@@ -9,7 +9,7 @@ agent: code
 
 Jalankan audit performa seluruh konten YouTube milik pengguna berdasarkan spesifikasi pada `prompt-gemini/analisa-konten-sendiri.md`, lalu perbarui hasilnya ke `/home/mbadrudin170/ai-content-studio/standar-konten-per-kategori.md`.
 
-Command ini adalah **orquestasi audit dan penulisan dokumentasi standar**, bukan perintah generate media atau publikasi. Command tidak boleh mengakses YouTube Studio/Analytics secara langsung, tidak boleh mengarang statistik, dan tidak boleh commit/push tanpa instruksi eksplisit pengguna.
+Command ini adalah orkestrasi audit dan penulisan dokumentasi standar, bukan perintah generate media atau publikasi. Command tidak boleh mengakses YouTube Studio/Analytics secara langsung, tidak boleh mengarang statistik, dan tidak boleh commit/push tanpa instruksi eksplisit pengguna.
 
 ## 2. Prasyarat dan sumber wajib
 
@@ -99,7 +99,7 @@ Setelah laporan audit dan pembaruan `standar-konten-per-kategori.md` selesai, la
    - Checklist audit pra-produksi → `.kilo2/commands/audit-konten.md`, hanya jika temuan mengungkap pemeriksaan yang memang perlu ditambahkan.
    - Aturan proyek → `.agents/rules/` yang sudah ada, hanya jika kewajiban tersebut berlaku lintas pekerjaan proyek dan bukan sekadar prosedur sesaat.
 2. Baca file pemilik dan referensi indeksnya sebelum mengubah. Jangan memilih file hanya berdasarkan nama; pastikan instruksi itu memang mengatur perilaku yang menjadi temuan.
-3. **Perbarui langsung** skill, command, atau aturan yang relevan bila temuan didukung data yang cukup, berulang atau mempunyai dasar kuat, dan dapat diterjemahkan menjadi instruksi operasional yang jelas. Jangan berhenti pada daftar usulan.
+3. Perbarui langsung skill, command, atau aturan yang relevan bila temuan didukung data yang cukup, berulang atau mempunyai dasar kuat, dan dapat diterjemahkan menjadi instruksi operasional yang jelas. Jangan berhenti pada daftar usulan.
 4. Temuan satu video, sampel kecil, jendela waktu tidak sebanding, metrik yang belum matang, atau korelasi yang belum diuji hanya dicatat sebagai hipotesis/pelajaran sementara. Jangan mengubahnya menjadi aturan wajib atau formula universal.
 5. Jangan memasukkan angka statistik snapshot ke skill/aturan sebagai standar permanen. Angka dan benchmark tetap berada di `standar-konten-per-kategori.md`; skill/command memuat metode, pola yang tervalidasi, batas penerapan, serta langkah pemeriksaan.
 6. Jangan memaksakan perubahan pada semua area. Jika data tidak menjelaskan penyebab visual, audio, metadata, atau perilaku penonton, jangan mengubah skill area tersebut.
