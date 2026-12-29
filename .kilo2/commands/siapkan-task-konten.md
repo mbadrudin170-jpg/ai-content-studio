@@ -86,12 +86,9 @@ Periksa khusus:
 1. T00 menyiapkan target dan task.
 2. T01 menetapkan brief dan sudut.
 3. T02 melakukan riset awal; T03 menyusun kerangka; T04 membuat draf naskah.
-4. Setelah draf tersedia, T02 diulang untuk riset tambahan. Tambahkan bukti/temuan yang benar-benar diperiksa ke riset-sumber.md yang sama, cocokkan sumber pada kerangka, dan sampaikan rekomendasi apakah naskah perlu ditambah/diperjelas/dikoreksi. Jangan mengubah naskah sebelum pengguna menyetujui usulan.
-5. Setelah keputusan rekomendasi selesai, T04 mengaudit dan memfinalkan naskah memakai skill naskah.
-6. T05 menetapkan voice bila diperlukan; T06 menyiapkan input TTS.
-7. T07 menyusun storyboard; T08 menyusun arahan animasi/audio sebagai dokumen pendukung.
-8. T16 menyiapkan metadata draft dan caption bila diperlukan.
-9. Produksi media dan editing dilakukan di luar peta task sesuai instruksi pengguna.
+4. Setelah draf tersedia, ulangi T02 untuk riset tambahan dan rekomendasi pengayaan. Setelah keputusan pengguna dicatat, finalkan T04.
+5. T05 menetapkan voice bila diperlukan; T06 menyiapkan input TTS; T07 menyusun storyboard; T08 menyusun arahan animasi/audio.
+6. T16 menyiapkan metadata dan caption bila diperlukan.
 
 ## Format laporan
 
