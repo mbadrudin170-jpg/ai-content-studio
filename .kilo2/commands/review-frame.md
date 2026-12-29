@@ -16,3 +16,11 @@ Buat kode Python rendering animasi video 3D dengan Blender Cycles.
 - Tambahkan print di setiap bagian kode agar diketahui bagian mana yang sudah dieksekusi dan bagian mana yang akan dieksekusi.
 - Folder di Google Drive harus bernama `review-frame`.
 - Nama file frame wajib menggunakan timestamp milidetik (millisecond).
+- Pastikan `scene.render.filepath` di Blender diisi dengan path output akhir (termasuk ekstrak `.png`) sebelum render dieksekusi; jangan biarkan path tetap placeholder atau belum terisi.
+- Tidak boleh menggunakan f-string placeholder untuk path output yang dievaluasi sebelum path akhir siap; set path secara langsung setelah nama file dan direktori sudah diketahui.
+- Tambahkan `scene.render.image_settings.file_format = 'PNG'` di skrip Blender.
+- Setelah render selesai, verifikasi file output ada di Drive; jika tidak ada, tampilkan pesan error yang jelas.
+- Sebelum render, verifikasi direktori output sudah dibuat dan dapat diakses; tampilkan path absolutnya.
+- Tangkap output Blender (stdout/stderr) untuk debugging jika render gagal; jangan hanya mengandalkan `subprocess.run(check=True)`.
+- Pastikan world "World" tersedia di Blender sebelum mengakses propertinya; buat baru jika belum ada.
+- Setelah render, periksa tidak hanya keberadaan file tetapi juga ukurannya lebih dari 0 bytes.
