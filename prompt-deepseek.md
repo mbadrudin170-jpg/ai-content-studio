@@ -6,3 +6,4 @@ Buat kode Python rendering animasi video 3D dengan Blender Cycles.
 - Di Blender 5.3.x jangan pakai 'NISHITA' untuk sky_type; gunakan 'SINGLE_SCATTERING' (pengganti Nishita), 'MULTIPLE_SCATTERING', 'PREETHAM', atau 'HOSEK_WILKIE'.
 - Gabungkan seluruh kode Python dalam satu cell Google Colab.
 - Setiap revisi kode wajib menyertakan kode lengkap.
+- Saat pemeriksaan GPU, cek apakah `nvidia-smi` tersedia terlebih dahulu; jika tidak ada, gunakan CPU tanpa menghentikan proses.
