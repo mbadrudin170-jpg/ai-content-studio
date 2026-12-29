@@ -21,22 +21,64 @@ Berkas target: `video_short/<topik>/generate-video/arahan-video.md`
 Setiap `arahan-video.md` untuk `video_short/` wajib mengikuti struktur berikut:
 
 ```
-# Arahan Video — [Judul]
+## Naskah Berstruktur
 
-## Header
-- Format: YouTube Shorts vertikal 9:16.
-- Durasi akhir mengikuti audio; rentang waktu hanya perkiraan.
-- Gunakan foto dokumentasi di folder asset/; jangan menyalin atau membuat ulang foto dengan AI.
+[HOOK]
 
-## Referensi aset
-- **Foto A — [deskripsi]:** asset/[path file]
-- **Foto B — [deskripsi]:** asset/[path file]
+# Kutipan narasi:
+
+"Teks persis dari naskah.md."
+
+# Arahan visual:
+
+- [instruksi visual 3D atau 2,5D per poin]
+- ...
+- Format vertikal 9:16.
+
+[KONTEKS]
+
+[teks konteks]
+
+[REVEAL]
+
+[teks reveal]
+
+[RE-HOOK]
+
+[teks re-hook]
+
+[MINI-PAYOFF]
+
+[teks mini-payoff]
+
+[BUKTI]
+
+[teks bukti]
+
+[PAYOFF-UTAMA]
+
+[teks payoff]
+```
+
+### Arahan visual per adegan
+
+Setiap adegan wajib memiliki:
+
+- **Penanda fungsi adegan:** `[HOOK]`, `[KONTEKS]`, `[REVEAL]`, `[RE-HOOK]`, `[MINI-PAYOFF]`, `[BUKTI]`, atau `[PAYOFF-UTAMA]`, sesuai urutan narasi.
+- **# Kutipan narasi:** teks voice persis dari `naskah.md`, tanpa parafrase atau meringkas.
+- **# Arahan visual:** daftar bullet instruksi visual 3D atau 2,5D yang dapat dieksekusi, mencakup lingkungan, objek, material, tekstur, pencahayaan, kamera, gerak objek, simulasi (air, angin, dll.), dan transisi.
+- Setiap prompt wajib menyertakan informasi format/ukuran layar (vertikal 9:16 atau horizontal) agar Claude tahu orientasi yang harus dibuat.
+- Setiap elemen gerak dan animasi harus menggunakan gaya 3D atau 2,5D; animasi 2D datar dilarang.
+- Karakter manusia 3D wajib dibangun dengan edge loop di sendi, referensi multi-sudut, dan tidak boleh menggunakan silinder tunggal agar tidak berbentuk kapsul.
+- Visual hook (Adegan 1) wajib menarik pada detik 0–3, relevan dengan isi hook, dan tidak boleh statis, kosong, atau tidak berkaitan dengan hook.
+- Jangan menambahkan klaim atau detail visual yang tidak didukung naskah dan riset.
+- Jangan menempelkan file gambar ke `arahan-video.md`; gunakan path aset saja.
 
 ## Prinsip visual
-- Gunakan foto asli, peta lokasi sederhana, skema penampang 2D, dan teks layar.
+
+- Gunakan foto asli, peta lokasi sederhana, skema penampang 2D, dan teks layar hanya sebagai referensi; tidak ditempelkan ke file `arahan-video.md`.
 - Setiap elemen gerak dan animasi harus menggunakan gaya 3D atau 2,5D; animasi 2D datar dilarang.
 - Jangan menghubungkan elemen yang tidak disebut naskah, membuat ilustrasi lengkap, atau menggambarkan dugaan sebagai fakta.
-- Foto tidak menunjukkan detail tertentu; jangan memberi kesan sebaliknya.
 - Diagram harus berlabel SKEMA PENJELASAN.
 
 ## Karakter Manusia 3D (hindari bentuk kapsul)
@@ -65,34 +107,23 @@ Sumber: dokumentasi edge loop Blender 5.4 Manual dan panduan pemodelan manusia 3
 Berkas `arahan-video.md` wajib disusun sebagai prompt untuk Claude AI, bukan sekadar catatan produksi:
 
 - Instruksi langsung, terstruktur, dan dapat dijalankan oleh Claude tanpa penafsiran tambahan.
-- Setiap adegan memiliki fungsi, rentang waktu, kutip voice persis, subjek, aksi, latar, kamera, transisi, dan prompt gambar/video yang jelas.
+- Setiap adegan memiliki fungsi, kutip voice persis, subjek, aksi, latar, kamera, transisi, dan prompt gambar/video yang jelas.
 - Setiap prompt wajib menyertakan informasi format/ukuran layar (vertikal 9:16 atau horizontal) agar Claude tahu orientasi yang harus dibuat.
 - Hindari kalimat ambigu atau terlalu umum; gunakan spesifikasi visual yang dapat dieksekusi langsung.
 - Jika ada elemen yang membutuhkan aset eksternal (foto, peta, diagram), sebutkan jenis dan referensi yang diperlukan; path dapat ditambahkan bila tersedia.
 
-## Pemetaan adegan
+## Peta adegan dan fungsi
 
-### Adegan 1 — Hook [Fungsi adegan]
-**Kutipan voice:** "Teks persis dari naskah.md."
-- **Pemicu [aset]:** "[frase pemicu dari voice]." [Tindakan visual].
-- **Visual hook wajib menarik:** visual pertama pada detik 0–3 harus langsung menarik perhatian, relevan dengan isi hook, dan tidak boleh statis, kosong, atau tidak berkaitan dengan hook. Gunakan visual konkret, konflik terlihat, kontras, atau pertanyaan visual yang jelas.
-- Teks layar: "[teks]".
-- [Batasan visual]
-
-### Adegan 2 — [Fungsi adegan]
-**Kutipan voice:** "Teks persis dari naskah.md."
-- ... (ulangi pola di atas)
+Adegan wajib diurutkan sesuai fungsi narasi: hook, konteks, reveal, re-hook, mini-payoff, bukti, payoff utama. Label fungsi mengikuti kebutuhan cerita, bukan jumlah atau urutan tetap. Label non-ucapan dihapus saat menyiapkan teks TTS.
 
 ## Langkah
 
 1. Baca `naskah.md` dan pastikan sudah ditandai `NASKAH_FINAL`.
-3. Susun header: status kerja, sumber ucapan dari naskah.md, format 9:16, dan arah visual.
-5. Tentukan prinsip visual dan gaya visual (wajib detail): foto asli, peta sederhana, skema penampang 2D, teks layar, larangan dugaan sebagai fakta, label SKEMA PENJELASAN pada diagram, serta deskripsi gaya visual detail per adegan (warna, kecerahan, kontras, tekstur, komposisi, transisi, gerak kamera, suasama).
-6. Susun pemetaan adegan per adegan:
-   - Pemicu aset ditandai dengan frase pemicu dari voice.
-   - Teks layar singkat dan relevan.
-   - Batasan visual (jangan tampilkan rekonstruksi, ilustrasi spekulatif, dst.).
-7. Ulangi untuk setiap adegan sesuai fungsi dan urutan ucapan.
+2. Susun header `## Naskah Berstruktur`.
+3. Untuk setiap adegan, tulis penanda fungsi (`[HOOK]`, `[KONTEKS]`, `[REVEAL]`, dst.).
+4. Di setiap adegan, tulis `# Kutipan narasi:` dengan teks persis dari `naskah.md`.
+5. Di setiap adegan, tulis `# Arahan visual:` dengan daftar bullet instruksi visual 3D atau 2,5D, akhiri dengan `Format vertikal 9:16.`
+6. Ulangi untuk setiap adegan sesuai fungsi dan urutan ucapan.
 
 ## Pemicu penggunaan
 
@@ -113,7 +144,6 @@ Berkas `arahan-video.md` wajib disusun sebagai prompt untuk Claude AI, bukan sek
 
 - Setiap adegan perlu menjelaskan fungsi visual dan kaitannya dengan bagian narasi yang relevan.
 - Semua diagram harus berlabel SKEMA PENJELASAN.
-- Bagian Gaya Visual wajib diisi secara detail dan operasional; tidak boleh kosong atau hanya menggunakan kata sifat umum tanpa penjelasan visual.
 - Format layar adalah vertikal 9:16 untuk YouTube Shorts.
 - Semua hasil media (gambar, audio, animasi, render) disimpan di luar repository.
 - Berkas `arahan-video.md` wajib berupa prompt untuk Claude AI: instruksi langsung, terstruktur, dan dapat dijalankan, dengan informasi format/ukuran layar (vertikal 9:16 atau horizontal) agar Claude tahu orientasi yang harus dibuat.
