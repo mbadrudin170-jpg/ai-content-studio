@@ -8,12 +8,17 @@ Turbin hanya berputar.
 
 # Arahan visual:
 
-- Tampilkan beberapa turbin angin berwarna putih di tengah laut.
-- Bilah-bilah turbin berputar, sementara ombak laut bergerak dan menghasilkan buih putih.
-- Gambarkan suasana laut yang berangin melalui gerakan ombak dan putaran turbin.
-- Gunakan kamera yang perlahan mendekati salah satu turbin agar tampil lebih menarik.
-- Format vertikal 9:16 dengan visual animasi 3D,
-- tiang turbin nya harus terendam air laut walaupun air laut nya sedang tertiup angin atau ombak.
+- Tampilkan beberapa turbin angin lepas pantai berwarna putih yang berdiri kokoh di tengah laut.
+- Tiang utama dan bilah turbin berwarna putih bersih.
+- Bagian fondasi atau struktur transisi di sekitar permukaan laut berwarna kuning cerah. Struktur bawahnya tetap berlanjut ke dalam air.
+- Semua turbin harus berdiri tegak lurus dan stabil. Ombak tidak boleh membuat tiang miring, bergoyang, naik, turun, atau berpindah posisi.
+- Bilah-bilah turbin berputar secara halus dan konsisten.
+- Gambarkan suasana laut berangin melalui gelombang yang bergerak secara dinamis.
+- Ketika ombak menghantam fondasi di sekitar permukaan laut, tampilkan percikan air dan buih putih yang menyebar secara alami.
+- Permukaan laut bergerak mengikuti gelombang, sementara fondasi dan turbin tetap kokoh.
+- Gunakan langit biru muda keabu-abuan dengan awan putih keabu-abuan dan pencahayaan siang hari yang lembut. Suasana berangin, tetapi bukan badai.
+- Mulai dengan pemandangan luas beberapa turbin, kemudian kamera perlahan mendekati salah satu turbin. Turbin lainnya tetap terlihat di kejauhan.
+- Format vertikal 9:16 dengan visual animasi 3D.
 
 # Kutipan narasi:
 
