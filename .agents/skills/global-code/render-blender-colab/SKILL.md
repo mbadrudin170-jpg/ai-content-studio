@@ -96,6 +96,7 @@ except Exception as e:
 - Cek nvidia-smi terlebih dahulu; jika tidak ada, gunakan CPU tanpa menghentikan proses.
 - Isi scene.render.filepath dengan path akhir (inklusi .png) sebelum render.
 - Tidak boleh pakai f-string placeholder untuk path yang dievaluasi sebelum path akhir siap.
+- Saat menuliskan skrip Blender di dalam string Python yang diproses dengan `.format()`, gunakan `{{}}` untuk kurung kurawal literal dalam skrip Blender agar tidak menyebabkan `IndexError: Replacement index out of range` pada outer `.format()`.
 - Folder Google Drive harus bernama review-frame.
 - Nama file frame wajib menggunakan timestamp milidetik.
 - Sebelum render, verifikasi direktori output dibuat dan dapat diakses; tampilkan path absolutnya.
@@ -110,3 +111,30 @@ except Exception as e:
   MULTIPLE_SCATTERING, PREETHAM, atau HOSEK_WILKIE.
 - Pastikan world World tersedia; buat baru jika belum ada.
 - Tambahkan scene.render.image_settings.file_format = 'PNG'.
+
+### Troubleshooting verifikasi Drive
+
+- Jika file tidak muncul di Drive setelah penyalinan, pastikan Google Drive telah di-mount dengan `from google.colab import drive; drive.mount('/content/drive')` sebelum menjalankan kode.
+- Jika Drive belum di-mount, `os.makedirs(drive_review_dir, exist_ok=True)` akan membuat folder di `/content/drive/MyDrive/review-frame` yang hanya bersifat lokal `/content`, bukan Google Drive asli, sehingga file hilang saat runtime Colab dimulai ulang.
+- Verifikasi dengan `os.path.exists("/content/drive/MyDrive/review-frame/<nama-file>.png")` dan `os.path.getsize()` setelah penyalinan.
+- Jika file ada di `/content` tapi tidak di Drive, jalankan ulang `shutil.copy2()` setelah Drive ter-mount.
+- Jika `drive.mount('/content/drive')` gagal dengan `ValueError: Mountpoint must not already contain files`, jangan pernah gunakan `shutil.rmtree('/content/drive')` karena itu akan menghapus isi Google Drive yang sudah ter-mount. Gunakan salah satu dari ini:
+  ```python
+  # Opsi 1: force remount (aman, tidak menghapus file)
+  from google.colab import drive
+  drive.mount('/content/drive', force_remount=True)
+  ```
+  ```python
+  # Opsi 2: flush dan unmount dulu, baru mount ulang
+  from google.colab import drive
+  drive.flush_and_unmount()
+  drive.mount('/content/drive')
+  ```
+  ```python
+  # Opsi 3: jika /content/drive kosong (belum ada mount), buat direktori kosong lalu mount
+  import os
+  if not os.path.exists('/content/drive') or not os.listdir('/content/drive'):
+      os.makedirs('/content/drive', exist_ok=True)
+      from google.colab import drive
+      drive.mount('/content/drive')
+  ```
