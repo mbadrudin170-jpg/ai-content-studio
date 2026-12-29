@@ -4,12 +4,12 @@ Daftar rangkuman pembelajaran dari seluruh catatan `catatan-revisi.md` yang dite
 
 ## Rangkuman yang tersedia
 
-| File | Kategori konten | Jumlah catatan sumber | Jalur sumber |
-|------|-----------------|----------------------|--------------|
-| `edukasi.md` | edukasi (video_short aktif) | 2 | `video_short/edukasi/mengapa-bisa-kering/catatan-revisi.md`, `video_short/edukasi/bagaimana-listrik-dihasilkan/catatan-revisi.md` |
-| `video_panjang.md` | video_panjang (legacy) | 1 | `video_panjang/mengapa-hidup-tidak-berubah/catatan-revisi.md` |
-| `kapal-kuno-vietnam.md` | arsip video_short (konten-sudah-produksi) | 1 | `konten-sudah-produksi/video_short/kapal-kuno-vietnam/catatan-revisi.md` |
-| `motivasi.md` | arsip video_short (konten-sudah-produksi) | 1 | `konten-sudah-produksi/video_short/motivasi/satu-langkah/catatan-revisi.md` |
+| File                    | Kategori konten                           | Jumlah catatan sumber | Jalur sumber                                                                                                                      |
+| ----------------------- | ----------------------------------------- | --------------------- | --------------------------------------------------------------------------------------------------------------------------------- |
+| `edukasi.md`            | edukasi (video_short aktif)               | 2                     | `video_short/edukasi/mengapa-bisa-kering/catatan-revisi.md`, `video_short/edukasi/bagaimana-listrik-dihasilkan/catatan-revisi.md` |
+| `video_panjang.md`      | video_panjang (legacy)                    | 1                     | `video_panjang/mengapa-hidup-tidak-berubah/catatan-revisi.md`                                                                     |
+| `kapal-kuno-vietnam.md` | arsip video_short (konten-sudah-produksi) | 1                     | `konten-sudah-produksi/video_short/kapal-kuno-vietnam/catatan-revisi.md`                                                          |
+| `motivasi.md`           | arsip video_short (konten-sudah-produksi) | 1                     | `konten-sudah-produksi/video_short/motivasi/satu-langkah/catatan-revisi.md`                                                       |
 
 ## Total
 
