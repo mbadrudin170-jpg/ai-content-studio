@@ -13,3 +13,6 @@ Buat kode Python rendering animasi video 3D dengan Blender Cycles.
 - Setiap revisi kode wajib menyertakan kode lengkap.
 - Saat pemeriksaan GPU, cek apakah `nvidia-smi` tersedia terlebih dahulu; jika tidak ada, gunakan CPU tanpa menghentikan proses.
 - Sebelum membuat kode, tanyakan ke pengguna frame apa yang akan dibuat (nomor frame atau waktu dalam detik).
+- Tambahkan print di setiap bagian kode agar diketahui bagian mana yang sudah dieksekusi dan bagian mana yang akan dieksekusi.
+- Folder di Google Drive harus bernama `review-frame`.
+- Nama file frame wajib menggunakan timestamp milidetik (millisecond).
