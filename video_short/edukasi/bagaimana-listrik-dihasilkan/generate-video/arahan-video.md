@@ -35,13 +35,36 @@ Tapi bagaimana putaran itu bisa berubah menjadi listrik yang menyalakan lampu di
 # Arahan visual:
 
 - Lanjutkan dari komposisi terakhir shot turbin sebelumnya. Pertahankan desain turbin, posisi objek, warna, pencahayaan, kondisi laut, dan arah perputaran bilah.
-- Tampilkan tanda tanya besar berbentuk objek 3D berwarna kuning cerah di belakang turbin utama, sedikit bergeser ke sisi kanan agar tidak menutupi bentuk menara dan bilah.
-- Buat tanda tanya memiliki volume dan ketebalan nyata dengan permukaan kuning yang sedikit mengilap, tetapi tidak mengeluarkan cahaya berlebihan.
-- Kemunculan tanda tanya menggunakan gerakan membesar secara bertahap dengan sedikit pantulan halus, kemudian berhenti dalam posisi stabil.
-- Pertahankan turbin utama sebagai objek yang tetap terlihat jelas di depan tanda tanya. Bilah turbin terus berputar, sementara ombak dan buih air tetap bergerak secara alami.
-- Gerakkan kamera perlahan mendekati tanda tanya dengan tetap mempertahankan turbin sebagai bagian penting dari komposisi.
-- Akhiri dengan tanda tanya terlihat jelas dan turbin masih dapat dikenali di belakangnya. Tahan komposisi sejenak sebelum berpindah ke adegan berikutnya.
-- Seluruh objek, tanda tanya, lingkungan, pencahayaan, dan pergerakan kamera dibuat dalam satu lingkungan animasi 3D.
+- Pertahankan tanda tanya 3D kuning sebagai elemen pembuka rasa penasaran. Setelah terlihat jelas, tanda tanya perlahan mengecil dan menghilang ketika kamera mulai mendekati turbin utama.
+- Mulai dengan memperlihatkan hub dan bilah turbin yang terus berputar. Kamera melakukan dolly-in menuju nacelle di puncak menara.
+- Ketika kamera mendekati nacelle, tampilkan bagian dalamnya melalui teknik cutaway 3D. Perubahan harus terlihat seperti kamera menembus atau membuka bagian penutup mesin secara sinematik, bukan seluruh nacelle menghilang.
+- Perlihatkan susunan mekanis yang menghubungkan rotor dengan generator. Gunakan satu konfigurasi turbin lepas pantai direct-drive sebagai acuan model: hub, bantalan utama, poros utama, rotor generator, dan stator generator.
+- Pada konfigurasi ini, poros utama meneruskan torsi rotor langsung ke generator. Jangan menambahkan gearbox karena desain direct-drive tidak menggunakannya.
+- Pastikan poros dan rotor generator berputar pada sumbu yang benar. Stator, rangka mesin, bantalan luar, dan rumah generator tetap diam.
+- Perlihatkan generator sebagai mesin dengan volume, komponen, sambungan, dan material logam yang realistis. Jangan mengubahnya menjadi kotak sederhana tanpa konstruksi mekanis.
+- Gerakan kamera mengikuti poros dari arah rotor menuju generator sehingga penonton dapat melihat hubungan fisik antara putaran turbin dan bagian generator yang menerima putaran.
+- Ketika narator menyebut perubahan menjadi listrik, arahkan perhatian ke sisi keluaran generator. Tampilkan jalur kabel listrik tiga dimensi yang terhubung secara fisik dengan generator dan menuju sistem kelistrikan turbin.
+- Gunakan aksen visual berupa pulsa cahaya yang sangat halus di sepanjang jalur kabel sebagai simbol aliran energi. Pulsa tersebut merupakan visualisasi konseptual, bukan gambaran literal elektron atau percikan listrik.
+- Setelah keluaran generator diperlihatkan, lakukan perpindahan kamera melalui beberapa potongan yang saling tersambung: kabel dari turbin menuju kabel bawah laut, infrastruktur jaringan di daratan, lalu jaringan distribusi menuju lingkungan rumah.
+- Jangan menggambarkan listrik langsung berpindah dari generator ke rumah tanpa infrastruktur penyaluran. Gunakan gardu atau fasilitas jaringan sebagai bagian transisi seperlunya, tanpa memasukkan penjelasan teknis transformator yang belum dibahas narasi.
+- Ketika narator menyebut lampu di rumah, tampilkan rumah tiga dimensi yang realistis. Kamera bergerak mendekati salah satu jendela dan memperlihatkan lampu di dalam rumah menyala dengan cahaya kuning hangat.
+- Lampu tidak langsung menyala sejak awal. Perubahan pencahayaan harus terjadi setelah visualisasi jalur listrik mencapai lingkungan rumah.
+- Gunakan pencahayaan interior yang natural. Cahaya lampu cukup menerangi sebagian ruangan dan terlihat dari jendela tanpa membuat seluruh rumah bercahaya berlebihan.
+- Akhiri dengan close-up atau medium shot rumah dengan lampu yang sudah menyala. Tahan sebentar agar hubungan antara generator dan hasil akhirnya dapat dipahami penonton.
+- Pada awal narasi berikutnya tentang pembangkit listrik tenaga uap, lakukan hard cut yang jelas menuju lingkungan pembangkit uap. Jangan membawa ladang turbin angin ke dalam lingkungan pembangkit tersebut.
+- Jaga agar desain dan identitas generator yang diperlihatkan pada pembuka dapat menjadi pengantar visual untuk pembahasan mekanisme generator pada bagian REVEAL.
+- Seluruh turbin, bagian dalam nacelle, mekanisme poros, generator, kabel, jaringan listrik, rumah, lampu, material, pencahayaan, dan pergerakan kamera harus dibuat sebagai geometri serta animasi 3D Blender.
+- Gunakan gaya fotorealistis, skala yang konsisten, konstruksi mekanis yang masuk akal, dan material PBR.
+- Pertahankan format vertikal 9:16. Pastikan komponen penting tetap terbaca dan tidak tertutup elemen lingkungan atau area caption.
+- Jangan membuat visual berupa diagram 2D, gambar datar, footage, atau komposit foto sebagai pengganti adegan final 3D.
+- Jangan menambahkan petir, percikan listrik, ledakan, atau efek energi futuristis yang tidak sesuai proses sebenarnya.
+
+**Acuan teknis:**
+- DOE/NREL, *Offshore Wind Energy Guide* (2024): https://www.nrel.gov/docs/fy25osti/88620.pdf
+- Turbine Nacelle and Hub: https://offshore-wind.ie/guide/2-manufacturing-overview/2-1-wind-turbine/2-1-1-turbine-nacelle-and-hub/
+
+**Batas rekonstruksi:** konfigurasi direct-drive dipilih sebagai satu contoh visual yang konsisten, bukan representasi seluruh desain turbin angin.
+
 - Format vertikal 9:16.
 
 [KONTEKS]
