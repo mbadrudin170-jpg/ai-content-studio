@@ -1,3 +1,8 @@
+---
+description: Buat kode Python rendering animasi video 3D dengan Blender Cycles di Google Colab (750p, 9:16, satu frame review)
+agent: code
+---
+
 Buat kode Python rendering animasi video 3D dengan Blender Cycles.
 - Resolusi 750p, rasio 9:16.
 - Jalankan di Google Colab dan simpan hasilnya ke Drive.
@@ -7,3 +12,4 @@ Buat kode Python rendering animasi video 3D dengan Blender Cycles.
 - Gabungkan seluruh kode Python dalam satu cell Google Colab.
 - Setiap revisi kode wajib menyertakan kode lengkap.
 - Saat pemeriksaan GPU, cek apakah `nvidia-smi` tersedia terlebih dahulu; jika tidak ada, gunakan CPU tanpa menghentikan proses.
+- Sebelum membuat kode, tanyakan ke pengguna frame apa yang akan dibuat (nomor frame atau waktu dalam detik).
