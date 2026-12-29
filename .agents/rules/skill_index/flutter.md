@@ -1,1 +1,0 @@
-/home/mbadrudin170/ai-content-studio/docs/.agents/rules/skill_index/flutter.md
