@@ -2,13 +2,14 @@ Buat video animasi 3D menggunakan Blender dengan ketentuan:
 
 **1. Format video**
 
-- Baca file metadata untuk menentukan YouTube Shorts atau video biasa.
-- Shorts: resolusi 720 × 1280 (9:16, 720p). Video biasa: 1920 × 1080 (16:9).
-- Frame rate 24 FPS. Durasi mengikuti durasi audio TTS.
-- Visual dan gerakan animasi sinkron dengan narasi. Buat semaksimal mungkin agar menarik dan enak dilihat.
-- Tanyakan apakah rendering di Claude langsung atau Google Colab.
-- Wajib menggunakan Blender Cycles versi terbaru dan install dependensi yang dibutuhkan.
+- Baca metadata untuk menentukan YouTube Shorts atau video biasa.
+- Shorts: 720 × 1280 (9:16, 720p). Video biasa: 1920 × 1080 (16:9).
+- Frame rate 24 FPS. Durasi mengikuti audio TTS.
+- Visual dan gerakan animasi sinkron narasi. Buat semaksimal mungkin agar menarik dan enak dilihat.
+- Tanyakan lokasi rendering: Claude langsung atau Google Colab.
+- Wajib Blender Cycles versi terbaru dan install dependensi yang dibutuhkan.
 - Prioritaskan kualitas atas kecepatan rendering; jangan mengorbankan kualitas untuk mempercepat render.
+- Sebelum membuat kode, tanyakan jika ada yang bingung.
 
 **2. Rendering Google Colab**
 
