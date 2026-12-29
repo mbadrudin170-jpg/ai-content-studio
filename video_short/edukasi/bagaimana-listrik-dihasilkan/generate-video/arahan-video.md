@@ -19,7 +19,9 @@ Turbin hanya berputar.
 - Gambarkan suasana laut berangin melalui permukaan air yang membentuk gelombang dinamis dan bergerak secara alami.
 - Ketika gelombang mencapai transition piece, tampilkan buih putih dan percikan air secara realistis di sekitar titik kontak. Jangan membuat percikan seperti ledakan atau gelombang badai.
 - Gunakan material baja dengan permukaan realistis, pantulan cahaya alami, serta sedikit variasi warna pada permukaan laut.
-- Gunakan langit biru muda keabu-abuan dengan awan putih keabu-abuan dan pencahayaan siang hari yang lembut. Suasana berangin, tetapi bukan badai.
+- Gunakan langit biru alami pada siang hari, bukan langit abu-abu mendung. Buat gradasi warna yang halus: biru lebih muda dan sedikit pucat di dekat cakrawala, lalu semakin biru dan sedikit lebih pekat ke arah bagian atas frame. Jangan membuat seluruh langit memakai satu warna biru datar atau seragam.
+- Tambahkan awan putih tipis yang tersebar tidak merata, dengan beberapa kelompok awan putih keabu-abuan yang lebih tebal dan lembut. Sisakan area langit biru yang cukup luas agar suasana tetap cerah dan terbuka; awan tidak boleh menutupi seluruh langit atau membentuk badai.
+- Gunakan pencahayaan siang yang cerah tetapi tetap natural. Pastikan warna biru langit memengaruhi pantulan dan nuansa warna permukaan laut secara masuk akal, tanpa mengubah warna putih menara atau kuning transition piece. Suasana tetap berangin, tetapi bukan badai.
 - Mulai dengan kamera wide shot dari sudut tiga perempat yang memperlihatkan beberapa turbin dan hubungan seluruhnya dengan permukaan laut.
 - Gerakkan kamera perlahan mendekati salah satu turbin utama. Turbin tersebut semakin terlihat jelas, sementara turbin lain tetap berada di kejauhan sebagai latar.
 - Akhiri shot dengan komposisi medium-wide yang masih memperlihatkan menara, bilah, dan bagian transition piece berwarna kuning.
