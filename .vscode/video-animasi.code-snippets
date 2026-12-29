@@ -20,7 +20,15 @@
   "Arahan Video": {
     "scope": "markdown",
     "prefix": "/arahan-video",
-    "body": ["Kutipan narasi:", "$1", "", "Arahan visual:", "", "- $2", "$0"],
+    "body": [
+      "# Kutipan narasi:",
+      "$1",
+      "",
+      "# Arahan visual:",
+      "",
+      "- $2",
+      "$0",
+    ],
     "description": "Menyisipkan template arahan video dengan kutipan narasi dan daftar arahan visual",
   },
 }

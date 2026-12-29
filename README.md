@@ -37,7 +37,7 @@ Setiap topik memiliki folder sendiri dengan nama huruf kecil dan tanda hubung. J
 
 ## Fungsi file
 
-- task.md: peta kerja SOP per konten; melacak T00–T09 dan T16, tujuan, fungsi, status, bukti, dependensi, hambatan, dan langkah berikutnya.
+- task.md: peta kerja SOP per konten; melacak T00–T08 dan T16, tujuan, fungsi, status, bukti, dependensi, hambatan, dan langkah berikutnya.
 - kerangka.md: pesan utama, sudut cerita, urutan informasi, hook, perkembangan cerita, dan payoff.
 - riset-sumber.md: catatan bukti untuk semua klaim faktual; wajib untuk berita dan konten faktual.
 - naskah.md: sumber kebenaran narasi. Shorts aktif memakai `Naskah Berstruktur` dengan label fungsi non-ucapan di depan segmen; hapus baris label saat menyiapkan teks provider TTS. Video panjang legacy tetap memakai `Peta Struktur Cerita` + `Naskah TTS` bersih.
@@ -55,7 +55,7 @@ Setiap folder topik Shorts yang sedang diproduksi wajib memiliki satu file `task
 
 Sebelum mulai produksi atau menyiapkan folder baru, jalankan `/siapkan-task-konten`. Jalankan `/audit-konten` sebelum generate. Audit Kilo hanya memeriksa dokumen teks dan data Analytics; Kilo tidak membuka, memutar, atau menilai audio, gambar, animasi, subtitle hasil render, thumbnail, maupun video final. Pemeriksaan media aktual—termasuk kecocokan subtitle dengan audio final—dilakukan pengguna/operator atau alat lain yang mampu. Kilo hanya mencatat hasil pemeriksaan tersebut berdasarkan informasi yang diberikan.
 
-Rincian fungsi T00–T09 dan T16 dan aturan status ada pada `.agents/skills/video-production/manajemen-task-konten/SKILL.md`. Indeks dan catatan pemeriksaan template ada pada `template/README.md`; prosedur audit dan sinkronisasinya diatur oleh skill `pemeliharaan-template`.
+Rincian fungsi T00–T08 dan T16 dan aturan status ada pada `.agents/skills/video-production/manajemen-task-konten/SKILL.md`. Indeks dan catatan pemeriksaan template ada pada `template/README.md`; prosedur audit dan sinkronisasinya diatur oleh skill `pemeliharaan-template`.
 
 ## Persiapan sebelum produksi
 
