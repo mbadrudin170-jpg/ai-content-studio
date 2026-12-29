@@ -6,7 +6,7 @@ Kutipan narasi:
 Turbin hanya berputar.
 
 Arahan visual:
-
+- baca terlebih dahulu file `AGENTS.md` lalu patuhi semua perintah dan aturan yang ada di file itu.
 - Tampilkan beberapa turbin angin berwarna putih di tengah laut.
 - Bilah-bilah turbin berputar, sementara ombak laut bergerak dan menghasilkan buih putih.
 - Gambarkan suasana laut yang berangin melalui gerakan ombak dan putaran turbin.
