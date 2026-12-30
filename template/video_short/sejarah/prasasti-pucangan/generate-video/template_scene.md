@@ -6,25 +6,30 @@ Ketentuan umum: `00-umum.md`. Angka: `parameter.md`.
 {{APA_YANG_HARUS_DIPAHAMI_PENONTON}}
 
 ## Kutipan narasi
+
 > {{NARASI_SCENE}}
 
 ## Lingkungan dan aset
+
 - Lingkungan: {{LINGKUNGAN}}
 - Objek utama: {{OBJEK}}
 - Koleksi Blender: {{NAMA_KOLEKSI}}
 
 ## Kontinuitas
+
 - Tidak boleh berubah: {{ASET_TETAP}}
 - Terbawa dari Scene sebelumnya: {{UNSUR}}
 
 ## Informasi
+
 - Boleh diperlihatkan: {{DAFTAR}}
 - Ditahan: {{DAFTAR}}
 
 ## Material dan cahaya
-| Bagian | Warna (ID) | Roughness (ID) | Catatan |
-|---|---|---|---|
-| {{BAGIAN}} | {{WRN-..}} | {{RGH-..}} | {{CATATAN}} |
+
+| Bagian     | Warna (ID) | Roughness (ID) | Catatan     |
+| ---------- | ---------- | -------------- | ----------- |
+| {{BAGIAN}} | {{WRN-..}} | {{RGH-..}}     | {{CATATAN}} |
 
 - Cahaya: {{ARAH_DAN_KARAKTER}}
 - Larangan atmosfer: {{LARANGAN}}
@@ -32,6 +37,7 @@ Ketentuan umum: `00-umum.md`. Angka: `parameter.md`.
 ---
 
 ## Beat {{ID_BEAT}} — {{JUDUL_BEAT}}
+
 - Narasi: "{{KUTIPAN}}"
 - Tujuan: {{TUJUAN}}
 - Aksi: {{AKSI}}
@@ -43,6 +49,7 @@ Ketentuan umum: `00-umum.md`. Angka: `parameter.md`.
 ---
 
 ## Shot {{ID_SHOT}} — {{JUDUL_SHOT}}
+
 - Beat yang dicakup: {{ID_BEAT}}
 - Framing: {{WIDE / CLOSE-UP / MACRO}}
 - Kamera: {{CAM-..}}
@@ -56,6 +63,7 @@ Ketentuan umum: `00-umum.md`. Angka: `parameter.md`.
 (Salin blok Shot ini untuk setiap Shot.)
 
 ## Audio
+
 - Ambience: {{AMBIENCE}}
 - SFX: {{SFX}}
 - Musik: {{MUSIK}}
