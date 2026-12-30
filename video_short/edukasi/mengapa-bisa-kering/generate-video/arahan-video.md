@@ -74,6 +74,7 @@ Tidak ada timestamp karena audio final belum diperiksa. Perubahan visual mengiku
 - Lintasan masuk melalui ruang terbuka sumur; kamera tidak memotong atau menembus dinding tanah liat.
 - Kamera turun dengan gerak terkendali pada sumbu sumur. Perubahan perspektif dinding harus membuat kedalaman terbaca, bukan menimbulkan kesan sumur tanpa batas.
 - Saat kamera naik dari dasar sumur ke atas, pandangan kamera tetap lurus kedepan; jangan memiringkan kamera ke atas atau ke bawah selama gerak naik berlangsung.
+- Setelah kamera berada di atas, putar kamera untuk menghadap ke bawah, lalu kamera turun meluncur ke bawah melalui bukaan sumur.
 - Dasar sumur memiliki permukaan kering yang terbaca melalui tekstur tanah liat dan tidak memiliki refleksi air atau genangan.
 - Dasar sumur menyatu dengan dinding tanah liat tanpa spasi, celah, atau pemisahan antar sisi dasar dengan dinding; transisi permukaan dasar ke dinding harus halus dan kontinu dalam satu geometri.
 - Tetesan hujan tidak perlu disimulasikan masuk ke shaft. Jangan memberi klaim bahwa tidak ada satu tetes pun dapat masuk ke sumur pada kondisi nyata.
