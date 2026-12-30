@@ -13,6 +13,14 @@ Status: T = tetap, C = contoh, A = asumsi, ? = belum diputuskan
 | CAM-05 | R-S02 | Posisi awal (X, Y, Z)  | (4.0, 0.0, 3.0)     | T      |
 | CAM-06 | R-S03 | Posisi awal (X, Y, Z)  | (1.0, -1.0, 0.2)    | T      |
 | CAM-07 | R-S04 | Posisi awal (X, Y, Z)  | (-2.0, -1.0, -0.5)  | T      |
+| CAM-08 | E-S01 | Posisi awal (X, Y, Z)  | (0, -6, 2)          | T      |
+| CAM-09 | E-S02 | Posisi awal (X, Y, Z)  | (0, -1, 0.3)        | T      |
+| CAM-10 | E-S03 | Posisi awal (X, Y, Z)  | (2, 0, 1)           | T      |
+| CAM-11 | E-S04 | Posisi awal (X, Y, Z)  | (1, -0.5, -1)       | T      |
+| CAM-12 | K-S01 | Posisi awal (X, Y, Z)  | (0, -6, 2)          | T      |
+| CAM-13 | K-S02 | Posisi awal (X, Y, Z)  | (0, -1, 0.3)        | T      |
+| CAM-14 | K-S03 | Posisi awal (X, Y, Z)  | (2, 0, 1)           | T      |
+| CAM-15 | K-S04 | Posisi awal (X, Y, Z)  | (1, -0.5, -1)       | T      |
 
 ## Ukuran objek
 
@@ -32,6 +40,17 @@ Status: T = tetap, C = contoh, A = asumsi, ? = belum diputuskan
 | UKR-14 | Kerb/trotoar    | Tinggi            | 0.15 m      | T      |
 | UKR-15 | Lisplang/talang | Panjang           | 4.0 m       | T      |
 | UKR-16 | CUTAWAY_JALAN   | Kedalaman         | 1.0 m       | T      |
+| UKR-17 | Tanah           | Panjang           | 5.0 m       | T      |
+| UKR-18 | Tanah           | Lebar             | 4.0 m       | T      |
+| UKR-19 | Tanah           | Tinggi            | 2.0 m       | T      |
+| UKR-20 | Lapisan tanah dalam | Kedalaman      | 2.0 m       | T      |
+| UKR-21 | CUTAWAY_TANAH   | Kedalaman         | 1.5 m       | T      |
+| UKR-22 | Air di antara lapisan | Kecepatan    | sangat lambat | T      |
+| UKR-23 | Tanah           | Panjang           | 5.0 m       | T      |
+| UKR-24 | Tanah           | Lebar             | 4.0 m       | T      |
+| UKR-25 | Tanah           | Tinggi            | 2.0 m       | T      |
+| UKR-26 | CUTAWAY_TANAH_KONTEKS   | Kedalaman         | 1.5 m       | T      |
+| UKR-27 | Ruang di antara lapisan | —               | —           | T      |
 
 ## Koordinat kamera dan objek
 
@@ -52,6 +71,21 @@ Status: T = tetap, C = contoh, A = asumsi, ? = belum diputuskan
 | UKR-10 | Kerb/trotoar         | —   | —     | 0.15  | Tinggi trotoar di tepi jalan                               | T      |
 | UKR-11 | Lisplang/talang      | —   | —     | —     | Di tepi atap, saluran air dari atap                        | T      |
 | UKR-12 | CUTAWAY_JALAN        | -2.0| 0.0   | -0.5  | Volume tanah terpuka di sisi jalan untuk reveal            | T      |
+| CAM-08 | Kamera E-S01         | 0   | -6    | 2     | Tinggi, di atas permukaan tanah, wide shot                 | T      |
+| CAM-09 | Kamera E-S02         | 0   | -1    | 0.3   | Dekat permukaan tanah, close-up                            | T      |
+| CAM-10 | Kamera E-S03         | 2   | 0     | 1     | Di samping tanah, menampilkan lapisan volume 3D            | T      |
+| CAM-11 | Kamera E-S04         | 1   | -0.5  | -1    | Dekat bagian dalam lapisan tanah, air bergerak sangat lambat| T      |
+| UKR-17 | Tanah                | 0   | 0     | 0     | Panjang 5 m, lebar 4 m, tinggi 2 m, di pusat Scene 03      | T      |
+| UKR-18 | Lapisan tanah dalam  | —   | —     | —     | Di dalam tanah, beberapa lapisan bawah permukaan           | T      |
+| UKR-19 | CUTAWAY_TANAH        | 2   | 0     | -1    | Volume tanah terpuka di samping tanah untuk reveal         | T      |
+| UKR-20 | Air di antara lapisan| —   | —     | —     | Di antara lapisan tanah, bergerak sangat lambat            | T      |
+| CAM-12 | Kamera K-S01         | 0   | -6    | 2     | Tinggi, di atas tanah basah, wide shot                     | T      |
+| CAM-13 | Kamera K-S02         | 0   | -1    | 0.3   | Dekat permukaan tanah, close-up                            | T      |
+| CAM-14 | Kamera K-S03         | 2   | 0     | 1     | Di samping tanah, menampilkan volume 3D                    | T      |
+| CAM-15 | Kamera K-S04         | 1   | -0.5  | -1    | Dekat bagian dalam tanah, air tidak langsung mencapai bawah| T      |
+| UKR-23 | Tanah                | 0   | 0     | 0     | Panjang 5 m, lebar 4 m, tinggi 2 m, di pusat Scene 04      | T      |
+| UKR-24 | CUTAWAY_TANAH_KONTEKS| 2   | 0     | -1    | Volume tanah terpuka di samping tanah untuk reveal         | T      |
+| UKR-25 | Ruang di antara lapisan| —   | —     | —     | Di antara lapisan tanah, menunjukkan jeda waktu            | T      |
 
 ## Warna
 
