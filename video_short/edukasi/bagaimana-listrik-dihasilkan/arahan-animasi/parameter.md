@@ -10,7 +10,7 @@ Status: T = tetap, C = contoh, A = asumsi, ? = belum diputuskan
 | CAM-02 | Kamera akhir zoom | 0 | -3.5 | 1.2 | 35 mm | Sedikit mendekat turbin setelah zoom | tetap |
 | CAM-03 | Kamera Scene 02 | 0 | -6 | 1.5 | 35 mm | Depan tengah, sedang, rantai proses penuh | tetap |
 | CAM-04 | Kamera Scene 03 | 0 | -6 | 1.5 | 35 mm | Depan tengah, sedang, gulungan dan magnet terlihat | asumsi |
-| CAM-05 | Kamera Scene 04 | 0 | -7 | 1.5 | 35 mm | Depan tengah, sedang, kedua turbin terlihat | asumsi |
+| CAM-05 | Kamera Scene 04 | 0 | -7 | 1.5 | 35 mm | Depan tengah, sedang, kedua turbin terlihat | tetap |
 
 ## Ukuran objek
 
@@ -29,14 +29,24 @@ Status: T = tetap, C = contoh, A = asumsi, ? = belum diputuskan
 | UKR-11 | Gulungan kawat Scene 03 | 0 | 0 | 0 | Ø 1 m, tinggi 0,5 m | Pusat frame, berwarna coklat keemasan | asumsi |
 | UKR-12 | Magnet Scene 03 | 1.5 | 0 | 0 | Ø 0,6 m, tinggi 0,6 m | Sisi kanan gulungan, abu-abu logam berkilat | asumsi |
 | UKR-13 | Garis putih Scene 03 | 1 | 0 | 0 | Panjang 1 m, lebar 0,05 m | Dari magnet ke gulungan, putih terang | asumsi |
-| UKR-14 | Turbin air Scene 04 | -2.5 | 0 | 0 | Ø 2 m, tinggi 2 m | Sisi kiri, di sungai | asumsi |
-| UKR-15 | Turbin angin Scene 04 | 2.5 | 0 | 0 | Ø 2 m, tinggi 3 m | Sisi kanan, di darat | asumsi |
-| UKR-16 | Sungai Scene 04 | -2.5 | -1 | 0 | Lebar 3 m, panjang 6 m | Aliran air di kiri | asumsi |
-| UKR-17 | Dataran Scene 04 | 2.5 | -1 | 0 | Lebar 4 m, panjang 6 m | Tanah di kanan | asumsi |
+| UKR-14 | Turbin air Scene 04 | -2.5 | 0 | 0 | Ø 2 m, tinggi 2 m | Sisi kiri, di sungai | tetap |
+| UKR-15 | Turbin angin Scene 04 | 2.5 | 0 | 0 | Ø 2 m, tinggi 3 m | Sisi kanan, di darat | tetap |
+| UKR-16 | Sungai Scene 04 | -2.5 | -1 | 0 | Lebar 3 m, panjang 6 m | Aliran air di kiri | tetap |
+| UKR-17 | Dataran Scene 04 | 2.5 | -1 | 0 | Lebar 4 m, panjang 6 m | Tanah di kanan | tetap |
+| CAM-06 | Kamera Scene 05 awal | 0 | -7 | 1.5 | 35 mm | Depan tengah, sedang, panel dan rumah terlihat | asumsi |
+| CAM-07 | Kamera Scene 05 akhir zoom | 0 | -5 | 1.7 | 35 mm | Sedikit mendekat panel surya | asumsi |
+
+## Ukuran objek
+
+| ID | Objek | X | Y | Z | Ukuran | Arti dalam bahasa biasa | Status |
+|----|-------|---|---|---|--------|-------------------------|--------|
+| UKR-18 | Panel surya Scene 05 | 0 | 1 | 0 | Lebar 2 m, tinggi 1 m | Di atap rumah, biru tua | asumsi |
+| UKR-19 | Inverter Scene 05 | 1 | 0.5 | 0 | Kubus 0,5 × 0,5 × 0,5 m | Samping kanan panel, abu-abu | asumsi |
+| UKR-20 | Rumah Scene 05 | 0 | -0.5 | 0 | Kubus 2 × 2 × 2 m | Di bawah panel, coklat kayak | asumsi |
+| UKR-21 | Simbol arus panel→inverter Scene 05 | 0.5 | 0.75 | 0 | Panjang 1 m, lebar 0,05 m | Garis tebal satu arah | asumsi |
+| UKR-22 | Simbol arus inverter→rumah Scene 05 | 0.5 | 0.25 | 0 | Panjang 1 m, lebar 0,05 m | Garis tebal bolak-balik | asumsi |
 
 ## Pemeriksaan sebelum penulisan
-
-- Frame 9:16: Turbin berdiameter 3 m pada jarak 5 m dari kamera dengan lensa 35 mm. Turbin meliputi sekitar 62% lebar frame, muat dengan baik.
 - Kamera tidak menembus objek: Kamera berada di Y = -5, turbin di Y = 0, jarak 5 m di depan turbin.
 - Objek tidak saling bertabrakan: Turbin (0,0,0), lampu (1,2,-1,0,3), papan lampu (1,2,-0,5,0,5), dinding belakang (0,5,1). Semua terpisah.
 
@@ -57,3 +67,9 @@ Status: T = tetap, C = contoh, A = asumsi, ? = belum diputuskan
 - Frame 9:16: Kedua turbin (Ø 2 m masing-masing) pada jarak 7 m dari kamera dengan lensa 35 mm. Lebar total 5 m, muat dengan baik di frame vertikal.
 - Kamera tidak menembus objek: Kamera berada di Y = -7, objek terdekat di Y = 0, jarak 7 m di depan kedua turbin.
 - Objek tidak saling bertabrakan: Turbin air (-2.5,0,0) hingga X=-3.5 dan -1.5, turbin angin (2.5,0,0) hingga X=1.5 dan 3.5, sungai (-2.5,-1,0), dataran (2.5,-1,0). Semua terpisah.
+
+## Pemeriksaan Scene 05
+
+- Frame 9:16: Panel surya (lebar 2 m) dan rumah (lebar 2 m) pada jarak 7 m dari kamera dengan lensa 35 mm. Semua objek muat dengan baik di frame vertikal.
+- Kamera tidak menembus objek: Kamera berada di Y = -7, objek terdekat di Y = 0, jarak 7 m di depan panel dan rumah.
+- Objek tidak saling bertabrakan: Panel surya (0,1,0) hingga X=-1 dan 1, inverter (1,0.5,0) hingga X=0.75 dan 1.25, rumah (0,-0.5,0) hingga X=-1 dan 1, simbol arus (0.5,0.75,0) dan (0.5,0.25,0). Semua terpisah.

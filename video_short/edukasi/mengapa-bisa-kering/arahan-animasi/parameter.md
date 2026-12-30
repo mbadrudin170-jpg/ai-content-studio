@@ -21,6 +21,14 @@ Status: T = tetap, C = contoh, A = asumsi, ? = belum diputuskan
 | CAM-13 | K-S02 | Posisi awal (X, Y, Z)  | (0, -1, 0.3)        | T      |
 | CAM-14 | K-S03 | Posisi awal (X, Y, Z)  | (2, 0, 1)           | T      |
 | CAM-15 | K-S04 | Posisi awal (X, Y, Z)  | (1, -0.5, -1)       | T      |
+| CAM-16 | B-S01 | Posisi awal (X, Y, Z)  | (0, -5, 1)          | T      |
+| CAM-17 | B-S02 | Posisi awal (X, Y, Z)  | (0, 0, -1)          | T      |
+| CAM-18 | B-S03 | Posisi awal (X, Y, Z)  | (2, 0, 0.5)         | T      |
+| CAM-19 | B-S04 | Posisi awal (X, Y, Z)  | (1, -0.5, -1)       | T      |
+| CAM-20 | P-S01 | Posisi awal (X, Y, Z)  | (0, -5, 1)          | T      |
+| CAM-21 | P-S02 | Posisi awal (X, Y, Z)  | (0, 0, 0.8)         | T      |
+| CAM-22 | P-S03 | Posisi awal (X, Y, Z)  | (2, 0, 0.5)         | T      |
+| CAM-23 | P-S04 | Posisi awal (X, Y, Z)  | (1, -2, 0)          | T      |
 
 ## Ukuran objek
 
@@ -51,6 +59,17 @@ Status: T = tetap, C = contoh, A = asumsi, ? = belum diputuskan
 | UKR-25 | Tanah           | Tinggi            | 2.0 m       | T      |
 | UKR-26 | CUTAWAY_TANAH_KONTEKS   | Kedalaman         | 1.5 m       | T      |
 | UKR-27 | Ruang di antara lapisan | —               | —           | T      |
+| UKR-28 | Sumur           | Diameter           | 1.2 m       | T      |
+| UKR-29 | Sumur           | Tinggi bibir      | 0.8 m       | T      |
+| UKR-30 | Sumur           | Kedalaman dasar   | 2.2 m       | T      |
+| UKR-31 | CUTAWAY_TANAH_BUKTI   | Kedalaman         | 1.5 m       | T      |
+| UKR-32 | Air di antara lapisan | Kecepatan    | sangat lambat | T      |
+| UKR-33 | Tanah           | Panjang           | 5.0 m       | T      |
+| UKR-34 | Tanah           | Lebar             | 4.0 m       | T      |
+| UKR-35 | Tanah           | Tinggi            | 2.0 m       | T      |
+| UKR-36 | Sumur           | Diameter           | 1.2 m       | T      |
+| UKR-37 | Sumur           | Tinggi bibir      | 0.8 m       | T      |
+| UKR-38 | Sumur           | Kedalaman dasar   | 2.2 m       | T      |
 
 ## Koordinat kamera dan objek
 
@@ -84,8 +103,23 @@ Status: T = tetap, C = contoh, A = asumsi, ? = belum diputuskan
 | CAM-14 | Kamera K-S03         | 2   | 0     | 1     | Di samping tanah, menampilkan volume 3D                    | T      |
 | CAM-15 | Kamera K-S04         | 1   | -0.5  | -1    | Dekat bagian dalam tanah, air tidak langsung mencapai bawah| T      |
 | UKR-23 | Tanah                | 0   | 0     | 0     | Panjang 5 m, lebar 4 m, tinggi 2 m, di pusat Scene 04      | T      |
+| CAM-16 | Kamera B-S01         | 0   | -5    | 1     | Di mulut sumur, wide shot                                  | T      |
+| CAM-17 | Kamera B-S02         | 0   | 0     | -1    | Dekat dasar sumur, close-up                                | T      |
+| CAM-18 | Kamera B-S03         | 2   | 0     | 0.5   | Di samping sumur, menampilkan volume 3D tanah              | T      |
+| CAM-19 | Kamera B-S04         | 1   | -0.5  | -1    | Dekat bagian dalam lapisan tanah di bawah sumur            | T      |
+| UKR-28 | Sumur                | 0   | 0     | 0     | Diameter 1.2 m, tinggi bibir 0.8 m, di pusat Scene 05      | T      |
+| UKR-29 | Dasar sumur          | 0   | 0     | -2.2  | Dasar sumur kering di bawah mulut sumur                    | T      |
+| UKR-30 | CUTAWAY_TANAH_BUKTI  | 2   | 0     | -1    | Volume tanah terpuka di samping sumur untuk reveal         | T      |
+| UKR-31 | Air di antara lapisan| —   | —     | —     | Di antara lapisan tanah, bergerak sangat lambat            | T      |
 | UKR-24 | CUTAWAY_TANAH_KONTEKS| 2   | 0     | -1    | Volume tanah terpuka di samping tanah untuk reveal         | T      |
 | UKR-25 | Ruang di antara lapisan| —   | —     | —     | Di antara lapisan tanah, menunjukkan jeda waktu            | T      |
+| CAM-20 | Kamera P-S01         | 0   | -5    | 1     | Tinggi, di atas sumur, wide shot                           | T      |
+| CAM-21 | Kamera P-S02         | 0   | 0     | 0.8   | Dekat mulut sumur, close-up                                | T      |
+| CAM-22 | Kamera P-S03         | 2   | 0     | 0.5   | Di samping sumur, menampilkan volume 3D tanah              | T      |
+| CAM-23 | Kamera P-S04         | 1   | -2    | 0     | Dekat tanah basah di sekitar sumur                         | T      |
+| UKR-33 | Tanah                | 0   | 0     | 0     | Panjang 5 m, lebar 4 m, tinggi 2 m, di pusat Scene 06      | T      |
+| UKR-36 | Sumur                | 0   | 0     | 0     | Diameter 1.2 m, tinggi bibir 0.8 m, di pusat Scene 06      | T      |
+| UKR-39 | Dasar sumur          | 0   | 0     | -2.2  | Dasar sumur kering di bawah mulut sumur                    | T      |
 
 ## Warna
 
