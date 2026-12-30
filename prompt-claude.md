@@ -10,7 +10,7 @@ Buat video animasi 3D menggunakan Blender dengan ketentuan:
 - Prioritaskan kualitas atas kecepatan rendering; jangan mengorbankan kualitas untuk mempercepat render.
 - Sebelum membuat kode, tanyakan jika ada yang bingung.
 - tolong sesuaikan animasi nya agar menjadi realistis, dan menarik banyak penonton.
-**2. Rendering Google Colab**
+  **2. Rendering Google Colab**
 
 - Bagi frame menjadi beberapa bagian. Rentang berurutan, tidak tumpang tindih, tidak ada frame terlewat.
 - Nama file berurutan dan konsisten, contoh: `frame_0000.png`, `frame_0001.png`, dst.
@@ -33,7 +33,7 @@ Buat satu kode Python yang memakai FFmpeg untuk:
 **4. Hasil yang diharapkan**
 
 - Satu cell Python untuk render di Google Colab, dengan variabel `BAGIAN`.
-- Tiap bagian 30 detik = 720 frame: bagian 1 = frame 0000–0719, bagian 2 = 0720–1439, dan seterusnya. 
+- Tiap bagian 30 detik = 720 frame: bagian 1 = frame 0000–0719, bagian 2 = 0720–1439, dan seterusnya.
 - Bagian terakhir berhenti di frame terakhir sesuai durasi total video.
 - Satu cell Python untuk menggabungkan semua frame menjadi video utuh.
 
