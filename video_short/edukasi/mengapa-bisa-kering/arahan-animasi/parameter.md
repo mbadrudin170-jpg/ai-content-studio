@@ -6,9 +6,9 @@ Status: T = tetap, C = contoh, A = asumsi, ? = belum diputuskan
 
 | ID     | Shot  | Parameter              | Nilai              | Status |
 | ------ | ----- | ---------------------- | ------------------ | ------ |
-| CAM-01 | H-S01 | Posisi awal (X, Y, Z)  | (?, ?, 0.4)        | C      |
-| CAM-02 | H-S01 | Posisi akhir (X, Y, Z) | (0, 0, -2.2)       | C      |
-| CAM-03 | H-S01 | Lensa                  | (tidak ditentukan) | ?      |
+| CAM-01 | H-S01 | Posisi awal (X, Y, Z)  | (-4.0, -5.0, 0.4)  | A      |
+| CAM-02 | H-S01 | Posisi akhir (X, Y, Z) | (0.0, 0.0, -2.2)   | A      |
+| CAM-03 | H-S01 | Lensa                  | 24 mm              | A      |
 | CAM-04 | R-S01 | Posisi awal (X, Y, Z)  | (tidak ditentukan) | ?      |
 | CAM-05 | R-S02 | Posisi awal (X, Y, Z)  | (tidak ditentukan) | ?      |
 | CAM-06 | R-S03 | Posisi awal (X, Y, Z)  | (tidak ditentukan) | ?      |
@@ -18,11 +18,24 @@ Status: T = tetap, C = contoh, A = asumsi, ? = belum diputuskan
 
 | ID     | Objek           | Parameter         | Nilai       | Status |
 | ------ | --------------- | ----------------- | ----------- | ------ |
-| UKR-01 | Bibir sumur     | Tinggi            | 0.8 m       | C      |
-| UKR-02 | Sumur           | Kedalaman         | 3.0 m       | C      |
-| UKR-03 | Kamera (fase 2) | Posisi Z          | 1.3–1.5 m   | C      |
-| UKR-04 | Kamera (fase 4) | Posisi Z akhir    | -2.2 m      | C      |
-| UKR-05 | Tanah           | Displace strength | 0.02–0.05 m | C      |
+| UKR-01 | Bibir sumur     | Tinggi            | 0.8 m       | A      |
+| UKR-02 | Sumur           | Kedalaman         | 3.0 m       | A      |
+| UKR-03 | Kamera (fase 2) | Posisi Z          | 1.3–1.5 m   | A      |
+| UKR-04 | Kamera (fase 4) | Posisi Z akhir    | -2.2 m      | A      |
+| UKR-05 | Tanah           | Displace strength | 0.02–0.05 m | A      |
+
+## Koordinat kamera dan objek
+
+| ID     | Objek/kamera       | X     | Y     | Z     | Arti dalam bahasa biasa                                    | Status |
+| ------ | ------------------ | ----- | ----- | ----- | ---------------------------------------------------------- | ------ |
+| CAM-01 | Kamera pembuka     | -4.0  | -5.0  | 0.4   | Rendah, di sisi depan-kiri sumur, menampilkan wide shot    | A      |
+| CAM-02 | Kamera akhir       | 0.0   | 0.0   | -2.2  | Dasar sumur, sumbu tengah, menghadap ke atas               | A      |
+| CAM-03 | Lensa kamera       | 24    | mm    | —     | Lensa wide untuk frame 9:16, menangkap sumur dan lingkungan| A      |
+| UKR-01 | Bibir sumur        | 0.0   | 0.0   | 0.8   | Tinggi bibir di atas permukaan tanah                       | A      |
+| UKR-02 | Dasar sumur        | 0.0   | 0.0   | -2.2  | Kedalaman dasar dari bibir sumur                           | A      |
+| UKR-03 | Mulut sumur        | 0.0   | 0.0   | 0.8   | Pusat lubang sumur di atas                                 | A      |
+| UKR-04 | Tanah halaman      | —     | —     | 0.0   | Permukaan tanah datar di sekitar sumur                     | A      |
+| UKR-05 | CUTAWAY_SOIL       | 1.5   | -2.0  | -1.0  | Volume tanah terpuka di sisi sumur untuk reveal            | A      |
 
 ## Warna
 
