@@ -9,7 +9,7 @@ description: Merancang animasi video dari naskah - arahan Scene, Beat, Shot, kam
 
 | Permintaan                          | Mode    | Baca                                         |
 | ----------------------------------- | ------- | -------------------------------------------- |
-| Buat rancangan dari naskah atau ide | Rancang | `references/desain-shot.md`, `templates/`    |
+| Buat rancangan dari naskah atau ide | Rancang | `references/desain-shot.md`, `.agents/skills/khusus-repo/desain-animasi/desain-animasi/templates/`    |
 | Tambah atau ubah Scene/Beat/Shot    | Revisi  | file arahan terkait                          |
 | Cari konflik atau ketidakselarasan  | Cek     | `references/cek-konflik.md`                  |
 | Audio TTS sudah ada                 | Timing  | bagian Timing di `references/desain-shot.md` |
@@ -32,7 +32,7 @@ description: Merancang animasi video dari naskah - arahan Scene, Beat, Shot, kam
 2. Pecah naskah per frasa. Untuk tiap frasa tulis satu hal yang harus dipahami penonton.
 3. Kelompokkan jadi Scene (lingkungan), Beat (peristiwa), Shot (tampilan kamera).
 4. Usulkan konsep visual tiap Scene dalam satu atau dua kalimat. Minta persetujuan sebelum merinci.
-5. Tulis file arahan memakai `templates/`.
+5. Tulis file arahan memakai `.agents/skills/khusus-repo/desain-animasi/desain-animasi/templates/`.
 6. Jalankan `references/cek-konflik.md` pada hasilnya dan laporkan sisa masalah.
 
 ## Mode Revisi
