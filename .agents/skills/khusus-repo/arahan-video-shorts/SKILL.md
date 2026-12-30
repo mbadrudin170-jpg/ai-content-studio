@@ -125,6 +125,18 @@ Setiap elemen visual harus konsisten logis dengan narasi, tidak ada kontradiksi 
 - Setiap adegan harus memeriksa konsistensi dengan adegan sebelumnya dan berikutnya; tidak ada adegan yang menunjukkan hal yang berlawanan terhadap adegan lain tanpa alasan narasi.
 - Sebelum menyimpan, verifikasi bahwa semua elemen visual mendukung inti narasi dan tidak menciptakan kesalahan logis yang dapat menyesatkan penonton.
 
+## Hindari Konflik Antar Animasi
+
+Setiap animasi di setiap adegan, beat, dan shot harus bebas dari konflik satu sama lain:
+
+- Gerak kamera di shot yang berbeda tidak boleh bertabrakan (dua kamera tidak boleh melintasi posisi yang sama pada waktu yang bersamaan).
+- Gerak objek dalam satu shot tidak boleh bertabrakan dengan gerak objek dalam shot lain jika keduanya terjadi pada waktu yang berdekatan atau saling berhubungan.
+- Simulasi air, hujan, atau partikel di setiap adegan harus konsisten: tidak boleh ada air yang muncul di satu adegan dan menghilang tiba-tiba di adegan berikutnya tanpa alasan narasi.
+- Perubahan material, tekstur, atau warna pada objek yang sama harus konsisten di semua shot yang menampilkan objek tersebut.
+- Transisi antar shot tidak boleh membuat objek atau karakter muncul/hilang secara tiba-tiba tanpa gerak masuk/keluar yang jelas.
+- Setiap shot harus memeriksa apakah posisi akhir shot sebelumnya cocok dengan posisi awal shot berikutnya (jika ada hubungan spasial antar shot).
+- Sebelum menyimpan, verifikasi bahwa tidak ada gerak, simulasi, atau transisi yang bentrok satu sama lain di seluruh `arahan-video.md`.
+
 ## Berkas adalah Prompt untuk Claude AI
 
 Berkas `arahan-video.md` wajib disusun sebagai prompt untuk Claude AI, bukan sekadar catatan produksi:
