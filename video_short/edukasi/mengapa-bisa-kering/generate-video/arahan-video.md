@@ -196,10 +196,11 @@ Audio final belum tersedia. Gunakan pemicu frasa berikut, bukan timestamp atau f
 - Kamera berada sangat rendah dalam sudut tiga perempat, kemudian tracking pendek mengikuti aliran menuju kerb.
 - Kerb/trotoar menjadi acuan spasial. Jangan menambahkan kendaraan atau orang yang mengalihkan fokus.
 
-#### R2 — Atap miring
+#### R2 — Atap miring (bagian rumah)
 
-- Gunakan satu bidang atap miring dengan material penutup yang bentuk dan sambungannya terbaca; genteng tanah liat/keramik dapat dipakai sebagai rekonstruksi ilustratif, bukan klaim tentang jenis atap tertentu.
-- Air mengikuti kemiringan atap dan detail permukaannya menuju talang/tepi atap. Hindari aliran yang melawan gravitasi atau menembus material.
+- Gunakan satu bidang atap miring dengan genteng Plentong Bulat, profil Gelombang S (S-Profile / Spanish S-tile), warna terakota matte (merah bata–oranye kecokelatan) tanpa glazur atau kilap.
+- Efek belang gelap alami pada beberapa bagian genteng akibat weathered terracotta (cuaca dan kelembapan).
+- Air mengikuti kemiringan atap dan detail permukaannya menuju cekungan genteng, lalu ke talang/tepi atap. Aliran air langsung ke cekungan, tidak merembes ke samping. Hindari aliran yang melawan gravitasi atau menembus material.
 - Match cut mempertahankan arah gerak air pada layar dari R1 ke R2. Ini adalah perbandingan dua contoh, bukan perpindahan fisik satu tetes air yang sama.
 - Kamera mengikuti aliran dari bagian atas bidang atap menuju tepi, dengan kemiringan kamera yang membuat bentuk atap mudah dipahami.
 - Jangan membuat talang tersumbat, air meluap ekstrem, atau pancuran besar yang tidak disebut narasi.
