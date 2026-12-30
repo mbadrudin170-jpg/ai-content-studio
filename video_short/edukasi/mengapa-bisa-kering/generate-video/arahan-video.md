@@ -127,8 +127,8 @@ Sumur merupakan objek utama yang harus konsisten selama keseluruhan Scene.
 - Permukaan tanah basah.
 - Tetesan, percikan, dan limpasan permukaan.
 - Sumur berdinding beton yang mulai terkelupas tapi bentuk lingkaran masih tetap utuh.
-- Bagian dalam sumur yang kering.
-- Dasar sumur tanpa genangan.
+- Bagian dalam sumur yang basah oleh air hujan.
+- Dasar sumur yang telah tersiram air hujan.
 - Sebagian dinding sumur dan lapisan tanah dangkal melalui cutaway.
 
 ## Informasi yang harus ditahan
@@ -182,12 +182,12 @@ Jangan memberi kesan bahwa semua air hujan otomatis masuk atau tidak pernah masu
 • Gradasi gelap menuju bagian dalam.
 • Tidak memiliki refleksi air.
 
-### Dasar sumur kering
+### Dasar sumur basah oleh air hujan
 
-• Base Color: #7A7A7A hingga #5A5A5A dengan variasi debu beton kering #A35C4B.
-• Roughness: 0.55–0.65.
-• Tekstur beton kasar dan sedikit tidak rata.
-• Tidak ada genangan atau refleksi air.
+• Base Color: #7A7A7A hingga #5A5A5A dengan variasi basah #4A4A4A pada area yang tersiram.
+• Roughness: 0.30–0.45 di area yang tersiram air hujan, 0.55–0.65 di area yang masih kering.
+• Tekstur beton kasar dengan area basah yang menunjukkan reflet lembut air hujan.
+• Air hujan telah menumpah di dasar sumur.
 • Terhubung secara halus dengan dinding beton tanpa celah atau pemisahan.
 
 ### Tanah dangkal cutaway
@@ -331,7 +331,7 @@ Kamera meluncur turun secara vertikal tepat pada sumbu tengah sumur.
 - Posisi akhir kamera: sekitar Z = -2.2 m.
 - Dinding beton terlihat semakin jelas.
 - Cahaya perlahan menembus dari mulut menuju bagian bawah.
-- Dasar sumur kering terlihat semakin terang dan jelas.
+- Dasar sumur basah oleh air hujan terlihat jelas.
 - Kamera tidak menembus dinding beton.
 
 Perubahan cahaya harus terasa alami, bukan seperti lampu yang tiba-tiba dinyalakan.
@@ -357,7 +357,7 @@ Jangan melakukan orbit penuh.
 
 Kamera berhenti di posisi akhir.
 
-Tahan komposisi sampai penonton sempat memahami hubungan sumur kering dengan tanah di sekelilingnya.
+Tahan komposisi sampai penonton sempat memahami hubungan sumur yang tersiram hujan dengan tanah di sekelilingnya.
 
 Adegan berikutnya dapat melanjutkan dengan memperluas penampang.
 
@@ -392,19 +392,19 @@ Menunjukkan keanehan utama hook: ketika hujan sedang berlangsung, bagian dalam s
 - Kamera melewati ruang terbuka mulut sumur.
 - Dinding bagian dalam terlihat.
 - Cahaya perlahan menyingkap bagian dasar sumur.
-- Dasar sumur terlihat kering secara penuh.
-- Tidak ada genangan.
-- Tidak ada refleksi air.
-- Tidak ada air yang dapat dijangkau.
+- Dasar sumur terlihat basah oleh air hujan yang telah memasuki area dalam.
+- Air hujan telah menumpah di dasar sumur.
+- Permukaan dasar beton menunjukkan refleksi lembut dari air hujan.
+- Air hujan telah mencapai dasar sumur.
 
 Dinding sumur tetap diam selama kamera bergerak.
 
 ## Batas visual
 
-- Hujan tetap terlihat samar dari atas.
-- Jangan membuat aliran hujan memenuhi shaft.
-- Tidak perlu menyimulasikan tetesan hujan masuk ke dalam sumur.
-- Jangan memberikan kesan tidak ada satu tetes pun dapat masuk ke sumur pada kondisi nyata.
+- Hujan tetap terlihat dari atas dan memasuki area dalam sumur.
+- Tetesan hujan memasuki shaft dan mencapai dasar sumur.
+- Simulasikan tetesan hujan masuk ke dalam sumur hingga mencapai dasar.
+- Berikan kesan air hujan telah memasuki area dalam sumur.
 - Dasar sumur harus menyatu dengan dinding beton tanpa celah atau pemisahan.
 - Kamera masuk dan bergerak di ruang terbuka sumur, bukan menembus dinding.
 
