@@ -7,14 +7,14 @@ description: Merancang dan membuat animasi 3D Blender yang realistis dari naskah
 
 ## Pilih mode
 
-| Permintaan                          | Mode    | Baca                                                                                               |
-| ----------------------------------- | ------- | -------------------------------------------------------------------------------------------------- |
-| Buat rancangan dari naskah atau ide | Rancang | `references/desain-shot.md`, `.agents/skills/khusus-repo/desain-animasi/desain-animasi/templates/` |
-| Tambah atau ubah Scene/Beat/Shot    | Revisi  | file arahan terkait                                                                                |
-| Cari konflik atau ketidakselarasan  | Cek     | `references/cek-konflik.md`                                                                        |
-| Audio TTS sudah ada                 | Timing  | bagian Timing di `references/desain-shot.md`                                                       |
-| Buat kode adegan                    | Blender | `references/blender.md`, `references/realisme.md`, `references/gerak.md`                           |
-| Render terlihat palsu atau kaku     | Realisme | `references/realisme.md`, `references/gerak.md`                                                   |
+| Permintaan                          | Mode     | Baca                                                                                               |
+| ----------------------------------- | -------- | -------------------------------------------------------------------------------------------------- |
+| Buat rancangan dari naskah atau ide | Rancang  | `references/desain-shot.md`, `.agents/skills/khusus-repo/desain-animasi/desain-animasi/templates/` |
+| Tambah atau ubah Scene/Beat/Shot    | Revisi   | file arahan terkait                                                                                |
+| Cari konflik atau ketidakselarasan  | Cek      | `references/cek-konflik.md`                                                                        |
+| Audio TTS sudah ada                 | Timing   | bagian Timing di `references/desain-shot.md`                                                       |
+| Buat kode adegan                    | Blender  | `references/blender.md`, `references/realisme.md`, `references/gerak.md`                           |
+| Render terlihat palsu atau kaku     | Realisme | `references/realisme.md`, `references/gerak.md`                                                    |
 
 Semua path `references/`, `templates/`, dan `scripts/` berada di dalam `.agents/skills/khusus-repo/desain-animasi/desain-animasi/`.
 
@@ -45,15 +45,15 @@ Berlaku untuk gaya realistis. Jika pengguna memilih gaya kartun atau stilisasi, 
 
 Kerjakan berurutan. Jangan lanjut sebelum gerbang lolos.
 
-| Tahap | Hasil | Gerbang |
-| --- | --- | --- |
-| 1. Referensi | daftar foto/video acuan | pengguna setuju |
-| 2. Blockout | bentuk kasar, kamera, timing | komposisi dan durasi setuju |
-| 3. Aset dan material | model final, PBR | still dengan cahaya netral cocok dengan referensi |
-| 4. Cahaya | HDRI, lampu, exposure | still hero setuju |
-| 5. Gerak | animasi dan simulasi | playblast tanpa geser, tembus, atau kaku |
-| 6. Uji render | 3 frame berurutan + frame terberat | tanpa noise, flicker, atau kesalahan |
-| 7. Render final | urutan PNG/EXR lalu video | jumlah frame dan audio cocok |
+| Tahap                | Hasil                              | Gerbang                                           |
+| -------------------- | ---------------------------------- | ------------------------------------------------- |
+| 1. Referensi         | daftar foto/video acuan            | pengguna setuju                                   |
+| 2. Blockout          | bentuk kasar, kamera, timing       | komposisi dan durasi setuju                       |
+| 3. Aset dan material | model final, PBR                   | still dengan cahaya netral cocok dengan referensi |
+| 4. Cahaya            | HDRI, lampu, exposure              | still hero setuju                                 |
+| 5. Gerak             | animasi dan simulasi               | playblast tanpa geser, tembus, atau kaku          |
+| 6. Uji render        | 3 frame berurutan + frame terberat | tanpa noise, flicker, atau kesalahan              |
+| 7. Render final      | urutan PNG/EXR lalu video          | jumlah frame dan audio cocok                      |
 
 Di tiap gerbang, render gambar lalu benar-benar lihat hasilnya dan bandingkan dengan referensi. Jika model yang dipakai tidak bisa membaca gambar, minta pengguna melihatnya.
 

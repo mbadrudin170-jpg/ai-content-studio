@@ -11,14 +11,14 @@
 
 ## Pilih cara
 
-| Gerak | Cara |
-| --- | --- |
-| Jatuh, tumbukan, tumpukan | rigid body, atau `jatuh()` untuk satu benda |
-| Kain, bendera | cloth simulation |
-| Air, asap, api | Mantaflow; bake dulu, mahal |
-| Daun, rumput tertiup | modifier Wave atau Geometry Nodes dengan fase acak |
-| Manusia berjalan, gestur | mocap (Mixamo, BVH) di-retarget, bukan keyframe kode |
-| Kamera | ease in/out, getar halus opsional |
+| Gerak                     | Cara                                                 |
+| ------------------------- | ---------------------------------------------------- |
+| Jatuh, tumbukan, tumpukan | rigid body, atau `jatuh()` untuk satu benda          |
+| Kain, bendera             | cloth simulation                                     |
+| Air, asap, api            | Mantaflow; bake dulu, mahal                          |
+| Daun, rumput tertiup      | modifier Wave atau Geometry Nodes dengan fase acak   |
+| Manusia berjalan, gestur  | mocap (Mixamo, BVH) di-retarget, bukan keyframe kode |
+| Kamera                    | ease in/out, getar halus opsional                    |
 
 ## Karakter
 
