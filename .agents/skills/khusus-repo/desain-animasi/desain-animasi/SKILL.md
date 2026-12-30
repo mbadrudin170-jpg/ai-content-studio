@@ -6,15 +6,17 @@ description: Merancang animasi video dari naskah - arahan Scene, Beat, Shot, kam
 # Desain Animasi
 
 ## Pilih mode
-| Permintaan | Mode | Baca |
-|---|---|---|
-| Buat rancangan dari naskah atau ide | Rancang | `references/desain-shot.md`, `templates/` |
-| Tambah atau ubah Scene/Beat/Shot | Revisi | file arahan terkait |
-| Cari konflik atau ketidakselarasan | Cek | `references/cek-konflik.md` |
-| Audio TTS sudah ada | Timing | bagian Timing di `references/desain-shot.md` |
-| Buat kode adegan | Blender | `references/blender.md` |
+
+| Permintaan                          | Mode    | Baca                                         |
+| ----------------------------------- | ------- | -------------------------------------------- |
+| Buat rancangan dari naskah atau ide | Rancang | `references/desain-shot.md`, `templates/`    |
+| Tambah atau ubah Scene/Beat/Shot    | Revisi  | file arahan terkait                          |
+| Cari konflik atau ketidakselarasan  | Cek     | `references/cek-konflik.md`                  |
+| Audio TTS sudah ada                 | Timing  | bagian Timing di `references/desain-shot.md` |
+| Buat kode adegan                    | Blender | `references/blender.md`                      |
 
 ## Aturan tetap
+
 - Baca naskah, riset, dan arahan yang ada sebelum merancang.
 - Kutipan narasi harus verbatim.
 - Jangan menambah fakta visual yang tidak didukung narasi atau riset.
@@ -25,6 +27,7 @@ description: Merancang animasi video dari naskah - arahan Scene, Beat, Shot, kam
 - Jangan menyebut sesuatu sudah diuji jika belum dirender.
 
 ## Mode Rancang
+
 1. Pastikan diketahui: naskah, platform dan rasio, gaya visual, software, bagian yang dikerjakan. Tanyakan hanya yang belum ada.
 2. Pecah naskah per frasa. Untuk tiap frasa tulis satu hal yang harus dipahami penonton.
 3. Kelompokkan jadi Scene (lingkungan), Beat (peristiwa), Shot (tampilan kamera).
@@ -33,6 +36,7 @@ description: Merancang animasi video dari naskah - arahan Scene, Beat, Shot, kam
 6. Jalankan `references/cek-konflik.md` pada hasilnya dan laporkan sisa masalah.
 
 ## Mode Revisi
+
 1. Cari semua tempat yang terdampak perubahan, termasuk kode.
 2. Ubah hanya yang diminta.
 3. Catat di tabel keputusan `status.md`.
