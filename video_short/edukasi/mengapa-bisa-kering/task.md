@@ -34,8 +34,8 @@ Status menggambarkan penyelesaian pekerjaan dokumen/keputusan sesuai kriteria sk
 | `T04` | Draf, rekomendasi, dan audit naskah master | **SELESAI** | naskah.md final memuat hook, konteks, reveal, eskalasi, bukti, dan penutup.                                          |
 | `T05` | Konsep audio dan keputusan voice           | **SELESAI** | konsep-audio.md memuat kebutuhan suara dan arahan pembawaan topik.                                                   |
 | `T06` | Penyiapan input TTS                        | **SELESAI** | Input TTS Google AI Studio dan ElevenLabs disiapkan; catatan sebelumnya menyatakan narasi sinkron dengan master.     |
-| `T07` | Penyusunan storyboard                      | **SELESAI** | arahan-video.md disiapkan sebagai storyboard tertulis.                                                               |
-| `T08` | Penyusunan arahan animasi/audio            | **SELESAI** | arahan-video.md disiapkan sebagai arahan gerak dan audio pendukung.                                                  |
+| `T07` | Penyusunan storyboard                      | **SELESAI** | generate-video/00-umum.md, scene.md, parameter.md, status.md disiapkan sebagai storyboard tertulis sesuai template.   |
+| `T08` | Penyusunan arahan animasi/audio            | **SELESAI** | generate-video/scene.md dan parameter.md disiapkan sebagai arahan gerak dan audio pendukung sesuai template.           |
 | `T16` | Metadata publikasi                         | **SELESAI** | metadata-publikasi.md dan caption-draf.md disiapkan; posisi caption Shorts mengikuti standar 30–40% bagian terbawah. |
 
 ## Aturan Status
@@ -58,8 +58,10 @@ Tidak ada status LULUS atau BELUM DIVERIFIKASI dalam peta task. Status task tida
 - konsep-audio.md — keputusan voice dan arahan pembawaan.
 - naskah-generate-audio/generate-aistudio.md — input TTS utama.
 - naskah-generate-audio/generate-elevenlabs.md — input alternatif.
-- generate-video/arahan-video.md — storyboard.
-- generate-video/arahan-video.md — gerak dan audio pendukung.
+- generate-video/00-umum.md — ketentuan umum produksi.
+- generate-video/scene.md — scene, beat, dan shot.
+- generate-video/parameter.md — parameter kamera, objek, warna, roughness, render.
+- generate-video/status.md — checklist produksi, audio, konflik, keputusan.
 - aset-visual.md — shortlist media dan catatan lisensi.
 - caption-draf.md — pemenggalan caption sementara.
 - metadata-publikasi.md — metadata publikasi.

@@ -1,0 +1,39 @@
+---
+name: desain-animasi
+description: Merancang animasi video dari naskah - arahan Scene, Beat, Shot, kamera, gerak, material, cahaya, timing audio, kode Blender, dan cek konflik. Pakai saat diminta membuat, mengembangkan, merevisi, atau memeriksa rancangan animasi.
+---
+
+# Desain Animasi
+
+## Pilih mode
+| Permintaan | Mode | Baca |
+|---|---|---|
+| Buat rancangan dari naskah atau ide | Rancang | `references/desain-shot.md`, `templates/` |
+| Tambah atau ubah Scene/Beat/Shot | Revisi | file arahan terkait |
+| Cari konflik atau ketidakselarasan | Cek | `references/cek-konflik.md` |
+| Audio TTS sudah ada | Timing | bagian Timing di `references/desain-shot.md` |
+| Buat kode adegan | Blender | `references/blender.md` |
+
+## Aturan tetap
+- Baca naskah, riset, dan arahan yang ada sebelum merancang.
+- Kutipan narasi harus verbatim.
+- Jangan menambah fakta visual yang tidak didukung narasi atau riset.
+- Satu informasi ditulis di satu tempat. Angka ada di `parameter.md`.
+- Bedakan keputusan pengguna, contoh, dan asumsi sendiri. Tandai statusnya.
+- Keputusan yang mengubah isi cerita atau tampilan utama: tawarkan 2-3 pilihan, tunggu jawaban.
+- Detail kecil yang mudah diubah: pilih sendiri, tandai sebagai asumsi.
+- Jangan menyebut sesuatu sudah diuji jika belum dirender.
+
+## Mode Rancang
+1. Pastikan diketahui: naskah, platform dan rasio, gaya visual, software, bagian yang dikerjakan. Tanyakan hanya yang belum ada.
+2. Pecah naskah per frasa. Untuk tiap frasa tulis satu hal yang harus dipahami penonton.
+3. Kelompokkan jadi Scene (lingkungan), Beat (peristiwa), Shot (tampilan kamera).
+4. Usulkan konsep visual tiap Scene dalam satu atau dua kalimat. Minta persetujuan sebelum merinci.
+5. Tulis file arahan memakai `templates/`.
+6. Jalankan `references/cek-konflik.md` pada hasilnya dan laporkan sisa masalah.
+
+## Mode Revisi
+1. Cari semua tempat yang terdampak perubahan, termasuk kode.
+2. Ubah hanya yang diminta.
+3. Catat di tabel keputusan `status.md`.
+4. Cek sambungan ke Beat sebelum dan sesudahnya.
