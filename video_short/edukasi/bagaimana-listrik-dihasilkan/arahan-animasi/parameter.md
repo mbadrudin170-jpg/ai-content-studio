@@ -53,6 +53,10 @@ Status: T = tetap, C = contoh, A = asumsi, ? = belum diputuskan
 | UKR-24 | Kabel panjang Scene 06 | 0 | 0 | 0 | Panjang 6 m, lebar 0,1 m | Tengah layar, menghubungkan dua transformator | asumsi |
 | UKR-25 | Transformator turun Scene 06 | 3 | 0 | 0 | Kubus 1 × 1 × 1 m | Sisi kanan, menurunkan tegangan | asumsi |
 | UKR-26 | Rumah Scene 06 | 4 | -0.5 | 0 | Kubus 1,5 × 1,5 × 1,5 m | Ujung kanan, penerima listrik | asumsi |
+| UKR-27 | Panel surya Scene 07 | -3 | 1 | 0 | Lebar 2 m, tinggi 1 m | Di kiri, biru tua | asumsi |
+| UKR-28 | Turbin air Scene 07 | 0 | 0 | 0 | Ø 2 m, tinggi 2 m | Di tengah, abu-abu beton | asumsi |
+| UKR-29 | Turbin angin Scene 07 | 3 | 0 | 0 | Ø 2 m, tinggi 3 m | Di kanan, abu-abu logam | asumsi |
+| UKR-30 | Lampu Scene 07 | 4.2 | -1 | 0.5 | Ø 0,2 m | Sudut kanan bawah, kuning hangat | asumsi |
 
 ## Pemeriksaan sebelum penulisan
 - Kamera tidak menembus objek: Kamera berada di Y = -5, turbin di Y = 0, jarak 5 m di depan turbin.
@@ -87,3 +91,9 @@ Status: T = tetap, C = contoh, A = asumsi, ? = belum diputuskan
 - Frame 9:16: Jalur listrik dari transformator naik (-3) hingga rumah (4) lebar 7 m pada jarak 8 m dari kamera dengan lensa 35 mm. Muat dengan baik di frame vertikal.
 - Kamera tidak menembus objek: Kamera berada di Y = -8, objek terdekat di Y = 0, jarak 8 m di depan jalur listrik.
 - Objek tidak saling bertabrakan: Transformator naik (-3,0,0) hingga X=-3.5 dan -2.5, kabel (0,0,0) hingga X=-0.05 dan 0.05, transformator turun (3,0,0) hingga X=2.5 dan 3.5, rumah (4,-0.5,0) hingga X=3.25 dan 4.75. Semua terpisah.
+
+## Pemeriksaan Scene 07
+
+- Frame 9:16: Semua sumber (lebar total 7,2 m dari panel kiri -4 hingga lampu kanan 4.4) pada jarak 8 m dari kamera dengan lensa 35 mm. Semua objek muat dengan baik di frame vertikal.
+- Kamera tidak menembus objek: Kamera berada di Y = -8, objek terdekat di Y = 0, jarak 8 m di depan semua sumber.
+- Objek tidak saling bertabrakan: Panel surya (-3,1,0) hingga X=-4 dan -2, turbin air (0,0,0) hingga X=-1 dan 1, turbin angin (3,0,0) hingga X=2 dan 4, lampu (4.2,-1,0.5). Semua terpisah.

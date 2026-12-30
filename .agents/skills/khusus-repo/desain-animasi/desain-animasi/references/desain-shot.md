@@ -32,6 +32,7 @@ Untuk rasio 9:16, sensor vertikal 36 mm:
 - jarak minimum agar objek selebar D muat = D x lensa / 20,25
 - beri ruang tepi minimal 15%
 - kamera di bawah tinggi mulut wadah tidak bisa melihat lubangnya
+- di Blender set `sensor_fit = 'VERTICAL'` dan `sensor_height = 36` agar rumus ini berlaku
 
 ## Timing
 

@@ -33,6 +33,14 @@ Baca semua file sampai habis, kumpulkan semua angka ke satu tabel, lalu jalankan
 
 - Material atau cahaya tidak membuat gerakan penting tak terlihat.
 
+### Realisme
+
+- Ukuran objek sesuai benda nyata dan konsisten antar file.
+- Arah bayangan sama antar Shot dalam satu Scene.
+- Jarak fokus dan f-stop tidak membuat objek penting buram.
+- Aksi mengikuti fisika (jatuh, bobot, momentum) kecuali naskah meminta lain.
+- Aset manusia atau hewan yang dibutuhkan benar-benar tersedia.
+
 ### Detail belum tuntas
 
 - Kata seperti contoh, sekitar, opsi, atau belum ditetapkan.
