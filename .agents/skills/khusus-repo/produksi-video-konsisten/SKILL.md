@@ -31,7 +31,7 @@ Pembuatan dan penggunaan media dilakukan di luar repository. Tidak ada audit aud
 - ada permintaan membuat Shorts dari master panjang atau dari topik baru;
 - sebelum membuat folder topik atau menyalin template, serta ketika preferensi/standar/skill produksi/pedoman YouTube berubah dan berdampak pada template; muat pemeliharaan-template.
 
-Jika tugas hanya membuat/edit skill, gunakan juga `panduan-pembuatan-skill`. Jika fakta, gunakan `verifikasi-fakta-dan-sumber`. Jika naskah voice, gunakan `naskah`. Jika pengguna meminta generate media, gunakan skill generate-video yang tersedia. Jika arahan visual, gunakan skill arahan video sesuai.
+Jika tugas hanya membuat/edit skill, gunakan juga `panduan-pembuatan-skill`. Jika fakta, gunakan `verifikasi-fakta-dan-sumber`. Jika naskah voice, gunakan `naskah`. Jika pengguna meminta generate media, gunakan skill template yang tersedia. Jika arahan visual, gunakan skill arahan video sesuai.
 
 ## Sumber dan prioritas
 
@@ -57,7 +57,7 @@ Setiap topik konten di `video_short/<kategori>/<slug-topik>/` wajib memiliki fol
 - `scene.md` — scene, beat, dan shot (tujuan scene, kutipan narasi, lingkungan dan aset, kontinuitas, informasi, material dan cahaya, detail per beat dan shot, transisi antar-scene dan shot)
 - `status.md` — checklist produksi, audio dan timing, konflik terbuka, keputusan
 
-Folder `templates/` menggantikan fungsi `generate-video/_` untuk topik `video_short/`. File `_` tidak lagi dibuat di folder konten `video_short/` apa pun.
+Folder `templates/` menggantikan fungsi `template/_` untuk topik `video_short/`. File `_` tidak lagi dibuat di folder konten `video_short/` apa pun.
 
 ## Penggunaan standar performa kanal
 

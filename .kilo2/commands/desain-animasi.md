@@ -18,7 +18,7 @@ Membantu merancang elemen gerak dan animasi 3D atau 2.5D per adegan pada file `_
 ## Menentukan folder target dan file
 
 1. Gunakan path folder topik yang disebut pengguna atau dapat dipastikan dari konteks terakhir.
-2. Target file: `video_short/<kategori>/<slug-topik>/generate-video/_`.
+2. Target file: `video_short/<kategori>/<slug-topik>/template/_`.
 3. Pastikan file `_` sudah ada. Jika belum, ajukan satu pertanyaan dan berhenti.
 4. Baca seluruh isi `_` sebelum memberikan rekomendasi animasi.
 

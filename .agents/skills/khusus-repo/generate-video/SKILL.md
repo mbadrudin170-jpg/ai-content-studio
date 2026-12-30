@@ -1,5 +1,5 @@
 ---
-name: generate-video
+name: template
 description: Wajib dibaca saat merencanakan atau menjalankan generate video — voice, visual, audio, sinkronisasi, dan editing — setelah naskah dan arahan final serta audit keselarasan LULUS; memastikan output media nyata dan tidak menyimpan biner di repository.
 metadata:
   scope: khusus-repo
@@ -17,8 +17,8 @@ Folder `pola standar/` adalah model rujukan WAJIB untuk generate **semua konten 
 - `kerangka.md` — Brief (asumsi) dan Struktur bagian dengan tujuan, durasi perkiraan, dan sumber klaim;
 - `riset-sumber.md` — klaim terverifikasi dengan status, bukti, batasan, dan sumber yang dibuka langsung;
 - `metadata.md` — metadata publikasi (judul, deskripsi, tag, kategori, playlist, caption);
-- `generate-video/_` — panduan kontinuitas, struktur per adegan, pemeriksaan sinkronisasi `LULUS`/`GAGAL`;
-- `generate-video/_` — pelengkap gerak objek, musik latar, ambience, SFX umum, sinkronisasi, mixing;
+- `template/_` — panduan kontinuitas, struktur per adegan, pemeriksaan sinkronisasi `LULUS`/`GAGAL`;
+- `template/_` — pelengkap gerak objek, musik latar, ambience, SFX umum, sinkronisasi, mixing;
 - `naskah-generate-audio/generate-aistudio.md` / `generate-elevenlabs.md` — file siap-generate TTS per provider;
 - `pertanyaan/Q01–Q15.md` dan `riset/Q01–Q15.answer.md` — pasangan riset.
 

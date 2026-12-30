@@ -74,10 +74,10 @@ Produksi media, editing, caption final, dan publikasi dilakukan terpisah sesuai 
 
 ## Catatan sinkronisasi — 30 Desember 2026
 
-- Pindahkan `generate-video/00-umum.md`, `generate-video/scene.md`, `generate-video/parameter.md`, `generate-video/status.md` ke `templates/` sesuai aturan skill `desain-animasi` (templates: `templates/00-umum.md`, `templates/scene.md`, `templates/parameter.md`, `templates/status.md`).
+- Pindahkan `template/00-umum.md`, `template/scene.md`, `template/parameter.md`, `template/status.md` ke `templates/` sesuai aturan skill `desain-animasi` (templates: `templates/00-umum.md`, `templates/scene.md`, `templates/parameter.md`, `templates/status.md`).
 - Update referensi di `templates/scene.md` (baris 3, 104): `00-umum.md` → `templates/00-umum.md`, `parameter.md` → `templates/parameter.md`.
-- Update referensi di `task.md` (baris 37-38, 61-64): `generate-video/` → `templates/`.
-- Folder `generate-video/` sekarang kosong dan tidak digunakan; `_` tidak ada di topik ini.
+- Update referensi di `task.md` (baris 37-38, 61-64): `template/` → `templates/`.
+- Folder `template/` sekarang kosong dan tidak digunakan; `_` tidak ada di topik ini.
 
 ## Catatan sinkronisasi — 28 Desember 2026
 

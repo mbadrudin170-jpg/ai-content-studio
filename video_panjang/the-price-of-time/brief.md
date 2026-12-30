@@ -2,7 +2,7 @@
 topic: THE PRICE OF TIME
 format: Film animasi 3D naratif untuk video panjang
 stance: Drama keluarga filosofis yang empatik dan tidak menggurui
-output_pair: naskah.md + generate-video/_
+output_pair: naskah.md + template/_
 ---
 
 # Brief Produksi — THE PRICE OF TIME

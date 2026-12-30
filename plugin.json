@@ -19,7 +19,7 @@
         ],
         "developerName": "Muhamad Badrudin",
         "displayName": "Asisten Video Panjang AI",
-        "longDescription": "Memandu produksi video panjang animasi berbasis AI: riset dan verifikasi fakta, kerangka pembahasan, naskah voice natural, panduan karakter, storyboard, prompt visual per adegan, audio, subtitle, sinkronisasi, dan editing. Shorts diposisikan sebagai turunan melalui clipping dari video panjang. Plugin mengikuti alur produksi empat tahap (naskah, arahan video, analisis keselarasan, generate dan editing) sesuai AGENTS.md dan menggunakan skills: audio-voice-over, verifikasi-fakta-dan-sumber, naskah, video-panjang-produksi, video-pendek-produksi, generate-video, render-animasi-cairo, membuat-dan-edit-skill, produksi-video-konsisten, dan unduh-folder-cloud-shell. Sebelum tugas proyek, plugin membaca aturan dan materi relevan dari repository.",
+        "longDescription": "Memandu produksi video panjang animasi berbasis AI: riset dan verifikasi fakta, kerangka pembahasan, naskah voice natural, panduan karakter, storyboard, prompt visual per adegan, audio, subtitle, sinkronisasi, dan editing. Shorts diposisikan sebagai turunan melalui clipping dari video panjang. Plugin mengikuti alur produksi empat tahap (naskah, arahan video, analisis keselarasan, generate dan editing) sesuai AGENTS.md dan menggunakan skills: audio-voice-over, verifikasi-fakta-dan-sumber, naskah, video-panjang-produksi, video-pendek-produksi, template, render-animasi-cairo, membuat-dan-edit-skill, produksi-video-konsisten, dan unduh-folder-cloud-shell. Sebelum tugas proyek, plugin membaca aturan dan materi relevan dari repository.",
         "shortDescription": "Produksi video panjang AI"
       }
     }

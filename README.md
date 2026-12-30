@@ -22,7 +22,7 @@ video_short/
         ├── naskah-generate-audio/
         │   ├── generate-aistudio.md
         │   └── generate-elevenlabs.md
-        ├── generate-video/
+        ├── template/
         │   ├── _
         │   └── _
         └── metadata-publikasi.md
@@ -43,8 +43,8 @@ Setiap topik memiliki folder sendiri dengan nama huruf kecil dan tanda hubung. J
 - naskah.md: sumber kebenaran narasi. Shorts aktif memakai `Naskah Berstruktur` dengan label fungsi non-ucapan di depan segmen; hapus baris label saat menyiapkan teks provider TTS. Video panjang legacy tetap memakai `Peta Struktur Cerita` + `Naskah TTS` bersih.
 - konsep-audio.md: kebutuhan suara, kandidat voice, dan keputusan pemilihan voice.
 - naskah-generate-audio/: teks input TTS per provider. File provider tidak mencampur arahan teknis yang akan ikut dibacakan.
-- generate-video/\_: arahan visual per adegan yang tersinkron dengan narasi.
-- generate-video/\_: arahan visual, gerak, musik latar, ambience, SFX, sinkronisasi, dan mixing.
+- template/\_: arahan visual per adegan yang tersinkron dengan narasi.
+- template/\_: arahan visual, gerak, musik latar, ambience, SFX, sinkronisasi, dan mixing.
 - metadata-publikasi.md: judul utama dan alternatif, deskripsi, hashtag/tag, kategori, playlist, dan caption.
 
 ## Task produksi per konten

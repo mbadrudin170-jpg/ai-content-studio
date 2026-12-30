@@ -2,7 +2,7 @@
 topic: Mengapa Hidup Tidak Berubah Meski Kita Ingin Berubah?
 format: Video panjang — storytelling motivasi
 stance: Cerita reflektif, empatik, dan tidak menggurui
-output_pair: naskah.md + generate-video/_
+output_pair: naskah.md + template/_
 ---
 
 # Brief — Mengapa Hidup Tidak Berubah Meski Kita Ingin Berubah?

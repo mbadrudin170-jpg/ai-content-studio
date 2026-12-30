@@ -140,7 +140,7 @@ Film ini tidak menggunakan alur, adegan, dialog, metafora, atau penyelesaian dar
 - Kerangka ini masih rancangan cerita, bukan naskah final.
 - Sebelum menulis naskah, pastikan logika pertukaran kenangan dan motivasi Damar sudah konsisten.
 - `naskah.md` nantinya menjadi sumber kebenaran semua ucapan dan dialog.
-- `generate-video/_` hanya dibuat setelah naskah final, dengan kutipan voice yang sama persis.
+- `template/_` hanya dibuat setelah naskah final, dengan kutipan voice yang sama persis.
 - Arahan animasi dan audio dibuat terpisah dari arahan visual per adegan.
 - Jangan membuat prompt gambar/video, metadata publikasi, atau file TTS pada tahap kerangka ini.
 

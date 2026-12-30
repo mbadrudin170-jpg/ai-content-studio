@@ -8,7 +8,7 @@ Produksi aktif proyek adalah YouTube Shorts mandiri. Template aktif saat ini ber
 
 - template/video_short/sejarah/prasasti-pucangan/
 
-Paketnya terdiri dari task.md, kerangka.md, riset-sumber.md, naskah.md, konsep-audio.md, metadata-publikasi.md, naskah-generate-audio/generate-aistudio.md, naskah-generate-audio/generate-elevenlabs.md, generate-video/_, dan generate-video/_.
+Paketnya terdiri dari task.md, kerangka.md, riset-sumber.md, naskah.md, konsep-audio.md, metadata-publikasi.md, naskah-generate-audio/generate-aistudio.md, naskah-generate-audio/generate-elevenlabs.md, template/_, dan template/_.
 
 Referensi gaya tutur bersama berada di `template/video_short/referensi-gaya-tutur.md` dan ditautkan dari template naskah. Referensi ini menjadi contoh penerapan gaya, bukan sumber fakta atau pola kalimat yang harus disalin.
 

@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 #
 # zip-folder.sh - Membuat zip dari file naskah.md, kerangka.md, metadata-publikasi.md,
-#                 konsep-audio.md, generate-aistudio.md, isi folder generate-video,
+#                 konsep-audio.md, generate-aistudio.md, isi folder template,
 #                 dan prompt-claude.md (root repo), lalu menyimpannya di konten-sudah-produksi.
 #                 Setelah zip selesai, otomatis diunduh via Cloud Shell bila tersedia.
 #
@@ -15,7 +15,7 @@
 # File yang dizip:
 #   - Semua file naskah.md, kerangka.md, metadata-publikasi.md, konsep-audio.md,
 #     dan generate-aistudio.md dalam folder target
-#   - Semua file dalam subfolder generate-video
+#   - Semua file dalam subfolder template
 #   - prompt-claude.md dari root repository ( bila ada )
 #
 # Jika nama zip sudah ada, script menambahkan timestamp agar tidak menimpa.
@@ -109,7 +109,7 @@ case "$OUTPUT/" in
     ;;
 esac
 
-# Kumpulkan file yang akan dizip: naskah.md dan isi folder generate-video
+# Kumpulkan file yang akan dizip: naskah.md dan isi folder template
 FILES_TO_ZIP=()
 
 # Cari semua file naskah.md dalam folder target
@@ -137,8 +137,8 @@ while IFS= read -r -d '' f; do
   FILES_TO_ZIP+=("$f")
 done < <(find "$TARGET" -name "generate-aistudio.md" -type f -print0 2>/dev/null)
 
-# Cari semua file dalam folder generate-video
-GEN_VIDEO_DIR="$TARGET/generate-video"
+# Cari semua file dalam folder template
+GEN_VIDEO_DIR="$TARGET/template"
 if [[ -d "$GEN_VIDEO_DIR" ]]; then
   while IFS= read -r -d '' f; do
     FILES_TO_ZIP+=("$f")
@@ -151,7 +151,7 @@ if [[ -f "$REPO_ROOT/prompt-claude.md" ]]; then
 fi
 
 if [[ ${#FILES_TO_ZIP[@]} -eq 0 ]]; then
-  echo "Error: tidak ditemukan file naskah.md, kerangka.md, metadata-publikasi.md, konsep-audio.md, generate-aistudio.md, atau file di folder generate-video dalam $TARGET" >&2
+  echo "Error: tidak ditemukan file naskah.md, kerangka.md, metadata-publikasi.md, konsep-audio.md, generate-aistudio.md, atau file di folder template dalam $TARGET" >&2
   exit 1
 fi
 

@@ -10,7 +10,7 @@ metadata:
 
 ## Pola standar wajib
 
-Folder `pola standar/generate-video/_` adalah model rujukan WAJIB untuk referensi visual **semua konten di folder `video_panjang/`** (semua topik, termasuk `gajah-mada` dan topik baru). Setiap file di setiap topik `video_panjang/` harus mengikuti pola, struktur, dan standar file yang ditetapkan di `pola standar/`, agar konsisten sepenuhnya sebagai rujukan tunggal.
+Folder `pola standar/template/_` adalah model rujukan WAJIB untuk referensi visual **semua konten di folder `video_panjang/`** (semua topik, termasuk `gajah-mada` dan topik baru). Setiap file di setiap topik `video_panjang/` harus mengikuti pola, struktur, dan standar file yang ditetapkan di `pola standar/`, agar konsisten sepenuhnya sebagai rujukan tunggal.
 
 Pola yang harus diikuti di setiap topik `video_panjang/`:
 

@@ -29,8 +29,8 @@ Untuk video pendek, setiap topik wajib memiliki file berikut agar konsisten:
 - `riset-sumber.md`
 - `naskah.md`
 - `metadata-publikasi.md`
-- `generate-video/_`
-- `generate-video/_`
+- `template/_`
+- `template/_`
 - `naskah-generate-audio/generate-aistudio.md`
 - `naskah-generate-audio/generate-elevenlabs.md`
 
