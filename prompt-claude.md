@@ -10,6 +10,7 @@ Buat video animasi 3D menggunakan Blender dengan ketentuan:
 - Wajib Blender Cycles versi terbaru dan install dependensi yang dibutuhkan.
 - Prioritaskan kualitas atas kecepatan rendering; jangan mengorbankan kualitas untuk mempercepat render.
 - Sebelum membuat kode, tanyakan jika ada yang bingung.
+- gunakan blender versi 5.3.1
 
 **2. Rendering Google Colab**
 
