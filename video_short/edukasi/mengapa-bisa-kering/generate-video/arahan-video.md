@@ -2,12 +2,12 @@
 
 ## Status dokumen
 
-- Scope aktif: **HOOK dan [REVEAL]**. Adegan [ESKALASI] dan setelahnya belum dikembangkan dalam dokumen ini.
+- Scope aktif: **HOOK dan [REVEAL]**. [ESKALASI] dan setelahnya belum dikembangkan.
 - Format: YouTube Shorts vertikal 9:16.
 - Standar visual final: animasi 3D penuh di Blender 5.3.1.
 - Narasi master: `../naskah.md`; kutipan hook dan [REVEAL] harus dipertahankan verbatim.
 - Batas faktual: `../riset-sumber.md`.
-- Arahan gerak dan audio: ditentukan dalam `arahan-video.md` sendiri (musik, ambience, SFX, sinkronisasi, mixing).
+- Arahan gerak dan audio (musik, ambience, SFX, sinkronisasi, mixing) ditentukan dalam `arahan-video.md` sendiri.
 - Audio final belum tersedia. Gunakan jangkar frasa, bukan timestamp atau frame timing presisi.
 - Semua model dan lingkungan pada bagian hook dan [REVEAL] merupakan rekonstruksi ilustratif 3D, bukan dokumentasi sumur, jalan, atap, atau kondisi geologi lokasi tertentu.
 
@@ -47,11 +47,11 @@ Jangan memperlihatkan seluruh penampang bawah tanah, jangan menampilkan sungai a
 
 Tidak ada timestamp karena audio final belum diperiksa. Perubahan visual mengikuti pemicu kutipan yang disebutkan.
 
-| Beat                    | Kutipan/pemicu narasi     | Visual yang dilihat penonton                                                                                                                                                             | Aksi dan gerak                                                                                                                                                                                                                                                                                                                                           | Titik keluar                                                                                                    |
-| ----------------------- | ------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- |
-| H1 — Kontras hujan      | “Hujan deras”             | Frame pertama sudah memperlihatkan halaman/tanah basah, hujan deras, dan satu sumur beton yang jelas terbaca. Kamera rendah dalam sudut tiga perempat; sumur menjadi focal point.        | Tetesan hujan jatuh vertikal dengan sedikit pengaruh angin. Percikan kecil muncul saat mengenai permukaan. Air permukaan mengalir mengikuti kemiringan tanah menjauhi/menyusuri area sumur. Lingkungan dan konstruksi sumur tetap.                                                                                                                       | Kamera mulai mendekat ketika frasa beralih menuju “tapi sumur masih kering”.                                    |
-| H2 — Sumur tetap kering | “tapi sumur masih kering” | Bibir sumur memenuhi frame, lalu bagian dalam sumur terlihat semakin jelas.                                                                                                              | Kamera melakukan push-in terarah menuju mulut sumur, melewati bibir beton, lalu turun di sumbu sumur. Dinding sumur tetap diam. Dasar sumur terlihat kering, tanpa air yang dapat dijangkau dan tanpa genangan. Hujan tetap terlihat samar di atas lubang, bukan berubah menjadi aliran air yang memenuhi sumur.                                         | Kamera mencapai posisi rendah dekat dasar sumur saat pertanyaan “Kok bisa?” dimulai.                            |
-| H3 — Reveal sebagian    | “Kok bisa?”               | Kamera bergerak keluar dari sudut dalam sumur ke sudut samping. Sebagian dinding tanah terbuka sebagai cutaway geometri 3D; sumur dan lapisan tanah dangkal tampak dalam satu komposisi. | Kamera melakukan gerakan pull-back dan sedikit arc ke samping melalui ruang cutaway yang memang terbuka pada geometri scene. Jangan membuat kamera menembus mesh tanah padat. Reveal dibatasi pada dinding sumur dan tanah dangkal; bagian lebih dalam tetap berada di luar frame/tertutup. Tahan komposisi setelah hubungan sumur dengan tanah terbaca. | Akhiri pada komposisi yang dapat diteruskan dengan membuka penampang lebih luas pada adegan penjelasan pertama. |
+| Beat | Kutipan/pemicu narasi | Visual yang dilihat penonton | Aksi dan gerak | Titik keluar |
+|------|----------------------|------------------------------|----------------|--------------|
+| H1 — Kontras hujan | "Hujan deras" | Frame pertama sudah memperlihatkan halaman/tanah basah, hujan deras, dan satu sumur beton yang jelas terbaca. Kamera rendah dalam sudut tiga perempat; sumur menjadi focal point. | Tetesan hujan jatuh vertikal dengan sedikit pengaruh angin. Percikan kecil muncul saat mengenai permukaan. Air permukaan mengalir mengikuti kemiringan tanah menjauhi/menyusuri area sumur. Lingkungan dan konstruksi sumur tetap. | Kamera mulai mendekat ketika frasa beralih menuju "tapi sumur masih kering". |
+| H2 — Sumur tetap kering | "tapi sumur masih kering" | Bibir sumur memenuhi frame, lalu bagian dalam sumur terlihat semakin jelas. | Kamera melakukan push-in terarah menuju mulut sumur, melewati bibir beton, lalu turun di sumbu sumur. Dinding sumur tetap diam. Dasar sumur terlihat kering, tanpa air yang dapat dijangkau dan tanpa genangan. Hujan tetap terlihat samar di atas lubang, bukan berubah menjadi aliran air yang memenuhi sumur. | Kamera mencapai posisi rendah dekat dasar sumur saat pertanyaan "Kok bisa?" dimulai. |
+| H3 — Reveal sebagian | "Kok bisa?" | Kamera bergerak keluar dari sudut dalam sumur ke sudut samping. Sebagian dinding tanah terbuka sebagai cutaway geometri 3D; sumur dan lapisan tanah dangkal tampak dalam satu komposisi. | Kamera melakukan gerakan pull-back dan sedikit arc ke samping melalui ruang cutaway yang memang terbuka pada geometri scene. Jangan membuat kamera menembus mesh tanah padat. Reveal dibatasi pada dinding sumur dan tanah dangkal; bagian lebih dalam tetap berada di luar frame/tertutup. Tahan komposisi setelah hubungan sumur dengan tanah terbaca. | Akhiri pada komposisi yang dapat diteruskan dengan membuka penampang lebih luas pada adegan penjelasan pertama. |
 
 ## Spesifikasi aksi dan kamera
 
@@ -123,7 +123,7 @@ Gerakan harus halus dan terarah. Hindari orbit penuh, shake, zoom mendadak, atau
 
 ## Audio dan timing
 
-- Narasi master tetap: “Hujan deras, tapi sumur masih kering. Kok bisa?”
+- Narasi master tetap: "Hujan deras, tapi sumur masih kering. Kok bisa?"
 - Audio final belum tersedia; jangan mencantumkan timestamp, durasi tiap beat, frame number, atau sinkronisasi presisi.
 - Ambience hujan berada di luar/sekitar sumur dan dapat berkurang secara natural ketika kamera turun ke bagian dalam.
 - Musik latar mengikuti konsep audio proyek dan tidak boleh menutupi kata pertama.
@@ -172,18 +172,18 @@ Menunjukkan bahwa hujan yang mengenai permukaan tertutup seperti jalan beraspal 
 
 **Ide visual utama:** dua contoh permukaan tertutup—jalan dan atap—diperlihatkan melalui close-up 3D yang mengikuti arah aliran air. Keduanya dihubungkan dengan match cut berdasarkan arah gerak, bukan seolah-olah air yang sama berpindah secara fisik dari jalan ke atap. Bagian akhir memakai cutaway dangkal pada contoh permukaan jalan tertutup untuk memperjelas bahwa air mengalir di atasnya, tanpa membuka proses infiltrasi yang menjadi penjelasan berikutnya.
 
-**Batas makna:** narasi menggunakan kata “cenderung”. Visual hanya memakai contoh permukaan tertutup/tersegel yang sesuai; jangan menyiratkan bahwa semua jalan, atap, atau permukaan selalu memiliki perilaku identik. Jangan menampilkan air meresap melalui permukaan yang sedang dijadikan contoh, tetapi jangan pula membuat klaim bahwa semua air hujan di setiap kondisi tidak mungkin meresap.
+**Batas makna:** narasi menggunakan kata "cenderung". Visual hanya memakai contoh permukaan tertutup/tersegel yang sesuai; jangan menyiratkan bahwa semua jalan, atap, atau permukaan selalu memiliki perilaku identik. Jangan menampilkan air meresap melalui permukaan yang sedang dijadikan contoh, tetapi jangan pula membuat klaim bahwa semua air hujan di setiap kondisi tidak mungkin meresap.
 
 ### Urutan visual dan sinkronisasi narasi
 
 Audio final belum tersedia. Gunakan pemicu frasa berikut, bukan timestamp atau frame timing presisi.
 
-| Beat                                      | Kutipan/pemicu narasi                    | Visual yang dilihat penonton                                                                                                                                                                                                             | Aksi dan gerak                                                                                                                                                                                                                                                                                     | Titik keluar                                                                                                                                                                               |
-| ----------------------------------------- | ---------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| R1 — Limpasan di jalan                    | “Kalau hujan jatuh di jalan”             | Close-up rendah permukaan jalan beraspal saat hujan. Kamera melihat tekstur aspal basah, garis kemiringan jalan, dan tepi trotoar/kerb sebagai acuan arah.                                                                               | Tetesan hujan menghantam aspal dan membuat riak/percikan kecil. Lapisan air tipis berkumpul menjadi aliran dangkal yang bergerak mengikuti kemiringan permukaan menuju tepi jalan. Aspal dan kerb tetap diam. Hindari genangan besar atau banjir.                                                  | Saat narasi menyebut “atau atap”, arah aliran diagonal menjadi dasar match cut.                                                                                                            |
-| R2 — Limpasan di atap                     | “atau atap”                              | Match cut ke bidang atap miring dengan genteng atau penutup atap yang tersusun jelas. Arah aliran air pada layar mempertahankan arah gerak visual R1.                                                                                    | Hujan mengenai bidang atap. Air mengalir di atas permukaan penutup atap mengikuti kemiringan menuju lisplang/talang. Aliran dapat terbagi menjadi beberapa alur kecil mengikuti bentuk permukaan; air tidak bergerak menembus genteng atau masuk ke rongga atap.                                   | Kamera mendekat ke salah satu alur air ketika narator melanjutkan “airnya cenderung mengalir di permukaan”.                                                                                |
-| R3 — Air tetap di atas permukaan          | “airnya cenderung mengalir di permukaan” | Macro/close-up sangat rendah yang memperlihatkan lapisan air tipis di atas permukaan jalan atau atap. Tekstur material tetap tampak melalui air.                                                                                         | Kamera tracking sejajar permukaan mengikuti aliran. Aliran memperlihatkan perubahan kecepatan kecil karena kemiringan dan kontur, tetapi arahnya konsisten menuju bagian lebih rendah. Air tidak melompat, mengalir menanjak, atau berpindah tanpa sebab.                                          | Pada frasa “bukan meresap ke tanah”, kamera mulai membuka konteks permukaan melalui reveal geometri.                                                                                       |
-| R4 — Penegasan limpasan, bukan infiltrasi | “bukan meresap ke tanah”                 | Cutaway 3D dangkal pada contoh jalan tertutup: lapisan permukaan jalan, lapisan pendukung tepat di bawahnya, dan sedikit tanah di bawah/tepinya. Aliran air terlihat berada di atas permukaan jalan dan bergerak menyamping menuju tepi. | Kamera pull-back/arc kecil untuk memperlihatkan hubungan air dengan permukaan. Jangan membuat jalur air menembus aspal, jangan menampilkan panah infiltrasi, pori tanah berisi air, muka air tanah, akuifer, atau aliran bawah tanah. Tahan komposisi setelah permukaan dan arah limpasan terbaca. | Akhiri dengan aliran di permukaan yang bergerak keluar frame menuju tepi. Adegan [ESKALASI] dapat membuka proses air yang benar-benar meresap hanya saat frasa berikutnya mulai diucapkan. |
+| Beat | Kutipan/pemicu narasi | Visual yang dilihat penonton | Aksi dan gerak | Titik keluar |
+|------|----------------------|------------------------------|----------------|--------------|
+| R1 — Limpasan di jalan | "Kalau hujan jatuh di jalan" | Close-up rendah permukaan jalan beraspal saat hujan. Kamera melihat tekstur aspal basah, garis kemiringan jalan, dan tepi trotoar/kerb sebagai acuan arah. | Tetesan hujan menghantam aspal dan membuat riak/percikan kecil. Lapisan air tipis berkumpul menjadi aliran dangkal yang bergerak mengikuti kemiringan permukaan menuju tepi jalan. Aspal dan kerb tetap diam. Hindari genangan besar atau banjir. | Saat narasi menyebut "atau atap", arah aliran diagonal menjadi dasar match cut. |
+| R2 — Limpasan di atap | "atau atap" | Match cut ke bidang atap miring dengan genteng atau penutup atap yang tersusun jelas. Arah aliran air pada layar mempertahankan arah gerak visual R1. | Hujan mengenai bidang atap. Air mengalir di atas permukaan penutup atap mengikuti kemiringan menuju lisplang/talang. Aliran dapat terbagi menjadi beberapa alur kecil mengikuti bentuk permukaan; air tidak bergerak menembus genteng atau masuk ke rongga atap. | Kamera mendekat ke salah satu alur air ketika narator melanjutkan "airnya cenderung mengalir di permukaan". |
+| R3 — Air tetap di atas permukaan | "airnya cenderung mengalir di permukaan" | Macro/close-up sangat rendah yang memperlihatkan lapisan air tipis di atas permukaan jalan atau atap. Tekstur material tetap tampak melalui air. | Kamera tracking sejajar permukaan mengikuti aliran. Aliran memperlihatkan perubahan kecepatan kecil karena kemiringan dan kontur, tetapi arahnya konsisten menuju bagian lebih rendah. Air tidak melompat, mengalir menanjak, atau berpindah tanpa sebab. | Pada frasa "bukan meresap ke tanah", kamera mulai membuka konteks permukaan melalui reveal geometri. |
+| R4 — Penegasan limpasan, bukan infiltrasi | "bukan meresap ke tanah" | Cutaway 3D dangkal pada contoh jalan tertutup: lapisan permukaan jalan, lapisan pendukung tepat di bawahnya, dan sedikit tanah di bawah/tepinya. Aliran air terlihat berada di atas permukaan jalan dan bergerak menyamping menuju tepi. | Kamera pull-back/arc kecil untuk memperlihatkan hubungan air dengan permukaan. Jangan membuat jalur air menembus aspal, jangan menampilkan panah infiltrasi, pori tanah berisi air, muka air tanah, akuifer, atau aliran bawah tanah. Tahan komposisi setelah permukaan dan arah limpasan terbaca. | Akhiri dengan aliran di permukaan yang bergerak keluar frame menuju tepi. Adegan [ESKALASI] dapat membuka proses air yang benar-benar meresap hanya saat frasa berikutnya mulai diucapkan. |
 
 ### Spesifikasi aksi dan kamera
 
@@ -226,8 +226,8 @@ Audio final belum tersedia. Gunakan pemicu frasa berikut, bukan timestamp atau f
 - Dari hook ke R1: gunakan hard cut yang disengaja pada awal kutipan [REVEAL]. Pertahankan karakter hujan, palet atmosfer, dan kualitas material basah dari adegan sebelumnya, tetapi pindahkan fokus dari sumur ke permukaan jalan.
 - R1 ke R2: match cut arah gerak aliran dan komposisi diagonal. Nyatakan sebagai pergantian contoh visual, bukan perpindahan fisik air yang sama.
 - R2 ke R3: cut-in/close-up mengikuti aliran yang sudah terlihat; pertahankan arah screen direction.
-- R3 ke R4: reveal geometri dangkal ketika frasa “bukan meresap ke tanah” terdengar. Perubahan skala harus membantu menjelaskan posisi air di atas permukaan, bukan membuka mekanisme bagian berikutnya.
-- Transisi ke [ESKALASI]: pertahankan arah aliran menuju tepi sebagai titik sambung. Penampang tanah yang lebih luas dan proses infiltrasi baru boleh diperlihatkan saat narator mulai menyebut “Air yang meresap pun...”.
+- R3 ke R4: reveal geometri dangkal ketika frasa "bukan meresap ke tanah" terdengar. Perubahan skala harus membantu menjelaskan posisi air di atas permukaan, bukan membuka mekanisme bagian berikutnya.
+- Transisi ke [ESKALASI]: pertahankan arah aliran menuju tepi sebagai titik sambung. Penampang tanah yang lebih luas dan proses infiltrasi baru boleh diperlihatkan saat narator mulai menyebut "Air yang meresap pun...".
 
 ### Aset dan konstruksi 3D
 
@@ -252,7 +252,7 @@ Audio final belum tersedia. Gunakan pemicu frasa berikut, bukan timestamp atau f
 
 ### Audio dan timing
 
-- Kutipan narasi master tetap verbatim: “Kalau hujan jatuh di jalan atau atap, airnya cenderung mengalir di permukaan, bukan meresap ke tanah.”
+- Kutipan narasi master tetap verbatim: "Kalau hujan jatuh di jalan atau atap, airnya cenderung mengalir di permukaan, bukan meresap ke tanah."
 - Audio final belum tersedia. Jangan mencantumkan timestamp, frame number, atau durasi presisi per beat.
 - Pergantian R1–R4 mengikuti pemicu frasa pada tabel. Setelah audio final tersedia, sesuaikan panjang tiap gerak dan hold dengan ucapan aktual.
 - Jangan memotong atau mempercepat narasi agar cocok dengan animasi.
@@ -271,7 +271,7 @@ Referensi berikut hanya untuk memeriksa bentuk limpasan di atas jalan dan atap. 
 - Jangan menggambarkan air mengalir menanjak, menembus material tertutup, atau menghilang tanpa jalur yang terlihat.
 - Jangan menambahkan banjir, luapan ekstrem, saluran bawah tanah besar, pipa, sungai bawah tanah, muka air tanah, atau akuifer.
 - Jangan menampilkan proses infiltrasi pada beat ini; proses tersebut menjadi isi [ESKALASI].
-- Jangan menyimpulkan seluruh air hujan menjadi limpasan. Kata “cenderung” pada narasi harus tetap terjaga dalam visual dan staging.
+- Jangan menyimpulkan seluruh air hujan menjadi limpasan. Kata "cenderung" pada narasi harus tetap terjaga dalam visual dan staging.
 - Jangan menggunakan footage live-action, foto, diagram datar, billboard, atau komposit 2.5D sebagai visual final.
 - Semua visual final wajib berupa animasi 3D penuh di Blender 5.3.1.
 
@@ -284,7 +284,7 @@ Referensi berikut hanya untuk memeriksa bentuk limpasan di atas jalan dan atap. 
 - Render: render per shot/rentang agar shot yang gagal dapat diulang tanpa merender keseluruhan adegan.
 - Preview gerak: periksa frame awal, tengah, akhir, arah aliran, kontak air dengan permukaan, serta minimal tiga frame berurutan pada hujan/percikan untuk memeriksa flicker.
 
-## Status rancangan [REVEAL]
+### Status rancangan [REVEAL]
 
 - Rancangan visual: ditetapkan untuk tahap implementasi.
 - Urutan: jalan → atap → close-up aliran permukaan → cutaway dangkal penegasan.

@@ -101,16 +101,15 @@ Di pembangkit listrik tenaga uap, panas mengubah air menjadi uap. Uap mendorong 
 
 # Arahan visual:
 
-- Wajib 3D: semua elemen gerak dan animasi pada adegan ini harus dibuat dalam gaya 3D (Blender); animasi 2D atau 2,5D dilarang untuk adegan [REVEAL] ini.
-- Lingkungan ruang dalam generator 3D: ruang industri, material logam dan isolasi, pencahayaan alami dari buka atas, ruang terbuka tanpa dinding backdrop vertikal.
-- Magnet sebagai objek 3D batang/silinder dengan kutub utara (N) dan selatan (S) yang terbaca, berputar pada sumbunya; tidak dipaksa menjadi silinder tunggal tanpa detail kutub.
-- Gulungan kawat sebagai kerucutan kawat 3D yang melilit berkali-kali, volume nyata, tekstur isolasi kawat terbaca, tidak dipersatukan menjadi bidang datar 2D.
-- Garis medan magnet 3D sebagai visualisasi konseptual dari kutub N menuju S, berubah densitas/arah saat melewati gulungan kawat; bukan petir, percikan listrik, atau efek energi futuristik.
-- Gerak magnet berputar terhadap gulungan kawat; gulungan kawat tetap dalam posisi relatif terhadap magnet yang berputar.
-- Kamera: close-up pada area magnet dan gulungan, dolly lembut mengikuti gerak putar magnet, hindari orbit atau rotasi kamera berlebihan.
-- Tidak ada petir, percikan listrik, ledakan, atau visual energi futuristik yang memberi kesan keliru tentang induksi elektromagnetik.
-- Tidak ada diagram 2D, gambar datar, footage, atau komposit foto sebagai pengganti adegan final 3D.
-- Semua objek, material, simulasi medan magnet, gerak magnet, dan kamera dibuat sebagai geometri dan animasi 3D Blender dengan gaya fotorealistik dan skala konsisten.
+- Lingkungan ruang dalam generator 3D: ruang industri terbuka, dinding dan lantai baja dengan permukaan kusut halus, material logam abu-abu gelap dengan lapisan isolasi hitam pada bagian dinding, pencahayaan alami dari buka atas (skylight) yang menciptakan bayangan lembut, tidak ada dinding backdrop vertikal, ruang terbuka tanpa batas geometri terlihat dari kamera.
+- Magnet sebagai objek 3D batang berukuran sekitar 1,2 meter, terdiri dari dua blok terpisah (utara dan selatan) yang digabungkan, tidak satu silinder tunggal. Kutub utara berwarna merah tua dan kutub selatan berwarna biru tua, masing-masing diberi label N dan S yang terbaca. Magnet diletakkan pada sumbu putar horizontal di tengah frame.
+- Gulungan kawat sebagai kerucutan kawat 3D dengan volume nyata, kawat berukuran tipis melilit sekitar kerangka silinder sekitar 30 kali, tekstur isolasi kawat berwarna kuning keemasan terbaca pada setiap lilitan, tidak dipersatukan menjadi bidang datar 2D. Gulungan diletakkan tetap pada posisi relatif terhadap magnet.
+- Garis medan magnet 3D sebagai visualisasi konseptual: garis halus yang keluar dari kutub N menuju kutub S, bentuk busur di sekitar magnet, garis berubah densitas dan arah saat melewati gulungan kawat (lebih rapat di dekat kutub, lebih longgar di daerah tengah), warna hijau lembut dengan opacity 60%, bukan petir, percikan listrik, atau efek energi futuristik.
+- Gerak animasi: magnet berputar pada sumbunya dengan kecepatan konstan 15 derajat per detik, berarah searah jarum jam. Gulungan kawat tetap diam dalam posisi relatif. Saat magnet berputar, garis medan magnet mengikuti rotasi dan berubah densitas saat melewati lilitan kawat, menunjukkan perubahan fluks magnetik.
+- Kamera: close-up pada area magnet dan gulungan (jarak kamera sekitar 2 meter dari objek), dolly lembut mengikuti gerak putar magnet dari kanan ke kiri selama 4 detik, hindari orbit atau rotasi kamera berlebihan. Kamera tetap fokus pada titik sentuhan antara kutub magnet dan sisi gulungan kawat.
+- Pencahayaan: pencahayaan industri alami dari buka atas dengan intensitas sedang, bayangan jatuh dari magnet dan gulungan jatuh ke lantai baja, pantulan lembut pada permukaan logam magnet dan isolasi kawat. Tidak ada cahaya berkilauan atau efek energi.
+- Transisi: adegan diawali dengan magnet sudah berputar dan garis medan sudah terlihat, diakhiri dengan hard cut ke adegan [RE-HOOK] setelah narasi menyebutkan "induksi elektromagnetik".
+- Semua objek, material, simulasi garis medan magnet, gerak magnet, dan kamera dibuat sebagai geometri dan animasi 3D Blender dengan gaya fotorealistik dan skala konsisten.
 - Format vertikal 9:16.
 
 [RE-HOOK]
