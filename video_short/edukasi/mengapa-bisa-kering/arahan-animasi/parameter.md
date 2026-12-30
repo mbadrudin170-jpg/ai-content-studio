@@ -6,9 +6,9 @@ Status: T = tetap, C = contoh, A = asumsi, ? = belum diputuskan
 
 | ID     | Shot  | Parameter              | Nilai              | Status |
 | ------ | ----- | ---------------------- | ------------------ | ------ |
-| CAM-01 | H-S01 | Posisi awal (X, Y, Z)  | (-4.0, -5.0, 0.4)  | A      |
-| CAM-02 | H-S01 | Posisi akhir (X, Y, Z) | (0.0, 0.0, -2.2)   | A      |
-| CAM-03 | H-S01 | Lensa                  | 24 mm              | A      |
+| CAM-01 | H-S01 | Posisi awal (X, Y, Z)  | (-4.0, -5.0, 0.4)  | T      |
+| CAM-02 | H-S01 | Posisi akhir (X, Y, Z) | (0.0, 0.0, -2.2)   | T      |
+| CAM-03 | H-S01 | Lensa                  | 24 mm              | T      |
 | CAM-04 | R-S01 | Posisi awal (X, Y, Z)  | (tidak ditentukan) | ?      |
 | CAM-05 | R-S02 | Posisi awal (X, Y, Z)  | (tidak ditentukan) | ?      |
 | CAM-06 | R-S03 | Posisi awal (X, Y, Z)  | (tidak ditentukan) | ?      |
@@ -18,24 +18,25 @@ Status: T = tetap, C = contoh, A = asumsi, ? = belum diputuskan
 
 | ID     | Objek           | Parameter         | Nilai       | Status |
 | ------ | --------------- | ----------------- | ----------- | ------ |
-| UKR-01 | Bibir sumur     | Tinggi            | 0.8 m       | A      |
-| UKR-02 | Sumur           | Kedalaman         | 3.0 m       | A      |
-| UKR-03 | Kamera (fase 2) | Posisi Z          | 1.3–1.5 m   | A      |
-| UKR-04 | Kamera (fase 4) | Posisi Z akhir    | -2.2 m      | A      |
-| UKR-05 | Tanah           | Displace strength | 0.02–0.05 m | A      |
+| UKR-01 | Bibir sumur     | Tinggi            | 0.8 m       | T      |
+| UKR-02 | Sumur           | Kedalaman         | 3.0 m       | T      |
+| UKR-03 | Kamera (fase 2) | Posisi Z          | 1.3–1.5 m   | T      |
+| UKR-04 | Kamera (fase 4) | Posisi Z akhir    | -2.2 m      | T      |
+| UKR-05 | Tanah           | Displace strength | 0.02–0.05 m | T      |
 
 ## Koordinat kamera dan objek
 
-| ID     | Objek/kamera       | X     | Y     | Z     | Arti dalam bahasa biasa                                    | Status |
+| ID     | Objek/kamera       | X     | Y     | Z     | Trti dalam bahasa biasa                                    | Status |
 | ------ | ------------------ | ----- | ----- | ----- | ---------------------------------------------------------- | ------ |
-| CAM-01 | Kamera pembuka     | -4.0  | -5.0  | 0.4   | Rendah, di sisi depan-kiri sumur, menampilkan wide shot    | A      |
-| CAM-02 | Kamera akhir       | 0.0   | 0.0   | -2.2  | Dasar sumur, sumbu tengah, menghadap ke atas               | A      |
-| CAM-03 | Lensa kamera       | 24    | mm    | —     | Lensa wide untuk frame 9:16, menangkap sumur dan lingkungan| A      |
-| UKR-01 | Bibir sumur        | 0.0   | 0.0   | 0.8   | Tinggi bibir di atas permukaan tanah                       | A      |
-| UKR-02 | Dasar sumur        | 0.0   | 0.0   | -2.2  | Kedalaman dasar dari bibir sumur                           | A      |
-| UKR-03 | Mulut sumur        | 0.0   | 0.0   | 0.8   | Pusat lubang sumur di atas                                 | A      |
-| UKR-04 | Tanah halaman      | —     | —     | 0.0   | Permukaan tanah datar di sekitar sumur                     | A      |
-| UKR-05 | CUTAWAY_SOIL       | 1.5   | -2.0  | -1.0  | Volume tanah terpuka di sisi sumur untuk reveal            | A      |
+| CAM-01 | Kamera pembuka     | -4.0  | -5.0  | 0.4   | Rendah, di sisi depan-kiri sumur, menampilkan wide shot    | T      |
+| CAM-02 | Kamera akhir       | 0.0   | 0.0   | -2.2  | Dasar sumur, sumbu tengah, menghadap ke atas               | T      |
+| CAM-03 | Lensa kamera       | 24    | mm    | —     | Lensa wide untuk frame 9:16, menangkap sumur dan lingkungan| T      |
+| UKR-01 | Bibir sumur        | 0.0   | 0.0   | 0.8   | Tinggi bibir di atas permukaan tanah                       | T      |
+| UKR-02 | Dasar sumur        | 0.0   | 0.0   | -2.2  | Kedalaman dasar dari bibir sumur                           | T      |
+| UKR-03 | Mulut sumur        | 0.0   | 0.0   | 0.8   | Pusat lubang sumur di atas                                 | T      |
+| UKR-04 | Tanah halaman      | —     | —     | 0.0   | Permukaan tanah datar di sekitar sumur                     | T      |
+| UKR-05 | CUTAWAY_SOIL       | 1.5   | -2.0  | -1.0  | Volume tanah terpuka di sisi sumur untuk reveal            | T      |
+| UKR-06 | Rumah latar belakang | 0.0 | 4.0   | 0.5   | Di sisi belakang sumur, di atas tanah, tidak mencolok      | T      |
 
 ## Warna
 
@@ -44,16 +45,16 @@ Status: T = tetap, C = contoh, A = asumsi, ? = belum diputuskan
 | WRN-01 | Dinding sumur dan bibir    | #7A7A7A hingga #5A5A5A                               |
 | WRN-02 | Tanah halaman basah        | #8F4838, #B57060, #3D1A12                            |
 | WRN-03 | Tepi lumpur basah          | #4A1E15 hingga #632A1E                               |
-| WRN-04 | Air limpasan tipis         | #DFB9B0 hingga #C7998E                               |
+| WRN-04 | Tir limpasan tipis         | #DFB9B0 hingga #C7998E                               |
 | WRN-05 | Dinding beton bagian dalam | #7A7A7A hingga #5A5A5A                               |
 | WRN-06 | Dasar sumur basah          | #7A7A7A hingga #5A5A5A, #4A4A4A (basah)              |
 | WRN-07 | Tanah dangkal cutaway      | #8F4838, #632A1E, #B57060                            |
 | WRN-08 | Jalan beraspal tertutup    | Coklat abu-abu gelap                                 |
-| WRN-09 | Air limpasan jalan         | #DFB9B0 hingga #C7998E                               |
-| WRN-10 | Kerb/trotoar               | Abu-abu kehitaman                                    |
+| WRN-09 | Tir limpasan jalan         | #DFB9B0 hingga #C7998E                               |
+| WRN-10 | Kerb/trotoar               | Tbu-abu kehitaman                                    |
 | WRN-11 | Genteng Plentong Bulat     | Terakota matte, merah bata hingga oranye kecokelatan |
-| WRN-12 | Air di permukaan atap      | #DFB9B0                                              |
-| WRN-13 | Lapisan pendukung jalan    | Abu-abu kehitaman                                    |
+| WRN-12 | Tir di permukaan atap      | #DFB9B0                                              |
+| WRN-13 | Lapisan pendukung jalan    | Tbu-abu kehitaman                                    |
 | WRN-14 | Tanah konseptual cutaway   | #8F4838                                              |
 | WRN-15 | Langit dasar               | #5A7A8A                                              |
 | WRN-16 | Bayangan awan              | #1A2A3A                                              |
@@ -62,6 +63,7 @@ Status: T = tetap, C = contoh, A = asumsi, ? = belum diputuskan
 | WRN-19 | Pantulan atmosfer dingin   | #2A3A4A                                              |
 | WRN-20 | Genangan air di tanah      | #8B6B4F                                              |
 | WRN-21 | Kerikil tanah              | #2F2F2F                                              |
+| WRN-22 | Rumah latar belakang       | #4A3A2A                                              |
 
 ## Roughness
 
@@ -70,15 +72,15 @@ Status: T = tetap, C = contoh, A = asumsi, ? = belum diputuskan
 | RGH-01 | Dinding sumur dan bibir    | 0.60–0.80                             |
 | RGH-02 | Tanah halaman basah        | 0.08–0.55                             |
 | RGH-03 | Tepi lumpur basah          | 0.15–0.30                             |
-| RGH-04 | Air limpasan tipis         | 0.02–0.05                             |
+| RGH-04 | Tir limpasan tipis         | 0.02–0.05                             |
 | RGH-05 | Dinding beton bagian dalam | 0.60–0.80                             |
 | RGH-06 | Dasar sumur basah          | 0.30–0.45 (basah), 0.55–0.65 (kering) |
 | RGH-07 | Tanah dangkal cutaway      | 0.45–0.55                             |
 | RGH-08 | Jalan beraspal tertutup    | 0.50–0.65                             |
-| RGH-09 | Air limpasan jalan         | 0.02–0.05                             |
+| RGH-09 | Tir limpasan jalan         | 0.02–0.05                             |
 | RGH-10 | Kerb/trotoar               | 0.60–0.70                             |
 | RGH-11 | Genteng Plentong Bulat     | 0.45–0.55                             |
-| RGH-12 | Air di permukaan atap      | 0.03                                  |
+| RGH-12 | Tir di permukaan atap      | 0.03                                  |
 | RGH-13 | Lapisan pendukung jalan    | 0.55–0.65                             |
 | RGH-14 | Tanah konseptual cutaway   | 0.45–0.55                             |
 
