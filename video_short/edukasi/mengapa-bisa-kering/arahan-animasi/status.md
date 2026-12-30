@@ -4,13 +4,13 @@ Diperbarui: (belum ditentukan)
 
 ## Checklist
 
-| Tahap                     | Scene 01 | Scene 02 |
-| ------------------------- | -------- | -------- |
-| Rancangan                 | [x]      | [x]      |
-| Referensi/model diperiksa | [ ]      | [ ]      |
-| Implementasi              | [ ]      | [ ]      |
-| Preview gerak             | [ ]      | [ ]      |
-| QA visual                 | [ ]      | [ ]      |
+| Tahap                     | Scene 01 | Scene 02 | Scene 03 | Scene 04 | Scene 05 | Scene 06 |
+| ------------------------- | -------- | -------- | -------- | -------- | -------- | -------- |
+| Rancangan                 | [x]      | [x]      | [x]      | [x]      | [x]      | [x]      |
+| Referensi/model diperiksa | [ ]      | [ ]      | [ ]      | [ ]      | [ ]      | [ ]      |
+| Implementasi              | [ ]      | [ ]      | [ ]      | [ ]      | [ ]      | [ ]      |
+| Preview gerak             | [ ]      | [ ]      | [ ]      | [ ]      | [ ]      | [ ]      |
+| QA visual                 | [ ]      | [ ]      | [ ]      | [ ]      | [ ]      | [ ]      |
 
 ## Audio dan timing
 
@@ -23,6 +23,13 @@ Diperbarui: (belum ditentukan)
 | atau atap                              | (detik) | (detik) | (detik)         |
 | airnya cenderung mengalir di permukaan | (detik) | (detik) | (detik)         |
 | bukan meresap ke tanah.                | (detik) | (detik) | (detik)         |
+| Air yang meresap pun masih harus melewati lapisan tanah dan batuan | (detik) | (detik) | (detik)         |
+| Air tanah juga terus diambil lewat sumur | (detik) | (detik) | (detik)         |
+| Kalau pengambilannya lebih cepat daripada air yang masuk kembali | (detik) | (detik) | (detik)         |
+| tinggi air tanah bisa turun sampai airnya tidak lagi terjangkau dari sumur | (detik) | (detik) | (detik)         |
+| Jadi, hujan deras tidak menjamin sumur langsung terisi | (detik) | (detik) | (detik)         |
+| Yang menentukan juga berapa banyak air yang meresap | (detik) | (detik) | (detik)         |
+| seberapa cepat cadangan terisi, dan seberapa banyak air yang diambil | (detik) | (detik) | (detik)         |
 
 ## Konflik terbuka
 

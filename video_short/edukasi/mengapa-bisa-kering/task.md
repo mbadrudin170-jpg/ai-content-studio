@@ -74,8 +74,8 @@ Produksi media, editing, caption final, dan publikasi dilakukan terpisah sesuai 
 
 ## Catatan sinkronisasi — 30 Desember 2026
 
-- Pindahkan `template/00-umum.md`, `template/scene.md`, `template/parameter.md`, `template/status.md` ke `templates/` sesuai aturan skill `desain-animasi` (templates: `templates/00-umum.md`, `templates/scene.md`, `templates/parameter.md`, `templates/status.md`).
-- Update referensi di `templates/scene.md` (baris 3, 104): `00-umum.md` → `templates/00-umum.md`, `parameter.md` → `templates/parameter.md`.
+- Pindahkan `template/00-umum.md`, `template/scene-01.md`, `template/scene-02.md`, `template/scene-03.md`, `template/scene-04.md`, `template/scene-05.md`, `template/scene-06.md`, `template/parameter.md`, `template/status.md` ke `templates/` sesuai aturan skill `desain-animasi` (templates: `templates/00-umum.md`, `templates/scene-01.md`, `templates/scene-02.md`, `templates/scene-03.md`, `templates/scene-04.md`, `templates/scene-05.md`, `templates/scene-06.md`, `templates/parameter.md`, `templates/status.md`).
+- Update referensi di `templates/scene-01.md` hingga `templates/scene-06.md` (baris 3): `00-umum.md` → `templates/00-umum.md`, `parameter.md` → `templates/parameter.md`.
 - Update referensi di `task.md` (baris 37-38, 61-64): `template/` → `templates/`.
 - Folder `template/` sekarang kosong dan tidak digunakan; `_` tidak ada di topik ini.
 
