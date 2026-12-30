@@ -19,8 +19,12 @@ Turbin hanya berputar.
 - Putar bilah seluruh turbin secara halus dan konsisten pada poros hub. Berikan sedikit variasi fase putaran antarturbin agar ladang tidak terlihat bergerak serempak seperti salinan identik. Jangan membuat bilah berputar acak, tersentak, atau terlalu cepat.
 - Gambarkan laut terbuka dengan gelombang yang bergerak alami dan variasi permukaan air yang realistis. Di sekitar fondasi turbin yang dekat kamera, tampilkan buih putih dan percikan kecil ketika gelombang menyentuh struktur. Jangan membuat laut seperti badai atau ledakan.
 - Gunakan material baja dan cat putih dengan detail permukaan realistis, pantulan cahaya alami, serta variasi warna laut yang halus.
-- Gunakan langit biru alami pada siang hari dengan gradasi halus: lebih muda dan sedikit pucat di dekat cakrawala, lalu semakin biru dan sedikit lebih pekat ke bagian atas frame. Hindari warna biru datar yang seragam.
-- Tambahkan awan putih tipis yang tersebar tidak merata serta beberapa kelompok awan putih keabu-abuan yang lebih tebal dan lembut. Sisakan area langit biru yang luas; awan tidak boleh menutupi seluruh langit atau membentuk suasana badai.
+- Bangun langit sebagai lingkungan atmosfer terbuka 360° yang menyelimuti seluruh ladang turbin, bukan sebagai plane vertikal, dinding backdrop, cyclorama studio, atau bidang datar di belakang objek.
+- Gunakan World Sky/atmosfer prosedural atau sky dome berukuran sangat besar dengan horizon laut yang menyatu alami. Jika menggunakan dome, pastikan batas, tepi, sambungan, atau lengkung dome tidak pernah terlihat dari kamera.
+- Pertahankan langit biru alami pada siang hari dengan gradasi halus: lebih muda dan sedikit pucat di dekat cakrawala, lalu semakin biru dan sedikit lebih pekat ke bagian atas frame. Hindari warna biru datar yang seragam.
+- Bentuk awan sebagai massa volumetrik 3D yang tersebar pada beberapa lapisan dan kedalaman, bukan satu lembar awan atau satu dinding awan vertikal. Sisakan celah langit biru yang luas dan variasi jarak awan.
+- Tambahkan awan putih tipis yang tersebar tidak merata serta beberapa kelompok awan putih keabu-abuan yang lebih tebal dan lembut. Awan tidak boleh menutupi seluruh langit atau membentuk suasana badai.
+- Pastikan langit tetap terbuka melewati cakrawala ke segala arah yang terlihat. Jangan menampilkan garis batas lingkungan, tepi geometri, atau perubahan mendadak seperti latar studio.
 - Gunakan pencahayaan siang yang cerah tetapi natural. Pantulan warna langit pada laut harus masuk akal, tanpa mengubah warna putih menara atau kuning transition piece.
 - Mulai dengan wide shot yang langsung memperlihatkan kepadatan ladang turbin. Dalam satu pandangan harus terlihat banyak turbin berjejer, bukan hanya satu turbin terisolasi.
 - Gerakkan kamera perlahan menyusuri arah barisan dan sedikit masuk lebih dalam ke ladang turbin. Pertahankan banyak turbin tetap terlihat sepanjang gerakan; jangan melakukan push-in hingga hanya satu turbin memenuhi frame.
@@ -48,7 +52,9 @@ Turbin hanya berputar.
 - Setelah keluaran generator diperlihatkan, gunakan kabel sebagai penghubung visual menuju hasil akhirnya. Kamera mengikuti jalur kabel sebentar, lalu gunakan match cut menuju kabel yang mengarah ke lingkungan rumah.
 - Pada bagian hook ini, jangan memperlihatkan urutan teknis jaringan transmisi, gardu induk, atau proses transformator. Detail penyaluran listrik akan dijelaskan pada bagian [BUKTI], tepat ketika narasi membahas kabel dan transformator.
 - Jangan menggambarkan listrik berpindah langsung tanpa kabel atau infrastruktur penyaluran. Kabel yang terlihat berfungsi sebagai penghubung visual, bukan penjelasan lengkap jaringan listrik.
-- Ketika narator menyebut lampu di rumah, tampilkan rumah tiga dimensi yang realistis. Kamera bergerak mendekati salah satu jendela dan memperlihatkan lampu di dalam rumah menyala dengan cahaya kuning hangat.
+- Ketika narator menyebut lampu di rumah, tampilkan rumah tiga dimensi yang realistis di dalam lingkungan luar ruang yang benar-benar terbuka. Kamera bergerak mendekati salah satu jendela dan memperlihatkan lampu di dalam rumah menyala dengan cahaya kuning hangat.
+- Jika langit masuk ke komposisi rumah, bangun sebagai kelanjutan atmosfer 360° dengan horizon dan kedalaman lingkungan yang alami; jangan tempatkan plane vertikal, tembok latar, backdrop studio, atau batas dome di belakang rumah.
+- Lingkungan sekitar rumah harus memiliki kedalaman ruang yang wajar—permukaan tanah, halaman, dan elemen jauh yang relevan—tanpa membentuk dinding geometri lurus yang menutup cakrawala. Jangan menambahkan bangunan atau objek yang mengganggu fokus pada jendela bercahaya.
 - Lampu tidak langsung menyala sejak awal. Perubahan pencahayaan harus terjadi setelah visualisasi jalur listrik mencapai lingkungan rumah.
 - Gunakan pencahayaan interior yang natural. Cahaya lampu cukup menerangi sebagian ruangan dan terlihat dari jendela tanpa membuat seluruh rumah bercahaya berlebihan.
 - Akhiri dengan close-up atau medium shot rumah dengan lampu yang sudah menyala. Tahan sebentar agar hubungan antara generator dan hasil akhirnya dapat dipahami penonton.
