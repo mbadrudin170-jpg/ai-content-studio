@@ -20,6 +20,11 @@ Turbin hanya berputar.
 - Kecepatan sudut masing-masing turbin harus konstan dari awal hingga akhir shot dan tetap sama setiap kali turbin yang sama muncul kembali, termasuk saat kamera mendekati turbin utama dan ketika tampilan berlanjut ke nacelle/cutaway. Turbin yang sejak awal ditetapkan cepat harus tetap cepat; turbin yang ditetapkan sedang harus tetap sedang.
 - Jangan mempercepat, memperlambat, atau mengubah kategori kecepatan pada turbin individual selama rangkaian hook. Gunakan rotasi yang halus dan kontinu tanpa tersentak.
 - Berikan sedikit perbedaan fase awal antarturbin agar bilah tidak terlihat bergerak serempak seperti salinan identik. Variasi fase tidak boleh mengubah kecepatan rotasi masing-masing turbin.
+- Pada setiap turbin, ketiga bilah harus menjadi satu kesatuan rotor: jarak sudut antarbilah tetap 120 derajat dan seluruh bilah berputar bersama pada kecepatan sudut yang sama. Jangan menganimasikan bilah secara independen atau membuat salah satu bilah tertinggal.
+- Tetapkan turbin utama yang menjadi tujuan kamera pada kategori kecepatan sedang sejak pertama terlihat. Beberapa turbin latar boleh ditetapkan cepat, sedangkan turbin lain sedang. Kategori ini harus konsisten untuk setiap turbin sepanjang seluruh kemunculannya.
+- Gunakan rotasi konstan (linear) pada poros hub untuk mempertahankan kecepatan tetap. Perbedaan cepat dan sedang hanya ditentukan oleh nilai kecepatan awal tiap turbin, bukan oleh perubahan akselerasi selama shot.
+- Gerak mekanis harus terhubung: hub dan rotor bilah berputar pada sumbu yang sama; pada cutaway direct-drive, poros utama meneruskan putaran ke rotor generator. Stator, rangka nacelle, rumah generator, dan bantalan luar tetap diam. Jangan membuat komponen terkait bergerak dengan keyframe independen yang dapat menyebabkan ketidaksinkronan.
+- Batasi gerak kamera pada lintasan yang terkontrol: wide shot menyusuri barisan turbin, dolly-in lembut menuju turbin utama, lalu pendekatan menuju nacelle dan cutaway. Hindari orbit atau rotasi kamera berlebihan yang mengaburkan hubungan mekanis. Saat kamera mendekat, pertahankan turbin utama dalam framing dan jangan mengubah kecepatan putarannya.
 - Gambarkan laut terbuka dengan gelombang yang bergerak alami dan variasi permukaan air yang realistis. Di sekitar fondasi turbin yang dekat kamera, tampilkan buih putih dan percikan kecil ketika gelombang menyentuh struktur. Jangan membuat laut seperti badai atau ledakan.
 - Gunakan material baja dan cat putih dengan detail permukaan realistis, pantulan cahaya alami, serta variasi warna laut yang halus.
 - Bangun langit sebagai lingkungan atmosfer terbuka 360° yang menyelimuti seluruh ladang turbin, bukan sebagai plane vertikal, dinding backdrop, cyclorama studio, atau bidang datar di belakang objek.
@@ -41,7 +46,7 @@ Turbin hanya berputar.
 
 # Arahan visual:
 
-- Lanjutkan dari komposisi terakhir shot turbin sebelumnya. Pertahankan desain turbin, posisi objek, warna, pencahayaan, kondisi laut, dan arah perputaran bilah.
+- Lanjutkan dari komposisi terakhir shot turbin sebelumnya. Pertahankan desain turbin, posisi objek, warna, pencahayaan, kondisi laut, arah perputaran bilah, serta kecepatan sudut tetap setiap turbin. Turbin utama tetap berada pada kategori sedang; jangan mengubahnya menjadi cepat atau lambat ketika kamera mendekat.
 - Pertahankan tanda tanya 3D kuning sebagai elemen pembuka rasa penasaran. Setelah terlihat jelas, tanda tanya perlahan mengecil dan menghilang ketika kamera mulai mendekati turbin utama.
 - Mulai dengan memperlihatkan hub dan bilah turbin yang terus berputar. Kamera melakukan dolly-in menuju nacelle di puncak menara.
 - Ketika kamera mendekati nacelle, tampilkan bagian dalamnya melalui teknik cutaway 3D. Perubahan harus terlihat seperti kamera menembus atau membuka bagian penutup mesin secara sinematik, bukan seluruh nacelle menghilang.
