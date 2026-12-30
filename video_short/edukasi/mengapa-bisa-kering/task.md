@@ -34,8 +34,8 @@ Status menggambarkan penyelesaian pekerjaan dokumen/keputusan sesuai kriteria sk
 | `T04` | Draf, rekomendasi, dan audit naskah master | **SELESAI** | naskah.md final memuat hook, konteks, reveal, eskalasi, bukti, dan penutup.                                          |
 | `T05` | Konsep audio dan keputusan voice           | **SELESAI** | konsep-audio.md memuat kebutuhan suara dan arahan pembawaan topik.                                                   |
 | `T06` | Penyiapan input TTS                        | **SELESAI** | Input TTS Google AI Studio dan ElevenLabs disiapkan; catatan sebelumnya menyatakan narasi sinkron dengan master.     |
-| `T07` | Penyusunan storyboard                      | **SELESAI** | generate-video/00-umum.md, scene.md, parameter.md, status.md disiapkan sebagai storyboard tertulis sesuai template.   |
-| `T08` | Penyusunan arahan animasi/audio            | **SELESAI** | generate-video/scene.md dan parameter.md disiapkan sebagai arahan gerak dan audio pendukung sesuai template.           |
+| `T07` | Penyusunan storyboard                      | **SELESAI** | generate-video/00-umum.md, scene.md, parameter.md, status.md disiapkan sebagai storyboard tertulis sesuai template.  |
+| `T08` | Penyusunan arahan animasi/audio            | **SELESAI** | generate-video/scene.md dan parameter.md disiapkan sebagai arahan gerak dan audio pendukung sesuai template.         |
 | `T16` | Metadata publikasi                         | **SELESAI** | metadata-publikasi.md dan caption-draf.md disiapkan; posisi caption Shorts mengikuti standar 30–40% bagian terbawah. |
 
 ## Aturan Status

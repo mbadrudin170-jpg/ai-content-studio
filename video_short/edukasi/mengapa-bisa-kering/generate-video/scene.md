@@ -28,15 +28,15 @@ Membangun kontras yang langsung terbaca: hujan deras sedang membasahi lingkungan
 
 ## Material dan cahaya
 
-| Bagian                    | Warna (ID)      | Roughness (ID) | Catatan                                        |
-| ------------------------- | --------------- | -------------- | ---------------------------------------------- |
-| Dinding sumur dan bibir   | WRN-01 (#7A7A7A hingga #5A5A5A) | RGH-01 (0.60–0.80) | Variasi terkelupas melalui Noise Texture, area terkelupas dengan bintik #3D2B1F dan retak kecil |
-| Tanah halaman basah       | WRN-02 (#8F4838, #B57060, #3D1A12) | RGH-02 (0.08–0.55 dinamis) | Multi-skala Noise Texture, bump berlapis 2 lapis |
-| Tepi lumpur basah         | WRN-03 (#4A1E15 hingga #632A1E) | RGH-03 (0.15–0.30) | Shader mask, bukan objek 3D terpisah |
-| Air limpasan tipis        | WRN-04 (#DFB9B0 hingga #C7998E) | RGH-04 (0.02–0.05) | Transparan/transmisif tipis, riak hujan mikro Voronoi |
-| Dinding beton bagian dalam | WRN-05 (#7A7A7A hingga #5A5A5A) | RGH-05 (0.60–0.80) | Gradasi gelap menuju bagian dalam |
-| Dasar sumur basah         | WRN-06 (#7A7A7A hingga #5A5A5A, #4A4A4A basah) | RGH-06 (0.30–0.45 basah, 0.55–0.65 kering) | Refleksi lembut air hujan |
-| Tanah dangkal cutaway     | WRN-07 (#8F4838, #632A1E, #B57060) | RGH-07 (0.45–0.55) | Volume 3D dengan ketebalan nyata |
+| Bagian                     | Warna (ID)                                     | Roughness (ID)                             | Catatan                                                                                         |
+| -------------------------- | ---------------------------------------------- | ------------------------------------------ | ----------------------------------------------------------------------------------------------- |
+| Dinding sumur dan bibir    | WRN-01 (#7A7A7A hingga #5A5A5A)                | RGH-01 (0.60–0.80)                         | Variasi terkelupas melalui Noise Texture, area terkelupas dengan bintik #3D2B1F dan retak kecil |
+| Tanah halaman basah        | WRN-02 (#8F4838, #B57060, #3D1A12)             | RGH-02 (0.08–0.55 dinamis)                 | Multi-skala Noise Texture, bump berlapis 2 lapis                                                |
+| Tepi lumpur basah          | WRN-03 (#4A1E15 hingga #632A1E)                | RGH-03 (0.15–0.30)                         | Shader mask, bukan objek 3D terpisah                                                            |
+| Air limpasan tipis         | WRN-04 (#DFB9B0 hingga #C7998E)                | RGH-04 (0.02–0.05)                         | Transparan/transmisif tipis, riak hujan mikro Voronoi                                           |
+| Dinding beton bagian dalam | WRN-05 (#7A7A7A hingga #5A5A5A)                | RGH-05 (0.60–0.80)                         | Gradasi gelap menuju bagian dalam                                                               |
+| Dasar sumur basah          | WRN-06 (#7A7A7A hingga #5A5A5A, #4A4A4A basah) | RGH-06 (0.30–0.45 basah, 0.55–0.65 kering) | Refleksi lembut air hujan                                                                       |
+| Tanah dangkal cutaway      | WRN-07 (#8F4838, #632A1E, #B57060)             | RGH-07 (0.45–0.55)                         | Volume 3D dengan ketebalan nyata                                                                |
 
 - Cahaya: Backlight atau sidelight secukupnya agar volume awan dan partikel hujan terbaca, gradasi cahaya alami dari mulut menuju dasar sumur.
 - Larangan atmosfer: Tidak menggunakan volumetric tebal, tidak menggunakan glare atau glow berlebihan, tidak menggunakan color grade bencana, hujan tidak boleh berubah menjadi badai ekstrem, banjir, atau kilat dramatis.
@@ -129,15 +129,15 @@ Memperlihatkan bahwa hujan yang mengenai permukaan tertutup seperti jalan berasp
 
 ## Material dan cahaya
 
-| Bagian                    | Warna (ID)      | Roughness (ID) | Catatan                                        |
-| ------------------------- | --------------- | -------------- | ---------------------------------------------- |
-| Jalan beraspal tertutup   | WRN-08 (coklat abu-abu gelap) | RGH-08 (0.50–0.65) | Bump halus untuk tekstur butiran aspal, wetness meningkatkan kilau secara selektif |
-| Air limpasan jalan        | WRN-09 (#DFB9B0 hingga #C7998E) | RGH-09 (0.02–0.05) | Tanpa normal/bump, memantulkan langit mendung secara halus |
-| Kerb/trotoar              | WRN-10 (abu-abu kehitaman) | RGH-10 (0.60–0.70) | — |
-| Genteng Plentong Bulat    | WRN-11 (terakota matte, merah bata hingga oranye kecokelatan) | RGH-11 (0.45–0.55) | Profil gelombang S, tidak menggunakan glazur atau kilap berlebihan, belang gelap alami |
-| Air di permukaan atap     | WRN-12 (#DFB9B0) | RGH-12 (0.03) | Permukaan relatif rata, tidak menembus atau merembes |
-| Lapisan pendukung jalan   | WRN-13 (abu-abu kehitaman) | RGH-13 (0.55–0.65) | — |
-| Tanah konseptual cutaway  | WRN-14 (#8F4838) | RGH-14 (0.45–0.55) | — |
+| Bagian                   | Warna (ID)                                                    | Roughness (ID)     | Catatan                                                                                |
+| ------------------------ | ------------------------------------------------------------- | ------------------ | -------------------------------------------------------------------------------------- |
+| Jalan beraspal tertutup  | WRN-08 (coklat abu-abu gelap)                                 | RGH-08 (0.50–0.65) | Bump halus untuk tekstur butiran aspal, wetness meningkatkan kilau secara selektif     |
+| Air limpasan jalan       | WRN-09 (#DFB9B0 hingga #C7998E)                               | RGH-09 (0.02–0.05) | Tanpa normal/bump, memantulkan langit mendung secara halus                             |
+| Kerb/trotoar             | WRN-10 (abu-abu kehitaman)                                    | RGH-10 (0.60–0.70) | —                                                                                      |
+| Genteng Plentong Bulat   | WRN-11 (terakota matte, merah bata hingga oranye kecokelatan) | RGH-11 (0.45–0.55) | Profil gelombang S, tidak menggunakan glazur atau kilap berlebihan, belang gelap alami |
+| Air di permukaan atap    | WRN-12 (#DFB9B0)                                              | RGH-12 (0.03)      | Permukaan relatif rata, tidak menembus atau merembes                                   |
+| Lapisan pendukung jalan  | WRN-13 (abu-abu kehitaman)                                    | RGH-13 (0.55–0.65) | —                                                                                      |
+| Tanah konseptual cutaway | WRN-14 (#8F4838)                                              | RGH-14 (0.45–0.55) | —                                                                                      |
 
 - Cahaya: Sidelight/backlight lembut agar tetesan dan lapisan air terlihat. Langit hanya menjadi konteks atmosfer.
 - Larangan atmosfer: Hindari kabut tebal, glare berlebihan, dan color grade bencana. Gunakan volumetric tipis dan terbatas hanya jika membantu membaca hujan.
