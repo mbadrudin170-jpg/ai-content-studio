@@ -12,8 +12,7 @@ Membantu merancang elemen gerak dan animasi 3D atau 2.5D per adegan pada file `a
 ## Prasyarat dan skill wajib
 
 1. Baca `AGENTS.md`, `README.md`, dan file `arahan-video.md` target.
-2. Muat dan terapkan `.agents/skills/khusus-repo/arahan-video-shorts/SKILL.md` sebagai referensi struktur dan aturan visual.
-3. Baca semua file yang ada di folder `.agents/skills/referensi-github/` untuk memahami skill referensi proyek yang tersedia (termasuk `SKILL.md`, scripts, references, dan file pendukung di setiap subfolder skill).
+2. Baca semua file yang ada di folder `.agents/skills/referensi-github/` untuk memahami skill referensi proyek yang tersedia (termasuk `SKILL.md`, scripts, references, dan file pendukung di setiap subfolder skill).
 4. Jika topik memuat fakta/berita/sejarah/sains/angka/klaim, pastikan `naskah.md` sudah ditandai `NASKAH_FINAL` dan riset telah diverifikasi.
 
 ## Menentukan folder target dan file
