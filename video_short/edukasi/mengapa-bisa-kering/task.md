@@ -34,8 +34,8 @@ Status menggambarkan penyelesaian pekerjaan dokumen/keputusan sesuai kriteria sk
 | `T04` | Draf, rekomendasi, dan audit naskah master | **SELESAI** | naskah.md final memuat hook, konteks, reveal, eskalasi, bukti, dan penutup.                                          |
 | `T05` | Konsep audio dan keputusan voice           | **SELESAI** | konsep-audio.md memuat kebutuhan suara dan arahan pembawaan topik.                                                   |
 | `T06` | Penyiapan input TTS                        | **SELESAI** | Input TTS Google AI Studio dan ElevenLabs disiapkan; catatan sebelumnya menyatakan narasi sinkron dengan master.     |
-| `T07` | Penyusunan storyboard                      | **SELESAI** | templates/00-umum.md, scene.md, parameter.md, status.md disiapkan sebagai storyboard tertulis sesuai template.       |
-| `T08` | Penyusunan arahan animasi/audio            | **SELESAI** | templates/scene.md dan parameter.md disiapkan sebagai arahan gerak dan audio pendukung sesuai template.              |
+| `T07` | Penyusunan storyboard                      | **SELESAI** | templates/00-umum.md, scene-01.md, scene-02.md, scene-03.md, scene-04.md, scene-05.md, scene-06.md, parameter.md, status.md disiapkan sebagai storyboard tertulis sesuai template.       |
+| `T08` | Penyusunan arahan animasi/audio            | **SELESAI** | scene-01.md, scene-02.md, scene-03.md, scene-04.md, scene-05.md, scene-06.md dan parameter.md disiapkan sebagai arahan gerak dan audio pendukung sesuai template.              |
 | `T16` | Metadata publikasi                         | **SELESAI** | metadata-publikasi.md dan caption-draf.md disiapkan; posisi caption Shorts mengikuti standar 30–40% bagian terbawah. |
 
 ## Aturan Status
@@ -59,7 +59,7 @@ Tidak ada status LULUS atau BELUM DIVERIFIKASI dalam peta task. Status task tida
 - naskah-generate-audio/generate-aistudio.md — input TTS utama.
 - naskah-generate-audio/generate-elevenlabs.md — input alternatif.
 - templates/00-umum.md — ketentuan umum produksi.
-- templates/scene.md — scene, beat, dan shot.
+- templates/scene-01.md, scene-02.md, scene-03.md, scene-04.md, scene-05.md, scene-06.md — scene, beat, dan shot.
 - templates/parameter.md — parameter kamera, objek, warna, roughness, render.
 - templates/status.md — checklist produksi, audio, konflik, keputusan.
 - aset-visual.md — shortlist media dan catatan lisensi.

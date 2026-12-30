@@ -35,6 +35,8 @@ Status: T = tetap, C = contoh, A = asumsi, ? = belum diputuskan
 | UKR-17 | Dataran Scene 04 | 2.5 | -1 | 0 | Lebar 4 m, panjang 6 m | Tanah di kanan | tetap |
 | CAM-06 | Kamera Scene 05 awal | 0 | -7 | 1.5 | 35 mm | Depan tengah, sedang, panel dan rumah terlihat | asumsi |
 | CAM-07 | Kamera Scene 05 akhir zoom | 0 | -5 | 1.7 | 35 mm | Sedikit mendekat panel surya | asumsi |
+| CAM-08 | Kamera Scene 06 awal | 0 | -8 | 1.5 | 35 mm | Depan tengah, sedang, jalur listrik penuh | asumsi |
+| CAM-09 | Kamera Scene 06 akhir zoom | 0 | -5 | 1.7 | 35 mm | Sedikit mendekat transformator turun | asumsi |
 
 ## Ukuran objek
 
@@ -45,6 +47,10 @@ Status: T = tetap, C = contoh, A = asumsi, ? = belum diputuskan
 | UKR-20 | Rumah Scene 05 | 0 | -0.5 | 0 | Kubus 2 × 2 × 2 m | Di bawah panel, coklat kayak | asumsi |
 | UKR-21 | Simbol arus panel→inverter Scene 05 | 0.5 | 0.75 | 0 | Panjang 1 m, lebar 0,05 m | Garis tebal satu arah | asumsi |
 | UKR-22 | Simbol arus inverter→rumah Scene 05 | 0.5 | 0.25 | 0 | Panjang 1 m, lebar 0,05 m | Garis tebal bolak-balik | asumsi |
+| UKR-23 | Transformator naik Scene 06 | -3 | 0 | 0 | Kubus 1 × 1 × 1 m | Sisi kiri, menaikkan tegangan | asumsi |
+| UKR-24 | Kabel panjang Scene 06 | 0 | 0 | 0 | Panjang 6 m, lebar 0,1 m | Tengah layar, menghubungkan dua transformator | asumsi |
+| UKR-25 | Transformator turun Scene 06 | 3 | 0 | 0 | Kubus 1 × 1 × 1 m | Sisi kanan, menurunkan tegangan | asumsi |
+| UKR-26 | Rumah Scene 06 | 4 | -0.5 | 0 | Kubus 1,5 × 1,5 × 1,5 m | Ujung kanan, penerima listrik | asumsi |
 
 ## Pemeriksaan sebelum penulisan
 - Kamera tidak menembus objek: Kamera berada di Y = -5, turbin di Y = 0, jarak 5 m di depan turbin.
@@ -73,3 +79,9 @@ Status: T = tetap, C = contoh, A = asumsi, ? = belum diputuskan
 - Frame 9:16: Panel surya (lebar 2 m) dan rumah (lebar 2 m) pada jarak 7 m dari kamera dengan lensa 35 mm. Semua objek muat dengan baik di frame vertikal.
 - Kamera tidak menembus objek: Kamera berada di Y = -7, objek terdekat di Y = 0, jarak 7 m di depan panel dan rumah.
 - Objek tidak saling bertabrakan: Panel surya (0,1,0) hingga X=-1 dan 1, inverter (1,0.5,0) hingga X=0.75 dan 1.25, rumah (0,-0.5,0) hingga X=-1 dan 1, simbol arus (0.5,0.75,0) dan (0.5,0.25,0). Semua terpisah.
+
+## Pemeriksaan Scene 06
+
+- Frame 9:16: Jalur listrik dari transformator naik (-3) hingga rumah (4) lebar 7 m pada jarak 8 m dari kamera dengan lensa 35 mm. Muat dengan baik di frame vertikal.
+- Kamera tidak menembus objek: Kamera berada di Y = -8, objek terdekat di Y = 0, jarak 8 m di depan jalur listrik.
+- Objek tidak saling bertabrakan: Transformator naik (-3,0,0) hingga X=-3.5 dan -2.5, kabel (0,0,0) hingga X=-0.05 dan 0.05, transformator turun (3,0,0) hingga X=2.5 dan 3.5, rumah (4,-0.5,0) hingga X=3.25 dan 4.75. Semua terpisah.
