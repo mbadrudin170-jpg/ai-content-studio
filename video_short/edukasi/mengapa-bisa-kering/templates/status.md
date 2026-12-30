@@ -28,11 +28,11 @@ Diperbarui: (belum ditentukan)
 
 | ID   | Scene/Shot | Konflik                                                                 | Usulan                                                               |
 | ---- | ---------- | ----------------------------------------------------------------------- | -------------------------------------------------------------------- |
-| K-01 | H-S01      | Konflik lintasan kamera H2 belum diselesaikan                           | Periksa implementasi Track To di Blender 5.3.1                       |
-| K-02 | Scene 01   | Judul "Sumur Tetap Kering" bertentangan dengan visual dasar sumur basah | Sesuaikan judul atau revisi visual agar nyambung logis dengan narasi |
+| K-02 | Scene 01   | Judul "Sumur Tetap Kering" vs visual dasar sumur basah              | Dikelarasi: "kering" = air tidak terjangkau/kurang air, bukan permukaan sumur total kering. Dasar basah oleh air hujan tidak bertentangan. |
 
 ## Keputusan
 
 | Tanggal     | ID konflik | Keputusan   |
 | ----------- | ---------- | ----------- |
 | (belum ada) | —          | (belum ada) |
+| —           | K-02       | "Kering" berarti air tidak terjangkau/kurang air, bukan sumur total kering. Judul tetap. Visual dasar basah oleh air hujan tetap dipertahankan. |
