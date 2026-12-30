@@ -30,7 +30,7 @@ Turbin hanya berputar.
 
 # Kutipan narasi:
 
-Tapi bagaimana putaran itu bisa berubah menjadi listrik yang menyalakan lampu di rumah kita?
+> Tapi bagaimana putaran itu bisa berubah menjadi listrik yang menyalakan lampu di rumah kita?
 
 # Arahan visual:
 
