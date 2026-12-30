@@ -45,8 +45,9 @@ Tapi bagaimana putaran itu bisa berubah menjadi listrik yang menyalakan lampu di
 - Gerakan kamera mengikuti poros dari arah rotor menuju generator sehingga penonton dapat melihat hubungan fisik antara putaran turbin dan bagian generator yang menerima putaran.
 - Ketika narator menyebut perubahan menjadi listrik, arahkan perhatian ke sisi keluaran generator. Tampilkan jalur kabel listrik tiga dimensi yang terhubung secara fisik dengan generator dan menuju sistem kelistrikan turbin.
 - Gunakan aksen visual berupa pulsa cahaya yang sangat halus di sepanjang jalur kabel sebagai simbol aliran energi. Pulsa tersebut merupakan visualisasi konseptual, bukan gambaran literal elektron atau percikan listrik.
-- Setelah keluaran generator diperlihatkan, lakukan perpindahan kamera melalui beberapa potongan yang saling tersambung: kabel dari turbin menuju kabel bawah laut, infrastruktur jaringan di daratan, lalu jaringan distribusi menuju lingkungan rumah.
-- Jangan menggambarkan listrik langsung berpindah dari generator ke rumah tanpa infrastruktur penyaluran. Gunakan gardu atau fasilitas jaringan sebagai bagian transisi seperlunya, tanpa memasukkan penjelasan teknis transformator yang belum dibahas narasi.
+- Setelah keluaran generator diperlihatkan, gunakan kabel sebagai penghubung visual menuju hasil akhirnya. Kamera mengikuti jalur kabel sebentar, lalu gunakan match cut menuju kabel yang mengarah ke lingkungan rumah.
+- Pada bagian hook ini, jangan memperlihatkan urutan teknis jaringan transmisi, gardu induk, atau proses transformator. Detail penyaluran listrik akan dijelaskan pada bagian [BUKTI], tepat ketika narasi membahas kabel dan transformator.
+- Jangan menggambarkan listrik berpindah langsung tanpa kabel atau infrastruktur penyaluran. Kabel yang terlihat berfungsi sebagai penghubung visual, bukan penjelasan lengkap jaringan listrik.
 - Ketika narator menyebut lampu di rumah, tampilkan rumah tiga dimensi yang realistis. Kamera bergerak mendekati salah satu jendela dan memperlihatkan lampu di dalam rumah menyala dengan cahaya kuning hangat.
 - Lampu tidak langsung menyala sejak awal. Perubahan pencahayaan harus terjadi setelah visualisasi jalur listrik mencapai lingkungan rumah.
 - Gunakan pencahayaan interior yang natural. Cahaya lampu cukup menerangi sebagian ruangan dan terlihat dari jendela tanpa membuat seluruh rumah bercahaya berlebihan.
@@ -86,6 +87,20 @@ Panel surya bekerja dengan cara berbeda. Sel di dalam panel mengubah cahaya mata
 [BUKTI]
 
 Listrik kemudian dikirim melalui kabel. Transformator adalah alat yang mengubah tegangan listrik. Alat ini menaikkan tegangan agar listrik lebih efisien dikirim jauh, lalu menurunkannya lagi sebelum listrik dibagikan ke rumah.
+
+# Arahan visual:
+
+- **Saat narator mengatakan “Listrik kemudian dikirim melalui kabel.”** Tampilkan kabel listrik tiga dimensi yang keluar dari fasilitas pembangkit. Kamera bergerak mengikuti kabel menuju fasilitas jaringan listrik. Pastikan kabel terlihat terhubung secara fisik dan jalurnya masuk akal; jangan membuat kabel melayang atau berakhir tanpa sambungan.
+- **Saat narator mengatakan “Transformator adalah alat yang mengubah tegangan listrik.”** Perlihatkan transformator sebagai objek 3D industri yang realistis di fasilitas jaringan. Kamera mendekat untuk memperlihatkan badan transformator, radiator pendingin, bushing, dan sambungan kabel seperlunya. Jangan memenuhi frame dengan detail kecil yang tidak membantu pemahaman.
+- **Saat narator mengatakan “Alat ini menaikkan tegangan agar listrik lebih efisien dikirim jauh.”** Tampilkan transformator penaik tegangan di fasilitas pembangkit. Gunakan perubahan visual yang sederhana dan jelas untuk membedakan sisi tegangan sebelum dan sesudah transformator; jangan menggambarkan tegangan sebagai percikan atau aliran energi literal. Setelah itu, kamera mengikuti kabel menuju saluran transmisi jarak jauh dengan menara dan konduktor yang membentang hingga cakrawala.
+- **Saat narator mengatakan “Lalu menurunkannya lagi sebelum listrik dibagikan ke rumah.”** Lanjutkan jalur transmisi menuju fasilitas distribusi. Tampilkan transformator penurun tegangan, lalu ikuti kabel distribusi menuju kawasan permukiman dan rumah-rumah.
+- Gunakan transisi kamera yang menyambungkan perjalanan kabel dari pembangkit, transformator penaik, jaringan transmisi, transformator penurun, hingga rumah. Jangan menambahkan tahapan teknis atau fasilitas lain yang tidak diperlukan untuk menjelaskan kalimat narasi.
+- Buat transformator penaik dan penurun sebagai dua fasilitas yang berbeda secara visual, tetapi jangan memberi label angka tegangan tertentu karena naskah tidak menyebutkan nilai tegangan.
+- Jangan menggambarkan transformator menghasilkan listrik. Fungsinya dalam adegan ini adalah mengubah tingkat tegangan listrik yang sudah dihasilkan pembangkit.
+- Akhiri dengan kabel distribusi yang menuju rumah sebagai pengantar ke payoff utama. Lampu rumah boleh terlihat menyala secara singkat sebagai penegasan hasil, tetapi jangan mengulang reveal lampu secara panjang seperti pada hook.
+- Seluruh kabel, transformator, menara transmisi, fasilitas jaringan, kawasan permukiman, rumah, material, pencahayaan, dan pergerakan kamera dibuat sebagai geometri serta animasi 3D Blender dengan gaya fotorealistis dan skala yang konsisten.
+- Pertahankan format vertikal 9:16. Jaga agar transformator dan jalur kabel tetap terbaca di layar ponsel serta tidak tertutup area caption.
+- Jangan menggunakan diagram 2D, footage, atau komposit foto sebagai pengganti adegan final 3D. Hindari efek petir, percikan berlebihan, atau visual futuristis yang memberi kesan keliru tentang cara kerja jaringan listrik.
 
 [PAYOFF-UTAMA]
 
