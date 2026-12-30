@@ -155,3 +155,8 @@ Jangan membuka jalur infiltrasi, posisi muka air, atau seluruh akuifer sebelum k
 - Referensi/model 3D aktual: belum diperiksa.
 - Preview gerak dan QA: belum dilakukan.
 - Scope berikutnya: implementasi kode hook sesuai rancangan ini; adegan body dibahas satu per satu setelah hook selesai.
+
+
+[REVEAL]
+
+Kalau hujan jatuh di jalan atau atap, airnya cenderung mengalir di permukaan, bukan meresap ke tanah.
