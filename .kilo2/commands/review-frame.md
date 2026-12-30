@@ -64,6 +64,7 @@ Buat kode Python Blender Cycles untuk menghasilkan **tepat satu gambar/frame sta
 ## Keluaran
 
 Sampaikan:
+
 1. Judul atau bagian adegan yang dipilih dan alasan singkat pemilihannya.
 2. Pose/momen yang akan ditampilkan dalam satu frame.
 3. Kode Python lengkap dalam satu cell Google Colab.

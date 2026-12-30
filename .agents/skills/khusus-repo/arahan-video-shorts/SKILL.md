@@ -148,4 +148,7 @@ Adegan wajib diurutkan sesuai fungsi narasi: hook, konteks, reveal, re-hook, min
 - Semua hasil media (gambar, audio, animasi, render) disimpan di luar repository.
 - Berkas `arahan-video.md` wajib berupa prompt untuk Claude AI: instruksi langsung, terstruktur, dan dapat dijalankan, dengan informasi format/ukuran layar (vertikal 9:16 atau horizontal) agar Claude tahu orientasi yang harus dibuat.
 - Adegan 1 (Hook) wajib memiliki visual menarik pada detik 0–3 yang langsung relevan dengan isi hook naskah; dilarang visual statis, kosong, atau tidak berkaitan dengan hook.
+
+```
+
 ```

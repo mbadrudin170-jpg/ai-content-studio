@@ -35,7 +35,7 @@ Status menggambarkan penyelesaian pekerjaan dokumen/keputusan sesuai kriteria sk
 | `T05` | Konsep audio dan keputusan voice           | **SELESAI** | konsep-audio.md memuat kebutuhan suara dan arahan pembawaan topik.                                                   |
 | `T06` | Penyiapan input TTS                        | **SELESAI** | Input TTS Google AI Studio dan ElevenLabs disiapkan; catatan sebelumnya menyatakan narasi sinkron dengan master.     |
 | `T07` | Penyusunan storyboard                      | **SELESAI** | arahan-video.md disiapkan sebagai storyboard tertulis.                                                               |
-| `T08` | Penyusunan arahan animasi/audio            | **SELESAI** | arahan-video.md disiapkan sebagai arahan gerak dan audio pendukung.                                                |
+| `T08` | Penyusunan arahan animasi/audio            | **SELESAI** | arahan-video.md disiapkan sebagai arahan gerak dan audio pendukung.                                                  |
 | `T16` | Metadata publikasi                         | **SELESAI** | metadata-publikasi.md dan caption-draf.md disiapkan; posisi caption Shorts mengikuti standar 30–40% bagian terbawah. |
 
 ## Aturan Status

@@ -75,7 +75,8 @@ Turbin hanya berputar.
 - Jangan menambahkan petir, percikan listrik, ledakan, atau efek energi futuristis yang tidak sesuai proses sebenarnya.
 
 **Acuan teknis:**
-- DOE/NREL, *Offshore Wind Energy Guide* (2024): https://www.nrel.gov/docs/fy25osti/88620.pdf
+
+- DOE/NREL, _Offshore Wind Energy Guide_ (2024): https://www.nrel.gov/docs/fy25osti/88620.pdf
 - Turbine Nacelle and Hub: https://offshore-wind.ie/guide/2-manufacturing-overview/2-1-wind-turbine/2-1-1-turbine-nacelle-and-hub/
 
 **Batas rekonstruksi:** konfigurasi direct-drive dipilih sebagai satu contoh visual yang konsisten, bukan representasi seluruh desain turbin angin.
