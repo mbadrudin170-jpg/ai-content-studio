@@ -4,7 +4,7 @@ description: Art direction for card games, deck builders, party games, idle/incr
 license: MIT
 metadata:
   author: https://github.com/arjun988
-  version: "1.0.0"
+  version: '1.0.0'
   domain: blender
   role: specialist
   triggers: card game, deck builder, party game, idle, incremental, educational, rhythm game, UI stage

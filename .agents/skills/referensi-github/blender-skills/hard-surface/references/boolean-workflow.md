@@ -2,19 +2,19 @@
 
 ## Solver Selection
 
-| Solver | Use When |
-|--------|----------|
-| Exact | Mechanical, precision cuts (default) |
-| Float | Legacy; avoid unless compatibility needed |
+| Solver | Use When                                  |
+| ------ | ----------------------------------------- |
+| Exact  | Mechanical, precision cuts (default)      |
+| Float  | Legacy; avoid unless compatibility needed |
 
 ## Common Artifacts & Fixes
 
-| Artifact | Fix |
-|----------|-----|
-| Z-fighting faces | Merge by distance; manual face cleanup |
-| Missing faces | Increase cutter overlap; check normals |
-| Ngons at intersection | Convert to quads with loop cuts |
-| Shading breaks | Weighted normals; mark sharp edges |
+| Artifact              | Fix                                    |
+| --------------------- | -------------------------------------- |
+| Z-fighting faces      | Merge by distance; manual face cleanup |
+| Missing faces         | Increase cutter overlap; check normals |
+| Ngons at intersection | Convert to quads with loop cuts        |
+| Shading breaks        | Weighted normals; mark sharp edges     |
 
 ## Cutter Best Practices
 
@@ -33,6 +33,7 @@ Wrong:    Bevel → Boolean (bevel will be destroyed)
 ## Batch Boolean Strategy
 
 For multiple panel cuts:
+
 1. Combine cutters with Boolean Union first (separate object)
 2. Single Boolean Difference against target
 3. Reduces stack depth and artifacts

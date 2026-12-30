@@ -4,7 +4,7 @@ description: Look development loop for Blender assets combining materials, light
 license: MIT
 metadata:
   author: https://github.com/arjun988
-  version: "1.0.0"
+  version: '1.0.0'
   domain: blender
   role: specialist
   triggers: lookdev, look development, shading review, material lighting loop, turntable, asset presentation
@@ -32,11 +32,11 @@ Clay/grey pass → Base materials → Neutral light rig
 
 ## Standard Rigs
 
-| Rig | Use |
-|-----|-----|
-| Neutral 3-point | Evaluate materials fairly |
-| HDRI studio | Product / character |
-| In-situ scene lights | Final context |
+| Rig                  | Use                       |
+| -------------------- | ------------------------- |
+| Neutral 3-point      | Evaluate materials fairly |
+| HDRI studio          | Product / character       |
+| In-situ scene lights | Final context             |
 
 Keep a reusable `COL_Lookdev_Lights` + `CAM_Lookdev_*`.
 
@@ -56,17 +56,19 @@ Each pass: change one major variable (material OR light OR camera), then screens
 ## Constraints
 
 ### MUST DO
+
 - Grey pass before fancy textures when forms unsure
 - Capture screenshots each iteration
 - Hand off to `qa-review` before ship
 
 ### MUST NOT DO
+
 - Fix modeling problems only with roughness maps
 - Infinite tweak loops without gap list
 
 ## Reference Guide
 
-| Topic | Reference | Load When |
-|-------|-----------|----------|
-| Lookdev Rig | `references/lookdev-rig.md` | When needed |
+| Topic             | Reference                         | Load When   |
+| ----------------- | --------------------------------- | ----------- |
+| Lookdev Rig       | `references/lookdev-rig.md`       | When needed |
 | Lookdev Checklist | `references/lookdev-checklist.md` | When needed |

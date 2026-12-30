@@ -2,13 +2,13 @@
 
 ## View Layers
 
-| Layer | Contents |
-|-------|----------|
-| Default | Active modeling |
+| Layer     | Contents                 |
+| --------- | ------------------------ |
+| Default   | Active modeling          |
 | Reference | Image planes, scale refs |
-| Blockout | WIP blockout only |
-| Final | Approved geometry |
-| Export | Export-ready duplicates |
+| Blockout  | WIP blockout only        |
+| Final     | Approved geometry        |
+| Export    | Export-ready duplicates  |
 
 ## Parenting Strategy
 

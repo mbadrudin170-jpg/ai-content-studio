@@ -4,7 +4,7 @@ description: Minimalist and abstract-leaning art direction for Blender with redu
 license: MIT
 metadata:
   author: https://github.com/arjun988
-  version: "1.0.0"
+  version: '1.0.0'
   domain: blender
   role: specialist
   triggers: minimalist, minimal, abstract, reduced forms, negative space, simple shapes
@@ -16,6 +16,7 @@ metadata:
 Reduce until it breaks — then add one thing back.
 
 ## Tenets
+
 1. Few shapes
 2. Few colors
 3. Negative space intentional

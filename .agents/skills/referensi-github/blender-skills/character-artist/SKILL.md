@@ -4,7 +4,7 @@ description: AAA character modeling for human anatomy, stylization, facial topol
 license: MIT
 metadata:
   author: https://github.com/arjun988
-  version: "1.0.0"
+  version: '1.0.0'
   domain: blender
   role: specialist
   triggers: character, human, anatomy, face, facial, clothing, hair, body, edge loop, expression, portrait
@@ -33,17 +33,18 @@ Reference → Proportion Blockout → Body Forms → Limb Connection
 
 ## Proportion Standards
 
-| Type | Head Units | Notes |
-|------|------------|-------|
-| Realistic adult | 7.5–8 heads | Hero characters |
-| Stylized | 4–6 heads | Exaggerated features |
-| Heroic | 8–9 heads | Action games |
+| Type            | Head Units  | Notes                |
+| --------------- | ----------- | -------------------- |
+| Realistic adult | 7.5–8 heads | Hero characters      |
+| Stylized        | 4–6 heads   | Exaggerated features |
+| Heroic          | 8–9 heads   | Action games         |
 
 Always block proportions before detail.
 
 ## Edge Loop Strategy
 
 Critical loop locations:
+
 - Eyes: concentric loops for blink/expression
 - Mouth: 3-loop minimum for lip deformation
 - Jaw: loop following jaw line for open/close
@@ -72,12 +73,12 @@ See `references/facial-topology.md` for face-specific loops.
 
 ## Hair Approaches
 
-| Method | Use Case | Skill |
-|--------|----------|-------|
-| Hair cards | Game-realistic | uv-workflow + texture-workflow |
-| Strand curves | Cinematic | particle/curve systems |
-| Stylized mesh | Lowpoly/stylized | blender-modeler |
-| Sculpted | Hero bake | sculpting → retopology |
+| Method        | Use Case         | Skill                          |
+| ------------- | ---------------- | ------------------------------ |
+| Hair cards    | Game-realistic   | uv-workflow + texture-workflow |
+| Strand curves | Cinematic        | particle/curve systems         |
+| Stylized mesh | Lowpoly/stylized | blender-modeler                |
+| Sculpted      | Hero bake        | sculpting → retopology         |
 
 ## Animation-Ready Requirements
 
@@ -97,6 +98,7 @@ See `references/facial-topology.md` for face-specific loops.
 ## Constraints
 
 ### MUST DO
+
 - Establish proportions before facial detail
 - Plan edge loops for planned deformations
 - Separate clothing/accessories as unique meshes
@@ -104,6 +106,7 @@ See `references/facial-topology.md` for face-specific loops.
 - Validate topology before rigging handoff
 
 ### MUST NOT DO
+
 - Triangles on primary deformation surfaces
 - Poles at corner of mouth or inner eye
 - Single mesh for body + hard surface armor (separate)
@@ -112,17 +115,17 @@ See `references/facial-topology.md` for face-specific loops.
 
 ## Reference Guide
 
-| Topic | Reference | Load When |
-|-------|-----------|-----------|
-| Facial topology | `references/facial-topology.md` | Face modeling |
-| Body proportions | `references/body-proportions.md` | Blockout |
-| Pipeline | `../references/asset-pipeline.md` | Phase context |
+| Topic            | Reference                         | Load When     |
+| ---------------- | --------------------------------- | ------------- |
+| Facial topology  | `references/facial-topology.md`   | Face modeling |
+| Body proportions | `references/body-proportions.md`  | Blockout      |
+| Pipeline         | `../references/asset-pipeline.md` | Phase context |
 
 ## Style Integration
 
-| Style | Adjustment |
-|-------|------------|
+| Style           | Adjustment                      |
+| --------------- | ------------------------------- |
 | realistic-style | Full anatomy; 8-head proportion |
-| stylized-style | Exaggerated features; 4–5 heads |
-| lowpoly-style | Minimal loops; painted detail |
-| horror-style | Uncanny proportions; asymmetry |
+| stylized-style  | Exaggerated features; 4–5 heads |
+| lowpoly-style   | Minimal loops; painted detail   |
+| horror-style    | Uncanny proportions; asymmetry  |

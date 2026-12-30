@@ -4,7 +4,7 @@ description: Procedural asset creation for rocks, buildings, vegetation, roads, 
 license: MIT
 metadata:
   author: https://github.com/arjun988
-  version: "1.0.0"
+  version: '1.0.0'
   domain: blender
   role: specialist
   triggers: procedural modeling, procedural rock, procedural building, terrain, road, pipe, cable, sci-fi panel, parametric
@@ -33,14 +33,14 @@ Define Parameters → Build Procedural System → Validate Variations
 
 ## System Categories
 
-| System | Primary Tool | Output |
-|--------|--------------|--------|
-| Rocks | Geo Nodes + noise | Static mesh |
-| Buildings | Geo Nodes stack | Modular pieces |
-| Roads | Curve + Geo Nodes | Mesh strip |
-| Pipes | Curve to mesh | Network |
-| Vegetation | Scatter GN | Instanced/baked |
-| Sci-fi panels | Array + random | Trim sheet geo |
+| System        | Primary Tool      | Output          |
+| ------------- | ----------------- | --------------- |
+| Rocks         | Geo Nodes + noise | Static mesh     |
+| Buildings     | Geo Nodes stack   | Modular pieces  |
+| Roads         | Curve + Geo Nodes | Mesh strip      |
+| Pipes         | Curve to mesh     | Network         |
+| Vegetation    | Scatter GN        | Instanced/baked |
+| Sci-fi panels | Array + random    | Trim sheet geo  |
 
 ## Rock Generation
 
@@ -86,18 +86,19 @@ Grid subdivide → Random inset/extrude → Bevel
 ## Variation Testing
 
 Test at parameter extremes:
+
 - Minimum scale/density
 - Maximum scale/density
 - Seed 0, 42, 9999 (reproducibility check)
 
 ## Game Export Decision
 
-| Approach | When |
-|----------|------|
-| Keep procedural in Blender only | Iteration phase |
-| Realize single variant | Standard game prop |
-| Bake multiple seeds as LOD variants | Background variety |
-| Export node group to engine | Only if engine supports |
+| Approach                            | When                    |
+| ----------------------------------- | ----------------------- |
+| Keep procedural in Blender only     | Iteration phase         |
+| Realize single variant              | Standard game prop      |
+| Bake multiple seeds as LOD variants | Background variety      |
+| Export node group to engine         | Only if engine supports |
 
 ## MCP Integration
 
@@ -110,6 +111,7 @@ Test at parameter extremes:
 ## Constraints
 
 ### MUST DO
+
 - Expose seed for reproducibility
 - Test min/max parameter bounds
 - Realize before game engine export
@@ -117,6 +119,7 @@ Test at parameter extremes:
 - Document parameter ranges in production brief
 
 ### MUST NOT DO
+
 - Export unrealsized geometry nodes to game without validation
 - Infinite variation without performance testing
 - Procedural where manual hero quality required
@@ -125,7 +128,7 @@ Test at parameter extremes:
 
 ## Reference Guide
 
-| Topic | Reference | Load When |
-|-------|-----------|-----------|
-| Geo nodes patterns | `../geometry-nodes/SKILL.md` | Node setup |
+| Topic                   | Reference                        | Load When       |
+| ----------------------- | -------------------------------- | --------------- |
+| Geo nodes patterns      | `../geometry-nodes/SKILL.md`     | Node setup      |
 | Environment integration | `../environment-artist/SKILL.md` | Scene placement |

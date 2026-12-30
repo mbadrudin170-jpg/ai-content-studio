@@ -4,7 +4,7 @@ description: Large scene layout in Blender with collections, linking, overrides,
 license: MIT
 metadata:
   author: https://github.com/arjun988
-  version: "1.0.0"
+  version: '1.0.0'
   domain: blender
   role: specialist
   triggers: scene assembly, layout, linking, library override, collection instance, level layout, set assembly, outliner organization
@@ -44,11 +44,11 @@ COL_Trash / COL_Ref
 
 ## Linking Strategy
 
-| Approach | When |
-|----------|------|
-| Collection instance | Repeated modular pieces |
+| Approach                | When                             |
+| ----------------------- | -------------------------------- |
+| Collection instance     | Repeated modular pieces          |
 | Library link + override | Shared hero assets across scenes |
-| Append | One-off ownership transfer |
+| Append                  | One-off ownership transfer       |
 
 Prefer non-destructive linking for repeated kits.
 
@@ -75,18 +75,20 @@ Prefer non-destructive linking for repeated kits.
 ## Constraints
 
 ### MUST DO
+
 - Establish collection hierarchy early
 - Greybox before final dressing
 - Name cameras and light groups
 
 ### MUST NOT DO
+
 - Dump everything in Scene Collection
 - Apply library overrides casually without need
 - Duplicate hero meshes instead of instancing
 
 ## Reference Guide
 
-| Topic | Reference | Load When |
-|-------|-----------|----------|
+| Topic               | Reference                           | Load When   |
+| ------------------- | ----------------------------------- | ----------- |
 | Collection Template | `references/collection-template.md` | When needed |
-| Linking Overrides | `references/linking-overrides.md` | When needed |
+| Linking Overrides   | `references/linking-overrides.md`   | When needed |

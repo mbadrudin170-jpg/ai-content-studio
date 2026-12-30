@@ -4,7 +4,7 @@ description: Voxel and Minecraft-adjacent art direction for Blender with block g
 license: MIT
 metadata:
   author: https://github.com/arjun988
-  version: "1.0.0"
+  version: '1.0.0'
   domain: blender
   role: specialist
   triggers: voxel, Minecraft, blocky, cube world, pixel voxel, grid block, chunk
@@ -57,17 +57,19 @@ Choose voxel size → Block occupancy → Merge cubes
 ## Constraints
 
 ### MUST DO
+
 - Declare voxel size in brief
 - Snap consistently
 - Keep palette small
 
 ### MUST NOT DO
+
 - Smooth shading that hides block edges (unless intentional glass)
 - Organic sculpt detail
 
 ## Reference Guide
 
-| Topic | Reference | Load When |
-|-------|-----------|----------|
-| Voxel Grid | `references/voxel-grid.md` | When needed |
+| Topic            | Reference                        | Load When   |
+| ---------------- | -------------------------------- | ----------- |
+| Voxel Grid       | `references/voxel-grid.md`       | When needed |
 | Voxel Characters | `references/voxel-characters.md` | When needed |

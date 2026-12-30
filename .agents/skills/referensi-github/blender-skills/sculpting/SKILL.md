@@ -4,7 +4,7 @@ description: Blender sculpting for organic and hard surface detail using Dyntopo
 license: MIT
 metadata:
   author: https://github.com/arjun988
-  version: "1.0.0"
+  version: '1.0.0'
   domain: blender
   role: specialist
   triggers: sculpt, dyntopo, multires, brush, wrinkle, damage, organic detail, surface detail, alpha
@@ -17,13 +17,13 @@ High-frequency surface detail pass. Know when to sculpt vs model vs bake.
 
 ## When to Sculpt
 
-| Sculpt | Don't Sculpt |
-|--------|--------------|
-| Organic wrinkles, pores | Hard surface panel lines |
-| Creature skin detail | Modular kit pieces |
-| Damage, wear, dents | Anything needing clean UVs directly |
-| Character likeness refinement | Lowpoly style assets |
-| Hero asset micro-detail | Background props |
+| Sculpt                        | Don't Sculpt                        |
+| ----------------------------- | ----------------------------------- |
+| Organic wrinkles, pores       | Hard surface panel lines            |
+| Creature skin detail          | Modular kit pieces                  |
+| Damage, wear, dents           | Anything needing clean UVs directly |
+| Character likeness refinement | Lowpoly style assets                |
+| Hero asset micro-detail       | Background props                    |
 
 ## Workflow
 
@@ -34,26 +34,26 @@ Base Mesh → Multires or Dyntopo → Primary Forms → Secondary Detail
 
 ## Dyntopo vs Multiresolution
 
-| Method | Use When | Avoid When |
-|--------|----------|------------|
-| Multires | Controlled detail levels; bake workflow | Need to preserve base topology exactly |
-| Dyntopo | Freeform exploration; damage pass | Need predictable polycount |
-| Voxel Remesh | Reset topology mid-sculpt | Fine detail already established |
+| Method       | Use When                                | Avoid When                             |
+| ------------ | --------------------------------------- | -------------------------------------- |
+| Multires     | Controlled detail levels; bake workflow | Need to preserve base topology exactly |
+| Dyntopo      | Freeform exploration; damage pass       | Need predictable polycount             |
+| Voxel Remesh | Reset topology mid-sculpt               | Fine detail already established        |
 
 **Default:** Multires for production; Dyntopo for exploration passes only.
 
 ## Brush Selection
 
-| Brush | Purpose |
-|-------|---------|
-| Draw | General buildup |
-| Clay Strips | Muscle/form definition |
-| Crease | Wrinkles, folds, hard lines |
-| Grab | Large form adjustments |
-| Inflate/Deflate | Volume control |
-| Scrape | Planar flattening (hard surface sculpt) |
-| Dam Standard | Sharp damage, scratches |
-| Layer | Non-destructive detail (if available) |
+| Brush           | Purpose                                 |
+| --------------- | --------------------------------------- |
+| Draw            | General buildup                         |
+| Clay Strips     | Muscle/form definition                  |
+| Crease          | Wrinkles, folds, hard lines             |
+| Grab            | Large form adjustments                  |
+| Inflate/Deflate | Volume control                          |
+| Scrape          | Planar flattening (hard surface sculpt) |
+| Dam Standard    | Sharp damage, scratches                 |
+| Layer           | Non-destructive detail (if available)   |
 
 ## Detail Pass Order
 
@@ -79,13 +79,13 @@ Base Mesh → Multires or Dyntopo → Primary Forms → Secondary Detail
 
 ## Damage & Wear
 
-| Damage Type | Technique |
-|-------------|-----------|
-| Scratches | Dam Standard, light strokes |
-| Dents | Inflate negative + smooth |
-| Chipped edges | Scrape + Crease |
-| Rust bubbles | Small Draw buildup |
-| Fabric wear | Crease along stress points |
+| Damage Type   | Technique                   |
+| ------------- | --------------------------- |
+| Scratches     | Dam Standard, light strokes |
+| Dents         | Inflate negative + smooth   |
+| Chipped edges | Scrape + Crease             |
+| Rust bubbles  | Small Draw buildup          |
+| Fabric wear   | Crease along stress points  |
 
 ## Performance
 
@@ -105,6 +105,7 @@ Base Mesh → Multires or Dyntopo → Primary Forms → Secondary Detail
 ## Handoff to Retopology
 
 Before retopo handoff provide:
+
 - Final sculpt at highest multires level
 - Decimated version for retopo reference
 - List of deformation zones requiring clean loops
@@ -113,6 +114,7 @@ Before retopo handoff provide:
 ## Constraints
 
 ### MUST DO
+
 - Start from clean base mesh with good topology
 - Work largest to smallest detail
 - Duplicate before sculpt destructive changes
@@ -120,6 +122,7 @@ Before retopo handoff provide:
 - Match detail level to camera distance
 
 ### MUST NOT DO
+
 - Sculpt lowpoly-style assets
 - Skip retopology for animated game characters
 - Subdivide entire mesh to level 6+ uniformly
@@ -128,7 +131,7 @@ Before retopo handoff provide:
 
 ## Reference Guide
 
-| Topic | Reference | Load When |
-|-------|-----------|-----------|
-| Brush settings | `references/brush-guide.md` | Detail pass |
-| Bake workflow | `../texture-workflow/SKILL.md` | Game asset handoff |
+| Topic          | Reference                      | Load When          |
+| -------------- | ------------------------------ | ------------------ |
+| Brush settings | `references/brush-guide.md`    | Detail pass        |
+| Bake workflow  | `../texture-workflow/SKILL.md` | Game asset handoff |

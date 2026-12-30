@@ -4,7 +4,7 @@ description: Model hard-surface props, furniture, vehicles and mechanical parts 
 license: MIT
 metadata:
   author: blender-agent-skills
-  version: "2.1.3"
+  version: '2.1.3'
 ---
 
 # Hard-surface modeling
@@ -13,11 +13,11 @@ Establish the dominant shapes from the front, side and three-quarter views at th
 
 For a close product shot, choose a construction detail the viewer can follow. Seat each control on a collar with a visible gap, give openings a rim and a recessed interior, and let a real edge catch the light at material transitions. Check the visible side as carefully as the front. Align repeating grooves with the mechanism and keep their spacing readable at delivery size. A feature that disappears in the preview needs a full-scale check before adding more geometry.
 
-| Surface and destination | Construction |
-|---|---|
+| Surface and destination                           | Construction                                                                      |
+| ------------------------------------------------- | --------------------------------------------------------------------------------- |
 | Real-time, broad planes and crisp edge highlights | Editable booleans, bevels and weighted normals with tiled textures or trim strips |
-| Limited triangle budget, detailed close-up | Separate high and low meshes, matching silhouette and tangent-space bake |
-| Curved product, close camera | Subdivision with deliberate support loops and uninterrupted reflection lines |
+| Limited triangle budget, detailed close-up        | Separate high and low meshes, matching silhouette and tangent-space bake          |
+| Curved product, close camera                      | Subdivision with deliberate support loops and uninterrupted reflection lines      |
 
 ## Build on a working copy
 
@@ -34,13 +34,13 @@ Measure the narrowest gap and visible edge radius. `--width` is a modifier dista
 
 ## Control the result
 
-| Symptom | Inspect and correct |
-|---|---|
-| Cut disappears or leaves slivers | Intersect the surface decisively, avoid tangent faces and verify winding. Try `EXACT`. Use `MANIFOLD` on closed manifold operands. `FLOAT` is sensitive to coplanar faces. |
-| Bevel vanishes near a notch | Locate the shortest neighboring edge and the clamp-overlap limit. Move the cut, simplify a corner or reduce the radius. |
-| A flat panel has a gradient | Inspect smooth faces, sharp boundaries, weighted normals and the triangulated diagonal. Split a non-planar n-gon deliberately. |
-| Pinching under subdivision | Move poles off the highlight path. Space support loops evenly and transition density on flat sections. |
-| Round edges look faceted | Increase segments where the silhouette is visible. For a projected radius `r` pixels, radial error is `r × (1 − cos(π/n))` for an inscribed n-gon. Use that error at delivery size to choose the segment count. |
+| Symptom                          | Inspect and correct                                                                                                                                                                                             |
+| -------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cut disappears or leaves slivers | Intersect the surface decisively, avoid tangent faces and verify winding. Try `EXACT`. Use `MANIFOLD` on closed manifold operands. `FLOAT` is sensitive to coplanar faces.                                      |
+| Bevel vanishes near a notch      | Locate the shortest neighboring edge and the clamp-overlap limit. Move the cut, simplify a corner or reduce the radius.                                                                                         |
+| A flat panel has a gradient      | Inspect smooth faces, sharp boundaries, weighted normals and the triangulated diagonal. Split a non-planar n-gon deliberately.                                                                                  |
+| Pinching under subdivision       | Move poles off the highlight path. Space support loops evenly and transition density on flat sections.                                                                                                          |
+| Round edges look faceted         | Increase segments where the silhouette is visible. For a projected radius `r` pixels, radial error is `r × (1 − cos(π/n))` for an inscribed n-gon. Use that error at delivery size to choose the segment count. |
 
 For a selective bevel, set the modifier's `limit_method` to `WEIGHT`. Edge attributes in Object Mode use
 

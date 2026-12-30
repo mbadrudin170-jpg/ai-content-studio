@@ -4,7 +4,7 @@ description: Art direction for soulslike games in Blender with monumental melanc
 license: MIT
 metadata:
   author: https://github.com/arjun988
-  version: "1.0.0"
+  version: '1.0.0'
   domain: blender
   role: specialist
   triggers: soulslike, souls like, bonfire, fog gate, monumental ruins, difficult action RPG art

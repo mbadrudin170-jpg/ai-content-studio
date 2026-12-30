@@ -4,7 +4,7 @@ description: Render stills, animation frames or previews in Blender Cycles, EEVE
 license: MIT
 metadata:
   author: blender-agent-skills
-  version: "2.1.3"
+  version: '2.1.3'
 ---
 
 # Render stills, frames and previews
@@ -19,11 +19,11 @@ python skills/blender-core/scripts/run_in_blender.py --blend shot.blend --tool r
 
 Read `engine`, `device` for Cycles, `res`, `view`, `files` and `sec_per_image`. The preview preset uses **50%** dimensions. Use `--percent 100` when checking a required pixel size. Inspect the files at delivery scale. Verify silhouette, contact shadows, focus, noise, highlights and alpha. Check a representative moving frame and the most expensive shot before a long render.
 
-| Engine | Useful for | Important constraints |
-|---|---|---|
-| `CYCLES` | Final products, indirect light, reflections, glass and volumes | CPU works headlessly. GPU requests probe an actual supported backend, falling back to CPU. |
-| `BLENDER_EEVEE` | Fast previews, Shader to RGB, stylized animation | Needs graphics support even in the background. Check screen-dependent reflections and shadow stability in motion. |
-| `BLENDER_WORKBENCH` | Shape, playblasts and contact sheets | Requires a graphics context. It cannot certify the final material or lights. |
+| Engine              | Useful for                                                     | Important constraints                                                                                             |
+| ------------------- | -------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------- |
+| `CYCLES`            | Final products, indirect light, reflections, glass and volumes | CPU works headlessly. GPU requests probe an actual supported backend, falling back to CPU.                        |
+| `BLENDER_EEVEE`     | Fast previews, Shader to RGB, stylized animation               | Needs graphics support even in the background. Check screen-dependent reflections and shadow stability in motion. |
+| `BLENDER_WORKBENCH` | Shape, playblasts and contact sheets                           | Requires a graphics context. It cannot certify the final material or lights.                                      |
 
 ## Without a usable GPU
 

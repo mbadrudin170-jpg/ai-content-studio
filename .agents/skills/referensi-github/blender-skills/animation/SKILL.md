@@ -4,7 +4,7 @@ description: Game-ready animation in Blender including walk/run/idle cycles, com
 license: MIT
 metadata:
   author: https://github.com/arjun988
-  version: "1.0.0"
+  version: '1.0.0'
   domain: blender
   role: specialist
   triggers: animation, animate, walk cycle, run cycle, idle, combat, NLA, graph editor, keyframe
@@ -32,11 +32,11 @@ Reference → Blocking → Breakdown → Splining → Polish
 
 ## Locomotion Cycles
 
-| Cycle | Key Poses | Frames (30fps) |
-|-------|-----------|----------------|
-| Walk | Contact, Down, Pass, Up × 2 | 24–32 |
-| Run | Contact, Drive, Flight, Recovery | 16–24 |
-| Idle | Breathe, weight shift, blink | 60–120 loop |
+| Cycle | Key Poses                        | Frames (30fps) |
+| ----- | -------------------------------- | -------------- |
+| Walk  | Contact, Down, Pass, Up × 2      | 24–32          |
+| Run   | Contact, Drive, Flight, Recovery | 16–24          |
+| Idle  | Breathe, weight shift, blink     | 60–120 loop    |
 
 Naming: `AN_[Char]_[Action]_[Variant]`
 
@@ -103,6 +103,7 @@ Naming: `AN_[Char]_[Action]_[Variant]`
 ## Constraints
 
 ### MUST DO
+
 - Reference video for locomotion
 - Block in stepped mode before splining
 - Name actions `AN_` prefix
@@ -110,6 +111,7 @@ Naming: `AN_[Char]_[Action]_[Variant]`
 - Match animation style to art direction
 
 ### MUST NOT DO
+
 - Linear interpolation on organic motion
 - Scale keyframes on rig bones
 - Over-animate idle (subtle is better)
@@ -118,7 +120,7 @@ Naming: `AN_[Char]_[Action]_[Variant]`
 
 ## Reference Guide
 
-| Topic | Reference | Load When |
-|-------|-----------|-----------|
-| Walk cycle breakdown | `references/walk-cycle.md` | Locomotion |
-| Combat timing | `references/combat-animation.md` | Action games |
+| Topic                | Reference                        | Load When    |
+| -------------------- | -------------------------------- | ------------ |
+| Walk cycle breakdown | `references/walk-cycle.md`       | Locomotion   |
+| Combat timing        | `references/combat-animation.md` | Action games |

@@ -3,6 +3,7 @@
 What made the two films read as "cinematic". Patterns, not rules - adapt them to the new story.
 
 ## Story shape (20 s)
+
 - One hero, one want, a small obstacle, a payoff the lighting can show. Little Light: lost in the dark →
   a firefly leads her to a lit glade. Star Kitten: bare tree top → kitten carries the star up → room warms.
 - 4-6 shots: establish (wide, cold) → discovery (close) → effort (wide/tracking) → payoff (close on the
@@ -11,6 +12,7 @@ What made the two films read as "cinematic". Patterns, not rules - adapt them to
   people remember; give it frames.
 
 ## Hero character
+
 - Rig = empties: `root` (world position, heading) → `body` (squash/stretch pivot at the feet) → `head`
   (pivot at the neck) → eyes, lids, ears; arms/tail as their own pivots. Meshes hang off empties.
 - Bodies: `kit.lathe` profiles for torsos/heads, `grid_object` for swept shapes, primitives for the rest.
@@ -30,6 +32,7 @@ What made the two films read as "cinematic". Patterns, not rules - adapt them to
 - Skin (no fur): Principled with subsurface 0.2-0.3, Burley method (≈2× cheaper than random walk).
 
 ## Fur (`kit.fur`)
+
 - Pelt first: the body mesh gets `mat_pelt` and a `tint` vertex colour (`set_tint(obj, fn)`), so gaps in
   the fur show coat colour, not grey.
 - Then ribbons: `fur(obj, n, length, mat_fur(), color_fn, comb=(0,0,-1), comb_w=0.55)`.
@@ -44,6 +47,7 @@ What made the two films read as "cinematic". Patterns, not rules - adapt them to
 - `FUR_SCALE=0.3` in the environment thins every coat for fast previews.
 
 ## Acting in code
+
 - Tracks as data: `Tr((frame, value, ease), ...)`; eases `io` (default), `in`, `out`, `back`
   (overshoot - great for settles and eye pops), `lin`, `hold`.
 - Hops: a table of (take-off, landing, from, to, height). `ck.hop` gives arc + squash/stretch; add 3-4
@@ -54,6 +58,7 @@ What made the two films read as "cinematic". Patterns, not rules - adapt them to
 - Secondary life: breathing (±1.5 % body scale, 0.4 Hz), tail-tip flick, ear twitch on sounds.
 
 ## Lighting
+
 - Cold act: moon/sky key as a spot through a window or canopy gap (this is the only light that scatters
   in the haze → the visible shaft), cool area fill from camera side at ~1/8 key, soft top "ceiling
   bounce" so shadows aren't black, rim from behind.
@@ -65,12 +70,14 @@ What made the two films read as "cinematic". Patterns, not rules - adapt them to
 - Exposure: check the darkest shot on a still - the hero's face must read. Albedos 0.05-0.8.
 
 ## Camera
+
 - 35-62 mm lenses, f/2.2-2.8, slow push or drift on every shot (never locked off), separate focus
   target so focus can rack from one subject to another.
 - Keep the camera ≥ 0.5 m from props; check first and last frame of each shot.
 - Show the face at the payoff. Both films lost appeal wherever the hero was seen from behind for long.
 
 ## Score (`synth.py`)
+
 - Structure follows the beat sheet: cold open (open fifth, tremolo strings, lonely bell) → playful
   pizzicato for the discovery → rising chord steps for effort → held breath → bloom into the relative
   major on the exact frame the light blooms → short lullaby melody → final chord with a fade.

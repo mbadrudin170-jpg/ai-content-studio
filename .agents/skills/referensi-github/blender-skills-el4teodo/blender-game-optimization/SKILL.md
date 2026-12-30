@@ -4,7 +4,7 @@ description: Reduce triangle count, draw calls and texture memory for Blender ga
 license: MIT
 metadata:
   author: blender-agent-skills
-  version: "2.1.3"
+  version: '2.1.3'
 ---
 
 # Game asset optimization
@@ -19,13 +19,13 @@ python skills/blender-core/scripts/run_in_blender.py --blend prop.blend --tool m
 
 Read `total_tris`, `draw_calls_est`, `unique_materials`, `texture_vram_mb_uncompressed`, `bones` and `budget.over`. With `--budget`, the top-level `pass` reflects this preset only. The estimates cover the selected meshes. Geometry Nodes instances, renderer batching, shadows, passes, compression and screen coverage can change actual cost.
 
-| Preset | Prop triangles | Character triangles | Materials | Texture edge |
-|---|---:|---:|---:|---:|
-| mobile | 3,000 | 15,000 | 2 | 1024 |
-| web | 10,000 | 30,000 | 2 | 2048 |
-| vr | 10,000 | 40,000 | 3 | 2048 |
-| console | 30,000 | 80,000 | 4 | 4096 |
-| pc | 50,000 | 150,000 | 6 | 4096 |
+| Preset  | Prop triangles | Character triangles | Materials | Texture edge |
+| ------- | -------------: | ------------------: | --------: | -----------: |
+| mobile  |          3,000 |              15,000 |         2 |         1024 |
+| web     |         10,000 |              30,000 |         2 |         2048 |
+| vr      |         10,000 |              40,000 |         3 |         2048 |
+| console |         30,000 |              80,000 |         4 |         4096 |
+| pc      |         50,000 |             150,000 |         6 |         4096 |
 
 These are tool defaults for planning. For `roblox`, distinguish a MeshPart, accessory and segmented avatar and check `blender-export-pipelines/references/roblox.md` for the applicable limits. A single aggregate number cannot validate the avatar.
 

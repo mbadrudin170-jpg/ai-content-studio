@@ -4,7 +4,7 @@ description: Pixel-art and texel-constrained art direction for Blender assets de
 license: MIT
 metadata:
   author: https://github.com/arjun988
-  version: "1.0.0"
+  version: '1.0.0'
   domain: blender
   role: specialist
   triggers: pixel art, pixel, texel, low res texture, sprite-like, pixelated
@@ -16,6 +16,7 @@ metadata:
 Texel discipline. Crisp pixels. Limited palette.
 
 ## Tenets
+
 1. Declare target texel size / texture res
 2. Nearest filtering intent
 3. Limited palette
@@ -23,6 +24,7 @@ Texel discipline. Crisp pixels. Limited palette.
 5. Ortho or locked angles help readability
 
 ## Reference Guide
-| Topic | Reference |
-|-------|-----------|
+
+| Topic       | Reference                   |
+| ----------- | --------------------------- |
 | Texel rules | `references/texel-rules.md` |

@@ -4,7 +4,7 @@ description: Anime and cel-shaded art direction for Blender with hard color brea
 license: MIT
 metadata:
   author: https://github.com/arjun988
-  version: "1.0.0"
+  version: '1.0.0'
   domain: blender
   role: specialist
   triggers: anime, cel shade, toon shader, anime style, hard shadows, manga, Japanese animation look
@@ -31,12 +31,12 @@ Hard color breaks. Clean silhouettes. Cel shading. Anime proportion language.
 
 ## Shading Approach
 
-| Method | Use |
-|--------|-----|
+| Method                             | Use                    |
+| ---------------------------------- | ---------------------- |
 | Shader Toon / ColorRamp on diffuse | Fast Eevee/Cycles toon |
-| Emission + ramp | Graphic unlit regions |
-| Freestyle / grease pencil lines | Contours |
-| Solidify inverted hull | Thick outlines |
+| Emission + ramp                    | Graphic unlit regions  |
+| Freestyle / grease pencil lines    | Contours               |
+| Solidify inverted hull             | Thick outlines         |
 
 ## Modeling Notes
 
@@ -58,17 +58,19 @@ Hard color breaks. Clean silhouettes. Cel shading. Anime proportion language.
 ## Constraints
 
 ### MUST DO
+
 - Limit value steps
 - Keep silhouette iconic
 - Test with toon lighting early
 
 ### MUST NOT DO
+
 - Full PBR roughness noise as primary look
 - Over-subsurface that melts cel breaks
 
 ## Reference Guide
 
-| Topic | Reference | Load When |
-|-------|-----------|----------|
+| Topic            | Reference                        | Load When   |
+| ---------------- | -------------------------------- | ----------- |
 | Cel Shader Setup | `references/cel-shader-setup.md` | When needed |
 | Anime Proportion | `references/anime-proportion.md` | When needed |

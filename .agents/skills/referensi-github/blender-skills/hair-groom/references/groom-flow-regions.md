@@ -1,6 +1,7 @@
 # Scalp Flow Regions
 
 Map guides by region before cards/particles:
+
 1. Hairline / bangs
 2. Top / crown
 3. Sides / temples

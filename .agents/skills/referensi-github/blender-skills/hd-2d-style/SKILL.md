@@ -4,7 +4,7 @@ description: HD-2D art direction combining pixel characters/sprites with 3D envi
 license: MIT
 metadata:
   author: https://github.com/arjun988
-  version: "1.0.0"
+  version: '1.0.0'
   domain: blender
   role: specialist
   triggers: HD-2D, HD2D, Octopath, triangle strategy, pixel 3D hybrid
@@ -16,6 +16,7 @@ metadata:
 Pixel actors. 3D stage. Tilted theatrical camera. Creamy DoF.
 
 ## Tenets
+
 1. Characters: pixel/billboard or texel-locked
 2. Environments: soft 3D with painted textures
 3. Strong DoF / god rays

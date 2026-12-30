@@ -4,7 +4,7 @@ description: Neon, vaporwave, synthwave, and retrofuturistic mood/art direction 
 license: MIT
 metadata:
   author: https://github.com/arjun988
-  version: "1.0.0"
+  version: '1.0.0'
   domain: blender
   role: specialist
   triggers: neon, vaporwave, synthwave, retrofuturistic, outrun, retrowave, neon nights

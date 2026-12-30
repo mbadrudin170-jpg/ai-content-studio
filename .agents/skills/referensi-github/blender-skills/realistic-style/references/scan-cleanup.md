@@ -9,14 +9,14 @@
 
 ## Common Issues
 
-| Issue | Fix |
-|-------|-----|
-| Holes in mesh | Fill with grid fill / sculpt patch |
-| Floating noise | Select by loose parts; delete |
-| Decimation artifacts | Remesh at 0.5mm voxel; shrinkwrap to original |
+| Issue                 | Fix                                               |
+| --------------------- | ------------------------------------------------- |
+| Holes in mesh         | Fill with grid fill / sculpt patch                |
+| Floating noise        | Select by loose parts; delete                     |
+| Decimation artifacts  | Remesh at 0.5mm voxel; shrinkwrap to original     |
 | Color baked in albedo | Rebake albedo with flat lighting or color correct |
-| Wrong scale | Measure two known points; apply scale |
-| Non-manifold | 3D Print Toolbox or manual edge cleanup |
+| Wrong scale           | Measure two known points; apply scale             |
+| Non-manifold          | 3D Print Toolbox or manual edge cleanup           |
 
 ## Retopology Path
 
@@ -29,12 +29,14 @@ Scan (high-poly) → Cleanup → Shrinkwrap retopo OR Quad Remesh
 ## Decimation for Bake Source
 
 Reduce scan to manageable high-poly (1–5M tris) before baking:
+
 - Decimate modifier (planar or collapse)
 - Preserve UV borders if scan has UVs
 
 ## Albedo Extraction
 
 If scan albedo contains lighting:
+
 1. High-pass filter in texture tool
 2. Or rebake with flat neutral lighting in Blender
 3. Target: albedo without shadow information

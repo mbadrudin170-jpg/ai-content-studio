@@ -14,6 +14,7 @@ Direct toon shading with size parameter for light band width.
 ## Outline Pass
 
 **Inverted Hull:**
+
 ```
 Solidify: -0.02m
 Flip Normals

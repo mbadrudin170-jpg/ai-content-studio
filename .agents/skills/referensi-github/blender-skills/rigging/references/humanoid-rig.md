@@ -12,16 +12,17 @@ Optional: fingers (3 segments), jaw, eyes (look-at).
 
 ## IK Setup
 
-| Chain | IK Target | Pole Target |
-|-------|-----------|-------------|
-| Left leg | foot.L | knee.L (forward) |
-| Right leg | foot.R | knee.R |
-| Left arm | hand.L | elbow.L |
-| Right arm | hand.R | elbow.R |
+| Chain     | IK Target | Pole Target      |
+| --------- | --------- | ---------------- |
+| Left leg  | foot.L    | knee.L (forward) |
+| Right leg | foot.R    | knee.R           |
+| Left arm  | hand.L    | elbow.L          |
+| Right arm | hand.R    | elbow.R          |
 
 ## Twist Bones
 
 Split upper_arm/upper_leg into upper + twist + lower for clean deformation:
+
 - `upper_arm_twist`: 33% weight from upper, 66% from lower
 
 ## Weight Paint Order

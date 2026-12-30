@@ -4,7 +4,7 @@ description: Art direction for racing and sports games in Blender with track lan
 license: MIT
 metadata:
   author: https://github.com/arjun988
-  version: "1.0.0"
+  version: '1.0.0'
   domain: blender
   role: specialist
   triggers: racing, sports, track, stadium, race course, sports arena

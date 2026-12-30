@@ -4,14 +4,14 @@
 
 Before hero pieces, ship:
 
-| Piece | Quantity |
-|-------|----------|
-| Straight wall (2m) | 2 variants |
-| Corner 90° | 2 (L + R or mirror) |
-| Door frame | 1 |
-| Window frame | 1–2 |
-| Floor tile | 1 |
-| Ceiling tile | 1 |
+| Piece              | Quantity            |
+| ------------------ | ------------------- |
+| Straight wall (2m) | 2 variants          |
+| Corner 90°         | 2 (L + R or mirror) |
+| Door frame         | 1                   |
+| Window frame       | 1–2                 |
+| Floor tile         | 1                   |
+| Ceiling tile       | 1                   |
 
 ## Snap Point Convention
 
@@ -38,6 +38,7 @@ Shared 2048 trim sheet across entire kit.
 ## Kit Validation
 
 Assemble test scene:
+
 - Closed room from kit only
 - L-shaped corridor
 - T-junction

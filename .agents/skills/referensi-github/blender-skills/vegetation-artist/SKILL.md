@@ -4,7 +4,7 @@ description: Vegetation and foliage authoring for Blender including trees, plant
 license: MIT
 metadata:
   author: https://github.com/arjun988
-  version: "1.0.0"
+  version: '1.0.0'
   domain: blender
   role: specialist
   triggers: vegetation, foliage, tree, plant, grass, bush, leaf cards, canopy, ivy, forest
@@ -38,11 +38,11 @@ Trunk/branch blockout → Branch levels → Leaf/card placement
 
 ## Game Plant Structure
 
-| Part | Notes |
-|------|-------|
-| Trunk | Opaque; solid materials |
-| Branches | Merge small twigs early on LODs |
-| Leaves | Alpha cards; atlas |
+| Part     | Notes                               |
+| -------- | ----------------------------------- |
+| Trunk    | Opaque; solid materials             |
+| Branches | Merge small twigs early on LODs     |
+| Leaves   | Alpha cards; atlas                  |
 | Impostor | Billboard or baked card for far LOD |
 
 ## Atlas Rules
@@ -60,18 +60,20 @@ Trunk/branch blockout → Branch levels → Leaf/card placement
 ## Constraints
 
 ### MUST DO
+
 - Plan LODs with canopy silhouette
 - Keep leaf alpha cheap
 - Ground pivot correct for scatter
 
 ### MUST NOT DO
+
 - Unique leaf mesh per leaf on game trees
 - Skip impostor for dense forests
 
 ## Reference Guide
 
-| Topic | Reference | Load When |
-|-------|-----------|----------|
-| Leaf Atlas | `references/leaf-atlas.md` | When needed |
-| Tree Lod | `references/tree-lod.md` | When needed |
+| Topic              | Reference                          | Load When   |
+| ------------------ | ---------------------------------- | ----------- |
+| Leaf Atlas         | `references/leaf-atlas.md`         | When needed |
+| Tree Lod           | `references/tree-lod.md`           | When needed |
 | Wind Vertex Colors | `references/wind-vertex-colors.md` | When needed |

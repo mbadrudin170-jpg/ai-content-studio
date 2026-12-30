@@ -4,7 +4,7 @@ description: Production QA gate for Blender assets using viewport screenshots, v
 license: MIT
 metadata:
   author: https://github.com/arjun988
-  version: "1.0.0"
+  version: '1.0.0'
   domain: blender
   role: specialist
   triggers: QA, quality assurance, review, validation, checklist, screenshot review, ship check, art review
@@ -48,12 +48,12 @@ See `../references/mcp-tools.md` for viewport screenshots and bpy fallbacks.
 
 ## Defect Severity
 
-| Level | Meaning |
-|-------|---------|
+| Level   | Meaning                                         |
+| ------- | ----------------------------------------------- |
 | Blocker | Wrong scale, broken normals, fails budget badly |
-| Major | Silhouette/readability issues, bad pivots |
-| Minor | Naming, minor shading, small gaps |
-| Note | Optional polish |
+| Major   | Silhouette/readability issues, bad pivots       |
+| Minor   | Naming, minor shading, small gaps               |
+| Note    | Optional polish                                 |
 
 ## Verdict Template
 
@@ -72,17 +72,19 @@ See `../references/mcp-tools.md` for viewport screenshots and bpy fallbacks.
 ## Constraints
 
 ### MUST DO
+
 - Give explicit verdict
 - Attach or capture screenshots for visual claims
 - Re-check after fixes before flipping to SHIP
 
 ### MUST NOT DO
+
 - Rubber-stamp without screenshots on visual tasks
 - Ignore budget overruns without approval
 
 ## Reference Guide
 
-| Topic | Reference | Load When |
-|-------|-----------|----------|
+| Topic               | Reference                           | Load When   |
+| ------------------- | ----------------------------------- | ----------- |
 | Qa Verdict Template | `references/qa-verdict-template.md` | When needed |
-| Screenshot Angles | `references/screenshot-angles.md` | When needed |
+| Screenshot Angles   | `references/screenshot-angles.md`   | When needed |

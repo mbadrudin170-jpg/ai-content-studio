@@ -2,21 +2,21 @@
 
 ## Normal Map Artifacts
 
-| Artifact | Cause | Fix |
-|----------|-------|-----|
-| Seams visible | Cage too tight/loose | Adjust cage extrusion 0.01–0.05m |
-| Black spots | Overlapping high-poly | Fix intersecting geometry |
-| Inverted normals | Flipped faces on high/low | Recalculate outside |
-| Blurry detail | Low bake resolution | Increase to 2048+; increase margin |
-| Stripes | Bad UV seams | Reposition seams to hidden edges |
+| Artifact         | Cause                     | Fix                                |
+| ---------------- | ------------------------- | ---------------------------------- |
+| Seams visible    | Cage too tight/loose      | Adjust cage extrusion 0.01–0.05m   |
+| Black spots      | Overlapping high-poly     | Fix intersecting geometry          |
+| Inverted normals | Flipped faces on high/low | Recalculate outside                |
+| Blurry detail    | Low bake resolution       | Increase to 2048+; increase margin |
+| Stripes          | Bad UV seams              | Reposition seams to hidden edges   |
 
 ## AO Issues
 
-| Issue | Fix |
-|-------|-----|
-| Too dark | Reduce AO strength in shader; don't bake into albedo |
-| Missing contact | Increase ray distance |
-| Noise | Smooth AO in post or increase samples |
+| Issue           | Fix                                                  |
+| --------------- | ---------------------------------------------------- |
+| Too dark        | Reduce AO strength in shader; don't bake into albedo |
+| Missing contact | Increase ray distance                                |
+| Noise           | Smooth AO in post or increase samples                |
 
 ## Cage Setup
 

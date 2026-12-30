@@ -2,15 +2,15 @@
 
 ## Visual Characteristics
 
-| Feature | Technique |
-|---------|-----------|
-| Low poly | 50–500 tris per prop |
-| Affine texture warp | Engine-side; note in export |
-| Vertex jitter | Snap to 0.01m grid optionally |
-| No filtering | Nearest neighbor textures |
-| Low resolution | 128–256px textures |
-| Vertex lighting | Per-vertex; avoid smooth shading |
-| Fog | Distance fog mandatory for depth |
+| Feature             | Technique                        |
+| ------------------- | -------------------------------- |
+| Low poly            | 50–500 tris per prop             |
+| Affine texture warp | Engine-side; note in export      |
+| Vertex jitter       | Snap to 0.01m grid optionally    |
+| No filtering        | Nearest neighbor textures        |
+| Low resolution      | 128–256px textures               |
+| Vertex lighting     | Per-vertex; avoid smooth shading |
+| Fog                 | Distance fog mandatory for depth |
 
 ## Blender Viewport Approximation
 
@@ -41,6 +41,7 @@ Heavy fog color matches palette darkest tone.
 ## Modern PS1-Style (Lethal Company)
 
 Higher poly than authentic PS1 but same principles:
+
 - Readable silhouettes
 - Strong fog
 - Simple materials

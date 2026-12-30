@@ -4,7 +4,7 @@ description: Rigid body, soft body, and destruction setups in Blender including 
 license: MIT
 metadata:
   author: https://github.com/arjun988
-  version: "1.0.0"
+  version: '1.0.0'
   domain: blender
   role: specialist
   triggers: physics, rigid body, soft body, destruction, fracture, debris, constraint, simulation bake, collapse
@@ -31,12 +31,12 @@ Simplify collision meshes → Assign rigid/soft bodies
 
 ## Rigid Body Quick Rules
 
-| Role | Settings notes |
-|------|----------------|
-| Active | Moving debris / props |
-| Passive | Floors, walls, heavy anchors |
-| Convex hull | Fast, approximate |
-| Mesh | Accurate, heavier |
+| Role        | Settings notes               |
+| ----------- | ---------------------------- |
+| Active      | Moving debris / props        |
+| Passive     | Floors, walls, heavy anchors |
+| Convex hull | Fast, approximate            |
+| Mesh        | Accurate, heavier            |
 
 - Apply scale before sim
 - Use margin appropriate to scale
@@ -73,19 +73,21 @@ Simplify collision meshes → Assign rigid/soft bodies
 ## Constraints
 
 ### MUST DO
+
 - Apply scale; use simplified colliders
 - Bake before final delivery
 - Trigger destruction intentionally (frame)
 
 ### MUST NOT DO
+
 - High-res sculpt meshes as active colliders
 - Unbounded shard counts
 - Leave sims unbaked for final renders
 
 ## Reference Guide
 
-| Topic | Reference | Load When |
-|-------|-----------|----------|
-| Rigid Body Presets | `references/rigid-body-presets.md` | When needed |
+| Topic                | Reference                            | Load When   |
+| -------------------- | ------------------------------------ | ----------- |
+| Rigid Body Presets   | `references/rigid-body-presets.md`   | When needed |
 | Destruction Pipeline | `references/destruction-pipeline.md` | When needed |
-| Sim Bake Checklist | `references/sim-bake-checklist.md` | When needed |
+| Sim Bake Checklist   | `references/sim-bake-checklist.md`   | When needed |

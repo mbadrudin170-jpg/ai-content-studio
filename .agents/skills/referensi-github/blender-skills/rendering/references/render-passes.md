@@ -2,17 +2,17 @@
 
 ## Essential Passes (Cycles)
 
-| Pass | Compositing Use |
-|------|-----------------|
-| Combined | Base plate |
-| Diffuse Direct | Relight diffuse |
-| Diffuse Indirect | Bounce control |
-| Glossy Direct | Specular relight |
-| Normal | Relight, effects |
-| Z (Depth) | DOF, fog, position |
-| AO | Contact shadow boost |
-| Cryptomatte | Object isolation |
-| Emission | Glow comp |
+| Pass             | Compositing Use      |
+| ---------------- | -------------------- |
+| Combined         | Base plate           |
+| Diffuse Direct   | Relight diffuse      |
+| Diffuse Indirect | Bounce control       |
+| Glossy Direct    | Specular relight     |
+| Normal           | Relight, effects     |
+| Z (Depth)        | DOF, fog, position   |
+| AO               | Contact shadow boost |
+| Cryptomatte      | Object isolation     |
+| Emission         | Glow comp            |
 
 ## Compositing Stack (Basic)
 

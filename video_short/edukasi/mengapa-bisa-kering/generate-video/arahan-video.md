@@ -27,6 +27,7 @@ Hierarki arahan video menggunakan tiga tingkatan.
 ### SCENE — Kesatuan lingkungan dan adegan
 
 Scene mengatur:
+
 - Lingkungan dan tata letak objek.
 - Objek 3D dan hubungan spasialnya.
 - Material dan karakter visual.
@@ -40,6 +41,7 @@ Satu Scene dapat memiliki beberapa Beat dan Shot.
 ### BEAT — Peristiwa dan perkembangan visual
 
 Beat mengatur:
+
 - Kutipan narasi yang sedang diucapkan.
 - Informasi yang harus dipahami penonton.
 - Perubahan keadaan visual.
@@ -53,6 +55,7 @@ Satu Beat dapat menggunakan satu atau beberapa Shot.
 ### SHOT — Pengambilan gambar kamera
 
 Shot mengatur:
+
 - Komposisi dan framing.
 - Posisi, sudut, dan focal length kamera.
 - Pergerakan kamera.
@@ -86,11 +89,12 @@ Penonton harus memahami keanehan tersebut sebelum mendapatkan penjelasan ilmiahn
 
 - Area halaman rumah.
 - Tanah atau halaman basah.
-- Satu sumur berdinding tanah liat.
+- Satu sumur berdinding beton yang mulai terkelupas tapi bentuk lingkaran masihh tetap utuh.
 - Langit mendung dengan ruang luar yang terbuka.
 - Hujan deras.
 - Air limpasan tipis di permukaan tanah.
 - Geometri tanah dangkal yang dapat diperlihatkan melalui cutaway.
+- menampilkan genangan air warna nya keruh.
 
 ### Objek 3D utama
 
@@ -300,6 +304,7 @@ Aksi hujan sudah berlangsung ketika frame pertama muncul.
 Kamera meluncur maju menuju mulut sumur sekaligus naik melewati ketinggian bibir sumur.
 
 Contoh:
+
 - Tinggi bibir sumur: Z = 0.8 m.
 - Kamera naik menuju Z = 1.3–1.5 m.
 - Posisi tetap berpusat pada lubang sumur.
@@ -339,6 +344,7 @@ Kamera tidak boleh melewati mesh tanah padat.
 ### Fase 6 — Arc ke samping
 
 Kamera bergerak melengkung sedikit untuk memperlihatkan:
+
 - Sisi luar sumur.
 - Dinding tanah liat.
 - Lapisan tanah dangkal.
@@ -435,6 +441,7 @@ Mengubah sudut pandang agar penonton melihat bahwa sumur berada di dalam tanah, 
 ## Batas informasi
 
 Jangan menampilkan:
+
 - Posisi muka air tanah.
 - Zona akuifer.
 - Jalur infiltrasi.
@@ -867,6 +874,7 @@ Menegaskan secara visual bahwa pada contoh jalan tertutup, air mengalir di atas 
 ## Batas visual
 
 Jangan memperlihatkan:
+
 - Air menembus aspal.
 - Jalur infiltrasi.
 - Animasi panah yang menunjukkan air masuk ke dalam tanah.
@@ -985,6 +993,7 @@ Ketentuan:
 Transisi menggunakan hard cut yang disengaja pada awal kutipan [REVEAL].
 
 Pertahankan:
+
 - Karakter hujan.
 - Palet atmosfer.
 - Kualitas material basah.
@@ -1034,6 +1043,7 @@ Foto bukan visual final. Lisensi penggunaan ulang belum diperiksa.
 Foto memperlihatkan air melintasi permukaan jalan dan melewati tepi kerb.
 
 Kegunaan:
+
 - Memahami arah limpasan.
 - Hubungan aliran air dengan permukaan jalan.
 - Hubungan jalan dan kerb.
@@ -1047,6 +1057,7 @@ Bukan acuan ukuran atau desain jalan tertentu.
 Foto memperlihatkan hujan dan aliran air dari genteng ke talang.
 
 Kegunaan:
+
 - Bentuk bidang miring.
 - Hubungan genteng dengan talang.
 - Arah aliran menuju tepi atap.

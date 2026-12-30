@@ -4,7 +4,7 @@ description: Liminal space and Backrooms art direction for Blender with empty tr
 license: MIT
 metadata:
   author: https://github.com/arjun988
-  version: "1.0.0"
+  version: '1.0.0'
   domain: blender
   role: specialist
   triggers: liminal, liminal space, Backrooms, empty mall, empty school, poolrooms, transitional space
@@ -16,9 +16,11 @@ metadata:
 Familiar architecture without people. Repetition. Wrong lighting. Endless continuation.
 
 ## Subplaces
+
 Backrooms, empty mall, empty school, poolrooms, hotels, offices
 
 ## Tenets
+
 1. Repetitive modular kits
 2. Fluorescent hum lighting
 3. Stained carpet / yellowed walls (variant-dependent)

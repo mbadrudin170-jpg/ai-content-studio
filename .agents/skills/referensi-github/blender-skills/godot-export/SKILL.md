@@ -4,7 +4,7 @@ description: Godot-specific Blender export favoring GLTF/GLB with correct scale,
 license: MIT
 metadata:
   author: https://github.com/arjun988
-  version: "1.0.0"
+  version: '1.0.0'
   domain: blender
   role: specialist
   triggers: Godot, Godot export, Godot GLTF, Godot GLB, Godot materials, Godot animation
@@ -29,9 +29,9 @@ GLTF/GLB first. Clean nodes. Godot-friendly materials and animation.
 
 ## Format
 
-| Case | Format |
-|------|--------|
-| Default | GLB |
+| Case                      | Format        |
+| ------------------------- | ------------- |
+| Default                   | GLB           |
 | Editable sidecar textures | GLTF separate |
 
 ## Settings
@@ -71,15 +71,17 @@ Animation: include when needed
 ## Constraints
 
 ### MUST DO
+
 - Prefer GLB unless project says otherwise
 - Test import once
 - Keep naming consistent with `naming-conventions.md`
 
 ### MUST NOT DO
+
 - Rely on Blender-only shader nodes that do not export
 
 ## Reference Guide
 
-| Topic | Reference | Load When |
-|-------|-----------|----------|
+| Topic           | Reference                       | Load When   |
+| --------------- | ------------------------------- | ----------- |
 | Godot Checklist | `references/godot-checklist.md` | When needed |

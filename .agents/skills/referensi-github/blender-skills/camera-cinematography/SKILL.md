@@ -4,7 +4,7 @@ description: Cinematic camera work in Blender including framing, lenses, composi
 license: MIT
 metadata:
   author: https://github.com/arjun988
-  version: "1.0.0"
+  version: '1.0.0'
   domain: blender
   role: specialist
   triggers: camera, cinematography, lens, framing, composition, shot, dolly, orbit, focal length, depth of field, camera animation
@@ -37,12 +37,12 @@ Shot intent → Camera + target empty → Lens/FOV → Composition
 
 ## Lens Guide
 
-| Feel | Focal (FF equiv) | Notes |
-|------|------------------|-------|
-| Wide establishing | 18–28mm | Distortion; watch edges |
-| Story / product | 35–50mm | Natural |
-| Portrait / hero | 85–135mm | Compression |
-| Tele drama | 150mm+ | Flat space |
+| Feel              | Focal (FF equiv) | Notes                   |
+| ----------------- | ---------------- | ----------------------- |
+| Wide establishing | 18–28mm          | Distortion; watch edges |
+| Story / product   | 35–50mm          | Natural                 |
+| Portrait / hero   | 85–135mm         | Compression             |
+| Tele drama        | 150mm+           | Flat space              |
 
 Sensor fit and resolution affect FOV — set camera sensor intentionally.
 
@@ -56,13 +56,13 @@ Sensor fit and resolution affect FOV — set camera sensor intentionally.
 
 ## Camera Animation
 
-| Move | Use |
-|------|-----|
-| Orbit | Product / character showcase |
-| Dolly in | Reveal / tension |
-| Crane | Scale / establishing |
-| Handheld noise | Documentary / horror unease |
-| Locked off | Archviz / product purity |
+| Move           | Use                          |
+| -------------- | ---------------------------- |
+| Orbit          | Product / character showcase |
+| Dolly in       | Reveal / tension             |
+| Crane          | Scale / establishing         |
+| Handheld noise | Documentary / horror unease  |
+| Locked off     | Archviz / product purity     |
 
 Animate camera + target empties; prefer slow ease-in/out.
 
@@ -75,19 +75,21 @@ Animate camera + target empties; prefer slow ease-in/out.
 ## Constraints
 
 ### MUST DO
+
 - Name cameras and targets
 - Match aspect ratio to delivery
 - Check framing at start, mid, end of moves
 
 ### MUST NOT DO
+
 - Default 50mm for every shot without intent
 - Animate FOV wildly unless motivated
 - Crop critical silhouette out of frame
 
 ## Reference Guide
 
-| Topic | Reference | Load When |
-|-------|-----------|----------|
+| Topic                | Reference                            | Load When   |
+| -------------------- | ------------------------------------ | ----------- |
 | Lens And Composition | `references/lens-and-composition.md` | When needed |
-| Camera Move Library | `references/camera-move-library.md` | When needed |
-| Dof Guide | `references/dof-guide.md` | When needed |
+| Camera Move Library  | `references/camera-move-library.md`  | When needed |
+| Dof Guide            | `references/dof-guide.md`            | When needed |

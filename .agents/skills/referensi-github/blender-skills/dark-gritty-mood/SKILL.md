@@ -4,7 +4,7 @@ description: Dark, grim, gritty, rusty, abandoned, decayed, industrial, lonely, 
 license: MIT
 metadata:
   author: https://github.com/arjun988
-  version: "1.0.0"
+  version: '1.0.0'
   domain: blender
   role: specialist
   triggers: dark, grim, gritty, rusty, abandoned, decayed, industrial, lonely, melancholic, tense, eerie, creepy

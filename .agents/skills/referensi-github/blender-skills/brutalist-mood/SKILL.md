@@ -4,7 +4,7 @@ description: Brutalist and concrete-monument mood direction for Blender architec
 license: MIT
 metadata:
   author: https://github.com/arjun988
-  version: "1.0.0"
+  version: '1.0.0'
   domain: blender
   role: specialist
   triggers: brutalist, brutalism, raw concrete, monumental concrete, austere architecture

@@ -4,7 +4,7 @@ description: Art direction for open world and sandbox games in Blender with biom
 license: MIT
 metadata:
   author: https://github.com/arjun988
-  version: "1.0.0"
+  version: '1.0.0'
   domain: blender
   role: specialist
   triggers: open world, sandbox, open-world, exploration, traversable world, sandbox game

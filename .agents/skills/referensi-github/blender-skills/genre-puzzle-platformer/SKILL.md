@@ -4,7 +4,7 @@ description: Art direction for puzzle and platformer games in Blender with reada
 license: MIT
 metadata:
   author: https://github.com/arjun988
-  version: "1.0.0"
+  version: '1.0.0'
   domain: blender
   role: specialist
   triggers: puzzle, platformer, jump puzzle, puzzle game art, platforming

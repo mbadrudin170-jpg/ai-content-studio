@@ -4,7 +4,7 @@ description: Edit rendered shots, footage, music, titles and crossfades into an 
 license: MIT
 metadata:
   author: blender-agent-skills
-  version: "2.1.3"
+  version: '2.1.3'
 ---
 
 # Video editing and motion tracking
@@ -21,13 +21,13 @@ python skills/blender-core/scripts/run_in_blender.py --blend project.blend --too
 
 `--scene` defaults to `Edit`. The tool builds an independent scene and replaces strips in an earlier tool-generated edit of that name. Choose a new scene name to protect an existing cut or preserve manual refinements. `--render` writes the media. `--save` saves the editable project separately.
 
-| Tracks | Contents |
-|---|---|
-| 1 and 2 | Alternating movie, still or image-sequence strips |
-| 3 | Cross dissolves, limited by available footage. Use `--crossfade 0` for cuts. |
-| 4 | Optional title overlay |
-| 6 and 7 | Available audio from movie clips |
-| 8 | Music bed with a fade ending at the earlier of the music or edit end |
+| Tracks  | Contents                                                                     |
+| ------- | ---------------------------------------------------------------------------- |
+| 1 and 2 | Alternating movie, still or image-sequence strips                            |
+| 3       | Cross dissolves, limited by available footage. Use `--crossfade 0` for cuts. |
+| 4       | Optional title overlay                                                       |
+| 6 and 7 | Available audio from movie clips                                             |
+| 8       | Music bed with a fade ending at the earlier of the music or edit end         |
 
 Check the returned `clips` and `frame_end`. The right handle is exclusive. A 24-frame shot starting at 1 ends at handle 25. For the visual program, subtract actual overlap frames from the sum of clip lengths. Inspect transitions around short middle shots, the last frame and audio tails.
 

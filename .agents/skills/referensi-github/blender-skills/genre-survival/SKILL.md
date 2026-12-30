@@ -4,7 +4,7 @@ description: Art direction for survival and survival-horror gameplay spaces in B
 license: MIT
 metadata:
   author: https://github.com/arjun988
-  version: "1.0.0"
+  version: '1.0.0'
   domain: blender
   role: specialist
   triggers: survival, survival horror, crafting, resource gathering, survival game art

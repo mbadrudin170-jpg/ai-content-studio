@@ -35,16 +35,17 @@ Minimum for lip sync:
 
 ## Expression Requirements
 
-| Expression | Required Loops |
-|------------|----------------|
-| Smile | Mouth corner loops + cheek |
-| Frown | Brow inner loops |
-| Blink | Eyelid loops |
-| Jaw open | Jaw loop + chin loop separation |
+| Expression | Required Loops                  |
+| ---------- | ------------------------------- |
+| Smile      | Mouth corner loops + cheek      |
+| Frown      | Brow inner loops                |
+| Blink      | Eyelid loops                    |
+| Jaw open   | Jaw loop + chin loop separation |
 
 ## Pole Placement (Face)
 
 Acceptable pole locations:
+
 - Top of head (under hair)
 - Back of neck
 - Inside mouth (hidden)

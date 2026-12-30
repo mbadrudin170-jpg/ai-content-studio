@@ -4,7 +4,7 @@ description: AAA creature modeling for fantasy, aliens, monsters, and organic cr
 license: MIT
 metadata:
   author: https://github.com/arjun988
-  version: "1.0.0"
+  version: '1.0.0'
   domain: blender
   role: specialist
   triggers: creature, monster, alien, fantasy, dragon, beast, organic design, muscle, anatomy, fauna
@@ -39,14 +39,14 @@ Reference → Skeleton Blockout → Muscle Masses → Surface Forms
 
 ## Creature Types
 
-| Type | Skeleton Base | Key Forms |
-|------|---------------|-----------|
-| Quadruped | Dog/horse reference | Shoulder hump, haunches |
-| Biped | Human/primate | Upright spine, heel plant |
-| Flying | Bat/bird | Wing membrane, keel chest |
-| Aquatic | Fish/shark | Lateral line, fin placement |
-| Serpentine | Snake | Ribcage segmentation |
-| Insectoid | Arthropod | Segmented body, jointed legs |
+| Type       | Skeleton Base       | Key Forms                    |
+| ---------- | ------------------- | ---------------------------- |
+| Quadruped  | Dog/horse reference | Shoulder hump, haunches      |
+| Biped      | Human/primate       | Upright spine, heel plant    |
+| Flying     | Bat/bird            | Wing membrane, keel chest    |
+| Aquatic    | Fish/shark          | Lateral line, fin placement  |
+| Serpentine | Snake               | Ribcage segmentation         |
+| Insectoid  | Arthropod           | Segmented body, jointed legs |
 
 ## Muscle Flow
 
@@ -59,6 +59,7 @@ Reference → Skeleton Blockout → Muscle Masses → Surface Forms
 ## Bone Structure Planning
 
 Before surface modeling:
+
 1. Place joint locations (spine segments, limbs)
 2. Verify range of motion at each joint
 3. Ensure limb attachment supports gait cycle
@@ -66,16 +67,17 @@ Before surface modeling:
 
 ## Surface Detail Tiers
 
-| Tier | Detail | Method |
-|------|--------|--------|
-| Primary | Overall mass | Blockout/sphere modeling |
-| Secondary | Muscle groups | Sculpt or extrusion |
-| Tertiary | Skin folds, veins | Sculpt |
-| Micro | Scales, pores, scars | Sculpt + bake to normal |
+| Tier      | Detail               | Method                   |
+| --------- | -------------------- | ------------------------ |
+| Primary   | Overall mass         | Blockout/sphere modeling |
+| Secondary | Muscle groups        | Sculpt or extrusion      |
+| Tertiary  | Skin folds, veins    | Sculpt                   |
+| Micro     | Scales, pores, scars | Sculpt + bake to normal  |
 
 ## Hybrid Creatures
 
 Mechanical + organic:
+
 - Separate meshes: `SM_Creature_Bio`, `SM_Creature_Mech`
 - Hard surface joints at organic/mechanical transition
 - Rig: mechanical parts use constraints; organic uses weights
@@ -91,6 +93,7 @@ Mechanical + organic:
 ## Constraints
 
 ### MUST DO
+
 - Reference real anatomy even for fantasy
 - Test silhouette from gameplay camera angle
 - Plan rig joints during blockout
@@ -98,6 +101,7 @@ Mechanical + organic:
 - Retopologize before rigging
 
 ### MUST NOT DO
+
 - Design without movement consideration
 - Uniform detail density (hero face/feet get more)
 - Skip retopology on sculpted creatures
@@ -106,17 +110,17 @@ Mechanical + organic:
 
 ## Reference Guide
 
-| Topic | Reference | Load When |
-|-------|-----------|-----------|
+| Topic             | Reference                         | Load When             |
+| ----------------- | --------------------------------- | --------------------- |
 | Quadruped anatomy | `references/quadruped-anatomy.md` | Four-legged creatures |
-| Flying creatures | `references/flying-creatures.md` | Wings, flight |
-| Pipeline | `../references/asset-pipeline.md` | Phase context |
+| Flying creatures  | `references/flying-creatures.md`  | Wings, flight         |
+| Pipeline          | `../references/asset-pipeline.md` | Phase context         |
 
 ## Style Integration
 
-| Style | Approach |
-|-------|----------|
-| realistic-style | Grounded anatomy; PBR skin |
-| stylized-style | Exaggerated features; bold shapes |
-| lowpoly-style | Minimal surface; texture detail |
-| horror-style | Uncanny proportions; exposed anatomy |
+| Style           | Approach                             |
+| --------------- | ------------------------------------ |
+| realistic-style | Grounded anatomy; PBR skin           |
+| stylized-style  | Exaggerated features; bold shapes    |
+| lowpoly-style   | Minimal surface; texture detail      |
+| horror-style    | Uncanny proportions; exposed anatomy |

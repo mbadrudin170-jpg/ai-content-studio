@@ -4,7 +4,7 @@ description: Cinematic and game lighting in Blender including three-point lighti
 license: MIT
 metadata:
   author: https://github.com/arjun988
-  version: "1.0.0"
+  version: '1.0.0'
   domain: blender
   role: specialist
   triggers: lighting, light, HDRI, three point, rim light, volumetric, fog, mood, cinematic, horror lighting
@@ -32,32 +32,32 @@ Art Direction → Key Light → Fill/Rim → Accent → Environment
 
 ## Three-Point Lighting
 
-| Light | Purpose | Typical Setup |
-|-------|---------|---------------|
-| Key | Primary illumination | 45° above, 30° side |
-| Fill | Shadow softening | Opposite key, 1/2–1/4 intensity |
-| Rim | Subject separation | Behind subject, bright edge |
+| Light | Purpose              | Typical Setup                   |
+| ----- | -------------------- | ------------------------------- |
+| Key   | Primary illumination | 45° above, 30° side             |
+| Fill  | Shadow softening     | Opposite key, 1/2–1/4 intensity |
+| Rim   | Subject separation   | Behind subject, bright edge     |
 
 Naming: `LGT_Key_Main`, `LGT_Fill_Soft`, `LGT_Rim_Back`
 
 ## Light Types
 
-| Type | Use Case |
-|------|----------|
-| Sun | Outdoor directional |
-| Area | Soft studio, windows |
-| Spot | Flashlights, stage, horror |
-| Point | Bulbs, emissive fill |
+| Type  | Use Case                   |
+| ----- | -------------------------- |
+| Sun   | Outdoor directional        |
+| Area  | Soft studio, windows       |
+| Spot  | Flashlights, stage, horror |
+| Point | Bulbs, emissive fill       |
 
 ## Color Temperature
 
-| Mood | Kelvin | RGB Approx |
-|------|--------|------------|
-| Candle/warm | 1800K | Orange |
-| Tungsten | 3200K | Warm white |
-| Daylight | 5500K | Neutral white |
-| Overcast | 6500K | Cool white |
-| Moonlight | 8000K+ | Blue |
+| Mood        | Kelvin | RGB Approx    |
+| ----------- | ------ | ------------- |
+| Candle/warm | 1800K  | Orange        |
+| Tungsten    | 3200K  | Warm white    |
+| Daylight    | 5500K  | Neutral white |
+| Overcast    | 6500K  | Cool white    |
+| Moonlight   | 8000K+ | Blue          |
 
 Horror: mix warm interior tungsten with cold exterior moonlight.
 
@@ -74,6 +74,7 @@ Horror: mix warm interior tungsten with cold exterior moonlight.
 ## Horror Lighting
 
 See horror-style skill. Key techniques:
+
 - High contrast; deep shadows
 - Single source motivation (one visible lamp)
 - Flicker via noise modifier on strength
@@ -91,12 +92,12 @@ Anisotropy: 0.3–0.8 for visible light shafts
 
 ## Game vs Cinematic
 
-| Aspect | Game | Cinematic |
-|--------|------|-----------|
-| Light count | Minimal (performance) | Unlimited |
-| Baked | Lightmaps common | Path trace |
-| Dynamic | Real-time shadows | Ray traced |
-| Mood | Gameplay readability | Artistic freedom |
+| Aspect      | Game                  | Cinematic        |
+| ----------- | --------------------- | ---------------- |
+| Light count | Minimal (performance) | Unlimited        |
+| Baked       | Lightmaps common      | Path trace       |
+| Dynamic     | Real-time shadows     | Ray traced       |
+| Mood        | Gameplay readability  | Artistic freedom |
 
 ## MCP Integration
 
@@ -109,6 +110,7 @@ Anisotropy: 0.3–0.8 for visible light shafts
 ## Constraints
 
 ### MUST DO
+
 - Motivate every light source (visible fixture or logical source)
 - Name lights `LGT_[Role]_[Descriptor]`
 - Test readability of gameplay-critical areas
@@ -116,6 +118,7 @@ Anisotropy: 0.3–0.8 for visible light shafts
 - Separate lighting collections from geometry
 
 ### MUST NOT DO
+
 - Flat ambient without direction
 - Over-light horror scenes
 - Ignore color temperature consistency
@@ -124,7 +127,7 @@ Anisotropy: 0.3–0.8 for visible light shafts
 
 ## Reference Guide
 
-| Topic | Reference | Load When |
-|-------|-----------|-----------|
-| Horror setups | `references/horror-lighting-setups.md` | Horror scenes |
-| Cinematic rigs | `references/cinematic-light-rigs.md` | Portfolio renders |
+| Topic          | Reference                              | Load When         |
+| -------------- | -------------------------------------- | ----------------- |
+| Horror setups  | `references/horror-lighting-setups.md` | Horror scenes     |
+| Cinematic rigs | `references/cinematic-light-rigs.md`   | Portfolio renders |

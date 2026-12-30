@@ -4,16 +4,17 @@
 
 Minimum loops for game facial animation:
 
-| Region | Loops |
-|--------|-------|
-| Eye | 3 concentric around socket |
-| Mouth | 6–8 loops for lip sync |
-| Brow | 2 loops above each eye |
-| Jaw | 1 loop following jawline to chin |
+| Region | Loops                            |
+| ------ | -------------------------------- |
+| Eye    | 3 concentric around socket       |
+| Mouth  | 6–8 loops for lip sync           |
+| Brow   | 2 loops above each eye           |
+| Jaw    | 1 loop following jawline to chin |
 
 ## Pole Strategy
 
 Redirect poles to:
+
 - Top of cranium (hidden by hair)
 - Inside mouth cavity
 - Back of neck
@@ -43,4 +44,5 @@ Never terminate lip loop at corner without continuation.
 ## Validation Poses
 
 Test retopo mesh with shape keys or rough bone test:
+
 - Blink, smile, jaw open, brow raise, frown

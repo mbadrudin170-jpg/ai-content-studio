@@ -4,7 +4,7 @@ description: Build and texture Blender PBR materials. Wire Principled BSDF textu
 license: MIT
 metadata:
   author: blender-agent-skills
-  version: "2.1.3"
+  version: '2.1.3'
 ---
 
 # Materials and texturing
@@ -24,12 +24,12 @@ Use one directory per texture set or list exact files. Filenames determine roles
 
 ## Interpret channels
 
-| Source | Interpretation | Connection |
-|---|---|---|
-| Encoded base color or emissive color | sRGB for ordinary PNG/JPEG. Respect a linear EXR or custom OCIO source. | Base Color or Emission Color and appropriate strength |
-| Metallic, roughness, AO, opacity or height | Non-Color | Separate scalar channels. Invert smoothness when converting to roughness. |
-| ORM / ARM | Non-Color | Red AO, green roughness, blue metallic. The glTF Material Output group carries occlusion. |
-| Tangent normal | Non-Color | Normal Map node into Normal. Blender uses +Y. `--dx-normal` flips green for −Y sources. |
+| Source                                     | Interpretation                                                          | Connection                                                                                |
+| ------------------------------------------ | ----------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- |
+| Encoded base color or emissive color       | sRGB for ordinary PNG/JPEG. Respect a linear EXR or custom OCIO source. | Base Color or Emission Color and appropriate strength                                     |
+| Metallic, roughness, AO, opacity or height | Non-Color                                                               | Separate scalar channels. Invert smoothness when converting to roughness.                 |
+| ORM / ARM                                  | Non-Color                                                               | Red AO, green roughness, blue metallic. The glTF Material Output group carries occlusion. |
+| Tangent normal                             | Non-Color                                                               | Normal Map node into Normal. Blender uses +Y. `--dx-normal` flips green for −Y sources.   |
 
 Color space is an image datablock property. If a file is used both as color and data, use independent image IDs. In 5.3 `image.colorspace_settings.interop_id` identifies a role across OCIO configurations. Confirm the rendered result for any custom configuration.
 

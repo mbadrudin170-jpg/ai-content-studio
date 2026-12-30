@@ -4,7 +4,7 @@ description: Collision proxy authoring for games including UCX/UHX naming, conve
 license: MIT
 metadata:
   author: https://github.com/arjun988
-  version: "1.0.0"
+  version: '1.0.0'
   domain: blender
   role: specialist
   triggers: collision, collider, UCX, UHX, convex hull, physics proxy, hitbox, blocking volume
@@ -31,13 +31,13 @@ Identify collision needs → Build proxies → Name correctly
 
 ## Collider Types
 
-| Type | Use |
-|------|-----|
-| Box | Crates, walls, simple props |
-| Capsule | Characters, poles |
-| Sphere | Balls, soft approximates |
-| Convex hull | Organic / irregular single body |
-| Multiple convex (UCX) | Vehicles, complex props |
+| Type                  | Use                             |
+| --------------------- | ------------------------------- |
+| Box                   | Crates, walls, simple props     |
+| Capsule               | Characters, poles               |
+| Sphere                | Balls, soft approximates        |
+| Convex hull           | Organic / irregular single body |
+| Multiple convex (UCX) | Vehicles, complex props         |
 
 ## Unreal Naming
 
@@ -73,17 +73,19 @@ UCX_SM_Asset_02
 ## Constraints
 
 ### MUST DO
+
 - Prefer few simple shapes over one complex mesh
 - Match engine naming conventions
 - Keep proxies in dedicated collection
 
 ### MUST NOT DO
+
 - Use render LOD0 as physics mesh by default
 - Non-convex UCX for Unreal auto-convex workflows
 
 ## Reference Guide
 
-| Topic | Reference | Load When |
-|-------|-----------|----------|
+| Topic            | Reference                        | Load When   |
+| ---------------- | -------------------------------- | ----------- |
 | Collider Recipes | `references/collider-recipes.md` | When needed |
-| Engine Naming | `references/engine-naming.md` | When needed |
+| Engine Naming    | `references/engine-naming.md`    | When needed |

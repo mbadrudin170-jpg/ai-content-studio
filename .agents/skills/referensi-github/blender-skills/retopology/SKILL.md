@@ -4,7 +4,7 @@ description: Production retopology for animation-ready, low-poly, quad-dominant 
 license: MIT
 metadata:
   author: https://github.com/arjun988
-  version: "1.0.0"
+  version: '1.0.0'
   domain: blender
   role: specialist
   triggers: retopo, retopology, edge loop, quad, topology, animation ready, poly reduction, remesh
@@ -31,13 +31,13 @@ High-Poly Reference → Guide Setup → Block Retopo → Loop Refinement
 
 ## Retopology Methods
 
-| Method | Best For | Speed |
-|--------|----------|-------|
-| Manual (Poly Build tool) | Hero characters | Slow, best quality |
-| Shrinkwrap retopo | Creatures, organic | Medium |
-| Quad Remesh (voxel) | Quick blockout retopo | Fast, needs cleanup |
-| Instant Meshes (external) | Background assets | Fast |
-| Symmetry retopo | Bilateral characters | Medium |
+| Method                    | Best For              | Speed               |
+| ------------------------- | --------------------- | ------------------- |
+| Manual (Poly Build tool)  | Hero characters       | Slow, best quality  |
+| Shrinkwrap retopo         | Creatures, organic    | Medium              |
+| Quad Remesh (voxel)       | Quick blockout retopo | Fast, needs cleanup |
+| Instant Meshes (external) | Background assets     | Fast                |
+| Symmetry retopo           | Bilateral characters  | Medium              |
 
 **Production default:** Manual with shrinkwrap for hero; Quad Remesh + cleanup for background.
 
@@ -51,12 +51,12 @@ High-Poly Reference → Guide Setup → Block Retopo → Loop Refinement
 
 ## Pole Management
 
-| Location | Acceptable | Avoid |
-|----------|------------|-------|
-| Top of head | 3–5 pole | — |
-| Inner eye corner | Redirect pole | Pole directly at corner |
-| Shoulder | 3-edge pole hidden | Star pattern on deltoid |
-| Back of knee | Pole in crease | Pole on front of knee |
+| Location         | Acceptable         | Avoid                   |
+| ---------------- | ------------------ | ----------------------- |
+| Top of head      | 3–5 pole           | —                       |
+| Inner eye corner | Redirect pole      | Pole directly at corner |
+| Shoulder         | 3-edge pole hidden | Star pattern on deltoid |
+| Back of knee     | Pole in crease     | Pole on front of knee   |
 
 ## Triangle Policy
 
@@ -100,6 +100,7 @@ See `../references/polycount-budgets.md`. Retopo is where budget is enforced.
 ## Constraints
 
 ### MUST DO
+
 - Retopo before rigging deforming meshes
 - Preserve silhouette vs high-poly reference
 - Plan loops for facial expressions (characters)
@@ -107,6 +108,7 @@ See `../references/polycount-budgets.md`. Retopo is where budget is enforced.
 - Validate manifold before UV pass
 
 ### MUST NOT DO
+
 - Auto-retopo without manual cleanup (hero assets)
 - Leave n-gons on deformation surfaces
 - Skip validation against reference
@@ -115,7 +117,7 @@ See `../references/polycount-budgets.md`. Retopo is where budget is enforced.
 
 ## Reference Guide
 
-| Topic | Reference | Load When |
-|-------|-----------|-----------|
-| Facial retopo | `references/facial-retopo.md` | Character faces |
+| Topic             | Reference                           | Load When        |
+| ----------------- | ----------------------------------- | ---------------- |
+| Facial retopo     | `references/facial-retopo.md`       | Character faces  |
 | Game vs cinematic | `references/game-cinematic-topo.md` | Budget decisions |

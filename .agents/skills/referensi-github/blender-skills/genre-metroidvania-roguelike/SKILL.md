@@ -4,7 +4,7 @@ description: Art direction for metroidvania, roguelike, and roguelite games in B
 license: MIT
 metadata:
   author: https://github.com/arjun988
-  version: "1.0.0"
+  version: '1.0.0'
   domain: blender
   role: specialist
   triggers: metroidvania, roguelike, roguelite, room modules, procedural rooms, ability gate

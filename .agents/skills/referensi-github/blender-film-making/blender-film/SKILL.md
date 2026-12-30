@@ -40,7 +40,7 @@ films/<name>/
 5. **Draft animation** at 25 %, then `sheet.sh render/draft 8` and read the sheet: popping,
    objects through walls, subject leaving frame, exposure jumps across cuts, motion-blur smear on cuts.
 6. **Critic pass** (worth it for anything non-trivial): a fresh subagent that sees only the beat sheet
-   and the images, answers yes/no + at most five ranked problems each with a *numeric* fix
+   and the images, answers yes/no + at most five ranked problems each with a _numeric_ fix
    ("camera 0.3 m lower", "key 30 % dimmer"). The builder doesn't grade its own work.
 7. **Final** full render (`--shot NAME` re-renders one shot in place), then `mux.sh`.
 8. **Sound** (optional): write `films/<name>/sound.py` that synthesizes a WAV with numpy, timing every
@@ -112,10 +112,10 @@ build characters as a tree of empties (root → body, head → ears/eyes, tail p
 - Eevee engine id is `BLENDER_EEVEE` in 5.x, `BLENDER_EEVEE_NEXT` in 4.2-4.x — read the enum.
 - `action.fcurves` is gone (layered actions): use `fk.interp` / `anim_utils.action_get_channelbag_for_slot`.
 - Compositor: `scene.node_tree` is gone; use `scene.compositing_node_group` with a
-  `CompositorNodeTree` group + `NodeGroupOutput`. Glare options are node *inputs* in 5.x.
+  `CompositorNodeTree` group + `NodeGroupOutput`. Glare options are node _inputs_ in 5.x.
 - A world volume blacks out Eevee; use a bounded volume cube for haze.
 - A light inside a glowing mesh lights nothing → `fk.no_shadow(mesh)`.
 - Principled emission input is `"Emission Color"` (4.0+), `"Emission"` before.
 - Default keys are Bezier (eased). For a hard cut-on-a-key, key frame N-1 and N, or `interp(..., "CONSTANT")`.
-- Key the *last* frame explicitly, or the value holds from the previous key.
+- Key the _last_ frame explicitly, or the value holds from the previous key.
 - Motion blur samples the frames around a cut → can smear across camera changes; check cut frames.

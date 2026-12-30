@@ -4,7 +4,7 @@ description: Photorealistic AAA art direction for Blender including photogrammet
 license: MIT
 metadata:
   author: https://github.com/arjun988
-  version: "1.0.0"
+  version: '1.0.0'
   domain: blender
   role: specialist
   triggers: realistic, photoreal, AAA, photogrammetry, scan cleanup, PBR accurate, high poly, cinematic
@@ -33,13 +33,13 @@ Physically accurate materials. Real-world scale. High-poly to baked low-poly pip
 
 ## Scale Verification
 
-| Reference | Dimension |
-|-----------|-----------|
-| Door height | 2.03–2.13m |
-| Human eye height | 1.6–1.7m |
-| Hand width | 0.08–0.1m |
-| Brick | 0.065 × 0.215m |
-| Car height | 1.4–1.6m |
+| Reference        | Dimension      |
+| ---------------- | -------------- |
+| Door height      | 2.03–2.13m     |
+| Human eye height | 1.6–1.7m       |
+| Hand width       | 0.08–0.1m      |
+| Brick            | 0.065 × 0.215m |
+| Car height       | 1.4–1.6m       |
 
 Always place scale reference in scene.
 
@@ -54,34 +54,34 @@ Polycount on high-poly: unlimited for bake source; never exported to game.
 
 ## Photogrammetry Cleanup
 
-| Issue | Fix |
-|-------|-----|
-| Scan holes | Fill with sculpt/mesh patch |
-| Floating geometry | Delete; rebuild clean |
-| Decimation artifacts | Remesh problematic areas |
-| Color variation | Rebake albedo; neutralize lighting |
-| Wrong scale | Measure known feature; rescale |
+| Issue                | Fix                                |
+| -------------------- | ---------------------------------- |
+| Scan holes           | Fill with sculpt/mesh patch        |
+| Floating geometry    | Delete; rebuild clean              |
+| Decimation artifacts | Remesh problematic areas           |
+| Color variation      | Rebake albedo; neutralize lighting |
+| Wrong scale          | Measure known feature; rescale     |
 
 ## PBR Accuracy
 
-| Material | Albedo | Roughness | Metallic |
-|----------|--------|-----------|----------|
-| Fresh concrete | 0.5 gray | 0.85 | 0 |
-| Polished chrome | 0.8 | 0.05 | 1 |
-| Human skin | photographic | 0.4–0.6 | 0 |
-| Clean glass | 0.9 | 0 | 0 (transmission) |
-| Old iron | 0.3 dark | 0.7 | 1 |
+| Material        | Albedo       | Roughness | Metallic         |
+| --------------- | ------------ | --------- | ---------------- |
+| Fresh concrete  | 0.5 gray     | 0.85      | 0                |
+| Polished chrome | 0.8          | 0.05      | 1                |
+| Human skin      | photographic | 0.4–0.6   | 0                |
+| Clean glass     | 0.9          | 0         | 0 (transmission) |
+| Old iron        | 0.3 dark     | 0.7       | 1                |
 
 Use photographic reference for albedo; never guess saturated colors.
 
 ## Micro-Detail Strategy
 
-| Distance | Detail Method |
-|----------|---------------|
+| Distance      | Detail Method                 |
+| ------------- | ----------------------------- |
 | Hero close-up | Geometry + normal + roughness |
-| Mid distance | Normal + roughness maps |
-| Far distance | Albedo + roughness only |
-| Background | Decal/card detail |
+| Mid distance  | Normal + roughness maps       |
+| Far distance  | Albedo + roughness only       |
+| Background    | Decal/card detail             |
 
 ## AAA Asset Checklist
 
@@ -96,13 +96,13 @@ Use photographic reference for albedo; never guess saturated colors.
 
 ## Cinematic vs Game Realism
 
-| Aspect | Cinematic | Game |
-|--------|-----------|------|
-| Polycount | Higher hero | Strict LOD |
-| Textures | 4K–8K | 2K max typical |
-| Materials | Complex shaders | Standard PBR |
-| Lighting | HDRI + area | Baked + dynamic |
-| Detail | Full geometry | Baked normal |
+| Aspect    | Cinematic       | Game            |
+| --------- | --------------- | --------------- |
+| Polycount | Higher hero     | Strict LOD      |
+| Textures  | 4K–8K           | 2K max typical  |
+| Materials | Complex shaders | Standard PBR    |
+| Lighting  | HDRI + area     | Baked + dynamic |
+| Detail    | Full geometry   | Baked normal    |
 
 ## MCP Integration
 
@@ -115,6 +115,7 @@ Use photographic reference for albedo; never guess saturated colors.
 ## Constraints
 
 ### MUST DO
+
 - Reference real-world photography
 - Verify scale with known dimensions
 - Bake micro-detail to normal maps
@@ -122,6 +123,7 @@ Use photographic reference for albedo; never guess saturated colors.
 - Archive high-poly source
 
 ### MUST NOT DO
+
 - Export high-poly to game engine
 - Saturated albedo without reference
 - Skip LOD generation for game assets
@@ -130,11 +132,11 @@ Use photographic reference for albedo; never guess saturated colors.
 
 ## Reference Guide
 
-| Topic | Reference | Load When |
-|-------|-----------|-----------|
-| PBR values | `references/pbr-values.md` | Material setup |
+| Topic        | Reference                    | Load When      |
+| ------------ | ---------------------------- | -------------- |
+| PBR values   | `references/pbr-values.md`   | Material setup |
 | Scan cleanup | `references/scan-cleanup.md` | Photogrammetry |
 
 ## Related
-- Photoreal path stays here; for era crunch use `visual-console-eras` or `lowpoly-style`.
 
+- Photoreal path stays here; for era crunch use `visual-console-eras` or `lowpoly-style`.

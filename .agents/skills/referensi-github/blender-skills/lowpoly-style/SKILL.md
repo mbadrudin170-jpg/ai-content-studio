@@ -4,7 +4,7 @@ description: Low-poly art direction for Blender inspired by PS1/PS2, Lethal Comp
 license: MIT
 metadata:
   author: https://github.com/arjun988
-  version: "1.0.0"
+  version: '1.0.0'
   domain: blender
   role: specialist
   triggers: lowpoly, low poly, PS1, PS2, retro, Lethal Company, Mouthwashing, minimal polygon, flat shading
@@ -34,13 +34,13 @@ Readable silhouettes. Large shapes. Minimal polygons. Atmosphere over detail.
 
 ## Polygon Guidelines
 
-| Asset | Triangle Target |
-|-------|-----------------|
-| Character | 500–3,000 |
-| Prop | 50–500 |
-| Environment module | 100–800 |
-| Tree | 200–800 |
-| Vehicle | 2,000–8,000 |
+| Asset              | Triangle Target |
+| ------------------ | --------------- |
+| Character          | 500–3,000       |
+| Prop               | 50–500          |
+| Environment module | 100–800         |
+| Tree               | 200–800         |
+| Vehicle            | 2,000–8,000     |
 
 See `../references/polycount-budgets.md` — apply 50–90% reduction.
 
@@ -54,12 +54,12 @@ See `../references/polycount-budgets.md` — apply 50–90% reduction.
 
 ## PS1 Authenticity (Optional)
 
-| Effect | Technique |
-|--------|-----------|
-| Affine texture warp | Engine-side; note in export docs |
-| Vertex jitter | Slight snap to low grid |
-| Low resolution | 320×240 render target reference |
-| No filtering | Nearest neighbor textures |
+| Effect               | Technique                                  |
+| -------------------- | ------------------------------------------ |
+| Affine texture warp  | Engine-side; note in export docs           |
+| Vertex jitter        | Slight snap to low grid                    |
+| Low resolution       | 320×240 render target reference            |
+| No filtering         | Nearest neighbor textures                  |
 | Z-fighting aesthetic | Intentional minimal offset (use carefully) |
 
 ## PS2 Era
@@ -80,6 +80,7 @@ See `../references/polycount-budgets.md` — apply 50–90% reduction.
 ## Silhouette Test
 
 Before approving any asset:
+
 1. Solid flat color material
 2. View at gameplay distance
 3. Silhouette must communicate identity
@@ -111,6 +112,7 @@ Before approving any asset:
 ## Constraints
 
 ### MUST DO
+
 - Enforce strict poly budgets
 - Prioritize silhouette over surface detail
 - Use vertex colors and atlases
@@ -118,6 +120,7 @@ Before approving any asset:
 - Coordinate atmosphere with lighting skill
 
 ### MUST NOT DO
+
 - Subdivision surfaces
 - High-resolution textures on background assets
 - Micro-bevels or weighted normal stacks
@@ -126,7 +129,7 @@ Before approving any asset:
 
 ## Reference Guide
 
-| Topic | Reference | Load When |
-|-------|-----------|-----------|
-| PS1 techniques | `references/ps1-aesthetic.md` | Retro authentic look |
-| Asset budgets | `../references/polycount-budgets.md` | Budget setting |
+| Topic          | Reference                            | Load When            |
+| -------------- | ------------------------------------ | -------------------- |
+| PS1 techniques | `references/ps1-aesthetic.md`        | Retro authentic look |
+| Asset budgets  | `../references/polycount-budgets.md` | Budget setting       |

@@ -2,16 +2,16 @@
 
 ## Realistic (8 heads)
 
-| Landmark | Head units from top |
-|----------|---------------------|
-| Chin | 1 |
-| Nipples | 2 |
-| Navel | 3 |
-| Crotch | 4 |
-| Mid-thigh | 5 |
-| Knee | 6 |
-| Mid-shin | 7 |
-| Floor | 8 |
+| Landmark  | Head units from top |
+| --------- | ------------------- |
+| Chin      | 1                   |
+| Nipples   | 2                   |
+| Navel     | 3                   |
+| Crotch    | 4                   |
+| Mid-thigh | 5                   |
+| Knee      | 6                   |
+| Mid-shin  | 7                   |
+| Floor     | 8                   |
 
 ## Stylized (4–5 heads)
 

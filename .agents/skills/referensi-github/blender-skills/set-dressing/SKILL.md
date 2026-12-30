@@ -4,7 +4,7 @@ description: Set dressing and environmental storytelling placement for interiors
 license: MIT
 metadata:
   author: https://github.com/arjun988
-  version: "1.0.0"
+  version: '1.0.0'
   domain: blender
   role: specialist
   triggers: set dressing, dressing, storytelling props, interior dressing, clutter, narrative placement, set decals
@@ -31,12 +31,12 @@ Layout locked → Hero narrative props → Secondary clusters
 
 ## Density Rules
 
-| Zone | Density |
-|------|---------|
-| Hero interact zone | High intent, low noise |
-| Midground | Supporting story clusters |
-| Background | Sparse; silhouette only |
-| Traversal path | Clearance for player/camera |
+| Zone               | Density                     |
+| ------------------ | --------------------------- |
+| Hero interact zone | High intent, low noise      |
+| Midground          | Supporting story clusters   |
+| Background         | Sparse; silhouette only     |
+| Traversal path     | Clearance for player/camera |
 
 ## Cluster Method
 
@@ -60,17 +60,19 @@ Layout locked → Hero narrative props → Secondary clusters
 ## Constraints
 
 ### MUST DO
+
 - Dress after greybox navigation works
 - Keep player/camera paths clear
 - Instance repeated meshes
 
 ### MUST NOT DO
+
 - Uniform clutter wallpaper
 - Block doors/windows without story reason
 
 ## Reference Guide
 
-| Topic | Reference | Load When |
-|-------|-----------|----------|
+| Topic          | Reference                      | Load When   |
+| -------------- | ------------------------------ | ----------- |
 | Story Clusters | `references/story-clusters.md` | When needed |
-| Density Map | `references/density-map.md` | When needed |
+| Density Map    | `references/density-map.md`    | When needed |

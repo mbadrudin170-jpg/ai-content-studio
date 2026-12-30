@@ -4,7 +4,7 @@ description: Production rigging in Blender with armatures, IK/FK, constraints, w
 license: MIT
 metadata:
   author: https://github.com/arjun988
-  version: "1.0.0"
+  version: '1.0.0'
   domain: blender
   role: specialist
   triggers: rig, rigging, armature, bone, IK, FK, weight paint, constraint, facial rig, driver
@@ -49,25 +49,25 @@ ARM_Character
 
 ## IK vs FK
 
-| Use IK | Use FK |
-|--------|--------|
+| Use IK                | Use FK               |
+| --------------------- | -------------------- |
 | Legs (ground contact) | Spine (flexible arc) |
-| Arms (hand placement) | Shoulder overlap |
-| Feet planting | Finger detail |
-| Mechanical reach | Whip/tail motion |
+| Arms (hand placement) | Shoulder overlap     |
+| Feet planting         | Finger detail        |
+| Mechanical reach      | Whip/tail motion     |
 
 Standard: IK legs, FK spine; switchable arms for game characters.
 
 ## Constraints
 
-| Constraint | Use |
-|------------|-----|
-| IK | Limb positioning |
-| Copy Rotation | Mechanical sync |
-| Limit Rotation | Joint ranges |
-| Stretch To | Tentacles, pistons |
-| Child Of | Weapon attach/detach |
-| Shrinkwrap | Ground contact (use carefully) |
+| Constraint     | Use                            |
+| -------------- | ------------------------------ |
+| IK             | Limb positioning               |
+| Copy Rotation  | Mechanical sync                |
+| Limit Rotation | Joint ranges                   |
+| Stretch To     | Tentacles, pistons             |
+| Child Of       | Weapon attach/detach           |
+| Shrinkwrap     | Ground contact (use carefully) |
 
 ## Weight Painting
 
@@ -88,11 +88,11 @@ Standard: IK legs, FK spine; switchable arms for game characters.
 
 ## Facial Rigs
 
-| Approach | Use Case |
-|----------|----------|
-| Bone-based | Game characters |
-| Shape keys | Cinematics, dialog |
-| Hybrid | Hero game characters |
+| Approach   | Use Case             |
+| ---------- | -------------------- |
+| Bone-based | Game characters      |
+| Shape keys | Cinematics, dialog   |
+| Hybrid     | Hero game characters |
 
 Minimum game facial: jaw open, blink L/R, brow up/down.
 
@@ -122,6 +122,7 @@ Minimum game facial: jaw open, blink L/R, brow up/down.
 ## Constraints
 
 ### MUST DO
+
 - Rig after retopology complete
 - Name bones consistently
 - Limit bone influences to 4 per vertex (game engines)
@@ -129,6 +130,7 @@ Minimum game facial: jaw open, blink L/R, brow up/down.
 - Document control scheme for animators
 
 ### MUST NOT DO
+
 - Auto weights without cleanup (hero assets)
 - Scale bones in bind pose
 - Rig before topology validated
@@ -137,7 +139,7 @@ Minimum game facial: jaw open, blink L/R, brow up/down.
 
 ## Reference Guide
 
-| Topic | Reference | Load When |
-|-------|-----------|-----------|
-| Humanoid rig | `references/humanoid-rig.md` | Characters |
+| Topic          | Reference                      | Load When       |
+| -------------- | ------------------------------ | --------------- |
+| Humanoid rig   | `references/humanoid-rig.md`   | Characters      |
 | Mechanical rig | `references/mechanical-rig.md` | Props, vehicles |

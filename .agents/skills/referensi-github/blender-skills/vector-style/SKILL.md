@@ -4,7 +4,7 @@ description: Vector-clean art direction for Blender with flat fills, sharp silho
 license: MIT
 metadata:
   author: https://github.com/arjun988
-  version: "1.0.0"
+  version: '1.0.0'
   domain: blender
   role: specialist
   triggers: vector, flat design, clean vector, graphic flat, svg-like

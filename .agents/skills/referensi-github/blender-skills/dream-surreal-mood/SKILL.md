@@ -4,7 +4,7 @@ description: Dreamlike, surreal, mysterious, mystical, hopeful, and chaotic mood
 license: MIT
 metadata:
   author: https://github.com/arjun988
-  version: "1.0.0"
+  version: '1.0.0'
   domain: blender
   role: specialist
   triggers: dreamlike, surreal, mysterious, mystical, hopeful, chaotic, uncanny mood

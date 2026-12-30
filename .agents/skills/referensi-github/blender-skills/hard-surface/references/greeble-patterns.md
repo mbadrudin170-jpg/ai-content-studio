@@ -4,14 +4,14 @@
 
 Build once, instance everywhere:
 
-| Greeble | Approx Tris | Use |
-|---------|-------------|-----|
-| Bolt head (hex) | 50 | Surface attachment |
-| Vent slot | 100 | Heat dissipation |
-| Cable port | 150 | Connectivity |
-| LED strip | 80 | Status indicators |
-| Hinge bracket | 200 | Mechanical joints |
-| Rail segment | 300 | Mounting systems |
+| Greeble         | Approx Tris | Use                |
+| --------------- | ----------- | ------------------ |
+| Bolt head (hex) | 50          | Surface attachment |
+| Vent slot       | 100         | Heat dissipation   |
+| Cable port      | 150         | Connectivity       |
+| LED strip       | 80          | Status indicators  |
+| Hinge bracket   | 200         | Mechanical joints  |
+| Rail segment    | 300         | Mounting systems   |
 
 ## Scatter Rules
 

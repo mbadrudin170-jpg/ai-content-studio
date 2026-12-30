@@ -4,7 +4,7 @@ description: Analog, VHS, CRT, and found-footage horror aesthetics for Blender s
 license: MIT
 metadata:
   author: https://github.com/arjun988
-  version: "1.0.0"
+  version: '1.0.0'
   domain: blender
   role: specialist
   triggers: analog horror, found footage, VHS horror, CRT horror, tape horror, Mandel effect, lost media
@@ -16,6 +16,7 @@ metadata:
 Documentary camera. Tape damage. Dead channels. Corporate/educational uncanny.
 
 ## Tenets
+
 1. Handheld / locked security cam language
 2. Timestamp / tracking UI optional (comp)
 3. VHS blur, chroma bad, tracking lines

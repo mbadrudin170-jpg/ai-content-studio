@@ -4,7 +4,7 @@ description: Production export from Blender to FBX, GLTF, OBJ, USD, and Alembic 
 license: MIT
 metadata:
   author: https://github.com/arjun988
-  version: "1.0.0"
+  version: '1.0.0'
   domain: blender
   role: specialist
   triggers: export, FBX, GLTF, GLB, OBJ, USD, Alembic, Unity, Unreal, game engine import
@@ -35,13 +35,13 @@ Validation PASS → Export Settings → Test Export → Engine Verify
 
 ## Format Selection
 
-| Format | Best For |
-|--------|----------|
-| FBX | Unreal, Unity (legacy), animation |
-| GLTF/GLB | Web, Godot, modern Unity |
-| OBJ | Static mesh interchange (no rig) |
-| USD | Pipelines, VFX, multi-asset |
-| Alembic | VFX caches, sculpt animation |
+| Format   | Best For                          |
+| -------- | --------------------------------- |
+| FBX      | Unreal, Unity (legacy), animation |
+| GLTF/GLB | Web, Godot, modern Unity          |
+| OBJ      | Static mesh interchange (no rig)  |
+| USD      | Pipelines, VFX, multi-asset       |
+| Alembic  | VFX caches, sculpt animation      |
 
 ## FBX Settings (Game Default)
 
@@ -68,30 +68,33 @@ Compression: Draco (if supported by engine)
 
 ## Export Verification Matrix
 
-| Check | Method |
-|-------|--------|
-| Scale | Measure known dimension in engine |
-| Pivot | Verify floor contact / grip point |
-| Forward axis | Compare to engine convention |
-| Normals | Check shading in engine |
-| Materials | Verify slot count and textures |
-| Animation | Play action in engine |
-| Collision | Import COL_ mesh separately |
+| Check        | Method                            |
+| ------------ | --------------------------------- |
+| Scale        | Measure known dimension in engine |
+| Pivot        | Verify floor contact / grip point |
+| Forward axis | Compare to engine convention      |
+| Normals      | Check shading in engine           |
+| Materials    | Verify slot count and textures    |
+| Animation    | Play action in engine             |
+| Collision    | Import COL_ mesh separately       |
 
 ## Engine-Specific Notes
 
 ### Unreal Engine
+
 - Scale 1.0 = 1cm in UE (confirm project; may need 0.01 export scale)
 - Import normals and tangents
 - Separate collision mesh import
 - LOD naming for auto-LOD: `SM_Asset_LOD0`
 
 ### Unity
+
 - Scale 1.0 typically correct
 - GLTF preferred for modern pipelines
 - Humanoid rig mapping for characters
 
 ### Godot
+
 - GLTF/GLB preferred
 - +Y up default
 
@@ -139,10 +142,12 @@ Compression: Draco (if supported by engine)
 **Scale:** 1 Blender unit = 1 meter
 **Forward:** -Y / +X (document actual)
 **Files:**
+
 - SM_Asset.fbx
 - T_Asset_BC.png, T_Asset_N.png, ...
 
 **Import Notes:**
+
 - [Engine-specific steps]
 
 **Validation:** PASS — [date]
@@ -151,6 +156,7 @@ Compression: Draco (if supported by engine)
 ## Constraints
 
 ### MUST DO
+
 - Pass asset-optimization before export
 - Apply transforms on export objects
 - Test import in target engine
@@ -158,6 +164,7 @@ Compression: Draco (if supported by engine)
 - Export collision separately for games
 
 ### MUST NOT DO
+
 - Export with unapplied scale
 - Export without validation
 - Mix collision and render in same export without documentation
@@ -166,7 +173,7 @@ Compression: Draco (if supported by engine)
 
 ## Reference Guide
 
-| Topic | Reference | Load When |
-|-------|-----------|-----------|
-| Engine import | `references/engine-import.md` | First import test |
-| Validation | `../references/validation-checklist.md` | Pre-export gate |
+| Topic         | Reference                               | Load When         |
+| ------------- | --------------------------------------- | ----------------- |
+| Engine import | `references/engine-import.md`           | First import test |
+| Validation    | `../references/validation-checklist.md` | Pre-export gate   |

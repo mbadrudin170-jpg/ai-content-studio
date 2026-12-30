@@ -22,11 +22,11 @@ Single 2048 or 4096 texture shared across modular kit:
 
 ## Variation
 
-| Method | Use |
-|--------|-----|
-| UV offset | Same trim, different region |
-| Vertex color | Tint without new texture |
-| Material instance | Roughness variation |
+| Method            | Use                         |
+| ----------------- | --------------------------- |
+| UV offset         | Same trim, different region |
+| Vertex color      | Tint without new texture    |
+| Material instance | Roughness variation         |
 
 ## Export Notes
 

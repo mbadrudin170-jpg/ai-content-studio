@@ -4,7 +4,7 @@ description: Hair and fur grooming in Blender using curves, particle hair, geome
 license: MIT
 metadata:
   author: https://github.com/arjun988
-  version: "1.0.0"
+  version: '1.0.0'
   domain: blender
   role: specialist
   triggers: hair, groom, fur, hair cards, particle hair, curves hair, scalp, bangs, beard, whiskers
@@ -54,11 +54,11 @@ Scalp → Particle/curve groom → Clump/frizz/noise
 
 ## Card Guidelines
 
-| LOD | Cards (guide) | Notes |
-|-----|---------------|-------|
-| Hero close-up | 80–200 | Layered shells |
-| Standard | 30–80 | Main masses |
-| Distant | 8–20 | Cap + few strips |
+| LOD           | Cards (guide) | Notes            |
+| ------------- | ------------- | ---------------- |
+| Hero close-up | 80–200        | Layered shells   |
+| Standard      | 30–80         | Main masses      |
+| Distant       | 8–20          | Cap + few strips |
 
 - Name: `SM_HairCard_[Region]`
 - Atlas: `T_Hair_[Name]_RGBA` (alpha in A)
@@ -73,19 +73,21 @@ Scalp → Particle/curve groom → Clump/frizz/noise
 ## Constraints
 
 ### MUST DO
+
 - Establish hairline and parting early
 - Match card UVs to atlas layout
 - Test silhouette from game camera angles
 
 ### MUST NOT DO
+
 - Uniform card width everywhere
 - Skip root density near scalp
 - Over-detail flyaways before primary masses
 
 ## Reference Guide
 
-| Topic | Reference | Load When |
-|-------|-----------|----------|
-| Hair Card Atlas | `references/hair-card-atlas.md` | When needed |
+| Topic              | Reference                          | Load When   |
+| ------------------ | ---------------------------------- | ----------- |
+| Hair Card Atlas    | `references/hair-card-atlas.md`    | When needed |
 | Groom Flow Regions | `references/groom-flow-regions.md` | When needed |
-| Cinematic Vs Game | `references/cinematic-vs-game.md` | When needed |
+| Cinematic Vs Game  | `references/cinematic-vs-game.md`  | When needed |

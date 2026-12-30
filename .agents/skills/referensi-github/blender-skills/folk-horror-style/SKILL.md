@@ -4,7 +4,7 @@ description: Folk horror art direction for Blender with rural ritual uncanny, pa
 license: MIT
 metadata:
   author: https://github.com/arjun988
-  version: "1.0.0"
+  version: '1.0.0'
   domain: blender
   role: specialist
   triggers: folk horror, rural horror, ritual, pagan, pastoral dread, village horror, Wicker Man
@@ -16,6 +16,7 @@ metadata:
 Daylight dread. Pastoral beauty wrong. Ritual objects. Closed communities.
 
 ## Tenets
+
 1. Beautiful nature + wrong customs
 2. Handmade ritual props
 3. Village scale, fields, woods

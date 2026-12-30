@@ -4,7 +4,7 @@ description: Core Blender modeling specialist for Edit Mode, modifiers, collecti
 license: MIT
 metadata:
   author: https://github.com/arjun988
-  version: "1.0.0"
+  version: '1.0.0'
   domain: blender
   role: specialist
   triggers: model, blockout, edit mode, modifier, collection, mesh, primitive, snap, pivot, scene organization
@@ -65,6 +65,7 @@ Preferred order (bottom to top):
 ```
 
 **Rules:**
+
 - Keep booleans live until export prep
 - Apply mirror only when topology is finalized
 - Never stack multiple subsurf without supporting loops
@@ -72,14 +73,14 @@ Preferred order (bottom to top):
 
 ## Edit Mode Essentials
 
-| Operation | Use When |
-|-----------|----------|
-| Extrude (E) | Adding depth from faces |
-| Inset (I) | Panel lines, frames |
-| Loop Cut (Ctrl+R) | Adding resolution |
-| Knife (K) | Custom cuts |
-| Merge by Distance | Cleanup duplicates |
-| Recalculate Normals | Fix shading issues |
+| Operation           | Use When                |
+| ------------------- | ----------------------- |
+| Extrude (E)         | Adding depth from faces |
+| Inset (I)           | Panel lines, frames     |
+| Loop Cut (Ctrl+R)   | Adding resolution       |
+| Knife (K)           | Custom cuts             |
+| Merge by Distance   | Cleanup duplicates      |
+| Recalculate Normals | Fix shading issues      |
 
 Via MCP: execute equivalent operations; don't narrate UI.
 
@@ -93,12 +94,12 @@ Via MCP: execute equivalent operations; don't narrate UI.
 
 ## Instancing Strategy
 
-| Method | Use Case |
-|--------|----------|
+| Method                   | Use Case                                 |
+| ------------------------ | ---------------------------------------- |
 | Linked Duplicate (Alt+D) | Identical props with variation potential |
-| Collection Instance | Modular kit pieces |
-| Geometry Nodes | Procedural scatter (see geometry-nodes) |
-| Array Modifier | Linear repetition |
+| Collection Instance      | Modular kit pieces                       |
+| Geometry Nodes           | Procedural scatter (see geometry-nodes)  |
+| Array Modifier           | Linear repetition                        |
 
 Prefer instances over duplicate geometry for repeated elements.
 
@@ -134,6 +135,7 @@ See `../references/mcp-integration.md`
 ## Constraints
 
 ### MUST DO
+
 - Non-destructive workflow until export phase
 - Name objects `SM_` prefix immediately
 - Keep blockout separate from final geo
@@ -141,6 +143,7 @@ See `../references/mcp-integration.md`
 - Validate topology before handoff
 
 ### MUST NOT DO
+
 - Delete blockout before silhouette approved
 - Apply all modifiers prematurely
 - Leave default names (Cube.001)
@@ -149,18 +152,18 @@ See `../references/mcp-integration.md`
 
 ## Reference Guide
 
-| Topic | Reference | Load When |
-|-------|-----------|-----------|
-| Modifier deep dive | `references/modifier-stack.md` | Complex modifier chains |
-| Scene organization | `references/scene-organization.md` | Large scenes |
-| Pipeline | `../references/asset-pipeline.md` | Phase context |
+| Topic              | Reference                          | Load When               |
+| ------------------ | ---------------------------------- | ----------------------- |
+| Modifier deep dive | `references/modifier-stack.md`     | Complex modifier chains |
+| Scene organization | `references/scene-organization.md` | Large scenes            |
+| Pipeline           | `../references/asset-pipeline.md`  | Phase context           |
 
 ## Handoff Points
 
-| To Skill | When |
-|----------|------|
-| hard-surface | Mechanical/sci-fi detail pass |
-| environment-artist | Modular environment pieces |
-| character-artist | Organic human forms |
-| uv-workflow | Topology locked, ready for UVs |
-| asset-optimization | Pre-export performance pass |
+| To Skill           | When                           |
+| ------------------ | ------------------------------ |
+| hard-surface       | Mechanical/sci-fi detail pass  |
+| environment-artist | Modular environment pieces     |
+| character-artist   | Organic human forms            |
+| uv-workflow        | Topology locked, ready for UVs |
+| asset-optimization | Pre-export performance pass    |

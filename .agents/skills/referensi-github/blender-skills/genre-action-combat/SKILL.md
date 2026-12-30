@@ -4,7 +4,7 @@ description: Art direction for action, hack-and-slash, beat 'em up, and fighting
 license: MIT
 metadata:
   author: https://github.com/arjun988
-  version: "1.0.0"
+  version: '1.0.0'
   domain: blender
   role: specialist
   triggers: action game, hack and slash, beat em up, brawler, fighting game, combat arena, action adventure

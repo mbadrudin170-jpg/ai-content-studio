@@ -4,7 +4,7 @@ description: Dreamcore, weirdcore, and traumacore-inspired art direction for Ble
 license: MIT
 metadata:
   author: https://github.com/arjun988
-  version: "1.0.0"
+  version: '1.0.0'
   domain: blender
   role: specialist
   triggers: dreamcore, weirdcore, traumacore, dream horror, nostalgic horror, surreal childhood, weirdcore edit
@@ -16,6 +16,7 @@ metadata:
 Nostalgic spaces. Soft dread. Surreal edits. Childhood UI/objects out of place.
 
 ## Tenets
+
 1. Soft fog / bloom
 2. Childhood objects oversized or abandoned
 3. Text overlays / cryptic captions optional (comp)

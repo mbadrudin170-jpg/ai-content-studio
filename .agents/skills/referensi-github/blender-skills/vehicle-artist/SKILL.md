@@ -4,7 +4,7 @@ description: Dedicated vehicle modeling for cars, trucks, aircraft, ships, boats
 license: MIT
 metadata:
   author: https://github.com/arjun988
-  version: "1.0.0"
+  version: '1.0.0'
   domain: blender
   role: specialist
   triggers: vehicle, car, truck, aircraft, plane, ship, boat, mech, tank, motorcycle, transit, chassis, bodywork
@@ -48,22 +48,22 @@ Ortho refs → Chassis blockout → Body volumes → Wheel/suspension
 
 ## Object Split (Game)
 
-| Object | Why |
-|--------|-----|
-| `SM_Vehicle_Body` | Main shell |
-| `SM_Vehicle_Wheel_*` | Spin / steer |
-| `SM_Vehicle_Glass` | Transparency / sorting |
-| `SM_Vehicle_Light_*` | Emissive materials |
-| `SM_Vehicle_Interior` | Cull on distant LODs |
+| Object                | Why                    |
+| --------------------- | ---------------------- |
+| `SM_Vehicle_Body`     | Main shell             |
+| `SM_Vehicle_Wheel_*`  | Spin / steer           |
+| `SM_Vehicle_Glass`    | Transparency / sorting |
+| `SM_Vehicle_Light_*`  | Emissive materials     |
+| `SM_Vehicle_Interior` | Cull on distant LODs   |
 
 ## LOD Guidance
 
-| LOD | Focus |
-|-----|-------|
+| LOD  | Focus                            |
+| ---- | -------------------------------- |
 | LOD0 | Full panels, interior if visible |
-| LOD1 | Simplified panels, remove micro |
-| LOD2 | Body + wheels + glass only |
-| LOD3 | Impostor / ultra-low hull |
+| LOD1 | Simplified panels, remove micro  |
+| LOD2 | Body + wheels + glass only       |
+| LOD3 | Impostor / ultra-low hull        |
 
 Use `lod-pipeline` for generation and validation.
 
@@ -76,19 +76,21 @@ Use `lod-pipeline` for generation and validation.
 ## Constraints
 
 ### MUST DO
+
 - Lock proportions before panel detail
 - Keep wheels as separate objects when animated
 - Plan LODs and collision with body
 
 ### MUST NOT DO
+
 - Detail interior before exterior silhouette
 - Boolean chaos without cutter collection
 - Single merged mesh for all systems on game vehicles
 
 ## Reference Guide
 
-| Topic | Reference | Load When |
-|-------|-----------|----------|
-| Proportion Blockout | `references/proportion-blockout.md` | When needed |
+| Topic                | Reference                            | Load When   |
+| -------------------- | ------------------------------------ | ----------- |
+| Proportion Blockout  | `references/proportion-blockout.md`  | When needed |
 | Vehicle Object Split | `references/vehicle-object-split.md` | When needed |
-| Vehicle Lod Targets | `references/vehicle-lod-targets.md` | When needed |
+| Vehicle Lod Targets  | `references/vehicle-lod-targets.md`  | When needed |

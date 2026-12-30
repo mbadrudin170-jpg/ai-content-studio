@@ -4,7 +4,7 @@ description: Fit a new Blender camera or check shot framing across animation fra
 license: MIT
 metadata:
   author: blender-agent-skills
-  version: "2.1.3"
+  version: '2.1.3'
 ---
 
 # Camera framing
@@ -40,12 +40,12 @@ python skills/blender-core/scripts/run_in_blender.py --blend shot.blend --tool c
 
 `fill` is the larger of the fractions of safe width and height occupied by the union of all samples. A product can fit every edge and still be too small. `--min-fill` rejects that shot with `underfilled=true` even when no individual frame clips. To enforce a specific width, divide `bounds[2] - bounds[0]` by the safe width yourself.
 
-| Direction | Control |
-|---|---|
-| Front view, then reveal a side | Azimuth 0 looks from −Y. Positive angles move the camera toward +X. Elevation is degrees above horizontal. |
-| More depth between near and far features | Try a shorter lens and refit. Changing focal length alone on a fixed camera changes the crop. |
-| Flat elevations or consistent part size | Use `--projection ORTHO`. The tool solves the scale from the delivery aspect ratio. |
-| Preserve a tracked or rigged camera | Audit it. Adjust its controls or framing in the source rig only when requested. |
+| Direction                                | Control                                                                                                    |
+| ---------------------------------------- | ---------------------------------------------------------------------------------------------------------- |
+| Front view, then reveal a side           | Azimuth 0 looks from −Y. Positive angles move the camera toward +X. Elevation is degrees above horizontal. |
+| More depth between near and far features | Try a shorter lens and refit. Changing focal length alone on a fixed camera changes the crop.              |
+| Flat elevations or consistent part size  | Use `--projection ORTHO`. The tool solves the scale from the delivery aspect ratio.                        |
+| Preserve a tracked or rigged camera      | Audit it. Adjust its controls or framing in the source rig only when requested.                            |
 
 ## Read the evidence
 

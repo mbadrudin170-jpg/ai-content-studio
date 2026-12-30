@@ -4,7 +4,7 @@ description: Everyday and hero prop modeling for furniture, tools, household obj
 license: MIT
 metadata:
   author: https://github.com/arjun988
-  version: "1.0.0"
+  version: '1.0.0'
   domain: blender
   role: specialist
   triggers: prop, props, furniture, chair, table, bottle, tool, kitbash, household, everyday object, hero prop, set prop
@@ -39,11 +39,11 @@ Reference → Scale blockout → Primary volumes → Secondary forms
 
 ## Prop Tiers
 
-| Tier | Tris (guide) | Detail | Use |
-|------|--------------|--------|-----|
-| Hero | 2k–8k | Full bevels, unique wear | Interactables, close-ups |
-| Standard | 500–2k | Clean forms, shared mats | Midground |
-| Background | 100–500 | Block forms, atlas mats | Far / dense dressing |
+| Tier       | Tris (guide) | Detail                   | Use                      |
+| ---------- | ------------ | ------------------------ | ------------------------ |
+| Hero       | 2k–8k        | Full bevels, unique wear | Interactables, close-ups |
+| Standard   | 500–2k       | Clean forms, shared mats | Midground                |
+| Background | 100–500      | Block forms, atlas mats  | Far / dense dressing     |
 
 ## Kitbash Rules
 
@@ -68,19 +68,21 @@ Reference → Scale blockout → Primary volumes → Secondary forms
 ## Constraints
 
 ### MUST DO
+
 - Set real-world scale before detailing
 - Place pivot intentionally
 - Match prop tier to camera distance
 
 ### MUST NOT DO
+
 - Over-greeble everyday objects
 - Use sci-fi panel language on mundane props
 - Skip collision planning for interactables
 
 ## Reference Guide
 
-| Topic | Reference | Load When |
-|-------|-----------|----------|
-| Prop Tiers | `references/prop-tiers.md` | When needed |
-| Kitbash Library | `references/kitbash-library.md` | When needed |
+| Topic                   | Reference                               | Load When   |
+| ----------------------- | --------------------------------------- | ----------- |
+| Prop Tiers              | `references/prop-tiers.md`              | When needed |
+| Kitbash Library         | `references/kitbash-library.md`         | When needed |
 | Everyday Prop Checklist | `references/everyday-prop-checklist.md` | When needed |

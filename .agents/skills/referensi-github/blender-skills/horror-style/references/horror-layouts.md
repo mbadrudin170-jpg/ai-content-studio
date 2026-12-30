@@ -2,11 +2,11 @@
 
 ## Corridor Types
 
-| Type | Width | Length | Mood |
-|------|-------|--------|------|
-| Claustrophobic | 1.2m | 8–15m | Trapped |
-| Institutional | 1.8m | 15–30m | Bureaucratic dread |
-| Grand decay | 3m | 20m+ | Overwhelming emptiness |
+| Type           | Width | Length | Mood                   |
+| -------------- | ----- | ------ | ---------------------- |
+| Claustrophobic | 1.2m  | 8–15m  | Trapped                |
+| Institutional  | 1.8m  | 15–30m | Bureaucratic dread     |
+| Grand decay    | 3m    | 20m+   | Overwhelming emptiness |
 
 ## Room Flow
 

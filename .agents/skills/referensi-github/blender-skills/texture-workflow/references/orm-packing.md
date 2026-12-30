@@ -4,11 +4,11 @@ Pack Occlusion, Roughness, Metallic into single texture for engine efficiency.
 
 ## Channel Assignment (Unreal Standard)
 
-| Channel | Map |
-|---------|-----|
-| R | Ambient Occlusion |
-| G | Roughness |
-| B | Metallic |
+| Channel | Map               |
+| ------- | ----------------- |
+| R       | Ambient Occlusion |
+| G       | Roughness         |
+| B       | Metallic          |
 
 ## Blender Compositing
 

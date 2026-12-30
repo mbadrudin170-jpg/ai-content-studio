@@ -4,7 +4,7 @@ description: Bake a normal map, AO, curvature, thickness, ID or PBR texture set 
 license: MIT
 metadata:
   author: blender-agent-skills
-  version: "2.1.3"
+  version: '2.1.3'
 ---
 
 # Texture baking with Cycles
@@ -34,25 +34,25 @@ Use a distinct texture directory for each variant. Files are saved separately. U
 
 ## Check each signal
 
-| Map | Interpretation and failure checks |
-|---|---|
-| `normal` | Tangent-space Non-Color, +Y by default. `--directx` writes −Y. If all dents look raised, inspect the green convention before changing geometry. |
-| `ao` and `thickness` | Scalar data. Thickness approximates inward occlusion. Inspect cavities for unintended blocking or rays reaching another shell. |
-| `curvature` | Dense high geometry uses Cycles Pointiness. A flat signal falls back to divergence of tangent normals. Check the warning and UV seam artifacts. |
-| `basecolor`, `metallic`, `opacity` | Principled input values or links routed through emission. Check the selected BSDF in mixed shaders. Opacity is written as `_A`. |
-| `id` | Flat color per source material. Check palette boundaries without display grading. |
-| `roughness`, `emit`, `combined` | Native passes. Combined includes lighting. Use `--uv-layer UVMap_Lightmap` for an intended second UV set. |
-| `position` | Floating-point EXR retains signed and high-range coordinates. Verify representative pixels against the geometry. |
+| Map                                | Interpretation and failure checks                                                                                                               |
+| ---------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------- |
+| `normal`                           | Tangent-space Non-Color, +Y by default. `--directx` writes −Y. If all dents look raised, inspect the green convention before changing geometry. |
+| `ao` and `thickness`               | Scalar data. Thickness approximates inward occlusion. Inspect cavities for unintended blocking or rays reaching another shell.                  |
+| `curvature`                        | Dense high geometry uses Cycles Pointiness. A flat signal falls back to divergence of tangent normals. Check the warning and UV seam artifacts. |
+| `basecolor`, `metallic`, `opacity` | Principled input values or links routed through emission. Check the selected BSDF in mixed shaders. Opacity is written as `_A`.                 |
+| `id`                               | Flat color per source material. Check palette boundaries without display grading.                                                               |
+| `roughness`, `emit`, `combined`    | Native passes. Combined includes lighting. Use `--uv-layer UVMap_Lightmap` for an intended second UV set.                                       |
+| `position`                         | Floating-point EXR retains signed and high-range coordinates. Verify representative pixels against the geometry.                                |
 
 `--pack-orm` puts AO in red, roughness in green and metallic in blue. It only packs maps produced **in this run**. Inspect `orm_defaults` for substitutions. Missing channels use 1, 0.5 and 0 respectively. When high-poly AO and low-poly roughness come from separate runs, combine the corresponding images explicitly.
 
 ## Diagnose the artifact
 
-| Evidence | Likely intervention |
-|---|---|
-| Black holes or missing edges | Verify winding, ray reach, selected sources and cage coverage. |
-| Slanted fasteners or wavy cylindrical detail | Refine the low silhouette and local projection direction. Split the bake when nearby surfaces compete. |
-| Clean bake with seams only at distance | Compare mip padding and bake dilation at final resolution. Inspect tangent splits and triangle diagonals after re-import. |
-| Uniform data or unexpected tint | Verify correct shader socket, source materials and Non-Color treatment. Check actual channel ranges before increasing samples. |
+| Evidence                                     | Likely intervention                                                                                                            |
+| -------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------ |
+| Black holes or missing edges                 | Verify winding, ray reach, selected sources and cage coverage.                                                                 |
+| Slanted fasteners or wavy cylindrical detail | Refine the low silhouette and local projection direction. Split the bake when nearby surfaces compete.                         |
+| Clean bake with seams only at distance       | Compare mip padding and bake dilation at final resolution. Inspect tangent splits and triangle diagonals after re-import.      |
+| Uniform data or unexpected tint              | Verify correct shader socket, source materials and Non-Color treatment. Check actual channel ranges before increasing samples. |
 
 Compare the baked low mesh under a rotating area light and at the final viewing distance. Record the maps that survived export and any projection errors left to fix.

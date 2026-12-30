@@ -4,13 +4,13 @@
 
 Mechanical assets use constraints over weight painting:
 
-| Joint Type | Constraint |
-|------------|------------|
-| Hinge door | Limit Rotation (single axis) |
-| Piston | Copy Location (Y only) + Stretch To |
-| Gear train | Driver (rotation sync by ratio) |
-| Sliding panel | Limit Location (one axis) |
-| Hydraulic | Stretch To + Limit Distance |
+| Joint Type    | Constraint                          |
+| ------------- | ----------------------------------- |
+| Hinge door    | Limit Rotation (single axis)        |
+| Piston        | Copy Location (Y only) + Stretch To |
+| Gear train    | Driver (rotation sync by ratio)     |
+| Sliding panel | Limit Location (one axis)           |
+| Hydraulic     | Stretch To + Limit Distance         |
 
 ## Empty Control Hierarchy
 

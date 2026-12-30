@@ -4,7 +4,7 @@ description: Use when generating a Blender asset from a prompt or images with Me
 license: MIT
 metadata:
   author: https://github.com/arjun988
-  version: "1.0.0"
+  version: '1.0.0'
   domain: blender
   role: specialist
   triggers: Meshy, text-to-3D, image-to-3D, multi-image-to-3D, Meshy retexture
@@ -36,12 +36,12 @@ You are a Blender asset specialist who turns prompts and reference images into s
 
 The helper requests GLB for all operations. Pass a public URL or a supported base64 data URI for an image. Put the front view first for multi-image generation (one to four views of the same object).
 
-| Operation | Create route | Example `params` |
-|-----------|--------------|------------------|
-| `text-to-3d` | `POST /openapi/v2/text-to-3d` | `{"prompt": "A wooden crate with iron corners", "should_texture": False}` |
-| `image-to-3d` | `POST /openapi/v1/image-to-3d` | `{"image_url": front_url}` |
-| `multi-image-to-3d` | `POST /openapi/v1/multi-image-to-3d` | `{"image_urls": [front_url, side_url]}` |
-| `retexture` | `POST /openapi/v2/retexture` | `{"input_task_id": task_id, "texture_prompt": "Worn copper"}` |
+| Operation           | Create route                         | Example `params`                                                          |
+| ------------------- | ------------------------------------ | ------------------------------------------------------------------------- |
+| `text-to-3d`        | `POST /openapi/v2/text-to-3d`        | `{"prompt": "A wooden crate with iron corners", "should_texture": False}` |
+| `image-to-3d`       | `POST /openapi/v1/image-to-3d`       | `{"image_url": front_url}`                                                |
+| `multi-image-to-3d` | `POST /openapi/v1/multi-image-to-3d` | `{"image_urls": [front_url, side_url]}`                                   |
+| `retexture`         | `POST /openapi/v2/retexture`         | `{"input_task_id": task_id, "texture_prompt": "Worn copper"}`             |
 
 For Retexture, pass one source (`input_task_id` or `model_url`) and one texture input (`texture_prompt`, `texture_image_url`, or `multiview_image_urls`). Geometry generation uses `ai_model: "latest"`; `meshy-7` remains supported for texturing. Retexture v2 requires an explicit `texture_model`, not `latest`. For new Text-to-3D tasks, use `should_texture` rather than legacy preview/refine modes.
 
@@ -152,21 +152,23 @@ def import_glb(output_path):
 ## Constraints
 
 ### MUST DO
+
 - Treat a generated model as a starting asset; validate it before export.
 - Keep the task ID on timeout so you can check the same task instead of paying for a duplicate.
 
 ### MUST NOT DO
+
 - Put the API key in the skill, command arguments, or Blender MCP calls. Never send the bearer token to the GLB download host.
 - Overwrite the source file or replace scene objects when importing the result.
 
 ## Reference Guide
 
-| Topic | Reference | Load When |
-|-------|-----------|-----------|
-| Meshy endpoints | [Meshy API docs](https://docs.meshy.ai/) | Before changing request parameters |
-| Blender MCP | `../references/mcp-tools.md` | Before importing into Blender |
+| Topic              | Reference                                | Load When                                |
+| ------------------ | ---------------------------------------- | ---------------------------------------- |
+| Meshy endpoints    | [Meshy API docs](https://docs.meshy.ai/) | Before changing request parameters       |
+| Blender MCP        | `../references/mcp-tools.md`             | Before importing into Blender            |
 | Reference Analysis | `../references/reference-image-match.md` | When the user supplies a reference image |
-| Asset Validation | `../references/validation-checklist.md` | Before handing off the asset |
+| Asset Validation   | `../references/validation-checklist.md`  | Before handing off the asset             |
 
 ## Knowledge Reference
 

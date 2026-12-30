@@ -4,7 +4,7 @@ description: Mascot and puppet horror art direction for Blender with cheerful br
 license: MIT
 metadata:
   author: https://github.com/arjun988
-  version: "1.0.0"
+  version: '1.0.0'
   domain: blender
   role: specialist
   triggers: mascot horror, puppet horror, felt horror, costume horror, Happy Tree wrongness, puppet combo adjacent
@@ -16,6 +16,7 @@ metadata:
 Cute brand language corrupted. Felt, foam, plastic eyes. Performance uncanny.
 
 ## Tenets
+
 1. Friendly shapes + dead/wrong eyes
 2. Craft materials (felt, plush, plastic)
 3. Stage/set like children’s show gone wrong

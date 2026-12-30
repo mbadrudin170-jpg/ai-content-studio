@@ -4,7 +4,7 @@ description: Unreal Engine-specific Blender export for FBX scale, LODs, UCX coll
 license: MIT
 metadata:
   author: https://github.com/arjun988
-  version: "1.0.0"
+  version: '1.0.0'
   domain: blender
   role: specialist
   triggers: Unreal, UE5, UE4, Unreal export, UCX, Unreal LOD, skeletal mesh, Unreal FBX, socket
@@ -32,6 +32,7 @@ UE-ready FBX. Correct centimeter scale awareness. UCX collision. LOD and socket 
 ## Scale Note
 
 Unreal is centimeter-based. Common approaches:
+
 - Model in meters in Blender, export FBX with unit conversion / 0.01 awareness per project pipeline
 - Or work to project-documented scale and verify with a 100cm reference
 
@@ -50,14 +51,14 @@ Smoothing: Face
 
 ## Naming for UE
 
-| Type | Pattern |
-|------|---------|
-| Static mesh | `SM_Name` |
-| Skeletal | `SK_Name` |
-| Skeleton | `SKEL_Name` |
-| LOD | `SM_Name_LOD0` … |
-| Collision | `UCX_SM_Name_01` |
-| Socket empty | `SOCKET_Name` |
+| Type         | Pattern          |
+| ------------ | ---------------- |
+| Static mesh  | `SM_Name`        |
+| Skeletal     | `SK_Name`        |
+| Skeleton     | `SKEL_Name`      |
+| LOD          | `SM_Name_LOD0` … |
+| Collision    | `UCX_SM_Name_01` |
+| Socket empty | `SOCKET_Name`    |
 
 ## Collision
 
@@ -82,17 +83,19 @@ Smoothing: Face
 ## Constraints
 
 ### MUST DO
+
 - Confirm scale with known-dimension test
 - Prefix collision with `UCX_`
 - Validate LODs and materials after import
 
 ### MUST NOT DO
+
 - Export without collision plan for physics actors
 - Mix unit systems undocumented
 
 ## Reference Guide
 
-| Topic | Reference | Load When |
-|-------|-----------|----------|
+| Topic            | Reference                        | Load When   |
+| ---------------- | -------------------------------- | ----------- |
 | Unreal Checklist | `references/unreal-checklist.md` | When needed |
-| Ucx Naming | `references/ucx-naming.md` | When needed |
+| Ucx Naming       | `references/ucx-naming.md`       | When needed |

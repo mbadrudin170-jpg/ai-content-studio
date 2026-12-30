@@ -4,12 +4,12 @@
 
 Bird/bat/dragon wings are modified forelimbs:
 
-| Segment | Bird | Bat | Dragon (fantasy) |
-|---------|------|-----|------------------|
-| Arm | Short | Long | Variable |
-| Forearm | Fused | Elongated | Elongated |
-| Hand/fingers | Fused tips | Spread membrane | Multi-finger spread |
-| Membrane | Feathers | Skin | Skin or feather hybrid |
+| Segment      | Bird       | Bat             | Dragon (fantasy)       |
+| ------------ | ---------- | --------------- | ---------------------- |
+| Arm          | Short      | Long            | Variable               |
+| Forearm      | Fused      | Elongated       | Elongated              |
+| Hand/fingers | Fused tips | Spread membrane | Multi-finger spread    |
+| Membrane     | Feathers   | Skin            | Skin or feather hybrid |
 
 ## Attachment Point
 
@@ -19,6 +19,7 @@ Large pectoral mass on chest (flight muscles).
 ## Folded vs Extended
 
 Model both states or ensure topology supports fold:
+
 - Folded: wing along body flank
 - Extended: wingspan 2–3× body length (bird), 3–5× (dragon)
 

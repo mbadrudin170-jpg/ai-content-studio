@@ -4,7 +4,7 @@ description: Production texture workflow for atlases, baking AO/curvature/normal
 license: MIT
 metadata:
   author: https://github.com/arjun988
-  version: "1.0.0"
+  version: '1.0.0'
   domain: blender
   role: specialist
   triggers: texture, bake, normal map, AO, curvature, roughness, metallic, height, atlas, decal, emission
@@ -32,16 +32,16 @@ High/Low Poly Setup → Cage Setup → Bake Maps → Composite
 
 ## Standard PBR Texture Set
 
-| Map | Format | Notes |
-|-----|--------|-------|
-| Base Color | sRGB PNG | No embedded AO |
-| Normal | Linear PNG | OpenGL convention unless engine specifies |
-| Roughness | Linear PNG | Single channel |
-| Metallic | Linear PNG | Single channel |
-| AO | Linear PNG | Multiply in shader, not base color |
-| Height | Linear PNG | Optional parallax |
-| Emission | sRGB PNG | Mask-based |
-| ORM Packed | Linear PNG | R=AO, G=Roughness, B=Metallic (Unreal) |
+| Map        | Format     | Notes                                     |
+| ---------- | ---------- | ----------------------------------------- |
+| Base Color | sRGB PNG   | No embedded AO                            |
+| Normal     | Linear PNG | OpenGL convention unless engine specifies |
+| Roughness  | Linear PNG | Single channel                            |
+| Metallic   | Linear PNG | Single channel                            |
+| AO         | Linear PNG | Multiply in shader, not base color        |
+| Height     | Linear PNG | Optional parallax                         |
+| Emission   | sRGB PNG   | Mask-based                                |
+| ORM Packed | Linear PNG | R=AO, G=Roughness, B=Metallic (Unreal)    |
 
 Naming: `T_[Asset]_[Map]` per `../references/naming-conventions.md`
 
@@ -58,17 +58,18 @@ Naming: `T_[Asset]_[Map]` per `../references/naming-conventions.md`
 
 ## Maps to Bake
 
-| Map | Source | Priority |
-|-----|--------|----------|
-| Normal | High→Low | Required |
-| AO | High or low (cavity) | Required |
-| Curvature | High sculpt | Wear masks |
-| Position | High | Optional (blending) |
-| Thickness | Subsurface meshes | Characters |
+| Map       | Source               | Priority            |
+| --------- | -------------------- | ------------------- |
+| Normal    | High→Low             | Required            |
+| AO        | High or low (cavity) | Required            |
+| Curvature | High sculpt          | Wear masks          |
+| Position  | High                 | Optional (blending) |
+| Thickness | Subsurface meshes    | Characters          |
 
 ## Texture Atlas Strategy
 
 Modular kits share one atlas:
+
 ```
 1. All modules UV'd to shared 0–1 or UDIM space
 2. Bake each module to atlas regions
@@ -86,13 +87,13 @@ Modular kits share one atlas:
 
 ## Memory Optimization
 
-| Technique | Savings |
-|-----------|---------|
-| ORM packing | 3 textures → 1 |
-| Shared atlas | N materials → 1 texture |
-| Lower res on hidden surfaces | 50%+ memory |
-| BC compression in engine | 4:1 or 6:1 |
-| Trim sheets | Reuse detail across assets |
+| Technique                    | Savings                    |
+| ---------------------------- | -------------------------- |
+| ORM packing                  | 3 textures → 1             |
+| Shared atlas                 | N materials → 1 texture    |
+| Lower res on hidden surfaces | 50%+ memory                |
+| BC compression in engine     | 4:1 or 6:1                 |
+| Trim sheets                  | Reuse detail across assets |
 
 ## Resolution Guidelines
 
@@ -119,6 +120,7 @@ See `../references/polycount-budgets.md` texture section.
 ## Constraints
 
 ### MUST DO
+
 - Bake high-poly detail before discarding sculpt
 - Use cage for clean normal bakes
 - Pack ORM for engine efficiency
@@ -126,6 +128,7 @@ See `../references/polycount-budgets.md` texture section.
 - Document atlas regions for modular kits
 
 ### MUST NOT DO
+
 - Bake without cage on complex shapes
 - Embed AO in base color (PBR standard)
 - Exceed texture budget without LOD justification
@@ -134,7 +137,7 @@ See `../references/polycount-budgets.md` texture section.
 
 ## Reference Guide
 
-| Topic | Reference | Load When |
-|-------|-----------|-----------|
-| Bake troubleshooting | `references/bake-troubleshooting.md` | Bake artifacts |
-| ORM packing | `references/orm-packing.md` | Unreal/Unity export |
+| Topic                | Reference                            | Load When           |
+| -------------------- | ------------------------------------ | ------------------- |
+| Bake troubleshooting | `references/bake-troubleshooting.md` | Bake artifacts      |
+| ORM packing          | `references/orm-packing.md`          | Unreal/Unity export |

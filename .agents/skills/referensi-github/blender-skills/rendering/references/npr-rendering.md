@@ -9,11 +9,11 @@ Light threshold controls cel band count
 
 ## Outline Methods
 
-| Method | Quality | Performance |
-|--------|---------|-------------|
-| Inverted hull | Good | Medium |
-| Freestyle | Best control | Slow |
-| Compositor edge | Post effect | Fast |
+| Method          | Quality      | Performance |
+| --------------- | ------------ | ----------- |
+| Inverted hull   | Good         | Medium      |
+| Freestyle       | Best control | Slow        |
+| Compositor edge | Post effect  | Fast        |
 
 ## Inverted Hull Setup
 

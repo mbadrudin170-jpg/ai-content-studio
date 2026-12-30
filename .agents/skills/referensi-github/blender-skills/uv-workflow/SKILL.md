@@ -4,7 +4,7 @@ description: Production UV unwrapping for seam placement, UV packing, texel dens
 license: MIT
 metadata:
   author: https://github.com/arjun988
-  version: "1.0.0"
+  version: '1.0.0'
   domain: blender
   role: specialist
   triggers: UV, unwrap, seam, texel density, UV pack, UDIM, lightmap UV, UV layout
@@ -32,6 +32,7 @@ UV Planning → Seam Marking → Unwrap → Texel Density Check
 ## Seam Placement Rules
 
 Place seams at:
+
 - Back of head, spine centerline
 - Inner arms, inner legs
 - Bottom of chin, underside of objects
@@ -39,6 +40,7 @@ Place seams at:
 - Hidden areas under clothing/overlaps
 
 Never place seams on:
+
 - Face (front)
 - Primary gameplay-visible surfaces
 - Deforming joint centers (relocate to nearby hidden area)
@@ -52,22 +54,22 @@ For a square texture, resolution is the number of pixels per side. Measure the i
 Target consistency across visible surfaces:
 
 | Asset Tier | Target TD (px/m) |
-|------------|------------------|
-| Hero | 512–1024 px/m |
-| Standard | 256–512 px/m |
-| Background | 128–256 px/m |
+| ---------- | ---------------- |
+| Hero       | 512–1024 px/m    |
+| Standard   | 256–512 px/m     |
+| Background | 128–256 px/m     |
 
 Use same density for modular kit pieces sharing atlas.
 
 ## Unwrap Methods
 
-| Method | Use When |
-|--------|----------|
-| Smart UV Project | Quick blockout UVs only |
-| Follow Active Quads | Strip UVs (roads, limbs) |
-| Cube Project | Boxy hard surface |
-| Lightmap Pack | Lightmap channel |
-| Manual seam + Unwrap | Production default |
+| Method               | Use When                 |
+| -------------------- | ------------------------ |
+| Smart UV Project     | Quick blockout UVs only  |
+| Follow Active Quads  | Strip UVs (roads, limbs) |
+| Cube Project         | Boxy hard surface        |
+| Lightmap Pack        | Lightmap channel         |
+| Manual seam + Unwrap | Production default       |
 
 ## UV Packing
 
@@ -86,6 +88,7 @@ Use same density for modular kit pieces sharing atlas.
 ## UDIM Workflow
 
 For hero assets exceeding single 4K texture:
+
 - Tile 1001: head
 - Tile 1002: torso
 - Tile 1003: limbs
@@ -94,6 +97,7 @@ For hero assets exceeding single 4K texture:
 ## Lightmap UVs
 
 Second UV channel requirements:
+
 - No overlapping islands
 - Consistent texel density less critical
 - Larger margin (0.02+) for light bleed prevention
@@ -129,6 +133,7 @@ Second UV channel requirements:
 ## Constraints
 
 ### MUST DO
+
 - Plan UVs before final modeling (topology informed by UV needs)
 - Maintain texel density consistency
 - Hide seams at logical construction edges
@@ -136,6 +141,7 @@ Second UV channel requirements:
 - Document atlas layout for modular kits
 
 ### MUST NOT DO
+
 - Smart UV Project as final production UVs
 - Overlapping UVs on unique surface detail (unless mirrored)
 - Inconsistent texel density on same asset tier
@@ -144,7 +150,7 @@ Second UV channel requirements:
 
 ## Reference Guide
 
-| Topic | Reference | Load When |
-|-------|-----------|-----------|
-| Texel density calc | `references/texel-density.md` | Hero assets |
-| Trim sheets | `references/trim-sheets.md` | Modular kits |
+| Topic              | Reference                     | Load When    |
+| ------------------ | ----------------------------- | ------------ |
+| Texel density calc | `references/texel-density.md` | Hero assets  |
+| Trim sheets        | `references/trim-sheets.md`   | Modular kits |

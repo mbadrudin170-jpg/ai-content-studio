@@ -4,7 +4,7 @@ description: Architectural visualization in Blender for interiors/exteriors with
 license: MIT
 metadata:
   author: https://github.com/arjun988
-  version: "1.0.0"
+  version: '1.0.0'
   domain: blender
   role: specialist
   triggers: archviz, architectural visualization, interior render, exterior render, real estate render, architecture viz
@@ -55,17 +55,19 @@ CAD/scale check → Greybox → Final modeling → Materials
 ## Constraints
 
 ### MUST DO
+
 - Verify real-world scale early
 - Lock cameras before heavy grade
 - Keep glass/IOR plausible
 
 ### MUST NOT DO
+
 - Game lowpoly shortcuts on hero archviz plates
 - Over-saturate materials
 
 ## Reference Guide
 
-| Topic | Reference | Load When |
-|-------|-----------|----------|
-| Archviz Camera | `references/archviz-camera.md` | When needed |
+| Topic            | Reference                        | Load When   |
+| ---------------- | -------------------------------- | ----------- |
+| Archviz Camera   | `references/archviz-camera.md`   | When needed |
 | Archviz Lighting | `references/archviz-lighting.md` | When needed |

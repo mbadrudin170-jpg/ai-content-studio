@@ -4,7 +4,7 @@ description: Art direction for stealth-game spaces in Blender with shadow volume
 license: MIT
 metadata:
   author: https://github.com/arjun988
-  version: "1.0.0"
+  version: '1.0.0'
   domain: blender
   role: specialist
   triggers: stealth, stealth game, shadow play, infiltration, stealth level art

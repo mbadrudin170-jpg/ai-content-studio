@@ -4,7 +4,7 @@ description: Blender rendering with Cycles and Eevee including sampling, denoisi
 license: MIT
 metadata:
   author: https://github.com/arjun988
-  version: "1.0.0"
+  version: '1.0.0'
   domain: blender
   role: specialist
   triggers: render, Cycles, Eevee, sampling, denoise, camera, render pass, color management, output
@@ -25,11 +25,11 @@ Appropriate engine selection. Optimized settings. Production render passes.
 
 ## Engine Selection
 
-| Engine | Use When |
-|--------|----------|
-| Cycles | Final quality, realistic, portfolio |
-| Eevee | Real-time preview, stylized, game look dev |
-| Eevee Next | Improved real-time quality (Blender 4+) |
+| Engine     | Use When                                   |
+| ---------- | ------------------------------------------ |
+| Cycles     | Final quality, realistic, portfolio        |
+| Eevee      | Real-time preview, stylized, game look dev |
+| Eevee Next | Improved real-time quality (Blender 4+)    |
 
 ## Workflow
 
@@ -41,6 +41,7 @@ Camera Setup → Render Settings → Sample Tests → Full Render
 ## Camera Setup
 
 Naming: `CAM_[Shot]_[Number]`
+
 - Focal length: 35mm (environment), 85mm (hero detail), 24mm (wide horror)
 - Depth of field: subject distance focused
 - Composition: rule of thirds; leading lines
@@ -48,35 +49,35 @@ Naming: `CAM_[Shot]_[Number]`
 
 ## Cycles Settings
 
-| Setting | Preview | Production |
-|---------|---------|------------|
-| Samples | 64–128 | 512–2048 |
-| Denoise | OpenImageDenoise | OpenImageDenoise |
-| Max bounces | 8 | 12 |
-| Caustics | Off (default) | On if glass/water hero |
+| Setting     | Preview          | Production             |
+| ----------- | ---------------- | ---------------------- |
+| Samples     | 64–128           | 512–2048               |
+| Denoise     | OpenImageDenoise | OpenImageDenoise       |
+| Max bounces | 8                | 12                     |
+| Caustics    | Off (default)    | On if glass/water hero |
 
 ## Eevee Settings
 
-| Setting | Value |
-|---------|-------|
-| Screen Space Reflections | On for metals |
-| Ambient Occlusion | On |
-| Bloom | Stylized/ emissive scenes |
-| Shadow resolution | 2048+ |
-| Contact Shadows | Ground contact |
+| Setting                  | Value                     |
+| ------------------------ | ------------------------- |
+| Screen Space Reflections | On for metals             |
+| Ambient Occlusion        | On                        |
+| Bloom                    | Stylized/ emissive scenes |
+| Shadow resolution        | 2048+                     |
+| Contact Shadows          | Ground contact            |
 
 ## Render Passes
 
-| Pass | Use |
-|------|-----|
-| Combined | Final composite |
-| Diffuse Direct/Indirect | Relighting |
-| Glossy | Reflection control |
-| Normal | Compositing effects |
-| AO | Contact shadow enhancement |
-| Z (Depth) | DOF, fog in comp |
-| Cryptomatte | Object masking |
-| Emission | Screen glow effects |
+| Pass                    | Use                        |
+| ----------------------- | -------------------------- |
+| Combined                | Final composite            |
+| Diffuse Direct/Indirect | Relighting                 |
+| Glossy                  | Reflection control         |
+| Normal                  | Compositing effects        |
+| AO                      | Contact shadow enhancement |
+| Z (Depth)               | DOF, fog in comp           |
+| Cryptomatte             | Object masking             |
+| Emission                | Screen glow effects        |
 
 ## Color Management
 
@@ -108,14 +109,14 @@ Exposure: Adjust in compositor, not by blowing lights
 
 When matching a photo/concept (`../references/reference-image-match.md`):
 
-| Setting | Reference match |
-|---------|-----------------|
-| Hero camera | Match reference angle before grading |
-| AgX Look | Base Contrast default; High Contrast if reference is punchy |
-| Exposure | 0.15–0.45 typical; hull must read, not clip white |
-| Preview playback | EEVEE, motion blur off, `taa_samples` 1–8 |
-| Final still | Render at hero `CAM_*` — compare to reference |
-| Compare tool | Verified camera preview (see `../references/mcp-tools.md`) or bpy render still |
+| Setting          | Reference match                                                                |
+| ---------------- | ------------------------------------------------------------------------------ |
+| Hero camera      | Match reference angle before grading                                           |
+| AgX Look         | Base Contrast default; High Contrast if reference is punchy                    |
+| Exposure         | 0.15–0.45 typical; hull must read, not clip white                              |
+| Preview playback | EEVEE, motion blur off, `taa_samples` 1–8                                      |
+| Final still      | Render at hero `CAM_*` — compare to reference                                  |
+| Compare tool     | Verified camera preview (see `../references/mcp-tools.md`) or bpy render still |
 
 Run `../references/visual-match-checklist.md` before delivery.
 
@@ -130,6 +131,7 @@ Run `../references/visual-match-checklist.md` before delivery.
 ## Constraints
 
 ### MUST DO
+
 - Match render engine to project style
 - **Screenshot or render compare** when reference image was provided
 - Use denoising for Cycles production renders
@@ -138,6 +140,7 @@ Run `../references/visual-match-checklist.md` before delivery.
 - Organize cameras in `COL_Cameras`
 
 ### MUST NOT DO
+
 - Production render without sample test
 - Ignore color management (sRGB vs Linear)
 - Render at excessive resolution without purpose
@@ -146,9 +149,9 @@ Run `../references/visual-match-checklist.md` before delivery.
 
 ## Reference Guide
 
-| Topic | Reference | Load When |
-|-------|-----------|-----------|
-| Pass compositing | `references/render-passes.md` | Multi-pass output |
-| NPR/stylized render | `references/npr-rendering.md` | Stylized-style projects |
-| Reference image match | `../references/reference-image-match.md` | Photo/concept attached |
-| Visual match validation | `../references/visual-match-checklist.md` | Before delivery |
+| Topic                   | Reference                                 | Load When               |
+| ----------------------- | ----------------------------------------- | ----------------------- |
+| Pass compositing        | `references/render-passes.md`             | Multi-pass output       |
+| NPR/stylized render     | `references/npr-rendering.md`             | Stylized-style projects |
+| Reference image match   | `../references/reference-image-match.md`  | Photo/concept attached  |
+| Visual match validation | `../references/visual-match-checklist.md` | Before delivery         |

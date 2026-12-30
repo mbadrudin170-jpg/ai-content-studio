@@ -4,7 +4,7 @@ description: Isometric and strategy-game art direction for Blender including dio
 license: MIT
 metadata:
   author: https://github.com/arjun988
-  version: "1.0.0"
+  version: '1.0.0'
   domain: blender
   role: specialist
   triggers: isometric, iso camera, diorama, strategy game, tile asset, orthographic iso, city builder view
@@ -55,17 +55,19 @@ Match project’s exact iso angles — do not invent per asset.
 ## Constraints
 
 ### MUST DO
+
 - Lock camera angle for the set
 - Document tile size and pivot rule
 - Check readability at game ortho scale
 
 ### MUST NOT DO
+
 - Detail undersides invisible in iso
 - Mix perspective cameras into iso kits without reason
 
 ## Reference Guide
 
-| Topic | Reference | Load When |
-|-------|-----------|----------|
-| Iso Camera | `references/iso-camera.md` | When needed |
+| Topic           | Reference                       | Load When   |
+| --------------- | ------------------------------- | ----------- |
+| Iso Camera      | `references/iso-camera.md`      | When needed |
 | Tile Footprints | `references/tile-footprints.md` | When needed |

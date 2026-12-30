@@ -2,11 +2,11 @@
 
 ## Decimate Settings
 
-| Asset Type | Decimate Type | Ratio LOD1 | Ratio LOD2 |
-|------------|---------------|------------|------------|
-| Hard surface | Planar | 0.5 | 0.25 |
-| Organic | Collapse | 0.5 | 0.3 |
-| Foliage | Collapse | 0.4 | 0.15 |
+| Asset Type   | Decimate Type | Ratio LOD1 | Ratio LOD2 |
+| ------------ | ------------- | ---------- | ---------- |
+| Hard surface | Planar        | 0.5        | 0.25       |
+| Organic      | Collapse      | 0.5        | 0.3        |
+| Foliage      | Collapse      | 0.4        | 0.15       |
 
 ## Silhouette Preservation
 

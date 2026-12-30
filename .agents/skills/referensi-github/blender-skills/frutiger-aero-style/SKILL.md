@@ -4,7 +4,7 @@ description: Frutiger Aero art direction for Blender with glossy skeuomorphism, 
 license: MIT
 metadata:
   author: https://github.com/arjun988
-  version: "1.0.0"
+  version: '1.0.0'
   domain: blender
   role: specialist
   triggers: Frutiger Aero, aero, aqua UI, glossy 2000s, vista aesthetic, bubbly futurism

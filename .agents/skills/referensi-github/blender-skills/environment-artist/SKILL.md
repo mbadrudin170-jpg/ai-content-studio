@@ -4,7 +4,7 @@ description: AAA environment art for modular kits, buildings, terrain, vegetatio
 license: MIT
 metadata:
   author: https://github.com/arjun988
-  version: "1.0.0"
+  version: '1.0.0'
   domain: blender
   role: specialist
   triggers: environment, modular kit, building, terrain, vegetation, architecture, interior, exterior, level art, scene composition
@@ -41,25 +41,25 @@ Grid Definition → Corner/Edge/Fill Pieces → Trim Sheets
 
 ## Grid Standards
 
-| Kit Type | Grid Unit | Snap |
-|----------|-----------|------|
-| Interior walls | 2m or 4m | 0.5m sub-grid |
-| Exterior facades | 4m modules | 1m sub-grid |
-| Roads | 4m lane width | Centerline snap |
-| Props | 0.5m | Free placement |
+| Kit Type         | Grid Unit     | Snap            |
+| ---------------- | ------------- | --------------- |
+| Interior walls   | 2m or 4m      | 0.5m sub-grid   |
+| Exterior facades | 4m modules    | 1m sub-grid     |
+| Roads            | 4m lane width | Centerline snap |
+| Props            | 0.5m          | Free placement  |
 
 Name modules: `SM_Env_[Type]_[Role]_[Size]`
 Example: `SM_Env_Wall_Corner_2m`
 
 ## Kit Piece Categories
 
-| Role | Purpose | Count Target |
-|------|---------|--------------|
-| Corner | 90° turns | 2–4 variants |
-| Edge | Straight runs | 2–3 lengths |
-| Fill | Blank panels | 3–5 variants |
-| Door/Window | Breakups | 2–4 types |
-| Trim | Transitions | Shared trim sheet |
+| Role        | Purpose       | Count Target      |
+| ----------- | ------------- | ----------------- |
+| Corner      | 90° turns     | 2–4 variants      |
+| Edge        | Straight runs | 2–3 lengths       |
+| Fill        | Blank panels  | 3–5 variants      |
+| Door/Window | Breakups      | 2–4 types         |
+| Trim        | Transitions   | Shared trim sheet |
 
 ## Terrain & Natural Forms
 
@@ -70,24 +70,26 @@ Example: `SM_Env_Wall_Corner_2m`
 
 ## Vegetation
 
-| Type | Approach | Poly Budget |
-|------|----------|-------------|
-| Hero tree | Hand model + cards | 5k–15k tris |
-| Mid tree | Simplified + impostor LOD | 2k–5k tris |
-| Bush | Cards + cluster | 500–2k tris |
-| Grass | Cards or geo nodes scatter | 2–50 tris per blade |
+| Type      | Approach                   | Poly Budget         |
+| --------- | -------------------------- | ------------------- |
+| Hero tree | Hand model + cards         | 5k–15k tris         |
+| Mid tree  | Simplified + impostor LOD  | 2k–5k tris          |
+| Bush      | Cards + cluster            | 500–2k tris         |
+| Grass     | Cards or geo nodes scatter | 2–50 tris per blade |
 
 Use geometry nodes for scatter; see geometry-nodes skill.
 
 ## Architecture
 
 **Interior:**
+
 - Ceiling height: 2.4m–3.5m standard
 - Door: 2.1m × 0.9m
 - Window sill: 0.9m from floor
 - Corridors: minimum 1.5m playable width
 
 **Exterior:**
+
 - Floor count readable in silhouette
 - Roof forms distinguish building type
 - Weathering tells climate story
@@ -102,13 +104,13 @@ Use geometry nodes for scatter; see geometry-nodes skill.
 
 ## Storytelling Details
 
-| Detail | Narrative Signal |
-|--------|------------------|
-| Peeling paint | Neglect, age |
-| Barricades | Conflict, danger |
-| Personal items | Former inhabitants |
-| Damage patterns | Event history |
-| Lighting state | Occupied vs abandoned |
+| Detail          | Narrative Signal      |
+| --------------- | --------------------- |
+| Peeling paint   | Neglect, age          |
+| Barricades      | Conflict, danger      |
+| Personal items  | Former inhabitants    |
+| Damage patterns | Event history         |
+| Lighting state  | Occupied vs abandoned |
 
 ## Game Optimization
 
@@ -129,6 +131,7 @@ Use geometry nodes for scatter; see geometry-nodes skill.
 ## Constraints
 
 ### MUST DO
+
 - Design for grid snapping from blockout
 - Create minimum viable kit before hero pieces
 - Use instancing for all repeated geometry
@@ -136,6 +139,7 @@ Use geometry nodes for scatter; see geometry-nodes skill.
 - Include scale reference human figure
 
 ### MUST NOT DO
+
 - Unique geometry for every wall segment
 - Ignore backface culling opportunities
 - Over-detail background-only areas
@@ -144,17 +148,17 @@ Use geometry nodes for scatter; see geometry-nodes skill.
 
 ## Reference Guide
 
-| Topic | Reference | Load When |
-|-------|-----------|-----------|
-| Modular kit design | `references/modular-kits.md` | Kit creation |
-| Composition | `references/composition.md` | Scene layout |
-| Pipeline | `../references/asset-pipeline.md` | Phase context |
+| Topic              | Reference                         | Load When     |
+| ------------------ | --------------------------------- | ------------- |
+| Modular kit design | `references/modular-kits.md`      | Kit creation  |
+| Composition        | `references/composition.md`       | Scene layout  |
+| Pipeline           | `../references/asset-pipeline.md` | Phase context |
 
 ## Style Integration
 
-| Style | Approach |
-|-------|----------|
-| horror-style | Claustrophobic corridors; sparse lighting |
-| lowpoly-style | Large flat shapes; minimal modules |
-| stylized-style | Exaggerated proportions; bold colors |
-| realistic-style | High detail hero; scanned textures |
+| Style           | Approach                                  |
+| --------------- | ----------------------------------------- |
+| horror-style    | Claustrophobic corridors; sparse lighting |
+| lowpoly-style   | Large flat shapes; minimal modules        |
+| stylized-style  | Exaggerated proportions; bold colors      |
+| realistic-style | High detail hero; scanned textures        |

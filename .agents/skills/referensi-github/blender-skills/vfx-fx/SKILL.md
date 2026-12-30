@@ -4,7 +4,7 @@ description: Cinematic and game VFX in Blender including smoke, fire, particles,
 license: MIT
 metadata:
   author: https://github.com/arjun988
-  version: "1.0.0"
+  version: '1.0.0'
   domain: blender
   role: specialist
   triggers: VFX, FX, smoke, fire, explosion, particles, sparks, trails, muzzle flash, magic effect, geometry nodes FX
@@ -39,13 +39,13 @@ Brief (silhouette + timing) → Proxy emitter → Sim/GN prototype
 
 ## Effect Types
 
-| Type | Blender Approach |
-|------|------------------|
-| Smoke/fire | Mantaflow domain + flow; keep domain tight |
-| Sparks | Particle Newtonian + collision + trail |
-| Debris | Rigid body shards (`physics-sim`) |
-| Magic ribbons | Curves / GN extrude + emissive |
-| Dust hit | Short particle burst + soft sprites |
+| Type          | Blender Approach                           |
+| ------------- | ------------------------------------------ |
+| Smoke/fire    | Mantaflow domain + flow; keep domain tight |
+| Sparks        | Particle Newtonian + collision + trail     |
+| Debris        | Rigid body shards (`physics-sim`)          |
+| Magic ribbons | Curves / GN extrude + emissive             |
+| Dust hit      | Short particle burst + soft sprites        |
 
 ## Domain Rules (Volume)
 
@@ -69,19 +69,21 @@ Brief (silhouette + timing) → Proxy emitter → Sim/GN prototype
 ## Constraints
 
 ### MUST DO
+
 - Approve motion at low res before high-res sim
 - Light FX intentionally (emissive + key)
 - Cache before final render
 
 ### MUST NOT DO
+
 - Huge empty domains
 - Unbounded particle counts
 - Skip timing brief (start/peak/end frames)
 
 ## Reference Guide
 
-| Topic | Reference | Load When |
-|-------|-----------|----------|
-| Fx Timing Brief | `references/fx-timing-brief.md` | When needed |
+| Topic               | Reference                           | Load When   |
+| ------------------- | ----------------------------------- | ----------- |
+| Fx Timing Brief     | `references/fx-timing-brief.md`     | When needed |
 | Volume Domain Rules | `references/volume-domain-rules.md` | When needed |
-| Game Fx Export | `references/game-fx-export.md` | When needed |
+| Game Fx Export      | `references/game-fx-export.md`      | When needed |

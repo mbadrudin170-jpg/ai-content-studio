@@ -4,7 +4,7 @@ description: PS1/PSX-era horror art direction combining low-poly affine textures
 license: MIT
 metadata:
   author: https://github.com/arjun988
-  version: "1.0.0"
+  version: '1.0.0'
   domain: blender
   role: specialist
   triggers: PSX horror, PS1 horror, Puppet Combo, retro horror, affine texture, crunchy lowpoly horror, VHS horror
@@ -31,11 +31,11 @@ Crunchy low-poly horror. Affine textures. Fog. Limited palette. Tension over fid
 
 ## Vs Related Styles
 
-| Skill | Role |
-|-------|------|
-| `horror-style` | Broad psychological horror direction |
-| `lowpoly-style` | General PS1/PS2 / Lethal Company |
-| `psx-horror-style` | Horror + PSX crunch specifically |
+| Skill              | Role                                 |
+| ------------------ | ------------------------------------ |
+| `horror-style`     | Broad psychological horror direction |
+| `lowpoly-style`    | General PS1/PS2 / Lethal Company     |
+| `psx-horror-style` | Horror + PSX crunch specifically     |
 
 ## Modeling
 
@@ -66,17 +66,19 @@ Crunchy low-poly horror. Affine textures. Fog. Limited palette. Tension over fid
 ## Constraints
 
 ### MUST DO
+
 - Keep poly and texture budgets intentionally low
 - Prioritize fog, sound-design-friendly spaces
 - Stage sparse narrative props
 
 ### MUST NOT DO
+
 - Modern PBR microdetail as primary look
 - Bright clean global illumination
 
 ## Reference Guide
 
-| Topic | Reference | Load When |
-|-------|-----------|----------|
+| Topic              | Reference                          | Load When   |
+| ------------------ | ---------------------------------- | ----------- |
 | Psx Horror Budgets | `references/psx-horror-budgets.md` | When needed |
 | Psx Horror Palette | `references/psx-horror-palette.md` | When needed |

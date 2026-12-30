@@ -4,6 +4,7 @@ Units metres, angles in **degrees** for `fk.prim/empty/light` `rot`, radians for
 Colours are linear RGB tuples. Characters face −Y, stand on z = 0.
 
 ## filmkit (`fk`) - from the blender-film skill
+
 ```
 fk.reset()                                        empty scene
 fk.world(color, strength)                         background
@@ -23,6 +24,7 @@ fk.bloom(strength, threshold)                     compositor glare
 ```
 
 ## cinekit (`ck`)
+
 ```
 ck.parse_args()                                   filmkit args, engine = cycles
 ck.Tr((frame, value[, ease]), ...)(f)             ease into that key: io (default) in out back lin hold
@@ -45,6 +47,7 @@ ck.render_shots(SHOTS, args, env="FILM")          see its docstring for which fl
 ```
 
 ## kit
+
 ```
 n = kit.NT(name)            n.mat, n.bsdf; n.set("Base Color"|"Roughness"|..., value or socket)
 n.new(node_type, **props)   n.math(op, a, b, clamp=)   n.vmath(op, a, b)   n.sep(vec) -> x, y, z
@@ -69,6 +72,7 @@ kit.eyelid(name, radius, mat, parent, loc)        hemisphere shell; rotate about
 ```
 
 ## synth (`sy`)
+
 ```
 sy.init(seconds)   sy.fr(frame) -> s   sy.m("F#5") -> midi   sy.master("soundtrack.wav")
 sy.put(signal, t, gain=1, pan=-1..1, send=0.25)
@@ -81,4 +85,5 @@ sy.mew(f0, f1, f2, dur, vel)              pitch start / peak / end in Hz      sy
 sy.chord([names], t, dur, vel, **strings_kw)      (places itself; no put)
 sy.arp([names], t0, step, vel, dur, pan0, pan1, inst=sy.bell, send)   (places itself)
 ```
+
 `note` is a midi number: wrap names with `sy.m(...)`; `chord` / `arp` take names directly.

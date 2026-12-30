@@ -4,7 +4,7 @@ description: Apocalyptic and dystopian world art direction for Blender including
 license: MIT
 metadata:
   author: https://github.com/arjun988
-  version: "1.0.0"
+  version: '1.0.0'
   domain: blender
   role: specialist
   triggers: post-apocalyptic, post-apoc, zombie apocalypse, alien invasion, dystopian, utopian, post-human, wasteland
@@ -16,4 +16,5 @@ metadata:
 Collapse language: scavenged materials, faded brands, improvised repairs.
 
 ## Lanes
+
 Post-apoc wasteland · Zombie cities · Alien invasion damage · Dystopian control · Utopian veneer · Post-human ruins

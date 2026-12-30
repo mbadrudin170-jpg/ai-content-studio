@@ -4,7 +4,7 @@ description: Stylized art direction for Blender with shape language, exaggeratio
 license: MIT
 metadata:
   author: https://github.com/arjun988
-  version: "1.0.0"
+  version: '1.0.0'
   domain: blender
   role: specialist
   triggers: stylized, NPR, hand-painted, toon, cartoon, exaggerated, shape language, cel shading
@@ -33,23 +33,23 @@ Deliberate shape language. Exaggerated proportions. Color harmony. NPR rendering
 
 ## Shape Language
 
-| Shape | Association | Use |
-|-------|-------------|-----|
-| Circle/Oval | Friendly, approachable | Heroes, cute creatures |
-| Square/Rectangle | Stable, reliable | Architecture, guards |
-| Triangle | Dynamic, dangerous | Villains, spikes, roofs |
+| Shape            | Association            | Use                     |
+| ---------------- | ---------------------- | ----------------------- |
+| Circle/Oval      | Friendly, approachable | Heroes, cute creatures  |
+| Square/Rectangle | Stable, reliable       | Architecture, guards    |
+| Triangle         | Dynamic, dangerous     | Villains, spikes, roofs |
 
 Combine shapes consistently per character/faction.
 
 ## Proportion Exaggeration
 
-| Feature | Stylized Approach |
-|---------|-------------------|
-| Head | 25–40% of height (chibi to semi-realistic) |
-| Hands | Larger for expressiveness |
-| Eyes | Enlarged for emotion |
-| Limbs | Tapered; simplified joints |
-| Weapons | Oversized for readability |
+| Feature | Stylized Approach                          |
+| ------- | ------------------------------------------ |
+| Head    | 25–40% of height (chibi to semi-realistic) |
+| Hands   | Larger for expressiveness                  |
+| Eyes    | Enlarged for emotion                       |
+| Limbs   | Tapered; simplified joints                 |
+| Weapons | Oversized for readability                  |
 
 ## Color Harmony
 
@@ -58,6 +58,7 @@ Combine shapes consistently per character/faction.
 **Analogous:** Adjacent hues — harmonious environments
 
 Rules:
+
 - Limit palette to 3–5 core colors + neutrals
 - Reserve saturated accents for interactive elements
 - Desaturate backgrounds; saturate foreground subjects
@@ -73,6 +74,7 @@ Rules:
 ## NPR Rendering
 
 Coordinate with rendering skill:
+
 - Toon BSDF or Shader to RGB setups
 - Stepped lighting (2–3 bands)
 - Outline pass: inverted hull or Freestyle
@@ -114,6 +116,7 @@ Coordinate with rendering skill:
 ## Constraints
 
 ### MUST DO
+
 - Define shape language per asset/faction
 - Maintain color palette consistency
 - Exaggerate intentionally, not accidentally
@@ -121,6 +124,7 @@ Coordinate with rendering skill:
 - Test NPR render early
 
 ### MUST NOT DO
+
 - Mix photoreal PBR with stylized shapes without intent
 - Micro-detail geometry (use texture)
 - Realistic proportions unless semi-stylized target
@@ -129,12 +133,12 @@ Coordinate with rendering skill:
 
 ## Reference Guide
 
-| Topic | Reference | Load When |
-|-------|-----------|-----------|
-| NPR shader setup | `references/npr-shaders.md` | Rendering setup |
-| Color palettes | `references/palette-examples.md` | Art direction |
+| Topic            | Reference                        | Load When       |
+| ---------------- | -------------------------------- | --------------- |
+| NPR shader setup | `references/npr-shaders.md`      | Rendering setup |
+| Color palettes   | `references/palette-examples.md` | Art direction   |
 
 ## Related Style Packs
+
 - `cartoon-style`, `anime-style`, `comic-book-style`, `manga-style`, `hand-painted-style`, `painterly-style`
 - `chibi-style`, `pixel-art-style`, `hd-2d-style`, `stop-motion-craft-style`
-

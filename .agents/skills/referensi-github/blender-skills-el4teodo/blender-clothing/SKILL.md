@@ -4,7 +4,7 @@ description: Make Blender clothing follow a character through poses and body mor
 license: MIT
 metadata:
   author: blender-agent-skills
-  version: "2.1.3"
+  version: '2.1.3'
 ---
 
 # Clothing and deformation checks
@@ -34,11 +34,11 @@ python skills/blender-core/scripts/run_in_blender.py --blend stress.blend --tool
 
 `--check` alone measures the current pose. `--frames 1-50:5` checks a range, includes the final frame and restores the original time. Inspect `failed_count`, `failures` and `worst`. A sample with zero covered vertices is inconclusive and fails. Rays sample evaluated skin normals within 0.1 local units. A closer inward hit or less than 0.0005 outward clearance is flagged. This approximation can miss large gaps, grazing intersections and edges between vertices.
 
-| Observation | Revision |
-|---|---|
-| Pokes through even at rest | Inspect flipped normals and local shell offset. Correct the pattern before smoothing weights. |
-| Only fails when bending | Compare deformation weights with the body on both sides of the joint. Check modifiers and bind transforms. |
-| Fails only on a body shape | Check the matching garment key, value and active driver. |
-| Layers slide against one another | Use a shared deformation reference. Check adjacent layers as well as skin. |
+| Observation                      | Revision                                                                                                   |
+| -------------------------------- | ---------------------------------------------------------------------------------------------------------- |
+| Pokes through even at rest       | Inspect flipped normals and local shell offset. Correct the pattern before smoothing weights.              |
+| Only fails when bending          | Compare deformation weights with the body on both sides of the joint. Check modifiers and bind transforms. |
+| Fails only on a body shape       | Check the matching garment key, value and active driver.                                                   |
+| Layers slide against one another | Use a shared deformation reference. Check adjacent layers as well as skin.                                 |
 
 Review the worst and neighboring frames, plus the silhouette from behind. Use `blender-asset-qa` for mesh quality. For a Roblox layered accessory, preserve the official cage topology, vertex order and UVs as described in `blender-export-pipelines/references/roblox.md`.

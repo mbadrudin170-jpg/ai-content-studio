@@ -12,11 +12,11 @@
 
 ## Bevel Settings
 
-| Context | Width | Segments | Profile |
-|---------|-------|----------|---------|
-| Hard surface panel | 0.001–0.005m | 2–3 | 0.5 |
-| Chamfer edge | 0.002–0.01m | 1–2 | 0.5 |
-| Soft edge | 0.001m | 3–5 | 0.7 |
+| Context            | Width        | Segments | Profile |
+| ------------------ | ------------ | -------- | ------- |
+| Hard surface panel | 0.001–0.005m | 2–3      | 0.5     |
+| Chamfer edge       | 0.002–0.01m  | 1–2      | 0.5     |
+| Soft edge          | 0.001m       | 3–5      | 0.7     |
 
 Limit bevel to marked edges or weight groups for control.
 
@@ -43,16 +43,19 @@ Limit bevel to marked edges or weight groups for control.
 ## Common Stack Examples
 
 **Modular wall panel:**
+
 ```
 Mirror → Solidify → Bevel (weight) → Weighted Normal
 ```
 
 **Repeated floor tile:**
+
 ```
 Array → Bevel → Weighted Normal
 ```
 
 **Blockout (temporary):**
+
 ```
 Mirror → Array (no bevel yet)
 ```

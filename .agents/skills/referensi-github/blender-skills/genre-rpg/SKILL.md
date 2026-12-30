@@ -4,7 +4,7 @@ description: Art direction for RPG, JRPG, CRPG, ARPG, and MMORPG worlds in Blend
 license: MIT
 metadata:
   author: https://github.com/arjun988
-  version: "1.0.0"
+  version: '1.0.0'
   domain: blender
   role: specialist
   triggers: RPG, JRPG, CRPG, ARPG, MMORPG, loot, quest hub, RPG environment

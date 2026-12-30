@@ -4,7 +4,7 @@ description: Blender compositor workflows for beauty stacks, render passes, colo
 license: MIT
 metadata:
   author: https://github.com/arjun988
-  version: "1.0.0"
+  version: '1.0.0'
   domain: blender
   role: specialist
   triggers: compositor, compositing, grade, beauty pass, render passes, cryptomatte, glare, vignette, color correction, post
@@ -32,14 +32,14 @@ Enable passes → Render multilayer EXR (or needed passes)
 
 ## Recommended Passes
 
-| Pass | Use |
-|------|-----|
-| Beauty / Combined | Base |
-| DiffCol / DiffDir / DiffInd | Relight flexibility |
-| GlossDir / GlossCol | Spec control |
-| Volume | Smoke/fire isolation |
-| Cryptomatte Object/Material | Isolations |
-| Mist | Depth grade / fog |
+| Pass                        | Use                  |
+| --------------------------- | -------------------- |
+| Beauty / Combined           | Base                 |
+| DiffCol / DiffDir / DiffInd | Relight flexibility  |
+| GlossDir / GlossCol         | Spec control         |
+| Volume                      | Smoke/fire isolation |
+| Cryptomatte Object/Material | Isolations           |
+| Mist                        | Depth grade / fog    |
 
 ## Beauty Stack (Default)
 
@@ -68,19 +68,21 @@ Combined
 ## Constraints
 
 ### MUST DO
+
 - Grade on view transform–aware pipeline (AgX)
 - Keep creative FX reversible in node graph
 - Document exposure/look settings
 
 ### MUST NOT DO
+
 - Crush blacks to hide lighting problems
 - Over-glare every bright pixel
 - Flatten multilayer to JPEG as only archive
 
 ## Reference Guide
 
-| Topic | Reference | Load When |
-|-------|-----------|----------|
-| Pass Stack | `references/pass-stack.md` | When needed |
-| Grade Presets | `references/grade-presets.md` | When needed |
+| Topic            | Reference                        | Load When   |
+| ---------------- | -------------------------------- | ----------- |
+| Pass Stack       | `references/pass-stack.md`       | When needed |
+| Grade Presets    | `references/grade-presets.md`    | When needed |
 | Delivery Outputs | `references/delivery-outputs.md` | When needed |

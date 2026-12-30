@@ -4,7 +4,7 @@ description: Validates and optimizes Blender assets for polycount, topology, UV 
 license: MIT
 metadata:
   author: https://github.com/arjun988
-  version: "1.0.0"
+  version: '1.0.0'
   domain: blender
   role: specialist
   triggers: optimize, optimization, polycount, LOD, cleanup, performance, game ready, validate, triangle count
@@ -34,6 +34,7 @@ Audit → Identify Issues → Fix → Re-Audit → LOD Generation → Validation
 Run via MCP scene queries where possible:
 
 ### Geometry
+
 - [ ] Triangle count vs budget (`../references/polycount-budgets.md`)
 - [ ] Duplicate vertices merged
 - [ ] Loose geometry removed
@@ -42,29 +43,32 @@ Run via MCP scene queries where possible:
 - [ ] Applied transforms (scale 1,1,1)
 
 ### UVs
+
 - [ ] Pack efficiency > 75%
 - [ ] Texel density consistent
 - [ ] No unintended overlaps
 
 ### Materials
+
 - [ ] Count within budget
 - [ ] No unused slots
 - [ ] Names follow `MAT_` convention
 
 ### Organization
+
 - [ ] All objects named `SM_` prefix
 - [ ] Collections organized per convention
 - [ ] Collision meshes in `COL_Collision`
 
 ## Optimization Techniques
 
-| Issue | Fix |
-|-------|-----|
-| Over budget | Remove unseen geo, decimate, bake detail |
-| High triangle count on flat surfaces | Reduce subdiv/bevel segments |
-| Many draw calls | Merge materials; atlas textures |
-| Repeated geometry | Convert to instances |
-| Heavy modifiers | Apply and merge strategically |
+| Issue                                | Fix                                      |
+| ------------------------------------ | ---------------------------------------- |
+| Over budget                          | Remove unseen geo, decimate, bake detail |
+| High triangle count on flat surfaces | Reduce subdiv/bevel segments             |
+| Many draw calls                      | Merge materials; atlas textures          |
+| Repeated geometry                    | Convert to instances                     |
+| Heavy modifiers                      | Apply and merge strategically            |
 
 ## LOD Generation
 
@@ -78,6 +82,7 @@ LOD3: 10% tris — impostor/card or simple proxy
 Naming: `SM_Asset_LOD0`, `SM_Asset_LOD1`, etc.
 
 Use Decimate modifier:
+
 - Planar mode for hard surface
 - Collapse mode for organic
 - Always verify silhouette after decimate
@@ -85,6 +90,7 @@ Use Decimate modifier:
 ## Modifier Cleanup
 
 Before export:
+
 1. Apply stack OR export with modifiers per engine support
 2. Remove unused modifiers
 3. Collapse mirror/array if instances not needed
@@ -101,9 +107,10 @@ Before export:
 **Issues Fixed:** [list]
 
 ### Per-Object Breakdown
-| Object | Tris | Materials | Status |
-|--------|------|-----------|--------|
-| SM_... | ... | ... | PASS/FAIL |
+
+| Object | Tris | Materials | Status    |
+| ------ | ---- | --------- | --------- |
+| SM_... | ...  | ...       | PASS/FAIL |
 ```
 
 ## MCP Integration
@@ -117,6 +124,7 @@ Before export:
 ## Constraints
 
 ### MUST DO
+
 - Run full validation before export
 - Document polycount in production brief
 - Create LODs for hero assets in games
@@ -124,6 +132,7 @@ Before export:
 - Output validation report
 
 ### MUST NOT DO
+
 - Export without budget check
 - Decimate deforming meshes without testing
 - Remove collision proxies
@@ -132,8 +141,8 @@ Before export:
 
 ## Reference Guide
 
-| Topic | Reference | Load When |
-|-------|-----------|-----------|
-| Full validation | `../references/validation-checklist.md` | Final gate |
-| Polycount budgets | `../references/polycount-budgets.md` | Budget setting |
-| LOD strategies | `references/lod-strategies.md` | LOD creation |
+| Topic             | Reference                               | Load When      |
+| ----------------- | --------------------------------------- | -------------- |
+| Full validation   | `../references/validation-checklist.md` | Final gate     |
+| Polycount budgets | `../references/polycount-budgets.md`    | Budget setting |
+| LOD strategies    | `references/lod-strategies.md`          | LOD creation   |

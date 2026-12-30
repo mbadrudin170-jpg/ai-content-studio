@@ -4,7 +4,7 @@ description: Export assets to Unity, Unreal, Roblox, Godot or the web in FBX, gl
 license: MIT
 metadata:
   author: blender-agent-skills
-  version: "2.1.3"
+  version: '2.1.3'
 ---
 
 # Export and verify a delivery
@@ -15,13 +15,13 @@ If you already have the delivery, go directly to [re-import checks and motion co
 
 ## Select the destination
 
-| Target | Preset | Details |
-|---|---|---|
-| Roblox | `roblox` for FBX, `roblox_gltf` for GLB | [MeshParts, avatars, accessories and cages](references/roblox.md) |
-| Unity | `unity` for static or `unity_skeletal` for skinned FBX | [Axis conversion, humanoid rigs and mask maps](references/unity.md) |
-| Unreal | `unreal` or `unreal_skeletal` for FBX | [Collision, sockets, skeleton and normals](references/unreal.md) |
-| Godot and web | `godot`, `web` or `gltf` for GLB | [Import hints, extensions and compression](references/godot-web.md) |
-| Scene interchange | `usd` with .usd, .usda, .usdc or .usdz | Check the receiving application's shader, curve and animation support. |
+| Target            | Preset                                                 | Details                                                                |
+| ----------------- | ------------------------------------------------------ | ---------------------------------------------------------------------- |
+| Roblox            | `roblox` for FBX, `roblox_gltf` for GLB                | [MeshParts, avatars, accessories and cages](references/roblox.md)      |
+| Unity             | `unity` for static or `unity_skeletal` for skinned FBX | [Axis conversion, humanoid rigs and mask maps](references/unity.md)    |
+| Unreal            | `unreal` or `unreal_skeletal` for FBX                  | [Collision, sockets, skeleton and normals](references/unreal.md)       |
+| Godot and web     | `godot`, `web` or `gltf` for GLB                       | [Import hints, extensions and compression](references/godot-web.md)    |
+| Scene interchange | `usd` with .usd, .usda, .usdc or .usdz                 | Check the receiving application's shader, curve and animation support. |
 
 ## Scope the export
 
