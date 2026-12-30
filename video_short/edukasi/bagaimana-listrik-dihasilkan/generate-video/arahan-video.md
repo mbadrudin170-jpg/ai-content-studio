@@ -101,6 +101,7 @@ Di pembangkit listrik tenaga uap, panas mengubah air menjadi uap. Uap mendorong 
 
 # Arahan visual:
 
+- Wajib 3D: semua elemen gerak dan animasi pada adegan ini harus dibuat dalam gaya 3D (Blender); animasi 2D atau 2,5D dilarang untuk adegan [REVEAL] ini.
 - Lingkungan ruang dalam generator 3D: ruang industri, material logam dan isolasi, pencahayaan alami dari buka atas, ruang terbuka tanpa dinding backdrop vertikal.
 - Magnet sebagai objek 3D batang/silinder dengan kutub utara (N) dan selatan (S) yang terbaca, berputar pada sumbunya; tidak dipaksa menjadi silinder tunggal tanpa detail kutub.
 - Gulungan kawat sebagai kerucutan kawat 3D yang melilit berkali-kali, volume nyata, tekstur isolasi kawat terbaca, tidak dipersatukan menjadi bidang datar 2D.
