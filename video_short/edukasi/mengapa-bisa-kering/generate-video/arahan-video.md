@@ -56,6 +56,7 @@ Tidak ada timestamp karena audio final belum diperiksa. Perubahan visual mengiku
 ### H1 — Frame pembuka hujan
 
 - **Frame pertama:** aksi hujan sudah berlangsung; tidak ada fade-in kosong, logo, judul, atau gerakan kamera mencari objek.
+- **Langit harus terbaca sebagai ruang terbuka:** tampilkan bagian langit di atas lingkungan dengan perspektif luar ruang dan kedalaman atmosfer alami; jangan membuat bidang langit vertikal, backdrop studio, atau permukaan polos yang terlihat seperti dinding.
 - **Subjek utama:** satu sumur beton. Bentuk mulut, bibir, dinding, dan orientasinya harus tetap sama pada seluruh hook.
 - **Lingkungan:** tanah/halaman basah dengan kemiringan yang cukup terbaca untuk menunjukkan limpasan permukaan. Detail lingkungan hanya mendukung skala dan kedalaman.
 - **Gerak:** hujan dan percikan bergerak; air permukaan mengalir mengikuti geometri. Sumur, tanah, dan elemen bangunan tetap.
@@ -107,8 +108,11 @@ Gerakan harus halus dan terarah. Hindari orbit penuh, shake, zoom mendadak, atau
 
 ## Cahaya, warna, dan atmosfer
 
-- Kondisi langit mendung setelah/selama hujan, dengan cahaya lembut.
-- Gunakan backlight atau sidelight secukupnya agar partikel hujan terbaca.
+- Langit menggambarkan ruang luar yang terbuka dan luas, bukan bidang vertikal di belakang sumur. Gunakan horizon alami dan kedalaman atmosfer; jangan memakai backdrop studio, plane tegak, atau awan yang tersusun seperti dinding.
+- Warna dasar langit biru navy sangat gelap mendekati hitam (`#0B1B33`), dengan bayangan awan biru hampir hitam (`#060B14`). Hindari hitam polos, abu-abu rata, dan biru cerah.
+- Awan badai berupa massa awan 3D organik yang berlapis dan memiliki volume, skala, serta jarak berbeda. Bidang yang menerima cahaya dapat memakai biru gelap (`#172A43`), dengan tepi awan terpisah halus (`#243C5A`) dan pantulan atmosfer dingin terbatas (`#314B68`). Palet adalah titik awal; jaga gradasi dan detail setelah pengaturan exposure.
+- Komposisi H1 memperlihatkan langit berada di atas lingkungan secara alami. Langit tetap menjadi konteks atmosfer, tidak mengambil ruang berlebihan atau mengalahkan sumur sebagai focal point.
+- Gunakan backlight atau sidelight secukupnya agar volume awan dan partikel hujan terbaca tanpa membentuk rim light berlebihan.
 - Pertahankan detail pada beton dan tanah; hindari frame terlalu gelap.
 - Bagian dalam sumur memiliki gradasi cahaya alami dari mulut menuju dasar, tetapi dasar tetap terbaca.
 - Hindari volumetric tebal, glare berlebihan, glow, atau color grade bencana.
