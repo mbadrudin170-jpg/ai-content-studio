@@ -28,7 +28,7 @@ Membangun kontras yang langsung terbaca: hujan deras sedang membasahi lingkungan
 **Boleh diperlihatkan:**
 
 - Hujan deras yang tampak jelas melalui tetesan, percikan, dan permukaan tanah basah.
-- Sumur beton yang sama sebagai objek utama dari awal hingga akhir hook.
+- Sumur dengan dinding tanah liat yang sama sebagai objek utama dari awal hingga akhir hook.
 - Bagian dalam sumur yang kering dan dasar yang tidak memiliki genangan.
 - Penampang geometri 3D terbatas di sekitar sumur: dinding sumur dan lapisan tanah dangkal secara konseptual.
 - Perbedaan antara lingkungan permukaan yang basah dan bagian dalam sumur yang kering.
@@ -49,8 +49,8 @@ Tidak ada timestamp karena audio final belum diperiksa. Perubahan visual mengiku
 
 | Beat | Kutipan/pemicu narasi | Visual yang dilihat penonton | Aksi dan gerak | Titik keluar |
 |------|----------------------|------------------------------|----------------|--------------|
-| H1 — Kontras hujan | "Hujan deras" | Frame pertama sudah memperlihatkan halaman/tanah basah, hujan deras, dan satu sumur beton yang jelas terbaca. Kamera rendah dalam sudut tiga perempat; sumur menjadi focal point. | Tetesan hujan jatuh vertikal dengan sedikit pengaruh angin. Percikan kecil muncul saat mengenai permukaan. Air permukaan mengalir mengikuti kemiringan tanah menjauhi/menyusuri area sumur. Lingkungan dan konstruksi sumur tetap. | Kamera mulai mendekat ketika frasa beralih menuju "tapi sumur masih kering". |
-| H2 — Sumur tetap kering | "tapi sumur masih kering" | Bibir sumur memenuhi frame, lalu bagian dalam sumur terlihat semakin jelas. | Kamera melakukan push-in terarah menuju mulut sumur, melewati bibir beton, lalu turun di sumbu sumur. Dinding sumur tetap diam. Dasar sumur terlihat kering, tanpa air yang dapat dijangkau dan tanpa genangan. Hujan tetap terlihat samar di atas lubang, bukan berubah menjadi aliran air yang memenuhi sumur. | Kamera mencapai posisi rendah dekat dasar sumur saat pertanyaan "Kok bisa?" dimulai. |
+| H1 — Kontras hujan | "Hujan deras" | Frame pertama sudah memperlihatkan halaman/tanah basah, hujan deras, dan satu sumur dengan dinding tanah liat yang jelas terbaca. Kamera rendah dalam sudut tiga perempat; sumur menjadi focal point. | Tetesan hujan jatuh vertikal dengan sedikit pengaruh angin. Percikan kecil muncul saat mengenai permukaan. Air permukaan mengalir mengikuti kemiringan tanah menjauhi/menyusuri area sumur. Lingkungan dan konstruksi sumur tetap. | Kamera mulai mendekat ketika frasa beralih menuju "tapi sumur masih kering". |
+| H2 — Sumur tetap kering | "tapi sumur masih kering" | Bibir sumur memenuhi frame, lalu bagian dalam sumur terlihat semakin jelas. | Kamera melakukan push-in terarah menuju mulut sumur, melewati bibir tanah liat, lalu turun di sumbu sumur. Dinding sumur tetap diam. Dasar sumur terlihat kering, tanpa air yang dapat dijangkau dan tanpa genangan. Hujan tetap terlihat samar di atas lubang, bukan berubah menjadi aliran air yang memenuhi sumur. | Kamera mencapai posisi rendah dekat dasar sumur saat pertanyaan "Kok bisa?" dimulai. |
 | H3 — Reveal sebagian | "Kok bisa?" | Kamera bergerak keluar dari sudut dalam sumur ke sudut samping. Sebagian dinding tanah terbuka sebagai cutaway geometri 3D; sumur dan lapisan tanah dangkal tampak dalam satu komposisi. | Kamera melakukan gerakan pull-back dan sedikit arc ke samping melalui ruang cutaway yang memang terbuka pada geometri scene. Jangan membuat kamera menembus mesh tanah padat. Reveal dibatasi pada dinding sumur dan tanah dangkal; bagian lebih dalam tetap berada di luar frame/tertutup. Tahan komposisi setelah hubungan sumur dengan tanah terbaca. | Akhiri pada komposisi yang dapat diteruskan dengan membuka penampang lebih luas pada adegan penjelasan pertama. |
 
 ## Spesifikasi aksi dan kamera
@@ -59,7 +59,7 @@ Tidak ada timestamp karena audio final belum diperiksa. Perubahan visual mengiku
 
 - **Frame pertama:** aksi hujan sudah berlangsung; tidak ada fade-in kosong, logo, judul, atau gerakan kamera mencari objek.
 - **Langit harus terbaca sebagai ruang terbuka:** tampilkan bagian langit di atas lingkungan dengan perspektif luar ruang dan kedalaman atmosfer alami; jangan membuat bidang langit vertikal, backdrop studio, atau permukaan polos yang terlihat seperti dinding.
-- **Subjek utama:** satu sumur beton. Bentuk mulut, bibir, dinding, dan orientasinya harus tetap sama pada seluruh hook. Bibir sumur harus bulat sempurna dan tidak boleh terpotong tepi frame selama kamera mendekat; biarkan seluruh lingkaran mulut sumur terbaca dari ujung kiri hingga ujung kanan frame.
+- **Subjek utama:** satu sumur dengan dinding tanah liat. Bentuk mulut, bibir, dinding, dan orientasinya harus tetap sama pada seluruh hook. Dinding sumur terbuat dari tanah liat dengan tekstur kasar dan warna coklat kehitaman-keabu-abuan, tidak beton. Bibir sumur harus bulat sempurna dan tidak boleh terpotong tepi frame selama kamera mendekat; biarkan seluruh lingkaran mulut sumur terbaca dari ujung kiri hingga ujung kanan frame.
 - **Lingkungan:** tanah/halaman basah dengan kemiringan yang cukup terbaca untuk menunjukkan limpasan permukaan. Detail lingkungan hanya mendukung skala dan kedalaman.
 - **Gerak:** hujan dan percikan bergerak; air permukaan mengalir mengikuti geometri. Sumur, tanah, dan elemen bangunan tetap.
 - **Kamera:** low three-quarter wide/medium-wide, perspektif natural. Mulai push-in saat frasa hook mengarah pada kontras sumur.
@@ -71,9 +71,10 @@ Tidak ada timestamp karena audio final belum diperiksa. Perubahan visual mengiku
 - Saat kamera menghadap ke atas mulut sumur, tampilkan mulut sumur dalam kondisi gelap; detail dalam shaft belum terlihat.
 - Saat kamera mulai turun ke dalam sumur, cahaya perlahan menembus shaft sumur dari mulut menuju bawah.
 - Semakin dalam kamera turun, semakin terang bagian dasar sumur terlihat hingga dasar kering secara penuh terbaca.
-- Lintasan masuk melalui ruang terbuka sumur; kamera tidak memotong atau menembus dinding beton.
+- Lintasan masuk melalui ruang terbuka sumur; kamera tidak memotong atau menembus dinding tanah liat.
 - Kamera turun dengan gerak terkendali pada sumbu sumur. Perubahan perspektif dinding harus membuat kedalaman terbaca, bukan menimbulkan kesan sumur tanpa batas.
-- Dasar sumur memiliki permukaan kering yang terbaca melalui tekstur tanah/beton dan tidak memiliki refleksi air atau genangan.
+- Dasar sumur memiliki permukaan kering yang terbaca melalui tekstur tanah liat dan tidak memiliki refleksi air atau genangan.
+- Dasar sumur menyatu dengan dinding tanah liat tanpa spasi, celah, atau pemisahan antar sisi dasar dengan dinding; transisi permukaan dasar ke dinding harus halus dan kontinu dalam satu geometri.
 - Tetesan hujan tidak perlu disimulasikan masuk ke shaft. Jangan memberi klaim bahwa tidak ada satu tetes pun dapat masuk ke sumur pada kondisi nyata.
 
 ### H3 — Reveal sebagian melalui cutaway
@@ -102,10 +103,10 @@ Gerakan harus halus dan terarah. Hindari orbit penuh, shake, zoom mendadak, atau
 
 ## Aset dan konstruksi 3D
 
-- Satu model sumur beton dengan origin, skala, orientasi, dan identitas tetap.
+- Satu model sumur dengan dinding tanah liat dengan origin, skala, orientasi, dan identitas tetap.
 - Lingkungan halaman/tanah dengan geometri kemiringan yang mendukung limpasan.
 - Geometri cutaway tanah dangkal dengan volume dan ketebalan nyata.
-- Material beton, tanah, dan permukaan basah yang dibedakan melalui roughness, bump, refleksi, serta kontak cahaya.
+- Material tanah liat, tanah, dan permukaan basah yang dibedakan melalui roughness, bump, refleksi, serta kontak cahaya.
 - Sistem hujan 3D deterministik untuk konsistensi antar-frame.
 - Percikan dan aliran permukaan dibuat sebagai efek 3D ringan yang mengikuti permukaan.
 - Koleksi scene dipisah secara semantik: sumur, tanah/lingkungan, air permukaan, hujan, kamera, lampu, dan helper.
@@ -118,7 +119,7 @@ Gerakan harus halus dan terarah. Hindari orbit penuh, shake, zoom mendadak, atau
 - Awan badai berupa massa awan 3D organik yang berlapis dan memiliki volume, skala, serta jarak berbeda. Bidang yang menerima cahaya dapat memakai biru gelap (`#172A43`), dengan tepi awan terpisah halus (`#243C5A`) dan pantulan atmosfer dingin terbatas (`#314B68`). Palet adalah titik awal; jaga gradasi dan detail setelah pengaturan exposure.
 - Komposisi H1 memperlihatkan langit berada di atas lingkungan secara alami. Langit tetap menjadi konteks atmosfer, tidak mengambil ruang berlebihan atau mengalahkan sumur sebagai focal point.
 - Gunakan backlight atau sidelight secukupnya agar volume awan dan partikel hujan terbaca tanpa membentuk rim light berlebihan.
-- Pertahankan detail pada beton dan tanah; hindari frame terlalu gelap.
+- Pertahankan detail pada tanah liat dan tanah; hindari frame terlalu gelap.
 - Bagian dalam sumur memiliki gradasi cahaya alami dari mulut menuju dasar, tetapi dasar tetap terbaca.
 - Hindari volumetric tebal, glare berlebihan, glow, atau color grade bencana.
 - Material basah harus tampak basah, tetapi jangan membuat seluruh permukaan seperti kaca.
