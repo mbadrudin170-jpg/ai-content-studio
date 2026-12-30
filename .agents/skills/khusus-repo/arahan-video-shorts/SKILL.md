@@ -102,6 +102,29 @@ Sumber: dokumentasi edge loop Blender 5.4 Manual dan panduan pemodelan manusia 3
 - Gaya visual harus mendukung emosi narasi dan tidak boleh bersaing dengan narasi suara.
 - Bagian ini wajib diisi untuk setiap `arahan-video.md`; kosongkan dengan "Tidak ada gaya khusus" hanya jika benar-benar tidak ada perlakuan visual tertentu.
 
+## Perhatian terhadap Detail Kecil
+
+Setiap arahan visual wajib menyertakan spesifikasi kecil yang dapat dieksekusi, bukan deskripsi umum atau perkiraan:
+
+- Warna harus ditetapkan dalam kode heksadesimal (misal #7A7A7A), bukan kata warna umum seperti "abu-abu" atau "coklat".
+- Roughness, bump strength, dan nilai material lainnya harus diberikan dalam rentang angka spesifik, bukan kata sifat seperti "tinggi" atau "rendah".
+- Posisi kamera harus menyertakan koordinat (X, Y, Z) atau parameter yang dapat diverifikasi, bukan hanya deskripsi kualitatif.
+- Gerak objek dan kamera harus disebutkan arah, kecepatan, dan fase secara eksplisit.
+- Setiap elemen material (base color, roughness, bump, displacement, normal) harus dijelaskan secara terpisah jika berbeda.
+- Jangan menggunakan kata tidak pasti seperti "secukupnya", "sedikit", "beberapa", "cukup", atau "lama" tanpa batasan angka atau parameter.
+- Setiap perubahan pada elemen kecil (misal bibir sumur, dasar sumur, tepi lumpur) harus dicatat secara konsisten di semua bagian yang terkait (Objek 3D utama, Material, Beat, Shot).
+- Verifikasi setiap detail kecil terhadap `naskah.md` dan `riset-sumber.md` sebelum menyimpan.
+
+## Konsistensi Logis Narasi dan Visual
+
+Setiap elemen visual harus konsisten logis dengan narasi, tidak ada kontradiksi yang membuat cerita tidak masuk akal:
+
+- Jika naskah menyatakan kondisi cuaca atau lingkungan (misal hujan deras), visual harus menunjukkan efeknya secara konsisten di semua elemen yang relevan (tanah basah, air limpasan, permukaan basah, dll.).
+- Jangan menampilkan elemen visual yang bertentangan langsung dengan narasi tanpa penjelasan narasi yang mendukung (misal: tidak boleh menunjukkan sumur kering total saat narasi menyebut hujan deras, kecuali ada penjelasan ilmiah yang disertakan).
+- Jika ada elemen yang tampak kontradiksi (seperti sumur yang tetap kering meskipun hujan deras), harus ada penjelasan narasi yang mendukung atau revisi visual agar nyambung logis dengan narasi.
+- Setiap adegan harus memeriksa konsistensi dengan adegan sebelumnya dan berikutnya; tidak ada adegan yang menunjukkan hal yang berlawanan terhadap adegan lain tanpa alasan narasi.
+- Sebelum menyimpan, verifikasi bahwa semua elemen visual mendukung inti narasi dan tidak menciptakan kesalahan logis yang dapat menyesatkan penonton.
+
 ## Berkas adalah Prompt untuk Claude AI
 
 Berkas `arahan-video.md` wajib disusun sebagai prompt untuk Claude AI, bukan sekadar catatan produksi:
