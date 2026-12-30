@@ -59,7 +59,7 @@ Tidak ada timestamp karena audio final belum diperiksa. Perubahan visual mengiku
 
 - **Frame pertama:** aksi hujan sudah berlangsung; tidak ada fade-in kosong, logo, judul, atau gerakan kamera mencari objek.
 - **Langit harus terbaca sebagai ruang terbuka:** tampilkan bagian langit di atas lingkungan dengan perspektif luar ruang dan kedalaman atmosfer alami; jangan membuat bidang langit vertikal, backdrop studio, atau permukaan polos yang terlihat seperti dinding.
-- **Subjek utama:** satu sumur beton. Bentuk mulut, bibir, dinding, dan orientasinya harus tetap sama pada seluruh hook.
+- **Subjek utama:** satu sumur beton. Bentuk mulut, bibir, dinding, dan orientasinya harus tetap sama pada seluruh hook. Bibir sumur harus bulat sempurna dan tidak boleh terpotong tepi frame selama kamera mendekat; biarkan seluruh lingkaran mulut sumur terbaca dari ujung kiri hingga ujung kanan frame.
 - **Lingkungan:** tanah/halaman basah dengan kemiringan yang cukup terbaca untuk menunjukkan limpasan permukaan. Detail lingkungan hanya mendukung skala dan kedalaman.
 - **Gerak:** hujan dan percikan bergerak; air permukaan mengalir mengikuti geometri. Sumur, tanah, dan elemen bangunan tetap.
 - **Kamera:** low three-quarter wide/medium-wide, perspektif natural. Mulai push-in saat frasa hook mengarah pada kontras sumur.
@@ -67,11 +67,13 @@ Tidak ada timestamp karena audio final belum diperiksa. Perubahan visual mengiku
 
 ### H2 — Turun ke dalam sumur
 
-- Kamera menjaga mulut sumur tetap menjadi pusat komposisi ketika mendekat.
+- Kamera menjaga mulut sumur tetap menjadi pusat komposisi ketika mendekat. Bibir sumur harus tetap bulat utuh dan tidak terpotong tepi frame di seluruh gerak push-in.
+- Saat kamera menghadap ke atas mulut sumur, tampilkan mulut sumur dalam kondisi gelap; detail dalam shaft belum terlihat.
+- Saat kamera mulai turun ke dalam sumur, cahaya perlahan menembus shaft sumur dari mulut menuju bawah.
+- Semakin dalam kamera turun, semakin terang bagian dasar sumur terlihat hingga dasar kering secara penuh terbaca.
 - Lintasan masuk melalui ruang terbuka sumur; kamera tidak memotong atau menembus dinding beton.
 - Kamera turun dengan gerak terkendali pada sumbu sumur. Perubahan perspektif dinding harus membuat kedalaman terbaca, bukan menimbulkan kesan sumur tanpa batas.
 - Dasar sumur memiliki permukaan kering yang terbaca melalui tekstur tanah/beton dan tidak memiliki refleksi air atau genangan.
-- Cahaya dari mulut sumur menjadi sumber arah utama; bagian dasar tetap cukup terang agar kondisi kering terlihat.
 - Tetesan hujan tidak perlu disimulasikan masuk ke shaft. Jangan memberi klaim bahwa tidak ada satu tetes pun dapat masuk ke sumur pada kondisi nyata.
 
 ### H3 — Reveal sebagian melalui cutaway
@@ -90,7 +92,7 @@ Tidak ada timestamp karena audio final belum diperiksa. Perubahan visual mengiku
 Urutan lintasan:
 
 1. Low three-quarter view pada lingkungan hujan.
-2. Push-in menuju bibir sumur.
+2. Push-in menuju bibir sumur; pastikan bibir sumur tetap bulat utuh tanpa terpotong tepi frame selama gerak berlangsung.
 3. Descend melalui bukaan sumur hingga dekat dasar.
 4. Pull-back melalui bukaan cutaway yang telah dirancang pada geometri scene.
 5. Arc kecil ke samping untuk menampilkan sumur dan sebagian tanah dangkal.
