@@ -75,6 +75,7 @@ Berikut situs yang terdaftar di `riset-sumber.md` pada salah satu topik namun be
 50. theprint.in
 51. journal.uinjkt.ac.id
 52. detik.com
+53. ejournal.brin.go.id (Brin Jurnal Masyarakat dan Budaya) — belum memiliki data pendiri/asal/tanggal yang diverifikasi dari halaman resmi; digunakan sebagai sumber artikel Mufti Ali, "Perdagangan Banten–Manila, 1663–1682" di topik `video_short/sejarah/perdagangan-banten-manila/`
 
 ## Aturan
 
