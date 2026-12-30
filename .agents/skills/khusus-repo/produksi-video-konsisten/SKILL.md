@@ -48,6 +48,17 @@ Urutan prioritas:
 
 Prioritas isi: naskah untuk ucapan, riset untuk fakta, `arahan-video.md` untuk storyboard/visual, musik, ambience, SFX umum, realisasi teknis SFX, sinkronisasi, dan mixing per adegan, `naskah-generate-audio/` untuk file TTS final per provider (`generate-aistudio.md` dengan `Style instructions:` + `Text:`, `generate-elevenlabs.md` dengan narasi + tag resmi), catatan kerja untuk status. Jika dua sumber bertentangan, jangan pilih diam-diam: hentikan, sebutkan pertentangan, minta keputusan bila memengaruhi hasil.
 
+## Standar Folder Templates per Konten (video_short)
+
+Setiap topik konten di `video_short/<kategori>/<slug-topik>/` wajib memiliki folder `templates/` yang berisi minimal 4 file berikut:
+
+- `00-umum.md` — ketentuan umum produksi (format, gaya visual, software, FPS, narasi master, batas faktual, scope aktif, struktur Scene/Beat/Shot, batas faktual global, standar QA)
+- `parameter.md` — parameter produksi (kamera, ukuran objek, warna, roughness, render)
+- `scene.md` — scene, beat, dan shot (tujuan scene, kutipan narasi, lingkungan dan aset, kontinuitas, informasi, material dan cahaya, detail per beat dan shot, transisi antar-scene dan shot)
+- `status.md` — checklist produksi, audio dan timing, konflik terbuka, keputusan
+
+Folder `templates/` menggantikan fungsi `generate-video/arahan-video.md` untuk topik `video_short/`. File `arahan-video.md` tidak lagi dibuat di folder konten `video_short/` apa pun.
+
 ## Penggunaan standar performa kanal
 
 `standar-konten-per-kategori.md` adalah sumber benchmark dan pembelajaran Analytics kanal. Sebelum pekerjaan Shorts, periksa kategori dan benchmark yang relevan; saat evaluasi pascapublikasi, gunakan skill manajemen-task-konten dan simpan temuan per konten di catatan-revisi.md. Jangan menyalin angka snapshot ke aturan produksi atau mengubah hipotesis satu video menjadi kewajiban umum. Pembaruan standar kategori dan sintesis instruksi lintas konten dilakukan setelah audit statistik yang terstruktur, hanya pada skill/command/aturan pemilik topik yang benar-benar didukung bukti. Jendela pengukuran harus sepadan, Shorts dan video panjang dipisahkan, dan data demografi tingkat kanal tidak boleh diperlakukan sebagai demografi setiap video.

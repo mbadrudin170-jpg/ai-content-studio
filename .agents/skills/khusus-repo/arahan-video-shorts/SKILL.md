@@ -183,6 +183,17 @@ Setiap Shot wajib mencakup: Beat yang dicakup, tipe shot, komposisi dan kamera, 
 
 File `arahan-video.md` tidak lagi dibuat di folder konten `video_short/` apa pun, baik topik baru maupun topik yang sudah ada. Semua file `arahan-video.md` yang sudah ada telah dihapus. Skill ini tidak memicu pembuatan file `arahan-video.md` baru. Desain animasi per adegan tidak lagi dilakukan melalui berkas `arahan-video.md`.
 
+## Standar Folder Templates per Konten
+
+Setiap topik konten di `video_short/<kategori>/<slug-topik>/` wajib memiliki folder `templates/` yang berisi minimal 4 file berikut:
+
+- `00-umum.md` — ketentuan umum produksi (format, gaya visual, software, FPS, narasi master, batas faktual, scope aktif, struktur Scene/Beat/Shot, batas faktual global, standar QA)
+- `parameter.md` — parameter produksi (kamera, ukuran objek, warna, roughness, render)
+- `scene.md` — scene, beat, dan shot (tujuan scene, kutipan narasi, lingkungan dan aset, kontinuitas, informasi, material dan cahaya, detail per beat dan shot, transisi antar-scene dan shot)
+- `status.md` — checklist produksi, audio dan timing, konflik terbuka, keputusan
+
+Folder `templates/` adalah standar dokumentasi produksi yang menggantikan fungsi `generate-video/arahan-video.md` yang telah dihapus.
+
 ## Yang tidak dilakukan
 
 - Jangan menambahkan, mengubah, memparafrasekan, atau meringkas narasi voice.
