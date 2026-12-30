@@ -1,6 +1,6 @@
 ---
 name: arahan-video-shorts
-description: Skill ini mengatur pembuatan, pemeriksaan, dan revisi berkas `arahan-video.md` untuk YouTube Shorts mandiri di folder `video_short/`. Berkas ini disusun sebagai prompt untuk Claude AI: instruksi langsung, terstruktur, dan dapat dijalankan, dengan storyboard visual per adegan, kutip voice persis dari `naskah.md`, pemicu foto/peta/diagram, teks layar, dan batasan visual agar konsisten dengan naskah final dan riset. Setiap elemen gerak dan animasi harus menggunakan gaya 3D atau 2,5D. Karakter manusia 3D wajib dibangun dengan edge loop di sendi, referensi multi-sudut, dan tidak boleh menggunakan silinder tunggal agar tidak berbentuk kapsul. Setiap prompt wajib menyertakan informasi format/ukuran layar (vertikal atau horizontal) agar Claude tahu orientasi yang harus dibuat. Pemicu: saat menyusun atau merevisi `arahan-video.md` berdasarkan naskah final (T07 dalam alur produksi Shorts). Cakupan: referensi visual, prinsip visual, karakter manusia 3D, dan pemetaan adegan. Mengatur musik, ambience, SFX umum, realisasi teknis SFX, sinkronisasi, dan mixing per adegan sebagai bagian dari arahan video, serta tidak mencakup produksi video panjang (`video_panjang/`).
+description: Skill ini mengatur pembuatan, pemeriksaan, dan revisi berkas `arahan-video.md` untuk YouTube Shorts mandiri di folder `video_short/`. Berkas ini disusun sebagai prompt untuk Claude AI: instruksi langsung, terstruktur, dan dapat dijalankan, dengan storyboard visual per adegan, kutip voice persis dari `naskah.md`, pemicu foto/peta/diagram, teks layar, dan batasan visual agar konsisten dengan naskah final dan riset. Setiap elemen gerak dan animasi harus menggunakan gaya 3D. Karakter manusia 3D wajib dibangun dengan edge loop di sendi, referensi multi-sudut, dan tidak boleh menggunakan silinder tunggal agar tidak berbentuk kapsul. Setiap prompt wajib menyertakan informasi format/ukuran layar (vertikal atau horizontal) agar Claude tahu orientasi yang harus dibuat. Pemicu: saat menyusun atau merevisi `arahan-video.md` berdasarkan naskah final (T07 dalam alur produksi Shorts). Cakupan: referensi visual, prinsip visual, karakter manusia 3D, dan pemetaan adegan. Mengatur musik, ambience, SFX umum, realisasi teknis SFX, sinkronisasi, dan mixing per adegan sebagai bagian dari arahan video, serta tidak mencakup produksi video panjang (`video_panjang/`).
 metadata:
   scope: khusus-repo
   category: video-production
@@ -31,7 +31,7 @@ Setiap `arahan-video.md` untuk `video_short/` wajib mengikuti struktur berikut:
 
 # Arahan visual:
 
-- [instruksi visual 3D atau 2,5D per poin]
+- [instruksi visual 3D per poin]
 - ...
 - Format vertikal 9:16.
 
@@ -66,9 +66,9 @@ Setiap adegan wajib memiliki:
 
 - **Penanda fungsi adegan:** `[HOOK]`, `[KONTEKS]`, `[REVEAL]`, `[RE-HOOK]`, `[MINI-PAYOFF]`, `[BUKTI]`, atau `[PAYOFF-UTAMA]`, sesuai urutan narasi.
 - **# Kutipan narasi:** teks voice persis dari `naskah.md`, tanpa parafrase atau meringkas.
-- **# Arahan visual:** daftar bullet instruksi visual 3D atau 2,5D yang dapat dieksekusi, mencakup lingkungan, objek, material, tekstur, pencahayaan, kamera, gerak objek, simulasi (air, angin, dll.), dan transisi.
+- **# Arahan visual:** daftar bullet instruksi visual 3D yang dapat dieksekusi, mencakup lingkungan, objek, material, tekstur, pencahayaan, kamera, gerak objek, simulasi (air, angin, dll.), dan transisi.
 - Setiap prompt wajib menyertakan informasi format/ukuran layar (vertikal 9:16 atau horizontal) agar Claude tahu orientasi yang harus dibuat.
-- Setiap elemen gerak dan animasi harus menggunakan gaya 3D atau 2,5D; animasi 2D datar dilarang.
+- Setiap elemen gerak dan animasi harus menggunakan gaya 3D; animasi 2D dan 2,5D dilarang.
 - Karakter manusia 3D wajib dibangun dengan edge loop di sendi, referensi multi-sudut, dan tidak boleh menggunakan silinder tunggal agar tidak berbentuk kapsul.
 - Visual hook (Adegan 1) wajib menarik pada detik 0–3, relevan dengan isi hook, dan tidak boleh statis, kosong, atau tidak berkaitan dengan hook.
 - Jangan menambahkan klaim atau detail visual yang tidak didukung naskah dan riset.
@@ -77,7 +77,7 @@ Setiap adegan wajib memiliki:
 ## Prinsip visual
 
 - Gunakan foto asli, peta lokasi sederhana, skema penampang 2D, dan teks layar hanya sebagai referensi; tidak ditempelkan ke file `arahan-video.md`.
-- Setiap elemen gerak dan animasi harus menggunakan gaya 3D atau 2,5D; animasi 2D datar dilarang.
+- Setiap elemen gerak dan animasi harus menggunakan gaya 3D; animasi 2D dan 2,5D dilarang.
 - Jangan menghubungkan elemen yang tidak disebut naskah, membuat ilustrasi lengkap, atau menggambarkan dugaan sebagai fakta.
 - Diagram harus berlabel SKEMA PENJELASAN.
 
@@ -122,7 +122,7 @@ Adegan wajib diurutkan sesuai fungsi narasi: hook, konteks, reveal, re-hook, min
 2. Susun header `## Naskah Berstruktur`.
 3. Untuk setiap adegan, tulis penanda fungsi (`[HOOK]`, `[KONTEKS]`, `[REVEAL]`, dst.).
 4. Di setiap adegan, tulis `# Kutipan narasi:` dengan teks persis dari `naskah.md`.
-5. Di setiap adegan, tulis `# Arahan visual:` dengan daftar bullet instruksi visual 3D atau 2,5D, akhiri dengan `Format vertikal 9:16.`
+5. Di setiap adegan, tulis `# Arahan visual:` dengan daftar bullet instruksi visual 3D, akhiri dengan `Format vertikal 9:16.`
 6. Ulangi untuk setiap adegan sesuai fungsi dan urutan ucapan.
 
 ## Pemicu penggunaan
