@@ -7,7 +7,7 @@ agent: code
 
 ## Tujuan dan batas tugas
 
-Membantu merancang elemen gerak dan animasi 3D atau 2.5D per adegan pada file `_` untuk YouTube Shorts. Command ini hanya berkaitan dengan desain animasi visual per adegan; tidak menambahkan klaim atau detail yang tidak didukung naskah dan riset.
+baca terlebih dahulu skill .agents/skills/khusus-repo/desain-animasi/desain-animasi/SKILL.md
 
 ## Prasyarat dan skill wajib
 
