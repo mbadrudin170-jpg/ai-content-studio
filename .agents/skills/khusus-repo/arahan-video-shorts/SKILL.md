@@ -116,6 +116,20 @@ Berkas `arahan-video.md` wajib disusun sebagai prompt untuk Claude AI, bukan sek
 
 Adegan wajib diurutkan sesuai fungsi narasi: hook, konteks, reveal, re-hook, mini-payoff, bukti, payoff utama. Label fungsi mengikuti kebutuhan cerita, bukan jumlah atau urutan tetap. Label non-ucapan dihapus saat menyiapkan teks TTS.
 
+## Struktur Scene → Beat → Shot
+
+File `arahan-video.md` wajib diorganisir menggunakan tiga tingkatan untuk menjaga konsistensi dan kemudahan pemeliharaan:
+
+- **SCENE** — Kesatuan lingkungan dan adegan. Mengatur lingkungan, tata letak objek, objek 3D dan hubungan spasial, material dan karakter visual, pencahayaan, cuaca, atmosfer, koleksi serta organisasi aset Blender, kontinuitas lingkungan dan objek, dan kondisi awal/akhir lingkungan.
+- **BEAT** — Peristiwa dan perkembangan visual. Mengatur kutipan narasi yang sedang diucapkan, informasi yang harus dipahami penonton, perubahan keadaan visual, aksi utama dan objek yang terlibat, pemicu masuk dan titik keluar, batas informasi yang boleh diperlihatkan, serta hubungan dengan Beat sebelumnya dan berikutnya.
+- **SHOT** — Pengambilan gambar kamera. Mengatur komposisi dan framing, posisi/sudut/focal length kamera, pergerakan kamera, aksi yang terlihat dari sudut kamera tersebut, fokus dan depth of field, arah gerak objek pada layar, titik masuk dan keluar, dan transisi ke Shot berikutnya.
+
+Satu Scene dapat memiliki beberapa Beat dan Shot. Satu Beat dapat menggunakan satu atau beberapa Shot. Satu Shot adalah satu tampilan kamera yang berlangsung tanpa terputus. Beberapa Beat dapat berlangsung dalam satu Shot jika kamera bergerak secara kontinu dan tidak terjadi pergantian pengambilan gambar.
+
+Perubahan informasi tidak otomatis berarti pergantian Shot. Pergantian Shot dilakukan saat membutuhkan sudut pandang, framing, atau pengambilan gambar baru.
+
+Setiap Shot wajib mencakup: Beat yang dicakup, tipe shot, komposisi dan kamera, urutan gerakan kamera, dan catatan teknis jika diperlukan.
+
 ## Langkah
 
 1. Baca `naskah.md` dan pastikan sudah ditandai `NASKAH_FINAL`. Penanda `NASKAH_FINAL` ditempatkan di baris 1, sebelum `## Naskah Berstruktur`, sebagai penanda bahwa naskah sudah final dan siap digunakan sebagai sumber kutipan narasi untuk setiap adegan.
