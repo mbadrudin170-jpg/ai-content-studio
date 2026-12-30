@@ -10,6 +10,7 @@ Status: T = tetap, C = contoh, A = asumsi, ? = belum diputuskan
 | CAM-02 | Kamera akhir zoom | 0 | -3.5 | 1.2 | 35 mm | Sedikit mendekat turbin setelah zoom | tetap |
 | CAM-03 | Kamera Scene 02 | 0 | -6 | 1.5 | 35 mm | Depan tengah, sedang, rantai proses penuh | tetap |
 | CAM-04 | Kamera Scene 03 | 0 | -6 | 1.5 | 35 mm | Depan tengah, sedang, gulungan dan magnet terlihat | asumsi |
+| CAM-05 | Kamera Scene 04 | 0 | -7 | 1.5 | 35 mm | Depan tengah, sedang, kedua turbin terlihat | asumsi |
 
 ## Ukuran objek
 
@@ -28,6 +29,10 @@ Status: T = tetap, C = contoh, A = asumsi, ? = belum diputuskan
 | UKR-11 | Gulungan kawat Scene 03 | 0 | 0 | 0 | Ø 1 m, tinggi 0,5 m | Pusat frame, berwarna coklat keemasan | asumsi |
 | UKR-12 | Magnet Scene 03 | 1.5 | 0 | 0 | Ø 0,6 m, tinggi 0,6 m | Sisi kanan gulungan, abu-abu logam berkilat | asumsi |
 | UKR-13 | Garis putih Scene 03 | 1 | 0 | 0 | Panjang 1 m, lebar 0,05 m | Dari magnet ke gulungan, putih terang | asumsi |
+| UKR-14 | Turbin air Scene 04 | -2.5 | 0 | 0 | Ø 2 m, tinggi 2 m | Sisi kiri, di sungai | asumsi |
+| UKR-15 | Turbin angin Scene 04 | 2.5 | 0 | 0 | Ø 2 m, tinggi 3 m | Sisi kanan, di darat | asumsi |
+| UKR-16 | Sungai Scene 04 | -2.5 | -1 | 0 | Lebar 3 m, panjang 6 m | Aliran air di kiri | asumsi |
+| UKR-17 | Dataran Scene 04 | 2.5 | -1 | 0 | Lebar 4 m, panjang 6 m | Tanah di kanan | asumsi |
 
 ## Pemeriksaan sebelum penulisan
 
@@ -46,3 +51,9 @@ Status: T = tetap, C = contoh, A = asumsi, ? = belum diputuskan
 - Frame 9:16: Gulungan (Ø 1 m) dan magnet (Ø 0,6 m) pada jarak 6 m dari kamera dengan lensa 35 mm. Keduanya meliputi sekitar 20% lebar frame, muat dengan baik.
 - Kamera tidak menembus objek: Kamera berada di Y = -6, gulungan di Y = 0, jarak 6 m di depan objek.
 - Objek tidak saling bertabrakan: Gulungan (0,0,0) hingga X=-0.5 dan 0.5, magnet (1.5,0,0) hingga X=1.2 dan 1.8, garis putih (1,0,0) hingga X=0.5 dan 1.5. Semua terpisah.
+
+## Pemeriksaan Scene 04
+
+- Frame 9:16: Kedua turbin (Ø 2 m masing-masing) pada jarak 7 m dari kamera dengan lensa 35 mm. Lebar total 5 m, muat dengan baik di frame vertikal.
+- Kamera tidak menembus objek: Kamera berada di Y = -7, objek terdekat di Y = 0, jarak 7 m di depan kedua turbin.
+- Objek tidak saling bertabrakan: Turbin air (-2.5,0,0) hingga X=-3.5 dan -1.5, turbin angin (2.5,0,0) hingga X=1.5 dan 3.5, sungai (-2.5,-1,0), dataran (2.5,-1,0). Semua terpisah.

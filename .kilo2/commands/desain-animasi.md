@@ -76,3 +76,5 @@ Urutan bahasan:
   mencari atau melihat gambar, katakan terus terang.
 - Foto hanya acuan bentuk, bukan visual final.
 - Jangan ubah arahan berdasarkan referensi sebelum saya setuju.
+
+gunakan tools questions untuk memberikan saya pilihan agar saya bisa tinggal klik
