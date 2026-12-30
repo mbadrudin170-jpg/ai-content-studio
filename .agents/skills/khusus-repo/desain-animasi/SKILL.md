@@ -117,3 +117,16 @@ Laporkan tiap butir sebagai lolos, gagal, atau belum diperiksa. Jangan menandai 
   objek, objek tidak saling bertabrakan.
 - Terima koreksi dalam bahasa biasa ("agak naik", "terlalu besar"),
   lalu perbarui angkanya.
+
+## Lokasi file proyek
+
+Setiap konten punya folder sendiri di dalam repo `ai-content-studio`:
+
+`video_short/<kategori>/<judul-konten>/arahan-animasi/`
+
+- Semua file arahan disimpan di sana: `00-umum.md`, `parameter.md`, `status.md`, dan `scene-*.md`.
+- Contoh: `video_short/edukasi/mengapa-bisa-kering/arahan-animasi/parameter.md`
+- Kode Blender di `video_short/<kategori>/<judul-konten>/blender/`, hasil render di `.../render/`. Jika folder konten sudah punya tempat lain untuk itu, ikuti yang ada.
+- Sebelum menulis, cari folder kontennya. Jika kategori atau judul belum jelas, tanyakan dulu.
+- File di `templates/` hanya contoh. Salin ke `arahan-animasi/`, jangan diisi langsung.
+- Dilarang membuat file arahan, kode, atau render di root repo.
