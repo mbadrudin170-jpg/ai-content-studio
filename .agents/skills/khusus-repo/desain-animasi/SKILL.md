@@ -5,6 +5,10 @@ description: Merancang dan membuat animasi 3D Blender yang realistis dari naskah
 
 # Desain Animasi
 
+## Tugas
+
+jangan membuat kode bpy atau python cukup diskusikan semua file yang ada di folder `arahan-animasi` yang di tentukan
+
 ## Pilih mode
 
 | Permintaan                          | Mode     | Baca                                                                                               |
