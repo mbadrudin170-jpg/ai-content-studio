@@ -149,6 +149,7 @@ Adegan wajib diurutkan sesuai fungsi narasi: hook, konteks, reveal, re-hook, min
 - Berkas `arahan-video.md` wajib berupa prompt untuk Claude AI: instruksi langsung, terstruktur, dan dapat dijalankan, dengan informasi format/ukuran layar (vertikal 9:16 atau horizontal) agar Claude tahu orientasi yang harus dibuat.
 - Adegan 1 (Hook) wajib memiliki visual menarik pada detik 0–3 yang langsung relevan dengan isi hook naskah; dilarang visual statis, kosong, atau tidak berkaitan dengan hook.
 - Untuk adegan induksi elektromagnetik/generator, garis medan magnet adalah visualisasi konseptual 3D (garis dari kutub N menuju S); dilarang menggambarkannya sebagai petir, percikan listrik, atau efek energi futuristik.
+- Setiap segmen narasi dari `naskah.md` wajib terdaftar di `arahan-video.md` dengan penanda fungsi, `# Kutipan narasi:`, dan `# Arahan visual:`. Tidak boleh ada segmen narasi yang diabaikan atau tidak terdaftar.
 
 ```
 
