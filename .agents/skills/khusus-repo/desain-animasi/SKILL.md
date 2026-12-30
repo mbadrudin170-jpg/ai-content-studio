@@ -64,6 +64,29 @@ Di tiap gerbang, render gambar lalu benar-benar lihat hasilnya dan bandingkan de
 3. Pilih paling banyak tiga penyebab terbesar memakai tabel diagnosis di `references/realisme.md`.
 4. Perbaiki, render ulang dengan kamera dan exposure sama, tunjukkan sebelum dan sesudah.
 
+## Perhatian pada detail
+
+Berlaku untuk semua mode. Detail kecil wajib diperiksa di setiap gerbang, bukan hanya di akhir.
+
+- Sebelum membuat Shot, daftar detail kecilnya: tepi, sambungan, goresan, debu, noda, lipatan, dan benda pendukung yang wajar ada di tempat itu.
+- Detail harus sesuai cerita, referensi, dan batas faktual. Jangan menambah benda yang mengubah makna.
+- Utamakan detail yang terlihat di layar ponsel. Jangan habiskan waktu untuk bagian yang tidak pernah masuk frame.
+- Setelah render, lihat gambar penuh, lalu perbesar (100%) area fokus, titik kontak, tepi objek, dan bayangan.
+
+Periksa dan catat hasilnya:
+
+- [ ] Tidak ada objek melayang, tembus, atau saling menimpa (z-fighting)
+- [ ] Bayangan kontak ada di bawah tiap benda
+- [ ] Tekstur tidak meregang, terulang mencolok, atau salah ukuran
+- [ ] Tidak ada celah, muka terbalik, atau shading pecah
+- [ ] Pantulan dan arah cahaya masuk akal
+- [ ] Gerak kecil hadir sesuai adegan: getaran setelah benturan, daun atau kain bergoyang, kedipan, napas
+- [ ] Kaki, tangan, dan roda tidak meluncur
+- [ ] Benda dan posisinya konsisten antar Shot
+- [ ] Tidak ada noise, flicker, atau objek yang tiba-tiba muncul atau hilang
+
+Laporkan tiap butir sebagai lolos, gagal, atau belum diperiksa. Jangan menandai lolos tanpa melihat render.
+
 ## Mode Rancang
 
 1. Pastikan diketahui: naskah, platform dan rasio, gaya visual, software, bagian yang dikerjakan. Tanyakan hanya yang belum ada.
