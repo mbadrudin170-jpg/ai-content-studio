@@ -77,7 +77,7 @@ Periksa khusus:
 - T04: `naskah.md`.
 - T05: `konsep-audio.md` dan keputusan voice.
 - T06: file provider di `naskah-generate-audio/`.
-- T07–T08: `generate-video/arahan-video.md` dan `arahan-animasi.md`.
+- T07–T08: `generate-video/arahan-video.md`.
 - Produksi media dan editing berlangsung di luar peta task. Kilo tidak membuka atau memeriksa media hasil produksi. Caption dapat disiapkan di luar peta task atau disertakan dalam metadata T16.
 - T16: `metadata-publikasi.md`.
 

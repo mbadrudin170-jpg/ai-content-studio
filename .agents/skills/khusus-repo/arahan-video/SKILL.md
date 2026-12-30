@@ -20,7 +20,7 @@ Pola file yang harus diikuti di setiap topik `video_panjang/`:
 - `riset-sumber.md` — klaim terverifikasi dengan status, bukti, batasan, dan sumber yang dibuka langsung;
 - `metadata.md` — metadata publikasi (judul, deskripsi, tag, kategori, playlist, caption);
 - `generate-video/arahan-video.md` — panduan kontinuitas (karakter pada tiga usia, pakaian, lokasi, palet warna, bahasa kamera, visual abstrak, musik, ambience), struktur per adegan (kutipan voice persis, subjek dan aksi, ekspresi/bahasa tubuh, latar dan suasana, pencahayaan/warna, kamera/komposisi, gerakan animasi, transisi, prompt gambar/keyframe, prompt video, batasan), dan pemeriksaan sinkronisasi dengan status `LULUS`/`GAGAL`;
-- `generate-video/arahan-animasi.md` — pelengkap gerak objek, musik latar, ambience, SFX umum, realisasi teknis SFX, sinkronisasi, mixing.
+- `generate-video/arahan-video.md` — pelengkap gerak objek, musik latar, ambience, SFX umum, realisasi teknis SFX, sinkronisasi, mixing.
 
 Topik yang sudah ada (`gajah-mada`) yang belum lengkap terhadap pola di atas wajib diperbarui agar konsisten dengan model `pola standar/`.
 
@@ -41,11 +41,11 @@ Saat membuat/merevisi `arahan-video.md`; merevisi naskah final; merevisi arahan 
 5. File TTS final di `naskah-generate-audio/` dan dokumen tag di `tag/` — bila perlu sinkronisasi suara.
 6. `AGENTS.md`, `README.md`, skill/command terkait.
 
-Prioritas: naskah untuk ucapan; riset untuk fakta; `arahan-video.md` untuk storyboard/visual/pemicu SFX wajib tepat mengikuti kata/frasa narator; `arahan-animasi.md` untuk prinsip gerak, realisasi teknis audio, musik latar, ambience, SFX umum, mixing per adegan. File TTS di `naskah-generate-audio/` mengikuti format provider: `generate-aistudio.md` memakai `Style instructions:` + `Text:`, `generate-elevenlabs.md` memakai narasi + tag resmi inline. SFX yang wajib muncul pada titik ucapan tertentu ditentukan pemicu dan posisinya di `arahan-video.md`; `arahan-animasi.md` boleh menjelaskan realisasi/mixing, tapi tidak boleh mengubah pemicu. Jika arahan menambah narasi/tokoh/lokasi/angka/aksi/detail faktual yang tidak ada di naskah/riset → temuan ketidakkonsistenan.
+Prioritas: naskah untuk ucapan; riset untuk fakta; `arahan-video.md` untuk storyboard/visual/pemicu SFX, musik latar, ambience, SFX umum, realisasi teknis SFX, sinkronisasi, dan mixing wajib tepat mengikuti kata/frasa narator. File TTS di `naskah-generate-audio/` mengikuti format provider: `generate-aistudio.md` memakai `Style instructions:` + `Text:`, `generate-elevenlabs.md` memakai narasi + tag resmi inline. Pemicu dan posisi SFX yang wajib muncul pada titik ucapan tertentu ditentukan di `arahan-video.md`. Jika arahan menambah narasi/tokoh/lokasi/angka/aksi/detail faktual yang tidak ada di naskah/riset → temuan ketidakkonsistenan.
 
 ## Referensi `referensi_github`
 
-Sebelum menyusun/merevisi `arahan-video.md` dan `arahan-animasi.md`, baca seluruh file di `referensi_github/`: `link_github.md`, `code-py/`, `skills/`. Gunakan sebagai pola/struktur/batasan; jangan salin kode/naskah/keterangan mentah.
+Sebelum menyusun/merevisi `arahan-video.md`, baca seluruh file di `referensi_github/`: `link_github.md`, `code-py/`, `skills/`. Gunakan sebagai pola/struktur/batasan; jangan salin kode/naskah/keterangan mentah.
 
 Isi tersedia:
 
@@ -55,7 +55,7 @@ Isi tersedia:
 - `code-py/1_code.py`, `gemini_2.py`, `gemini-3-code.py`: contoh analisis video OpenCV/NumPy (metadata, deteksi potongan, keyframe, laporan beat/shot). Referensi pipeline, bukan helper proyek.
 - `skills/1.md`, `gemini-2-skill.md`, `gemini-3-skilll.md`: contoh skill referensi analisis video pendek pola podcast/narasi/promo animasi kode. Gunakan strukturnya sebagai pembanding, jangan salin isi/klaim.
 
-Bila referensi tidak relevan, catat alasan singkat dan lanjutkan. Jangan pakai `referensi_github` sebagai sumber fakta, naskah final, atau pengganti `arahan-video.md`/`arahan-animasi.md`.
+Bila referensi tidak relevan, catat alasan singkat dan lanjutkan. Jangan pakai `referensi_github` sebagai sumber fakta, naskah final, atau pengganti `arahan-video.md`.
 
 ## Aturan inti
 
@@ -68,8 +68,8 @@ Bila referensi tidak relevan, catat alasan singkat dan lanjutkan. Jangan pakai `
 6. Timing/durasi perkiraan; final mengikuti audio/media. Beri ruang untuk ucapan, jeda, aksi.
 7. Prompt gambar/video dapat dijalankan generator; jangan mengarang parameter/angka/fakta.
 8. Satu klip sebaiknya satu aksi utama; rangkaian klip membentuk alur, bukan kumpulan adegan terpisah.
-9. Prinsip di `arahan-animasi.md` panduan fleksibel, bukan kunci mutlak; penyesuaian gerakan/timing/detail diperbolehkan selama selaras dengan `arahan-video.md` dan tidak merusak konsistensi visual.
-10. `arahan-animasi.md` disusun sebagai prompt untuk Claude AI: instruksi langsung, terstruktur, dapat dijalankan; prioritaskan animasi 3D (kedalaman/ruang), bila 2D catat alasan. Setiap prompt Claude wajib menyertakan format/ukuran layar (vertikal/horizontal). Keluaran yang diharapkan: (a) video animasi per adegan, (b) kode Python (procedural/FFmpeg) untuk render/generate, (c) skill/panduan yang dapat digunakan ulang.
+9. Prinsip di `arahan-video.md` panduan fleksibel, bukan kunci mutlak; penyesuaian gerakan/timing/detail diperbolehkan selama selaras dengan naskah dan tidak merusak konsistensi visual.
+10. `arahan-video.md` disusun sebagai prompt untuk AI: instruksi langsung, terstruktur, dapat dijalankan; prioritaskan animasi 3D (kedalaman/ruang), bila 2D catat alasan. Setiap prompt wajib menyertakan format/ukuran layar (vertikal/horizontal). Keluaran yang diharapkan: (a) video animasi per adegan, (b) kode Python (procedural/FFmpeg) untuk render/generate, (c) skill/panduan yang dapat digunakan ulang.
 11. `arahan-video.md` juga disusun sebagai prompt untuk AI: instruksi langsung, terstruktur, dapat dijalankan.
 12. Caption/caption: teks singkat menarik (highlight kata kunci) sinkron dengan narasi, font bersih, kontras tinggi, ukuran tidak terlalu besar, tanpa mengubah isi naskah. Maks 1–2 baris. Untuk video vertikal pendek, satu caption satu baris maks 4 kata; kalimat panjang dipecah caption berurutan, kata dalam satu caption muncul bersamaan. Data timing per kata boleh dipakai untuk memicu gerakan, tapi tampilan caption digabung per baris. Untuk Shorts, tempatkan caption pada zona 30–40% bagian terbawah frame (rentang diukur dari tepi bawah ke arah atas), aman dari tombol/UI platform dan konsisten. Untuk video panjang, ikuti zona 10–20% bagian terbawah pada skill `video-panjang-produksi`.
 13. Setiap konten wajib memiliki file metadata khusus (mis. `metadata.md`) berisi judul, deskripsi, tag, kategori untuk publikasi.

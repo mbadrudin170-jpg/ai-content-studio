@@ -340,7 +340,7 @@ Dokumen yang boleh diperiksa:
 - `riset-sumber.md` bila diperlukan untuk menguji klaim.
 - File teks TTS pada folder `naskah-generate-audio/`, terutama file provider yang benar-benar digunakan.
 - `generate-video/arahan-video.md` sebagai storyboard/arahan adegan tertulis.
-- `generate-video/arahan-animasi.md` sebagai rencana gerak, musik, ambience, SFX, sinkronisasi, dan mixing dalam bentuk teks.
+- `generate-video/arahan-video.md` sebagai rencana gerak, musik, ambience, SFX, sinkronisasi, dan mixing dalam bentuk teks.
 - `metadata-publikasi.md` atau `metadata.md` untuk judul dan deskripsi.
 
 Jangan membuka, mengunduh, memutar, mendengarkan, menonton, atau meminta tautan ke audio final, gambar, footage, keyframe, animasi, video final, thumbnail, subtitle/caption hasil render, atau berkas media lainnya. Jangan menjadikan media eksternal sebagai prasyarat audit.

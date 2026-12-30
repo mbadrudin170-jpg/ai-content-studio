@@ -94,7 +94,7 @@ Setelah laporan audit dan pembaruan `standar-konten-per-kategori.md` selesai, la
    - Alur pembelajaran pascapublikasi → `.agents/skills/video-production/manajemen-task-konten/SKILL.md`.
    - Gerbang dan konsistensi alur produksi → `.agents/skills/khusus-repo/produksi-video-konsisten/SKILL.md`.
    - Kualitas dokumen TTS/delivery tertulis → `.agents/skills/khusus-repo/audio-voice-over/SKILL.md`; jangan membuat kesimpulan tentang kualitas suara hasil render.
-   - Struktur storyboard/arahan visual dan arahan animasi tertulis → `.agents/skills/khusus-repo/arahan-video/SKILL.md` dan/atau `.agents/skills/khusus-repo/arahan-animasi/SKILL.md`; jangan menilai gambar, adegan, atau animasi hasil render.
+   - Struktur storyboard/arahan visual dan arahan animasi tertulis → `.agents/skills/khusus-repo/arahan-video/SKILL.md`; jangan menilai gambar, adegan, atau animasi hasil render.
    - Judul, deskripsi, dan metadata → `.agents/skills/khusus-repo/metadata-publikasi-video/SKILL.md`, hanya jika data yang relevan cukup untuk menilai metadata.
    - Checklist audit pra-produksi → `.kilo2/commands/audit-konten.md`, hanya jika temuan mengungkap pemeriksaan yang memang perlu ditambahkan.
    - Aturan proyek → `.agents/rules/` yang sudah ada, hanya jika kewajiban tersebut berlaku lintas pekerjaan proyek dan bukan sekadar prosedur sesaat.

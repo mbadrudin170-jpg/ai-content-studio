@@ -81,7 +81,7 @@ Setiap hasil harus melaporkan PASS/FAIL beserta bukti atau temuan spesifik. Angk
 | Timing kata           | hasil alignment voice                | FPS, format, dan konvensi frame harus eksplisit.                                 |
 | Identitas karakter    | character bible/registry             | Satu definisi karakter dipakai lintas shot dan episode.                          |
 | Arahan shot           | arahan-video                         | Kutipan voice identik, aksi, ekspresi, kamera, komposisi, dan kontinuitas.       |
-| Gerak/audio pendukung | arahan-animasi                       | Tidak menduplikasi storyboard; pemicu SFX terikat ucapan mengikuti arahan-video. |
+| Gerak/audio pendukung | arahan-video                         | Tidak menduplikasi storyboard; pemicu SFX terikat ucapan mengikuti arahan-video. |
 | Implementasi          | source code engine terpilih          | Ikuti struktur dan API aktual engine; contoh referensi bukan API proyek.         |
 | Pemeriksaan           | gate/checker dan judge               | Hasil disertai bukti, temuan, dan status.                                        |
 | Media final           | penyimpanan lokal di luar repository | Jangan simpan media hasil render ke repository.                                  |

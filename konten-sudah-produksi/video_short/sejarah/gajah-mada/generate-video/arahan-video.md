@@ -234,4 +234,4 @@ Vertical 9:16 restrained historical documentary closing illustration, an old Jav
 
 ## Catatan
 
-File ini mengatur visual, storyboard, prompt, kontinuitas, caption, dan editing visual. Musik, ambience, SFX, sinkronisasi audio, dan mixing diatur dalam `arahan-animasi.md`.
+File ini mengatur visual, storyboard, prompt, kontinuitas, caption, editing visual, musik, ambience, SFX, sinkronisasi audio, dan mixing.

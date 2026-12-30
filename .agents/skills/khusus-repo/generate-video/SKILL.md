@@ -18,7 +18,7 @@ Folder `pola standar/` adalah model rujukan WAJIB untuk generate **semua konten 
 - `riset-sumber.md` — klaim terverifikasi dengan status, bukti, batasan, dan sumber yang dibuka langsung;
 - `metadata.md` — metadata publikasi (judul, deskripsi, tag, kategori, playlist, caption);
 - `generate-video/arahan-video.md` — panduan kontinuitas, struktur per adegan, pemeriksaan sinkronisasi `LULUS`/`GAGAL`;
-- `generate-video/arahan-animasi.md` — pelengkap gerak objek, musik latar, ambience, SFX umum, sinkronisasi, mixing;
+- `generate-video/arahan-video.md` — pelengkap gerak objek, musik latar, ambience, SFX umum, sinkronisasi, mixing;
 - `naskah-generate-audio/generate-aistudio.md` / `generate-elevenlabs.md` — file siap-generate TTS per provider;
 - `pertanyaan/Q01–Q15.md` dan `riset/Q01–Q15.answer.md` — pasangan riset.
 
@@ -42,7 +42,7 @@ Menjalankan tahap produksi/media: mengubah naskah final, arahan visual/audio, da
 - Ada alat generate (TTS, generator visual/video, renderer, editor) yang perlu dipakai/diverifikasi.
 - Ada permintaan clipping Shorts dari master, regenerasi segmen, atau reparasi output.
 
-Jangan gunakan untuk: menulis/merevisi naskah voice (`naskah`); menyusun storyboard/arahan visual (`arahan-animasi`); menyiapkan/memperbaiki file TTS final dan tag (`audio-voice-over`); riset/fakta (`verifikasi-fakta-dan-sumber`); membuat/edit skill (`panduan-pembuatan-skill`).
+Jangan gunakan untuk: menulis/merevisi naskah voice (`naskah`); menyusun storyboard/arahan visual (`arahan-video`); menyiapkan/memperbaiki file TTS final dan tag (`audio-voice-over`); riset/fakta (`verifikasi-fakta-dan-sumber`); membuat/edit skill (`panduan-pembuatan-skill`).
 
 ## Prasyarat dan gerbang
 
@@ -91,7 +91,7 @@ Sertakan skill yang dipakai, input final yang dipakai, alat/command generate, da
 ## Integrasi dan urutan skill
 
 - `naskah`: sumber kata ucapan final.
-- `arahan-animasi`: sumber shot, prompt, timing, kontinuitas.
+- `arahan-video`: sumber shot, prompt, timing, kontinuitas.
 - `audio-voice-over`: file TTS final di `naskah-generate-audio/` per provider (`generate-aistudio.md` memakai `Style instructions:` + `Text:`; `generate-elevenlabs.md` memakai narasi + tag resmi) dan dokumentasi tag di `tag/`.
 - `verifikasi-fakta-dan-sumber`: batas klaim dan konteks faktual.
 - `render-animasi-cairo`: implementasi/rendering Cairo bila relevan, termasuk skrip Python lengkap dan skill referensi per video.

@@ -30,7 +30,7 @@ Untuk video pendek, setiap topik wajib memiliki file berikut agar konsisten:
 - `naskah.md`
 - `metadata-publikasi.md`
 - `generate-video/arahan-video.md`
-- `generate-video/arahan-animasi.md`
+- `generate-video/arahan-video.md`
 - `naskah-generate-audio/generate-aistudio.md`
 - `naskah-generate-audio/generate-elevenlabs.md`
 
@@ -132,7 +132,7 @@ Gunakan data performa setelah tersedia untuk mendiagnosis naskah, bukan untuk me
 - Jika ada lonjakan atau bagian yang diputar ulang, periksa bagian naskah atau arahan adegan tertulis yang berkaitan untuk menemukan pola yang dapat diuji lagi. Jangan menganggapnya bukti kualitas adegan hasil render.
 - Bandingkan performa dengan benchmark kategori yang sama, umur video, jumlah penayangan, sumber traffic, dan jendela pengukuran yang sepadan. Jangan menyebut angka sebagai “bagus” atau “buruk” tanpa konteks atau pembanding yang memadai.
 - Pisahkan masalah pembuka dari masalah isi: viewed vs swiped away memberi petunjuk tentang keputusan awal untuk menonton, sedangkan grafik retensi menunjukkan bagian setelah penayangan dimulai. Jangan gunakan salah satunya sebagai pengganti metrik lain.
-- Analisis penyebab retensi hanya dari YouTube Analytics dan dokumen teks yang dapat dibaca: `naskah.md`, `kerangka.md`, file TTS per provider, `arahan-video.md`, `arahan-animasi.md`, dan metadata. Jangan membuka, mengunduh, memutar, atau memeriksa audio/gambar/animasi/video/subtitle hasil render/thumbnail. Kilo Code tidak menilai kualitas suara, visual aktual, sinkronisasi hasil render, atau isi frame. Jika timestamp retensi tidak dapat dipetakan secara pasti ke bagian dokumen teks, nyatakan sebagai hipotesis dan jangan menebak penyebab.
+- Analisis penyebab retensi hanya dari YouTube Analytics dan dokumen teks yang dapat dibaca: `naskah.md`, `kerangka.md`, file TTS per provider, dan `arahan-video.md`, serta metadata. Jangan membuka, mengunduh, memutar, atau memeriksa audio/gambar/animasi/video/subtitle hasil render/thumbnail. Kilo Code tidak menilai kualitas suara, visual aktual, sinkronisasi hasil render, atau isi frame. Jika timestamp retensi tidak dapat dipetakan secara pasti ke bagian dokumen teks, nyatakan sebagai hipotesis dan jangan menebak penyebab.
 - Ubah temuan yang didukung bukti menjadi tindakan spesifik untuk naskah berikutnya: pindahkan fakta utama, tulis ulang hook, ringkas bagian yang turun, atau kembangkan bagian yang terbukti menarik.
 - Jangan mengklaim sebab-akibat hanya dari satu grafik. Perlakukan data sebagai petunjuk untuk diuji pada konten berikutnya dan catat hasilnya di `catatan-revisi.md`.
 - Jangan menetapkan target angka hook, retensi, durasi, atau engagement dari satu video. Benchmark hanya berubah setelah data sebanding menunjukkan pola yang konsisten.
@@ -212,7 +212,7 @@ Setelah TTS final, susun/periksa arahan-video.md menggunakan skill arahan video.
 
 ### 9. Susun dan audit arahan animasi/audio
 
-Setelah arahan video lulus, susun/periksa arahan-animasi.md menggunakan skill arahan animasi. Dokumen ini melengkapi storyboard dengan gerak, musik, ambience, SFX umum, realisasi teknis SFX terikat narasi, sinkronisasi, dan mixing. Pemicu SFX yang terikat pada ucapan tidak boleh dipindahkan dari arahan-video.md.
+Setelah arahan video lulus, susun/periksa arahan-video.md. Dokumen ini melengkapi storyboard dengan gerak, musik, ambience, SFX umum, realisasi teknis SFX terikat narasi, sinkronisasi, dan mixing. Pemicu SFX yang terikat pada ucapan tidak boleh dipindahkan dari arahan-video.md.
 
 ### 10. Lengkapi dokumen pendukung dan audit akhir
 

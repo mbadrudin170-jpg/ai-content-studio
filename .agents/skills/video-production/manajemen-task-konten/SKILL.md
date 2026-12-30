@@ -134,7 +134,7 @@ Gunakan status: `BELUM DIMULAI`, `SEDANG DIKERJAKAN`, `PERLU AUDIT`, `GAGAL`, `T
 
 **Tujuan:** melengkapi storyboard dengan rencana gerak dan audio adegan.
 
-**Fungsi:** susun arahan-animasi.md sebagai pelengkap storyboard, termasuk gerak, musik, ambience, SFX, sinkronisasi, dan mixing.
+**Fungsi:** susun arahan-video.md sebagai pelengkap storyboard, termasuk gerak, musik, ambience, SFX, sinkronisasi, dan mixing.
 
 **Selesai jika:** arahan animasi/audio tertulis tersedia.
 

@@ -20,7 +20,7 @@ Pola file yang harus diikuti di setiap topik `video_panjang/`:
 - `kerangka.md` — Brief (asumsi) dan Struktur bagian dengan tujuan, durasi perkiraan, dan sumber klaim;
 - `riset-sumber.md` — klaim terverifikasi dengan status, bukti, batasan, dan sumber yang dibuka langsung;
 - `generate-video/arahan-video.md` — panduan kontinuitas dan struktur per adegan (jika ada arahan visual);
-- `generate-video/arahan-animasi.md` — pelengkap gerak dan audio pendukung (jika ada);
+- `generate-video/arahan-video.md` — pelengkap gerak dan audio pendukung (jika ada);
 - `naskah-generate-audio/generate-aistudio.md` / `generate-elevenlabs.md` — file siap-generate TTS per provider (jika diperlukan);
 - `pertanyaan/Q01–Q15.md` dan `riset/Q01–Q15.answer.md` — pasangan pertanyaan dan jawaban riset (jika diperlukan).
 

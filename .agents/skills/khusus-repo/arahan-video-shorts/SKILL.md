@@ -1,6 +1,6 @@
 ---
 name: arahan-video-shorts
-description: Skill ini mengatur pembuatan, pemeriksaan, dan revisi berkas `arahan-video.md` untuk YouTube Shorts mandiri di folder `video_short/`. Berkas ini disusun sebagai prompt untuk Claude AI: instruksi langsung, terstruktur, dan dapat dijalankan, dengan storyboard visual per adegan, kutip voice persis dari `naskah.md`, pemicu foto/peta/diagram, teks layar, dan batasan visual agar konsisten dengan naskah final dan riset. Setiap elemen gerak dan animasi harus menggunakan gaya 3D atau 2,5D. Karakter manusia 3D wajib dibangun dengan edge loop di sendi, referensi multi-sudut, dan tidak boleh menggunakan silinder tunggal agar tidak berbentuk kapsul. Setiap prompt wajib menyertakan informasi format/ukuran layar (vertikal atau horizontal) agar Claude tahu orientasi yang harus dibuat. Pemicu: saat menyusun atau merevisi `arahan-video.md` berdasarkan naskah final (T07 dalam alur produksi Shorts). Cakupan: referensi visual, prinsip visual, karakter manusia 3D, dan pemetaan adegan. Tidak mencakup musik, ambience, SFX, mixing, atau gerak animasi, serta tidak mencakup produksi video panjang (`video_panjang/`).
+description: Skill ini mengatur pembuatan, pemeriksaan, dan revisi berkas `arahan-video.md` untuk YouTube Shorts mandiri di folder `video_short/`. Berkas ini disusun sebagai prompt untuk Claude AI: instruksi langsung, terstruktur, dan dapat dijalankan, dengan storyboard visual per adegan, kutip voice persis dari `naskah.md`, pemicu foto/peta/diagram, teks layar, dan batasan visual agar konsisten dengan naskah final dan riset. Setiap elemen gerak dan animasi harus menggunakan gaya 3D atau 2,5D. Karakter manusia 3D wajib dibangun dengan edge loop di sendi, referensi multi-sudut, dan tidak boleh menggunakan silinder tunggal agar tidak berbentuk kapsul. Setiap prompt wajib menyertakan informasi format/ukuran layar (vertikal atau horizontal) agar Claude tahu orientasi yang harus dibuat. Pemicu: saat menyusun atau merevisi `arahan-video.md` berdasarkan naskah final (T07 dalam alur produksi Shorts). Cakupan: referensi visual, prinsip visual, karakter manusia 3D, dan pemetaan adegan. Mengatur musik, ambience, SFX umum, realisasi teknis SFX, sinkronisasi, dan mixing per adegan sebagai bagian dari arahan video, serta tidak mencakup produksi video panjang (`video_panjang/`).
 metadata:
   scope: khusus-repo
   category: video-production
@@ -136,7 +136,7 @@ Adegan wajib diurutkan sesuai fungsi narasi: hook, konteks, reveal, re-hook, min
 - Jangan menambahkan klaim atau detail visual yang tidak didukung naskah/riset.
 - Jangan menampilkan rekonstruksi, ilustrasi, atau dugaan sebagai rekaman dokumenter asli.
 - Jangan menempelkan file gambar ke `arahan-video.md`; gunakan path aset saja.
-- Jangan mengatur musik, ambience, SFX, atau mixing.
+- Mengatur musik, ambience, SFX umum, realisasi teknis SFX, sinkronisasi, dan mixing per adegan; narasi harus tetap jelas dan tidak ditutupi elemen pendukung.
 - Jangan menggeser pemicu SFX terikat narasi dari arahan video.
 - Jangan menggunakan skill ini untuk `video_panjang/`; gunakan skill `arahan-video` untuk video panjang.
 

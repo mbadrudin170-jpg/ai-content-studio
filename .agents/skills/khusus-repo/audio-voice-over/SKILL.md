@@ -40,7 +40,7 @@ Wajib dibaca dan diterapkan ketika:
 - `referensi-voice.md` di root repository: katalog kandidat voice Google AI Studio yang telah dikumpulkan. Wajib dibaca sebelum merekomendasikan nama voice dari katalog tersebut. Gunakan hanya nama dan atribut yang benar-benar tercantum; jika gender, karakter, atau pitch tidak tersedia/ambigu, tandai belum terverifikasi dan jangan menebaknya.
 - `konsep-audio.md` di root folder setiap topik video panjang maupun pendek: catatan perencanaan identitas suara, shortlist kandidat yang menunggu pilihan pengguna, dan keputusan voice final. File ini bukan input TTS dan tidak ditempatkan di dalam `naskah-generate-audio/`.
 - `arahan-video.md`: sumber storyboard dan arahan visual, bukan input TTS. Jika SFX harus muncul tepat pada kata/frasa tertentu yang diucapkan narator, pemicu dan posisinya wajib dicatat di sini sebagai bagian sinkronisasi adegan.
-- `arahan-animasi.md`: sumber arahan musik latar, ambience, SFX umum, realisasi teknis SFX terikat narasi, sinkronisasi audio adegan, dan mixing. Untuk SFX yang terikat pada ucapan, dokumen ini mengikuti pemicu di `arahan-video.md` dan tidak boleh menggesernya. Skill ini tidak mengatur produksi audio adegan secara rinci; semua arahan tersebut bukan bagian file TTS.
+- `arahan-video.md`: sumber arahan musik latar, ambience, SFX umum, realisasi teknis SFX terikat narasi, sinkronisasi audio adegan, dan mixing. Untuk SFX yang terikat pada ucapan, dokumen ini menentukan pemicu dan posisinya sendiri dan tidak boleh digeser oleh file lain. Skill ini tidak mengatur produksi audio adegan secara rinci; semua arahan tersebut bukan bagian file TTS.
 - `tag/tag_elevenLabs.md` dan `tag/tag_google.md`: baca seluruh isi keduanya pada sesi kerja saat ini sebelum menyusun, memeriksa, atau mengubah file di `naskah-generate-audio/`. Bila ada penyedia lain, baca juga dokumentasi tag resminya. Jangan mengandalkan ingatan, ringkasan, atau daftar tag dari percakapan sebelumnya.
 - Bila satu topik memiliki beberapa file provider, semuanya harus diturunkan dari naskah dan satu arahan universal yang sama; perbedaan hanya sintaks, format tag, dan mekanisme pengaturan.
 - Simpan audio hasil generate dan seluruh media di luar repository.
@@ -98,9 +98,9 @@ Struktur tiap pasangan:
 - `naskah-generate-audio/generate-<provider>.md`: input TTS untuk provider lain; narasi harus identik dengan bagian `Text:` dari `generate-aistudio.md`, dan arahan style disesuaikan melalui mekanisme resmi provider; arahan tidak boleh ikut dibacaan.
 - `tag/`: dokumentasi referensi tag resmi; bukan input generate.
 - `arahan-video.md`: arahan visual; bukan input TTS.
-- `arahan-video.md`: penentu pemicu SFX yang harus tepat mengikuti kata/frasa narator.
-- `arahan-animasi.md`: arahan musik, ambience, SFX umum, realisasi teknis SFX terikat narasi, sinkronisasi, mixing, dan perilaku gerak; bukan input TTS. Untuk SFX terikat narasi, titik pemicu tetap mengikuti `arahan-video.md`.
-- Model rujukan struktur file video panjang: `pola standar/` — `naskah.md` sebagai naskah master, `naskah-generate-audio/generate-aistudio.md` sebagai input Google AI Studio dengan `Style instructions:` + `Text:`, `naskah-generate-audio/` per provider untuk TTS final, `arahan-video.md` untuk arahan visual, dan `arahan-animasi.md` untuk audio pendukung.
+- `arahan-video.md`: penentu pemicu SFX, musik, ambience, dan mixing yang harus tepat mengikuti kata/frasa narator.
+- `arahan-video.md`: arahan musik, ambience, SFX umum, realisasi teknis SFX terikat narasi, sinkronisasi, mixing, dan perilaku gerak; bukan input TTS. Untuk SFX terikat narasi, titik pemicu tetap mengikuti `arahan-video.md`.
+- Model rujukan struktur file video panjang: `pola standar/` — `naskah.md` sebagai naskah master, `naskah-generate-audio/generate-aistudio.md` sebagai input Google AI Studio dengan `Style instructions:` + `Text:`, `naskah-generate-audio/` per provider untuk TTS final, dan `arahan-video.md` untuk arahan visual serta audio pendukung.
 
 ## Aturan penempatan tag
 
@@ -194,7 +194,7 @@ Arahan universal adalah artefak perencanaan, bukan isi `naskah.md`. Di `generate
 - **Delivery:** gunakan untuk cara menyampaikan ucapan, seperti berbisik atau berbicara perlahan.
 - **Pacing:** gunakan untuk jeda/tempo, sesuai daftar tag provider.
 - **Character:** gunakan bila memang diperlukan perubahan karakteristik suara yang didukung generator.
-- **Sound effects:** tag hanya digunakan jika suara tersebut benar-benar merupakan bagian dari keluaran voice/TTS yang didukung provider dan diperlukan sebagai bagian dari suara yang diucapkan. SFX eksternal yang harus muncul tepat pada kata/frasa narator (misalnya bunyi benturan tepat setelah kata "terjatuh") bukan tag TTS: tetapkan pemicu dan posisinya di `arahan-video.md`, lalu jelaskan realisasi teknisnya di `arahan-animasi.md`. SFX lingkungan/aksi umum, musik, dan ambience dicatat di `arahan-animasi.md`.
+- **Sound effects:** tag hanya digunakan jika suara tersebut benar-benar merupakan bagian dari keluaran voice/TTS yang didukung provider dan diperlukan sebagai bagian dari suara yang diucapkan. SFX eksternal yang harus muncul tepat pada kata/frasa narator (misalnya bunyi benturan tepat setelah kata "terjatuh") bukan tag TTS: tetapkan pemicu, posisinya, dan realisasi teknisnya di `arahan-video.md`. SFX lingkungan/aksi umum, musik, dan ambience dicatat di `arahan-video.md`.
 
 Jangan menambahkan vokalisasi atau efek suara yang tidak sesuai adegan. Jangan menggunakan tag suara karakter untuk mengganti pemilihan model suara pembicara.
 
@@ -315,7 +315,7 @@ Status: Menunggu pilihan pengguna
 - Setiap elemen yang tidak didukung provider dilaporkan sebagai keterbatasan, bukan diganti dengan emosi atau efek lain.
 - Untuk Google AI Studio, `generate-aistudio.md` memisahkan arahan dan ucapan melalui pasangan `Style instructions:` + `Text:`; seluruh bagian `Text:` membentuk narasi lengkap dan tidak ada arahan style yang ikut dibacaan. Voice dipilih melalui kontrol Voice/Speaker pada UI. Setiap style ditulis dalam bahasa Inggris dan secara eksplisit menetapkan bahasa narasi Indonesia; setiap Text berbahasa Indonesia. Isi masing-masing label berada pada paragraf berikutnya dan tetap satu paragraf utuh. Gunakan satu pasangan per generasi jika dukungan multi-pasangan belum terverifikasi atau hasilnya menyebabkan speaker berganti. Workflow default tidak memakai tag inline.
 - Dokumentasi teknis dan panduan penggunaan tag tetap di `tag/` atau skill ini.
-- Performa voice-over tetap jelas dan sesuai naskah. Musik, ambience, dan SFX adegan diperiksa serta diatur melalui `arahan-animasi.md`, bukan file TTS.
+- Performa voice-over tetap jelas dan sesuai naskah. Musik, ambience, dan SFX adegan diperiksa serta diatur melalui `arahan-video.md`, bukan file TTS.
 
 ## Penerapan untuk video panjang dan pendek
 
@@ -346,7 +346,7 @@ Status: Menunggu pilihan pengguna
 - Membuat arahan style terlalu umum, memaksakan perubahan tanpa kebutuhan naratif, atau memotong audio menjadi klip kata/kalimat terlalu kecil hingga ritmenya patah.
 - Tidak cantumkan nama voice yang dipilih pada salah satu blok `Style instructions:`, atau mengubah/menyingkat nama voice antarblok sehingga identitas narator tidak konsisten.
 - Menambah vokalisasi atau tag hanya agar dialog terdengar dramatis.
-- Memasukkan musik, ambience, atau SFX eksternal ke dalam file TTS. SFX eksternal yang terikat tepat pada ucapan harus ditandai di `arahan-video.md` dan direalisasikan melalui `arahan-animasi.md`; SFX umum, musik, dan ambience dikelola di `arahan-animasi.md`.
+- Memasukkan musik, ambience, atau SFX eksternal ke dalam file TTS. SFX eksternal yang terikat tepat pada ucapan harus ditandai, direalisasikan, dan dikelola di `arahan-video.md`; SFX umum, musik, dan ambience juga dikelola di `arahan-video.md`.
 - Mengandalkan `tag_voice.md` yang sudah tidak ada.
 - Membiarkan tag mengubah kata-kata naskah atau membuat audio tumpang tindih/potongan.
 - Membuat interpretasi emosi atau intensitas yang berbeda antarprovider hanya karena format tag berbeda.

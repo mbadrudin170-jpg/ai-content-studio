@@ -10,4 +10,4 @@ Root `.agents/skills/global-code`, `.agents/skills/flutter`, dan `.agents/skills
 
 ## Audit inventaris skill
 
-Audit terakhir menemukan 53 skill dan 53 entri indeks dengan nol ketidaksesuaian setelah menambahkan 10 entri `global-code` dan 1 entri `panduan-eslint`, menyamakan deskripsi `audio-voice-over`, `expo-modules-native-integration`, `musik-artwork`, `setup-tabs-expo-router`, `setup-tema-expo`, `penanganan-data-null-expo`, `scrollview-layout`, `proguard-r8-android`, `ux-engineering-expo`, `sqlite-expo`, dan `supabase-expo` dengan frontmatter, serta menyesuaikan nama `arahan-animasi` dan `naskah`.
+Audit terakhir menemukan 53 skill dan 53 entri indeks dengan nol ketidaksesuaian setelah menambahkan 10 entri `global-code` dan 1 entri `panduan-eslint`, menyamakan deskripsi `audio-voice-over`, `expo-modules-native-integration`, `musik-artwork`, `setup-tabs-expo-router`, `setup-tema-expo`, `penanganan-data-null-expo`, `scrollview-layout`, `proguard-r8-android`, `ux-engineering-expo`, `sqlite-expo`, dan `supabase-expo` dengan frontmatter, serta menyesuaikan nama `arahan-video` dan `naskah`.

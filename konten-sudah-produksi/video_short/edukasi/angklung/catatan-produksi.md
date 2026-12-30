@@ -15,6 +15,6 @@ Rangkuman audit:
 - Fakta visual: rekonstruksi/ilustrasi diberi batasan; tidak ada klaim detail spesifik yang tidak diketahui.
 - Kontinuitas: gaya diorama miniatur 3D, angklung, palet, dan komposisi konsisten.
 - Kerangka: sesuai struktur naskah terbaru.
-- SFX terikat narasi: tidak ada SFX yang wajib tepat pada kata/frasa tertentu; musik/ambience/SFX umum diarahkan melalui arahan-animasi.md.
+- SFX terikat narasi: tidak ada SFX yang wajib tepat pada kata/frasa tertentu; musik/ambience/SFX umum diarahkan melalui arahan-video.md.
 
 Catatan: generate media tetap memerlukan alat, jalur output lokal di luar repository, dan verifikasi output nyata.

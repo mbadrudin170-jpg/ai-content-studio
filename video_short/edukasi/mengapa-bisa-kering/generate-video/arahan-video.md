@@ -7,7 +7,7 @@
 - Standar visual final: animasi 3D penuh di Blender 5.3.1.
 - Narasi master: `../naskah.md`; kutipan hook dan [REVEAL] harus dipertahankan verbatim.
 - Batas faktual: `../riset-sumber.md`.
-- Arahan gerak dan audio: `arahan-animasi.md` (perlu disinkronkan pada tahap animasi berikutnya).
+- Arahan gerak dan audio: ditentukan dalam `arahan-video.md` sendiri (musik, ambience, SFX, sinkronisasi, mixing).
 - Audio final belum tersedia. Gunakan jangkar frasa, bukan timestamp atau frame timing presisi.
 - Semua model dan lingkungan pada bagian hook dan [REVEAL] merupakan rekonstruksi ilustratif 3D, bukan dokumentasi sumur, jalan, atap, atau kondisi geologi lokasi tertentu.
 
