@@ -33,6 +33,7 @@ Penonton memahami bahwa hujan deras tidak menjamin sumur langsung terisi — ada
 | Dinding beton sumur    | WRN-01     | RGH-01         | Abu-abu beton                                                           |
 | Dasar sumur kering     | WRN-06     | RGH-06         | Abu-abu gelap, dasar sumur kering                                       |
 | Tanah basah permukaan  | WRN-02     | RGH-02         | Coklat dengan berbagai nuansa, permukaan basah oleh hujan              |
+| Air di antara lapisan  | ANI-01     | RGH-02         | Partikel sangat kecil dan jarang, bergerak perlahan, bukan aliran atau sungai |
 | Hujan                  | (baru)     | (baru)         | Bening, tetesan jatuh vertikal                                          |
 
 - Cahaya: Dari atas seperti langit mendung, konsisten dengan scene sebelumnya.

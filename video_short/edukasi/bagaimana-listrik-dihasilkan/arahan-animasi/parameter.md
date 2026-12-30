@@ -37,6 +37,8 @@ Status: T = tetap, C = contoh, A = asumsi, ? = belum diputuskan
 | CAM-07 | Kamera Scene 05 akhir zoom | 0 | -5 | 1.7 | 35 mm | Sedikit mendekat panel surya | asumsi |
 | CAM-08 | Kamera Scene 06 awal | 0 | -8 | 1.5 | 35 mm | Depan tengah, sedang, jalur listrik penuh | asumsi |
 | CAM-09 | Kamera Scene 06 akhir zoom | 0 | -5 | 1.7 | 35 mm | Sedikit mendekat transformator turun | asumsi |
+| CAM-10 | Kamera Scene 07 awal | 0 | -8 | 1.5 | 35 mm | Depan tengah, sedang, semua sumber terlihat | asumsi |
+| CAM-11 | Kamera Scene 07 akhir zoom | 0 | -5.5 | 1.7 | 35 mm | Sedikit mendekat tengah | asumsi |
 
 ## Ukuran objek
 

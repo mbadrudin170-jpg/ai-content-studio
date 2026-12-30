@@ -180,3 +180,9 @@ Status: T = tetap, C = contoh, A = asumsi, ? = belum diputuskan
 | RND-02 | Engine    | CYCLES / EEVEE     | ?      |
 | RND-03 | Samples   | (tidak ditentukan) | ?      |
 | RND-04 | Seed      | (tidak ditentukan) | ?      |
+
+## Animasi
+
+| ID     | Parameter | Nilai              | Status |
+| ------ | --------- | ------------------ | ------ |
+| ANI-01 | Partikel antarlapisan | Sangat kecil, jarang, bergerak perlahan, bukan aliran atau sungai | T      |

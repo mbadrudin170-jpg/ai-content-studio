@@ -34,6 +34,7 @@ Penonton memahami bahwa air tanah terus diambil melalui sumur, dan jika pengambi
 | Dasar sumur kering     | WRN-06     | RGH-06         | Abu-abu gelap, dasar sumur kering                                       |
 | Tanah basah permukaan  | WRN-02     | RGH-02         | Coklat dengan berbagai nuansa, permukaan basah oleh hujan              |
 | Lapisan tanah dalam    | (baru)     | (baru)         | Coklat lebih gelap dari permukaan                                       |
+| Air di antara lapisan  | ANI-01     | RGH-02         | Partikel sangat kecil dan jarang, bergerak perlahan, bukan aliran atau sungai |
 | CUTAWAY_TANAH_BUKTI    | WRN-07     | RGH-07         | Volume 3D dengan ketebalan nyata, coklat                                |
 
 - Cahaya: Dari atas seperti langit mendung agar permukaan tanah basah terlihat, tanpa gradasi dalam yang terlalu dramatis.
