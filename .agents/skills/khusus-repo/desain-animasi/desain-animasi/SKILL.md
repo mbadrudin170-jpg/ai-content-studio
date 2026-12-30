@@ -7,13 +7,13 @@ description: Merancang animasi video dari naskah - arahan Scene, Beat, Shot, kam
 
 ## Pilih mode
 
-| Permintaan                          | Mode    | Baca                                         |
-| ----------------------------------- | ------- | -------------------------------------------- |
-| Buat rancangan dari naskah atau ide | Rancang | `references/desain-shot.md`, `.agents/skills/khusus-repo/desain-animasi/desain-animasi/templates/`    |
-| Tambah atau ubah Scene/Beat/Shot    | Revisi  | file arahan terkait                          |
-| Cari konflik atau ketidakselarasan  | Cek     | `references/cek-konflik.md`                  |
-| Audio TTS sudah ada                 | Timing  | bagian Timing di `references/desain-shot.md` |
-| Buat kode adegan                    | Blender | `references/blender.md`                      |
+| Permintaan                          | Mode    | Baca                                                                                               |
+| ----------------------------------- | ------- | -------------------------------------------------------------------------------------------------- |
+| Buat rancangan dari naskah atau ide | Rancang | `references/desain-shot.md`, `.agents/skills/khusus-repo/desain-animasi/desain-animasi/templates/` |
+| Tambah atau ubah Scene/Beat/Shot    | Revisi  | file arahan terkait                                                                                |
+| Cari konflik atau ketidakselarasan  | Cek     | `references/cek-konflik.md`                                                                        |
+| Audio TTS sudah ada                 | Timing  | bagian Timing di `references/desain-shot.md`                                                       |
+| Buat kode adegan                    | Blender | `references/blender.md`                                                                            |
 
 ## Aturan tetap
 
@@ -41,3 +41,18 @@ description: Merancang animasi video dari naskah - arahan Scene, Beat, Shot, kam
 2. Ubah hanya yang diminta.
 3. Catat di tabel keputusan `status.md`.
 4. Cek sambungan ke Beat sebelum dan sesudahnya.
+
+## Posisi dan koordinat
+
+- Pengguna cukup mendeskripsikan posisi dan hasil yang ingin terlihat.
+  Jangan memintanya menghitung atau menulis koordinat.
+- Setelah deskripsi disetujui, tentukan sendiri X, Y, Z (meter), lensa,
+  dan ukuran objek, lalu tulis di `parameter.md`.
+- Acuan: pusat objek utama di (0,0,0); +X kanan, +Y menjauh dari kamera
+  pembuka, +Z atas.
+- Format: ID | objek/kamera | X | Y | Z | arti dalam bahasa biasa | status.
+- Status awal "asumsi". Ubah jadi "tetap" setelah pengguna menyetujui.
+- Sebelum menulis, hitung: objek muat di frame, kamera tidak menembus
+  objek, objek tidak saling bertabrakan.
+- Terima koreksi dalam bahasa biasa ("agak naik", "terlalu besar"),
+  lalu perbarui angkanya.
