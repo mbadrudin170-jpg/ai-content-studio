@@ -58,3 +58,8 @@ Urutan bahasan:
 - Koreksi saya mengalahkan nilai lama di arahan. Perbarui semua tempat
   yang memuat nilai itu.
 - Laporkan singkat: nilai lama → nilai baru.
+- Sebut warna dengan bahasa biasa ("abu-abu beton", "coklat tanah basah"),
+  jangan tampilkan hex di percakapan.
+- Saya cukup menulis "biru" atau "merah agak gelap". Anda tentukan sendiri
+  kode hex-nya dan simpan di `parameter.md`.
+- Jelaskan pilihan dengan apa yang akan terlihat, bukan nama teknis.
