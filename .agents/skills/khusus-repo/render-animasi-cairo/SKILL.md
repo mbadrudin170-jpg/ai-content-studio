@@ -10,7 +10,7 @@ metadata:
 
 ## Pola standar wajib
 
-Folder `pola standar/generate-video/arahan-video.md` adalah model rujukan WAJIB untuk referensi visual **semua konten di folder `video_panjang/`** (semua topik, termasuk `gajah-mada` dan topik baru). Setiap file di setiap topik `video_panjang/` harus mengikuti pola, struktur, dan standar file yang ditetapkan di `pola standar/`, agar konsisten sepenuhnya sebagai rujukan tunggal.
+Folder `pola standar/generate-video/_` adalah model rujukan WAJIB untuk referensi visual **semua konten di folder `video_panjang/`** (semua topik, termasuk `gajah-mada` dan topik baru). Setiap file di setiap topik `video_panjang/` harus mengikuti pola, struktur, dan standar file yang ditetapkan di `pola standar/`, agar konsisten sepenuhnya sebagai rujukan tunggal.
 
 Pola yang harus diikuti di setiap topik `video_panjang/`:
 
@@ -139,7 +139,7 @@ Contoh tersebut hanya menunjukkan tingkat kekonkretan yang diharapkan. Sebelum d
 
 Prompt di dokumen Markdown harus mengarahkan Claude Code untuk:
 
-1. Membaca dokumen referensi visual, `arahan-video.md`, dan naskah final yang relevan sebelum menulis kode.
+1. Membaca dokumen referensi visual, `_`, dan naskah final yang relevan sebelum menulis kode.
 2. Menggunakan potongan kode sebagai acuan implementasi, bukan sekadar inspirasi yang boleh diabaikan.
 3. Mempertahankan ciri karakter, proporsi, warna, pakaian, dan detail pembeda pada seluruh adegan.
 4. Mengembangkan ekspresi, pose, dan gerakan dengan tetap mempertahankan desain dasar karakter.
@@ -168,13 +168,13 @@ Jangan menganggap nama, parameter, atau implementasi helper di atas pasti tersed
 ## Sinkronisasi visual dan naskah
 
 1. `naskah.md` adalah sumber kebenaran semua kata yang diucapkan.
-2. Kutipan narasi di `arahan-video.md` harus identik dengan naskah final.
+2. Kutipan narasi di `_` harus identik dengan naskah final.
 3. Kode visual tidak boleh menambahkan dialog, narasi, atau teks seolah-olah diucapkan.
 4. Setiap bagian naskah harus memiliki cakupan visual yang sesuai.
 5. Jika naskah berubah, periksa kembali adegan dan referensi yang terdampak.
 6. Karakter, properti, lokasi, dan gaya visual harus konsisten sepanjang video.
 
-- Model rujukan visual video panjang: `pola standar/arahan-video.md` — panduan kontinuitas karakter pada tiga usia, pakaian, lokasi, palet warna, bahasa kamera, visual abstrak, musik, ambience; struktur per adegan dengan kutipan voice persis dan pemeriksaan sinkronisasi `LULUS`/`GAGAL`.
+- Model rujukan visual video panjang: `pola standar/_` — panduan kontinuitas karakter pada tiga usia, pakaian, lokasi, palet warna, bahasa kamera, visual abstrak, musik, ambience; struktur per adegan dengan kutipan voice persis dan pemeriksaan sinkronisasi `LULUS`/`GAGAL`.
 
 ## Penyimpanan dan batas repository
 

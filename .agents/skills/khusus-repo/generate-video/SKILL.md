@@ -10,15 +10,15 @@ metadata:
 
 ## Pola standar wajib
 
-Folder `pola standar/` adalah model rujukan WAJIB untuk generate **semua konten di folder `video_panjang/`** (semua topik, termasuk `gajah-mada` dan topik baru). Semua file produksi (`brief.md`, `naskah.md`, `kerangka.md`, `riset-sumber.md`, `arahan-video.md`) harus final dan audit tahap 3 berstatus `LULUS` sebelum generate dimulai. Pola file yang harus diikuti di setiap topik `video_panjang/`:
+Folder `pola standar/` adalah model rujukan WAJIB untuk generate **semua konten di folder `video_panjang/`** (semua topik, termasuk `gajah-mada` dan topik baru). Semua file produksi (`brief.md`, `naskah.md`, `kerangka.md`, `riset-sumber.md`, `_`) harus final dan audit tahap 3 berstatus `LULUS` sebelum generate dimulai. Pola file yang harus diikuti di setiap topik `video_panjang/`:
 
 - `brief.md` — frontmatter (`topic`, `format`, `stance`, `output_pair`), Standar Istilah & Batas Format, Aturan Wajib untuk Kilo Code;
 - `naskah.md` — sumber kebenaran narasi dengan `Peta Struktur Cerita` untuk penanda non-ucapan dan `Naskah TTS` untuk teks ucapan murni; bagian `Naskah TTS` tidak berisi heading/metadata/timestamp/label pembicara/arahan/visual/kamera/musik/efek suara/prompt/catatan produksi/tag audio;
 - `kerangka.md` — Brief (asumsi) dan Struktur bagian dengan tujuan, durasi perkiraan, dan sumber klaim;
 - `riset-sumber.md` — klaim terverifikasi dengan status, bukti, batasan, dan sumber yang dibuka langsung;
 - `metadata.md` — metadata publikasi (judul, deskripsi, tag, kategori, playlist, caption);
-- `generate-video/arahan-video.md` — panduan kontinuitas, struktur per adegan, pemeriksaan sinkronisasi `LULUS`/`GAGAL`;
-- `generate-video/arahan-video.md` — pelengkap gerak objek, musik latar, ambience, SFX umum, sinkronisasi, mixing;
+- `generate-video/_` — panduan kontinuitas, struktur per adegan, pemeriksaan sinkronisasi `LULUS`/`GAGAL`;
+- `generate-video/_` — pelengkap gerak objek, musik latar, ambience, SFX umum, sinkronisasi, mixing;
 - `naskah-generate-audio/generate-aistudio.md` / `generate-elevenlabs.md` — file siap-generate TTS per provider;
 - `pertanyaan/Q01–Q15.md` dan `riset/Q01–Q15.answer.md` — pasangan riset.
 
@@ -47,7 +47,7 @@ Jangan gunakan untuk: menulis/merevisi naskah voice (`naskah`); menyusun storybo
 ## Prasyarat dan gerbang
 
 1. Brief jelas: panjang/pendek, master/clipping, durasi, rasio, audiens, bahasa, jumlah pembicara, batasan.
-2. `naskah.md` final (`NASKAH_FINAL`) dan `arahan-video.md` final (`ARAHAN_FINAL`) ada dan utuh.
+2. `naskah.md` final (`NASKAH_FINAL`) dan `_` final (`ARAHAN_FINAL`) ada dan utuh.
 3. Analisis keselarasan tahap 3 berstatus `LULUS` dengan temuan/bukti. Jika `GAGAL`/belum ada, hentikan dan perbaiki dulu; jangan generate.
 4. Alat dan jalur output lokal di luar repository tersedia; tentukan alat per kebutuhan dan bahwa output dapat diverifikasi.
 5. Kontinuitas properti visual dan daftar tag model tersedia. Untuk audio, baca seluruh `tag/tag_elevenLabs.md` dan `tag/tag_google.md` sesuai model. Bila ada lebih dari satu file `naskah-generate-audio/` pada topik, semua file harus memakai naskah dan satu arahan universal yang sama; perbedaan hanya sintaks/format/mekanisme.
@@ -97,7 +97,7 @@ Sertakan skill yang dipakai, input final yang dipakai, alat/command generate, da
 - `render-animasi-cairo`: implementasi/rendering Cairo bila relevan, termasuk skrip Python lengkap dan skill referensi per video.
 - `produksi-video-konsisten`: gerbang empat tahap dan status `LULUS`.
 - `panduan-pembuatan-skill` dan `skill-index`: bila membuat skill referensi per video baru dan mendaftarkannya ke indeks.
-- Model rujukan generate video panjang: `pola standar/` — semua file produksi (brief.md, naskah.md, kerangka.md, riset-sumber.md, arahan-video.md) harus final dan audit tahap 3 berstatus `LULUS` sebelum generate dimulai.
+- Model rujukan generate video panjang: `pola standar/` — semua file produksi (brief.md, naskah.md, kerangka.md, riset-sumber.md, \_) harus final dan audit tahap 3 berstatus `LULUS` sebelum generate dimulai.
 
 ## Gotchas
 

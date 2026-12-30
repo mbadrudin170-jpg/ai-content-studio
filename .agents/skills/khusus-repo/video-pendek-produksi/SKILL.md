@@ -1,6 +1,6 @@
 ---
 name: video-pendek-produksi
-description: Gunakan saat merancang, menulis, merevisi, meninjau, atau mengevaluasi YouTube Shorts mandiri dari topik baru, termasuk berita dan peristiwa faktual. Skill ini mengatur satu pesan utama, hook 0–3 detik, komposisi micro-storytelling yang fleksibel, re-hook berulang bila didukung cerita, mini-payoff, payoff utama, serta respons penonton tanpa CTA paksa. Setiap hook wajib terpenuhi oleh visual menarik di `arahan-video.md`. Gunakan untuk memilih sudut, menyusun struktur naskah, melakukan riset tambahan setelah draf, menyampaikan rekomendasi pengayaan sebelum mengaudit naskah, memeriksa TTS sebelum arahan video, mengaudit arahan video lalu arahan animasi/audio, atau membaca Analytics; format label naskah mengikuti skill `naskah`, sedangkan verifikasi klaim mengikuti skill `verifikasi-fakta-dan-sumber`. Kilo Code hanya menilai dokumen teks dan data; pemeriksaan media hasil render tetap dilakukan pengguna/operator atau alat yang mampu. Shorts mandiri adalah jalur aktif; clipping materi lama hanya bila diminta.
+description: Gunakan saat merancang, menulis, merevisi, meninjau, atau mengevaluasi YouTube Shorts mandiri dari topik baru, termasuk berita dan peristiwa faktual. Skill ini mengatur satu pesan utama, hook 0–3 detik, komposisi micro-storytelling yang fleksibel, re-hook berulang bila didukung cerita, mini-payoff, payoff utama, serta respons penonton tanpa CTA paksa. Setiap hook wajib terpenuhi oleh visual menarik di `_`. Gunakan untuk memilih sudut, menyusun struktur naskah, melakukan riset tambahan setelah draf, menyampaikan rekomendasi pengayaan sebelum mengaudit naskah, memeriksa TTS sebelum arahan video, mengaudit arahan video lalu arahan animasi/audio, atau membaca Analytics; format label naskah mengikuti skill `naskah`, sedangkan verifikasi klaim mengikuti skill `verifikasi-fakta-dan-sumber`. Kilo Code hanya menilai dokumen teks dan data; pemeriksaan media hasil render tetap dilakukan pengguna/operator atau alat yang mampu. Shorts mandiri adalah jalur aktif; clipping materi lama hanya bila diminta.
 metadata:
   scope: khusus-repo
   category: video-production
@@ -29,8 +29,8 @@ Untuk video pendek, setiap topik wajib memiliki file berikut agar konsisten:
 - `riset-sumber.md`
 - `naskah.md`
 - `metadata-publikasi.md`
-- `generate-video/arahan-video.md`
-- `generate-video/arahan-video.md`
+- `generate-video/_`
+- `generate-video/_`
 - `naskah-generate-audio/generate-aistudio.md`
 - `naskah-generate-audio/generate-elevenlabs.md`
 
@@ -64,7 +64,7 @@ Hook adalah prioritas utama pembuka Shorts. Tujuannya membuat penonton segera me
 3. **Jangan membuka dengan basa-basi.** Hindari salam, perkenalan umum, definisi datar, dan latar belakang yang belum memberi nilai.
 4. **Bayar rasa penasaran secara bertahap.** Setelah hook, berikan konteks yang diperlukan dan kembangkan cerita. Reveal dan mini payoff boleh memberi jawaban bertahap; jangan menahan semua informasi menarik sampai akhir.
 5. **Susun komposisi mikro yang fleksibel.** Pecah naskah menjadi segmen berfungsi dengan label seperti `[HOOK]`, `[OPEN LOOP]`, `[KONTEKS]`, `[RE-HOOK]`, `[REVEAL]`, `[MINI PAYOFF]`, `[ESKALASI]`, `[BUKTI]`, `[BATAS KEPASTIAN]`, `[PAYOFF UTAMA]`, dan `[PENUTUP]`. Ini contoh label, bukan daftar wajib atau urutan baku.
-6. **Hook harus terpenuhi oleh visual menarik.** Setiap kalimat hook 0–3 detik di `naskah.md` wajib dijawab oleh arahan visual di `arahan-video.md` yang menarik perhatian segera: visual konkret, konflik terlihat, kontras, atau pertanyaan visual yang jelas. Jangan membuka hook dengan visual statis, kosong, atau tidak berkaitan langsung dengan isi hook. Visual hook harus membuat penonton berhenti menggulir dan memahami mengapa topik ini layak ditonton dalam detik pertama.
+6. **Hook harus terpenuhi oleh visual menarik.** Setiap kalimat hook 0–3 detik di `naskah.md` wajib dijawab oleh arahan visual di `_` yang menarik perhatian segera: visual konkret, konflik terlihat, kontras, atau pertanyaan visual yang jelas. Jangan membuka hook dengan visual statis, kosong, atau tidak berkaitan langsung dengan isi hook. Visual hook harus membuat penonton berhenti menggulir dan memahami mengapa topik ini layak ditonton dalam detik pertama.
 7. **Re-hook boleh berulang.** Buka rasa penasaran baru setelah konteks, reveal, atau mini payoff, termasuk setelah payoff utama bila ada informasi lanjutan yang benar-benar bernilai. Variasikan bentuknya; tidak semua re-hook berupa pertanyaan.
 8. **Setiap segmen harus bergerak maju.** Segmen perlu menambah fakta, konteks, bukti, konsekuensi, perubahan pemahaman, atau pertanyaan yang akan dibayar. Tidak setiap kalimat harus dramatis atau menjadi pemancing; hindari pengulangan dan sensasi palsu.
 9. **Payoff utama menyelesaikan janji utama.** Letakkan saat informasi sudah cukup, tanpa target persentase durasi yang kaku. Loop ke hook dan penutup tambahan hanya digunakan bila alami; jangan menunda jawaban atau memaksa cliffhanger.
@@ -132,7 +132,7 @@ Gunakan data performa setelah tersedia untuk mendiagnosis naskah, bukan untuk me
 - Jika ada lonjakan atau bagian yang diputar ulang, periksa bagian naskah atau arahan adegan tertulis yang berkaitan untuk menemukan pola yang dapat diuji lagi. Jangan menganggapnya bukti kualitas adegan hasil render.
 - Bandingkan performa dengan benchmark kategori yang sama, umur video, jumlah penayangan, sumber traffic, dan jendela pengukuran yang sepadan. Jangan menyebut angka sebagai “bagus” atau “buruk” tanpa konteks atau pembanding yang memadai.
 - Pisahkan masalah pembuka dari masalah isi: viewed vs swiped away memberi petunjuk tentang keputusan awal untuk menonton, sedangkan grafik retensi menunjukkan bagian setelah penayangan dimulai. Jangan gunakan salah satunya sebagai pengganti metrik lain.
-- Analisis penyebab retensi hanya dari YouTube Analytics dan dokumen teks yang dapat dibaca: `naskah.md`, `kerangka.md`, file TTS per provider, dan `arahan-video.md`, serta metadata. Jangan membuka, mengunduh, memutar, atau memeriksa audio/gambar/animasi/video/subtitle hasil render/thumbnail. Kilo Code tidak menilai kualitas suara, visual aktual, sinkronisasi hasil render, atau isi frame. Jika timestamp retensi tidak dapat dipetakan secara pasti ke bagian dokumen teks, nyatakan sebagai hipotesis dan jangan menebak penyebab.
+- Analisis penyebab retensi hanya dari YouTube Analytics dan dokumen teks yang dapat dibaca: `naskah.md`, `kerangka.md`, file TTS per provider, dan `_`, serta metadata. Jangan membuka, mengunduh, memutar, atau memeriksa audio/gambar/animasi/video/subtitle hasil render/thumbnail. Kilo Code tidak menilai kualitas suara, visual aktual, sinkronisasi hasil render, atau isi frame. Jika timestamp retensi tidak dapat dipetakan secara pasti ke bagian dokumen teks, nyatakan sebagai hipotesis dan jangan menebak penyebab.
 - Ubah temuan yang didukung bukti menjadi tindakan spesifik untuk naskah berikutnya: pindahkan fakta utama, tulis ulang hook, ringkas bagian yang turun, atau kembangkan bagian yang terbukti menarik.
 - Jangan mengklaim sebab-akibat hanya dari satu grafik. Perlakukan data sebagai petunjuk untuk diuji pada konten berikutnya dan catat hasilnya di `catatan-revisi.md`.
 - Jangan menetapkan target angka hook, retensi, durasi, atau engagement dari satu video. Benchmark hanya berubah setelah data sebanding menunjukkan pola yang konsisten.
@@ -208,11 +208,11 @@ Setelah naskah final dan keputusan voice tersedia, gunakan audio-voice-over untu
 
 ### 8. Susun dan audit arahan video
 
-Setelah TTS final, susun/periksa arahan-video.md menggunakan skill arahan video. Pastikan seluruh narasi tercakup, kutipan dan pemicu SFX tepat pada teks ucapan final, fakta visual didukung riset, serta fungsi adegan, urutan, kamera, prompt, dan kontinuitas jelas.
+Setelah TTS final, susun/periksa \_ menggunakan skill arahan video. Pastikan seluruh narasi tercakup, kutipan dan pemicu SFX tepat pada teks ucapan final, fakta visual didukung riset, serta fungsi adegan, urutan, kamera, prompt, dan kontinuitas jelas.
 
 ### 9. Susun dan audit arahan animasi/audio
 
-Setelah arahan video lulus, susun/periksa arahan-video.md. Dokumen ini melengkapi storyboard dengan gerak, musik, ambience, SFX umum, realisasi teknis SFX terikat narasi, sinkronisasi, dan mixing. Pemicu SFX yang terikat pada ucapan tidak boleh dipindahkan dari arahan-video.md.
+Setelah arahan video lulus, susun/periksa _. Dokumen ini melengkapi storyboard dengan gerak, musik, ambience, SFX umum, realisasi teknis SFX terikat narasi, sinkronisasi, dan mixing. Pemicu SFX yang terikat pada ucapan tidak boleh dipindahkan dari _.
 
 ### 10. Lengkapi dokumen pendukung dan audit akhir
 
@@ -230,7 +230,7 @@ Untuk setiap topik pendek, siapkan:
 - `metadata-publikasi.md`: judul utama dan alternatif, deskripsi, hashtag/tag, kategori, playlist, dan caption sesuai skill metadata.
 - `naskah-generate-audio/generate-aistudio.md`: dua bagian berlabel `Style instructions:` + `Text:`; `Text:` memuat narasi final satu blok tanpa baris kosong dan tanpa elipsis.
 - `naskah-generate-audio/generate-elevenlabs.md`: narasi final satu blok + tag resmi inline, tanpa baris kosong dan tanpa elipsis.
-- `arahan-video.md`: panduan visual yang tersinkron dengan naskah.
+- `_`: panduan visual yang tersinkron dengan naskah.
 - `riset-sumber.md`: wajib untuk Shorts faktual; catat setiap klaim, status, bukti, sumber asli yang dibuka, tanggal kejadian/publikasi/pembaruan untuk berita, dan batasan.
 
 Jangan buat folder generik `shorts/` atau simpan media di repository. Materi teks Shorts berada di folder topik dalam `video_short/`.

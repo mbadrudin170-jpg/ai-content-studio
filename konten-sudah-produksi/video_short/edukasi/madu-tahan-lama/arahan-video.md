@@ -214,7 +214,7 @@ Tujuan bagian: memberi peringatan keselamatan dan menutup dengan pesan utama.
 ## Pemeriksaan sinkronisasi
 
 - Seluruh kutipan voice identik karakter per karakter dengan file `naskah-voice.md`.
-- Naskah memiliki 11 paragraf dan `arahan-video.md` memiliki 11 adegan; semua bagian narasi tercakup secara visual, masing-masing satu adegan, tanpa narasi terlewat atau narasi tambahan.
+- Naskah memiliki 11 paragraf dan `_` memiliki 11 adegan; semua bagian narasi tercakup secara visual, masing-masing satu adegan, tanpa narasi terlewat atau narasi tambahan.
 - Urutan adegan mengikuti naskah: penyimpanan (3.1) berada sebelum transisi ke mitos Makam Mesir (4.1), bukan sesudahnya.
 - Tidak ada narasi baru yang hanya muncul di arahan video.
 - Timing memberi ruang bagi ucapan dan jeda (perkiraan total 0–58 detik).

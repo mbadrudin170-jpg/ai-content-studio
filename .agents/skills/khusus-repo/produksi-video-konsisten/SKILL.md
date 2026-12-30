@@ -26,7 +26,7 @@ Pembuatan dan penggunaan media dilakukan di luar repository. Tidak ada audit aud
 
 - pengguna meminta membuat/menghasilkan/menulis/merevisi/meninjau materi produksi video panjang/pendek;
 - muncul istilah "generate video", "buat video", "produksi", "narasi", "voice-over", "arahan visual", "storyboard", "prompt", "shorts", "clipping";
-- ada permintaan menyusun `naskah.md`, `arahan-video.md`, file di `naskah-generate-audio/`, `riset-sumber.md`, kerangka, paket produksi, rencana editing;
+- ada permintaan menyusun `naskah.md`, `_`, file di `naskah-generate-audio/`, `riset-sumber.md`, kerangka, paket produksi, rencana editing;
 - ada permintaan edit/meninjau file topik yang memuat produksi video;
 - ada permintaan membuat Shorts dari master panjang atau dari topik baru;
 - sebelum membuat folder topik atau menyalin template, serta ketika preferensi/standar/skill produksi/pedoman YouTube berubah dan berdampak pada template; muat pemeliharaan-template.
@@ -40,13 +40,13 @@ Urutan prioritas:
 1. Permintaan pengguna + brief disepakati: tujuan, audiens, sudut pandang, cakupan, bahasa, jumlah pembicara, durasi, format, batasan.
 2. `AGENTS.md`, `README.md`, `MEMORI.md` bila ada, semua `.agents/rules/`, `topik/README.md` bila ada, materi topik relevan.
 3. `.agents/rules/SKILL_INDEX.md` dan seluruh `SKILL.md` relevan. Baca versi repository saat ini, jangan andalkan ingatan.
-4. Model rujukan produksi video panjang: `pola standar/` — `brief.md` (ejaan tokoh, format 16:9 + Shorts 9:16, safe zone UI, tag klaim, larangan mengarang biografi, penanda `[ILUSTRASI AI]`), `naskah.md` (sumber kebenaran ucapan), `kerangka.md` (pembagian bagian + durasi), `riset-sumber.md` (klaim terverifikasi), `arahan-video.md` (panduan kontinuitas dan struktur per adegan). Semua topik video panjang harus mengikuti pola dan standar ini, termasuk topik yang sudah ada (mis. `gajah-mada`) yang perlu diperbarui agar konsisten dengan `pola standar/`.
+4. Model rujukan produksi video panjang: `pola standar/` — `brief.md` (ejaan tokoh, format 16:9 + Shorts 9:16, safe zone UI, tag klaim, larangan mengarang biografi, penanda `[ILUSTRASI AI]`), `naskah.md` (sumber kebenaran ucapan), `kerangka.md` (pembagian bagian + durasi), `riset-sumber.md` (klaim terverifikasi), `_` (panduan kontinuitas dan struktur per adegan). Semua topik video panjang harus mengikuti pola dan standar ini, termasuk topik yang sudah ada (mis. `gajah-mada`) yang perlu diperbarui agar konsisten dengan `pola standar/`.
 5. `naskah.md` sebagai sumber kebenaran semua kata yang diucapkan.
 6. `riset-sumber.md` dan sumber terverifikasi untuk fakta, angka, tanggal, konteks, batasan.
-7. `arahan-video.md` sumber utama storyboard/visual/pemicu SFX, musik latar, ambience, SFX umum, realisasi teknis SFX, sinkronisasi, dan mixing wajib tepat mengikuti kata/frasa narator; `naskah-generate-audio/` file TTS final per provider; catatan kerja/metadata sumber status/produksi.
-8. `arahan-video.md` tidak boleh meniru storyboard/prompt/kamera/komposisi/detail visual yang sudah ada di `arahan-video.md`. Jika beda visual, ikuti `arahan-video.md` dan perbaiki dokumen. SFX wajib mengikuti kata/frasa narator harus punya pemicu & posisi di `arahan-video.md`; `arahan-video.md` juga menentukan realisasi teknis musik, ambience, SFX umum, dan mixing tanpa menggeser pemicu. Musik/ambience/SFX umum dirancang di `arahan-video.md`, bukan di file TTS.
+7. `_` sumber utama storyboard/visual/pemicu SFX, musik latar, ambience, SFX umum, realisasi teknis SFX, sinkronisasi, dan mixing wajib tepat mengikuti kata/frasa narator; `naskah-generate-audio/` file TTS final per provider; catatan kerja/metadata sumber status/produksi.
+8. `_` tidak boleh meniru storyboard/prompt/kamera/komposisi/detail visual yang sudah ada di `_`. Jika beda visual, ikuti `_` dan perbaiki dokumen. SFX wajib mengikuti kata/frasa narator harus punya pemicu & posisi di `_`; `_` juga menentukan realisasi teknis musik, ambience, SFX umum, dan mixing tanpa menggeser pemicu. Musik/ambience/SFX umum dirancang di `_`, bukan di file TTS.
 
-Prioritas isi: naskah untuk ucapan, riset untuk fakta, `arahan-video.md` untuk storyboard/visual, musik, ambience, SFX umum, realisasi teknis SFX, sinkronisasi, dan mixing per adegan, `naskah-generate-audio/` untuk file TTS final per provider (`generate-aistudio.md` dengan `Style instructions:` + `Text:`, `generate-elevenlabs.md` dengan narasi + tag resmi), catatan kerja untuk status. Jika dua sumber bertentangan, jangan pilih diam-diam: hentikan, sebutkan pertentangan, minta keputusan bila memengaruhi hasil.
+Prioritas isi: naskah untuk ucapan, riset untuk fakta, `_` untuk storyboard/visual, musik, ambience, SFX umum, realisasi teknis SFX, sinkronisasi, dan mixing per adegan, `naskah-generate-audio/` untuk file TTS final per provider (`generate-aistudio.md` dengan `Style instructions:` + `Text:`, `generate-elevenlabs.md` dengan narasi + tag resmi), catatan kerja untuk status. Jika dua sumber bertentangan, jangan pilih diam-diam: hentikan, sebutkan pertentangan, minta keputusan bila memengaruhi hasil.
 
 ## Standar Folder Templates per Konten (video_short)
 
@@ -57,7 +57,7 @@ Setiap topik konten di `video_short/<kategori>/<slug-topik>/` wajib memiliki fol
 - `scene.md` — scene, beat, dan shot (tujuan scene, kutipan narasi, lingkungan dan aset, kontinuitas, informasi, material dan cahaya, detail per beat dan shot, transisi antar-scene dan shot)
 - `status.md` — checklist produksi, audio dan timing, konflik terbuka, keputusan
 
-Folder `templates/` menggantikan fungsi `generate-video/arahan-video.md` untuk topik `video_short/`. File `arahan-video.md` tidak lagi dibuat di folder konten `video_short/` apa pun.
+Folder `templates/` menggantikan fungsi `generate-video/_` untuk topik `video_short/`. File `_` tidak lagi dibuat di folder konten `video_short/` apa pun.
 
 ## Penggunaan standar performa kanal
 
@@ -82,7 +82,7 @@ Caption dapat disusun dari naskah master atau teks TTS sesuai kebutuhan; timing 
 - Jika ambigu dan tafsir dapat mengubah isi, tanyakan satu klarifikasi penting sebelum menulis. Jika tidak, gunakan tafsir wajar dan nyatakan asumsi. Jangan mengarang fakta.
 - Jangan mengarang fakta/angka/tanggal/nama/kutipan/sumber/detail kejadian. Semua klaim faktual wajib melalui `verifikasi-fakta-dan-sumber`. Hanya klaim berstatus **Terverifikasi** atau **Perlu konteks** boleh masuk naskah final, dan yang kedua wajib menyertakan konteksnya. Status lain tidak boleh disajikan sebagai fakta.
 - Format `naskah.md` mengikuti jenis konten: Shorts aktif memakai `Naskah Berstruktur` dengan label fungsi non-ucapan pada baris tersendiri sebelum setiap segmen; video panjang legacy memakai `Peta Struktur Cerita` dan `Naskah TTS`. Pada Shorts, baris label tidak dibacaan dan harus dihapus saat menyusun file provider; jangan masukkan metadata, timestamp, label pembicara, arahan emosi/visual/kamera/musik/efek suara, prompt, catatan produksi/riset, atau tag audio ke narasi. Pada video panjang legacy, heading dan label struktur hanya boleh berada di peta, sedangkan `Naskah TTS` hanya kata-kata yang diucapkan.
-- `arahan-video.md` menampung prinsip gerak, musik latar, ambience, SFX umum, realisasi teknis SFX terikat narasi, sinkronisasi, dan mixing. Pemicu dan posisi presisi SFX yang harus muncul tepat pada kata/frasa tertentu yang diucapkan narator wajib ditentukan di sini. Jangan menaruh arahan audio adegan tersebut di `naskah-generate-audio/`.
+- `_` menampung prinsip gerak, musik latar, ambience, SFX umum, realisasi teknis SFX terikat narasi, sinkronisasi, dan mixing. Pemicu dan posisi presisi SFX yang harus muncul tepat pada kata/frasa tertentu yang diucapkan narator wajib ditentukan di sini. Jangan menaruh arahan audio adegan tersebut di `naskah-generate-audio/`.
 - Arahan video harus menyalin kutipan voice secara persis sebagai penanda sinkronisasi. Tidak ada narasi/dialog/tokoh/lokasi/angka/detail baru yang hanya ada di arahan video.
 - Produksi mengikuti urutan kerja sesuai cakupan permintaan: finalisasi naskah, penyiapan dokumen pendukung, lalu generate dan editing bila diminta. Jangan mengerjakan naskah dan arahan visual bolak-balik selama naskah masih direvisi.
 - Fase produksi menandai urutan kerja; ID task kanonis adalah T00–T08 dan T16.
@@ -106,7 +106,7 @@ Caption dapat disusun dari naskah master atau teks TTS sesuai kebutuhan; timing 
 6. Menaruh media hasil generate di repository, membuat folder `shorts/`, mengunggah media besar, atau berkomitmen tanpa persetujuan.
 7. Memakai default satu menit/vertikal untuk video panjang, memaksa durasi, mengisi waktu dengan pengulangan dan pengisi, atau membiarkan YouTube Shorts melebihi batas resmi 3 menit.
 8. Memakai tag TTS yang tidak ada di folder `tag/`, mencampur tag provider berbeda, menaruh tag di naskah voice, memasukkan arahan style ke bagian `Text:`/narasi, atau memasukkan heading/metadata/instruksi/JSON/contoh ke file siap-generate.
-9. Membuat dokumen arahan video yang meniru storyboard/prompt `arahan-video.md` itu sendiri, menghilangkan arahan audio pendukung dari `arahan-video.md`, atau memindahkan musik/ambience/SFX adegan ke file TTS.
+9. Membuat dokumen arahan video yang meniru storyboard/prompt `_` itu sendiri, menghilangkan arahan audio pendukung dari `_`, atau memindahkan musik/ambience/SFX adegan ke file TTS.
 10. Menganggap helper/nama fungsi/parameter/kode contoh Cairo tersedia/teruji tanpa membaca renderer aktual; atau mengklaim render berhasil tanpa output nyata.
 11. Menganggap "generate video" berarti Claude sendiri menghasilkan media biner, padahal yang diminta hanya teks/prompt/kode; atau sebaliknya, mengklaim media sudah ada tanpa alat dan output.
 12. Mengabaikan kewajiban memuat skill, atau membuat skill baru tanpa mendaftarkannya ke `SKILL_INDEX.md` dengan nama/deskripsi konsisten.

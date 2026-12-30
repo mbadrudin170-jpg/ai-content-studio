@@ -23,8 +23,8 @@ video_short/
         │   ├── generate-aistudio.md
         │   └── generate-elevenlabs.md
         ├── generate-video/
-        │   ├── arahan-video.md
-        │   └── arahan-video.md
+        │   ├── _
+        │   └── _
         └── metadata-publikasi.md
 
 konten-sudah-produksi/
@@ -43,8 +43,8 @@ Setiap topik memiliki folder sendiri dengan nama huruf kecil dan tanda hubung. J
 - naskah.md: sumber kebenaran narasi. Shorts aktif memakai `Naskah Berstruktur` dengan label fungsi non-ucapan di depan segmen; hapus baris label saat menyiapkan teks provider TTS. Video panjang legacy tetap memakai `Peta Struktur Cerita` + `Naskah TTS` bersih.
 - konsep-audio.md: kebutuhan suara, kandidat voice, dan keputusan pemilihan voice.
 - naskah-generate-audio/: teks input TTS per provider. File provider tidak mencampur arahan teknis yang akan ikut dibacakan.
-- generate-video/arahan-video.md: arahan visual per adegan yang tersinkron dengan narasi.
-- generate-video/arahan-video.md: arahan visual, gerak, musik latar, ambience, SFX, sinkronisasi, dan mixing.
+- generate-video/\_: arahan visual per adegan yang tersinkron dengan narasi.
+- generate-video/\_: arahan visual, gerak, musik latar, ambience, SFX, sinkronisasi, dan mixing.
 - metadata-publikasi.md: judul utama dan alternatif, deskripsi, hashtag/tag, kategori, playlist, dan caption.
 
 ## Task produksi per konten
@@ -69,7 +69,7 @@ Setelah ide dipilih, sebelum membuat folder topik atau menyalin file, AI wajib m
 4. **Rekomendasi pengayaan:** sampaikan apakah ada fakta/konteks yang layak ditambahkan, diperjelas, atau dikoreksi pada naskah, lengkap dengan bukti dan contoh kalimat. Jangan mengubah isi naskah sebelum pengguna menyetujui usulan. Jika tidak ada tambahan yang layak, nyatakan naskah tidak perlu diperkaya.
 5. **Audit naskah master:** setelah keputusan rekomendasi selesai, periksa seluruh naskah terhadap skill naskah—akurasi, struktur, hook, alur, gaya tutur, ejaan, tanda baca, dan kelayakan suara—lalu finalkan.
 6. **Naskah TTS:** tetapkan voice, siapkan semua file provider, dan audit menggunakan skill audio-voice-over serta dokumentasi resmi provider. Selesaikan ini sebelum arahan visual.
-7. **Arahan produksi:** audit arahan-video.md memakai skill arahan video; setelah lulus, periksa kembali arahan-video.md untuk memastikan musik, ambience, SFX, sinkronisasi, dan mixing sudah lengkap.
+7. **Arahan produksi:** audit _ memakai skill arahan video; setelah lulus, periksa kembali _ untuk memastikan musik, ambience, SFX, sinkronisasi, dan mixing sudah lengkap.
 8. **Dokumen pendukung dan audit akhir:** selesaikan teks subtitle/caption dan metadata draft. Jalankan /audit-konten sebagai gerbang terakhir setelah semua dokumen dan pemeriksaan skill selesai. Audit ini memeriksa dokumen; bukan tempat melakukan riset tambahan atau mengubah naskah.
 9. **Generate dan editing:** setelah T09 LULUS, generate audio terlebih dahulu. Setelah audio final, generate visual/video, lalu lakukan editing/perakitan. Jangan generate untuk menguji draf atau arahan yang belum final.
 

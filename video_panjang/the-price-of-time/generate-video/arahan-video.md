@@ -587,6 +587,6 @@ Rentang waktu: malam hujan meteor.
 | Tidak ada narasi tambahan di arahan        | Belum diverifikasi      | Semua adegan hanya menggunakan kutipan dari naskah                               |
 | Timing memberi ruang untuk ucapan dan jeda | Belum diverifikasi      | Estimasi durasi per adegan belum ditetapkan                                      |
 | Kontinuitas karakter, lokasi, properti     | Belum diverifikasi      | Peta bintang, usia karakter, palet warna perlu cross-check                       |
-| Status audit tahap 3                       | GAGAL (belum dilakukan) | Audit keselarasan antara `naskah.md` dan `arahan-video.md` belum dilakukan       |
+| Status audit tahap 3                       | GAGAL (belum dilakukan) | Audit keselarasan antara `naskah.md` dan `_` belum dilakukan                     |
 
 **Status akhir:** `GAGAL` — audit tahap 3 belum dilakukan. Generate dilarang sebelum audit berstatus `LULUS`.

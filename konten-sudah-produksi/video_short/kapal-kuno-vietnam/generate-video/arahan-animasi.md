@@ -6,7 +6,7 @@ Vertikal 9:16 (YouTube Shorts). Semua aset gerak, teks, dan layout harus sesuai 
 
 ## Fungsi Dokumen
 
-Dokumen ini melengkapi `arahan-video.md`. Gunakan storyboard dan pemicu visual dari dokumen tersebut; jangan mengulang kutipan voice, membuat storyboard baru, atau menggeser pemicu narasi. Atur gerak foto/diagram, musik, ambience, SFX umum, sinkronisasi, dan mixing. Jangan membuat media sebelum pemeriksaan pra-produksi yang diwajibkan dinyatakan lulus.
+Dokumen ini melengkapi `_`. Gunakan storyboard dan pemicu visual dari dokumen tersebut; jangan mengulang kutipan voice, membuat storyboard baru, atau menggeser pemicu narasi. Atur gerak foto/diagram, musik, ambience, SFX umum, sinkronisasi, dan mixing. Jangan membuat media sebelum pemeriksaan pra-produksi yang diwajibkan dinyatakan lulus.
 
 ## Referensi Aset
 
@@ -68,7 +68,7 @@ Gunakan file asli. Jangan menempelkan salinan gambar ke dokumen atau menggantiny
 
 ## Sinkronisasi dan Mixing
 
-- Ikuti urutan adegan dan pemicu visual persis dari `arahan-video.md`.
+- Ikuti urutan adegan dan pemicu visual persis dari `_`.
 - Jangan menentukan timestamp, durasi gerak, atau titik fade final sebelum audio tersedia.
 - Narasi adalah elemen audio utama. Musik harus berada jauh di bawah narasi dan tidak menutupi artikulasi, angka, nama tempat, atau istilah.
 - Jangan menambahkan ambience atau SFX hanya untuk mengisi ruang. Jika tidak diperlukan, biarkan bersih.

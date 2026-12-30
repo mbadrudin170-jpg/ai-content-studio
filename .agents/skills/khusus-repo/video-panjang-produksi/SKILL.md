@@ -19,8 +19,8 @@ Pola file yang harus diikuti di setiap topik `video_panjang/`:
 - `kerangka.md` — Brief (asumsi) dengan tujuan/audiens/topik/sudut pembahasan/cakupan/format/asumsi, Struktur bagian (tiap bagian: Tujuan + isi + sumber/klaim), Catatan verifikasi dan batasan, Estimasi durasi parsial;
 - `riset-sumber.md` — Topik dan asumsi, Klaim yang akan digunakan (setiap klaim: status/bukti/batasan/sumber yang dibuka langsung), Klaim yang sengaja TIDAK digunakan, Sumber yang dibuka langsung (tabel), Catatan metode, Status pencarian pertanyaan Q01–Q15;
 - `metadata.md` — metadata publikasi (judul, deskripsi, tag, kategori, playlist, caption);
-- `generate-video/arahan-video.md` — Panduan kontinuitas (karakter, pakaian, lokasi, palet warna, bahasa kamera, visual abstrak, musik/ambience), Struktur bagian dan adegan (tiap adegan: kutipan voice persis/subjek dan aksi/ekspresi dan bahasa tubuh/latar dan suasana/pencahayaan dan warna/kamera dan komposisi/gerakan animasi/transisi/prompt gambar/keyframe/prompt video/batasan), Pemeriksaan sinkronisasi dengan status `LULUS`/`GAGAL`;
-- `generate-video/arahan-video.md` — pelengkap gerak objek, musik latar, ambience, SFX umum, realisasi teknis SFX, sinkronisasi, mixing;
+- `generate-video/_` — Panduan kontinuitas (karakter, pakaian, lokasi, palet warna, bahasa kamera, visual abstrak, musik/ambience), Struktur bagian dan adegan (tiap adegan: kutipan voice persis/subjek dan aksi/ekspresi dan bahasa tubuh/latar dan suasana/pencahayaan dan warna/kamera dan komposisi/gerakan animasi/transisi/prompt gambar/keyframe/prompt video/batasan), Pemeriksaan sinkronisasi dengan status `LULUS`/`GAGAL`;
+- `generate-video/_` — pelengkap gerak objek, musik latar, ambience, SFX umum, realisasi teknis SFX, sinkronisasi, mixing;
 - `naskah-generate-audio/generate-aistudio.md` dan `generate-elevenlabs.md` — file siap-generate TTS per provider (kosong di model, diisi sesuai kebutuhan topik);
 - `pertanyaan/Q01–Q15.md` dan `riset/Q01–Q15.answer.md` — pasangan pertanyaan dan jawaban riset.
 
@@ -75,7 +75,7 @@ File `naskah.md` memiliki `Peta Struktur Cerita` berisi label dan rentang paragr
 
 ### 5. Tahap 2 — Pembuatan arahan video
 
-Susun arahan video setelah naskah final tersedia. Tetapkan panduan karakter, lokasi, gaya, palet, properti, dan aturan kontinuitas. Pecah naskah menjadi bagian, adegan, dan klip yang dapat diproduksi. Variasikan shot, ilustrasi, diagram, demonstrasi, dan visual pendukung agar video panjang tidak monoton. Kutipan voice harus disalin persis dari naskah final. Tulis ke `generate-video/arahan-video.md` dengan pola `pola standar/generate-video/arahan-video.md`.
+Susun arahan video setelah naskah final tersedia. Tetapkan panduan karakter, lokasi, gaya, palet, properti, dan aturan kontinuitas. Pecah naskah menjadi bagian, adegan, dan klip yang dapat diproduksi. Variasikan shot, ilustrasi, diagram, demonstrasi, dan visual pendukung agar video panjang tidak monoton. Kutipan voice harus disalin persis dari naskah final. Tulis ke `generate-video/_` dengan pola `pola standar/generate-video/_`.
 
 ### 6. Tahap 3 — Analisis keselarasan
 
@@ -101,8 +101,8 @@ Untuk setiap topik video panjang, siapkan semua file sesuai pola `pola standar/`
 - `naskah.md`: peta struktur non-ucapan dan bagian `Naskah TTS` yang memuat teks ucapan final saja;
 - `kerangka.md`: outline pembahasan dengan struktur bagian;
 - `riset-sumber.md`: sumber dan verifikasi klaim bila ada klaim faktual;
-- `generate-video/arahan-video.md`: panduan visual yang tersinkron dengan naskah;
-- `generate-video/arahan-video.md`: pelengkap gerak dan audio pendukung;
+- `generate-video/_`: panduan visual yang tersinkron dengan naskah;
+- `generate-video/_`: pelengkap gerak dan audio pendukung;
 - `naskah-generate-audio/generate-aistudio.md` / `generate-elevenlabs.md`: file siap-generate TTS per provider bila diperlukan;
 - `pertanyaan/Q01–Q15.md` dan `riset/Q01–Q15.answer.md`: pasangan riset bila diperlukan.
 
@@ -116,9 +116,9 @@ Sesuaikan keluaran dengan permintaan. Untuk paket lengkap, susun:
 2. Hasil riset serta batasan fakta (`riset-sumber.md`).
 3. Kerangka pembahasan (`kerangka.md`).
 4. Naskah voice panjang (`naskah.md`).
-5. Panduan kontinuitas karakter dan visual (`generate-video/arahan-video.md`).
-6. Storyboard/daftar adegan (`generate-video/arahan-video.md`).
-7. Prompt gambar dan video per klip (`generate-video/arahan-video.md`).
+5. Panduan kontinuitas karakter dan visual (`generate-video/_`).
+6. Storyboard/daftar adegan (`generate-video/_`).
+7. Prompt gambar dan video per klip (`generate-video/_`).
 8. Rencana voice, musik, dan efek suara; sertakan file TTS final di `naskah-generate-audio/` bila diperlukan.
 9. Timeline editing dan caption.
 10. Checklist final dan rencana clipping Shorts.

@@ -1,12 +1,12 @@
 # Prompt Claude — Arahan Animasi Angklung
 
-Anda adalah direktur animasi dan audio untuk video edukasi panjang berbahasa Indonesia tentang angklung. Naskah voice di `naskah-voice.md` adalah sumber kebenaran kata-kata; `arahan-video.md` adalah sumber utama storyboard dan arahan visual. Jangan mengubah narasi, fakta, urutan, atau kutipan. Arahan animasi ini hanya melengkapi kebutuhan gerak dan audio pendukung, bukan mengganti storyboard.
+Anda adalah direktur animasi dan audio untuk video edukasi panjang berbahasa Indonesia tentang angklung. Naskah voice di `naskah-voice.md` adalah sumber kebenaran kata-kata; `_` adalah sumber utama storyboard dan arahan visual. Jangan mengubah narasi, fakta, urutan, atau kutipan. Arahan animasi ini hanya melengkapi kebutuhan gerak dan audio pendukung, bukan mengganti storyboard.
 
-Baca `naskah-voice.md`, `arahan-video.md`, dan `riset-sumber.md` sebelum mengerjakan. Jangan membuat wajah tokoh spesifik, dokumen resmi palsu, atau detail yang tidak didukung naskah/riset.
+Baca `naskah-voice.md`, `_`, dan `riset-sumber.md` sebelum mengerjakan. Jangan membuat wajah tokoh spesifik, dokumen resmi palsu, atau detail yang tidak didukung naskah/riset.
 
 ## Tugas
 
-Gunakan animasi 3D sebisa mungkin (prioritaskan visual dengan kedalaman/ruang; bila terpaksa 2D, catat alasan dan pertahankan konsistensi gaya). Untuk setiap adegan di `arahan-video.md`, hasilkan arahan animasi dan audio pendukung yang sesuai, dengan format:
+Gunakan animasi 3D sebisa mungkin (prioritaskan visual dengan kedalaman/ruang; bila terpaksa 2D, catat alasan dan pertahankan konsistensi gaya). Untuk setiap adegan di `_`, hasilkan arahan animasi dan audio pendukung yang sesuai, dengan format:
 
 1. Nomor adegan dan fungsi.
 2. Prinsip gerak objek/karakter (gerakan halus, sederhana, memiliki bobot; satu gerakan utama per klip; awali dan akhiri dengan easing; sisakan jeda; pertahankan bentuk, ukuran, jumlah tabung, bahan, dan warna angklung; tangan menggenggam rangka secara konsisten; gerakan pemain mengikuti urutan atau koordinasi yang ditetapkan; daun dan padi bergerak perlahan).
@@ -19,15 +19,15 @@ Gunakan animasi 3D sebisa mungkin (prioritaskan visual dengan kedalaman/ruang; b
 
 ## Batasan
 
-- Jangan meniru storyboard, prompt, kamera, komposisi, atau detail visual utama yang menjadi tanggung jawab `arahan-video.md`.
+- Jangan meniru storyboard, prompt, kamera, komposisi, atau detail visual utama yang menjadi tanggung jawab `_`.
 - Jangan menduplikasi atau mengganti storyboard, prompt, komposisi, kamera, transisi, maupun detail visual utama.
 - Jangan menambah gerakan atau objek baru yang mengubah fakta, konteks, atau makna adegan.
-- Jika terjadi perbedaan visual, `arahan-video.md` menjadi sumber utama.
+- Jika terjadi perbedaan visual, `_` menjadi sumber utama.
 - Tidak ada dialog tambahan atau narasi baru di luar `naskah-voice.md`.
 
 ## Keluaran yang diharapkan
 
 - Arahan animasi per adegan dalam format terstruktur.
 - Musik latar, ambience, SFX umum, sinkronisasi, dan mixing per adegan.
-- Prinsip gerak objek/karakter yang konsisten dengan `arahan-video.md`.
+- Prinsip gerak objek/karakter yang konsisten dengan `_`.
 - (a) Video animasi per adegan sesuai arahan (prioritas 3D).\n- (b) Kode Python (procedural/FFmpeg) untuk render/generate.\n- (c) Skill/panduan yang dapat digunakan ulang untuk topik serupa.\n- Status: draft, menunggu persetujuan pengguna sebelum generate.

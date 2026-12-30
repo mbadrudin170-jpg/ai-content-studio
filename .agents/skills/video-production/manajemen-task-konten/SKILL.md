@@ -126,7 +126,7 @@ Gunakan status: `BELUM DIMULAI`, `SEDANG DIKERJAKAN`, `PERLU AUDIT`, `GAGAL`, `T
 
 **Tujuan:** menerjemahkan naskah final menjadi storyboard tertulis.
 
-**Fungsi:** susun arahan-video.md berdasarkan naskah final, termasuk urutan adegan, fungsi visual, subjek/aksi, lokasi/properti, kamera, transisi, kontinuitas, dan batas fakta.
+**Fungsi:** susun \_ berdasarkan naskah final, termasuk urutan adegan, fungsi visual, subjek/aksi, lokasi/properti, kamera, transisi, kontinuitas, dan batas fakta.
 
 **Selesai jika:** storyboard tertulis tersedia sesuai kebutuhan visual.
 
@@ -134,7 +134,7 @@ Gunakan status: `BELUM DIMULAI`, `SEDANG DIKERJAKAN`, `PERLU AUDIT`, `GAGAL`, `T
 
 **Tujuan:** melengkapi storyboard dengan rencana gerak dan audio adegan.
 
-**Fungsi:** susun arahan-video.md sebagai pelengkap storyboard, termasuk gerak, musik, ambience, SFX, sinkronisasi, dan mixing.
+**Fungsi:** susun \_ sebagai pelengkap storyboard, termasuk gerak, musik, ambience, SFX, sinkronisasi, dan mixing.
 
 **Selesai jika:** arahan animasi/audio tertulis tersedia.
 

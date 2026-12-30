@@ -1,6 +1,6 @@
 # Arahan Animasi — Mengapa Air Tidak Membasahi Daun Talas
 
-> Catatan: File ini adalah referensi/skill fleksibel, bukan aturan mutlak. Penyesuaian gerakan, timing, dan detail diperbolehkan selama tetap selaras dengan `arahan-video.md` dan tidak merusak konsistensi visual.
+> Catatan: File ini adalah referensi/skill fleksibel, bukan aturan mutlak. Penyesuaian gerakan, timing, dan detail diperbolehkan selama tetap selaras dengan `_` dan tidak merusak konsistensi visual.
 
 ## Prinsip gerak
 

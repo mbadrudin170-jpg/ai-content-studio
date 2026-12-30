@@ -12,7 +12,7 @@ Jalankan hanya jika pengguna secara eksplisit meminta pembuatan atau pemeliharaa
 
 1. Baca `AGENTS.md`, `README.md`, `MEMORI.md` bila tersedia, serta skill dan command relevan.
 2. **Naskah:** tentukan brief, riset dan verifikasi klaim, susun kerangka, tulis dan revisi naskah sampai final. Simpan hanya ucapan ke `naskah.md`.
-3. **Arahan video:** setelah naskah final, susun `arahan-video.md` dengan storyboard, kontinuitas, timing perkiraan, dan kutipan voice dari naskah.
+3. **Arahan video:** setelah naskah final, susun `_` dengan storyboard, kontinuitas, timing perkiraan, dan kutipan voice dari naskah.
 4. **Input voice:** siapkan file input per provider di `arahan-voice/`. File hanya narasi final + tag TTS resmi bila diperlukan; tanpa heading, metadata, instruksi teknis, JSON, contoh, arahan visual/musik/editing. Sebelum menyusun, gunakan daftar tag provider yang relevan. Jangan mengarang tag.
 5. **Generate dan editing:** generate voice dan visual, sinkronkan, edit video panjang master sesuai instruksi pengguna. Simpan media di luar repository. Jika ada renderer, simpan kode sumbernya sebagai teks di repository sesuai cakupan permintaan.
 6. Simpan sumber di `riset-sumber.md` dan kerangka di `kerangka.md` bila diperlukan.

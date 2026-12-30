@@ -1,5 +1,5 @@
 ---
-description: Membantu merancang elemen gerak dan animasi 3D/2.5D per adegan pada arahan-video.md
+description: Membantu merancang elemen gerak dan animasi 3D/2.5D per adegan pada _
 agent: code
 ---
 
@@ -7,26 +7,26 @@ agent: code
 
 ## Tujuan dan batas tugas
 
-Membantu merancang elemen gerak dan animasi 3D atau 2.5D per adegan pada file `arahan-video.md` untuk YouTube Shorts. Command ini hanya berkaitan dengan desain animasi visual per adegan; tidak menambahkan klaim atau detail yang tidak didukung naskah dan riset.
+Membantu merancang elemen gerak dan animasi 3D atau 2.5D per adegan pada file `_` untuk YouTube Shorts. Command ini hanya berkaitan dengan desain animasi visual per adegan; tidak menambahkan klaim atau detail yang tidak didukung naskah dan riset.
 
 ## Prasyarat dan skill wajib
 
-1. Baca `AGENTS.md`, `README.md`, dan file `arahan-video.md` target.
+1. Baca `AGENTS.md`, `README.md`, dan file `_` target.
 2. Baca semua file yang ada di folder `.agents/skills/referensi-github/` untuk memahami skill referensi proyek yang tersedia (termasuk `SKILL.md`, scripts, references, dan file pendukung di setiap subfolder skill).
-4. Jika topik memuat fakta/berita/sejarah/sains/angka/klaim, pastikan `naskah.md` sudah ditandai `NASKAH_FINAL` dan riset telah diverifikasi.
+3. Jika topik memuat fakta/berita/sejarah/sains/angka/klaim, pastikan `naskah.md` sudah ditandai `NASKAH_FINAL` dan riset telah diverifikasi.
 
 ## Menentukan folder target dan file
 
 1. Gunakan path folder topik yang disebut pengguna atau dapat dipastikan dari konteks terakhir.
-2. Target file: `video_short/<kategori>/<slug-topik>/generate-video/arahan-video.md`.
-3. Pastikan file `arahan-video.md` sudah ada. Jika belum, ajukan satu pertanyaan dan berhenti.
-4. Baca seluruh isi `arahan-video.md` sebelum memberikan rekomendasi animasi.
+2. Target file: `video_short/<kategori>/<slug-topik>/generate-video/_`.
+3. Pastikan file `_` sudah ada. Jika belum, ajukan satu pertanyaan dan berhenti.
+4. Baca seluruh isi `_` sebelum memberikan rekomendasi animasi.
 
 ## Langkah kerja
 
 1. Minta pengguna menyebutkan adegan mana yang ingin direvisi atau ditambahkan elemen animasinya, dan sebutkan fungsi adegan (`[HOOK]`, `[KONTEKS]`, `[REVEAL]`, `[RE-HOOK]`, `[MINI-PAYOFF]`, `[BUKTI]`, atau `[PAYOFF-UTAMA]`).
 2. Minta pengguna memberikan referensi visual atau deskripsi gerak yang diinginkan untuk adegan tersebut.
-3. Susun instruksi animasi 3D atau 2.5D per adegan sesuai pola `arahan-video.md`:
+3. Susun instruksi animasi 3D atau 2.5D per adegan sesuai pola `_`:
    - Penanda fungsi adegan sesuai urutan narasi.
    - `# Kutipan narasi:` teks persis dari `naskah.md`, tanpa parafrase.
    - `# Arahan visual:` daftar bullet instruksi visual 3D/2.5D yang mencakup lingkungan, objek, material, tekstur, pencahayaan, kamera, gerak objek, simulasi, dan transisi.
@@ -36,17 +36,17 @@ Membantu merancang elemen gerak dan animasi 3D atau 2.5D per adegan pada file `a
 
 ## Batas tindakan dan persetujuan
 
-- Hanya boleh mengubah file `arahan-video.md`.
+- Hanya boleh mengubah file `_`.
 - Tidak boleh menambah, mengubah, memparafrasekan, atau meringkas narasi voice di `naskah.md`.
 - Tidak boleh menambahkan klaim atau detail visual yang tidak didukung naskah dan riset.
-- Tidak boleh menempelkan file gambar ke `arahan-video.md`; gunakan path aset saja.
+- Tidak boleh menempelkan file gambar ke `_`; gunakan path aset saja.
 - Tidak boleh mengatur musik, ambience, SFX, sinkronisasi, dan mixing (terjadi di arahan animasi terpisah).
-- Setiap perubahan pada `arahan-video.md` hanya dilakukan setelah pengguna menyetujui rekomendasi animasi yang diajukan.
+- Setiap perubahan pada `_` hanya dilakukan setelah pengguna menyetujui rekomendasi animasi yang diajukan.
 - Jangan commit, push, merge, atau memicu workflow GitHub Actions.
 
 ## Penanganan kegagalan
 
-- Jika `arahan-video.md` belum ada, hentikan dan minta pengguna untuk membuatnya terlebih dahulu.
+- Jika `_` belum ada, hentikan dan minta pengguna untuk membuatnya terlebih dahulu.
 - Jika `naskah.md` belum ditandai `NASKAH_FINAL`, hentikan dan minta konfirmasi pengguna.
 - Jika input pengguna tidak cukup jelas, ajukan satu pertanyaan klarifikasi dan berhenti.
 
@@ -58,4 +58,4 @@ Membantu merancang elemen gerak dan animasi 3D atau 2.5D per adegan pada file `a
 
 ## Format laporan
 
-Tampilkan path `arahan-video.md`, adegan yang direvisi, fungsi adegan, ringkasan instruksi animasi yang ditambahkan/diubah, dan konfirmasi persetujuan pengguna sebelum perubahan disimpan.
+Tampilkan path `_`, adegan yang direvisi, fungsi adegan, ringkasan instruksi animasi yang ditambahkan/diubah, dan konfirmasi persetujuan pengguna sebelum perubahan disimpan.

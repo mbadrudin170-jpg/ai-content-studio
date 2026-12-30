@@ -53,7 +53,7 @@ Adegan 1 (pembuka), 11 (upacara dimulai), 12 (Soekarno membaca), 13 (isi inti na
 
 ### Catatan produksi
 
-Narasi memakai ejaan modern. Dokumen sejarah di layar memakai ejaan asli sesuai sumber; jangan menyatakan transkripsi modern identik dengan dokumen asli. Kutipan pada `arahan-video.md` harus sama persis dengan naskah.
+Narasi memakai ejaan modern. Dokumen sejarah di layar memakai ejaan asli sesuai sumber; jangan menyatakan transkripsi modern identik dengan dokumen asli. Kutipan pada `_` harus sama persis dengan naskah.
 
 ## Episode 2 — Sebelum 17 Agustus: Kekalahan Jepang dan Dua Pendapat
 

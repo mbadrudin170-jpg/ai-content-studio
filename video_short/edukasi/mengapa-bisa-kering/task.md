@@ -34,8 +34,8 @@ Status menggambarkan penyelesaian pekerjaan dokumen/keputusan sesuai kriteria sk
 | `T04` | Draf, rekomendasi, dan audit naskah master | **SELESAI** | naskah.md final memuat hook, konteks, reveal, eskalasi, bukti, dan penutup.                                          |
 | `T05` | Konsep audio dan keputusan voice           | **SELESAI** | konsep-audio.md memuat kebutuhan suara dan arahan pembawaan topik.                                                   |
 | `T06` | Penyiapan input TTS                        | **SELESAI** | Input TTS Google AI Studio dan ElevenLabs disiapkan; catatan sebelumnya menyatakan narasi sinkron dengan master.     |
-| `T07` | Penyusunan storyboard                      | **SELESAI** | templates/00-umum.md, scene.md, parameter.md, status.md disiapkan sebagai storyboard tertulis sesuai template.  |
-| `T08` | Penyusunan arahan animasi/audio            | **SELESAI** | templates/scene.md dan parameter.md disiapkan sebagai arahan gerak dan audio pendukung sesuai template.         |
+| `T07` | Penyusunan storyboard                      | **SELESAI** | templates/00-umum.md, scene.md, parameter.md, status.md disiapkan sebagai storyboard tertulis sesuai template.       |
+| `T08` | Penyusunan arahan animasi/audio            | **SELESAI** | templates/scene.md dan parameter.md disiapkan sebagai arahan gerak dan audio pendukung sesuai template.              |
 | `T16` | Metadata publikasi                         | **SELESAI** | metadata-publikasi.md dan caption-draf.md disiapkan; posisi caption Shorts mengikuti standar 30–40% bagian terbawah. |
 
 ## Aturan Status
@@ -77,7 +77,7 @@ Produksi media, editing, caption final, dan publikasi dilakukan terpisah sesuai 
 - Pindahkan `generate-video/00-umum.md`, `generate-video/scene.md`, `generate-video/parameter.md`, `generate-video/status.md` ke `templates/` sesuai aturan skill `desain-animasi` (templates: `templates/00-umum.md`, `templates/scene.md`, `templates/parameter.md`, `templates/status.md`).
 - Update referensi di `templates/scene.md` (baris 3, 104): `00-umum.md` → `templates/00-umum.md`, `parameter.md` → `templates/parameter.md`.
 - Update referensi di `task.md` (baris 37-38, 61-64): `generate-video/` → `templates/`.
-- Folder `generate-video/` sekarang kosong dan tidak digunakan; `arahan-video.md` tidak ada di topik ini.
+- Folder `generate-video/` sekarang kosong dan tidak digunakan; `_` tidak ada di topik ini.
 
 ## Catatan sinkronisasi — 28 Desember 2026
 

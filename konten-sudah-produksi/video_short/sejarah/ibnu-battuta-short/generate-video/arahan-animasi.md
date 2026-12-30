@@ -2,7 +2,7 @@
 
 ## Berkas adalah Prompt untuk Claude AI
 
-Berkas ini disusun sebagai prompt untuk Claude AI: instruksi langsung, terstruktur, dan dapat dijalankan, melengkapi `arahan-video.md` dengan perilaku gerak objek, musik latar, ambience, SFX umum, sinkronisasi, dan mixing per adegan, tanpa menggeser pemicu SFX terikat narasi yang sudah dicatat di `arahan-video.md`. Setiap prompt menyertakan informasi format/ukuran layar (vertikal 9:16 untuk YouTube Shorts) agar Claude tahu orientasi yang harus dibuat. Hindari kalimat ambigu; gunakan spesifikasi audio dan gerak yang dapat dieksekusi langsung. Pemicu SFX terikat narasi tidak boleh dipindahkan dari `arahan-video.md`; di sini hanya menjelaskan realisasi teknisnya dan merujuk titik pemicu yang sudah ada.
+Berkas ini disusun sebagai prompt untuk Claude AI: instruksi langsung, terstruktur, dan dapat dijalankan, melengkapi `_` dengan perilaku gerak objek, musik latar, ambience, SFX umum, sinkronisasi, dan mixing per adegan, tanpa menggeser pemicu SFX terikat narasi yang sudah dicatat di `_`. Setiap prompt menyertakan informasi format/ukuran layar (vertikal 9:16 untuk YouTube Shorts) agar Claude tahu orientasi yang harus dibuat. Hindari kalimat ambigu; gunakan spesifikasi audio dan gerak yang dapat dieksekusi langsung. Pemicu SFX terikat narasi tidak boleh dipindahkan dari `_`; di sini hanya menjelaskan realisasi teknisnya dan merujuk titik pemicu yang sudah ada.
 
 ## 1. Prinsip Animasi
 
@@ -34,7 +34,7 @@ Berkas ini disusun sebagai prompt untuk Claude AI: instruksi langsung, terstrukt
 - Gunakan musik latar yang mendukung suasana dokumenter sejarah tanpa mendominasi narasi.
 - Tambahkan ambience seperlunya agar lingkungan terasa hidup.
 - Gunakan sound effect hanya ketika memiliki fungsi yang jelas.
-- SFX yang terikat pada ucapan tertentu mengikuti pemicu dan timing yang ditentukan dalam `arahan-video.md`. File ini hanya mengatur realisasi teknisnya.
+- SFX yang terikat pada ucapan tertentu mengikuti pemicu dan timing yang ditentukan dalam `_`. File ini hanya mengatur realisasi teknisnya.
 - Atur volume, fade in, fade out, dan transisi audio agar terdengar alami.
 - Hindari penggunaan efek suara berlebihan atau yang tidak sesuai periode sejarah.
 
