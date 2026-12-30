@@ -363,19 +363,6 @@ Saat kamera menunduk tepat di sumbu tengah sumur, hindari Gimbal Lock atau putar
 - Alternatifnya, atur sumbu Up pada Track To ke arah Y sesuai orientasi kamera.
 - Verifikasi implementasinya pada Blender 5.3.1 sebelum digunakan.
 
-## Konflik arahan gerak yang perlu diselesaikan
-
-Pada spesifikasi H2 terdapat instruksi tambahan:
-
-- Kamera naik dari dasar sumur ke atas.
-- Pandangan tetap lurus ke depan selama naik.
-- Setelah berada di atas, kamera diputar untuk menghadap ke bawah.
-- Kamera kemudian turun kembali melalui bukaan sumur.
-
-Urutan ini bertentangan dengan lintasan utama SHOT H-S01, yang mengarahkan kamera turun menuju dasar lalu bergerak keluar melalui cutaway.
-
-**Status:** belum menjadi bagian dari lintasan kamera utama. Jangan mengimplementasikan gerakan naik dan turun tambahan tersebut sebelum keputusan final dibuat.
-
 ---
 
 # BEAT H2 — Sumur Tetap Kering
