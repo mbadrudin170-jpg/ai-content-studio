@@ -187,7 +187,7 @@ Setiap Shot wajib mencakup: Beat yang dicakup, tipe shot, komposisi dan kamera, 
 - Jangan menempelkan file gambar ke `arahan-video.md`; gunakan path aset saja.
 - Mengatur musik, ambience, SFX umum, realisasi teknis SFX, sinkronisasi, dan mixing per adegan; narasi harus tetap jelas dan tidak ditutupi elemen pendukung.
 - Jangan menggeser pemicu SFX terikat narasi dari arahan video.
-- Jangan menggunakan skill ini untuk `video_panjang/`; gunakan skill `arahan-video` untuk video panjang.
+- Jangan menggunakan skill ini untuk `video_panjang/`.
 
 ## Aturan wajib
 

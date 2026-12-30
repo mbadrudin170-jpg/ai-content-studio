@@ -1,6 +1,6 @@
 # Scene 01 — HOOK: Hujan Deras, Sumur Tetap Kering
 
-Ketentuan umum: `00-umum.md`. Angka: `parameter.md`.
+Ketentuan umum: `templates/00-umum.md`. Angka: `templates/parameter.md`.
 
 ## Tujuan Scene
 
@@ -101,7 +101,7 @@ Membangun kontras yang langsung terbaca: hujan deras sedang membasahi lingkungan
 
 # Scene 02 — REVEAL: Limpasan di Atas Permukaan
 
-Ketentuan umum: `00-umum.md`. Angka: `parameter.md`.
+Ketentuan umum: `templates/00-umum.md`. Angka: `templates/parameter.md`.
 
 ## Tujuan Scene
 

@@ -75,7 +75,7 @@ File `naskah.md` memiliki `Peta Struktur Cerita` berisi label dan rentang paragr
 
 ### 5. Tahap 2 — Pembuatan arahan video
 
-Gunakan skill `arahan-video` setelah naskah final tersedia. Tetapkan panduan karakter, lokasi, gaya, palet, properti, dan aturan kontinuitas. Pecah naskah menjadi bagian, adegan, dan klip yang dapat diproduksi. Variasikan shot, ilustrasi, diagram, demonstrasi, dan visual pendukung agar video panjang tidak monoton. Kutipan voice harus disalin persis dari naskah final. Tulis ke `generate-video/arahan-video.md` dengan pola `pola standar/generate-video/arahan-video.md`.
+Susun arahan video setelah naskah final tersedia. Tetapkan panduan karakter, lokasi, gaya, palet, properti, dan aturan kontinuitas. Pecah naskah menjadi bagian, adegan, dan klip yang dapat diproduksi. Variasikan shot, ilustrasi, diagram, demonstrasi, dan visual pendukung agar video panjang tidak monoton. Kutipan voice harus disalin persis dari naskah final. Tulis ke `generate-video/arahan-video.md` dengan pola `pola standar/generate-video/arahan-video.md`.
 
 ### 6. Tahap 3 — Analisis keselarasan
 
