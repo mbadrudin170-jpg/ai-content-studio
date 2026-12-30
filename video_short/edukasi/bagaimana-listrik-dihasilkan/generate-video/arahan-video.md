@@ -85,7 +85,13 @@ Turbin hanya berputar.
 
 [KONTEKS]
 
+# Kutipan narasi:
+
 Di pembangkit listrik tenaga uap, panas mengubah air menjadi uap. Uap mendorong bilah-bilah pada turbin, yaitu mesin yang berputar saat terkena aliran uap. Putaran turbin diteruskan lewat poros, yaitu batang yang menghubungkan turbin dengan generator. Generator mengubah gerakan itu menjadi listrik. Panasnya bisa berasal dari pembakaran bahan bakar atau reaksi nuklir di dalam reaktor.
+
+# Arahan visual:
+
+-
 
 [REVEAL]
 

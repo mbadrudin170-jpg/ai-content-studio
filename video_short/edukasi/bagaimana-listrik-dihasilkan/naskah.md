@@ -1,5 +1,7 @@
 ## Naskah Berstruktur
 
+NASKAH_FINAL
+
 [HOOK]
 
 Turbin hanya berputar. Tapi bagaimana putaran itu bisa berubah menjadi listrik yang menyalakan lampu di rumah kita?
