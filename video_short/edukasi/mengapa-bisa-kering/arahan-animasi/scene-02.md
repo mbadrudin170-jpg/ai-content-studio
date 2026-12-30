@@ -28,15 +28,15 @@ Memperlihatkan bahwa hujan yang mengenai permukaan tertutup seperti jalan berasp
 
 ## Material dan cahaya
 
-| Bagian                   | Warna (ID) | Roughness (ID) | Catatan                                                                             |
-| ------------------------ | ---------- | -------------- | ----------------------------------------------------------------------------------- |
-| Jalan beraspal tertutup  | WRN-08     | RGH-08         | Bump halus untuk tekstur butiran aspal, wetness meningkatkan kilau secara selektif  |
-| Air limpasan jalan       | WRN-09     | RGH-09         | Tanpa normal/bump, memantulkan langit mendung secara halus                          |
-| Kerb/trotoar             | WRN-10     | RGH-10         | —                                                                                   |
+| Bagian                   | Warna (ID) | Roughness (ID) | Catatan                                                                                |
+| ------------------------ | ---------- | -------------- | -------------------------------------------------------------------------------------- |
+| Jalan beraspal tertutup  | WRN-08     | RGH-08         | Bump halus untuk tekstur butiran aspal, wetness meningkatkan kilau secara selektif     |
+| Air limpasan jalan       | WRN-09     | RGH-09         | Tanpa normal/bump, memantulkan langit mendung secara halus                             |
+| Kerb/trotoar             | WRN-10     | RGH-10         | —                                                                                      |
 | Genteng Plentong Bulat   | WRN-11     | RGH-11         | Profil gelombang S, tidak menggunakan glazur atau kilap berlebihan, belang gelap alami |
-| Air di permukaan atap    | WRN-12     | RGH-12         | Permukaan relatif rata, tidak menembus atau merembes                                |
-| Lapisan pendukung jalan  | WRN-13     | RGH-13         | —                                                                                   |
-| Tanah konseptual cutaway | WRN-14     | RGH-14         | —                                                                                   |
+| Air di permukaan atap    | WRN-12     | RGH-12         | Permukaan relatif rata, tidak menembus atau merembes                                   |
+| Lapisan pendukung jalan  | WRN-13     | RGH-13         | —                                                                                      |
+| Tanah konseptual cutaway | WRN-14     | RGH-14         | —                                                                                      |
 
 - Cahaya: Sidelight/backlight lembut agar tetesan dan lapisan air terlihat. Langit hanya menjadi konteks atmosfer.
 - Larangan atmosfer: Hindari kabut tebal, glare berlebihan, dan color grade bencana. Gunakan volumetric tipis dan terbatas hanya jika membantu membaca hujan.

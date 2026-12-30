@@ -28,13 +28,13 @@ Memperlihatkan jalur pembangkitan yang tidak menggunakan turbin dan menjelaskan 
 
 ## Material dan cahaya
 
-| Bagian | Warna | Catatan |
-|--------|-------|---------|
-| Panel surya | Biru tua | Di atap rumah, sel-sel kecil terlihat |
-| Inverter | Abu-abu | Samping kanan panel, indikator cahaya kecil |
-| Rumah | Coklat kayak | Di bawah panel, jendela dan pintu sederhana |
-| Simbol arus | Kuning terang | Garis tebal dengan panah, satu arah dan bolak-balik |
-| Background langit | Biru netral | Langit terang di atas atap |
+| Bagian            | Warna         | Catatan                                             |
+| ----------------- | ------------- | --------------------------------------------------- |
+| Panel surya       | Biru tua      | Di atap rumah, sel-sel kecil terlihat               |
+| Inverter          | Abu-abu       | Samping kanan panel, indikator cahaya kecil         |
+| Rumah             | Coklat kayak  | Di bawah panel, jendela dan pintu sederhana         |
+| Simbol arus       | Kuning terang | Garis tebal dengan panah, satu arah dan bolak-balik |
+| Background langit | Biru netral   | Langit terang di atas atap                          |
 
 - Cahaya: Siang, terang dari atas, semua objek terlihat jelas, panel surya terang sebagai penerima cahaya matahari.
 

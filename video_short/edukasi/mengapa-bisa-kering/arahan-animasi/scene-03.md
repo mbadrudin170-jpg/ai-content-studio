@@ -28,12 +28,12 @@ Penonton memahami bahwa hujan yang jatuh di permukaan tanah tidak langsung menja
 
 ## Material dan cahaya
 
-| Bagian                 | Warna (ID) | Roughness (ID) | Catatan                                                                 |
-| ---------------------- | ---------- | -------------- | ----------------------------------------------------------------------- |
-| Tanah basah permukaan  | WRN-02     | RGH-02         | Coklat dengan berbagai nuansa, permukaan basah oleh hujan              |
-| Lapisan tanah dalam    | (baru)     | (baru)         | Coklat lebih gelap dari permukaan                                       |
-| Air di antara lapisan | ANI-01 | RGH-02 | Partikel sangat kecil dan jarang, bergerak perlahan, bukan aliran atau sungai |
-| CUTAWAY_TANAH          | WRN-07     | RGH-07         | Volume 3D dengan ketebalan nyata, coklat                                |
+| Bagian                | Warna (ID) | Roughness (ID) | Catatan                                                                       |
+| --------------------- | ---------- | -------------- | ----------------------------------------------------------------------------- |
+| Tanah basah permukaan | WRN-02     | RGH-02         | Coklat dengan berbagai nuansa, permukaan basah oleh hujan                     |
+| Lapisan tanah dalam   | (baru)     | (baru)         | Coklat lebih gelap dari permukaan                                             |
+| Air di antara lapisan | ANI-01     | RGH-02         | Partikel sangat kecil dan jarang, bergerak perlahan, bukan aliran atau sungai |
+| CUTAWAY_TANAH         | WRN-07     | RGH-07         | Volume 3D dengan ketebalan nyata, coklat                                      |
 
 - Cahaya: Dari atas seperti langit mendung agar permukaan tanah basah terlihat, tanpa gradasi dalam yang terlalu dramatis.
 - Larangan atmosfer: Tidak menggunakan volumetric tebal, tidak menggunakan glare atau glow berlebihan, tidak menggunakan color grade bencana.

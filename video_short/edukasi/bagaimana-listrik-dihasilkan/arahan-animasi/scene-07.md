@@ -28,13 +28,13 @@ Menyatukan perbedaan jalur pembangkitan dalam kesimpulan yang mudah diingat. Pen
 
 ## Material dan cahaya
 
-| Bagian | Warna | Catatan |
-|--------|-------|---------|
-| Panel surya | Biru tua | Di kiri, kerangka aluminium detail |
-| Turbin air | Abu-abu beton | Di tengah, generator detail |
-| Turbin angin | Abu-abu logam, berkilat | Di kanan, kabel dan tiang detail |
-| Lampu | Kuning hangat | Sudut kanan bawah, papan detail |
-| Background langit | Biru netral | Langit terang di atas semua sumber |
+| Bagian            | Warna                   | Catatan                            |
+| ----------------- | ----------------------- | ---------------------------------- |
+| Panel surya       | Biru tua                | Di kiri, kerangka aluminium detail |
+| Turbin air        | Abu-abu beton           | Di tengah, generator detail        |
+| Turbin angin      | Abu-abu logam, berkilat | Di kanan, kabel dan tiang detail   |
+| Lampu             | Kuning hangat           | Sudut kanan bawah, papan detail    |
+| Background langit | Biru netral             | Langit terang di atas semua sumber |
 
 - Cahaya: Siang, terang dari atas, semua objek terlihat jelas, lampu menyala terlihat kontras.
 

@@ -28,14 +28,14 @@ Memberi contoh proses pembangkitan yang mudah dibayangkan dan menjelaskan istila
 
 ## Material dan cahaya
 
-| Bagian | Warna | Catatan |
-|--------|-------|---------|
-| Boiler | Abu-abu logam polos, berkilat | Pipa utama terlihat, uap keluar dari atas |
-| Turbin | Abu-abu logam polos, berkilat | Bilah sederhana, kilat bergerak saat berputar |
-| Poros | Abu-abu logam polos, berkilat | Batang tengah, berputar konstan |
-| Generator | Abu-abu logam polos, berkilat | Casing dengan indikator listrik kuning menyala |
-| Sumber panas | Merah | Bentuk sederhana di belakang boiler |
-| Background ruang industri | Abu-abu gelap | Dinding beton, pipa di belakang |
+| Bagian                    | Warna                         | Catatan                                        |
+| ------------------------- | ----------------------------- | ---------------------------------------------- |
+| Boiler                    | Abu-abu logam polos, berkilat | Pipa utama terlihat, uap keluar dari atas      |
+| Turbin                    | Abu-abu logam polos, berkilat | Bilah sederhana, kilat bergerak saat berputar  |
+| Poros                     | Abu-abu logam polos, berkilat | Batang tengah, berputar konstan                |
+| Generator                 | Abu-abu logam polos, berkilat | Casing dengan indikator listrik kuning menyala |
+| Sumber panas              | Merah                         | Bentuk sederhana di belakang boiler            |
+| Background ruang industri | Abu-abu gelap                 | Dinding beton, pipa di belakang                |
 
 - Cahaya: Dari samping dengan bayangan, semua objek terlihat jelas dari depan.
 

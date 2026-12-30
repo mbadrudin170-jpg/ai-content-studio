@@ -28,13 +28,13 @@ Membangun rasa ingin tahu penonton tentang hubungan antara putaran turbin dan li
 
 ## Material dan cahaya
 
-| Bagian                     | Warna                                      | Catatan                                                                 |
-|----------------------------|--------------------------------------------|-------------------------------------------------------------------------|
-| Bilah turbin               | Abu-abu logam polos, berkilat              | Memantul cahaya saat berputar, kilat bergerak dengan bilah              |
-| Poros turbin               | Abu-abu logam                              | Terlihat di tengah bilah                                                |
-| Lampu                      | Kuning hangat                              | Menyala konstan, tidak berkedip                                         |
-| Papan lampu dan kabel      | Abu-abu gelap, hitam                       | Di sisi kanan turbin                                                    |
-| Background ruang industri  | Abu-abu gelap                              | Dinding beton, pipa, mesin besar terlihat bayang-bayang di belakang     |
+| Bagian                    | Warna                         | Catatan                                                             |
+| ------------------------- | ----------------------------- | ------------------------------------------------------------------- |
+| Bilah turbin              | Abu-abu logam polos, berkilat | Memantul cahaya saat berputar, kilat bergerak dengan bilah          |
+| Poros turbin              | Abu-abu logam                 | Terlihat di tengah bilah                                            |
+| Lampu                     | Kuning hangat                 | Menyala konstan, tidak berkedip                                     |
+| Papan lampu dan kabel     | Abu-abu gelap, hitam          | Di sisi kanan turbin                                                |
+| Background ruang industri | Abu-abu gelap                 | Dinding beton, pipa, mesin besar terlihat bayang-bayang di belakang |
 
 - Cahaya: Depan, terang, menyeluruh agar bilah turbin dan lampu terlihat jelas dari frame pertama.
 

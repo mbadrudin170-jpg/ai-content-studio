@@ -30,12 +30,12 @@ Istilah asing: gulungan kawat (kawat yang dililit membentuk lingkaran berulang),
 
 ## Material dan cahaya
 
-| Bagian | Warna | Catatan |
-|--------|-------|---------|
-| Gulungan kawat | Coklat keemasan (tembaga) | Berlapis, kawat terlihat jelas |
-| Magnet silinder | Abu-abu logam polos, berkilat | Berputar konstan, kilat bergerak |
-| Garis putih (medan magnet) | Putih terang | Bergerak mengikuti putaran magnet |
-| Background | Abu-abu netral | Tanpa detail tambahan |
+| Bagian                     | Warna                         | Catatan                           |
+| -------------------------- | ----------------------------- | --------------------------------- |
+| Gulungan kawat             | Coklat keemasan (tembaga)     | Berlapis, kawat terlihat jelas    |
+| Magnet silinder            | Abu-abu logam polos, berkilat | Berputar konstan, kilat bergerak  |
+| Garis putih (medan magnet) | Putih terang                  | Bergerak mengikuti putaran magnet |
+| Background                 | Abu-abu netral                | Tanpa detail tambahan             |
 
 - Cahaya: Depan, terang, semua objek terlihat jelas dari depan, garis putih kontras terhadap background.
 

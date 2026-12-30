@@ -28,12 +28,12 @@ Menunjukkan bahwa turbin dapat digerakkan oleh sumber aliran selain uap. Penonto
 
 ## Material dan cahaya
 
-| Bagian | Warna | Catatan |
-|--------|-------|---------|
-| Turbin air | Abu-abu beton | Roda besar di sungai, berputar konstan |
+| Bagian       | Warna                         | Catatan                                 |
+| ------------ | ----------------------------- | --------------------------------------- |
+| Turbin air   | Abu-abu beton                 | Roda besar di sungai, berputar konstan  |
 | Turbin angin | Abu-abu logam polos, berkilat | Menara dengan 3 bilah, berputar konstan |
-| Sungai | Biru cenderung netral | Air mengalir di sekitar turbin air |
-| Dataran | Abu-abu netral | Tanah di kanan turbin angin |
+| Sungai       | Biru cenderung netral         | Air mengalir di sekitar turbin air      |
+| Dataran      | Abu-abu netral                | Tanah di kanan turbin angin             |
 
 - Cahaya: Siang, terang dari atas, semua objek terlihat jelas.
 

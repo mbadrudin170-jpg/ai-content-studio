@@ -62,12 +62,14 @@ Urutan bahasan:
 Terapkan di setiap usulan. Angka teknis cukup ditulis di `parameter.md`.
 
 **Ukuran dan bentuk**
+
 - Semua objek memakai ukuran dunia nyata (meter), termasuk tetes air.
 - Tidak ada tepi setajam silet atau bidang sempurna: beri bevel,
   lengkung tidak rata, variasi ukuran dan arah.
 - Detail terbanyak di objek yang dekat kamera; latar cukup sederhana.
 
 **Material**
+
 - Gunakan material PBR. Kekasaran permukaan bervariasi karena sebab
   yang masuk akal (basah, gesekan, debu, usia), bukan noise acak.
 - Objek organik memakai tembus cahaya (daun, kulit, buah).
@@ -76,6 +78,7 @@ Terapkan di setiap usulan. Angka teknis cukup ditulis di `parameter.md`.
 - Skala tekstur sesuai ukuran asli; hindari pola berulang yang terlihat.
 
 **Cahaya**
+
 - Tentukan arah cahaya utama dulu, baru exposure. Setiap cahaya punya
   sumber yang masuk akal (matahari, langit, jendela, lampu).
 - Objek harus menempel: ada bayangan kontak.
@@ -84,6 +87,7 @@ Terapkan di setiap usulan. Angka teknis cukup ditulis di `parameter.md`.
 - Gunakan tampilan warna AgX agar sorotan tidak pecah.
 
 **Gerak**
+
 - Ikuti fisika: ada berat, percepatan, perlambatan, dan lengkungan.
   Tidak ada gerak linear yang kaku.
 - Sebab sebelum akibat: tetes menimpa → daun turun → memantul → tenang.
@@ -94,6 +98,7 @@ Terapkan di setiap usulan. Angka teknis cukup ditulis di `parameter.md`.
   fokus utama.
 
 **Kamera**
+
 - Bertingkah seperti kamera asli: lensa wajar (50-85 mm atau makro
   untuk dekat), gerak halus, ada awal dan akhir yang melambat.
 - Depth of field secukupnya; subjek utama selalu tajam.

@@ -28,14 +28,14 @@ Menjelaskan mengapa tegangan dinaikkan untuk pengiriman jauh lalu diturunkan seb
 
 ## Material dan cahaya
 
-| Bagian | Warna | Catatan |
-|--------|-------|---------|
-| Transformator naik | Abu-abu polos | Sisi kiri, menaikkan tegangan |
-| Kabel panjang | Abu-abu polos | Tengah layar, menghubungkan dua transformator |
-| Transformator turun | Abu-abu polos | Sisi kanan, menurunkan tegangan |
-| Rumah | Abu-abu polos | Ujung kanan, penerima listrik |
-| Simbol listrik | Kuning terang | Mengalir melalui kabel dari kiri ke kanan |
-| Background langit | Biru netral | Langit terang di atas jaringan |
+| Bagian              | Warna         | Catatan                                       |
+| ------------------- | ------------- | --------------------------------------------- |
+| Transformator naik  | Abu-abu polos | Sisi kiri, menaikkan tegangan                 |
+| Kabel panjang       | Abu-abu polos | Tengah layar, menghubungkan dua transformator |
+| Transformator turun | Abu-abu polos | Sisi kanan, menurunkan tegangan               |
+| Rumah               | Abu-abu polos | Ujung kanan, penerima listrik                 |
+| Simbol listrik      | Kuning terang | Mengalir melalui kabel dari kiri ke kanan     |
+| Background langit   | Biru netral   | Langit terang di atas jaringan                |
 
 - Cahaya: Siang, terang dari atas, semua objek terlihat jelas, kabel panjang terlihat jelas di tengah layar vertikal.
 
