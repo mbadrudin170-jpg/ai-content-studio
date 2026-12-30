@@ -95,7 +95,22 @@ Di pembangkit listrik tenaga uap, panas mengubah air menjadi uap. Uap mendorong 
 
 [REVEAL]
 
-Pada salah satu jenis generator, magnet berputar di dekat gulungan kawat. Gulungan ini dibuat dengan melilitkan kawat berkali-kali. Pengaruh magnet di sekitarnya disebut medan magnet. Magnet saja belum menghasilkan arus. Listrik baru muncul saat magnet dan gulungan bergerak terhadap satu sama lain. Gerakan itu membuat medan magnet yang melewati gulungan berubah. Proses ini disebut induksi elektromagnetik.
+# Kutipan narasi:
+
+> Pada salah satu jenis generator, magnet berputar di dekat gulungan kawat. Gulungan ini dibuat dengan melilitkan kawat berkali-kali. Pengaruh magnet di sekitarnya disebut medan magnet. Magnet saja belum menghasilkan arus. Listrik baru muncul saat magnet dan gulungan bergerak terhadap satu sama lain. Gerakan itu membuat medan magnet yang melewati gulungan berubah. Proses ini disebut induksi elektromagnetik.
+
+# Arahan visual:
+
+- Lingkungan ruang dalam generator 3D: ruang industri, material logam dan isolasi, pencahayaan alami dari buka atas, ruang terbuka tanpa dinding backdrop vertikal.
+- Magnet sebagai objek 3D batang/silinder dengan kutub utara (N) dan selatan (S) yang terbaca, berputar pada sumbunya; tidak dipaksa menjadi silinder tunggal tanpa detail kutub.
+- Gulungan kawat sebagai kerucutan kawat 3D yang melilit berkali-kali, volume nyata, tekstur isolasi kawat terbaca, tidak dipersatukan menjadi bidang datar 2D.
+- Garis medan magnet 3D sebagai visualisasi konseptual dari kutub N menuju S, berubah densitas/arah saat melewati gulungan kawat; bukan petir, percikan listrik, atau efek energi futuristik.
+- Gerak magnet berputar terhadap gulungan kawat; gulungan kawat tetap dalam posisi relatif terhadap magnet yang berputar.
+- Kamera: close-up pada area magnet dan gulungan, dolly lembut mengikuti gerak putar magnet, hindari orbit atau rotasi kamera berlebihan.
+- Tidak ada petir, percikan listrik, ledakan, atau visual energi futuristik yang memberi kesan keliru tentang induksi elektromagnetik.
+- Tidak ada diagram 2D, gambar datar, footage, atau komposit foto sebagai pengganti adegan final 3D.
+- Semua objek, material, simulasi medan magnet, gerak magnet, dan kamera dibuat sebagai geometri dan animasi 3D Blender dengan gaya fotorealistik dan skala konsisten.
+- Format vertikal 9:16.
 
 [RE-HOOK]
 

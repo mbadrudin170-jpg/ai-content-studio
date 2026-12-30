@@ -118,7 +118,7 @@ Adegan wajib diurutkan sesuai fungsi narasi: hook, konteks, reveal, re-hook, min
 
 ## Langkah
 
-1. Baca `naskah.md` dan pastikan sudah ditandai `NASKAH_FINAL`.
+1. Baca `naskah.md` dan pastikan sudah ditandai `NASKAH_FINAL`. Penanda `NASKAH_FINAL` ditempatkan di baris 1, sebelum `## Naskah Berstruktur`, sebagai penanda bahwa naskah sudah final dan siap digunakan sebagai sumber kutipan narasi untuk setiap adegan.
 2. Susun header `## Naskah Berstruktur`.
 3. Untuk setiap adegan, tulis penanda fungsi (`[HOOK]`, `[KONTEKS]`, `[REVEAL]`, dst.).
 4. Di setiap adegan, tulis `# Kutipan narasi:` dengan teks persis dari `naskah.md`.
@@ -148,6 +148,7 @@ Adegan wajib diurutkan sesuai fungsi narasi: hook, konteks, reveal, re-hook, min
 - Semua hasil media (gambar, audio, animasi, render) disimpan di luar repository.
 - Berkas `arahan-video.md` wajib berupa prompt untuk Claude AI: instruksi langsung, terstruktur, dan dapat dijalankan, dengan informasi format/ukuran layar (vertikal 9:16 atau horizontal) agar Claude tahu orientasi yang harus dibuat.
 - Adegan 1 (Hook) wajib memiliki visual menarik pada detik 0–3 yang langsung relevan dengan isi hook naskah; dilarang visual statis, kosong, atau tidak berkaitan dengan hook.
+- Untuk adegan induksi elektromagnetik/generator, garis medan magnet adalah visualisasi konseptual 3D (garis dari kutub N menuju S); dilarang menggambarkannya sebagai petir, percikan listrik, atau efek energi futuristik.
 
 ```
 
