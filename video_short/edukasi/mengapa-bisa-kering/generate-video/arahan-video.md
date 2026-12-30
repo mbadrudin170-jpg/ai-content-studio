@@ -101,6 +101,24 @@ Urutan lintasan:
 
 Gerakan harus halus dan terarah. Hindari orbit penuh, shake, zoom mendadak, atau perpindahan kamera yang membuat orientasi ruang membingungkan. Bila lintasan kontinu tidak dapat diwujudkan tanpa menembus geometri, ubah desain bukaan cutaway—jangan menyelesaikan masalah dengan kamera menembus objek padat.
 
+## Spesifikasi Material per Scene (Hook)
+
+### H1 — Tanah Basah Luar Sumur
+- **Tanah liat basah (dinding sumur dan tepi mulut):** Base Color #8F4838, Roughness 0.40–0.50, Bump/Voronoi Strength 0.45–0.6 untuk tekstur butiran kasar. Tidak ada refleksi seperti kaca.
+- **Tanah halaman basah (luar sumur):** Base Color campuran #8F4838 dan #B57060, Roughness 0.30–0.45, bump halus untuk menunjukkan gundukan tanah.
+- **Permukaan air limpasan tipis (genangan):** Base Color #DFB9B0 hingga #C7998E (air lumpur kemerahan pucat), Roughness 0.02–0.05 (sangat rendah untuk memantulkan langit mendung), tanpa Normal/Bump (rata sempurna).
+- **Tepi lumpur basah (batas air-genangan):** Base Color #632A1E, Roughness 0.35–0.45.
+- **Masker genangan:** Noise Texture Scale 4.0, Detail 5.0, Roughness 0.55 + Color Ramp hitam di 0.42 dan putih di 0.52 sebagai faktor campuran antara tanah dan air melalui Mix Shader.
+
+### H2 — Dinding Sumur dan Dasar Kering
+- **Dinding tanah liat dalam sumur:** Base Color #8F4838 hingga #632A1E (gradasi gelap ke dalam shaft), Roughness 0.45–0.55, tanpa refleksi air.
+- **Dasar sumur kering:** Base Color #8F4838, Roughness 0.50–0.60, tekstur tanah liat kasar tanpa genangan atau refleksi air. Transisi halus ke dinding tanpa celah atau pemisahan.
+
+### H3 — Cutaway Tanah Dangkal dan Sisi Luar Sumur
+- **Tanah dangkal konseptual (cutaway):** Base Color campuran #8F4838 dan #B57060, Roughness 0.40–0.50, volume 3D dengan ketebalan nyata (bukan bidang gambar 2D).
+- **Sisi luar dinding sumur:** Sama dengan H1 tanah liat basah.
+- **Geometri cutaway:** Volume 3D dengan ketebalan, batas geometri tidak boleh ditutup oleh bidang datar 2D sebagai pengganti volume.
+
 ## Aset dan konstruksi 3D
 
 - Satu model sumur dengan dinding tanah liat dengan origin, skala, orientasi, dan identitas tetap.
@@ -224,6 +242,27 @@ Audio final belum tersedia. Gunakan pemicu frasa berikut, bukan timestamp atau f
 - Bagian bawah penampang tidak diperluas menjadi profil geologi; muka air tanah dan akuifer tetap ditahan.
 - Kamera pull-back dan arc kecil secukupnya agar hubungan permukaan dan lapisan di bawahnya terbaca. Tidak perlu orbit penuh.
 - Akhiri dengan aliran yang masih bergerak keluar frame sehingga adegan berikutnya dapat meneruskan perhatian menuju air yang benar-benar meresap.
+
+## Spesifikasi Material per Scene ([REVEAL])
+
+### R1 — Jalan Basah dan Limpasan
+- **Aspal jalan tertutup:** Base Color coklat abu-abu gelap, Roughness 0.50–0.65, bump halus untuk tekstur butiran aspal. Jangan membuatnya seperti kaca.
+- **Air limpaan tipis di permukaan jalan:** Base Color #DFB9B0 hingga #C7998E, Roughness 0.02–0.05, tanpa Normal/Bump (rata sempurna). Memantulkan langit mendung secara halus.
+- **Kerb/trotoar:** Base Color abu-abu kehitaman, Roughness 0.60–0.70.
+
+### R2 — Atap Miring dan Genteng
+- **Genteng Plentong Bulat / Profil Gelombang S:** Base Color terakota matte (merah bata–oranye kecokelatan), Roughness 0.45–0.55, tanpa glazur atau kilap berlebihan. Efek belang gelap alami pada sebagian permukaan.
+- **Air di atas permukaan atap:** Base Color #DFB9B0, Roughness 0.03, rata sempurna, mengikuti kemiringan atap tanpa merembes ke dalam material.
+
+### R3 — Close-up Aliran Permukaan
+- **Permukaan air tipis (jalan atau atap):** Sama dengan R1/R2 air limpaan—Base Color #DFB9B0, Roughness 0.02–0.05. Fokus pada bidang kontak air dengan material di bawahnya.
+- **Tekstur material dasar tetap terbaca melalui air**, air tidak menyelimuti seluruh permukaan hingga tidak terlihat tekstur.
+
+### R4 — Cutaway Jalan dan Lapisan Pendukung
+- **Lapisan permukaan jalan:** Base Color coklat abu-abu aspal, Roughness 0.50–0.65.
+- **Lapisan pendukung di bawah jalan:** Base Color abu-abu kehitaman, Roughness 0.55–0.65.
+- **Tanah konseptual di tepian:** Base Color #8F4838, Roughness 0.45–0.55.
+- **Air di atas permukaan:** Base Color #DFB9B0, Roughness 0.02–0.05, tetap berada di sisi atas permukaan, tidak menembus lapisan bawah.
 
 ### Transisi dan kesinambungan
 
