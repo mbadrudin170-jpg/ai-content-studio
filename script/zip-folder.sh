@@ -2,8 +2,9 @@
 #
 # zip-folder.sh - Membuat zip dari file naskah.md, kerangka.md, metadata-publikasi.md,
 #                 konsep-audio.md, generate-aistudio.md, isi folder template,
-#                 dan prompt-claude.md (root repo), lalu menyimpannya di konten-sudah-produksi.
-#                 Setelah zip selesai, otomatis diunduh via Cloud Shell bila tersedia.
+#                 dan prompt-claude.md (root repo), lalu menyimpannya di
+#                 konten-sudah-produksi. Setelah zip selesai, otomatis diunduh
+#                 via Cloud Shell bila tersedia.
 #
 # Penggunaan:
 #   ./script/zip-folder.sh
@@ -12,12 +13,13 @@
 # misalnya video_panjang/ibnbattuta. Hasil disimpan di:
 #   <root>/konten-sudah-produksi/<path-relatif-ke-folder>/<nama-folder>.zip
 #
-# File yang dizip:
+# File yang dizip (disesuaikan dengan konten folder target):
 #   - Semua file naskah.md, kerangka.md, metadata-publikasi.md, konsep-audio.md,
 #     dan generate-aistudio.md dalam folder target
-#   - Semua file dalam subfolder template
+#   - Semua file dalam subfolder arahan-animasi
 #   - prompt-claude.md dari root repository ( bila ada )
 #
+# Folder sumber tidak dipindah ke konten-sudah-produksi (melindungi arsip).
 # Jika nama zip sudah ada, script menambahkan timestamp agar tidak menimpa.
 
 set -euo pipefail
@@ -137,8 +139,8 @@ while IFS= read -r -d '' f; do
   FILES_TO_ZIP+=("$f")
 done < <(find "$TARGET" -name "generate-aistudio.md" -type f -print0 2>/dev/null)
 
-# Cari semua file dalam folder template
-GEN_VIDEO_DIR="$TARGET/template"
+# Cari semua file dalam folder arahan-animasi
+GEN_VIDEO_DIR="$TARGET/arahan-animasi"
 if [[ -d "$GEN_VIDEO_DIR" ]]; then
   while IFS= read -r -d '' f; do
     FILES_TO_ZIP+=("$f")
@@ -185,11 +187,8 @@ fi
 
 echo "Selesai: $OUTPUT"
 
-# Pindahkan folder sumber ke konten-sudah-produksi dengan path struktur sama
-if [[ -d "$TARGET" ]]; then
-  mv "$TARGET" "$DEST_PARENT/"
-  echo "Folder dipindah: $DEST_DIR"
-fi
+# Catatan: folder sumber tidak dipindah ke konten-sudah-produksi (melindungi arsip, lihat README.md:9).
+# Hasil zip disimpan di $OUTPUT dan dapat diunduh manual atau via cloudshell.
 
 # Unduh otomatis ke lokal melalui Cloud Shell bila perintah tersedia
 if command -v cloudshell >/dev/null 2>&1; then
