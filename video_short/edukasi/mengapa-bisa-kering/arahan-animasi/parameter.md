@@ -55,11 +55,13 @@ Status: T = tetap, C = contoh, A = asumsi, ? = belum diputuskan
 | WRN-12 | Air di permukaan atap      | #DFB9B0                                              |
 | WRN-13 | Lapisan pendukung jalan    | Abu-abu kehitaman                                    |
 | WRN-14 | Tanah konseptual cutaway   | #8F4838                                              |
-| WRN-15 | Langit dasar               | #0B1B33                                              |
-| WRN-16 | Bayangan awan              | #060B14                                              |
-| WRN-17 | Bidang awan terang         | #172A43                                              |
-| WRN-18 | Tepi awan                  | #243C5A                                              |
-| WRN-19 | Pantulan atmosfer dingin   | #314B68                                              |
+| WRN-15 | Langit dasar               | #5A7A8A                                              |
+| WRN-16 | Bayangan awan              | #1A2A3A                                              |
+| WRN-17 | Bidang awan terang         | #2A3A4A                                              |
+| WRN-18 | Tepi awan                  | #1A2A3A                                              |
+| WRN-19 | Pantulan atmosfer dingin   | #2A3A4A                                              |
+| WRN-20 | Genangan air di tanah      | #8B6B4F                                              |
+| WRN-21 | Kerikil tanah              | #2F2F2F                                              |
 
 ## Roughness
 
