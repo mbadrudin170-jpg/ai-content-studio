@@ -9,10 +9,10 @@ Status: T = tetap, C = contoh, A = asumsi, ? = belum diputuskan
 | CAM-01 | H-S01 | Posisi awal (X, Y, Z)  | (-4.0, -5.0, 0.4)  | T      |
 | CAM-02 | H-S01 | Posisi akhir (X, Y, Z) | (0.0, 0.0, -2.2)   | T      |
 | CAM-03 | H-S01 | Lensa                  | 24 mm              | T      |
-| CAM-04 | R-S01 | Posisi awal (X, Y, Z)  | (tidak ditentukan) | ?      |
-| CAM-05 | R-S02 | Posisi awal (X, Y, Z)  | (tidak ditentukan) | ?      |
-| CAM-06 | R-S03 | Posisi awal (X, Y, Z)  | (tidak ditentukan) | ?      |
-| CAM-07 | R-S04 | Posisi awal (X, Y, Z)  | (tidak ditentukan) | ?      |
+| CAM-04 | R-S01 | Posisi awal (X, Y, Z)  | (-3.0, -3.0, 0.3)   | T      |
+| CAM-05 | R-S02 | Posisi awal (X, Y, Z)  | (4.0, 0.0, 3.0)     | T      |
+| CAM-06 | R-S03 | Posisi awal (X, Y, Z)  | (1.0, -1.0, 0.2)    | T      |
+| CAM-07 | R-S04 | Posisi awal (X, Y, Z)  | (-2.0, -1.0, -0.5)  | T      |
 
 ## Ukuran objek
 
@@ -23,6 +23,15 @@ Status: T = tetap, C = contoh, A = asumsi, ? = belum diputuskan
 | UKR-03 | Kamera (fase 2) | Posisi Z          | 1.3–1.5 m   | T      |
 | UKR-04 | Kamera (fase 4) | Posisi Z akhir    | -2.2 m      | T      |
 | UKR-05 | Tanah           | Displace strength | 0.02–0.05 m | T      |
+| UKR-08 | Jalan beraspal  | Panjang           | 5.0 m       | T      |
+| UKR-09 | Jalan beraspal  | Lebar             | 3.0 m       | T      |
+| UKR-10 | Jalan beraspal  | Ketebalan         | 0.2 m       | T      |
+| UKR-11 | Atap miring     | Panjang           | 4.0 m       | T      |
+| UKR-12 | Atap miring     | Lebar             | 3.0 m       | T      |
+| UKR-13 | Atap miring     | Tinggi puncak     | 3.0 m       | T      |
+| UKR-14 | Kerb/trotoar    | Tinggi            | 0.15 m      | T      |
+| UKR-15 | Lisplang/talang | Panjang           | 4.0 m       | T      |
+| UKR-16 | CUTAWAY_JALAN   | Kedalaman         | 1.0 m       | T      |
 
 ## Koordinat kamera dan objek
 
@@ -37,6 +46,12 @@ Status: T = tetap, C = contoh, A = asumsi, ? = belum diputuskan
 | UKR-04 | Tanah halaman      | —     | —     | 0.0   | Permukaan tanah datar di sekitar sumur                     | T      |
 | UKR-05 | CUTAWAY_SOIL       | 1.5   | -2.0  | -1.0  | Volume tanah terpuka di sisi sumur untuk reveal            | T      |
 | UKR-06 | Rumah latar belakang | 0.0 | 4.0   | 0.5   | Di sisi belakang sumur, di atas tanah, tidak mencolok      | T      |
+| UKR-07 | Selokan              | -1.0| 3.0   | 0.0   | Di sisi kiri-belakang sumur, dekat rumah, saluran air      | T      |
+| UKR-08 | Jalan beraspal       | 0.0 | 0.0   | 0.0   | Panjang 5 m, lebar 3 m, di pusat Scene 02                  | T      |
+| UKR-09 | Atap miring          | 4.0 | 0.0   | 3.0   | Panjang 4 m, lebar 3 m, di samping jalan                   | T      |
+| UKR-10 | Kerb/trotoar         | —   | —     | 0.15  | Tinggi trotoar di tepi jalan                               | T      |
+| UKR-11 | Lisplang/talang      | —   | —     | —     | Di tepi atap, saluran air dari atap                        | T      |
+| UKR-12 | CUTAWAY_JALAN        | -2.0| 0.0   | -0.5  | Volume tanah terpuka di sisi jalan untuk reveal            | T      |
 
 ## Warna
 
@@ -68,6 +83,7 @@ Status: T = tetap, C = contoh, A = asumsi, ? = belum diputuskan
 | WRN-24 | Pintu rumah                | #8B4513                                              |
 | WRN-25 | Jendela rumah              | #2F2F2F                                              |
 | WRN-26 | Genteng rumah              | #A0522D                                              |
+| WRN-27 | Selokan                    | #3A3A3A                                              |
 
 ## Roughness
 
