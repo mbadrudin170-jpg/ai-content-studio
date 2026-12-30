@@ -7,10 +7,11 @@
 - Format: YouTube Shorts mandiri, vertikal 9:16
 - Folder: video_short/edukasi/mengapa-bisa-kering
 - **Peta task aktif:** T00–T08 dan T16. Produksi media, editing, dan publikasi berada di luar peta task.
-- **Terakhir diperbarui:** 28 Desember 2026 (Asia/Jakarta)
+- **Terakhir diperbarui:** 30 Desember 2026 (Asia/Jakarta)
 - **Status keseluruhan:** SELESAI
 - **Task berikutnya:** Tidak ada task dokumen yang tertunda. Pembuatan media, editing, dan publikasi dilakukan terpisah sesuai instruksi pengguna.
 - **Task terhambat:** Tidak ada hambatan dokumen yang tercatat.
+- **Audit akhir (30 Desember 2026):** riset-sumber.md, naskah.md, kerangka.md, dan metadata-publikasi.md diperiksa ulang. Semua klaim TERVERIFIKASI dengan sumber yang dibuka langsung. Naskah selaras dengan kerangka dan riset. Metadata lengkap (judul, deskripsi, 10 tag, 4 hashtag, kategori Pendidikan, playlist Edukasi terverifikasi di daftar-playlist.md:8). Tidak ada revisi dokumen yang diperlukan.
 
 ## Brief Singkat
 

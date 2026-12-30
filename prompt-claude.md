@@ -9,7 +9,7 @@ Buat video animasi 3D menggunakan Blender dengan ketentuan:
 - Wajib Blender 5.3.1 dengan Cycles, dan install dependensi yang dibutuhkan.
 - Prioritaskan kualitas atas kecepatan rendering; jangan mengorbankan kualitas untuk mempercepat render.
 - Sebelum membuat kode, tanyakan jika ada yang bingung.
-
+- tolong sesuaikan animasi nya agar menjadi realistis, dan menarik banyak penonton.
 **2. Rendering Google Colab**
 
 - Bagi frame menjadi beberapa bagian. Rentang berurutan, tidak tumpang tindih, tidak ada frame terlewat.
