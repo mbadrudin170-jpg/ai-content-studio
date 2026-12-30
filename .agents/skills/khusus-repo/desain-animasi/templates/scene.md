@@ -31,6 +31,8 @@ Ketentuan umum: `00-umum.md`. Angka: `parameter.md`.
 | ---------- | ---------- | -------------- | ----------- |
 | {{BAGIAN}} | {{WRN-..}} | {{RGH-..}}     | {{CATATAN}} |
 
+- Referensi nyata: {{FILE_ATAU_TAUTAN}}
+- Detail ketidaksempurnaan: {{GORESAN / DEBU / NODA / TIDAK_SIMETRIS}}
 - Cahaya: {{ARAH_DAN_KARAKTER}}
 - Larangan atmosfer: {{LARANGAN}}
 

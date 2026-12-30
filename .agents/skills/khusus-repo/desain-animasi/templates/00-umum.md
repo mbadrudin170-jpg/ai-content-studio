@@ -4,6 +4,7 @@
 
 - Format: {{PLATFORM}} {{RASIO}}
 - Gaya visual: {{GAYA_VISUAL}}
+- Tingkat realisme: {{fotorealistik / realistis ringan / stilisasi}}
 - Software: {{SOFTWARE_DAN_VERSI}}
 - FPS: {{FPS}}
 - Narasi master: {{FILE_NASKAH}} (kutip verbatim)

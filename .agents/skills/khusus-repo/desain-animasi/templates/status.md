@@ -8,6 +8,7 @@ Diperbarui: {{TANGGAL}}
 | ------------------------- | -------- | -------- |
 | Rancangan                 | [ ]      | [ ]      |
 | Referensi/model diperiksa | [ ]      | [ ]      |
+| Still material dan cahaya | [ ]      | [ ]      |
 | Implementasi              | [ ]      | [ ]      |
 | Preview gerak             | [ ]      | [ ]      |
 | QA visual                 | [ ]      | [ ]      |

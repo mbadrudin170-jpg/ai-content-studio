@@ -28,6 +28,17 @@ Status: T = tetap, C = contoh, A = asumsi, ? = belum diputuskan
 | ------ | ------------ | ------------- |
 | RGH-01 | {{MATERIAL}} | {{0,00–1,00}} |
 
+## Realisme
+
+| ID     | Parameter                 | Nilai                | Status |
+| ------ | ------------------------- | -------------------- | ------ |
+| REA-01 | Referensi nyata           | {{FILE_ATAU_TAUTAN}} | ?      |
+| REA-02 | Aperture (f-stop) / fokus | {{f/ .. , objek}}    | ?      |
+| REA-03 | Shutter motion blur       | 0,5                  | A      |
+| REA-04 | HDRI / arah matahari      | {{NAMA / derajat}}   | ?      |
+| REA-05 | Exposure                  | {{EV}}               | ?      |
+| REA-06 | Kamera                    | {{diam / dolly / handheld}} | ? |
+
 ## Render
 
 | ID     | Parameter | Nilai              |
