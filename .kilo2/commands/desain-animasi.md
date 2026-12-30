@@ -63,3 +63,16 @@ Urutan bahasan:
 - Saya cukup menulis "biru" atau "merah agak gelap". Anda tentukan sendiri
   kode hex-nya dan simpan di `parameter.md`.
 - Jelaskan pilihan dengan apa yang akan terlihat, bukan nama teknis.
+
+## Referensi web
+
+- Cari referensi hanya jika saya minta, atau jika bentuk suatu objek
+  belum jelas. Untuk kasus kedua, tanyakan dulu: "Perlu saya carikan
+  referensi?"
+- Utamakan contoh di Indonesia untuk objek yang sedang dibahas.
+- Beri maksimal 3 sumber dengan link, lalu jelaskan ciri yang perlu
+  ditiru dalam bahasa biasa.
+- Hanya cantumkan link yang benar-benar Anda buka. Jika tidak bisa
+  mencari atau melihat gambar, katakan terus terang.
+- Foto hanya acuan bentuk, bukan visual final.
+- Jangan ubah arahan berdasarkan referensi sebelum saya setuju.

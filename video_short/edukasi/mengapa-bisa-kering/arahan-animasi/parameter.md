@@ -67,6 +67,7 @@ Status: T = tetap, C = contoh, A = asumsi, ? = belum diputuskan
 | WRN-23 | Dinding rumah              | #D2B48C                                              |
 | WRN-24 | Pintu rumah                | #8B4513                                              |
 | WRN-25 | Jendela rumah              | #2F2F2F                                              |
+| WRN-26 | Genteng rumah              | #A0522D                                              |
 
 ## Roughness
 
