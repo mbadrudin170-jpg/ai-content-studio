@@ -94,13 +94,16 @@ Penonton harus memahami keanehan tersebut sebelum mendapatkan penjelasan ilmiahn
 
 ### Objek 3D utama
 
-- Satu model sumur dengan dinding tanah liat.
-- Tanah dan halaman dengan kemiringan untuk mendukung limpasan.
-- Bibir sumur berbentuk bulat sempurna.
-- Geometri dasar sumur.
-- Geometri cutaway tanah dangkal.
-- Tetesan hujan.
-- Percikan dan aliran air permukaan.
+• Satu model sumur dengan dinding tanah liat.
+• Dinding sumur langsung tertanam ke permukaan tanah tanpa ada cincin, rim, torus, atau undakan tambahan di dasar luar sumur.
+• Tanah dan halaman dengan kemiringan untuk mendukung limpasan, menggunakan mesh bersubdivisi tinggi (Subdivision Surface level 5–6 atau Adaptive Subdivision).
+• Displace Modifier fisik ringan pada permukaan tanah (tekstur Noise skala besar–sedang, kekuatan 0.02–0.05 m) untuk menciptakan kontur gundukan alami dan cekungan mikro tempat air mengumpul.
+• Pertemuan dinding luar sumur dan permukaan tanah menyatu secara organik mengikuti kontur tanah yang tidak rata.
+• Bibir sumur berbentuk bulat sempurna.
+• Geometri dasar sumur.
+• Geometri cutaway tanah dangkal.
+• Tetesan hujan.
+• Percikan dan aliran air permukaan.
 
 ### Identitas dan kontinuitas aset
 
@@ -142,54 +145,52 @@ Jangan memberi kesan bahwa semua air hujan otomatis masuk atau tidak pernah masu
 
 ### Tanah liat — Dinding sumur dan bibir sumur
 
-- Base Color: `#8F4838`.
-- Roughness: 0.40–0.50.
-- Bump/Voronoi Strength: 0.45–0.60.
-- Tekstur butiran tanah liat kasar.
-- Tidak memiliki refleksi seperti kaca.
+• Base Color: variasi #8F4838 dan #733628 melalui Noise Texture skala sedang agar warna tidak polos.
+• Roughness: variasi dinamis 0.40–0.55 (dikendalikan oleh Noise Texture, bukan angka tunggal).
+• Bump/Voronoi Strength: 0.45–0.60 dengan kombinasi Noise skala tinggi untuk tekstur butiran tanah liat kasar.
+• Tidak memiliki refleksi seperti kaca.
 
 ### Tanah halaman basah
 
-- Base Color campuran `#8F4838` dan `#B57060`.
-- Roughness: 0.30–0.45.
-- Bump halus untuk menunjukkan gundukan tanah.
-- Permukaan menunjukkan kelembapan.
+• Base Color (Multi-skala): Campuran #8F4838, #B57060, dan bintik gelap #3D1A12 menggunakan dua Noise Texture (skala 3.5 untuk area lembap/kering dan skala 45.0 untuk butiran pasir/kerikil halus).
+• Roughness dinamis: Jangan gunakan satu angka statis. Hubungkan Noise Texture (skala 4.0, Detail 6.0) melalui Color Ramp ke Roughness dengan rentang 0.08 (sangat basah di cekungan) hingga 0.55 (lembap-kasar di bagian menonjol) agar pantulan cahaya langit pecah secara alami.
+• Bump berlapis: Gabungkan dua Bump node—lapisan pertama menggunakan Noise skala 6.0 (Strength 0.25) untuk gundukan mikro, dan lapisan kedua menggunakan Voronoi + Noise skala 50.0 (Strength 0.40–0.50) untuk tekstur butiran tanah.
+
+### Tepi lumpur basah (Shader Mask, BUKAN Objek 3D)
+
+• Diterapkan hanya sebagai masker campuran shader langsung pada mesh tanah di sekitar dasar sumur (menggunakan Ambient Occlusion atau perhitungan jarak radial dari sumbu pusat sumur X=0, Y=0), dilarang membuat objek mesh atau cincin 3D terpisah.
+• Base Color: #4A1E15 hingga #632A1E dengan tepi transisi tidak rata (Noise distorsi skala 8.0).
+• Roughness: 0.15–0.30 (lebih basah dan gelap akibat cipratan air dari dinding sumur).
 
 ### Air limpasan tipis
 
-- Base Color: `#DFB9B0` hingga `#C7998E`.
-- Roughness: 0.02–0.05.
-- Tanpa Normal/Bump.
-- Permukaan relatif rata untuk memantulkan langit mendung.
-- Masker genangan menggunakan Noise Texture Scale 4.0, Detail 5.0, Roughness 0.55.
-- Color Ramp hitam pada 0.42 dan putih pada 0.52 sebagai faktor campuran tanah dan air melalui Mix Shader.
-
-### Tepi lumpur basah
-
-- Base Color: `#632A1E`.
-- Roughness: 0.35–0.45.
+• Base Color: #DFB9B0 hingga #C7998E (transparan/transmisif tipis atau Principled BSDF dengan Coat Weight tinggi dan warna dasar gelap agar menyatu dengan tanah di bawahnya).
+• Roughness: 0.02–0.05.
+• Riak hujan mikro: Bump sangat halus (Strength 0.02–0.04) menggunakan tekstur Voronoi skala besar (25.0–35.0) untuk mensimulasikan riak kecil akibat tetesan hujan.
+• Masker genangan alami: Kombinasikan posisi ketinggian permukaan tanah (Geometry → Position Z setelah Displace) dengan Noise Texture (Scale 4.0, Detail 5.0, Roughness 0.55) sehingga air mengumpul secara realistis di cekungan-cekungan rendah.
+• Color Ramp hitam pada 0.42 dan putih pada 0.52 sebagai faktor campuran tanah dan air melalui Mix Shader.
 
 ### Dinding tanah liat bagian dalam sumur
 
-- Base Color: `#8F4838` hingga `#632A1E`.
-- Roughness: 0.45–0.55.
-- Gradasi gelap menuju bagian dalam.
-- Tidak memiliki refleksi air.
+• Base Color: #8F4838 hingga #632A1E.
+• Roughness: 0.45–0.55.
+• Gradasi gelap menuju bagian dalam.
+• Tidak memiliki refleksi air.
 
 ### Dasar sumur kering
 
-- Base Color: `#8F4838`.
-- Roughness: 0.50–0.60.
-- Tekstur tanah liat kasar.
-- Tidak ada genangan atau refleksi air.
-- Terhubung secara halus dengan dinding sumur tanpa celah atau pemisahan.
+• Base Color: #8F4838 dengan variasi debu/tanah kering #A35C4B.
+• Roughness: 0.55–0.65.
+• Tekstur tanah liat kasar dan sedikit tidak rata.
+• Tidak ada genangan atau refleksi air.
+• Terhubung secara halus dengan dinding sumur tanpa celah atau pemisahan.
 
 ### Tanah dangkal cutaway
 
-- Base Color campuran `#8F4838` dan `#B57060`.
-- Roughness: 0.40–0.50.
-- Volume 3D dengan ketebalan nyata.
-- Bukan bidang gambar 2D.
+• Base Color campuran #8F4838, #632A1E, dan #B57060 dengan tekstur berlapis vertikal.
+• Roughness: 0.45–0.55.
+• Volume 3D dengan ketebalan nyata.
+• Bukan bidang gambar 2D.
 
 ### Sisi luar dinding sumur
 

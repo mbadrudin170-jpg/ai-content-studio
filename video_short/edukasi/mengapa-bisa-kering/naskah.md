@@ -1,3 +1,5 @@
+NASKAH_FINAL
+
 ## Naskah Berstruktur
 
 [HOOK]
