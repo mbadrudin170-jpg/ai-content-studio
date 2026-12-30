@@ -73,6 +73,7 @@ Tidak ada timestamp karena audio final belum diperiksa. Perubahan visual mengiku
 - Semakin dalam kamera turun, semakin terang bagian dasar sumur terlihat hingga dasar kering secara penuh terbaca.
 - Lintasan masuk melalui ruang terbuka sumur; kamera tidak memotong atau menembus dinding tanah liat.
 - Kamera turun dengan gerak terkendali pada sumbu sumur. Perubahan perspektif dinding harus membuat kedalaman terbaca, bukan menimbulkan kesan sumur tanpa batas.
+- Saat kamera naik dari dasar sumur ke atas, pandangan kamera tetap lurus kedepan; jangan memiringkan kamera ke atas atau ke bawah selama gerak naik berlangsung.
 - Dasar sumur memiliki permukaan kering yang terbaca melalui tekstur tanah liat dan tidak memiliki refleksi air atau genangan.
 - Dasar sumur menyatu dengan dinding tanah liat tanpa spasi, celah, atau pemisahan antar sisi dasar dengan dinding; transisi permukaan dasar ke dinding harus halus dan kontinu dalam satu geometri.
 - Tetesan hujan tidak perlu disimulasikan masuk ke shaft. Jangan memberi klaim bahwa tidak ada satu tetes pun dapat masuk ke sumur pada kondisi nyata.
@@ -92,12 +93,18 @@ Tidak ada timestamp karena audio final belum diperiksa. Perubahan visual mengiku
 
 Urutan lintasan:
 
-1. Low three-quarter view pada lingkungan hujan.
-2. Push-in menuju bibir sumur; pastikan bibir sumur tetap bulat utuh tanpa terpotong tepi frame selama gerak berlangsung.
-3. Descend melalui bukaan sumur hingga dekat dasar.
-4. Pull-back melalui bukaan cutaway yang telah dirancang pada geometri scene.
-5. Arc kecil ke samping untuk menampilkan sumur dan sebagian tanah dangkal.
-6. Hold pada frame akhir.
+1. Posisi Awal (Low Three-Quarter View, Beat H1): Kamera berada di posisi rendah di atas tanah basah (sekitar Z = 0.4 m), menyorot sumur dan langit mendung di belakangnya.
+2. Mendekat & Naik Melewati Bibir Sumur (Push-In & Rise Above Rim, Akhir H1 → Awal H2): Kamera meluncur maju sekaligus naik ke atas melampaui ketinggian bibir sumur (misalnya jika tinggi bibir sumur Z = 0.8 m, kamera naik hingga Z = 1.3–1.5 m tepat di atas pusat lubang).
+3. Menghadap Tegak Lurus ke Bawah (Tilt Down / Look Into Shaft, Awal H2): Tepat di atas mulut sumur, kamera menunduk menghadap lurus ke bawah (top-down view ke dalam lubang), menampilkan bibir sumur sebagai lingkaran utuh di pinggir bingkai dan bagian dalam lubang yang masih gelap.
+4. Meluncur Turun ke Dasar Sumur (Descend to Bottom, Tengah H2): Kamera meluncur turun vertikal tepat di sumbu tengah lubang sumur (X = 0, Y = 0), perlahan menyingkap dinding tanah liat dan dasar sumur kering hingga berhenti dekat dasar (misalnya Z = -2.2 m dari kedalaman 3.0 m).
+5. Mundur Keluar Lewat Bukaan Cutaway (Pull-Back Through Cutaway, Awal H3): Dari dekat dasar sumur, kamera bergerak mundur menyamping keluar melewati ruang irisan cutaway yang sudah terbuka.
+6. Bergeser Melengkung ke Samping (Arc, Tengah H3): Di luar sisi samping sumur, kamera bergerak melengkung sedikit untuk membingkai sumur berdampingan dengan lapisan tanah dangkal.
+7. Berhenti Sejenak (Hold, Akhir H3): Kamera diam di posisi akhir untuk menahan komposisi sebelum masuk ke adegan penjelasan berikutnya.
+
+Poin Teknis Penting di Blender Saat Kamera Menunduk Tegak Lurus (Tahap 3):
+
+• Hindari Gimbal Lock / Putaran Aneh pada Track To: Saat kamera berada tepat di sumbu tengah sumur (X = 0, Y = 0) dan menunduk tegak lurus (90° ke bawah), constraint Track To standar kadang berputar mendadak jika posisi kamera dan Target Empty berada pada koordinat X dan Y yang sama persis.
+• Solusinya: Beri sedikit selisih koordinat sangat kecil pada Target Empty (misalnya kamera di X = 0.0, Y = -0.02 dan Target Empty di X = 0.0, Y = 0.02), atau atur sumbu Up pada Track To ke arah Y agar kamera menunduk mulus tanpa berputar di tempat.
 
 Gerakan harus halus dan terarah. Hindari orbit penuh, shake, zoom mendadak, atau perpindahan kamera yang membuat orientasi ruang membingungkan. Bila lintasan kontinu tidak dapat diwujudkan tanpa menembus geometri, ubah desain bukaan cutaway—jangan menyelesaikan masalah dengan kamera menembus objek padat.
 
