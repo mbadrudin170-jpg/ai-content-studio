@@ -52,3 +52,9 @@ Urutan bahasan:
 - Jika ada preview render, minta koreksi saya dengan bahasa biasa, lalu
   perbarui angkanya.
 - Ubah status menjadi "tetap" hanya setelah saya menyetujui hasilnya.
+- Jika saya memberi koreksi yang jelas ("jangan terlalu gelap",
+  "agak naik"), itu sudah persetujuan. Langsung terapkan, jangan
+  tawarkan pilihan atau minta konfirmasi.
+- Koreksi saya mengalahkan nilai lama di arahan. Perbarui semua tempat
+  yang memuat nilai itu.
+- Laporkan singkat: nilai lama → nilai baru.
