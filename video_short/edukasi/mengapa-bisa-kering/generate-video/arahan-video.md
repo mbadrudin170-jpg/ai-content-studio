@@ -87,9 +87,9 @@ Penonton harus memahami keanehan tersebut sebelum mendapatkan penjelasan ilmiahn
 
 ### Lingkungan
 
-- Area halaman rumah.
+- Area halaman rumah .
 - Tanah atau halaman basah.
-- Satu sumur berdinding beton yang mulai terkelupas tapi bentuk lingkaran masihh tetap utuh.
+- Satu sumur berdinding beton yang mulai terkelupas tapi bentuk lingkaran masih tetap utuh.
 - Langit mendung dengan ruang luar yang terbuka.
 - Hujan deras .
 - Air limpasan tipis di permukaan tanah.
@@ -228,7 +228,7 @@ Palet merupakan titik awal. Jaga gradasi dan detail setelah pengaturan exposure.
 
 - Gunakan backlight atau sidelight secukupnya agar volume awan dan partikel hujan terbaca.
 - Hindari rim light berlebihan.
-- Pertahankan detail tanah liat dan tanah.
+- Pertahankan detail beton dan tanah.
 - Hindari frame terlalu gelap.
 - Bagian dalam sumur memiliki gradasi cahaya alami dari mulut menuju dasar.
 - Dasar sumur tetap harus terbaca.
@@ -258,7 +258,7 @@ Sumur harus sudah terlihat sebagai objek utama sehingga penonton dapat memahami 
 
 ## Visual dan aksi
 
-- Frame pertama sudah memperlihatkan halaman basah, hujan deras, dan satu sumur dengan dinding tanah liat.
+- Frame pertama sudah memperlihatkan halaman basah, hujan deras, dan satu sumur dengan dinding beton yang mulai terkelupas tapi bentuk lingkaran masih tetap utuh.
 - Tetesan hujan jatuh vertikal dengan sedikit pengaruh angin.
 - Percikan kecil muncul saat tetesan menghantam permukaan.
 - Air permukaan mengalir mengikuti kemiringan tanah menjauhi atau menyusuri area sumur.
@@ -329,10 +329,10 @@ Kamera meluncur turun secara vertikal tepat pada sumbu tengah sumur.
 - Sumbu pusat: X = 0, Y = 0.
 - Contoh kedalaman sumur: 3.0 m.
 - Posisi akhir kamera: sekitar Z = -2.2 m.
-- Dinding tanah liat terlihat semakin jelas.
+- Dinding beton terlihat semakin jelas.
 - Cahaya perlahan menembus dari mulut menuju bagian bawah.
 - Dasar sumur kering terlihat semakin terang dan jelas.
-- Kamera tidak menembus dinding tanah liat.
+- Kamera tidak menembus dinding beton.
 
 Perubahan cahaya harus terasa alami, bukan seperti lampu yang tiba-tiba dinyalakan.
 
@@ -347,7 +347,7 @@ Kamera tidak boleh melewati mesh tanah padat.
 Kamera bergerak melengkung sedikit untuk memperlihatkan:
 
 - Sisi luar sumur.
-- Dinding tanah liat.
+- Dinding beton.
 - Lapisan tanah dangkal.
 - Hubungan geometris sumur dengan lingkungan.
 
@@ -405,7 +405,7 @@ Dinding sumur tetap diam selama kamera bergerak.
 - Jangan membuat aliran hujan memenuhi shaft.
 - Tidak perlu menyimulasikan tetesan hujan masuk ke dalam sumur.
 - Jangan memberikan kesan tidak ada satu tetes pun dapat masuk ke sumur pada kondisi nyata.
-- Dasar sumur harus menyatu dengan dinding tanah liat tanpa celah atau pemisahan.
+- Dasar sumur harus menyatu dengan dinding beton tanpa celah atau pemisahan.
 - Kamera masuk dan bergerak di ruang terbuka sumur, bukan menembus dinding.
 
 ## Titik keluar Beat
@@ -469,10 +469,10 @@ Komposisi ini menjadi sambungan visual menuju Scene penjelasan berikutnya.
 
 ### Aset utama
 
-- Satu model sumur tanah liat yang dapat dipakai kembali.
+- Satu model sumur beton yang dapat dipakai kembali.
 - Halaman/tanah dengan kemiringan.
 - Geometri cutaway tanah dangkal.
-- Material tanah liat dan tanah basah.
+- Material beton dan tanah basah.
 - Air limpasan tipis.
 - Sistem hujan deterministik.
 - Percikan dan aliran permukaan.
