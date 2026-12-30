@@ -179,6 +179,10 @@ Setiap Shot wajib mencakup: Beat yang dicakup, tipe shot, komposisi dan kamera, 
 - Menyusun, memeriksa, atau merevisi `arahan-video.md` untuk topik `video_short/`.
 - Dalam alur produksi Shorts T07 (penyusunan storyboard).
 
+## Kebijakan Produksi — Tidak Ada File arahan-video.md
+
+File `arahan-video.md` tidak lagi dibuat di folder konten `video_short/` apa pun, baik topik baru maupun topik yang sudah ada. Semua file `arahan-video.md` yang sudah ada telah dihapus. Skill ini tidak memicu pembuatan file `arahan-video.md` baru. Desain animasi per adegan tidak lagi dilakukan melalui berkas `arahan-video.md`.
+
 ## Yang tidak dilakukan
 
 - Jangan menambahkan, mengubah, memparafrasekan, atau meringkas narasi voice.
