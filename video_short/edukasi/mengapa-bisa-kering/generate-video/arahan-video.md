@@ -91,15 +91,15 @@ Penonton harus memahami keanehan tersebut sebelum mendapatkan penjelasan ilmiahn
 - Tanah atau halaman basah.
 - Satu sumur berdinding beton yang mulai terkelupas tapi bentuk lingkaran masihh tetap utuh.
 - Langit mendung dengan ruang luar yang terbuka.
-- Hujan deras.
+- Hujan deras .
 - Air limpasan tipis di permukaan tanah.
 - Geometri tanah dangkal yang dapat diperlihatkan melalui cutaway.
 - menampilkan genangan air warna nya keruh.
 
 ### Objek 3D utama
 
-• Satu model sumur dengan dinding tanah liat.
-• Dinding sumur langsung tertanam ke permukaan tanah tanpa ada cincin, rim, torus, atau undakan tambahan di dasar luar sumur.
+• Satu model sumur dengan dinding beton yang mulai terkelupas tapi bentuk lingkaran masih tetap utuh.
+• Dinding beton sumur langsung tertanam ke permukaan tanah tanpa ada cincin, rim, torus, atau undakan tambahan di dasar luar sumur.
 • Tanah dan halaman dengan kemiringan untuk mendukung limpasan, menggunakan mesh bersubdivisi tinggi (Subdivision Surface level 5–6 atau Adaptive Subdivision).
 • Displace Modifier fisik ringan pada permukaan tanah (tekstur Noise skala besar–sedang, kekuatan 0.02–0.05 m) untuk menciptakan kontur gundukan alami dan cekungan mikro tempat air mengumpul.
 • Pertemuan dinding luar sumur dan permukaan tanah menyatu secara organik mengikuti kontur tanah yang tidak rata.
@@ -115,7 +115,7 @@ Sumur merupakan objek utama yang harus konsisten selama keseluruhan Scene.
 
 - Bentuk mulut sumur tidak berubah.
 - Diameter dan ketinggian bibir sumur tetap.
-- Dinding sumur tetap menggunakan material tanah liat.
+- Dinding sumur tetap menggunakan material beton.
 - Posisi dan orientasi sumur tidak berubah.
 - Dasar sumur tetap menyatu dengan dinding.
 - Geometri cutaway merupakan bagian dari lingkungan yang sama.
@@ -126,7 +126,7 @@ Sumur merupakan objek utama yang harus konsisten selama keseluruhan Scene.
 - Hujan deras yang tampak jelas.
 - Permukaan tanah basah.
 - Tetesan, percikan, dan limpasan permukaan.
-- Sumur berdinding tanah liat.
+- Sumur berdinding beton yang mulai terkelupas tapi bentuk lingkaran masih tetap utuh.
 - Bagian dalam sumur yang kering.
 - Dasar sumur tanpa genangan.
 - Sebagian dinding sumur dan lapisan tanah dangkal melalui cutaway.
@@ -147,11 +147,12 @@ Jangan memberi kesan bahwa semua air hujan otomatis masuk atau tidak pernah masu
 
 ## Material Scene 01
 
-### Tanah liat — Dinding sumur dan bibir sumur
+### Beton — Dinding sumur dan bibir sumur
 
-• Base Color: variasi #8F4838 dan #733628 melalui Noise Texture skala sedang agar warna tidak polos.
-• Roughness: variasi dinamis 0.40–0.55 (dikendalikan oleh Noise Texture, bukan angka tunggal).
-• Bump/Voronoi Strength: 0.45–0.60 dengan kombinasi Noise skala tinggi untuk tekstur butiran tanah liat kasar.
+• Base Color: abu-abu beton #7A7A7A hingga #5A5A5A dengan variasi terkelupas melalui Noise Texture skala sedang agar warna tidak polos.
+• Roughness: variasi dinamis 0.60–0.80 (dikendalikan oleh Noise Texture, bukan angka tunggal) untuk permukaan beton kasar dan tidak berlian.
+• Bump/Displacement: Strength 0.40–0.60 dengan kombinasi Noise skala tinggi untuk tekstur permukaan beton kasar dan area terkelupas.
+• Area terkelupas: tambahkan bintik-bintik gelap #3D2B1F dan retak kecil pada permukaan melalui masker Noise Texture untuk menunjukkan kerusakan permukaan beton.
 • Tidak memiliki refleksi seperti kaca.
 
 ### Tanah halaman basah
@@ -174,20 +175,20 @@ Jangan memberi kesan bahwa semua air hujan otomatis masuk atau tidak pernah masu
 • Masker genangan alami: Kombinasikan posisi ketinggian permukaan tanah (Geometry → Position Z setelah Displace) dengan Noise Texture (Scale 4.0, Detail 5.0, Roughness 0.55) sehingga air mengumpul secara realistis di cekungan-cekungan rendah.
 • Color Ramp hitam pada 0.42 dan putih pada 0.52 sebagai faktor campuran tanah dan air melalui Mix Shader.
 
-### Dinding tanah liat bagian dalam sumur
+### Dinding beton bagian dalam sumur
 
-• Base Color: #8F4838 hingga #632A1E.
-• Roughness: 0.45–0.55.
+• Base Color: #7A7A7A hingga #5A5A5A dengan area terkelupas.
+• Roughness: 0.60–0.80.
 • Gradasi gelap menuju bagian dalam.
 • Tidak memiliki refleksi air.
 
 ### Dasar sumur kering
 
-• Base Color: #8F4838 dengan variasi debu/tanah kering #A35C4B.
+• Base Color: #7A7A7A hingga #5A5A5A dengan variasi debu beton kering #A35C4B.
 • Roughness: 0.55–0.65.
-• Tekstur tanah liat kasar dan sedikit tidak rata.
+• Tekstur beton kasar dan sedikit tidak rata.
 • Tidak ada genangan atau refleksi air.
-• Terhubung secara halus dengan dinding sumur tanpa celah atau pemisahan.
+• Terhubung secara halus dengan dinding beton tanpa celah atau pemisahan.
 
 ### Tanah dangkal cutaway
 
@@ -198,7 +199,7 @@ Jangan memberi kesan bahwa semua air hujan otomatis masuk atau tidak pernah masu
 
 ### Sisi luar dinding sumur
 
-Menggunakan material tanah liat yang sama dengan bagian luar pada H1.
+Menggunakan material beton yang sama dengan bagian luar pada H1.
 
 ---
 
