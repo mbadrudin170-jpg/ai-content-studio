@@ -64,6 +64,9 @@ Status: T = tetap, C = contoh, A = asumsi, ? = belum diputuskan
 | WRN-20 | Genangan air di tanah      | #8B6B4F                                              |
 | WRN-21 | Kerikil tanah              | #2F2F2F                                              |
 | WRN-22 | Rumah latar belakang       | #4A3A2A                                              |
+| WRN-23 | Dinding rumah              | #D2B48C                                              |
+| WRN-24 | Pintu rumah                | #8B4513                                              |
+| WRN-25 | Jendela rumah              | #2F2F2F                                              |
 
 ## Roughness
 

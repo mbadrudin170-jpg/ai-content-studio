@@ -1,22 +1,22 @@
 # Parameter Produksi: Bagaimana Listrik Dihasilkan
 
-Status: T = tetap, C = contoh, A = asumsi, ? = belum diputuskan
+Status: T = tetap, C = contoh, A = tetap, ? = belum diputuskan
 
 ## Kamera
 
 | ID | Objek/kamera | X | Y | Z | Lensa | Arti dalam bahasa biasa | Status |
 |----|--------------|---|---|---|-------|-------------------------|--------|
-| CAM-01 | Kamera awal | 0 | -5 | 1 | 35 mm | Depan tengah, sedang, sedikit di atas turbin | asumsi |
-| CAM-02 | Kamera akhir zoom | 0 | -3.5 | 1.2 | 35 mm | Sedikit mendekat turbin setelah zoom | asumsi |
+| CAM-01 | Kamera awal | 0 | -5 | 1 | 35 mm | Depan tengah, sedang, sedikit di atas turbin | tetap |
+| CAM-02 | Kamera akhir zoom | 0 | -3.5 | 1.2 | 35 mm | Sedikit mendekat turbin setelah zoom | tetap |
 
 ## Ukuran objek
 
 | ID | Objek | X | Y | Z | Ukuran | Arti dalam bahasa biasa | Status |
 |----|-------|---|---|---|--------|-------------------------|--------|
-| UKR-01 | Turbin | 0 | 0 | 0 | Ø 3 m, tinggi 3 m | Pusat turbin di tengah ruang | asumsi |
-| UKR-02 | Lampu | 1.2 | -1 | 0.3 | 0,2 m | Sudut kanan bawah, di papan kecil | asumsi |
-| UKR-03 | Papan lampu | 1.2 | -0.5 | 0.5 | 0,5 × 0,3 m | Di sisi kanan turbin, menahan lampu | asumsi |
-| UKR-04 | Dinding belakang | 0 | 5 | 1 | Tinggi 4 m, lebar 6 m | Ruang industri di belakang turbin | asumsi |
+| UKR-01 | Turbin | 0 | 0 | 0 | Ø 3 m, tinggi 3 m | Pusat turbin di tengah ruang | tetap |
+| UKR-02 | Lampu | 1.2 | -1 | 0.3 | 0,2 m | Sudut kanan bawah, di papan kecil | tetap |
+| UKR-03 | Papan lampu | 1.2 | -0.5 | 0.5 | 0,5 × 0,3 m | Di sisi kanan turbin, menahan lampu | tetap |
+| UKR-04 | Dinding belakang | 0 | 5 | 1 | Tinggi 4 m, lebar 6 m | Ruang industri di belakang turbin | tetap |
 
 ## Pemeriksaan sebelum penulisan
 
