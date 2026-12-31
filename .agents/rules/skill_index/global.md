@@ -1,1 +1,1 @@
-/home/muhamadbadrudin1000/ai-content-studio/docs/.agents/rules/skill_index/global.md
+/home/thefarmercompanyba/ai-content-studio/docs/.agents/rules/skill_index/global.md

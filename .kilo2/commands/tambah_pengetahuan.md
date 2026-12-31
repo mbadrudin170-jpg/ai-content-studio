@@ -1,1 +1,1 @@
-/home/muhamadbadrudin1000/ai-content-studio/docs/.kilo2/commands/global/tambah_pengetahuan.md
+/home/thefarmercompanyba/ai-content-studio/docs/.kilo2/commands/global/tambah_pengetahuan.md

@@ -1,1 +1,1 @@
-/home/muhamadbadrudin1000/ai-content-studio/docs/.kilo2/commands/global/rapikan_file_md.md
+/home/thefarmercompanyba/ai-content-studio/docs/.kilo2/commands/global/rapikan_file_md.md

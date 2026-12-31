@@ -1,1 +1,1 @@
-/home/muhamadbadrudin1000/ai-content-studio/docs/AGENTS.md
+/home/thefarmercompanyba/ai-content-studio/docs/AGENTS.md

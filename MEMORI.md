@@ -1,1 +1,1 @@
-/home/muhamadbadrudin1000/ai-content-studio/docs/MEMORI.md
+/home/thefarmercompanyba/ai-content-studio/docs/MEMORI.md
