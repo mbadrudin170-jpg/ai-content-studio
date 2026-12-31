@@ -14,7 +14,7 @@
 **Dialog:**
 “Bagaimana kalau aku bisa kembali ke masa lalu? Kalau benar-benar bisa, aku tahu apa yang ingin kulakukan.”
 
-“ Aku mau kembali ke hari pertama menerima gaji.”
+“Aku mau kembali ke hari pertama menerima gaji.”
 
 ## [AWAL IMAJINASI | GAJI PERTAMA]
 
