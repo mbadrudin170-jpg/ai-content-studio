@@ -9,5 +9,6 @@ metadata:
 # Pencarian Ide Konten
 
 Gunakan `question` untuk menanyakan ke pengguna; sesuaikan pertanyaan dengan file di folder `pencarian-ide-konten/kategori-konten/` dan jangan sertakan file yang tidak ada di folder tersebut.
+
 - Setelah pengguna menyetujui (misal memilih file A), baca file tersebut di folder itu dan ikuti perintah serta larangan yang ada di sana.
 - Setelah pengguna memilih kategori, tanyakan pula apakah format yang diinginkan Shorts atau video panjang.

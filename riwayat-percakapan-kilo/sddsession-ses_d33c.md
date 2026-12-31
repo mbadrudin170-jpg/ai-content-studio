@@ -103,11 +103,13 @@ Silakan pilih A, B, atau C, dan konfirmasi daftar penghapusan (`44.md`, `dddd.md
 **Saran saya: pilih opsi B (Command + aturan global).**
 
 Alasan:
+
 - **Masalah inti yang paling berisiko** (penghapusan README, perubahan sebelum persetujuan, laporan menyesatkan) paling efektif dicegah di command audit yang dipanggil eksplisit — itu lapisan prosedur.
 - **Pengaman umum** (bahasa Indonesia, tanpa respons berulang/terpotong, lock Git) lebih tepat di `AGENTS.md` karena berlaku lintas tugas, bukan hanya saat audit.
 - **Perbaikan skill** (generate-video/entri indeks, metadata dua panduan) adalah isu kosmetik/administratif; tidak mendesak dan bisa ditangani terpisah bila Anda mau. Jadi tidak perlu dibundel sekarang (opsi C) agar perubahan tetap kecil dan mudah diaudit.
 
 **Langkah yang saya sarankan Anda lakukan selanjutnya:**
+
 1. Balas dengan "B" dan konfirmasi daftar penghapusan (semua file transkrip kecuali `README.md`).
 2. Setelah itu saya akan: perbarui command + tambah 2–3 baris di `AGENTS.md`, validasi YAML, jalankan `git diff --check`, daftar isi folder, bandingkan checksum `README.md` sebelum/sesudah, lalu hapus file transkrip dan laporkan kondisi aktual.
 3. Perbaikan skill (generate-video, metadata) bisa Anda minta kapan saja sebagai tugas terpisah agar tidak bercampur dengan audit ini.
@@ -231,4 +233,3 @@ Perubahan diterapkan dan diverifikasi.
 - Tidak ada commit/push.
 
 ---
-

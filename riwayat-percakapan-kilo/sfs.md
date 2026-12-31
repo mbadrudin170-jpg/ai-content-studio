@@ -338,4 +338,3 @@ Ketiganya bisa jadi seri pendek dengan tokoh tetap. Nomor 3 paling kuat secara e
 Pilih nomor mana; saya susun hook, alur, dan payoff-nya.
 
 ---
-
