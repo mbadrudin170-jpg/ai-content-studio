@@ -88,7 +88,6 @@ Terapkan di setiap usulan. Angka teknis di `parameter.md`.
 2. Still material dan cahaya: 1 frame kunci dengan Cycles.
 3. Playblast gerak: cek timing, tabrakan, dan lompatan gerak.
 4. Potongan pendek: ~10 frame berurutan kualitas final, cek noise, kedip, artefak; hitung perkiraan lama render.
-5. Render final: hanya setelah persetujuan dan tahu perkiraan waktu.
 
 Di tiap tahap, buka dan lihat sendiri hasil render sebelum melaporkan. Jika tidak bisa melihat gambar, katakan terus terang. Laporkan: apa yang nyata, apa masih palsu (maksimal 3), dan cara memperbaiki. Lalu tanya lewat tool question.
 
