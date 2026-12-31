@@ -7,7 +7,7 @@
 ## Elemen yang Dianimasikan
 
 - Air biru di bawah, berubah menjadi uap putih abu-abu yang naik ke atas
-- Uap mendorong banyak bilah turbin, turbin berputar lebih kencang
+- Uap mendorong 3 bilah turbin, turbin berputar lebih kencang
 - Poros (batang penghubus) berputar dari turbin ke generator
 - Generator di tengah kanan, kotak dengan magnet dan gulungan kawat di dalam, menghasilkan sinar listrik (kedip-kedip kecil)
 - Reaktor di latar belakang sebagai kotak besar dengan simbol nuklir (opsional, representasi panas)
@@ -43,12 +43,12 @@
 ### CAM_02 — Uap Mendorong Turbin
 
 **Naskah:** "Uap mendorong bilah-bilah pada turbin"
-**Fokus visual:** uap mendorong banyak bilah turbin, turbin berputar lebih kencang
+**Fokus visual:** uap mendorong 3 bilah turbin, turbin berputar lebih kencang
 **Posisi kamera:** di tengah kiri
 **Sudut kamera:** depan
 **Jenis shot:** MEDIUM
 **Gerakan kamera:** statis
-**Aksi visual:** banyak bilah turbin berputar lebih kencang karena dorongan uap
+**Aksi visual:** 3 bilah turbin berputar lebih kencang karena dorongan uap
 
 ### CAM_03 — Poros Menghubungkan
 

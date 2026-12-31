@@ -8,7 +8,7 @@
 
 - Air biru mengalir dari atas ke bawah memutar turbin air (tenaga air)
 - Turbin air sama bentuknya dengan turbin uap, di tengah layar
-- Beberapa turbin angin berjejer di tengah laut (ladang turbin, latar belakang kanan), banyak bilah berputar karena angin lepas pantai
+- Beberapa turbin angin berjejer di tengah laut (ladang turbin, latar belakang kanan), 3 bilah berputar sedang konstan rata karena angin lepas pantai
 - Transition Piece berwarna kuning, sebagian terendam air laut
 - Langit cerah biru siang hari di atas laut
 - Turbin yang tidak tersorot matahari diberi sedikit hitam (bayangan)
@@ -56,22 +56,22 @@
 ### CAM_03 — Turbin Angin di Laut dan Transition Piece
 
 **Naskah:** "Angin juga bisa memutar turbin angin"
-**Fokus visual:** beberapa turbin angin berjejer di tengah laut, banyak bilah berputar karena angin lepas pantai, transition piece berwarna kuning sebagian terendam air laut
+**Fokus visual:** beberapa turbin angin berjejer di tengah laut, 3 bilah berputar sedang konstan rata karena angin lepas pantai, transition piece berwarna kuning sebagian terendam air laut
 **Posisi kamera:** di kanan atas
 **Sudut kamera:** depan
 **Jenis shot:** WIDE
 **Gerakan kamera:** statis
-**Aksi visual:** banyak bilah turbin angin berputar karena angin, transition piece kuning terendam sebagian di air laut, langit cerah biru di atas laut
+**Aksi visual:** 3 bilah turbin angin berputar sedang konstan rata karena angin, transition piece kuning terendam sebagian di air laut, langit cerah biru di atas laut
 
 ## Konsistensi Objek
 
 - **Turbin:** konsisten dengan scene 01–02, warna abu-abu metalik, material logam.
 - **Generator:** konsisten dengan scene 01–02, material logam.
-- **Turbin angin:** banyak bilah lebih panjang dan putih, material logam.
+- **Turbin angin:** 3 bilah lebih panjang dan putih, berputar sedang konstan rata, material logam.
 - **Transition Piece:** warna kuning, sebagian terendam air laut, material logam.
 
 ## Kontinuitas Antar-Shot
 
 - Turbin dan generator konsisten dengan scene 01–02
-- Turbin angin banyak bilah lebih panjang dan putih
+- Turbin angin 3 bilah lebih panjang dan putih, berputar sedang konstan rata
 - Transition Piece warna kuning, sebagian terendam air laut, konsisten di setiap scene laut

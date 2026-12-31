@@ -13,7 +13,7 @@
 ## Kata Kunci Referensi Visual
 
 - turbin listrik
-- banyak bilah turbin berputar
+- 3 bilah turbin berputar sedang konstan rata
 - rumah kecil dengan lampu
 - kabel listrik
 
