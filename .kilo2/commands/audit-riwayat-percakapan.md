@@ -4,7 +4,7 @@ agent: code
 ---
 
 # Audit Riwayat Percakapan Kilo
-
-1. Baca semua file di folder `riwayat-percakapan-kilo` secara lengkap dan detail (baca semuanya terlebih dahulu).
-2. Analisa apakah perlu menambahkan atau memperbarui command, skill, atau aturan agar kesalahan dan keinginan pengguna dikerjakan oleh kilo.
-3. Setelah melakukan perubahan pada file aturan, command, atau skill, hapus semua file yang telah dibaca di folder `riwayat-percakapan-kilo`.
+1. Baca terlebih dahulu file `AGENTS.md` lalu patuhi semua perintah di file itu.
+2. Baca semua file di folder `riwayat-percakapan-kilo` secara lengkap dan detail (baca semuanya terlebih dahulu).
+3. Analisa apakah perlu menambahkan atau memperbarui command, skill, atau aturan agar kesalahan tidak dilakukan kilo lagi dan keinginan pengguna dikerjakan oleh kilo.
+4. Setelah melakukan perubahan pada file aturan, command, atau skill, hapus semua file riwayat percakapan yang telah dibaca tadi di folder `riwayat-percakapan-kilo`.
