@@ -22,4 +22,5 @@ hujan deras, sumur air tanah, tanah kering, cuaca gerimis deras
 ## Konsistensi objek
 - Bentuk sumur bulat tanpa terputus, warna sumur harus sama di setiap scene berikutnya
 - Tanah berwarna coklat kehijauan, tekstur retak (tanah kering)
+- Langit agak mendung namun tidak terlalu gelap
 - Tidak menambahkan elemen lain yang tidak ada di naskah

@@ -6,7 +6,8 @@
 ## Elemen yang dianimasikan
 - Air biru mengalir dari atas ke bawah memutar turbin air (tenaga air).
 - Turbin air sama bentuknya dengan turbin uap, di tengah layar.
-- Turbin angin di tengah laut (latar belakang kanan), bilah berputar karena angin lepas pantai.
+- Beberapa turbin angin berjejer di tengah laut (ladang turbin, latar belakang kanan), bilah berputar karena angin lepas pantai.
+- Langit cerah biru siang hari di atas laut.
 - Generator tetap di samping turbin, dihubungkan poros yang berputar.
 
 ## Kata kunci pencarian gambar
