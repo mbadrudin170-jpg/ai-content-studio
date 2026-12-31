@@ -4,6 +4,7 @@ Carikan ide cerita fiksi yang menarik untuk dikembangkan
 menjadi video animasi.
 
 Cerita harus memiliki tujuan yang jelas, misalnya:
+
 - Menghibur penonton.
 - Membuat penonton penasaran.
 - Menghadirkan pengalaman emosional.
@@ -23,3 +24,18 @@ komedi, fantasi, petualangan, horor, dan genre lainnya.
 Ide boleh terinspirasi dari kejadian atau karya yang
 sudah ada, tetapi pengembangan ceritanya harus memiliki
 keunikan dan tidak menyalin karya orang lain.
+
+## Format Video
+
+Tentukan format video sebelum mencari ide:
+
+- **YouTube Shorts:** Cerita mandiri, konflik lebih terfokus,
+  pembukaan cepat, perkembangan padat, dan penyelesaian
+  yang memuaskan dalam durasi pendek.
+
+- **Video Panjang:** Cerita dapat memiliki konflik bertingkat,
+  perkembangan karakter lebih mendalam, beberapa babak,
+  dan penyelesaian yang lebih kompleks.
+
+Jika format belum ditentukan, tanyakan kepada pengguna
+sebelum memulai pencarian ide.
