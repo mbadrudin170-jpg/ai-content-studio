@@ -10,10 +10,10 @@
 - Turbin air sama bentuknya dengan turbin uap, di tengah layar
 - Banyak turbin angin berjejer di tengah laut (ladang turbin, latar belakang kanan), 3 bilah berputar sedang konstan rata karena angin lepas pantai
 - Transition Piece berwarna kuning, sebagian terendam air laut
-- Langit cerah biru siang hari di atas laut, pemandangan luas dan laut yang membentang tidak seperti dinding
 - Turbin yang tidak tersorot matahari diberi sedikit hitam (bayangan)
 - Generator tetap di samping turbin, dihubungkan poros yang berputar
 - Gardu induk di samping generator, berwarna abu-abu, kotak besar, material beton
+- Turbin angin, air dan uap berjejer di tengah laut, 3 bilah berputar sedang konstan rata
 
 ## Kata Kunci Referensi Visual
 
@@ -24,15 +24,26 @@
 - generator listrik
 - transition piece
 - gardu induk
+- turbin angin air uap berjejer
 
 ## Tata Letak dan Posisi Objek
 
 - Air: mengalir di tengah kiri ke bawah
 - Turbin air: di tengah
-- Turbin angin: di kanan atas, pemandangan luas dan laut yang membentang tidak seperti dinding
+- Turbin angin: di kanan atas
 - Transition Piece: di tengah laut, sebagian terendam air laut
 - Generator: di tengah kanan, terhubung poros
 - Gardu induk: di samping generator, berwarna abu-abu, kotak besar, material beton
+- Turbin angin, air dan uap: berjejer di tengah laut, 3 bilah berputar sedang konstan rata
+
+## Lingkungan
+
+- Laut: membentang luas di tengah dan latar belakang kanan, tidak seperti dinding
+- Langit: cerah biru siang hari di atas laut
+- Pemandangan: luas, laut membentang ke horizon, tidak seperti dinding
+- Garis horizon: rendah dan rata
+- Efek perspektif atmosfer: turbin yang makin jauh tampak mengecil dan warnanya memudar kebiruan
+- Riak gelombang laut: mengecil ke arah cakrawala
 
 ## Shot
 
@@ -73,6 +84,7 @@
 - **Turbin angin:** 3 bilah lebih panjang dan putih, berputar sedang konstan rata, material logam.
 - **Transition Piece:** warna kuning, sebagian terendam air laut, material logam.
 - **Gardu induk:** warna abu-abu, bentuk kotak besar, material beton, di samping generator.
+- **Turbin angin, air dan uap:** berjejer di tengah laut, 3 bilah berputar sedang konstan rata, material logam.
 
 ## Kontinuitas Antar-Shot
 
@@ -80,3 +92,4 @@
 - Turbin angin 3 bilah lebih panjang dan putih, berputar sedang konstan rata
 - Transition Piece warna kuning, sebagian terendam air laut, konsisten di setiap scene laut
 - Gardu induk warna abu-abu, bentuk kotak besar, material beton, konsisten di setiap scene
+- Turbin angin, air dan uap berjejer di tengah laut, konsisten di setiap scene
