@@ -53,3 +53,65 @@ Menghubungkan mesh tubuh dengan struktur tulang agar tubuh mengikuti gerakan tul
 ### 5. Inverse Kinematics (IK)
 
 Mengatur gerakan anggota tubuh melalui kontrol pada titik tertentu, seperti tangan dan kaki.
+
+## Teknik Pembuatan Objek Benda
+
+### 1. Polygon Modeling
+
+Membangun bentuk dasar objek menggunakan vertex, edge, dan face.
+
+### 2. Hard Surface Modeling
+
+Membentuk objek keras dengan permukaan dan detail mekanis.
+
+### 3. Sculpting
+
+Membentuk detail organik dan permukaan tidak beraturan.
+
+### 4. Boolean Modeling
+
+Membuat lubang, rongga, dan potongan geometris.
+
+### 5. Procedural Modeling
+
+Menghasilkan bentuk berdasarkan parameter dan aturan matematis.
+
+### 6. Geometry Nodes
+
+Membuat, menyusun, dan mengatur geometri secara prosedural.
+
+### 7. Retopology
+
+Menyusun ulang topologi mesh agar lebih teratur.
+
+## Teknik Pemberian Tampilan Objek
+
+### 8. UV Mapping
+
+Memetakan permukaan 3D ke koordinat 2D.
+
+### 9. Texturing
+
+Memberikan warna, pola, dan detail permukaan.
+
+### 10. Material Shading
+
+Menentukan sifat visual material seperti logam, kaca, kayu, dan plastik.
+
+## Teknik Pengaturan Gerakan Objek
+
+### 11. Mechanical Rigging
+
+Membangun sistem penggerak untuk bagian objek yang bergerak.
+
+### 12. Constraint-Based Motion
+
+Mengatur hubungan dan batasan gerak antarbagian objek.
+
+### 13. Physics Simulation
+
+Mensimulasikan perilaku fisik seperti gravitasi, tumbukan, dan deformasi.
+
+### 14. Keyframe Animation
+
+Mengatur perubahan posisi, rotasi, dan skala objek dari waktu ke waktu.
