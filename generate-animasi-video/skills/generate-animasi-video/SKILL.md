@@ -5,28 +5,25 @@ description: saat pengguna meminta dibuatkan kode python untuk menjalankan rende
 
 # Tujuan
 
-Membuat kode Python yang dijalankan di Google Colab untuk rendering frame pembuatan animasi video.
+Membuat kode Python untuk rendering frame animasi video di Google Colab.
 
 # Aturan
 
-- Wajib menggunakan Blender versi 5.3.1.
-- Wajib menggunakan objek 3D dengan resolusi 750p.
-- Wajib menggunakan Add-on.
-- Wajib menggunakan MPFB2 untuk karakter manusia.
-- Setiap tugas yang melibatkan pembuatan, pengembangan, rigging, posing, pengarahan, atau animasi karakter manusia—termasuk menggunakan karakter yang sudah ada—wajib melewati gerbang referensi `references/orang.md`.
+- Gunakan Blender versi 5.3.1.
+- Gunakan objek 3D dengan resolusi 750p.
+- Gunakan Add-on.
+- Gunakan MPFB2 untuk karakter manusia.
 
-## Gerbang Wajib: Referensi Animasi Manusia
+## Gerbang Wajib: Animasi Karakter Manusia
 
-Bagian ini adalah gerbang wajib sebelum AI mengerjakan tugas apa pun yang melibatkan karakter manusia, baik membuat karakter baru maupun menggunakan karakter yang sudah tersedia.
+Jika tugas mencakup pembuatan, pengembangan, rigging, posing, pengarahan, atau animasi karakter manusia—termasuk karakter yang sudah tersedia—lakukan langkah berikut sebelum merancang gerakan, menulis kode, atau menjalankan Blender:
 
-1. **Deteksi keterlibatan manusia:** jika adegan atau permintaan mencakup karakter manusia yang akan dibuat, dikembangkan, di-rig, di-pose, diarahkan, atau dianimasikan, aktifkan gerbang ini.
-2. **Baca referensi:** baca seluruh file `references/orang.md` dari awal sampai akhir sebelum menganalisis pendekatan, merancang gerakan, menulis kode, atau menjalankan proses Blender.
-3. **Terapkan sebagai standar:** gunakan panduan tersebut untuk menganalisis konteks adegan dan menentukan bahasa tubuh, ekspresi, tatapan, aktivitas, interaksi, mekanika tubuh, timing, eksekusi, serta evaluasi realisme.
-4. **Periksa rig aktual:** setelah memahami kebutuhan adegan, periksa struktur dan kemampuan rig karakter yang benar-benar tersedia. Jangan mengasumsikan nama bone, kontrol wajah, atau fitur rig.
-5. **Jangan melewati gerbang:** pengetahuan sebelumnya, animasi siap pakai, atau kesederhanaan gerakan bukan alasan untuk melewatkan pembacaan `orang.md`.
-6. **Jika referensi tidak tersedia:** jangan mengaku telah membacanya atau menganggap tugas sudah memenuhi standarnya. Sampaikan file yang tidak dapat diakses dan hentikan tahap perancangan/eksekusi animasi manusia sampai referensi dapat dibaca.
+1. Baca seluruh `references/orang.md`.
+2. Terapkan panduannya untuk analisis adegan, gerak tubuh, ekspresi, tatapan, aktivitas, interaksi, mekanika, timing, dan evaluasi.
+3. Periksa rig serta kontrol yang benar-benar tersedia. Jangan mengasumsikan nama bone atau kemampuan rig.
+4. Jika file tidak dapat dibaca, sampaikan kendalanya dan hentikan perancangan serta eksekusi animasi manusia sampai referensi tersedia.
 
-`SKILL.md` menjadi pintu masuk dan mengatur kapan referensi wajib dibaca; `references/orang.md` menjadi standar khusus untuk keputusan dan kualitas animasi manusia. Keduanya harus diterapkan bersama.
+Gerbang ini berlaku setiap kali karakter manusia terlibat. Pengetahuan sebelumnya, animasi siap pakai, atau gerakan sederhana tidak membatalkan kewajiban membaca referensi.
 
 ## Teknik Pembuatan Objek
 
