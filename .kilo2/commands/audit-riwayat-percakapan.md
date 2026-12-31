@@ -22,3 +22,4 @@ agent: code
 15. Penghapusan lock/metadata Git: pastikan tidak ada proses pemilik, catat path dan alasan, berhenti bila ragu.
 16. file `README.md` nya jangan di hapus
 17. jangan merubah file sebelum saya menyetujui nya.
+18. agar AI selalu membaca skill terkait tanpa saya tunjukan sendiri skill nya.
