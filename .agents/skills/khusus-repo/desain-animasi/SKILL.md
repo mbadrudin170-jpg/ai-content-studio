@@ -11,3 +11,4 @@ description: Panduan membuat arahan animasi untuk kode Python Blender Cycles (Go
 - Sertakan kata kunci pencarian gambar agar definisi gambar sesuai aslinya.
 - Tidak perlu menambahkan koordinat; cukup jelaskan posisi (misal di bawah, atas).
 - setiap file scene format nya harus sama dengan file yang ada di `desain-animasi/templates/scene-01.md`
+- 

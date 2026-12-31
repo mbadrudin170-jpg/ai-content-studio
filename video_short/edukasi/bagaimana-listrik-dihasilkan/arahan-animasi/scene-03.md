@@ -1,7 +1,8 @@
 # Scene 03 — [REVEAL]
 
 ## Narasi
-"Pada salah satu jenis generator, magnet berputar di dekat gulungan kawat. Gulungan ini dibuat dengan melilitkan kawat berkali-kali. Pengaruh magnet di sekitarnya disebut medan magnet. Magnet saja belum menghasilkan arus. Listrik baru muncul saat magnet dan gulungan bergerak terhadap satu sama lain. Gerakan itu membuat medan magnet yang melewati gulungan berubah. Proses ini disebut induksi elektromagnetik."
+
+> "Pada salah satu jenis generator, magnet berputar di dekat gulungan kawat. Gulungan ini dibuat dengan melilitkan kawat berkali-kali. Pengaruh magnet di sekitarnya disebut medan magnet. Magnet saja belum menghasilkan arus. Listrik baru muncul saat magnet dan gulungan bergerak terhadap satu sama lain. Gerakan itu membuat medan magnet yang melewati gulungan berubah. Proses ini disebut induksi elektromagnetik."
 
 ## Elemen yang dianimasikan
 - Magnet batang berwarna merah dan biru berputar di dekat gulungan kawat.
@@ -18,11 +19,15 @@
 - generator listrik
 
 ## Posisi
+
 - Magnet di tengah kiri, berputar.
 - Gulungan kawat di tengah kanan.
 - Garis medan magnet di antara keduanya.
 
-## Kamera
+## Shot
+
+### CAM_01
+
 - naskah : "Proses ini disebut induksi elektromagnetik."
 - poisi : tengah
 

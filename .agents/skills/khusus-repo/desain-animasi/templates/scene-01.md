@@ -23,9 +23,13 @@
 - {{POSISI_2}}
 - {{POSISI_3}}
 
-## Kamera
+## Shot
+
+### CAM_01
+
 - naskah : "{{Frasa/Teks}}"
 - poisi : disamping turbin
+
 ## Konsistensi objek
 
 - {{OBJEK_1}} berwarna {{WARNA_OBJEK_1}}

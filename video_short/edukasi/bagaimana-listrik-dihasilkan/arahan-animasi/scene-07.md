@@ -1,7 +1,8 @@
 # Scene 07 — [PAYOFF-UTAMA]
 
 ## Narasi
-"Sumbernya bisa panas, air, angin, atau cahaya matahari. Cara mengubahnya menjadi listrik berbeda-beda. Hasil akhirnya sama: listrik yang kita gunakan setiap hari."
+
+> "Sumbernya bisa panas, air, angin, atau cahaya matahari. Cara mengubahnya menjadi listrik berbeda-beda. Hasil akhirnya sama: listrik yang kita gunakan setiap hari."
 
 ## Elemen yang dianimasikan
 - Empat ikon sumber di layar: api/panas (merah), air (biru), angin (putih bergerak), matahari (kuning).
@@ -15,8 +16,16 @@
 - listrik rumah
 
 ## Posisi
+
 - Empat ikon sumber di atas layar, menurun ke tengah.
 - Garis listrik dari tengah ke rumah di pojok kanan bawah.
+
+## Shot
+
+### CAM_01
+
+- naskah : "Hasil akhirnya sama: listrik yang kita gunakan setiap hari."
+- poisi : tengah layar
 
 ## Konsistensi objek
 - Rumah dan lampu sama dengan scene 01

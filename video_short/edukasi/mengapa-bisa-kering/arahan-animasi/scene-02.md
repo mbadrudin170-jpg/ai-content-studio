@@ -1,7 +1,8 @@
 # Scene 02 — KONTEKS
 
 ## Narasi
-"Karena air hujan yang jatuh tidak otomatis masuk ke cadangan air tanah."
+
+> "Karena air hujan yang jatuh tidak otomatis masuk ke cadangan air tanah."
 
 ## Elemen yang dianimasikan
 - Air hujan yang jatuh ke permukaan tanah lalu mengalir merata, tidak menembus ke bawah
@@ -14,8 +15,16 @@
 - infiltrasi air
 
 ## Posisi
+
 - Air hujan di bagian atas permukaan tanah
 - Cadangan air tanah di bagian bawah tanah, terpisah dari air hujan
+
+## Kamera
+
+### CAM_01
+
+- naskah : "cadangan air tanah"
+- poisi : di bawah tengah layar
 
 ## Konsistensi objek
 - Tanah berwarna coklat kehijauan, tekstur retak (sama dengan scene 01)

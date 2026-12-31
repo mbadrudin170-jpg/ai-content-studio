@@ -1,7 +1,8 @@
 # Scene 01 — HOOK
 
 ## Narasi
-"Hujan deras, tapi sumur masih kering. Kok bisa?"
+
+> "Hujan deras, tapi sumur masih kering. Kok bisa?"
 
 ## Elemen yang dianimasikan
 - Hujan deras yang jatuh dari langit, bergerak jatuh dari atas ke bawah terus-menerus
@@ -14,8 +15,16 @@
 - cuaca gerimis deras
 
 ## Posisi
+
 - Hujan di bagian atas layar, menyelimuti seluruh lebar
 - Sumur di bawah tengah layar, di atas permukaan tanah kering
+
+## Kamera
+
+### CAM_01
+
+- naskah : "sumur masih kering"
+- poisi : di tengah layar
 
 ## Konsistensi objek
 - Bentuk sumur bulat tanpa terputus, warna sumur harus sama di setiap scene berikutnya
