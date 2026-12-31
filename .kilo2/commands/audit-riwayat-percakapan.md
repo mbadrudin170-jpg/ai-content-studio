@@ -23,3 +23,11 @@ agent: code
 16. file `README.md` nya jangan di hapus
 17. jangan merubah file sebelum saya menyetujui nya.
 18. agar AI selalu membaca skill terkait tanpa saya tunjukan sendiri skill nya.
+19. kalau semua tugas nya sudah selesai hapus file riwayat yang di audit itu.
+
+# Alur kerja
+
+1. baca semua file yang ada di folder `riwayat-percakapan-kilo`
+2. lalu identifikasi file nya.
+3. sarankan rekomendasi dan minta persetujuan, mau semua saran yang di perbaiki atau salah satu.
+4. hapus semua file riwayat percakan yang telah di audit
