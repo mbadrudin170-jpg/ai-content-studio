@@ -12,4 +12,5 @@ description: tw
 - setiap frasa/kata yang membutuhkan animasi khusus harus di definsikan misalnya naskah
   - naskah : kamu mau kemana?
   - animasi : kamera zoom ke andi yang sedang bertanya
-- setiap animasi harus sesuai dengan naskah nya baik dari segi alur, dan lain lain
+- setiap animasi harus sesuai dengan naskahnya baik dari segi alur, dan lain lain.
+- setiap objek harus sama jika sedang menampilkan objek yang sama, misalnya di scene 1 rumah andi berwarna merah lalu di scene 5 rumah andi berwarna putih, itu tidak boleh terkecuali ada dibagian naskah, misal nya di naskah rumah andi berwarna merah lalu di naskah terakhir rumah andi berwarna putih, nah jika menemukan kejadian seperti ini beritahu ke pengguna, saran dan rekomendasi nya, apakah perlu perbaiki animasi atau naskah nya.
