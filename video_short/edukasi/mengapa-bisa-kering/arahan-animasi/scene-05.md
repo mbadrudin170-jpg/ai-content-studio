@@ -1,6 +1,6 @@
 # Scene 05 — BUKTI
 
-## Isi naskah
+## Narasi
 "Air tanah juga terus diambil lewat sumur. Kalau pengambilannya lebih cepat daripada air yang masuk kembali ke lapisan penyimpan itu, tinggi air tanah bisa turun sampai airnya tidak lagi terjangkau dari sumur."
 
 ## Elemen yang dianimasikan
@@ -15,7 +15,11 @@
 - Lapisan penyimpan menyusut seiring berkurangnya air
 
 ## Kata kunci pencarian gambar
-sumur, pompa air, muka air tanah, lapisan penyimpan, penurunan air tanah
+- sumur
+- pompa air
+- muka air tanah
+- lapisan penyimpan
+- penurunan air tanah
 
 ## Posisi elemen
 - Sumur di bawah tengah layar

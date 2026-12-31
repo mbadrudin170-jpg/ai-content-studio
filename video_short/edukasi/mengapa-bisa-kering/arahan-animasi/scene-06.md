@@ -1,6 +1,6 @@
 # Scene 06 — PENUTUP
 
-## Isi naskah
+## Narasi
 "Jadi, hujan deras tidak menjamin sumur langsung terisi. Yang menentukan juga berapa banyak air yang meresap, seberapa cepat cadangan terisi, dan seberapa banyak air yang diambil."
 
 ## Elemen yang dianimasikan
@@ -13,7 +13,10 @@
 - Tidak ada gerakan berlebihan agar fokus pada pesan utama
 
 ## Kata kunci pencarian gambar
-hujan deras, sumur, cadangan air tanah, faktor penentu air tanah
+- hujan deras
+- sumur
+- cadangan air tanah
+- faktor penentu air tanah
 
 ## Posisi elemen
 - Tiga elemen di layar dengan jarak yang cukup agar mudah dibaca

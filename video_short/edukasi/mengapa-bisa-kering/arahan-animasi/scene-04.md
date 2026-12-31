@@ -1,6 +1,6 @@
 # Scene 04 — ESKALASI
 
-## Isi naskah
+## Narasi
 "Air yang meresap pun masih harus melewati lapisan tanah dan batuan sebelum menambah cadangan air di bawah tanah. Kecepatannya berbeda-beda. Di beberapa lapisan batuan, air bahkan bergerak sangat lambat."
 
 ## Elemen yang dianimasikan
@@ -13,7 +13,11 @@
 - Tampilkan batasan kecepatan pada lapisan batuan sebagai penekanan visual
 
 ## Kata kunci pencarian gambar
-penampang bawah tanah, lapisan tanah, lapisan batuan, infiltrasi, air tanah
+- penampang bawah tanah
+- lapisan tanah
+- lapisan batuan
+- infiltrasi
+- air tanah
 
 ## Posisi elemen
 - Lapisan tanah dan batuan bertumpuk secara vertikal di tengah layar

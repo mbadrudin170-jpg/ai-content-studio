@@ -1,6 +1,6 @@
 # Scene 03 — REVEAL
 
-## Isi naskah
+## Narasi
 "Kalau hujan jatuh di jalan atau atap, airnya cenderung mengalir di permukaan, bukan meresap ke tanah."
 
 ## Elemen yang dianimasikan
@@ -13,7 +13,11 @@
 - Tidak ada air yang meresap ke dalam materi jalan/atap
 
 ## Kata kunci pencarian gambar
-jalan, atap, limpasan air, permukaan kedap, air mengalir di permukaan
+- jalan
+- atap
+- limpasan air
+- permukaan kedap
+- air mengalir di permukaan
 
 ## Posisi elemen
 - Jalan/atap di tengah layar dengan kemiringan ringan

@@ -1,6 +1,6 @@
 # Scene 01 — HOOK
 
-## Isi naskah
+## Narasi
 "Hujan deras, tapi sumur masih kering. Kok bisa?"
 
 ## Elemen yang dianimasikan
@@ -13,7 +13,10 @@
 - Sinkronkan gerakan hujan dengan ucapan hook 0–3 detik
 
 ## Kata kunci pencarian gambar
-hujan deras, sumur air tanah, tanah kering, cuaca gerimis deras
+- hujan deras
+- sumur air tanah
+- tanah kering
+- cuaca gerimis deras
 
 ## Posisi elemen
 - Hujan di bagian atas layar, menyelimuti seluruh lebar

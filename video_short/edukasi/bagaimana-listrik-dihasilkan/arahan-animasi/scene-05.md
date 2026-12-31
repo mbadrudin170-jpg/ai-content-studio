@@ -1,7 +1,7 @@
 # Scene 05 — [MINI-PAYOFF]
 
 ## Narasi
-"Panel surya bekerja dengan cara berbeda. Sel di dalam panel mengubah cahaya matahari menjadi listrik arus searah, yaitu listrik yang mengalir satu arah. Inverter mengubahnya menjadi arus bolak-balik, yang arah alirannya berubah-ubah."
+> "Panel surya bekerja dengan cara berbeda. Sel di dalam panel mengubah cahaya matahari menjadi listrik arus searah, yaitu listrik yang mengalir satu arah. Inverter mengubahnya menjadi arus bolak-balik, yang arah alirannya berubah-ubah."
 
 ## Elemen yang dianimasikan
 - Panel surya persegi panjang biru gelap di tengah layar.
@@ -10,7 +10,11 @@
 - Inverter di bawah panel, kotak abu-abu, mengubah arah aliran titik kuning menjadi bolak-balik.
 
 ## Kata kunci pencarian gambar
-panel surya, sel surya, cahaya matahari, arus searah, inverter listrik
+- panel surya
+- sel surya
+- cahaya matahari
+- arus searah
+- inverter listrik
 
 ## Posisi
 - Panel surya di tengah layar.

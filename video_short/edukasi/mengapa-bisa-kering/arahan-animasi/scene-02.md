@@ -1,6 +1,6 @@
 # Scene 02 — KONTEKS
 
-## Isi naskah
+## Narasi
 "Karena air hujan yang jatuh tidak otomatis masuk ke cadangan air tanah."
 
 ## Elemen yang dianimasikan
@@ -13,7 +13,10 @@
 - Bedakan zona air hujan (atas) dengan zona cadangan (bawah) dengan jarak kosong di antaranya
 
 ## Kata kunci pencarian gambar
-air hujan, permukaan tanah, cadangan air tanah, infiltrasi air
+- air hujan
+- permukaan tanah
+- cadangan air tanah
+- infiltrasi air
 
 ## Posisi elemen
 - Air hujan di bagian atas permukaan tanah

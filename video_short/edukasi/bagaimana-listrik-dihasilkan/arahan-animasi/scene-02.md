@@ -1,7 +1,7 @@
 # Scene 02 — [KONTEKS]
 
 ## Narasi
-"Di pembangkit listrik tenaga uap, panas mengubah air menjadi uap. Uap mendorong bilah-bilah pada turbin, yaitu mesin yang berputar saat terkena aliran uap. Putaran turbin diteruskan lewat poros, yaitu batang yang menghubungkan turbin dengan generator. Generator mengubah gerakan itu menjadi listrik. Panasnya bisa berasal dari pembakaran bahan bakar atau reaksi nuklir di dalam reaktor."
+> "Di pembangkit listrik tenaga uap, panas mengubah air menjadi uap. Uap mendorong bilah-bilah pada turbin, yaitu mesin yang berputar saat terkena aliran uap. Putaran turbin diteruskan lewat poros, yaitu batang yang menghubungkan turbin dengan generator. Generator mengubah gerakan itu menjadi listrik. Panasnya bisa berasal dari pembakaran bahan bakar atau reaksi nuklir di dalam reaktor."
 
 ## Elemen yang dianimasikan
 - Air biru di bawah, berubah menjadi uap putih abu-abu yang naik ke atas.
@@ -11,7 +11,12 @@
 - Reaktor di latar belakang sebagai kotak besar dengan simbol nuklir (opsional, representasi panas).
 
 ## Kata kunci pencarian gambar
-pembangkit listrik tenaga uap, air menjadi uap, turbin berputar, poros generator, generator listrik, reaktor nuklir
+- pembangkit listrik tenaga uap
+- air menjadi uap
+- turbin berputar
+- poros generator
+- generator listrik
+- reaktor nuklir
 
 ## Posisi
 - Air di bawah layar, uap naik dari bawah ke tengah.
