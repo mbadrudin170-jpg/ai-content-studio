@@ -11,3 +11,5 @@ agent: code
 4. Setelah melakukan perubahan pada file aturan, command, atau skill, hapus semua file riwayat percakapan yang telah dibaca tadi di folder `riwayat-percakapan-kilo`.
 5. file `README.md` nya jangan di hapus
 6. jangan merubah file sebelum saya menyetujui nya.
+7. berikan saran nya ke pengguna agar pengguna tahu apa yang harus ia lakukan.
+8. tunjukan apa yang akan diubah atau di tambahkan 
