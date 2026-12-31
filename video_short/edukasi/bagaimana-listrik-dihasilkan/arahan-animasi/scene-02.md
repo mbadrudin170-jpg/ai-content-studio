@@ -20,6 +20,7 @@ Penonton memahami alur energi: panas → uap → turbin berputar → poros → g
 
 - pembangkit listrik tenaga uap boiler
 - uap air mendidih naik ke atas
+- turbin tiga bilah putih di dalam pembangkit
 - poros logam generator listrik
 - reaktor nuklir pembangkit listrik
 
@@ -37,9 +38,9 @@ Penonton memahami alur energi: panas → uap → turbin berputar → poros → g
 
 | Bagian | Warna (ID) | Roughness (ID) | Catatan          |
 | ------ | ---------- | -------------- | ---------------- |
-| WRN-03 | #FFFFFF    | RGH-03         | uap (transparan) |
-| WRN-04 | #8B4513    | RGH-04         | poros (logam)    |
-| WRN-05 | #2F4F4F    | RGH-05         | generator        |
+| WRN-03 | #FFFFFF    | RGH-03         | uap (transparan)     |
+| WRN-04 | #FFFFFF    | RGH-04         | turbin tiga bilah (putih) |
+| WRN-05 | #2F4F4F    | RGH-05         | generator            |
 
 - Cahaya: hangat, menyorot area boiler dan uap
 - Larangan atmosfer: tidak ada cahaya terlalu cerah yang menyembunyikan uap

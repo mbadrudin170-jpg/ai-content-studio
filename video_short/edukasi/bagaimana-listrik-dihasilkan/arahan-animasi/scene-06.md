@@ -39,7 +39,7 @@ Penonton memahami bahwa listrik dikirim melalui kabel dan transformator mengubah
 | WRN-17 | #FFFFFF | RGH-17     | kabel listrik  |
 | WRN-18 | #2F4F4F | RGH-18     | transformator  |
 | WRN-19 | #FFD700 | RGH-19     | lampu rumah    |
-| WRN-20 | #8B4513 | RGH-20     | tiang listrik  |
+| WRN-20 | #FFFFFF | RGH-20     | tiang listrik (putih)  |
 
 - Cahaya: dari transformator dan lampu rumah
 - Larangan atmosfer: tidak ada hujan atau badai yang mengganggu kabel

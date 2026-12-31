@@ -12,31 +12,32 @@ Penonton memahami bahwa putaran turbin bisa berubah menjadi listrik yang menyala
 
 ## Lingkungan dan aset
 
-- Lingkungan: laut, turbin tiga bilah berdiri di tengah laut, suasana langit siang hari yang cerah
-- Objek utama: turbin (berputar, tiga bilah, putaran konstan dan sedang), lampu rumah (mati, kemudian menyala)
+- Lingkungan: laut, ladang turbin (banyak turbin tiga bilah berdiri di tengah laut), suasana langit siang hari yang cerah
+- Objek utama: turbin (tiga bilah, putaran konstan dan sedang, banyak unit sebagai ladang turbin), lampu rumah (mati, kemudian menyala)
 - Koleksi Blender: `koleksi-turbidan-lampu`
 
 ## Kata Kunci Pencarian Gambar
 
-- turbin di laut
-- turbin berputar di tengah laut
+- ladang turbin di laut
+- banyak turbin tiga bilah putih di laut
+- turbin laut putaran konstan dan sedang
 - lampu rumah listrik nyala di tepi laut
 
 ## Kontinuitas
 
-- Tidak boleh berubah: bentuk turbin, warna lampu
+- Tidak boleh berubah: bentuk turbin tiga bilah, warna lampu, jumlah turbin dalam ladang
 - Dibawa dari Scene sebelumnya: tidak ada (scene pertama)
 
 ## Informasi
 
-- Boleh diperlihatkan: putaran turbin, cahaya lampu menyala
+- Boleh diperlihatkan: putaran banyak turbin dalam ladang turbin, cahaya lampu menyala
 - Ditahan: detail internal generator, magnet, gulungan kawat
 
 ## Material dan cahaya
 
 | Bagian | Warna (ID) | Roughness (ID) | Catatan      |
 | ------ | ---------- | -------------- | ------------ |
-| WRN-01 | #4A4A4A    | RGH-01         | badan turbin |
+| WRN-01 | #FFFFFF    | RGH-01         | badan turbin (putih) |
 | WRN-02 | #FFD700    | RGH-02         | cahaya lampu |
 
 - Cahaya: dari samping, menyorot turbin yang berputar
@@ -48,7 +49,7 @@ Penonton memahami bahwa putaran turbin bisa berubah menjadi listrik yang menyala
 
 - Narasi: "Turbin hanya berputar."
 - Tujuan: menunjukkan turbin dalam gerakan
-- Aksi: turbin tiga bilah berputar konstan dan sedang
+- Aksi: banyak turbin tiga bilah berputar konstan dan sedang dalam ladang turbin
 - Larangan khusus: tidak ada api atau uap dalam scene ini
 - Titik keluar: kalimat "Tapi bagaimana putaran itu bisa berubah menjadi listrik"
 
@@ -62,7 +63,7 @@ Penonton memahami bahwa putaran turbin bisa berubah menjadi listrik yang menyala
 - Gerakan:
   1. Kamera diam, turbin berputar di tengah frame
   2. Zoom perlahan ke turbin selama 2 detik
-- Aksi objek: turbin tiga bilah berputar konstan dan sedang
+- Aksi objek: banyak turbin tiga bilah berputar konstan dan sedang dalam ladang turbin
 - Titik masuk: awal scene
 - Transisi keluar: CUT ke scene 02
 
