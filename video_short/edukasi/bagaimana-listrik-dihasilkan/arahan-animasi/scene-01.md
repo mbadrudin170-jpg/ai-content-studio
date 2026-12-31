@@ -25,6 +25,7 @@ Penonton memahami bahwa putaran turbin bisa berubah menjadi listrik yang menyala
 - ombak laut sedang tidak agresif
 - percikan air laut saat ombak menabur kaki menara turbin
 - transition piece berwarna kuning cerah terendam di bawah air laut saat transisi ke scene berikutnya
+- bilah turbin yang tidak tersorot matahari mendapat sedikit hitam (abu-abu) agar terlihat realistis
 
 ## Kontinuitas
 
@@ -43,8 +44,9 @@ Penonton memahami bahwa putaran turbin bisa berubah menjadi listrik yang menyala
 | WRN-01 | #FFFFFF    | RGH-01         | badan turbin (putih) |
 | WRN-02 | #FFD700    | RGH-02         | cahaya lampu         |
 | WRN-03 | #FFFF00    | RGH-03         | transition piece (kuning cerah) |
+| WRN-04 | #E0E0E0    | RGH-04         | bilah turbin yang tidak tersorot matahari (sedikit hitam/abu-abu untuk realisme) |
 
-- Cahaya: dari samping, menyorot turbin yang berputar
+- Cahaya: dari samping, menyorot turbin yang berputar, bilah yang tidak tersorot matahari mendapat sedikit hitam (abu-abu) agar terlihat realistis
 - Larangan atmosfer: tidak ada kabut atau asap yang menutupi turbin
 
 ---
