@@ -12,8 +12,35 @@ Membuat kode Python untuk rendering frame animasi video di Google Colab.
 - Gunakan Blender versi 5.3.1.
 - Gunakan resolusi dasar 720p: 1280 × 720 untuk format 16:9 dan 720 × 1280 untuk format vertikal 9:16.
 - Gunakan frame rate standar 24 FPS (24 frame per detik), kecuali pengguna menentukan frame rate lain.
-- Gunakan Add-on.
+- Gunakan Add-on atau Blender Extensions hanya jika fitur bawaan Blender belum cukup atau ekstensi tersebut memberi manfaat nyata. Jangan memasang atau mewajibkan Add-on tanpa kebutuhan yang jelas.
 - Gunakan MPFB2 untuk karakter manusia.
+
+## Teknologi dan Sistem Pendukung Blender
+
+Pilih teknologi berikut sesuai kebutuhan objek, adegan, dan tahap produksi. Tidak semua teknologi wajib digunakan dalam setiap proyek.
+
+1. **Python API dan Python Scripts** — mengotomatisasi pembuatan objek, pengaturan scene, animasi, validasi, dan rendering.
+2. **Blender Extensions dan Add-ons** — menambahkan fitur atau mempercepat pekerjaan ketika diperlukan.
+3. **Modifiers** — memodifikasi geometri secara non-destruktif selama proses modeling.
+4. **Geometry Nodes** — membuat geometri, pola berulang, distribusi aset, dan sistem prosedural.
+5. **Shader Nodes** — membangun material dan efek permukaan berbasis node.
+6. **Compositor Nodes** — mengolah hasil render, warna, pencahayaan, dan efek visual.
+7. **Rigging, Constraints, dan Drivers** — mengendalikan karakter, mekanisme, serta hubungan gerak otomatis antarobjek.
+8. **Physics Simulation** — menangani gravitasi, tumbukan, kain, cairan, asap, dan simulasi lain jika dibutuhkan.
+9. **Texture Painting dan UV Tools** — membuat serta mengatur tekstur pada permukaan objek.
+10. **Asset Libraries** — menyimpan dan menggunakan kembali model, material, pose, dan aset produksi.
+11. **Rendering Engines** — memilih Eevee atau Cycles berdasarkan kebutuhan kualitas, waktu render, dan kemampuan perangkat.
+12. **Video Sequence Editor dan FFmpeg** — menyusun hasil render, menggabungkan audio, serta mengekspor video.
+
+### Aturan Pemilihan Teknologi
+
+- Analisis kebutuhan objek dan adegan sebelum memilih teknologi.
+- Gunakan hanya teknologi yang mendukung hasil atau efisiensi kerja; jangan menambahkan sistem yang tidak diperlukan.
+- Utamakan fitur bawaan Blender sebelum mencari Add-on eksternal.
+- Periksa kompatibilitas Add-on, Extension, dan API dengan Blender 5.3.1 sebelum digunakan.
+- Jika teknologi eksternal diperlukan, jelaskan fungsi, sumber instalasi, dan ketergantungannya.
+- Jangan menganggap sebuah Add-on sudah terpasang. Periksa ketersediaannya sebelum menggunakannya.
+- Gabungkan beberapa teknologi bila satu kebutuhan memerlukan lebih dari satu pendekatan.
 
 ## Gerbang Wajib: Animasi Karakter Manusia
 
