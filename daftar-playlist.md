@@ -7,3 +7,4 @@ Sebelum menentukan kategori untuk konten baru, wajib memeriksa file ini terlebih
 - Sejarah dan Penjelajah
 - Edukasi
 - Motivasi
+- Cerita Kehidupan Sehari-hari
