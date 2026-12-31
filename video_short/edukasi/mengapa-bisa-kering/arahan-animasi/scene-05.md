@@ -26,15 +26,35 @@
 
 ## Shot
 
-### CAM_01 — Penurunan Muka Air
+### CAM_01 — Pompa Mengambil Air
 
-**Naskah:** "tinggi air tanah bisa turun"
-**Fokus visual:** muka air tanah di dalam sumur bergerak turun vertikal
+**Naskah:** "Air tanah juga terus diambil lewat sumur"
+**Fokus visual:** pompa menarik air dari sumur ke atas
 **Posisi kamera:** di bawah tengah layar
+**Sudut kamera:** depan
+**Jenis shot:** MEDIUM
+**Gerakan kamera:** statis
+**Aksi visual:** pompa menarik air dari sumur ke atas terus-menerus
+
+### CAM_02 — Lapisan Penyimpan Menyusut
+
+**Naskah:** "Kalau pengambilannya lebih cepat daripada air yang masuk kembali ke lapisan penyimpan itu"
+**Fokus visual:** lapisan penyimpan air di bawah menyusut seiring berkurangnya air
+**Posisi kamera:** di bawah muka air
 **Sudut kamera:** depan
 **Jenis shot:** CLOSE-UP
 **Gerakan kamera:** statis
-**Aksi visual:** pompa menarik air dari sumur ke atas, muka air turun hingga di bawah ujung sumur
+**Aksi visual:** lapisan penyimpan menyusut karena pengambilan lebih cepat dari pengisian kembali
+
+### CAM_03 — Muka Air Turun
+
+**Naskah:** "tinggi air tanah bisa turun sampai airnya tidak lagi terjangkau dari sumur"
+**Fokus visual:** muka air tanah di dalam sumur bergerak menurun vertikal hingga di bawah ujung sumur
+**Posisi kamera:** di dalam sumur
+**Sudut kamera:** depan
+**Jenis shot:** CLOSE-UP
+**Gerakan kamera:** statis
+**Aksi visual:** muka air tanah turun perlahan sampai berada di bawah ujung sumur
 
 ## Konsistensi Objek
 

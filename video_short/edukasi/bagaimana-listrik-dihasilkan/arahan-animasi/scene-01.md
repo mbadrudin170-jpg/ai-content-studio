@@ -7,8 +7,8 @@
 ## Elemen yang Dianimasikan
 
 - Turbin di tengah layar, bilah berputar keluar masuk (rotasi)
-- Kabel dari turbin ke generator di samping turbin (di darat)
-- Rumah kecil di pojok kanan bawah (di darat) dengan lampu yang mati, kemudian menyala (nyala-mati) sesuai jawaban hook
+- Kabel dari turbin ke generator di samping turbin
+- Rumah kecil di pojok kanan bawah dengan lampu yang mati, kemudian menyala (nyala-mati) sesuai jawaban hook
 
 ## Kata Kunci Referensi Visual
 
@@ -25,15 +25,35 @@
 
 ## Shot
 
-### CAM_01 — Turbin Berputar dan Rumah
+### CAM_01 — Turbin Berputar
 
-**Naskah:** "Turbin hanya berputar."
-**Fokus visual:** turbin di tengah layar dengan bilah berputar
+**Naskah:** "Turbin hanya berputar"
+**Fokus visual:** turbin di tengah layar dengan bilah berputar keluar masuk
 **Posisi kamera:** tengah layar
 **Sudut kamera:** depan
 **Jenis shot:** MEDIUM
 **Gerakan kamera:** statis
-**Aksi visual:** bilah turbin berputar, lampu rumah mati lalu menyala
+**Aksi visual:** bilah turbin berputar terus-menerus
+
+### CAM_02 — Bagaimana Menjadi Listrik
+
+**Naskah:** "Tapi bagaimana putaran itu bisa berubah menjadi listrik"
+**Fokus visual:** putaran turbin diteruskan ke generator melalui kabel
+**Posisi kamera:** tengah layar
+**Sudut kamera:** depan
+**Jenis shot:** MEDIUM
+**Gerakan kamera:** statis
+**Aksi visual:** poros menghubungkan turbin ke generator, gerakan diteruskan
+
+### CAM_03 — Lampu di Rumah Menyala
+
+**Naskah:** "yang menyalakan lampu di rumah kita"
+**Fokus visual:** rumah kecil di pojok kanan bawah, lampu mati lalu menyala
+**Posisi kamera:** pojok kanan bawah
+**Sudut kamera:** depan
+**Jenis shot:** CLOSE-UP
+**Gerakan kamera:** statis
+**Aksi visual:** lampu rumah yang tadi mati menjadi menyala
 
 ## Konsistensi Objek
 

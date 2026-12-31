@@ -23,15 +23,25 @@
 
 ## Shot
 
-### CAM_01 — Permukaan Tanah dan Cadangan
+### CAM_01 — Air Hujan Jatuh ke Permukaan
 
-**Naskah:** "cadangan air tanah"
-**Fokus visual:** area cadangan air tanah di bawah permukaan
-**Posisi kamera:** di bawah tengah layar
+**Naskah:** "Karena air hujan yang jatuh"
+**Fokus visual:** air hujan mengenai permukaan tanah lalu mengalir merata
+**Posisi kamera:** di bagian atas permukaan tanah
+**Sudut kamera:** atas ke bawah
+**Jenis shot:** WIDE
+**Gerakan kamera:** statis
+**Aksi visual:** air hujan jatuh ke permukaan tanah dan mengalir merata, tidak menembus ke bawah
+
+### CAM_02 — Cadangan Terpisah
+
+**Naskah:** "tidak otomatis masuk ke cadangan air tanah"
+**Fokus visual:** cadangan air tanah di bawah permukaan sebagai area terpisah
+**Posisi kamera:** di bagian bawah tanah
 **Sudut kamera:** depan
 **Jenis shot:** MEDIUM
 **Gerakan kamera:** statis
-**Aksi visual:** air hujan mengalir di permukaan tanpa menembus ke bawah, cadangan terpisah
+**Aksi visual:** zona air hujan (atas) dengan zona cadangan (bawah) dipisahkan jarak kosong, tidak terhubung langsung
 
 ## Konsistensi Objek
 

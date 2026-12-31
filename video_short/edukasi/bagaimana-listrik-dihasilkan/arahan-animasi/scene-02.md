@@ -30,15 +30,55 @@
 
 ## Shot
 
-### CAM_01 — Uap Mendorong Turbin
+### CAM_01 — Air Menjadi Uap
 
-**Naskah:** "Panas mengubah air menjadi uap."
-**Fokus visual:** uap putih abu-abu naik ke atas dan mendorong bilah turbin
-**Posisi kamera:** tengah kiri
+**Naskah:** "Di pembangkit listrik tenaga uap, panas mengubah air menjadi uap"
+**Fokus visual:** air biru di bawah berubah menjadi uap putih abu-abu yang naik ke atas
+**Posisi kamera:** di bawah layar
+**Sudut kamera:** bawah ke atas
+**Jenis shot:** MEDIUM
+**Gerakan kamera:** statis
+**Aksi visual:** air berubah menjadi uap dan naik dari bawah ke tengah
+
+### CAM_02 — Uap Mendorong Turbin
+
+**Naskah:** "Uap mendorong bilah-bilah pada turbin"
+**Fokus visual:** uap mendorong bilah turbin, turbin berputar lebih kencang
+**Posisi kamera:** di tengah kiri
 **Sudut kamera:** depan
 **Jenis shot:** MEDIUM
 **Gerakan kamera:** statis
-**Aksi visual:** air berubah menjadi uap, uap mendorong turbin berputar lebih kencang
+**Aksi visual:** bilah turbin berputar lebih kencang karena dorongan uap
+
+### CAM_03 — Poros Menghubungkan
+
+**Naskah:** "Putaran turbin diteruskan lewat poros"
+**Fokus visual:** poros berputar dari turbin ke generator
+**Posisi kamera:** horizontal dari turbin ke generator
+**Sudut kamera:** depan
+**Jenis shot:** MEDIUM
+**Gerakan kamera:** statis
+**Aksi visual:** poros sebagai batang penghubus berputar dari turbin ke generator
+
+### CAM_04 — Generator Menghasilkan Listrik
+
+**Naskah:** "Generator mengubah gerakan itu menjadi listrik"
+**Fokus visual:** generator di tengah kanan menghasilkan sinar listrik
+**Posisi kamera:** di tengah kanan
+**Sudut kamera:** depan
+**Jenis shot:** MEDIUM
+**Gerakan kamera:** statis
+**Aksi visual:** generator menghasilkan sinar listrik kedip-kedip kecil
+
+### CAM_05 — Sumber Panas
+
+**Naskah:** "Panasnya bisa berasal dari pembakaran bahan bakar atau reaksi nuklir di dalam reaktor"
+**Fokus visual:** reaktor di latar belakang sebagai kotak besar dengan simbol nuklir
+**Posisi kamera:** di latar belakang
+**Sudut kamera:** depan
+**Jenis shot:** WIDE
+**Gerakan kamera:** statis
+**Aksi visual:** reaktor sebagai representasi sumber panas di latar belakang
 
 ## Konsistensi Objek
 

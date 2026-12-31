@@ -23,15 +23,35 @@
 
 ## Shot
 
-### CAM_01 — Zoom ke Sumur
+### CAM_01 — Hujan Jatuh
+
+**Naskah:** "Hujan deras"
+**Fokus visual:** titik air hujan bergerak jatuh dari atas ke bawah
+**Posisi kamera:** di bagian atas layar
+**Sudut kamera:** atas ke bawah
+**Jenis shot:** WIDE
+**Gerakan kamera:** statis
+**Aksi visual:** hujan deras terus-menerus menjatuhkan titik air ke seluruh lebar layar
+
+### CAM_02 — Zoom ke Sumur
 
 **Naskah:** "sumur masih kering"
 **Fokus visual:** sumur di tengah tanah kering
-**Posisi kamera:** di tengah layar
+**Posisi kamera:** di bawah tengah layar
 **Sudut kamera:** depan
 **Jenis shot:** CLOSE-UP
 **Gerakan kamera:** zoom perlahan
-**Aksi visual:** kamera mendekat ke sumur saat ucapan "sumur masih kering"
+**Aksi visual:** kamera mendekat ke sumur yang masih kering
+
+### CAM_03 — Tanya Kok Bisa
+
+**Naskah:** "Kok bisa?"
+**Fokus visual:** sumur dan tanah kering
+**Posisi kamera:** di bawah tengah layar
+**Sudut kamera:** depan
+**Jenis shot:** CLOSE-UP
+**Gerakan kamera:** statis
+**Aksi visual:** sumur tetap tampak kering tanpa air
 
 ## Konsistensi Objek
 

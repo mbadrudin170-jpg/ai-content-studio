@@ -23,15 +23,35 @@
 
 ## Shot
 
-### CAM_01 — Limpasan Air di Permukaan
+### CAM_01 — Hujan di Jalan atau Atap
 
-**Naskah:** "airnya cenderung mengalir di permukaan"
-**Fokus visual:** air mengalir di atas permukaan jalan/atap
+**Naskah:** "Kalau hujan jatuh di jalan atau atap"
+**Fokus visual:** hujan jatuh di jalan atau atap sebagai permukaan kedap
 **Posisi kamera:** di tengah layar
 **Sudut kamera:** depan
 **Jenis shot:** MEDIUM
 **Gerakan kamera:** statis
-**Aksi visual:** air hujan menyusur permukaan kedap, tidak meresap ke dalam materi
+**Aksi visual:** hujan menyusur permukaan jalan atau atap yang kemiringannya ringan
+
+### CAM_02 — Air Mengalir di Permukaan
+
+**Naskah:** "airnya cenderung mengalir di permukaan"
+**Fokus visual:** arus air terbentuk secara alami mengikuti kemiringan permukaan
+**Posisi kamera:** di atas permukaan jalan/atap
+**Sudut kamera:** depan
+**Jenis shot:** CLOSE-UP
+**Gerakan kamera:** statis
+**Aksi visual:** air mengalir di atas permukaan jalan/atap dari atas ke bawah
+
+### CAM_03 — Tidak Meresap
+
+**Naskah:** "bukan meresap ke tanah"
+**Fokus visual:** tidak ada air yang meresap ke dalam materi jalan/atap
+**Posisi kamera:** di tengah layar
+**Sudut kamera:** depan
+**Jenis shot:** MEDIUM
+**Gerakan kamera:** statis
+**Aksi visual:** permukaan jalan/atap tampak kedap, tidak ada air yang menembus ke dalam materi
 
 ## Konsistensi Objek
 

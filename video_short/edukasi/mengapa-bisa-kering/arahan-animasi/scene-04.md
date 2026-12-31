@@ -23,15 +23,45 @@
 
 ## Shot
 
-### CAM_01 — Infiltrasi Melalui Lapisan
+### CAM_01 — Air Melewati Lapisan Tanah dan Batuan
 
-**Naskah:** "lapisan batuan lebih lambat"
-**Fokus visual:** air bergerak vertikal menurun melewati lapisan tanah dan batuan
+**Naskah:** "Air yang meresap pun masih harus melewati lapisan tanah dan batuan"
+**Fokus visual:** air bergerak vertikal menurun melewati lapisan tanah lalu batuan
 **Posisi kamera:** di tengah layar
 **Sudut kamera:** depan
 **Jenis shot:** MEDIUM
 **Gerakan kamera:** statis
-**Aksi visual:** air meresap melewati setiap lapisan dengan kecepatan yang berbeda-beda
+**Aksi visual:** air meresap melalui penampang bawah tanah, melewati lapisan tanah dan batuan secara vertikal
+
+### CAM_02 — Menambah Cadangan
+
+**Naskah:** "sebelum menambah cadangan air di bawah tanah"
+**Fokus visual:** cadangan air di bawah tanah bertambah setelah air melewati lapisan
+**Posisi kamera:** di bawah tengah layar
+**Sudut kamera:** depan
+**Jenis shot:** MEDIUM
+**Gerakan kamera:** statis
+**Aksi visual:** air mencapai cadangan air tanah di bawah tanah dan menambahkannya
+
+### CAM_03 — Kecepatan Berbeda-beda
+
+**Naskah:** "Kecepatannya berbeda-beda"
+**Fokus visual:** kecepatan gerakan air bervariasi per lapisan
+**Posisi kamera:** di tengah layar
+**Sudut kamera:** depan
+**Jenis shot:** MEDIUM
+**Gerakan kamera:** statis
+**Aksi visual:** air bergerak lebih cepat di lapisan tanah dan lebih lambat di lapisan batuan
+
+### CAM_04 — Air Lambat di Batuan
+
+**Naskah:** "Di beberapa lapisan batuan, air bahkan bergerak sangat lambat"
+**Fokus visual:** batasan kecepatan pada lapisan batuan sebagai penekanan visual
+**Posisi kamera:** di tengah layar
+**Sudut kamera:** depan
+**Jenis shot:** CLOSE-UP
+**Gerakan kamera:** statis
+**Aksi visual:** air bergerak sangat lambat saat melewati lapisan batuan
 
 ## Konsistensi Objek
 

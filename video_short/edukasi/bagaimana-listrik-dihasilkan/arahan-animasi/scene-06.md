@@ -26,15 +26,35 @@
 
 ## Shot
 
-### CAM_01 — Distribusi Listrik via Transformator
+### CAM_01 — Listrik Dikirim Melalui Kabel
 
-**Naskah:** "Transformator adalah alat yang mengubah tegangan listrik."
-**Fokus visual:** transformator kotak besar di tengah, simbol tegangan naik dan turun
-**Posisi kamera:** tengah layar
+**Naskah:** "Listrik kemudian dikirim melalui kabel"
+**Fokus visual:** kabel garis panjang dari generator/inverter ke transformator
+**Posisi kamera:** dari kiri ke transformator di tengah
+**Sudut kamera:** depan
+**Jenis shot:** WIDE
+**Gerakan kamera:** statis
+**Aksi visual:** sinar listrik bergerak cepat melalui kabel dari kiri ke tengah
+
+### CAM_02 — Transformator Mengubah Tegangan
+
+**Naskah:** "Transformator adalah alat yang mengubah tegangan listrik"
+**Fokus visual:** transformator kotak besar di tengah, simbol tegangan naik (panah ke atas) lalu turun (panah ke bawah)
+**Posisi kamera:** di tengah layar
 **Sudut kamera:** depan
 **Jenis shot:** MEDIUM
 **Gerakan kamera:** statis
-**Aksi visual:** sinar listrik bergerak cepat melalui kabel dari generator ke transformator lalu ke rumah
+**Aksi visual:** transformator menaikkan lalu menurunkan tegangan listrik
+
+### CAM_03 — Listrik Dibagikan ke Rumah
+
+**Naskah:** "Alat ini menaikkan tegangan agar listrik lebih efisien dikirim jauh, lalu menurunkannya lagi sebelum listrik dibagikan ke rumah"
+**Fokus visual:** kabel keluar dari transformator ke rumah di pojok kanan bawah
+**Posisi kamera:** dari transformator ke pojok kanan bawah
+**Sudut kamera:** depan
+**Jenis shot:** MEDIUM
+**Gerakan kamera:** statis
+**Aksi visual:** listrik dikirim dari transformator ke rumah di pojok kanan bawah
 
 ## Konsistensi Objek
 

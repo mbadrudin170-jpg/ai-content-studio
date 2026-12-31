@@ -27,15 +27,35 @@
 
 ## Shot
 
-### CAM_01 — Panel Surya dan Inverter
+### CAM_01 — Panel Surya dan Cahaya
 
-**Naskah:** "Panel surya bekerja dengan cara berbeda."
-**Fokus visual:** panel surya di tengah layar, cahaya matahari datang dari atas
+**Naskah:** "Panel surya bekerja dengan cara berbeda"
+**Fokus visual:** panel surya persegi panjang biru gelap di tengah layar, cahaya matahari datang dari atas
 **Posisi kamera:** tengah layar
 **Sudut kamera:** depan
 **Jenis shot:** MEDIUM
 **Gerakan kamera:** statis
-**Aksi visual:** cahaya matahari mengubah menjadi titik kuning arus searah, inverter mengubah arah aliran
+**Aksi visual:** garis kuning cahaya matahari datang dari atas ke panel surya
+
+### CAM_02 — Arus Searah
+
+**Naskah:** "Sel di dalam panel mengubah cahaya matahari menjadi listrik arus searah, yaitu listrik yang mengalir satu arah"
+**Fokus visual:** sel di dalam panel berwarna coklat keemunan, titik kuning mengalir satu arah
+**Posisi kamera:** di tengah layar
+**Sudut kamera:** depan
+**Jenis shot:** CLOSE-UP
+**Gerakan kamera:** statis
+**Aksi visual:** sel mengubah cahaya menjadi titik kuning yang mengalir satu arah
+
+### CAM_03 — Inverter Mengubah Arah
+
+**Naskah:** "Inverter mengubahnya menjadi arus bolak-balik, yang arah alirannya berubah-ubah"
+**Fokus visual:** inverter di bawah panel mengubah arah aliran titik kuning menjadi bolak-balik
+**Posisi kamera:** di bawah panel
+**Sudut kamera:** depan
+**Jenis shot:** MEDIUM
+**Gerakan kamera:** statis
+**Aksi visual:** inverter mengubah arah aliran titik kuning dari satu arah menjadi bolak-balik
 
 ## Konsistensi Objek
 

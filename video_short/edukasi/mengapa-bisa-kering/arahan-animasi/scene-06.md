@@ -24,15 +24,45 @@
 
 ## Shot
 
-### CAM_01 — Ringkasan Tiga Faktor
+### CAM_01 — Hujan Deras Tidak Jaminan
 
-**Naskah:** "yang menentukan"
-**Fokus visual:** tiga elemen hujan, cadangan, dan sumur
-**Posisi kamera:** di tengah layar
+**Naskah:** "Jadi, hujan deras tidak menjamin sumur langsung terisi"
+**Fokus visual:** hujan deras dan sumur tetap kering
+**Posisi kamera:** di atas dan bawah layar
 **Sudut kamera:** depan
 **Jenis shot:** WIDE
 **Gerakan kamera:** statis
-**Aksi visual:** tiga elemen ditampilkan secara berurutan, masing-masing disorot saat disebutkan dalam ucapan
+**Aksi visual:** hujan deras jatuh tetapi sumur tetap tampak kering
+
+### CAM_02 — Air yang Meresap
+
+**Naskah:** "Yang menentukan juga berapa banyak air yang meresap"
+**Fokus visual:** air yang meresap ke dalam tanah
+**Posisi kamera:** di tengah layar
+**Sudut kamera:** depan
+**Jenis shot:** MEDIUM
+**Gerakan kamera:** statis
+**Aksi visual:** air hujan yang berhasil meresap ke dalam tanah ditampilkan
+
+### CAM_03 — Kecepatan Pengisian Cadangan
+
+**Naskah:** "seberapa cepat cadangan terisi"
+**Fokus visual:** cadangan air tanah bertambah dengan kecepatan tertentu
+**Posisi kamera:** di tengah layar
+**Sudut kamera:** depan
+**Jenis shot:** MEDIUM
+**Gerakan kamera:** statis
+**Aksi visual:** cadangan air tanah terlihat terisi dengan kecepatan yang bervariasi
+
+### CAM_04 — Jumlah Air Diambil
+
+**Naskah:** "dan seberapa banyak air yang diambil"
+**Fokus visual:** jumlah air yang diambil melalui sumur
+**Posisi kamera:** di bawah tengah layar
+**Sudut kamera:** depan
+**Jenis shot:** CLOSE-UP
+**Gerakan kamera:** statis
+**Aksi visual:** air diambil dari sumur, muka air turun sesuai jumlah yang diambil
 
 ## Konsistensi Objek
 

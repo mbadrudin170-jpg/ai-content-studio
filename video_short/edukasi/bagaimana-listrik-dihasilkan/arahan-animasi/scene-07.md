@@ -24,15 +24,35 @@
 
 ## Shot
 
-### CAM_01 — Sumber Listrik ke Rumah
+### CAM_01 — Empat Ikon Sumber
 
-**Naskah:** "Hasil akhirnya sama: listrik yang kita gunakan setiap hari."
-**Fokus visual:** empat ikon sumber menyatu menjadi garis listrik ke rumah
-**Posisi kamera:** tengah layar
+**Naskah:** "Sumbernya bisa panas, air, angin, atau cahaya matahari"
+**Fokus visual:** empat ikon sumber di layar: api/panas (merah), air (biru), angin (putih bergerak), matahari (kuning)
+**Posisi kamera:** di atas layar
 **Sudut kamera:** depan
 **Jenis shot:** WIDE
 **Gerakan kamera:** statis
-**Aksi visual:** empat ikon sumber menyatu menjadi satu garis listrik ke rumah, lampu menyala
+**Aksi visual:** empat ikon sumber berada di atas layar, menurun ke tengah
+
+### CAM_02 — Cara Mengubah Berbeda-beda
+
+**Naskah:** "Cara mengubahnya menjadi listrik berbeda-beda"
+**Fokus visual:** ikon-ikon sumber menyatu menjadi satu garis listrik
+**Posisi kamera:** di tengah layar
+**Sudut kamera:** depan
+**Jenis shot:** MEDIUM
+**Gerakan kamera:** statis
+**Aksi visual:** empat ikon sumber menyatu menjadi satu garis listrik menuju rumah
+
+### CAM_03 — Hasil Akhir Sama
+
+**Naskah:** "Hasil akhirnya sama: listrik yang kita gunakan setiap hari"
+**Fokus visual:** garis listrik sampai ke rumah di pojok kanan bawah, lampu menyala
+**Posisi kamera:** di pojok kanan bawah
+**Sudut kamera:** depan
+**Jenis shot:** CLOSE-UP
+**Gerakan kamera:** statis
+**Aksi visual:** rumah di pojok kanan bawah dengan lampu yang nyala menyala, teks di bawah rumah
 
 ## Konsistensi Objek
 
