@@ -7,8 +7,8 @@
 ## Elemen yang Dianimasikan
 
 - Turbin di tengah layar, bilah berputar keluar masuk (rotasi)
-- Kabel dari turbin ke generator di samping turbin
-- Rumah kecil di pojok kanan bawah dengan lampu yang mati, kemudian menyala (nyala-mati) sesuai jawaban hook
+- Kabel dari turbin ke generator di samping turbin (di darat)
+- Rumah kecil di pojok kanan bawah (di darat) dengan lampu yang mati, kemudian menyala (nyala-mati) sesuai jawaban hook
 
 ## Kata Kunci Referensi Visual
 
