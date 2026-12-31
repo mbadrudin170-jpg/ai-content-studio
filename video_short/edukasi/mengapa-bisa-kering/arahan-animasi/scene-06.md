@@ -8,7 +8,7 @@
 - Ringkasan visual hujan, cadangan, dan sumur
 
 ## Gerakan / animasi
-- Tiga elemen ditampilkan secara berurutan atau bersamaan di layar
+- Tiga elemen ditampilkan secara berurutan di layar
 - Setiap elemen disorot sementara saat disebutkan dalam ucapan
 - Tidak ada gerakan berlebihan agar fokus pada pesan utama
 

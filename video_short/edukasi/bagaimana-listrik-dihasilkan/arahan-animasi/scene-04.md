@@ -6,11 +6,11 @@
 ## Elemen yang dianimasikan
 - Air biru mengalir dari atas ke bawah memutar turbin air (tenaga air).
 - Turbin air sama bentuknya dengan turbin uap, di tengah layar.
-- Turbin angin di latar belakang kanan, bilah berputar karena angin.
+- Turbin angin di tengah laut (latar belakang kanan), bilah berputar karena angin lepas pantai.
 - Generator tetap di samping turbin, dihubungkan poros yang berputar.
 
 ## Kata kunci pencarian gambar
-pembangkit listrik tenaga air, air mengalir memutar turbin, turbin angin, generator listrik
+pembangkit listrik tenaga air, air mengalir memutar turbin, turbin angin di laut, angin lepas pantai, generator listrik
 
 ## Posisi
 - Air mengalir di tengah kiri ke bawah.

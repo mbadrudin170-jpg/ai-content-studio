@@ -20,5 +20,6 @@ air hujan, permukaan tanah, cadangan air tanah, infiltrasi air
 - Cadangan air tanah di bagian bawah tanah, terpisah dari air hujan
 
 ## Konsistensi objek
-- Warna dan tekstur tanah harus sama dengan scene 01
+- Tanah berwarna coklat kehijauan, tekstur retak (sama dengan scene 01)
+- Beberapa bebatuan di pingin dinding tanah
 - Cadangan air tanah ditampilkan sebagai area terpisah, tidak terhubung langsung dengan hujan

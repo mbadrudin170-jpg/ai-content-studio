@@ -86,3 +86,15 @@
 
 - T04, T06, T07, T08, dan T16 selesai untuk dokumen dan keputusan tertulis.
 - Penyelesaian ini tidak menyatakan audio/video sudah digenerate, didengar, ditonton, atau siap dipublikasikan.
+
+## Revisi 31 Desember 2026 — Turbin angin di laut lepas pantai
+
+### Masukan dan masalah
+- Pengguna meminta turbin angin ditempatkan di laut lepas pantai.
+
+### Perubahan yang diterapkan
+- Mengubah kalimat [RE-HOOK] terakhir menjadi: "Turbin angin juga bisa dipasang di tengah laut, memanfaatkan angin lepas pantai untuk menghasilkan listrik."
+- Memperbarui arahan animasi scene-04: turbin angin di tengah laut, bilah berputar karena angin lepas pantai; kata kunci pencarian gambar ditambah detail laut.
+
+### Dasar dan batas fakta
+- Riset belum diverifikasi untuk klaim spesifik turbin angin lepas pantai; klaim faktual baru perlu verifikasi via verifikasi-fakta-dan-sumber sebelum final.

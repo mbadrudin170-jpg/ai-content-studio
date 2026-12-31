@@ -20,5 +20,6 @@ hujan deras, sumur air tanah, tanah kering, cuaca gerimis deras
 - Sumur di bawah tengah layar, di atas permukaan tanah kering
 
 ## Konsistensi objek
-- Bentuk dan warna sumur harus sama di setiap scene berikutnya
+- Bentuk sumur bulat tanpa terputus, warna sumur harus sama di setiap scene berikutnya
+- Tanah berwarna coklat kehijauan, tekstur retak (tanah kering)
 - Tidak menambahkan elemen lain yang tidak ada di naskah
