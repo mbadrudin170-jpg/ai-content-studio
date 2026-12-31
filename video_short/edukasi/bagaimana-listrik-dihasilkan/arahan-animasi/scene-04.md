@@ -13,6 +13,7 @@
 - Langit cerah biru siang hari di atas laut, pemandangan luas dan laut yang membentang tidak seperti dinding
 - Turbin yang tidak tersorot matahari diberi sedikit hitam (bayangan)
 - Generator tetap di samping turbin, dihubungkan poros yang berputar
+- Gardu induk di samping generator, berwarna abu-abu, kotak besar, material beton
 
 ## Kata Kunci Referensi Visual
 
@@ -22,6 +23,7 @@
 - angin lepas pantai
 - generator listrik
 - transition piece
+- gardu induk
 
 ## Tata Letak dan Posisi Objek
 
@@ -30,6 +32,7 @@
 - Turbin angin: di kanan atas, pemandangan luas dan laut yang membentang tidak seperti dinding
 - Transition Piece: di tengah laut, sebagian terendam air laut
 - Generator: di tengah kanan, terhubung poros
+- Gardu induk: di samping generator, berwarna abu-abu, kotak besar, material beton
 
 ## Shot
 
@@ -56,12 +59,12 @@
 ### CAM_03 — Turbin Angin di Laut dan Transition Piece
 
 **Naskah:** "Angin juga bisa memutar turbin angin"
-**Fokus visual:** banyak turbin angin berjejer di tengah laut, 3 bilah berputar sedang konstan rata karena angin lepas pantai, transition piece berwarna kuning sebagian terendam air laut, pemandangan luas dan laut yang membentang tidak seperti dinding
+**Fokus visual:** banyak turbin angin berjejer di tengah laut, 3 bilah berputar sedang konstan rata karena angin lepas pantai, transition piece berwarna kuning sebagian terendam air laut, pemandangan luas dan laut yang membentang tidak seperti dinding, gardu induk di samping generator berwarna abu-abu kotak besar
 **Posisi kamera:** di kanan atas
 **Sudut kamera:** depan
 **Jenis shot:** WIDE
 **Gerakan kamera:** statis
-**Aksi visual:** 3 bilah turbin angin berputar sedang konstan rata karena angin, banyak turbin angin terlihat di ladang turbin laut, transition piece kuning terendam sebagian di air laut, langit cerah biru di atas laut, pemandangan luas dan laut yang membentang tidak seperti dinding
+**Aksi visual:** 3 bilah turbin angin berputar sedang konstan rata ke kanan karena angin, banyak turbin angin terlihat di ladang turbin laut, transition piece kuning terendam sebagian di air laut, langit cerah biru di atas laut, pemandangan luas dan laut yang membentang tidak seperti dinding, gardu induk berwarna abu-abu kotak besar di samping generator
 
 ## Konsistensi Objek
 
@@ -69,9 +72,11 @@
 - **Generator:** konsisten dengan scene 01–02, material logam.
 - **Turbin angin:** 3 bilah lebih panjang dan putih, berputar sedang konstan rata, material logam.
 - **Transition Piece:** warna kuning, sebagian terendam air laut, material logam.
+- **Gardu induk:** warna abu-abu, bentuk kotak besar, material beton, di samping generator.
 
 ## Kontinuitas Antar-Shot
 
 - Turbin dan generator konsisten dengan scene 01–02
 - Turbin angin 3 bilah lebih panjang dan putih, berputar sedang konstan rata
 - Transition Piece warna kuning, sebagian terendam air laut, konsisten di setiap scene laut
+- Gardu induk warna abu-abu, bentuk kotak besar, material beton, konsisten di setiap scene

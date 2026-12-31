@@ -33,7 +33,7 @@
 **Sudut kamera:** depan
 **Jenis shot:** MEDIUM
 **Gerakan kamera:** statis
-**Aksi visual:** 3 bilah turbin berputar sedang konstan rata terus-menerus
+**Aksi visual:** 3 bilah turbin berputar sedang konstan rata ke kanan terus-menerus
 
 ### CAM_02 — Bagaimana Menjadi Listrik
 

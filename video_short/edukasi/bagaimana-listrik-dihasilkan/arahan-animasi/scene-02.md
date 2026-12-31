@@ -48,7 +48,7 @@
 **Sudut kamera:** depan
 **Jenis shot:** MEDIUM
 **Gerakan kamera:** statis
-**Aksi visual:** 3 bilah turbin berputar lebih kencang karena dorongan uap
+**Aksi visual:** 3 bilah turbin berputar lebih kencang ke kanan karena dorongan uap
 
 ### CAM_03 — Poros Menghubungkan
 
