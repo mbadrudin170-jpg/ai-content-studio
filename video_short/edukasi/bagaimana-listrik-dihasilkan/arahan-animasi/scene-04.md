@@ -16,6 +16,12 @@ Penonton memahami bahwa turbin tidak selalu digerakkan uap; air dan angin juga b
 - Objek utama: air yang mengalir, turbin air, turbin angin, generator
 - Koleksi Blender: `koleksi-sumber-tenaga`
 
+## Kata Kunci Pencarian Gambar
+
+- pembangkit listrik tenaga air bendungan turbin air
+- turbin angin lapangan terbuka berputar
+- air mengalir deras mendorong turbin
+
 ## Kontinuitas
 
 - Tidak boleh berubah: bentuk generator (sama dengan scene 02 dan 03)

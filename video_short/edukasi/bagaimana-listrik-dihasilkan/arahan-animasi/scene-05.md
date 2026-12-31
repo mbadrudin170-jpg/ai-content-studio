@@ -16,6 +16,12 @@ Penonton memahami bahwa panel surya bekerja berbeda: cahaya matahari diubah menj
 - Objek utama: panel surya, sel surya, cahaya matahari, inverter
 - Koleksi Blender: `koleksi-panel-surya`
 
+## Kata Kunci Pencarian Gambar
+
+- panel surya atap rumah cahaya matahari
+- sel surya listrik arus searah
+- inverter listrik arus bolak-balik
+
 ## Kontinuitas
 
 - Tidak boleh berubah: bentuk panel surya, inverter

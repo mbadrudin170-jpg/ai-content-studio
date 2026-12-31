@@ -16,6 +16,13 @@ Penonton memahami alur energi: panas → uap → turbin berputar → poros → g
 - Objek utama: air, uap, turbin, poros, generator, reaktor/bakar
 - Koleksi Blender: `koleksi-pembangkit-uap`
 
+## Kata Kunci Pencarian Gambar
+
+- pembangkit listrik tenaga uap boiler
+- uap air mendidih naik ke atas
+- poros logam generator listrik
+- reaktor nuklir pembangkit listrik
+
 ## Kontinuitas
 
 - Tidak boleh berubah: bentuk turbin dan generator (sama dengan scene 01)

@@ -16,6 +16,12 @@ Penonton memahami bahwa listrik dikirim melalui kabel dan transformator mengubah
 - Objek utama: kabel listrik, transformator, rumah, lampu rumah
 - Koleksi Blender: `koleksi-jaringan-listrik`
 
+## Kata Kunci Pencarian Gambar
+
+- kabel listrik jaringan distribusi
+- transformator listrik tegangan tiang
+- rumah lampu listrik menyala
+
 ## Kontinuitas
 
 - Tidak boleh berubah: bentuk kabel dan transformator

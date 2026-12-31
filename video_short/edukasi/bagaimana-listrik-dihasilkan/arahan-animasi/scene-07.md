@@ -16,6 +16,12 @@ Penonton menyimpulkan bahwa sumber listrik bisa berupa panas, air, angin, atau c
 - Objek utama: ikon masing-masing sumber, panah aliran, rumah dengan lampu menyala
 - Koleksi Blender: `koleksi-ringkasan-sumber`
 
+## Kata Kunci Pencarian Gambar
+
+- reaktor uap pembangkit listrik panas
+- bendungan air turbin angin panel surya
+- rumah lampu listrik menyala semua sumber
+
 ## Kontinuitas
 
 - Tidak boleh berubah: bentuk rumah dan lampu (sama dengan scene 01 dan 06)

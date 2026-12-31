@@ -14,3 +14,6 @@ description: Panduan membuat arahan animasi untuk kode Python Blender Cycles (Go
 - Animasi harus sesuai alur naskah.
 - Objek yang sama harus konsisten di setiap shot, beat, dan scene (misal rumah Andi merah di scene 1 dan scene 5), kecuali naskah menyatakan perbedaan. Jika ditemukan inkonsistensi, beritahu pengguna dengan saran perbaikan animasi atau naskah.
 - sertakan kata kunci untuk saya cari gambar gambar nya agar saya tahu definisi gambar nya sudah sesuai degan asli nya .
+- tidak perlu menambahkan koordinat cukup jelaskan saja posisi nya misal nya di bawah, atasu atau lainnya.
+- jika ada saran beritahu pengguna karena pengguna ingin agar animasi nya di koreksi cukup berikan saran saja keputusan ada di pengguna.
+- selalu cek inkonsintensi karena itu yang paling di inginkan pengguna, agar animasi nya sesuai naskah tidak monoton dan membuat penonton merasa betah.

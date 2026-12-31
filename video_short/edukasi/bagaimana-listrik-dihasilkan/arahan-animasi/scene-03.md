@@ -16,6 +16,13 @@ Penonton memahami bahwa magnet berputar di dekat gulungan kawat menciptakan meda
 - Objek utama: magnet (berputar), gulungan kawat (melilit), garis medan magnet (visualisasi)
 - Koleksi Blender: `koleksi-generator-detail`
 
+## Kata Kunci Pencarian Gambar
+
+- generator magnet berputar gulungan kawat
+- medan magnet garis flux magnetik
+- induksi elektromagnetik generator listrik
+- kutub magnet utara selatan
+
 ## Kontinuitas
 
 - Tidak boleh berubah: bentuk magnet dan gulungan kawat (konsisten dengan generator scene 02)

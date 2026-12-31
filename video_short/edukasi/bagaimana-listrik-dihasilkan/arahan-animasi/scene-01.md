@@ -12,11 +12,15 @@ Penonton memahami bahwa putaran turbin bisa berubah menjadi listrik yang menyala
 
 ## Lingkungan dan aset
 
-- Lingkungan: ruang mesin pembangkit listrik, suasana industri
+- Lingkungan: laut, turbin berdiri di tengah laut, suasana langit siang hari yang cerah
 - Objek utama: turbin (berputar), lampu rumah (mati, kemudian menyala)
 - Koleksi Blender: `koleksi-turbidan-lampu`
-- Posisi turbin: X=0, Y=0, Z=0 (pusat scene, di tengah frame)
-- Posisi lampu rumah: X=4, Y=0, Z=0 (di samping kanan turbin)
+
+## Kata Kunci Pencarian Gambar
+
+- turbin di laut
+- turbin berputar di tengah laut
+- lampu rumah listrik nyala di tepi laut
 
 ## Kontinuitas
 
