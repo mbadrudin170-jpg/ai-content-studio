@@ -106,21 +106,6 @@ Laporkan tiap butir sebagai lolos, gagal, atau belum diperiksa. Jangan menandai 
 3. Catat di tabel keputusan `status.md`.
 4. Cek sambungan ke Beat sebelum dan sesudahnya.
 
-## Posisi dan koordinat
-
-- Pengguna cukup mendeskripsikan posisi dan hasil yang ingin terlihat.
-  Jangan memintanya menghitung atau menulis koordinat.
-- Setelah deskripsi disetujui, tentukan sendiri X, Y, Z (meter), lensa,
-  dan ukuran objek, lalu tulis di `parameter.md`.
-- Acuan: pusat objek utama di (0,0,0); +X kanan, +Y menjauh dari kamera
-  pembuka, +Z atas.
-- Format: ID | objek/kamera | X | Y | Z | arti dalam bahasa biasa | status.
-- Status awal "asumsi". Ubah jadi "tetap" setelah pengguna menyetujui.
-- Sebelum menulis, hitung: objek muat di frame, kamera tidak menembus
-  objek, objek tidak saling bertabrakan.
-- Terima koreksi dalam bahasa biasa ("agak naik", "terlalu besar"),
-  lalu perbarui angkanya.
-
 ## Lokasi file proyek
 
 Setiap konten punya folder sendiri di dalam repo `ai-content-studio`:
