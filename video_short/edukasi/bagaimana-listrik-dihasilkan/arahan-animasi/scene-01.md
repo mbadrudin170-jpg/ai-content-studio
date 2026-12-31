@@ -12,8 +12,8 @@ Penonton memahami bahwa putaran turbin bisa berubah menjadi listrik yang menyala
 
 ## Lingkungan dan aset
 
-- Lingkungan: laut, ladang turbin (banyak turbin tiga bilah berdiri di tengah laut, beberapa dekat kamera dan beberapa jauh di belakang), ombak sedang tidak agresif, percikan air laut saat ombak menabur kaki menara turbin, suasana langit siang hari yang cerah
-- Objek utama: turbin (tiga bilah, putaran konstan dan sedang, banyak unit sebagai ladang turbin, posisi bervariasi dekat dan jauh dari kamera), lampu rumah (mati, kemudian menyala), transition piece (peralihan visual ke scene berikutnya, berwarna kuning cerah, terendam di bawah air laut)
+- Lingkungan: laut, ladang turbin (banyak turbin tiga bilah berdiri di tengah laut, semua menghadap kamera, beberapa dekat kamera dan beberapa jauh di belakang), ombak sedang tidak agresif, percikan air laut saat ombak menabur kaki menara turbin, suasana langit siang hari yang cerah
+- Objek utama: turbin (tiga bilah, putaran konstan dan sedang, banyak unit sebagai ladang turbin, semua menghadap kamera, turbin di depan menutupi sebagian turbin di belakang tetapi bilah turbin belakang masih terlihat di samping, posisi bervariasi dekat dan jauh dari kamera), lampu rumah (mati, kemudian menyala), transition piece (peralihan visual ke scene berikutnya, berwarna kuning cerah, terendam di bawah air laut)
 - Koleksi Blender: `koleksi-turbidan-lampu`
 
 ## Kata Kunci Pencarian Gambar
@@ -53,7 +53,7 @@ Penonton memahami bahwa putaran turbin bisa berubah menjadi listrik yang menyala
 
 - Narasi: "Turbin hanya berputar."
 - Tujuan: menunjukkan turbin dalam gerakan
-- Aksi: banyak turbin tiga bilah berputar konstan dan sedang dalam ladang turbin, turbin di depan terlihat besar, turbin di belakang terlihat kecil dan jauh, percikan air laut muncul saat ombak menabur kaki menara turbin, transition piece kuning cerah terendam di bawah air laut saat pindah scene
+- Aksi: banyak turbin tiga bilah berputar konstan dan sedang dalam ladang turbin, semua menghadap kamera, turbin di depan terlihat besar dan menutupi sebagian badan turbin di belakang, bilah turbin belakang masih terlihat di samping turbin depan, percikan air laut muncul saat ombak menabur kaki menara turbin, transition piece kuning cerah terendam di bawah air laut saat pindah scene
 - Larangan khusus: tidak ada api atau uap dalam scene ini
 - Titik keluar: kalimat "Tapi bagaimana putaran itu bisa berubah menjadi listrik"
 
@@ -65,10 +65,11 @@ Penonton memahami bahwa putaran turbin bisa berubah menjadi listrik yang menyala
 - Framing: WIDE
 - Kamera: CAM-01
 - Gerakan:
-  1. Kamera diam, turbin di depan tampak besar dan jelas di tengah frame
-  2. Kamera pandang ke belakang, turbin di jauh tampak kecil menandakan posisi jauh
-  3. Zoom perlahan ke turbin di depan selama 2 detik
-- Aksi objek: banyak turbin tiga bilah berputar konstan dan sedang dalam ladang turbin, turbin jauh terlihat lebih kecil dari turbin dekat, percikan air laut di sekitar kaki menara turbin saat ombak mencuak, transition piece kuning cerah terendam di bawah air laut saat transisi keluar ke scene 02
+  1. Kamera diam, semua turbin menghadap kamera, turbin di depan tampak besar dan jelas di tengah frame
+  2. Turbin di depan menutupi sebagian badan turbin di belakang, bilah turbin belakang masih terlihat di samping turbin depan
+  3. Kamera pandang ke belakang, turbin di jauh tampak kecil menandakan posisi jauh
+  4. Zoom perlahan ke turbin di depan selama 2 detik
+- Aksi objek: banyak turbin tiga bilah berputar konstan dan sedang dalam ladang turbin, semua menghadap kamera, turbin jauh terlihat lebih kecil dari turbin dekat, percikan air laut di sekitar kaki menara turbin saat ombak mencuak, transition piece kuning cerah terendam di bawah air laut saat transisi keluar ke scene 02
 - Titik masuk: awal scene
 - Transisi keluar: CUT ke scene 02, transition piece kuning cerah terendam di bawah air laut, melayang di bawah ombak sebagai penanda pindah scene
 
