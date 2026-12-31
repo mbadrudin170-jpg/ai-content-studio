@@ -28,12 +28,12 @@ Penonton memahami bahwa magnet berputar di dekat gulungan kawat menciptakan meda
 
 ## Material dan cahaya
 
-| Bagian     | Warna (ID) | Roughness (ID) | Catatan     |
-| ---------- | ---------- | -------------- | ----------- |
-| WRN-06     | #FF0000    | RGH-06         | magnet (utara) |
-| WRN-07     | #0000FF    | RGH-07         | magnet (selatan) |
-| WRN-08     #C0C0C0    | RGH-08         | kawat gulungan |
-| WRN-09     #00FF00    | RGH-09         | garis medan magnet |
+| Bagian         | Warna (ID) | Roughness (ID)     | Catatan          |
+| -------------- | ---------- | ------------------ | ---------------- |
+| WRN-06         | #FF0000    | RGH-06             | magnet (utara)   |
+| WRN-07         | #0000FF    | RGH-07             | magnet (selatan) |
+| WRN-08 #C0C0C0 | RGH-08     | kawat gulungan     |
+| WRN-09 #00FF00 | RGH-09     | garis medan magnet |
 
 - Cahaya: dari dalam, menyorot magnet dan gulungan
 - Larangan atmosfer: tidak ada bayangan yang menutupi garis medan magnet

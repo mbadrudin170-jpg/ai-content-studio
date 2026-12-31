@@ -15,6 +15,8 @@ Penonton memahami bahwa putaran turbin bisa berubah menjadi listrik yang menyala
 - Lingkungan: ruang mesin pembangkit listrik, suasana industri
 - Objek utama: turbin (berputar), lampu rumah (mati, kemudian menyala)
 - Koleksi Blender: `koleksi-turbidan-lampu`
+- Posisi turbin: X=0, Y=0, Z=0 (pusat scene, di tengah frame)
+- Posisi lampu rumah: X=4, Y=0, Z=0 (di samping kanan turbin)
 
 ## Kontinuitas
 
@@ -28,10 +30,10 @@ Penonton memahami bahwa putaran turbin bisa berubah menjadi listrik yang menyala
 
 ## Material dan cahaya
 
-| Bagian     | Warna (ID) | Roughness (ID) | Catatan     |
-| ---------- | ---------- | -------------- | ----------- |
-| WRN-01     | #4A4A4A    | RGH-01         | badan turbin |
-| WRN-02     | #FFD700    | RGH-02         | cahaya lampu |
+| Bagian | Warna (ID) | Roughness (ID) | Catatan      |
+| ------ | ---------- | -------------- | ------------ |
+| WRN-01 | #4A4A4A    | RGH-01         | badan turbin |
+| WRN-02 | #FFD700    | RGH-02         | cahaya lampu |
 
 - Cahaya: dari samping, menyorot turbin yang berputar
 - Larangan atmosfer: tidak ada kabut atau asap yang menutupi turbin

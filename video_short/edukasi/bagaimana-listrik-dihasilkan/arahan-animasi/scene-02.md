@@ -28,11 +28,11 @@ Penonton memahami alur energi: panas → uap → turbin berputar → poros → g
 
 ## Material dan cahaya
 
-| Bagian     | Warna (ID) | Roughness (ID) | Catatan     |
-| ---------- | ---------- | -------------- | ----------- |
-| WRN-03     | #FFFFFF    | RGH-03         | uap (transparan) |
-| WRN-04     | #8B4513    | RGH-04         | poros (logam) |
-| WRN-05     | #2F4F4F    | RGH-05         | generator |
+| Bagian | Warna (ID) | Roughness (ID) | Catatan          |
+| ------ | ---------- | -------------- | ---------------- |
+| WRN-03 | #FFFFFF    | RGH-03         | uap (transparan) |
+| WRN-04 | #8B4513    | RGH-04         | poros (logam)    |
+| WRN-05 | #2F4F4F    | RGH-05         | generator        |
 
 - Cahaya: hangat, menyorot area boiler dan uap
 - Larangan atmosfer: tidak ada cahaya terlalu cerah yang menyembunyikan uap
