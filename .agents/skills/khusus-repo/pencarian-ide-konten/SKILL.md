@@ -8,5 +8,5 @@ metadata:
 
 # Pencarian Ide Konten
 
-tanyakan ke pengguna dengan menggunakan tools question isi pertanyaan nya sesuaikan dengan file file yang ada di folder `pencarian-ide-konten/kategori-konten`. jangan sertakan ke pertanyaan jika file nya tidak ada di folder `pencarian-ide-konten/kategori-konten`.
-- setelah pengguna menyetujui nya misal memilih file A maka baca file A nya di folder itu dan ikuti perintah dan larangan yang ada di folder itu
+Gunakan tools question untuk menanyakan ke pengguna; sesuaikan pertanyaan dengan file di folder `pencarian-ide-konten/kategori-konten/`. Jangan sertakan file yang tidak ada di folder tersebut.
+- Setelah pengguna menyetujui (misal memilih file A), baca file tersebut di folder itu dan ikuti perintah serta larangan yang ada di sana.
