@@ -12,8 +12,8 @@ Penonton memahami bahwa putaran turbin bisa berubah menjadi listrik yang menyala
 
 ## Lingkungan dan aset
 
-- Lingkungan: laut, turbin berdiri di tengah laut, suasana langit siang hari yang cerah
-- Objek utama: turbin (berputar), lampu rumah (mati, kemudian menyala)
+- Lingkungan: laut, turbin tiga bilah berdiri di tengah laut, suasana langit siang hari yang cerah
+- Objek utama: turbin (berputar, tiga bilah, putaran konstan dan sedang), lampu rumah (mati, kemudian menyala)
 - Koleksi Blender: `koleksi-turbidan-lampu`
 
 ## Kata Kunci Pencarian Gambar
@@ -48,7 +48,7 @@ Penonton memahami bahwa putaran turbin bisa berubah menjadi listrik yang menyala
 
 - Narasi: "Turbin hanya berputar."
 - Tujuan: menunjukkan turbin dalam gerakan
-- Aksi: turbin berputar konstan
+- Aksi: turbin tiga bilah berputar konstan dan sedang
 - Larangan khusus: tidak ada api atau uap dalam scene ini
 - Titik keluar: kalimat "Tapi bagaimana putaran itu bisa berubah menjadi listrik"
 
@@ -62,7 +62,7 @@ Penonton memahami bahwa putaran turbin bisa berubah menjadi listrik yang menyala
 - Gerakan:
   1. Kamera diam, turbin berputar di tengah frame
   2. Zoom perlahan ke turbin selama 2 detik
-- Aksi objek: turbin berputar konstan
+- Aksi objek: turbin tiga bilah berputar konstan dan sedang
 - Titik masuk: awal scene
 - Transisi keluar: CUT ke scene 02
 

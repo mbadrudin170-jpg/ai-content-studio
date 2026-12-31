@@ -13,7 +13,7 @@ Penonton memahami bahwa turbin tidak selalu digerakkan uap; air dan angin juga b
 ## Lingkungan dan aset
 
 - Lingkungan: pembangkit listrik tenaga air (bendungan) dan turbin angin (lapangan terbuka)
-- Objek utama: air yang mengalir, turbin air, turbin angin, generator
+- Objek utama: air yang mengalir, turbin air tiga bilah (putaran konstan dan sedang), turbin angin tiga bilah (putaran konstan dan sedang), generator
 - Koleksi Blender: `koleksi-sumber-tenaga`
 
 ## Kata Kunci Pencarian Gambar
@@ -24,7 +24,7 @@ Penonton memahami bahwa turbin tidak selalu digerakkan uap; air dan angin juga b
 
 ## Kontinuitas
 
-- Tidak boleh berubah: bentuk generator (sama dengan scene 02 dan 03)
+- Tidak boleh berubah: bentuk turbin tiga bilah dan generator (sama dengan scene 02 dan 03)
 - Dibawa dari Scene sebelumnya: generator yang menghasilkan listrik
 
 ## Informasi
@@ -49,7 +49,7 @@ Penonton memahami bahwa turbin tidak selalu digerakkan uap; air dan angin juga b
 
 - Narasi: "Air yang mengalir memutar turbin di pembangkit listrik tenaga air."
 - Tujuan: menunjukkan air mendorong turbin air
-- Aksi: air mengalir deras, turbin air berputar
+- Aksi: air mengalir deras, turbin air tiga bilah berputar konstan dan sedang
 - Larangan khusus: air tidak boleh meluap dari frame
 - Titik keluar: kalimat "Putaran turbin itu kemudian menggerakkan generator untuk menghasilkan listrik."
 
@@ -59,7 +59,7 @@ Penonton memahami bahwa turbin tidak selalu digerakkan uap; air dan angin juga b
 
 - Narasi: "Angin juga bisa memutar turbin angin."
 - Tujuan: menunjukkan angin mendorong turbin angin
-- Aksi: angin berhembus, bilah turbin angin berputar
+- Aksi: angin berhembus, bilah turbin angin tiga bilah berputar konstan dan sedang
 - Larangan khusus: angin tidak ditampilkan sebagai objek fisik, hanya gerakan bilah
 - Titik keluar: akhir scene 04
 
@@ -73,7 +73,7 @@ Penonton memahami bahwa turbin tidak selalu digerakkan uap; air dan angin juga b
 - Gerakan:
   1. Kamera diam, air mengalir ke turbin
   2. Kamera mengikuti putaran turbin air
-- Aksi objek: air mengalir, turbin air berputar
+- Aksi objek: air mengalir, turbin air tiga bilah berputar konstan dan sedang
 - Titik masuk: awal scene
 - Transisi keluar: CUT ke turbin angin
 
@@ -87,7 +87,7 @@ Penonton memahami bahwa turbin tidak selalu digerakkan uap; air dan angin juga b
 - Gerakan:
   1. Kamera diam, lapangan terbuka dengan turbin angin
   2. Bilah turbin angin berputar karena angin
-- Aksi objek: turbin angin berputar
+- Aksi objek: turbin angin tiga bilah berputar konstan dan sedang
 - Titik masuk: turbin air sudah berputar
 - Transisi keluar: CUT ke scene 05
 

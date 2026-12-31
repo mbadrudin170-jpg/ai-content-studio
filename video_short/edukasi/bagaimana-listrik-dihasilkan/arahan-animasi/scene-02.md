@@ -13,7 +13,7 @@ Penonton memahami alur energi: panas → uap → turbin berputar → poros → g
 ## Lingkungan dan aset
 
 - Lingkungan: bagian dalam pembangkit listrik tenaga uap, kamar boiler dan turbin
-- Objek utama: air, uap, turbin, poros, generator, reaktor/bakar
+- Objek utama: air, uap, turbin tiga bilah (putaran konstan dan sedang), poros, generator, reaktor/bakar
 - Koleksi Blender: `koleksi-pembangkit-uap`
 
 ## Kata Kunci Pencarian Gambar
@@ -25,7 +25,7 @@ Penonton memahami alur energi: panas → uap → turbin berputar → poros → g
 
 ## Kontinuitas
 
-- Tidak boleh berubah: bentuk turbin dan generator (sama dengan scene 01)
+- Tidak boleh berubah: bentuk turbin tiga bilah dan generator (sama dengan scene 01)
 - Dibawa dari Scene sebelumnya: turbin yang sudah berputar
 
 ## Informasi
@@ -60,7 +60,7 @@ Penonton memahami alur energi: panas → uap → turbin berputar → poros → g
 
 - Narasi: "Uap mendorong bilah-bilah pada turbin."
 - Tujuan: menunjukkan uap menekan bilah turbin
-- Aksi: uap mengalir ke bilah turbin, turbin berputar lebih kencang
+- Aksi: uap mengalir ke bilah turbin, turbin tiga bilah berputar konstan dan sedang
 - Larangan khusus: uap tidak boleh menghilang tiba-tiba
 - Titik keluar: kalimat "Putaran turbin diteruskan lewat poros"
 
@@ -94,7 +94,7 @@ Penonton memahami alur energi: panas → uap → turbin berputar → poros → g
 - Gerakan:
   1. Kamera diam, uap naik dari bawah
   2. Kamera mengikuti arah aliran uap ke bilah turbin
-- Aksi objek: uap mendorong turbin, turbin berputar
+- Aksi objek: uap mendorong turbin tiga bilah, turbin berputar konstan dan sedang
 - Titik masuk: setelah scene 01
 - Transisi keluar: CUT ke scene 03
 
