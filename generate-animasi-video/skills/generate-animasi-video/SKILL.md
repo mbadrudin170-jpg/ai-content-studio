@@ -13,7 +13,20 @@ Membuat kode Python yang dijalankan di Google Colab untuk rendering frame pembua
 - Wajib menggunakan objek 3D dengan resolusi 750p.
 - Wajib menggunakan Add-on.
 - Wajib menggunakan MPFB2 untuk karakter manusia.
-- Setiap kali membuat atau mengembangkan karakter manusia, AI wajib membaca dan mengikuti seluruh petunjuk dalam `references/orang.md` sebelum menentukan pendekatan, menyusun kode, atau melakukan proses pembuatan karakter.
+- Setiap tugas yang melibatkan pembuatan, pengembangan, rigging, posing, pengarahan, atau animasi karakter manusia—termasuk menggunakan karakter yang sudah ada—wajib melewati gerbang referensi `references/orang.md`.
+
+## Gerbang Wajib: Referensi Animasi Manusia
+
+Bagian ini adalah gerbang wajib sebelum AI mengerjakan tugas apa pun yang melibatkan karakter manusia, baik membuat karakter baru maupun menggunakan karakter yang sudah tersedia.
+
+1. **Deteksi keterlibatan manusia:** jika adegan atau permintaan mencakup karakter manusia yang akan dibuat, dikembangkan, di-rig, di-pose, diarahkan, atau dianimasikan, aktifkan gerbang ini.
+2. **Baca referensi:** baca seluruh file `references/orang.md) dari awal sampai akhir sebelum menganalisis pendekatan, merancang gerakan, menulis kode, atau menjalankan proses Blender.
+3. **Terapkan sebagai standar:** gunakan panduan tersebut untuk menganalisis konteks adegan dan menentukan bahasa tubuh, ekspresi, tatapan, aktivitas, interaksi, mekanika tubuh, timing, eksekusi, serta evaluasi realisme.
+4. **Periksa rig aktual:** setelah memahami kebutuhan adegan, periksa struktur dan kemampuan rig karakter yang benar-benar tersedia. Jangan mengasumsikan nama bone, kontrol wajah, atau fitur rig.
+5. **Jangan melewati gerbang:** pengetahuan sebelumnya, animasi siap pakai, atau kesederhanaan gerakan bukan alasan untuk melewatkan pembacaan `orang.md`.
+6. **Jika referensi tidak tersedia:** jangan mengaku telah membacanya atau menganggap tugas sudah memenuhi standarnya. Sampaikan file yang tidak dapat diakses dan hentikan tahap perancangan/eksekusi animasi manusia sampai referensi dapat dibaca.
+
+`SKILL.md` menjadi pintu masuk dan mengatur kapan referensi wajib dibaca; `references/orang.md` menjadi standar khusus untuk keputusan dan kualitas animasi manusia. Keduanya harus diterapkan bersama.
 
 ## Teknik Pembuatan Objek
 
