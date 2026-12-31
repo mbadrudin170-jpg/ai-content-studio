@@ -1,20 +1,20 @@
-# Scene 01 — [HOOK]
+# Scene {{NOMOR_SCENE}} — [{{NAMA_SEGMEN}}]
 
 ## Narasi
-"Turbin hanya berputar. Tapi bagaimana putaran itu bisa berubah menjadi listrik yang menyalakan lampu di rumah kita?"
+"{{TEKS_NARASI}}"
 
 ## Elemen yang dianimasikan
-- Turbin di tengah layar, bilah berputar keluar masuk (rotasi).
-- Kabel dari turbin ke rumah di pojok kanan bawah.
-- Rumah kecil di pojok kanan bawah dengan lampu yang mati, kemudian menyala (nyala-mati) sesuai jawaban hook.
+- {{ELEMEN_1}}
+- {{ELEMEN_2}}
+- {{ELEMEN_3}}
 
 ## Kata kunci pencarian gambar
-turbin listrik, bilah turbin berputar, rumah kecil dengan lampu, kabel listrik
+{{KATA_KUNCI_1}}, {{KATA_KUNCI_2}}, {{KATA_KUNCI_3}}, {{KATA_KUNCI_4}}
 
 ## Posisi
-- Turbin di tengah layar.
-- Rumah di pojok kanan bawah.
-- Kabel menghubungkan turbin ke rumah.
+- {{POSISI_1}}
+- {{POSISI_2}}
+- {{POSISI_3}}
 
 ## Konsistensi objek
-Turbin berwarna abu-abu metalik, rumah berwarna coklat-kuning, lampu kuning.
+{{OBJEK_1}} berwarna {{WARNA_OBJEK_1}}, {{OBJEK_2}} berwarna {{WARNA_OBJEK_2}}, {{OBJEK_3}} {{KETERANGAN_OBJEK_3}}.

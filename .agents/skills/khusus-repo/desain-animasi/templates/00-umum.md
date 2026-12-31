@@ -1,4 +1,4 @@
-# Arahan Animasi Umum — Bagaimana Listrik Dihasilkan
+# Arahan Animasi Umum — {{NAMA_TOPIK}}
 
 ## Tujuan
 
@@ -10,8 +10,8 @@ Arahan animasi untuk Claude menghasilkan kode Python yang dirender Blender Cycle
 - Objek yang sama harus konsisten di setiap shot, beat, dan scene (warna, bentuk, posisi relatif), kecuali naskah menyatakan perbedaan.
 - Sertakan kata kunci pencarian gambar agar definisi gambar sesuai aslinya.
 - Tidak perlu koordinat; cukup jelaskan posisi (misal di bawah, atas, di samping, di tengah).
-- Objek konsisten di semua scene: turbin (berbentuk kipas besar dengan bilah), poros (batang penghubus), generator (kotak dengan magnet dan gulungan kawat), panel surya (persegi panjang biru gelap), kabel (garis panjang), transformator (kotak besar pemegang tegangan), rumah (bagus kecil dengan lampu), air (biru transparan), uap (puter abu-abu), magnet (batang merah-biru), gulungan kawat (gulungan kuning).
+- Objek konsisten di semua scene: {{OBJEK_1}} ({{DESKRIPSI_OBJEK_1}}), {{OBJEK_2}} ({{DESKRIPSI_OBJEK_2}}), {{OBJEK_3}} ({{DESKRIPSI_OBJEK_3}}).
 
 ## Sumber naskah
 
-`video_short/edukasi/bagaimana-listrik-dihasilkan/naskah.md`
+`{{PATH_NASKAH}}`
