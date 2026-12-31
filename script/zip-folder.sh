@@ -179,7 +179,7 @@ for f in "${FILES_TO_ZIP[@]}"; do
 done
 
 # Buat zip dengan path relatif terhadap folder target
-if ! (cd "$TARGET" && zip -q "$OUTPUT" "${ZIP_ARGS[@]}"); then
+if ! (cd "$TARGET" && zip -q -j "$OUTPUT" "${ZIP_ARGS[@]}"); then
   rm -f "$OUTPUT"
   echo "Error: gagal membuat zip." >&2
   exit 1
