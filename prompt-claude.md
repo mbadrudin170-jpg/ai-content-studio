@@ -11,6 +11,8 @@ Buat video animasi 3D menggunakan Blender dengan ketentuan:
 - Prioritaskan kualitas atas kecepatan rendering; jangan mengorbankan kualitas untuk mempercepat render.
 - Sebelum membuat kode, tanyakan jika ada yang bingung.
 - Animasi harus realistis dan menarik banyak penonton.
+- Wajib pakai **Sculpting**, **Tekstur**, **Rigging**.
+- Wajib pakai Subsurface Scattering (SSS).
 
 **2. Rendering Google Colab**
 
