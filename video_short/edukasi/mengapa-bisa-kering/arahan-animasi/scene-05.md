@@ -4,15 +4,9 @@
 "Air tanah juga terus diambil lewat sumur. Kalau pengambilannya lebih cepat daripada air yang masuk kembali ke lapisan penyimpan itu, tinggi air tanah bisa turun sampai airnya tidak lagi terjangkau dari sumur."
 
 ## Elemen yang dianimasikan
-- Sumur di bawah tanah
-- Pompa yang mengeluarkan air
-- Muka air tanah yang turun
-- Lapisan penyimpan air di bawah
-
-## Gerakan / animasi
-- Pompa menarik air dari sumur ke atas
-- Muka air tanah bergerak menurun perlahan hingga berada di bawah ujung sumur
-- Lapisan penyimpan menyusut seiring berkurangnya air
+- Sumur di bawah tanah, pompa menarik air dari sumur ke atas
+- Muka air tanah yang turun, bergerak menurun perlahan hingga berada di bawah ujung sumur
+- Lapisan penyimpan air di bawah, menyusut seiring berkurangnya air
 
 ## Kata kunci pencarian gambar
 - sumur
@@ -21,7 +15,7 @@
 - lapisan penyimpan
 - penurunan air tanah
 
-## Posisi elemen
+## Posisi
 - Sumur di bawah tengah layar
 - Muka air tanah di dalam sumur, bergerak turun vertikal
 - Lapisan penyimpan di bawah muka air

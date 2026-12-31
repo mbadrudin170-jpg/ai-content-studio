@@ -1,7 +1,7 @@
 # Scene 04 — [RE-HOOK]
 
 ## Narasi
-> "Turbin tidak selalu digerakkan uap. Air yang mengalir memutar turbin di pembangkit listrik tenaga air. Putaran turbin itu kemudian menggerakkan generator untuk menghasilkan listrik. Angin juga bisa memutar turbin angin."
+"Turbin tidak selalu digerakkan uap. Air yang mengalir memutar turbin di pembangkit listrik tenaga air. Putaran turbin itu kemudian menggerakkan generator untuk menghasilkan listrik. Angin juga bisa memutar turbin angin."
 
 ## Elemen yang dianimasikan
 - Air biru mengalir dari atas ke bawah memutar turbin air (tenaga air).
@@ -25,4 +25,5 @@
 - Generator di tengah kanan, terhubung poros.
 
 ## Konsistensi objek
-Turbin dan generator konsisten dengan scene 01–02. Turbin angin bilah lebih panjang dan putih.
+- Turbin dan generator konsisten dengan scene 01–02
+- Turbin angin bilah lebih panjang dan putih

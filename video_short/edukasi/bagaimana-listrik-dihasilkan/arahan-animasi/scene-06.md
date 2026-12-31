@@ -1,7 +1,7 @@
 # Scene 06 — [BUKTI]
 
 ## Narasi
-> "Listrik kemudian dikirim melalui kabel. Transformator adalah alat yang mengubah tegangan listrik. Alat ini menaikkan tegangan agar listrik lebih efisien dikirim jauh, lalu menurunkannya lagi sebelum listrik dibagikan ke rumah."
+"Listrik kemudian dikirim melalui kabel. Transformator adalah alat yang mengubah tegangan listrik. Alat ini menaikkan tegangan agar listrik lebih efisien dikirim jauh, lalu menurunkannya lagi sebelum listrik dibagikan ke rumah."
 
 ## Elemen yang dianimasikan
 - Kabel garis panjang dari generator/inverter ke transformator.
@@ -21,4 +21,5 @@
 - Kabel dari transformator ke rumah di pojok kanan bawah.
 
 ## Konsistensi objek
-Kabel dan rumah sama dengan scene 01. Transformator abu-abu besar.
+- Kabel dan rumah sama dengan scene 01
+- Transformator abu-abu besar
