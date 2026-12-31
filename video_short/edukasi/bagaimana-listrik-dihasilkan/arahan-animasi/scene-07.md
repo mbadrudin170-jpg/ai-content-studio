@@ -6,10 +6,10 @@
 
 ## Elemen yang Dianimasikan
 
-- Empat ikon sumber di layar: api/panas (merah), air (biru), angin (putih bergerak), matahari (kuning).
-- Ikon-ikon tersebut menyatu menjadi satu garis listrik ke rumah.
-- Rumah di pojok kanan bawah dengan lampu yang nyala menyala.
-- Teks "listrik yang kita gunakan setiap hari" di bawah rumah.
+- Empat ikon sumber di layar: api/panas (merah), air (biru), angin (putih bergerak), matahari (kuning)
+- Ikon-ikon tersebut menyatu menjadi satu garis listrik ke rumah
+- Rumah di pojok kanan bawah dengan lampu yang nyala menyala
+- Teks "listrik yang kita gunakan setiap hari" di bawah rumah
 
 ## Kata Kunci Referensi Visual
 
@@ -19,32 +19,28 @@
 
 ## Tata Letak dan Posisi Objek
 
-- Empat ikon sumber: atas layar, menurun ke tengah
+- Empat ikon sumber: di atas layar, menurun ke tengah
 - Garis listrik: dari tengah ke rumah di pojok kanan bawah
-- Rumah: pojok kanan bawah
-- Teks: di bawah rumah
 
 ## Shot
 
-### CAM_01 — Payoff-utama
+### CAM_01 — Sumber Listrik ke Rumah
 
-- **Naskah:** "Hasil akhirnya sama: listrik yang kita gunakan setiap hari."
-- **Fokus visual:** Empat ikon sumber menyatu menjadi garis listrik ke rumah
-- **Posisi kamera:** tengah layar
-- **Sudut kamera:** depan
-- **Jenis shot:** wide
-- **Gerakan kamera:** statis
-- **Aksi visual:** empat ikon sumber (api, air, angin, matahari) menyatu menjadi satu garis listrik ke rumah; lampu rumah menyala; teks muncul di bawah rumah
+**Naskah:** "Hasil akhirnya sama: listrik yang kita gunakan setiap hari."
+**Fokus visual:** empat ikon sumber menyatu menjadi garis listrik ke rumah
+**Posisi kamera:** tengah layar
+**Sudut kamera:** depan
+**Jenis shot:** WIDE
+**Gerakan kamera:** statis
+**Aksi visual:** empat ikon sumber menyatu menjadi satu garis listrik ke rumah, lampu menyala
 
 ## Konsistensi Objek
 
-- **Rumah:** warna coklat-kuning, bentuk rumah kecil, material kayu (sama dengan scene 01).
-- **Lampu:** warna kuning, bentuk lampu, material kaca (sama dengan scene 01).
-- **Ikon sumber:** warna merah (api), biru (air), putih (angin), kuning (matahari); bentuk sederhana; material ikon.
-- **Garis listrik:** warna kuning, bentuk garis, material cahaya.
+- **Rumah:** sama dengan scene 01, warna coklat-kuning, material properti.
+- **Lampu:** sama dengan scene 01, warna kuning, material kaca.
+- **Ikon sumber:** sederhana dan berwarna, material ikon.
 
 ## Kontinuitas Antar-Shot
 
-- Rumah dan lampu konsisten dengan scene 01.
-- Empat ikon sumber menyatu menjadi satu garis listrik ke rumah.
-- Teks "listrik yang kita gunakan setiap hari" muncul di bawah rumah.
+- Rumah dan lampu sama dengan scene 01
+- Ikon sumber sederhana dan berwarna
