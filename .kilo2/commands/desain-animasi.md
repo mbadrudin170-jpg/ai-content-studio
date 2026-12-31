@@ -13,3 +13,4 @@ agent: code
 ## Tugas
 
 - Tentukan konten yang akan dianimasi; cari `naskah.md` di folder tersebut; buat deskripsi agar naskah dapat menampilkan animasi yang baik.
+- jangan ubah dulu file file yang ada di arahan-animasi

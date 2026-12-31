@@ -1,36 +1,14 @@
-# Ketentuan Umum: Bagaimana Listrik Dihasilkan
+# Arahan Animasi Umum — Bagaimana Listrik Dihasilkan
 
-## Standar produksi
+## Tujuan
+Arahan animasi untuk Claude menghasilkan kode Python yang dirender Blender Cycles di Google Colab berdasarkan naskah `naskah.md`. Setiap elemen yang perlu dianimasikan harus didefinisikan di file scene agar hasil sesuai naskah, tidak monoton, dan objek konsisten lintas scene.
 
-- Format: YouTube Shorts 9:16
-- Gaya visual: edukasi sederhana, ilusratif, Blender Cycles
-- Software: Blender 5.3 Cycles (Google Colab)
-- FPS: 30
-- Narasi master: naskah.md (kutip verbatim)
-- Batas faktual: riset-sumber.md
-- Audio final: belum tersedia
+## Aturan
+- Setiap frasa/kata yang perlu animasi khusus harus didefinisikan; animasi sesuai alur naskah.
+- Objek yang sama harus konsisten di setiap shot, beat, dan scene (warna, bentuk, posisi relatif), kecuali naskah menyatakan perbedaan.
+- Sertakan kata kunci pencarian gambar agar definisi gambar sesuai aslinya.
+- Tidak perlu koordinat; cukup jelaskan posisi (misal di bawah, atas, di samping, di tengah).
+- Objek konsisten di semua scene: turbin (berbentuk kipas besar dengan bilah), poros (batang penghubus), generator (kotak dengan magnet dan gulungan kawat), panel surya (persegi panjang biru gelap), kabel (garis panjang), transformator (kotak besar pemegang tegangan), rumah (bagus kecil dengan lampu), air (biru transparan), uap (puter abu-abu), magnet (batang merah-biru), gulungan kawat (gulungan kuning).
 
-## Scope aktif
-
-- Dikerjakan: semua scene (scene-01 hingga scene-07)
-- Belum dikembangkan: belum ada
-
-## Struktur
-
-- **Scene**: lingkungan, objek, material, cahaya
-- **Beat**: peristiwa visual mengikuti narasi
-- **Shot**: satu tampilan kamera tanpa terputus
-- Perubahan informasi tidak otomatis berarti ganti Shot.
-
-## Batas faktual global
-
-1. Turbin berputar diubah menjadi listrik melalui generator.
-2. Magnet yang berputar di dekat gulungan kawat menciptakan induksi elektromagnetik.
-3. Listrik diubah tegangannya oleh transformator sebelum dibagikan ke rumah.
-4. Sumber energi: panas, air, angin, cahaya matahari.
-
-## Standar QA
-
-- [ ] Periksa frame awal, tengah, dan akhir setiap scene
-- [ ] Periksa minimal tiga frame berurutan untuk flicker
-- [ ] Objek konsisten lintas scene (turbin, generator, magnet, gulungan kawat, kabel, transformator)
+## Sumber naskah
+`video_short/edukasi/bagaimana-listrik-dihasilkan/naskah.md`

@@ -37,9 +37,11 @@ Satu kode Python dengan FFmpeg untuk:
 
 - Satu cell Python untuk render di Google Colab, dengan variabel `BAGIAN`.
 - Tiap bagian 30 detik = 720 frame: bagian 1 = frame 0000–0719, bagian 2 = 0720–1439, dan seterusnya.
+- bagian satu nya khusus untuk menyambungkan semua frame itu, jadi di bagian ini tidak ada render frame,
 - Bagian terakhir berhenti di frame terakhir sesuai durasi total video.
 - Satu cell Python untuk menggabungkan semua frame menjadi video utuh.
-
+- tiap bagian bisa di jalanakan bersamaan di notebook berbeda atau akun google colab berbeda,
+- tiap bagian wajib ada install blender dan dependensi nya karena tiap bagian akan di render di notebook berbeda.
 **5. Contoh kode Colab (pendahuluan)**
 
 Ganti `NAMA_KONTEN` dengan nama konten yang dikerjakan.
