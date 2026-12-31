@@ -57,7 +57,6 @@ Kerjakan berurutan. Jangan lanjut sebelum gerbang lolos.
 | 4. Cahaya            | HDRI, lampu, exposure              | still hero setuju                                 |
 | 5. Gerak             | animasi dan simulasi               | playblast tanpa geser, tembus, atau kaku          |
 | 6. Uji render        | 3 frame berurutan + frame terberat | tanpa noise, flicker, atau kesalahan              |
-| 7. Render final      | urutan PNG/EXR lalu video          | jumlah frame dan audio cocok                      |
 
 Di tiap gerbang, render gambar lalu benar-benar lihat hasilnya dan bandingkan dengan referensi. Jika model yang dipakai tidak bisa membaca gambar, minta pengguna melihatnya.
 
