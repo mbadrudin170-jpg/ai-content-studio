@@ -13,6 +13,7 @@ Membuat kode Python yang dijalankan di Google Colab untuk rendering frame pembua
 - Wajib menggunakan objek 3D dengan resolusi 750p.
 - Wajib menggunakan Add-on.
 - Wajib menggunakan MPFB2 untuk karakter manusia.
+- Setiap kali membuat atau mengembangkan karakter manusia, AI wajib membaca dan mengikuti seluruh petunjuk dalam `references/orang.md` sebelum menentukan pendekatan, menyusun kode, atau melakukan proses pembuatan karakter.
 
 ## Teknik Pembuatan Objek
 
