@@ -33,18 +33,18 @@
 
 Status menggambarkan pekerjaan dokumen dan keputusan, bukan pembuatan atau pemeriksaan media.
 
-| ID | Task | Status | Artefak atau bukti |
-| --- | --- | --- | --- |
-| T00 | Persiapan folder dan task | **SELESAI** | Folder topik dan task.md tersedia di path yang tercantum. |
-| T01 | Brief, audiens, dan sudut cerita | **SELESAI** | Premis, hook potensial, tema, payoff awal, arah penonton-sebagai-tokoh, dan standar kreatif tercatat di brief. |
+| ID  | Task                                       | Status            | Artefak atau bukti                                                                                                                         |
+| --- | ------------------------------------------ | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| T00 | Persiapan folder dan task                  | **SELESAI**       | Folder topik dan task.md tersedia di path yang tercantum.                                                                                  |
+| T01 | Brief, audiens, dan sudut cerita           | **SELESAI**       | Premis, hook potensial, tema, payoff awal, arah penonton-sebagai-tokoh, dan standar kreatif tercatat di brief.                             |
 | T02 | Riset awal, tambahan, dan pengayaan temuan | **TIDAK BERLAKU** | Cerita fiksi; tidak memerlukan riset fakta selama tidak memakai klaim faktual/kejadian nyata. Buka kembali jika elemen faktual dimasukkan. |
-| T03 | Kerangka cerita | **BELUM DIMULAI** | Belum ada kerangka.md. |
-| T04 | Draf, rekomendasi, dan audit naskah master | **BELUM DIMULAI** | Belum ada naskah.md. |
-| T05 | Konsep audio dan keputusan voice | **TERTUNDA** | Menunggu naskah final dan keputusan kebutuhan suara/voice. |
-| T06 | Penyiapan input TTS | **TERTUNDA** | Menunggu naskah final, keputusan voice, dan provider. |
-| T07 | Penyusunan storyboard | **TERTUNDA** | Menunggu naskah final; format/path arahan visual mengikuti struktur aktif yang diverifikasi pada tahap tersebut. |
-| T08 | Penyusunan arahan animasi/audio | **TERTUNDA** | Menunggu storyboard dan arahan visual; detail gerak dan akting harus mengikuti cerita final. |
-| T16 | Metadata publikasi | **TERTUNDA** | Menunggu isi final agar judul, deskripsi, tag, kategori, playlist, dan caption tidak mendahului cerita. |
+| T03 | Kerangka cerita                            | **BELUM DIMULAI** | Belum ada kerangka.md.                                                                                                                     |
+| T04 | Draf, rekomendasi, dan audit naskah master | **BELUM DIMULAI** | Belum ada naskah.md.                                                                                                                       |
+| T05 | Konsep audio dan keputusan voice           | **TERTUNDA**      | Menunggu naskah final dan keputusan kebutuhan suara/voice.                                                                                 |
+| T06 | Penyiapan input TTS                        | **TERTUNDA**      | Menunggu naskah final, keputusan voice, dan provider.                                                                                      |
+| T07 | Penyusunan storyboard                      | **TERTUNDA**      | Menunggu naskah final; format/path arahan visual mengikuti struktur aktif yang diverifikasi pada tahap tersebut.                           |
+| T08 | Penyusunan arahan animasi/audio            | **TERTUNDA**      | Menunggu storyboard dan arahan visual; detail gerak dan akting harus mengikuti cerita final.                                               |
+| T16 | Metadata publikasi                         | **TERTUNDA**      | Menunggu isi final agar judul, deskripsi, tag, kategori, playlist, dan caption tidak mendahului cerita.                                    |
 
 ## Langkah Berikutnya
 

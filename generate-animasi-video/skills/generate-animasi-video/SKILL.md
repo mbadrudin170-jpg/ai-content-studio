@@ -4,3 +4,5 @@ description: saat pengguna meminta dibuatkan kode python untuk menjalankan rende
 ---
 
 # Tujuan
+
+Membuatkan kode python yang akan dijalankan di google colab untuk rendering frame pembuatan animasi video
