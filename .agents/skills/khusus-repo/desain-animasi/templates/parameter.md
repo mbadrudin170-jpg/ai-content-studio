@@ -2,13 +2,6 @@
 
 Status: T = tetap, C = contoh, A = asumsi, ? = belum diputuskan
 
-## Kamera
-
-| ID     | Shot        | Parameter              | Nilai     | Status |
-| ------ | ----------- | ---------------------- | --------- | ------ |
-| CAM-01 | {{ID_SHOT}} | Posisi awal (X, Y, Z)  | {{NILAI}} | ?      |
-| CAM-02 | {{ID_SHOT}} | Posisi akhir (X, Y, Z) | {{NILAI}} | ?      |
-| CAM-03 | {{ID_SHOT}} | Lensa                  | {{mm}}    | ?      |
 
 ## Ukuran objek
 
