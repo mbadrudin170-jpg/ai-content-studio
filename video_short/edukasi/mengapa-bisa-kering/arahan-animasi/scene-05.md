@@ -22,7 +22,7 @@
 - Muka air tanah di dalam sumur, bergerak turun vertikal
 - Lapisan penyimpan di bawah muka air
 
-## Kamera
+## Shot
 
 ### CAM_01
 

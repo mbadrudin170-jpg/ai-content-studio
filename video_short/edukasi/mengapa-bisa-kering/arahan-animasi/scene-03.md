@@ -19,7 +19,7 @@
 - Jalan/atap di tengah layar dengan kemiringan ringan
 - Air mengalir di atas permukaan jalan/atap
 
-## Kamera
+## Shot
 
 ### CAM_01
 

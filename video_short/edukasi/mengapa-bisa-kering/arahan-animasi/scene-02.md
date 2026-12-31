@@ -19,7 +19,7 @@
 - Air hujan di bagian atas permukaan tanah
 - Cadangan air tanah di bagian bawah tanah, terpisah dari air hujan
 
-## Kamera
+## Shot
 
 ### CAM_01
 

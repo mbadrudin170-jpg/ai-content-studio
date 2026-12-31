@@ -19,7 +19,7 @@
 - Tiga elemen di layar dengan jarak yang cukup agar mudah dibaca
 - Hujan di atas, cadangan di tengah, sumur di bawah (opsional sesuai layout)
 
-## Kamera
+## Shot
 
 ### CAM_01
 

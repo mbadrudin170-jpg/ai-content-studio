@@ -19,7 +19,7 @@
 - Hujan di bagian atas layar, menyelimuti seluruh lebar
 - Sumur di bawah tengah layar, di atas permukaan tanah kering
 
-## Kamera
+## Shot
 
 ### CAM_01
 

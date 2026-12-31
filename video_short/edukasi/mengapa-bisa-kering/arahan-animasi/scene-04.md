@@ -19,7 +19,7 @@
 - Lapisan tanah dan batuan bertumpuk secara vertikal di tengah layar
 - Air berada di antara lapisan, bergerak ke bawah
 
-## Kamera
+## Shot
 
 ### CAM_01
 
