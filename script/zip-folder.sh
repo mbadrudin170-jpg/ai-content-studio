@@ -147,11 +147,6 @@ if [[ -d "$GEN_VIDEO_DIR" ]]; then
   done < <(find "$GEN_VIDEO_DIR" -type f -print0 2>/dev/null)
 fi
 
-# Sertakan prompt-claude.md dari root repository bila ada
-if [[ -f "$REPO_ROOT/prompt-claude.md" ]]; then
-  FILES_TO_ZIP+=("$REPO_ROOT/prompt-claude.md")
-fi
-
 if [[ ${#FILES_TO_ZIP[@]} -eq 0 ]]; then
   echo "Error: tidak ditemukan file naskah.md, kerangka.md, metadata-publikasi.md, konsep-audio.md, generate-aistudio.md, atau file di folder template dalam $TARGET" >&2
   exit 1
