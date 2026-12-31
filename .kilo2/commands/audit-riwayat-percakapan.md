@@ -4,6 +4,7 @@ agent: code
 ---
 
 # Audit Riwayat Percakapan Kilo
+
 1. Baca terlebih dahulu file `AGENTS.md` lalu patuhi semua perintah di file itu.
 2. Baca semua file di folder `riwayat-percakapan-kilo` secara lengkap dan detail (baca semuanya terlebih dahulu).
 3. Analisa apakah perlu menambahkan atau memperbarui command, skill, atau aturan agar kesalahan tidak dilakukan kilo lagi dan keinginan pengguna dikerjakan oleh kilo.

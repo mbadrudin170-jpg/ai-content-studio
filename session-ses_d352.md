@@ -127,11 +127,13 @@ Ada beberapa saran berdasarkan arahan-animasi yang dibaca:
 ## Replies to Your Earlier Answers
 
 On this part of your earlier answer:
+
 > Posisi generator tidak konsisten — scene 02 generator di tengah kanan, scene 04 generator di kanan bawah. Saran: samakan posisi (tengah kanan) atau jelaskan alasan perubahan di Konsistensi objek.
 
 ini harus di perbaiki
 
 On this part of your earlier answer:
+
 > Alur kabel berbeda — scene 01 kabel langsung turbin→rumah, scene 06 kabel generator/inverter→transformator→rumah. Saran: di scene 01 cukup teaser kabel (tanpa detail) agar tidak bertentangan dengan alur distribusi scene 06.
 
 kabel harus ke generator
@@ -169,6 +171,7 @@ kabel harus ke generator
 ## Assistant
 
 Perbaikan diterapkan:
+
 - `scene-01.md`: kabel diubah dari turbin→rumah menjadi turbin→generator.
 - `scene-04.md`: posisi generator diubah ke tengah kanan agar konsisten.
 
@@ -203,6 +206,7 @@ Naskah tidak menentukan lokasi turbin angin; arahan animasi scene 04 hanya menem
 ## Replies to Your Earlier Answers
 
 Quoting your earlier answer:
+
 > angin
 
 yang ini kan di laut juga bisa
@@ -250,4 +254,3 @@ saran naskah nya
 Saran naskah scene 04: "Angin juga bisa memutar turbin angin di laut." (tambahkan "di laut" pada frasa terakhir).
 
 ---
-

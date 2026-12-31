@@ -26,18 +26,18 @@
 
 Status menggambarkan penyelesaian pekerjaan dokumen/keputusan sesuai kriteria skill manajemen-task-konten. Status SELESAI tidak menyatakan bahwa media telah dibuat atau diperiksa.
 
-| ID    | Task                                       | Status      | Artefak atau bukti                                                                                                                                                                 |
-| ----- | ------------------------------------------ | ----------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `T00` | Persiapan folder dan task                  | **SELESAI** | Folder topik dan task.md tersedia.                                                                                                                                                 |
-| `T01` | Brief, audiens, dan sudut cerita           | **SELESAI** | Brief, sudut cerita, pesan utama, dan batas klaim tercatat di task dan kerangka.md.                                                                                                |
-| `T02` | Riset awal, tambahan, dan pengayaan temuan | **SELESAI** | Sumber S-01–S-04 diperiksa ulang; K-01–K-03 dan batas klaim tercatat di riset-sumber.md.                                                                                           |
-| `T03` | Kerangka cerita                            | **SELESAI** | kerangka.md memuat enam bagian cerita yang selaras dengan naskah master.                                                                                                           |
-| `T04` | Draf, rekomendasi, dan audit naskah master | **SELESAI** | naskah.md final memuat hook, konteks, reveal, eskalasi, bukti, dan penutup.                                                                                                        |
-| `T05` | Konsep audio dan keputusan voice           | **SELESAI** | konsep-audio.md memuat kebutuhan suara dan arahan pembawaan topik.                                                                                                                 |
-| `T06` | Penyiapan input TTS                        | **SELESAI** | Input TTS Google AI Studio dan ElevenLabs disiapkan; catatan sebelumnya menyatakan narasi sinkron dengan master.                                                                   |
-| `T07` | Penyusunan storyboard                      | **SELESAI** | scene-01.md, scene-02.md, scene-03.md, scene-04.md, scene-05.md, scene-06.md disiapkan sebagai storyboard tertulis sesuai template. |
-| `T08` | Penyusunan arahan animasi/audio            | **SELESAI** | scene-01.md, scene-02.md, scene-03.md, scene-04.md, scene-05.md, scene-06.md disiapkan sebagai arahan gerak dan audio pendukung sesuai template.                  |
-| `T16` | Metadata publikasi                         | **SELESAI** | metadata-publikasi.md dan caption-draf.md disiapkan; posisi caption Shorts mengikuti standar 30–40% bagian terbawah.                                                               |
+| ID    | Task                                       | Status      | Artefak atau bukti                                                                                                                               |
+| ----- | ------------------------------------------ | ----------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `T00` | Persiapan folder dan task                  | **SELESAI** | Folder topik dan task.md tersedia.                                                                                                               |
+| `T01` | Brief, audiens, dan sudut cerita           | **SELESAI** | Brief, sudut cerita, pesan utama, dan batas klaim tercatat di task dan kerangka.md.                                                              |
+| `T02` | Riset awal, tambahan, dan pengayaan temuan | **SELESAI** | Sumber S-01–S-04 diperiksa ulang; K-01–K-03 dan batas klaim tercatat di riset-sumber.md.                                                         |
+| `T03` | Kerangka cerita                            | **SELESAI** | kerangka.md memuat enam bagian cerita yang selaras dengan naskah master.                                                                         |
+| `T04` | Draf, rekomendasi, dan audit naskah master | **SELESAI** | naskah.md final memuat hook, konteks, reveal, eskalasi, bukti, dan penutup.                                                                      |
+| `T05` | Konsep audio dan keputusan voice           | **SELESAI** | konsep-audio.md memuat kebutuhan suara dan arahan pembawaan topik.                                                                               |
+| `T06` | Penyiapan input TTS                        | **SELESAI** | Input TTS Google AI Studio dan ElevenLabs disiapkan; catatan sebelumnya menyatakan narasi sinkron dengan master.                                 |
+| `T07` | Penyusunan storyboard                      | **SELESAI** | scene-01.md, scene-02.md, scene-03.md, scene-04.md, scene-05.md, scene-06.md disiapkan sebagai storyboard tertulis sesuai template.              |
+| `T08` | Penyusunan arahan animasi/audio            | **SELESAI** | scene-01.md, scene-02.md, scene-03.md, scene-04.md, scene-05.md, scene-06.md disiapkan sebagai arahan gerak dan audio pendukung sesuai template. |
+| `T16` | Metadata publikasi                         | **SELESAI** | metadata-publikasi.md dan caption-draf.md disiapkan; posisi caption Shorts mengikuti standar 30–40% bagian terbawah.                             |
 
 ## Aturan Status
 
