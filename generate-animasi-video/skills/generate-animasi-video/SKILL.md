@@ -11,6 +11,7 @@ Membuat kode Python untuk rendering frame animasi video di Google Colab.
 
 - Gunakan Blender versi 5.3.1.
 - Gunakan resolusi dasar 720p: 1280 × 720 untuk format 16:9 dan 720 × 1280 untuk format vertikal 9:16.
+- Gunakan frame rate standar 24 FPS (24 frame per detik), kecuali pengguna menentukan frame rate lain.
 - Gunakan Add-on.
 - Gunakan MPFB2 untuk karakter manusia.
 
