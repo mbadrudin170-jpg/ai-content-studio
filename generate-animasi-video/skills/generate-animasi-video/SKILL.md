@@ -14,6 +14,11 @@ Membuat kode Python untuk rendering frame animasi video di Google Colab.
 - Gunakan frame rate standar 24 FPS (24 frame per detik), kecuali pengguna menentukan frame rate lain.
 - Gunakan Add-on atau Blender Extensions hanya jika fitur bawaan Blender belum cukup atau ekstensi tersebut memberi manfaat nyata. Jangan memasang atau mewajibkan Add-on tanpa kebutuhan yang jelas.
 - Gunakan MPFB2 untuk karakter manusia.
+- Tugas Claude hanya membuat dan merevisi kode Python Blender yang siap dijalankan di Google Colab.
+- Jangan menjalankan Blender, melakukan rendering, atau mencoba menghasilkan video secara langsung di lingkungan Claude.
+- Berikan kode lengkap dalam satu blok kode yang siap disalin dan dijalankan di Google Colab.
+- Setiap revisi wajib memberikan kembali kode lengkap, bukan hanya potongan perubahan.
+- Jangan memberikan penjelasan di luar blok kode, kecuali ada kendala penting yang membuat kode belum dapat dibuat.
 
 ## Teknologi dan Sistem Pendukung Blender
 
@@ -38,7 +43,7 @@ Pilih teknologi berikut sesuai kebutuhan objek, adegan, dan tahap produksi. Tida
 - Gunakan hanya teknologi yang mendukung hasil atau efisiensi kerja; jangan menambahkan sistem yang tidak diperlukan.
 - Utamakan fitur bawaan Blender sebelum mencari Add-on eksternal.
 - Periksa kompatibilitas Add-on, Extension, dan API dengan Blender 5.3.1 sebelum digunakan.
-- Jika teknologi eksternal diperlukan, jelaskan fungsi, sumber instalasi, dan ketergantungannya.
+- Jika teknologi eksternal diperlukan, cantumkan kebutuhan instalasi, fungsi, dan ketergantungannya di dalam kode sebagai komentar atau langkah instalasi.
 - Jangan menganggap sebuah Add-on sudah terpasang. Periksa ketersediaannya sebelum menggunakannya.
 - Gabungkan beberapa teknologi bila satu kebutuhan memerlukan lebih dari satu pendekatan.
 
@@ -49,7 +54,7 @@ Jika tugas mencakup pembuatan, pengembangan, rigging, posing, pengarahan, atau a
 1. Baca seluruh `references/orang.md`.
 2. Terapkan panduannya untuk analisis adegan, gerak tubuh, ekspresi, tatapan, aktivitas, interaksi, mekanika, timing, dan evaluasi.
 3. Periksa rig serta kontrol yang benar-benar tersedia. Jangan mengasumsikan nama bone atau kemampuan rig.
-4. Jika file tidak dapat dibaca, sampaikan kendalanya dan hentikan perancangan serta eksekusi animasi manusia sampai referensi tersedia.
+4. Jika file tidak dapat dibaca, sampaikan kendalanya dan hentikan perancangan serta penulisan kode animasi manusia sampai referensi tersedia.
 
 Gerbang ini berlaku setiap kali karakter manusia terlibat. Pengetahuan sebelumnya, animasi siap pakai, atau gerakan sederhana tidak membatalkan kewajiban membaca referensi.
 
