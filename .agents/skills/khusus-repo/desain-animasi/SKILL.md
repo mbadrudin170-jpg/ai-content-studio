@@ -13,3 +13,4 @@ description: Panduan membuat arahan animasi untuk kode Python Blender Cycles (Go
   - animasi: kamera zoom ke Andi yang sedang bertanya
 - Animasi harus sesuai alur naskah.
 - Objek yang sama harus konsisten di semua scene (misal rumah Andi merah di scene 1 dan scene 5), kecuali naskah menyatakan perbedaan. Jika ditemukan inkonsistensi, beritahu pengguna dengan saran perbaikan animasi atau naskah.
+- objek juga wajib sama di setiap shot, beat dan scene, jika sedang menampilkan objek yang sama.
