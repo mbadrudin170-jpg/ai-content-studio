@@ -1,16 +1,15 @@
 ---
 name: desain-animasi
-description: tw
+description: Panduan membuat arahan animasi untuk kode Python Blender Cycles (Google Colab) berdasarkan naskah.
 ---
 
-- setiap konten standar nya memiliki file file yang ada di seperti `desain-animasi/templates` cntoh nya `video_short/edukasi/mengapa-bisa-kering/arahan-animasi/scene-01.md` hinggan scene terakhir.
-- tujuan nya itu membuat arahan animasi yang akan di berikan ke claude untuk di buatkan kode python untuk di render menggunakan blender cycles di google colab.
-- jadi isi file file yang ada di folder `arahan-animasi` hanya berisi misalnya apakah jika tidak di definisikan clude akan salah atau jika tidak di definisikan akan tidak sesuai.
-- untuk format ikuti file file yang ada di `desain-animasi/templates`
-- jadi tidak perlu terlalu detail asalh cukup membuat claude sesuai dengan apa yang diinginkan pengguna, agar claude menyesuaikan dengan kemampuan claudenya untuk hasil yang maksimal.
-- setiap naskah wajib terdaftar di arahan-animasi.
-- setiap frasa/kata yang membutuhkan animasi khusus harus di definsikan misalnya naskah
-  - naskah : kamu mau kemana?
-  - animasi : kamera zoom ke andi yang sedang bertanya
-- setiap animasi harus sesuai dengan naskahnya baik dari segi alur, dan lain lain.
-- setiap objek harus sama jika sedang menampilkan objek yang sama, misalnya di scene 1 rumah andi berwarna merah lalu di scene 5 rumah andi berwarna putih, itu tidak boleh terkecuali ada dibagian naskah, misal nya di naskah rumah andi berwarna merah lalu di naskah terakhir rumah andi berwarna putih, nah jika menemukan kejadian seperti ini beritahu ke pengguna, saran dan rekomendasi nya, apakah perlu perbaiki animasi atau naskah nya.
+- `desain-animasi/templates` berisi template arahan animasi, contoh: `video_short/edukasi/mengapa-bisa-kering/arahan-animasi/scene-01.md` hingga scene terakhir.
+- Tujuan: arahan animasi untuk Claude menghasilkan kode Python yang dirender Blender Cycles di Google Colab.
+- File di `arahan-animasi` menentukan elemen yang harus dianimasikan; jika tidak didefinisikan, hasil akan salah atau tidak sesuai.
+- Ikuti format file di `desain-animasi/templates`. Jangan terlalu detail; cukup agar Claude sesuai keinginan pengguna dan menyesuaikan kemampuannya untuk hasil maksimal.
+- Setiap naskah wajib terdaftar di `arahan-animasi`.
+- Setiap frasa/kata yang perlu animasi khusus harus didefinisikan:
+  - naskah: "kamu mau kemana?"
+  - animasi: kamera zoom ke Andi yang sedang bertanya
+- Animasi harus sesuai alur naskah.
+- Objek yang sama harus konsisten di semua scene (misal rumah Andi merah di scene 1 dan scene 5), kecuali naskah menyatakan perbedaan. Jika ditemukan inkonsistensi, beritahu pengguna dengan saran perbaikan animasi atau naskah.
