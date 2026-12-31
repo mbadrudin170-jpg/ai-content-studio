@@ -8,6 +8,7 @@
 - Turbin air sama bentuknya dengan turbin uap, di tengah layar.
 - Beberapa turbin angin berjejer di tengah laut (ladang turbin, latar belakang kanan), bilah berputar karena angin lepas pantai.
 - Langit cerah biru siang hari di atas laut.
+- Turbin yang tidak tersorot matahari diberi sedikit hitam (bayangan).
 - Generator tetap di samping turbin, dihubungkan poros yang berputar.
 
 ## Kata kunci pencarian gambar

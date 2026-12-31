@@ -97,6 +97,7 @@
 - Memperbarui arahan animasi scene-04: turbin angin di tengah laut, bilah berputar karena angin lepas pantai; kata kunci pencarian gambar ditambah detail laut.
 - Menambahkan detail ladang turbin: beberapa turbin angin berjejer di tengah laut.
 - Menambahkan detail langit cerah biru siang hari di atas laut.
+- Menambahkan detail bayangan: turbin yang tidak tersorot matahari diberi sedikit hitam.
 
 ### Dasar dan batas fakta
 - Riset belum diverifikasi untuk klaim spesifik turbin angin lepas pantai; klaim faktual baru perlu verifikasi via verifikasi-fakta-dan-sumber sebelum final.
