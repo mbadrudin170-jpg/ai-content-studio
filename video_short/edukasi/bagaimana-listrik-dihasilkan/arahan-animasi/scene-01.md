@@ -5,7 +5,7 @@
 
 ## Elemen yang dianimasikan
 - Turbin di tengah layar, bilah berputar keluar masuk (rotasi).
-- Kabel dari turbin ke rumah di pojok kanan bawah.
+- Kabel dari turbin ke generator di samping turbin.
 - Rumah kecil di pojok kanan bawah dengan lampu yang mati, kemudian menyala (nyala-mati) sesuai jawaban hook.
 
 ## Kata kunci pencarian gambar
@@ -14,7 +14,7 @@ turbin listrik, bilah turbin berputar, rumah kecil dengan lampu, kabel listrik
 ## Posisi
 - Turbin di tengah layar.
 - Rumah di pojok kanan bawah.
-- Kabel menghubungkan turbin ke rumah.
+- Kabel menghubungkan turbin ke generator.
 
 ## Konsistensi objek
 Turbin berwarna abu-abu metalik, rumah berwarna coklat-kuning, lampu kuning.

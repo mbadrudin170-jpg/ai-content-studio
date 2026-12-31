@@ -16,7 +16,7 @@ pembangkit listrik tenaga air, air mengalir memutar turbin, turbin angin, genera
 - Air mengalir di tengah kiri ke bawah.
 - Turbin air di tengah.
 - Turbin angin di kanan atas.
-- Generator di kanan bawah, terhubung poros.
+- Generator di tengah kanan, terhubung poros.
 
 ## Konsistensi objek
 Turbin dan generator konsisten dengan scene 01–02. Turbin angin bilah lebih panjang dan putih.

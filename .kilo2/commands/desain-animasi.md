@@ -12,4 +12,5 @@ agent: code
 ## Tugas
 
 - Tentukan konten yang akan dianimasi; cari `naskah.md` di folder tersebut lalu baca semua file yang ada di folder `arahan-aniamsi` di konten itu.
-- jangan ubah dulu file file yang ada di arahan-animasi
+- jangan ubah dulu file file yang ada di arahan-animasi.
+- setelah membaca semua scene itu langsung berikan saran kepengguna.
