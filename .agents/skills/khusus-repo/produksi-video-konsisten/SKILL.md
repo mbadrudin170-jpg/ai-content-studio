@@ -50,9 +50,8 @@ Prioritas isi: naskah untuk ucapan, riset untuk fakta, `_` untuk storyboard/visu
 
 ## Standar Folder Templates per Konten (video_short)
 
-Setiap topik konten di `video_short/<kategori>/<slug-topik>/` wajib memiliki folder `templates/` yang berisi minimal 4 file berikut:
+Setiap topik konten di `video_short/<kategori>/<slug-topik>/` wajib memiliki folder `templates/` yang berisi minimal 3 file berikut:
 
-- `00-umum.md` — ketentuan umum produksi (format, gaya visual, software, FPS, narasi master, batas faktual, scope aktif, struktur Scene/Beat/Shot, batas faktual global, standar QA)
 - `parameter.md` — parameter produksi (kamera, ukuran objek, warna, roughness, render)
 - `scene.md` — scene, beat, dan shot (tujuan scene, kutipan narasi, lingkungan dan aset, kontinuitas, informasi, material dan cahaya, detail per beat dan shot, transisi antar-scene dan shot)
 - `status.md` — checklist produksi, audio dan timing, konflik terbuka, keputusan
