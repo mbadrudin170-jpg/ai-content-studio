@@ -10,3 +10,4 @@ metadata:
 
 Gunakan tools question untuk menanyakan ke pengguna; sesuaikan pertanyaan dengan file di folder `pencarian-ide-konten/kategori-konten/`. Jangan sertakan file yang tidak ada di folder tersebut.
 - Setelah pengguna menyetujui (misal memilih file A), baca file tersebut di folder itu dan ikuti perintah serta larangan yang ada di sana.
+- setelah pengguna memilih kategori tanyakan juga pengguna mau short atau panjang. setelah question kategori.
