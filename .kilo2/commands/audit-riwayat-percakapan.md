@@ -10,3 +10,4 @@ agent: code
 3. Analisa apakah perlu menambahkan atau memperbarui command, skill, atau aturan agar kesalahan tidak dilakukan kilo lagi dan keinginan pengguna dikerjakan oleh kilo.
 4. Setelah melakukan perubahan pada file aturan, command, atau skill, hapus semua file riwayat percakapan yang telah dibaca tadi di folder `riwayat-percakapan-kilo`.
 5. file `README.md` nya jangan di hapus
+6. jangan merubah file sebelum saya menyetujui nya.
