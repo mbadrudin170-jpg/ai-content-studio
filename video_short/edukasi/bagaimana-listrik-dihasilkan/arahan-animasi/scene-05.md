@@ -4,33 +4,47 @@
 
 > "Panel surya bekerja dengan cara berbeda. Sel di dalam panel mengubah cahaya matahari menjadi listrik arus searah, yaitu listrik yang mengalir satu arah. Inverter mengubahnya menjadi arus bolak-balik, yang arah alirannya berubah-ubah."
 
-## Elemen yang dianimasikan
-- Panel surya persegi panjang biru gelap di tengah layar.
-- Cahaya matahari (garis kuning) datang dari atas ke panel.
-- Sel di dalam panel berwarna coklat keemunan, mengubah cahaya menjadi titik kuning yang mengalir satu arah (arus searah).
-- Inverter di bawah panel, kotak abu-abu, mengubah arah aliran titik kuning menjadi bolak-balik.
+## Elemen yang Dianimasikan
 
-## Kata kunci pencarian gambar
+- Panel surya persegi panjang biru gelap di tengah layar
+- Cahaya matahari (garis kuning) datang dari atas ke panel
+- Sel di dalam panel berwarna coklat keemunan, mengubah cahaya menjadi titik kuning yang mengalir satu arah (arus searah)
+- Inverter di bawah panel, kotak abu-abu, mengubah arah aliran titik kuning menjadi bolak-balik
+
+## Kata Kunci Referensi Visual
+
 - panel surya
 - sel surya
 - cahaya matahari
 - arus searah
 - inverter listrik
 
-## Posisi
+## Tata Letak dan Posisi Objek
 
-- Panel surya di tengah layar.
-- Cahaya matahari dari atas ke panel.
-- Inverter di bawah panel.
+- Panel surya: di tengah layar
+- Cahaya matahari: dari atas ke panel
+- Inverter: di bawah panel
 
 ## Shot
 
-### CAM_01
+### CAM_01 — Panel Surya dan Inverter
 
-- naskah : "Panel surya bekerja dengan cara berbeda."
-- poisi : tengah layar
+**Naskah:** "Panel surya bekerja dengan cara berbeda."
+**Fokus visual:** panel surya di tengah layar, cahaya matahari datang dari atas
+**Posisi kamera:** tengah layar
+**Sudut kamera:** depan
+**Jenis shot:** MEDIUM
+**Gerakan kamera:** statis
+**Aksi visual:** cahaya matahari mengubah menjadi titik kuning arus searah, inverter mengubah arah aliran
 
-## Konsistensi objek
+## Konsistensi Objek
+
+- **Panel surya:** warna biru gelap, bentuk persegi panjang, material surya.
+- **Inverter:** warna abu-abu, bentuk kotak, material elektronik.
+- **Cahaya:** warna kuning, bentuk garis, material cahaya.
+
+## Kontinuitas Antar-Shot
+
 - Panel surya biru gelap
 - Inverter abu-abu
 - Cahaya kuning

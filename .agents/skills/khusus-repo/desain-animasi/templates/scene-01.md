@@ -2,36 +2,57 @@
 
 ## Narasi
 
-> "{{TEKS_NARASI}}"
+> "{{SELURUH_TEKs_NARASI_SCENE}}"
 
-## Elemen yang dianimasikan
+## Elemen yang Dianimasikan
 
 - {{ELEMEN_1}}
 - {{ELEMEN_2}}
 - {{ELEMEN_3}}
 
-## Kata kunci pencarian gambar
+## Kata Kunci Referensi Visual
 
 - {{KATA_KUNCI_1}}
 - {{KATA_KUNCI_2}}
 - {{KATA_KUNCI_3}}
 - {{KATA_KUNCI_4}}
 
-## Posisi
+## Tata Letak dan Posisi Objek
 
-- {{POSISI_1}}
-- {{POSISI_2}}
-- {{POSISI_3}}
+- {{OBJEK_1}}: {{POSISI_DAN_ORIENTASI}}
+- {{OBJEK_2}}: {{POSISI_DAN_ORIENTASI}}
+- {{OBJEK_3}}: {{POSISI_DAN_ORIENTASI}}
 
 ## Shot
 
-### CAM_01
+### CAM_01 — {{NAMA_SHOT}}
 
-- naskah : "{{Frasa/Teks}}"
-- poisi : disamping turbin
+- **Naskah:** "{{FRASA_NARASI_YANG_TERKAIT}}"
+- **Fokus visual:** {{OBJEK_ATAU_KEJADIAN_YANG_DISOROT}}
+- **Posisi kamera:** {{POSISI_KAMERA_TERHADAP_OBJEK}}
+- **Sudut kamera:** {{ARAH_PANDANG_KAMERA}}
+- **Jenis shot:** {{WIDE/MEDIUM/CLOSE-UP/LAINNYA}}
+- **Gerakan kamera:** {{GERAKAN_KAMERA}}
+- **Aksi visual:** {{APA_YANG_TERJADI_DALAM_FRAME}}
 
-## Konsistensi objek
+### CAM_02 — {{NAMA_SHOT}}
 
-- {{OBJEK_1}} berwarna {{WARNA_OBJEK_1}}
-- {{OBJEK_2}} berwarna {{WARNA_OBJEK_2}}
-- {{OBJEK_3}} {{KETERANGAN_OBJEK_3}}
+- **Naskah:** "{{FRASA_NARASI_YANG_TERKAIT}}"
+- **Fokus visual:** {{OBJEK_ATAU_KEJADIAN_YANG_DISOROT}}
+- **Posisi kamera:** {{POSISI_KAMERA_TERHADAP_OBJEK}}
+- **Sudut kamera:** {{ARAH_PANDANG_KAMERA}}
+- **Jenis shot:** {{WIDE/MEDIUM/CLOSE-UP/LAINNYA}}
+- **Gerakan kamera:** {{GERAKAN_KAMERA}}
+- **Aksi visual:** {{APA_YANG_TERJADI_DALAM_FRAME}}
+
+## Konsistensi Objek
+
+- **{{OBJEK_1}}:** warna {{WARNA}}, bentuk {{BENTUK}}, material {{MATERIAL}}.
+- **{{OBJEK_2}}:** warna {{WARNA}}, bentuk {{BENTUK}}, material {{MATERIAL}}.
+- **{{OBJEK_3}}:** {{KARAKTERISTIK_VISUAL}}.
+
+## Kontinuitas Antar-Shot
+
+- {{OBJEK_ATAU_POSISI_YANG_HARUS_TETAP_KONSISTEN}}
+- {{PERUBAHAN_YANG_DIPERBOLEHKAN}}
+- {{HAL_YANG_TIDAK_BOLEH_BERUBAH}}

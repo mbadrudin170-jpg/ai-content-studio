@@ -4,31 +4,44 @@
 
 > "Turbin hanya berputar. Tapi bagaimana putaran itu bisa berubah menjadi listrik yang menyalakan lampu di rumah kita?"
 
-## Elemen yang dianimasikan
-- Turbin di tengah layar, bilah berputar keluar masuk (rotasi).
-- Kabel dari turbin ke generator di samping turbin.
-- Rumah kecil di pojok kanan bawah dengan lampu yang mati, kemudian menyala (nyala-mati) sesuai jawaban hook.
+## Elemen yang Dianimasikan
 
-## Kata kunci pencarian gambar
+- Turbin di tengah layar, bilah berputar keluar masuk (rotasi)
+- Kabel dari turbin ke generator di samping turbin
+- Rumah kecil di pojok kanan bawah dengan lampu yang mati, kemudian menyala (nyala-mati) sesuai jawaban hook
+
+## Kata Kunci Referensi Visual
+
 - turbin listrik
 - bilah turbin berputar
 - rumah kecil dengan lampu
 - kabel listrik
 
-## Posisi
+## Tata Letak dan Posisi Objek
 
-- Turbin di tengah layar.
-- Rumah di pojok kanan bawah.
-- Kabel menghubungkan turbin ke generator.
+- Turbin: di tengah layar
+- Rumah: di pojok kanan bawah
+- Kabel: menghubungkan turbin ke generator
 
 ## Shot
 
-### CAM_01
+### CAM_01 — Turbin Berputar dan Rumah
 
-- naskah : "Turbin hanya berputar."
-- poisi : tengah layar
+**Naskah:** "Turbin hanya berputar."
+**Fokus visual:** turbin di tengah layar dengan bilah berputar
+**Posisi kamera:** tengah layar
+**Sudut kamera:** depan
+**Jenis shot:** MEDIUM
+**Gerakan kamera:** statis
+**Aksi visual:** bilah turbin berputar, lampu rumah mati lalu menyala
 
-## Konsistensi objek
-- Turbin berwarna abu-abu metalik
-- Rumah berwarna coklat-kuning
-- Lampu kuning
+## Konsistensi Objek
+
+- **Turbin:** warna abu-abu metalik, bentuk mesin berputar, material logam.
+- **Rumah:** warna coklat-kuning, bentuk rumah kecil, material properti.
+- **Lampu:** warna kuning, bentuk lampu kecil, material kaca.
+
+## Kontinuitas Antar-Shot
+
+- Turbin dan generator sama dengan scene berikutnya
+- Rumah dan lampu sama dengan scene berikutnya
