@@ -6,11 +6,10 @@ agent: code
 ## Persiapan (wajib)
 
 1. Baca `AGENTS.md` dan patuhi semua isinya, lalu muat skill yang relevan.
-2. Baca skill `.agents/skills/khusus-repo/desain-animasi/SKILL.md` beserta `references/` yang relevan.
-3. Baca semua file di `templates/` sampai habis. Jika `{{...}}` kosong, tanyakan lokasi yang benar.
-4. Balasan pertama: sebutkan singkat file dan skill yang dibaca. Jika tidak ditemukan, katakan terus terang.
+2. Baca skill `.agents/skills/khusus-repo/desain-animasi/SKILL.md` beserta subfolder nya yang relevan di skill itu.
+3. Balasan pertama: sebutkan singkat file dan skill yang dibaca. Jika tidak ditemukan, katakan terus terang.
 
 ## Tugas
 
-- Tentukan konten yang akan dianimasi; cari `naskah.md` di folder tersebut; buat deskripsi agar naskah dapat menampilkan animasi yang baik.
+- Tentukan konten yang akan dianimasi; cari `naskah.md` di folder tersebut lalu baca semua file yang ada di folder `arahan-aniamsi` di konten itu.
 - jangan ubah dulu file file yang ada di arahan-animasi
