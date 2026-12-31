@@ -12,8 +12,8 @@ Penonton memahami bahwa putaran turbin bisa berubah menjadi listrik yang menyala
 
 ## Lingkungan dan aset
 
-- Lingkungan: laut, ladang turbin (banyak turbin tiga bilah berdiri di tengah laut), suasana langit siang hari yang cerah
-- Objek utama: turbin (tiga bilah, putaran konstan dan sedang, banyak unit sebagai ladang turbin), lampu rumah (mati, kemudian menyala)
+- Lingkungan: laut, ladang turbin (banyak turbin tiga bilah berdiri di tengah laut, beberapa dekat kamera dan beberapa jauh di belakang), suasana langit siang hari yang cerah
+- Objek utama: turbin (tiga bilah, putaran konstan dan sedang, banyak unit sebagai ladang turbin, posisi bervariasi dekat dan jauh dari kamera), lampu rumah (mati, kemudian menyala)
 - Koleksi Blender: `koleksi-turbidan-lampu`
 
 ## Kata Kunci Pencarian Gambar
@@ -49,21 +49,22 @@ Penonton memahami bahwa putaran turbin bisa berubah menjadi listrik yang menyala
 
 - Narasi: "Turbin hanya berputar."
 - Tujuan: menunjukkan turbin dalam gerakan
-- Aksi: banyak turbin tiga bilah berputar konstan dan sedang dalam ladang turbin
+- Aksi: banyak turbin tiga bilah berputar konstan dan sedang dalam ladang turbin, turbin di depan terlihat besar, turbin di belakang terlihat kecil dan jauh
 - Larangan khusus: tidak ada api atau uap dalam scene ini
 - Titik keluar: kalimat "Tapi bagaimana putaran itu bisa berubah menjadi listrik"
 
 ---
 
-## Shot 01 — Tampilan Turbin
+## Shot 01 — Tampilan Turbin dengan Kesan Jauh
 
 - Beat yang dicakup: 01
 - Framing: WIDE
 - Kamera: CAM-01
 - Gerakan:
-  1. Kamera diam, turbin berputar di tengah frame
-  2. Zoom perlahan ke turbin selama 2 detik
-- Aksi objek: banyak turbin tiga bilah berputar konstan dan sedang dalam ladang turbin
+  1. Kamera diam, turbin di depan tampak besar dan jelas di tengah frame
+  2. Kamera pandang ke belakang, turbin di jauh tampak kecil menandakan posisi jauh
+  3. Zoom perlahan ke turbin di depan selama 2 detik
+- Aksi objek: banyak turbin tiga bilah berputar konstan dan sedang dalam ladang turbin, turbin jauh terlihat lebih kecil dari turbin dekat
 - Titik masuk: awal scene
 - Transisi keluar: CUT ke scene 02
 
