@@ -58,6 +58,47 @@ Jika tugas mencakup pembuatan, pengembangan, rigging, posing, pengarahan, atau a
 
 Gerbang ini berlaku setiap kali karakter manusia terlibat. Pengetahuan sebelumnya, animasi siap pakai, atau gerakan sederhana tidak membatalkan kewajiban membaca referensi.
 
+## Pipeline Render Bertahap dan Finalisasi
+
+Pisahkan setiap produksi video final menjadi beberapa bagian render dan satu tahap finalisasi. Terapkan pipeline ini untuk animasi/video final, bukan untuk preview satu frame per Shot.
+
+### 1. Pembagian Bagian Render
+
+- Gunakan durasi maksimum **30 detik video per bagian render**.
+- Tentukan total durasi berdasarkan audio narasi bila audio tersedia. Jangan memotong atau mempercepat audio untuk menyesuaikan durasi.
+- Hitung jumlah frame dari durasi dan FPS yang ditetapkan. Gunakan rentang frame global yang berurutan, tanpa celah dan tanpa tumpang tindih.
+- Setiap bagian hanya merender rentang frame yang menjadi tanggung jawabnya. Bagian terakhir boleh kurang dari 30 detik.
+- Buat jumlah bagian secara otomatis: jumlah bagian adalah pembulatan ke atas dari total durasi dibagi 30 detik.
+- Contoh untuk durasi 75 detik pada 24 FPS: Bagian 01 = frame 0–719 (0–30 detik), Bagian 02 = frame 720–1439 (30–60 detik), dan Bagian 03 = frame 1440–1799 (60–75 detik), total 1.800 frame.
+- Pertahankan nomor frame global pada semua bagian. Jangan mengulang penomoran dari nol di awal bagian baru.
+- Simpan output setiap bagian pada struktur folder yang terpisah atau penamaan yang jelas, tetapi seluruh frame harus dapat ditemukan oleh tahap finalisasi.
+- Buat log/checkpoint per bagian yang mencatat rentang frame, jumlah frame yang diharapkan, jumlah frame yang berhasil dibuat, dan status selesai/gagal.
+- Sebelum merender, periksa frame yang sudah ada. Lewati frame valid yang sudah selesai dan render hanya frame yang hilang atau tidak valid. Jangan menimpa hasil valid tanpa alasan.
+- Setiap bagian render hanya bertugas menghasilkan frame. Jangan memasukkan musik, audio narasi, atau proses penggabungan video ke tahap ini.
+- Bagian render harus dapat dijalankan secara mandiri atau dilanjutkan setelah kegagalan tanpa mengulang bagian lain yang sudah selesai, selama file frame dan checkpoint masih tersedia.
+
+### 2. Bagian Finalisasi (Tanpa Rendering)
+
+Buat satu tahap atau bagian khusus bernama **Finalisasi Video** yang dijalankan setelah seluruh bagian render selesai.
+
+- Tahap finalisasi dilarang menjalankan Blender untuk merender frame baru.
+- Jangan membuat frame tambahan, mengulang render, atau mengubah isi visual frame pada tahap ini.
+- Kumpulkan seluruh frame dari semua bagian render menggunakan nomor frame global.
+- Validasi kelengkapan dan urutan frame sebelum penggabungan. Pastikan jumlah frame sesuai target, tidak ada nomor yang hilang, duplikat, rusak, atau memiliki resolusi berbeda.
+- Jika ada frame yang hilang atau tidak valid, hentikan finalisasi dan laporkan bagian serta nomor frame yang bermasalah. Jangan diam-diam melewati frame.
+- Gunakan FFmpeg untuk menyatukan image sequence menjadi satu video dengan FPS, resolusi, urutan warna, dan codec yang konsisten.
+- Masukkan audio narasi dan musik pada tahap ini saja. Atur level musik agar tidak menutupi narasi dan gunakan fade in/fade out bila sesuai kebutuhan.
+- Pertahankan audio narasi secara utuh. Jangan gunakan opsi seperti `-shortest` yang dapat memotong narasi. Pastikan durasi frame mencukupi durasi audio; bila tidak, hentikan finalisasi dan laporkan ketidaksesuaian, bukan memangkas audio.
+- Periksa file akhir: keberadaan file, ukuran file, resolusi, FPS, durasi, serta stream video dan audio.
+- Tahap finalisasi harus bisa dijalankan ulang tanpa merender ulang frame, selama seluruh frame sumber masih tersedia dan valid.
+
+### 3. Penyimpanan dan Ketahanan Antar-Sesi
+
+- Simpan frame dan checkpoint di lokasi yang tetap dapat diakses oleh semua bagian render dan tahap finalisasi.
+- Jangan menganggap penyimpanan lokal runtime Colab permanen setelah sesi berakhir. Jika pekerjaan harus dilanjutkan pada sesi Colab lain, gunakan penyimpanan persisten yang sama dan pastikan semua bagian serta finalisasi menunjuk ke lokasi tersebut.
+- Jangan menghapus frame sumber setelah finalisasi berhasil kecuali pengguna secara eksplisit meminta pembersihan.
+- Simpan hasil finalisasi terpisah dari folder frame sumber agar proses finalisasi dapat diulang.
+
 ## Teknik Pembuatan Objek
 
 ### 1. Hard Surface Modeling
