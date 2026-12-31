@@ -25,4 +25,6 @@
 
 ## Konsistensi objek
 
-{{OBJEK_1}} berwarna {{WARNA_OBJEK_1}}, {{OBJEK_2}} berwarna {{WARNA_OBJEK_2}}, {{OBJEK_3}} {{KETERANGAN_OBJEK_3}}.
+- {{OBJEK_1}} berwarna {{WARNA_OBJEK_1}}
+- {{OBJEK_2}} berwarna {{WARNA_OBJEK_2}}
+- {{OBJEK_3}} {{KETERANGAN_OBJEK_3}}
