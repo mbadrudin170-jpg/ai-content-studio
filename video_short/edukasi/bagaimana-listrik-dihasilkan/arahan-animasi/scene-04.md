@@ -36,9 +36,9 @@ Penonton memahami bahwa turbin tidak selalu digerakkan uap; air dan angin juga b
 
 | Bagian         | Warna (ID) | Roughness (ID)       | Catatan |
 | -------------- | ---------- | -------------------- | ------- |
-| WRN-10 #0000FF | RGH-10     | air mengalir         |
-| WRN-11 #FFFFFF | RGH-11     | turbin angin (putih) |
-| WRN-12 #2F4F4F | RGH-12     | generator            |
+| WRN-10 | #0000FF | RGH-10     | air mengalir         |
+| WRN-11 | #FFFFFF | RGH-11     | turbin angin (putih) |
+| WRN-12 | #2F4F4F | RGH-12     | generator            |
 
 - Cahaya: cerah, luar ruang untuk turbin angin
 - Larangan atmosfer: tidak ada kabut yang menutupi turbin angin

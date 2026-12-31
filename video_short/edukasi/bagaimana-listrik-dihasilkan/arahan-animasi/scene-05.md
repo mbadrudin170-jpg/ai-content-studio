@@ -36,10 +36,10 @@ Penonton memahami bahwa panel surya bekerja berbeda: cahaya matahari diubah menj
 
 | Bagian         | Warna (ID) | Roughness (ID)        | Catatan |
 | -------------- | ---------- | --------------------- | ------- |
-| WRN-13 #000000 | RGH-13     | sel surya (hitam)     |
-| WRN-14 #FFFFFF | RGH-14     | panel surya (bingkai) |
-| WRN-15 #FFFF00 | RGH-15     | cahaya matahari       |
-| WRN-16 #2F4F4F | RGH-16     | inverter              |
+| WRN-13 | #000000 | RGH-13     | sel surya (hitam)     |
+| WRN-14 | #FFFFFF | RGH-14     | panel surya (bingkai) |
+| WRN-15 | #FFFF00 | RGH-15     | cahaya matahari       |
+| WRN-16 | #2F4F4F | RGH-16     | inverter              |
 
 - Cahaya: dari atas, cahaya matahari menyinari panel
 - Larangan atmosfer: tidak ada awan yang menutupi matahari

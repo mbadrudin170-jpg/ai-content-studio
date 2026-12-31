@@ -96,7 +96,7 @@ Penonton memahami alur energi: panas → uap → turbin berputar → poros → g
   2. Kamera mengikuti arah aliran uap ke bilah turbin
 - Aksi objek: uap mendorong turbin, turbin berputar
 - Titik masuk: setelah scene 01
-- Transisi keluar: MATCH CUT ke poros
+- Transisi keluar: CUT ke scene 03
 
 ---
 

@@ -36,11 +36,11 @@ Penonton menyimpulkan bahwa sumber listrik bisa berupa panas, air, angin, atau c
 
 | Bagian         | Warna (ID) | Roughness (ID) | Catatan |
 | -------------- | ---------- | -------------- | ------- |
-| WRN-21 #FF0000 | RGH-21     | ikon panas     |
-| WRN-22 #0000FF | RGH-22     | ikon air       |
-| WRN-23 #FFFFFF | RGH-23     | ikon angin     |
-| WRN-24 #FFFF00 | RGH-24     | ikon matahari  |
-| WRN-25 #FFD700 | RGH-25     | lampu rumah    |
+| WRN-21 | #FF0000 | RGH-21     | ikon panas     |
+| WRN-22 | #0000FF | RGH-22     | ikon air       |
+| WRN-23 | #FFFFFF | RGH-23     | ikon angin     |
+| WRN-24 | #FFFF00 | RGH-24     | ikon matahari  |
+| WRN-25 | #FFD700 | RGH-25     | lampu rumah    |
 
 - Cahaya: menyeluruh, semua sumber menyinar ke rumah
 - Larangan atmosfer: tidak ada elemen yang mengganggu kejelasan

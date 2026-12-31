@@ -39,8 +39,8 @@ Penonton memahami bahwa magnet berputar di dekat gulungan kawat menciptakan meda
 | -------------- | ---------- | ------------------ | ---------------- |
 | WRN-06         | #FF0000    | RGH-06             | magnet (utara)   |
 | WRN-07         | #0000FF    | RGH-07             | magnet (selatan) |
-| WRN-08 #C0C0C0 | RGH-08     | kawat gulungan     |
-| WRN-09 #00FF00 | RGH-09     | garis medan magnet |
+| WRN-08 | #C0C0C0 | RGH-08     | kawat gulungan     |
+| WRN-09 | #00FF00 | RGH-09     | garis medan magnet |
 
 - Cahaya: dari dalam, menyorot magnet dan gulungan
 - Larangan atmosfer: tidak ada bayangan yang menutupi garis medan magnet
@@ -72,7 +72,7 @@ Penonton memahami bahwa magnet berputar di dekat gulungan kawat menciptakan meda
 - Narasi: "Pengaruh magnet di sekitarnya disebut medan magnet."
 - Tujuan: visualisasi medan magnet di sekitar gulungan
 - Aksi: garis medan magnet muncul di sekitar gulungan
-- Larangan khusus: garis medan tidak boleh Bergerak tanpa magnet berputar
+- Larangan khusus: garis medan tidak boleh bergerak tanpa magnet berputar
 - Titik keluar: kalimat "Magnet saja belum menghasilkan arus."
 
 ---
@@ -97,7 +97,7 @@ Penonton memahami bahwa magnet berputar di dekat gulungan kawat menciptakan meda
   2. Kamera panor ke gulungan kawat di sekitarnya
 - Aksi objek: magnet berputar, kawat melilit gulungan
 - Titik masuk: awal scene
-- Transisi keluar: MATCH CUT ke garis medan
+- Transisi keluar: CUT ke scene 04
 
 ---
 
