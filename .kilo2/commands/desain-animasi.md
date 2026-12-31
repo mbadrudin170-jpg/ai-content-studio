@@ -76,21 +76,6 @@ Terapkan di setiap usulan. Angka teknis di `parameter.md`.
 - Variasikan waktu, ukuran, kecepatan. Hindari seragam atau sinkron.
 - Benda diam bergerak halus (angin) tanpa mengganggu fokus utama.
 
-**Kamera**
-
-- Bertingkah kamera asli: lensa 50-85 mm atau makro untuk dekat, gerak halus, awal dan akhir melambat.
-- Depth of field secukupnya; subjek utama tajam.
-- Motion blur alami. Jangan menumpuk blur pada garis hujan.
-
-## Uji realisme (bertahap)
-
-1. Blockout: bentuk polos, cek komposisi 9:16 di semua posisi kamera.
-2. Still material dan cahaya: 1 frame kunci dengan Cycles.
-3. Playblast gerak: cek timing, tabrakan, dan lompatan gerak.
-4. Potongan pendek: ~10 frame berurutan kualitas final, cek noise, kedip, artefak; hitung perkiraan lama render.
-
-Di tiap tahap, buka dan lihat sendiri hasil render sebelum melaporkan. Jika tidak bisa melihat gambar, katakan terus terang. Laporkan: apa yang nyata, apa masih palsu (maksimal 3), dan cara memperbaiki. Lalu tanya lewat tool question.
-
 ## Warna dan bahasa
 
 - Sebut warna dengan bahasa biasa ("coklat tanah basah"). Jangan tampilkan kode hex di percakapan.
