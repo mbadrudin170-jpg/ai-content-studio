@@ -1,7 +1,7 @@
 Buat video animasi 3D menggunakan Blender dengan ketentuan:
 
 **1. Format video**
-
+- jika terjadi konflik gunakan petunjuk di file ini sebagai kebenaran.
 - Baca metadata untuk menentukan YouTube Shorts atau video biasa. Jika metadata tidak ada, tanyakan.
 - Shorts: 720 × 1280 (9:16, 720p). Video biasa: 1920 × 1080 (16:9).
 - Frame rate 24 FPS. Durasi video = audio TTS + total jeda + [xps: jelaskan dan sebutkan lamanya]. Lama dan posisi tiap jeda: [isi]. Jumlah frame = durasi total × 24, dibulatkan ke atas.

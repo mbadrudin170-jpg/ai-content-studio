@@ -8,4 +8,8 @@ description: tw
 - jadi isi file file yang ada di folder `arahan-animasi` hanya berisi misalnya apakah jika tidak di definisikan clude akan salah atau jika tidak di definisikan akan tidak sesuai.
 - untuk format ikuti file file yang ada di `desain-animasi/templates`
 - jadi tidak perlu terlalu detail asalh cukup membuat claude sesuai dengan apa yang diinginkan pengguna, agar claude menyesuaikan dengan kemampuan claudenya untuk hasil yang maksimal.
-- 
+- setiap naskah wajib terdaftar di arahan-animasi.
+- setiap frasa/kata yang membutuhkan animasi khusus harus di definsikan misalnya naskah
+  - naskah : kamu mau kemana?
+  - animasi : kamera zoom ke andi yang sedang bertanya
+- setiap animasi harus sesuai dengan naskah nya baik dari segi alur, dan lain lain
