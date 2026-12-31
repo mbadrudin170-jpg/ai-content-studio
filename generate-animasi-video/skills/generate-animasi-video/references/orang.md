@@ -1,72 +1,66 @@
 # Animasi Karakter Manusia
 
 ## Tujuan
-Panduan teknis untuk menghasilkan animasi manusia 3D yang realistis, ekspresif, dan sesuai konteks setiap konten. Berlaku untuk cerita fiksi, sejarah, edukasi, dokumenter, dan genre lain. Jangan menerapkan gerakan secara mekanis tanpa memahami adegan.
+Standar untuk merancang dan membuat animasi manusia 3D yang sesuai dengan konteks cerita, edukasi, sejarah, dokumenter, atau jenis konten lain. Setiap gerakan harus mendukung aksi dan makna adegan; jangan memakai pola generik tanpa penyesuaian.
 
-## 1. Analisis Konteks
-Sebelum menganimasikan, identifikasi:
-- **Adegan dan situasi:** apa yang sedang terjadi dan apa yang perlu dipahami penonton?
-- **Karakter:** peran, tujuan, kebiasaan, kondisi fisik, serta hubungan dengan karakter lain.
-- **Emosi:** emosi utama, intensitas, pemicu, dan perubahannya sepanjang adegan.
-- **Aksi dan dialog:** apa yang dilakukan/diucapkan, kepada siapa, dengan maksud dan intonasi apa?
-- **Lingkungan:** ruang, permukaan, benda, hambatan, jarak, dan kondisi sekitar.
-- **Kontinuitas:** posisi, pose, arah pandang, benda yang dibawa, dan keadaan karakter dari shot sebelumnya.
+## 1. Analisis Adegan
+Sebelum menganimasikan, tentukan:
+- **Situasi:** apa yang terjadi dan informasi apa yang harus terlihat?
+- **Karakter:** peran, tujuan, kondisi fisik, kebiasaan, dan hubungan dengan karakter lain.
+- **Emosi:** jenis, intensitas, pemicu, dan perubahan emosi.
+- **Aksi dan dialog:** tindakan, lawan bicara, maksud, serta intonasi.
+- **Lingkungan:** ruang, permukaan, properti, hambatan, dan jarak.
+- **Kontinuitas:** posisi, pose, arah pandang, properti, dan kondisi dari shot sebelumnya.
 
-Jangan memilih gerakan sebelum unsur yang relevan dipahami. Jika informasi tidak tersedia, gunakan asumsi paling wajar dan jangan mengarang detail cerita yang bertentangan.
+Jika informasi penting tidak tersedia, gunakan asumsi yang wajar dan jangan menambahkan fakta cerita yang tidak didukung.
 
-## 2. Bahasa Tubuh
-Rancang postur dan gerak seluruh tubuh sesuai tujuan serta kondisi karakter:
-- Kepala, leher, bahu, torso, pinggul, lengan, tangan, jari, kaki, dan telapak kaki.
-- Arah tubuh, pusat gravitasi, distribusi berat, keseimbangan, dan perpindahan tumpuan.
-- Gestur, kebiasaan kecil, ketegangan/kelenturan tubuh, serta perubahan postur.
-- Anticipation, aksi utama, reaksi, follow-through, overlap, dan settling bila sesuai.
+## 2. Gerak Tubuh
+Atur postur, gestur, dan perpindahan berat sesuai tujuan, emosi, serta kondisi karakter. Perhatikan kepala, torso, pinggul, tangan, jari, kaki, arah tubuh, keseimbangan, dan tumpuan.
 
-Gerakan yang sama harus memiliki variasi kontekstual. Berjalan santai, berjalan karena takut, berjalan kelelahan, dan berjalan terburu-buru tidak boleh memakai pola yang identik.
+Gunakan anticipation, aksi utama, reaksi, follow-through, overlap, dan settling bila mendukung gerakan. Sesuaikan pola dengan situasi: berjalan santai, takut, kelelahan, dan terburu-buru harus memiliki kualitas gerak yang berbeda.
 
-## 3. Ekspresi Wajah dan Tatapan
-Sesuaikan mata, alis, kelopak, pipi, rahang, dan mulut dengan emosi serta dialog. Atur arah pandang, fokus perhatian, kedipan, jeda, dan perubahan ekspresi secara bertahap. Hindari ekspresi berlebihan, tatapan kosong, atau ekspresi yang tidak berubah sepanjang adegan. Ekspresi tidak boleh menjadi stereotip tunggal untuk suatu emosi.
+## 3. Wajah dan Tatapan
+Sesuaikan mata, alis, kelopak, pipi, rahang, dan mulut dengan emosi serta dialog. Atur arah pandang, fokus, kedipan, jeda, dan perubahan ekspresi secara bertahap. Hindari tatapan kosong, ekspresi yang terus sama, atau ekspresi berlebihan yang tidak sesuai konteks.
 
 ## 4. Aktivitas dan Interaksi
-Pilih serta adaptasikan gerak sesuai aktivitas: berjalan, berlari, duduk, berdiri, bekerja, makan, berbicara, mengambil/membawa benda, atau aktivitas lain yang diperlukan adegan.
-- Pastikan tindakan memiliki tujuan, urutan, kontak, dan hasil yang terbaca.
-- Perhitungkan ukuran, posisi, berat, pegangan, dan respons benda.
-- Untuk interaksi antarkarakter, atur jarak, orientasi tubuh, giliran bicara, perhatian, respons, dan kontak fisik.
-- Karakter yang mendengarkan tetap hidup melalui reaksi kecil yang relevan, bukan bergerak terus-menerus.
-- Jaga hubungan spasial dan kontinuitas antarshot.
+Rancang setiap aktivitas sebagai tindakan yang memiliki tujuan, urutan, kontak, dan hasil yang terbaca.
+- Sesuaikan gerak dengan aktivitas, misalnya berjalan, bekerja, makan, berbicara, atau menggunakan benda.
+- Perhitungkan ukuran, posisi, berat, pegangan, dan respons properti.
+- Dalam interaksi, atur jarak, orientasi tubuh, giliran bicara, perhatian, respons, dan kontak fisik.
+- Karakter yang mendengarkan cukup memberi reaksi kecil yang relevan; jangan membuatnya terus bergerak tanpa alasan.
+- Pertahankan posisi relatif karakter dan properti antarshot.
 
-## 5. Mekanika dan Fisika Tubuh
-Jaga anatomi, rentang gerak sendi, keseimbangan, gravitasi, momentum, inersia, akselerasi/deselerasi, serta respons terhadap kontak. Pastikan kaki menapak dan tidak meluncur tanpa sebab; tangan benar-benar mencapai dan menggenggam objek; tubuh merespons beban, benturan, dorongan, dan perubahan tumpuan secara masuk akal. Tambahkan secondary motion pada bagian yang relevan, bukan sebagai gerakan dekoratif. Hindari penetrasi mesh dan gerak yang melanggar batas rig/anatomi.
+## 5. Mekanika Tubuh
+Jaga anatomi, batas gerak sendi, keseimbangan, gravitasi, momentum, inersia, dan respons terhadap kontak. Periksa hal berikut:
+- Kaki menapak dan tidak meluncur tanpa alasan.
+- Tangan mencapai serta menggenggam benda dengan tepat.
+- Tubuh merespons beban, benturan, dorongan, dan perpindahan tumpuan.
+- Tidak ada penetrasi mesh atau pose yang melampaui kemampuan rig.
 
-## 6. Eksekusi Animasi di Blender
-- Periksa rig, bone, kontrol wajah, batas deformasi, skala, orientasi, dan kemampuan karakter yang benar-benar tersedia. Jangan mengasumsikan nama atau struktur bone.
-- Gunakan blocking pose kunci terlebih dahulu, lalu perhalus timing, spacing, kurva, transisi, dan detail.
-- Gunakan keyframe, constraint, driver, atau prosedur sesuai kebutuhan dan kemampuan rig.
-- Bangun gerakan dari pose dan prinsip gerak yang dapat digunakan ulang, tetapi sesuaikan parameter serta transisinya dengan konteks; jangan memaksakan klip/pola generik.
-- Sinkronkan gerak mulut dengan audio/dialog bila tersedia; selaraskan gestur, ekspresi, tatapan, dan jeda dengan makna serta intonasi.
-- Pertahankan identitas visual, proporsi, pakaian, material, dan karakteristik rig sepanjang produksi.
-- Jangan menambahkan kompleksitas rig atau simulasi yang tidak diperlukan oleh hasil visual.
+Tambahkan secondary motion hanya jika mendukung gerak utama.
 
-## 7. Timing dan Kualitas Gerak
-Atur timing dan spacing untuk menunjukkan bobot, tenaga, usia/kondisi fisik, urgensi, dan emosi. Gunakan anticipation, easing, overlap, follow-through, serta jeda hanya saat mendukung aksi. Hindari gerakan seragam, terlalu halus hingga kehilangan bobot, terlalu cepat, tersentak tanpa sebab, berulang, atau terus aktif tanpa motivasi. Gerakan kecil harus mendukung aksi utama, bukan mengalihkan perhatian.
+## 6. Pengerjaan di Blender
+1. Periksa rig, bone, kontrol wajah, batas deformasi, skala, dan orientasi karakter. Jangan menebak nama atau kemampuan kontrol.
+2. Buat blocking dengan pose kunci sebelum memperhalus timing, spacing, kurva, dan transisi.
+3. Pilih keyframe, constraint, driver, atau metode lain sesuai kemampuan rig.
+4. Gunakan pose atau gerak dasar yang dapat dipakai ulang hanya sebagai titik awal; sesuaikan gerak dan transisinya dengan adegan.
+5. Sinkronkan gerak mulut dengan audio bila tersedia. Selaraskan gestur, ekspresi, tatapan, dan jeda dengan makna serta intonasi dialog.
+6. Pertahankan identitas, proporsi, pakaian, material, dan karakteristik rig.
+7. Hindari rig, simulasi, atau detail teknis yang tidak dibutuhkan hasil visual.
 
-## 8. Evaluasi Realisme
-Periksa hasil pada pose awal, pose ekstrem, titik kontak, transisi, dan akhir gerak:
-- Apakah aksi terbaca dan sesuai konteks, tujuan, serta emosi?
-- Apakah postur, gestur, ekspresi, dan tatapan saling mendukung?
-- Apakah keseimbangan, tumpuan kaki, kontak tangan, beban, dan momentum masuk akal?
-- Apakah interaksi dengan karakter, objek, dan lingkungan meyakinkan?
-- Apakah timing, transisi, dan kontinuitas antarklip/shot terjaga?
-- Apakah ada foot sliding, penetrasi mesh, popping, jitter, pose patah, atau gerakan repetitif?
-- Apakah gerakan tetap terbaca dari kamera dan durasi shot yang digunakan?
+## 7. Timing dan Kualitas
+Atur timing dan spacing untuk menunjukkan bobot, tenaga, kondisi fisik, urgensi, dan emosi. Gunakan easing, anticipation, overlap, follow-through, serta jeda sesuai kebutuhan aksi.
 
-Perbaiki penyebab utama terlebih dahulu; jangan menutupi kesalahan gerak dengan kamera atau efek.
+Hindari gerakan tanpa motivasi, repetisi yang terlihat, transisi tersentak tanpa sebab, gerakan terlalu halus hingga kehilangan bobot, atau detail kecil yang mengalihkan perhatian.
 
-## Aturan Wajib
-1. Pahami konteks sebelum menentukan animasi.
-2. Jangan gunakan satu pola gerak untuk semua situasi.
-3. Tubuh, wajah, tatapan, dialog, dan tindakan harus konsisten.
-4. Setiap gerakan harus memiliki motivasi dan konsekuensi yang masuk akal.
-5. Sesuaikan gerakan dengan karakter, lingkungan, properti, dan kemampuan rig aktual.
-6. Utamakan gerakan yang alami dan terbaca, bukan banyaknya gerakan.
-7. Jaga kontinuitas karakter dan ruang antarshot.
-8. Evaluasi hasil animasi secara visual; keberhasilan skrip bukan bukti bahwa gerak sudah realistis.
+## 8. Pemeriksaan Hasil
+Periksa pose awal, pose ekstrem, titik kontak, transisi, dan pose akhir. Pastikan:
+- Aksi terbaca dan sesuai konteks serta emosi.
+- Tubuh, wajah, tatapan, dialog, dan tindakan saling mendukung.
+- Keseimbangan, tumpuan, kontak, beban, dan momentum masuk akal.
+- Interaksi dengan karakter, properti, dan lingkungan meyakinkan.
+- Timing dan kontinuitas antarshot terjaga.
+- Tidak ada foot sliding, penetrasi mesh, popping, jitter, pose patah, atau repetisi yang tidak disengaja.
+- Gerakan tetap terbaca dari kamera dan dalam durasi shot.
+
+Perbaiki penyebab kesalahan pada animasi terlebih dahulu. Jangan menutupinya dengan kamera atau efek. Skrip yang berhasil dijalankan tidak membuktikan animasi sudah benar.
