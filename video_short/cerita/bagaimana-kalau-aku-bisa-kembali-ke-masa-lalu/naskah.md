@@ -27,7 +27,7 @@
 
 ## [PERJALANAN IMAJINASI | BELAJAR MENGATUR UANG]
 
-**Visual/akting:** Tokoh duduk di meja, membagi uang untuk kebutuhan, tabungan, dan keperluan lain. Tampilkan beberapa momen singkat: ia membandingkan harga, menutup aplikasi belanja, lalu memasukkan sebagian uang ke tabungan.
+**Visual/akting:** Tokoh duduk di lantai, membagi uang untuk kebutuhan, tabungan, dan keperluan lain. Tampilkan beberapa momen singkat: ia membandingkan harga, menutup aplikasi belanja, lalu memasukkan sebagian uang ke tabungan.
 
 **Dialog:**
 “Pertama, aku sisihkan dulu uang untuk kebutuhan sehari-hari.”
