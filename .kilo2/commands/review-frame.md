@@ -7,7 +7,7 @@ agent: code
 
 ## Tujuan
 
-Buat kode Python Blender Cycles, jalankan langsung di Cloud Shell, dan hasilkan **tepat satu gambar/frame statis** tanpa file `.blend` yang mewakili satu adegan animasi dari `_` atau brief subjek dari chat. Simpan eksekusi Blender dan kode di `/tmp`, lalu salin gambar hasil ke root repository. Jangan membuat video atau rangkaian frame, dan jangan memakai Google Colab.
+Buat kode Python Blender Cycles, jalankan langsung di Cloud Shell, dan hasilkan **tepat satu gambar/frame statis** tanpa file `.blend` yang mewakili satu adegan animasi dari `_` atau brief subjek dari chat. Simpan eksekusi Blender, arsip unduhan, dan kode di `/tmp/kilo2/review-frame/`, lalu salin gambar hasil ke root repository. Jangan membuat video atau rangkaian frame, dan jangan memakai Google Colab.
 
 ## Sumber arahan
 
@@ -43,7 +43,7 @@ Jika pengguna memberi definisi karakter/objek langsung, perlakukan brief itu seb
 - Render tepat satu frame statis. Jangan membuat frame tambahan, frame berurutan, preview render tambahan, atau video.
 - Resolusi: 360p.
 - Rasio: ikuti format di `_` atau konteks topik; gunakan 9:16 untuk Shorts dan 16:9 untuk video panjang.
-- Gunakan versi Blender yang menjadi standar proyek, yaitu 5.3.1, dari URL resmi `https://download.blender.org/release/Blender5.3/blender-5.3.1-linux-x64.tar.xz`. Jika executable 5.3.1 sudah ada di `/tmp/blender-5.3.1-linux-x64/blender`, lewati unduhan dan gunakan executable itu; jangan mengunduh ulang.
+- Gunakan versi Blender yang menjadi standar proyek, yaitu 5.3.1, dari URL resmi `https://download.blender.org/release/Blender5.3/blender-5.3.1-linux-x64.tar.xz`. Jika executable 5.3.1 sudah ada di `/tmp/kilo2/review-frame/blender-5.3.1-linux-x64/blender`, lewati unduhan dan gunakan executable itu; jangan mengunduh ulang.
 - Selalu pakai versi standar proyek. Jangan memakai versi Blender lain, termasuk versi paling baru, tanpa keputusan pengguna; jika versi lain benar-benar diperlukan, tanyakan dulu dan cantumkan alasannya.
 - Jalankan di Cloud Shell, bukan Google Colab. Cloud Shell umumnya tidak menyiapkan GPU; gunakan CPU.
 - Gunakan engine Cycles.
@@ -51,14 +51,14 @@ Jika pengguna memberi definisi karakter/objek langsung, perlakukan brief itu seb
 - Pastikan World bernama `World` tersedia; buat jika belum ada.
 - Atur `scene.render.image_settings.file_format = 'PNG'`.
 
-## Lingkungan Cloud Shell dan /tmp
+## Lingkungan Cloud Shell dan `/tmp/kilo2/review-frame/`
 
 1. Jalankan seluruh proses di Cloud Shell melalui terminal yang tersedia. Jangan memakai Google Colab, `google.colab`, `/content`, atau mount Google Drive.
 2. Tentukan root repository aktif dan tetapkan `REPO_ROOT` ke nilainya. Gunakan `git rev-parse --show-toplevel` bila tersedia; jika tidak, gunakan direktori kerja. Simpan gambar final di root itu dengan nama `review_frame.png`.
-3. Simpan eksekusi Blender di `/tmp/blender-5.3.1-linux-x64/blender`. Jika belum ada, unduh arsip resmi ke `/tmp`, ekstrak ke `/tmp`, dan verifikasi versi 5.3.1. Jika sudah ada dan versinya 5.3.1, lewati unduhan; jika tidak, unduh dan ekstrak ulang ke `/tmp`.
-4. Simpan kode di `/tmp/review_frame.py` dan, bila dipisah, `/tmp/render_blender.py`. Jangan menyimpan kode di root repository.
+3. Simpan eksekusi Blender di `/tmp/kilo2/review-frame/blender-5.3.1-linux-x64/blender`. Jika belum ada, buat folder `/tmp/kilo2/review-frame/`, unduh arsip resmi ke sana, ekstrak ke sana, dan verifikasi versi 5.3.1. Jika sudah ada dan versinya 5.3.1, lewati unduhan; jika tidak, unduh dan ekstrak ulang ke sana.
+4. Simpan kode di `/tmp/kilo2/review-frame/review_frame.py` dan, bila dipisah, `/tmp/kilo2/review-frame/render_blender.py`. Jangan menyimpan kode di root repository.
 5. Jangan membuat atau meminta file `.blend`; buat scene statis mandiri melalui `bpy` berdasarkan `_` atau brief subjek.
-6. Render ke `/tmp/review_frame.png`, lalu salin ke root repository. Jangan menghapus file di `/tmp` sebelum verifikasi berhasil.
+6. Render ke `/tmp/kilo2/review-frame/review_frame.png`, lalu salin ke root repository. Jangan menghapus file di `/tmp/kilo2/review-frame/` sebelum verifikasi berhasil.
 7. Jika memuat skill render Blender, bagian yang menjelaskan Google Colab, `/content`, Drive, atau `IPython` tidak dipakai untuk command ini; ikuti batasan Cloud Shell di atas.
 
 ## Batas sumber
@@ -68,24 +68,24 @@ Jangan membaca, menelusuri, atau memakai isi file di folder `referensi_github/`.
 ## Kode dan eksekusi Cloud Shell
 
 - Berikan seluruh kode Python dalam satu skrip utuh. Setiap revisi wajib menyertakan ulang seluruh kode hasil revisi; jangan hanya memberikan potongan, patch, atau diff.
-- Simpan skrip di `/tmp/review_frame.py`; jangan hanya menulis kode di chat.
+- Simpan skrip di `/tmp/kilo2/review-frame/review_frame.py`; jangan hanya menulis kode di chat.
 - Jangan membuat, menyimpan, atau meminta file `.blend`; buat scene statis mandiri melalui `bpy` berdasarkan `_` atau brief subjek. Output utama hanya satu file PNG.
 - Atur scene pada satu pose/momen terpilih dan render satu kali saja.
 - Berikan `print` yang informatif pada setiap tahap penting.
 - Selalu periksa GPU dulu dengan `nvidia-smi`. Cloud Shell umumnya tidak punya GPU; jika GPU tidak tersedia atau tidak dapat digunakan, pakai CPU dan jangan hentikan proses.
 - Tangkap stdout dan stderr Blender untuk debugging; jangan hanya menggunakan `subprocess.run(check=True)`.
 - Jangan mengarang API Blender. Periksa kompatibilitas kode dengan versi standar proyek, yaitu Blender 5.3.1.
-- Setelah render, verifikasi file di `/tmp`, salin ke root repository, dan verifikasi ulang di sana. Jangan mengklaim berhasil sebelum kedua file terverifikasi.
+- Setelah render, verifikasi file di `/tmp/kilo2/review-frame/`, salin ke root repository, dan verifikasi ulang di sana. Jangan mengklaim berhasil sebelum kedua file terverifikasi.
 
 ## Penyimpanan dan verifikasi
 
-- Simpan eksekusi Blender, arsip unduhan, dan kode di `/tmp`; jangan menulis artefak render ke Google Drive.
-- Tetapkan `scene.render.filepath` ke `/tmp/review_frame.png` sebelum render. Jangan memakai placeholder atau f-string placeholder sebelum path akhir siap.
-- Render ke `/tmp/review_frame.png`.
-- Verifikasi file di `/tmp` ada dan berukuran lebih dari 0 bytes. Jika gagal, tampilkan pesan error yang jelas.
-- Salin ke root repository dengan `cp /tmp/review_frame.png "$REPO_ROOT/review_frame.png"`.
-- Verifikasi file di root ada, berukuran lebih dari 0 bytes, dan ukurannya sama dengan file di `/tmp`.
-- Jangan menghapus file di `/tmp` atau root sebelum verifikasi; jangan menghapus isi repository.
+- Simpan eksekusi Blender, arsip unduhan, dan kode di `/tmp/kilo2/review-frame/`; jangan menulis artefak render ke Google Drive.
+- Tetapkan `scene.render.filepath` ke `/tmp/kilo2/review-frame/review_frame.png` sebelum render. Jangan memakai placeholder atau f-string placeholder sebelum path akhir siap.
+- Render ke `/tmp/kilo2/review-frame/review_frame.png`.
+- Verifikasi file di `/tmp/kilo2/review-frame/` ada dan berukuran lebih dari 0 bytes. Jika gagal, tampilkan pesan error yang jelas.
+- Salin ke root repository dengan `cp /tmp/kilo2/review-frame/review_frame.png "$REPO_ROOT/review_frame.png"`.
+- Verifikasi file di root ada, berukuran lebih dari 0 bytes, dan ukurannya sama dengan file di `/tmp/kilo2/review-frame/`.
+- Jangan menghapus file di `/tmp/kilo2/review-frame/` atau root sebelum verifikasi; jangan menghapus isi repository.
 - Jika proses gagal, jangan menyalin file parsial; perbaiki dan jalankan ulang.
 
 ## Keluaran
@@ -94,9 +94,9 @@ Sampaikan:
 
 1. Sumber yang dipakai (`_`, brief subjek, atau keduanya), judul/bagian adegan atau subjek yang dipilih, dan alasan singkat pemilihannya.
 2. Pose/momen atau deskripsi subjek yang akan ditampilkan dalam satu frame.
-3. Kode Python lengkap yang disimpan di `/tmp/review_frame.py` (dan `/tmp/render_blender.py` bila dipisah); setiap revisi wajib menyertakan ulang seluruh kode hasil revisi, bukan potongan, patch, atau diff.
+3. Kode Python lengkap yang disimpan di `/tmp/kilo2/review-frame/review_frame.py` (dan `/tmp/kilo2/review-frame/render_blender.py` bila dipisah); setiap revisi wajib menyertakan ulang seluruh kode hasil revisi, bukan potongan, patch, atau diff.
 4. Definisi subjek/objek yang dipakai dan asumsi teknis yang ditambahkan jika detail brief tidak lengkap.
 5. Elemen arahan yang tidak dapat diwujudkan karena aset atau detailnya tidak tersedia, jika ada.
-6. Path eksekusi Blender, path kode di `/tmp`, path gambar final di root repository, dan hasil verifikasi keberadaan/ukuran. Jika tool teks seperti `chafa` tersedia, tampilkan pratinjau; jangan hanya menyebut kode.
+6. Path eksekusi Blender, path kode dan gambar di `/tmp/kilo2/review-frame/`, path gambar final di root repository, dan hasil verifikasi keberadaan/ukuran. Jika tool teks seperti `chafa` tersedia, tampilkan pratinjau; jangan hanya menyebut kode.
 
 Jangan menyatakan gambar sudah berhasil dirender atau sesuai secara visual sebelum file final di root repository terverifikasi ada dan berukuran lebih dari 0 bytes. Keberadaan file dan ukuran lebih dari 0 bytes hanya membuktikan proses penyimpanan, bukan kesesuaian visualnya.
