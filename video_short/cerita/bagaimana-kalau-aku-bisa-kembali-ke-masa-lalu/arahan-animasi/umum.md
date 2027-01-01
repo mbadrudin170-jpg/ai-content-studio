@@ -11,7 +11,7 @@
 - Aksen: kuning muda untuk uang/tabungan, hijau untuk pertumbuhan.
 
 ## Karakter Utama
-- Pria dewasa, penampilan khas orang Indonesia, pakaian kasual sederhana, rambut agak panjang namun tidak melebihi leher.
+- Pria dewasa, penampilan khas orang Indonesia, baju kaos polos sederhana dan celana pendek dengan ujung di atas lutut, rambut agak panjang namun tidak melebihi leher.
 - Ekspresi sesuai adegan: penasaran, senang, serius, tenang.
 
 ## Tipografi dan Teks Layar

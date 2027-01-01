@@ -9,16 +9,16 @@
 - Senyum kecil muncul di wajah tokoh (animasi ekspresi 3D).
 - Efek awal imajinasi (bayangan halus 3D di sekitar tokoh).
 - Nada bicara berubah dari penasaran menjadi antusias.
-- Lutut kanan naik; sikut tangan kanan tampak; beberapa jari tangan kanan menempel di bagian kening kanan di perbatasan dengan rambut; wajah lurus namun agak lebih tinggi.
+- Kaki kiri sila; lutut kanan naik; sikut tangan kanan tampak; beberapa jari tangan kanan menempel di bagian kening kanan di perbatasan dengan rambut; HP mati dan dipegang tangan kiri di atas kemaluan tokoh; wajah lurus namun agak lebih tinggi.
 
 ## Kata Kunci Referensi Visual
 tokoh duduk santai; tatapan menerawang; senyum kecil; efek imajinasi awal; ekspresi penasaran dan antusias.
 
 ## Tata Letak dan Posisi Objek
-- Tokoh 3D: tengah layar, duduk di lantai dengan lutut kanan naik, kedalaman scene ditegaskan.
+- Tokoh 3D: tengah layar, duduk di lantai dengan lutut kanan naik dan kaki kiri sila, kedalaman scene ditegaskan.
 - Efek imajinasi: sekitar tokoh 3D, halus, volume ringan.
 - Kamera: depan tokoh, tingkat mata, gerakan dalam ruang 3D.
-- HP: di lantai, di depan samping kiri tokoh.
+- HP: mati, dipegang tangan kiri, di atas kemaluan tokoh.
 - Lantai: kramik kotak (ubin persegi) warna putih, permukaan rata.
 - Tembok: langsung di belakang tokoh.
 
@@ -31,7 +31,7 @@ tokoh duduk santai; tatapan menerawang; senyum kecil; efek imajinasi awal; ekspr
 - **Sudut kamera:** tingkat mata
 - **Jenis shot:** MEDIUM
 - **Gerakan kamera:** statis
-- **Aksi visual:** tokoh 3D duduk santai di lantai dengan lutut kanan naik, mata menerawang sejenak, lalu senyum kecil muncul. Sikut tangan kanan tampak, beberapa jari tangan kanan menempel di bagian kening kanan di perbatasan dengan rambut, wajah lurus namun agak lebih tinggi.
+- **Aksi visual:** tokoh 3D duduk santai di lantai dengan lutut kanan naik dan kaki kiri sila, mata menerawang sejenak, lalu senyum kecil muncul. Sikut tangan kanan tampak, beberapa jari tangan kanan menempel di bagian kening kanan di perbatasan dengan rambut, wajah lurus namun agak lebih tinggi. HP mati dan dipegang tangan kiri di atas kemaluan tokoh.
 
 ### CAM_02 — Ekspresi Antusias
 - **Naskah:** "Aku mau kembali ke hari pertama menerima gaji."
@@ -40,14 +40,14 @@ tokoh duduk santai; tatapan menerawang; senyum kecil; efek imajinasi awal; ekspr
 - **Sudut kamera:** tingkat mata
 - **Jenis shot:** CLOSE-UP
 - **Gerakan kamera:** statis
-- **Aksi visual:** senyum kecil berkembang menjadi ekspresi antusias dan yakin; lutut kanan tetap naik, sikut tangan kanan tetap tampak, beberapa jari tangan kanan tetap menempel di bagian kening kanan di perbatasan dengan rambut, wajah lurus namun agak lebih tinggi.
+- **Aksi visual:** senyum kecil berkembang menjadi ekspresi antusias dan yakin; lutut kanan tetap naik, kaki kiri tetap sila, sikut tangan kanan tetap tampak, beberapa jari tangan kanan tetap menempel di bagian kening kanan di perbatasan dengan rambut, wajah lurus namun agak lebih tinggi; HP mati dan dipegang tangan kiri di atas kemaluan tokoh.
 
 ## Konsistensi Objek
-- **Tokoh 3D:** warna kulit khas orang Indonesia, pakaian kasual sederhana, rambut agak panjang namun tidak melebihi leher, material kain dengan shading 3D.
+- **Tokoh 3D:** warna kulit khas orang Indonesia, baju kaos polos sederhana dan celana pendek dengan ujung di atas lutut, rambut agak panjang namun tidak melebihi leher, material kain dengan shading 3D.
 - **Efek imajinasi 3D:** biru muda transparan, halus di sekitar tokoh, volume lemah, material cahaya lemah.
-- **HP:** perangkat sederhana yang diletakkan di lantai di depan samping kiri tokoh, posisi tetap.
+- **HP:** perangkat sederhana yang mati (layar tidak menyala), dipegang tangan kiri di atas kemaluan tokoh, posisi tetap.
 - **Lantai:** kramik kotak (ubin persegi) warna putih, permukaan rata, material keramik.
-- **Lutut, tangan, dan wajah:** lutut kanan naik, sikut tangan kanan tampak, beberapa jari tangan kanan menempel di kening kanan di perbatasan rambut, wajah lurus agak lebih tinggi, konsisten di CAM_01 dan CAM_02.
+- **Kaki, lutut, tangan, dan wajah:** kaki kiri sila, lutut kanan naik, sikut tangan kanan tampak, beberapa jari tangan kanan menempel di kening kanan di perbatasan rambut, wajah lurus agak lebih tinggi, konsisten di CAM_01 dan CAM_02.
 
 ## Kontinuitas Antar-Shot
 - Posisi tokoh duduk tidak berubah di CAM_01 dan CAM_02.
