@@ -71,10 +71,9 @@
 
 ## Timing dan Durasi
 
-- Total scene: 5 detik.
-- CAM_01: 2 detik.
-- CAM_02: 3 detik.
-- TTS mengikuti urutan narasi; beri jeda pendek setelah 'eh...' (bagian kalimat, bukan baris narasi penuh).
+- Tidak ada durasi total atau durasi shot yang ditetapkan.
+- TTS mengikuti urutan narasi.
+- Jeda tambahan: boleh menambahkan, misalnya 3 detik, setelah 'eh...' (bagian kalimat, bukan baris narasi penuh).
 
 ## Resolusi
 

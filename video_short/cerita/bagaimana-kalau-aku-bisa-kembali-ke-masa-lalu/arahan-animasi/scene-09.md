@@ -62,9 +62,9 @@
 
 ## Timing dan Durasi
 
-- Total scene: 4 detik.
-- CAM_01: 4 detik.
-- TTS mengikuti urutan narasi; beri jeda pendek sebelum 'beberapa tahun lagi' (bagian kalimat, bukan baris narasi penuh).
+- Tidak ada durasi total atau durasi shot yang ditetapkan.
+- TTS mengikuti urutan narasi.
+- Jeda tambahan: boleh menambahkan, misalnya 3 detik, sebelum 'beberapa tahun lagi' (bagian kalimat, bukan baris narasi penuh).
 
 ## Resolusi
 

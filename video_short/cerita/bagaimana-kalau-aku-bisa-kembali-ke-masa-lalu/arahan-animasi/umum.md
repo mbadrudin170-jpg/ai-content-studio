@@ -136,7 +136,7 @@ Ekspresi umum: penasaran, senang, serius, tenang sesuai adegan. Ekspresi spesifi
 ## 10. Status, belum ditentukan, dan riwayat
 
 - Status keseluruhan: draf; audit kontinuitas dan timing masih terbuka.
-- Belum ditentukan: area meja minum/dapur kecil di scene-09; warna baju/celana; penuaan; keterampilan/pengeluaran mendadak spesifik; durasi 60 detik vs 252 kata narasi.
+- Belum ditentukan: area meja minum/dapur kecil di scene-09; warna baju/celana; penuaan; keterampilan/pengeluaran mendadak spesifik; durasi final vs panjang narasi.
 - Perlu konfirmasi aset: amplop ketiga untuk keperluan lain; rak; lampu meja; kartu di dalam dompet; status catatan di scene-05; detail minuman dan area minum di scene-09.
 - Pemilik: pengguna; langkah: konfirmasi di `task.md` sebelum scene terkait diubah.
 - Riwayat: revisi struktur; menambahkan indeks variabel dan entri pose/aset; keputusan produksi yang ada dipertahankan; tidak ada perubahan naskah.

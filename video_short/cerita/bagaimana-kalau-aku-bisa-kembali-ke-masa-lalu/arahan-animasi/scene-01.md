@@ -65,9 +65,9 @@ tokoh duduk santai; tatapan menerawang; senyum kecil; efek imajinasi awal; ekspr
 
 ## Timing dan Durasi
 
-- Total scene: belum ditetapkan.
-- Durasi shot: belum ditetapkan.
+- Tidak ada durasi total atau durasi shot yang ditetapkan.
 - Dasar timing: audio final belum tersedia; dasar timing belum ditetapkan.
+- Jeda tambahan: boleh ditambahkan, misalnya 3 detik, tanpa menghitung durasi scene.
 - Transisi: fade/dissolve dari kenyataan ke imajinasi; kecepatan animasi mengikuti ritme suara final per scene.
 
 ## Resolusi
