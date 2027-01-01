@@ -23,8 +23,8 @@ Memberikan satu frame statis yang dapat diperiksa untuk subjek, pose, latar, dan
 
 ## Sumber dan batas
 
-1. Baca `AGENTS.md`, `README.md`, `MEMORI.md` bila ada, dan skill index sebagai konteks. Muat skill yang relevan sebelum bekerja.
-2. Gunakan `_` atau brief subjek dari chat. Jika keduanya ada, `_` menentukan scene, setting, dan pose; brief subjek menentukan definisi subjek/objek. Jika subjek bertentangan langsung, tanyakan satu hal: mana yang dipakai.
+1. Periksa konteks percakapan dan lampiran terlebih dahulu, lalu baca `AGENTS.md`, `README.md`, `MEMORI.md` bila ada, dan skill index sebagai konteks. Muat skill yang relevan sebelum bekerja.
+2. Baca isi `_` secara lengkap dan/atau brief subjek secara lengkap, lalu gunakan sumber itu. Jika keduanya ada, `_` menentukan scene, setting, dan pose; brief subjek menentukan definisi subjek/objek. Jika subjek bertentangan langsung, tanyakan satu hal: mana yang dipakai.
 3. Jika `_` tidak dilampirkan, cari `_` pada folder topik aktif yang ditentukan konteks; jangan mencari tanpa batas ke seluruh repository. Jika brief subjek sudah cukup dan tidak ada `_` relevan, jangan menanyakan path `_`.
 4. Jangan menanyakan path file atau brief jika sumbernya tersedia di lampiran, konteks, atau folder topik aktif. Jangan meminta pengguna menentukan adegan dan nomor frame jika keduanya dapat dipilih dari arahan.
 5. Jika tidak ada sumber yang dapat diidentifikasi, atau ada beberapa file/brief yang sama-sama mungkin dan konteks tidak menentukan targetnya, tanyakan hanya satu hal yang benar-benar diperlukan. Jangan meminta tiga informasi sekaligus.
