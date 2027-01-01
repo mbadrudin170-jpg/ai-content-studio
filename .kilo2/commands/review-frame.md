@@ -67,7 +67,7 @@ Jangan membaca, menelusuri, atau memakai isi file di folder `referensi_github/`.
 
 ## Kode dan eksekusi Cloud Shell
 
-- Berikan seluruh kode Python dalam satu skrip utuh. Setiap revisi wajib menyertakan ulang seluruh kode hasil revisi; jangan hanya memberikan potongan, patch, atau diff.
+- Jangan menampilkan kode Python di chat; tulis skrip utuh di `/tmp/kilo2/review-frame/review_frame.py`, jalankan langsung, dan jangan hanya menulis kode di chat. Setiap revisi menyimpan ulang seluruh skrip di folder kerja, bukan potongan, patch, atau diff.
 - Simpan skrip di `/tmp/kilo2/review-frame/review_frame.py`; jangan hanya menulis kode di chat.
 - Jangan membuat, menyimpan, atau meminta file `.blend`; buat scene statis mandiri melalui `bpy` berdasarkan `_` atau brief subjek. Output utama hanya satu file PNG.
 - Atur scene pada satu pose/momen terpilih dan render satu kali saja.
@@ -94,9 +94,9 @@ Sampaikan:
 
 1. Sumber yang dipakai (`_`, brief subjek, atau keduanya), judul/bagian adegan atau subjek yang dipilih, alasan singkat pemilihannya, serta daftar file referensi `generate-animasi-video` yang dibaca dan yang tidak dapat dibaca.
 2. Pose/momen atau deskripsi subjek yang akan ditampilkan dalam satu frame.
-3. Kode Python lengkap yang disimpan di `/tmp/kilo2/review-frame/review_frame.py` (dan `/tmp/kilo2/review-frame/render_blender.py` bila dipisah); setiap revisi wajib menyertakan ulang seluruh kode hasil revisi, bukan potongan, patch, atau diff.
+3. Path skrip Python yang disimpan di `/tmp/kilo2/review-frame/review_frame.py` (dan `/tmp/kilo2/review-frame/render_blender.py` bila dipisah) dan hasil eksekusinya; kode tidak ditampilkan di chat.
 4. Definisi subjek/objek yang dipakai dan asumsi teknis yang ditambahkan jika detail brief tidak lengkap.
 5. Elemen arahan yang tidak dapat diwujudkan karena aset atau detailnya tidak tersedia, jika ada.
-6. Path eksekusi Blender, path kode dan gambar di `/tmp/kilo2/review-frame/`, path gambar final di root repository, dan hasil verifikasi keberadaan/ukuran. Jika tool teks seperti `chafa` tersedia, tampilkan pratinjau; jangan hanya menyebut kode.
+6. Path eksekusi Blender, path kode dan gambar di `/tmp/kilo2/review-frame/`, path gambar final di root repository, dan hasil verifikasi keberadaan/ukuran. Jika tool teks seperti `chafa` tersedia, tampilkan pratinjau; jangan hanya menyebut status tanpa bukti verifikasi.
 
 Jangan menyatakan gambar sudah berhasil dirender atau sesuai secara visual sebelum file final di root repository terverifikasi ada dan berukuran lebih dari 0 bytes. Keberadaan file dan ukuran lebih dari 0 bytes hanya membuktikan proses penyimpanan, bukan kesesuaian visualnya.

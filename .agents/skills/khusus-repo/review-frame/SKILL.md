@@ -68,16 +68,17 @@ Memberikan satu frame statis yang dapat diperiksa untuk subjek, pose, latar, dan
 3. Tulis skrip Python lengkap: bersihkan scene, set unit/collections, buat material dan subjek sesuai arahan, pasang kamera/lampu/world, atur render dan path, render sekali, lalu verifikasi output. Sertakan `print` pada tiap tahap penting.
 4. Jalankan Blender headless, mis. `blender -b --python /tmp/kilo2/review-frame/review_frame.py`, dan tangkap stdout/stderr untuk debugging. Jangan hanya memakai `subprocess.run(check=True)`.
 5. Verifikasi file di folder kerja, salin ke root, dan verifikasi ulang ukuran/kesamaan.
-6. Laporkan sumber, adegan/subjek, pose, definisi subjek, asumsi, elemen yang tidak dapat diwujudkan, path, hasil verifikasi, dan batasan. Tampilkan pratinjau teks bila `chafa` tersedia; jangan hanya menyebut kode.
-7. Sertakan kode lengkap bila command meminta output kode; setiap revisi wajib menyertakan ulang seluruh kode, bukan potongan/patch/diff.
+6. Laporkan sumber, adegan/subjek, pose, definisi subjek, asumsi, elemen yang tidak dapat diwujudkan, path, hasil verifikasi, dan batasan. Tampilkan pratinjau teks bila `chafa` tersedia; jangan hanya menyebut status tanpa bukti.
+7. Jangan menampilkan kode Python di chat; jalankan skrip langsung di Cloud Shell dan laporkan hasil verifikasi serta pratinjau gambar. Bila render gagal, sampaikan pesan error yang relevan dan perbaiki tanpa menampilkan seluruh kode kecuali pengguna memintanya.
 
 ## Format pelaporan
 
-Sampaikan sumber yang dipakai, daftar file referensi `generate-animasi-video` yang dibaca dan yang tidak dapat dibaca, judul/bagian adegan atau subjek, alasan singkat pemilihan, pose/momen, definisi subjek dan asumsi, elemen yang tidak dapat diwujudkan, path eksekusi/kode/gambar, hasil verifikasi keberadaan/ukuran, dan keterbatasan. Jangan klaim gambar benar secara visual sebelum file final terverifikasi; keberadaan dan ukuran lebih dari 0 bytes hanya membuktikan penyimpanan, bukan kesesuaian visual. Cloud Shell bersifat ephemeral; jangan mengandalkan file di `/tmp` setelah sesi berakhir, dan jadikan gambar final di root sebagai deliverable.
+Sampaikan sumber yang dipakai, daftar file referensi `generate-animasi-video` yang dibaca dan yang tidak dapat dibaca, judul/bagian adegan atau subjek, alasan singkat pemilihan, pose/momen, definisi subjek dan asumsi, elemen yang tidak dapat diwujudkan, path eksekusi dan gambar, hasil verifikasi keberadaan/ukuran, dan keterbatasan. Kode Python disimpan dan dijalankan di Cloud Shell, tidak ditampilkan di chat. Jangan klaim gambar benar secara visual sebelum file final terverifikasi; keberadaan dan ukuran lebih dari 0 bytes hanya membuktikan penyimpanan, bukan kesesuaian visual. Cloud Shell bersifat ephemeral; jangan mengandalkan file di `/tmp` setelah sesi berakhir, dan jadikan gambar final di root sebagai deliverable.
 
 ## Yang tidak dilakukan
 
 - Menulis, merevisi, atau mengaudit naskah, arahan visual, TTS, riset, atau skill.
+- Menampilkan kode Python di chat; jalankan langsung di Cloud Shell.
 - Merender video, rangkaian frame, frame tambahan, atau preview tambahan.
 - Memakai Google Colab, `google.colab`, `/content`, mount Drive, atau `IPython`.
 - Membuat atau memakai file `.blend`.
@@ -98,7 +99,7 @@ Sampaikan sumber yang dipakai, daftar file referensi `generate-animasi-video` ya
 - Cycles, PNG, World, dan `sky_type` bukan `NISHITA`.
 - Tanpa `.blend`, tanpa video/rangkaian frame.
 - Hanya Cloud Shell; tanpa Colab, Drive, `/content`, atau `IPython`.
-- Kode lengkap setiap revisi, disimpan di folder kerja, bukan root.
+- Kode disimpan dan dijalankan di folder kerja, bukan root; jangan menampilkan kode di chat.
 - Path folder kerja `/tmp/kilo2/review-frame/`; gambar final di root `review_frame.png`.
 - Verifikasi lebih dari 0 bytes dan kesamaan file sebelum menyatakan berhasil.
 - Jangan menghapus sebelum verifikasi; jangan menyalin file parsial.
