@@ -6,7 +6,7 @@ Standar merancang animasi manusia 3D sesuai konteks cerita, edukasi, sejarah, do
 
 ## Pipeline Pembuatan Karakter (MPFB2)
 
-Bagian ini merangkum contoh skrip `build_karakter.py` untuk membuat base karakter 3D di Google Colab/MPFB2 (plugin MakeHuman untuk Blender). Skrip ini Colab-only dan memakai `/content`, bukan alur review frame Cloud Shell. Fungsinya menghasilkan base tubuh, wajah, aset, rig, dan dua gambar still; bukan animasi. Setelah base dan fittingnya stabil, lanjut ke analisis animasi di bagian 1–8.
+Bagian ini merangkum contoh skrip `build_karakter.py` untuk membuat base karakter 3D di Google Colab/MPFB2 (plugin MakeHuman untuk Blender). Skrip ini Colab-only dan memakai `/content`, bukan alur review frame Cloud Shell. Fungsinya menghasilkan base tubuh, wajah, aset, rig, dan dua gambar still; bukan animasi. Nilai, nama aset, dan target di bawah ini hanya satu contoh konfigurasi; ganti sesuai karakter, skin, pakaian, dan proporsi yang dipakai. Setelah base dan fittingnya stabil, lanjut ke analisis animasi di bagian 1–8.
 
 ### 1. Prasyarat dan aset
 
@@ -17,12 +17,12 @@ Bagian ini merangkum contoh skrip `build_karakter.py` untuk membuat base karakte
 
 ### 2. Konfigurasi contoh
 
-- `MACRO` contoh: gender 1.0, age 0.5, muscle 0.68, weight 0.5, proportions 0.75, height 0.6, cupsize 0.5, firmness 0.5; race asian 0.8, caucasian 0.1, african 0.1. Nilai ini contoh, bukan standar; skema/rentangnya harus cocok dengan MPFB2.
-- `SKIN = "young_asian_male.mhmat"`; pastikan aset skin ada di folder yang dicari dan cocok dengan karakter/proporsi.
-- `SCULPT` contoh: `torso-vshape-incr` 0.35, `torso-muscle-pectoral-incr` 0.30, `torso-muscle-dorsi-incr` 0.25, `measure-shoulder-dist-incr` 0.20, `neck-scale-horiz-incr` 0.20, `chin-width-incr` 0.20, `chin-bones-incr` 0.35, `chin-prominent-incr` 0.10, `l/r-cheek-bones-incr` 0.20. Target harus ada; bobot 0.10–0.35 bersifat halus.
-- `ASSETS` contoh: mata `high-poly.mhclo`, alis `eyebrow001.mhclo`, bulu mata `eyelashes01.mhclo`, gigi `teeth_base.mhclo`, lidah `tongue01.mhclo`, rambut `short02.mhclo`, pakaian `male_casualsuit01.mhclo`, sepatu `shoes01.mhclo`. Pastikan nama/folder benar dan aset cocok skala/kontur.
+- `MACRO` contoh: gender 1.0, age 0.5, muscle 0.68, weight 0.5, proportions 0.75, height 0.6, cupsize 0.5, firmness 0.5; rasio race asian 0.8, caucasian 0.1, african 0.1. Ini contoh satu profil, bukan standar; skema/rentang dan proporsi harus disesuaikan karakter dan versi MPFB2.
+- `SKIN` disesuaikan karakter; contoh `young_asian_male.mhmat` hanya ilustrasi. Pastikan aset skin ada di folder yang dicari dan cocok dengan warna kulit, usia, dan proporsi karakter.
+- `SCULPT` contoh: `torso-vshape-incr` 0.35, `torso-muscle-pectoral-incr` 0.30, `torso-muscle-dorsi-incr` 0.25, `measure-shoulder-dist-incr` 0.20, `neck-scale-horiz-incr` 0.20, `chin-width-incr` 0.20, `chin-bones-incr` 0.35, `chin-prominent-incr` 0.10, `l/r-cheek-bones-incr` 0.20. Target harus ada; kombinasi dan bobot 0.10–0.35 ini contoh, karakter dengan tubuh lain perlu penyesuaian.
+- `ASSETS` contoh: mata `high-poly.mhclo`, alis `eyebrow001.mhclo`, bulu mata `eyelashes01.mhclo`, gigi `teeth_base.mhclo`, lidah `tongue01.mhclo`, rambut `short02.mhclo`, pakaian `male_casualsuit01.mhclo`, sepatu `shoes01.mhclo`. Nama aset ini hanya ilustrasi; untuk karakter lain, ganti pakaian, sepatu, rambut, dan aksesori sesuai karakter. Pastikan nama/folder benar dan aset cocok skala/kontur.
 - `SAMPLES = 128` contoh untuk dua still; wajah/SSS mungkin butuh samples lebih tinggi.
-- `cupsize`/`firmness` perlu dipastikan relevan dengan gender/karakter; untuk pria, keduanya bisa tidak relevan atau mengubah siluet. Format `race` harus dicek; bentuk dict dengan rasio campuran mungkin tidak sesuai skema.
+- `cupsize`/`firmness` perlu dipastikan relevan dengan gender/karakter; bagi sebagian karakter, keduanya bisa tidak relevan atau mengubah siluet. Format `race` harus dicek; bentuk dict dengan rasio campuran mungkin tidak sesuai skema.
 
 ### 3. Build badan, skin, rig, dan aset
 
@@ -41,8 +41,8 @@ Catatan: skrip ini tidak memposekan, tidak melakukan weight paint, dan tidak men
 - Bersihkan kamera/lampu/objek "Cube"; hitung bounds dari mesh body, bukan seluruh aset, sehingga aset yang melebihi tubuh bisa terpotong.
 - Gunakan Cycles, 128 samples, denoising, dan GPU OPTIX/CUDA bila tersedia; fallback CPU. World "Studio" berwarna abu-abu gelap.
 - Tiga area light (utama/pengisi/tepi) dengan watt/ukuran tetap; ini contoh, perlu kalibrasi exposure/color management.
-- Kamera statis dengan dua shot: badan (70 mm, framing 1.12×tinggi badan, target tengah, 1080×1600) dan wajah (105 mm, framing 0.22×tinggi badan, target dekat atas, 1200×1500). Jarak kamera dihitung dari framing, tetapi hasilnya bisa kurang pas. 1080×1600 bukan rasio 9:16.
-- Hasil dua PNG still, bukan video/animasi. 128 samples + denoise mungkin cepat, tetapi wajah/SSS bisa berbolak-balik; uji resolusi final dan naikkan samples bila perlu.
+- Kamera statis dengan dua shot contoh: badan (70 mm, framing 1.12×tinggi badan, target tengah, 1080×1600) dan wajah (105 mm, framing 0.22×tinggi badan, target dekat atas, 1200×1500). Jarak kamera dihitung dari framing, tetapi hasilnya bisa kurang pas. 1080×1600 bukan rasio 9:16.
+- Contoh hasil dua PNG still, bukan video/animasi. 128 samples + denoise mungkin cepat, tetapi wajah/SSS bisa berbolak-balik; uji resolusi final dan naikkan samples bila perlu.
 
 ### 5. Ekspor
 
