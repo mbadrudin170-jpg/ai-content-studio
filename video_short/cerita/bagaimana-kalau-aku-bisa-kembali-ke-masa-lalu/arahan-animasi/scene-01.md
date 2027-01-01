@@ -39,7 +39,7 @@ tokoh duduk santai; tatapan menerawang; senyum kecil; efek imajinasi awal; ekspr
 - **Aksi visual:** senyum kecil berkembang menjadi ekspresi antusias dan yakin.
 
 ## Konsistensi Objek
-- **Tokoh 3D:** warna kulit natural, pakaian kasual sederhana, material kain dengan shading 3D.
+- **Tokoh 3D:** warna kulit khas orang Indonesia, pakaian kasual sederhana, rambut agak panjang namun tidak melebihi leher, material kain dengan shading 3D.
 - **Efek imajinasi 3D:** biru muda transparan, halus di sekitar tokoh, volume lemah, material cahaya lemah.
 
 ## Kontinuitas Antar-Shot
