@@ -14,9 +14,10 @@
 tokoh duduk santai; tatapan menerawang; senyum kecil; efek imajinasi awal; ekspresi penasaran dan antusias.
 
 ## Tata Letak dan Posisi Objek
-- Tokoh 3D: tengah layar, duduk, kedalaman scene ditegaskan.
+- Tokoh 3D: tengah layar, duduk di lantai dengan poisi sila (kaki disilangkan), kedalaman scene ditegaskan.
 - Efek imajinasi: sekitar tokoh 3D, halus, volume ringan.
 - Kamera: depan tokoh, tingkat mata, gerakan dalam ruang 3D.
+- HP: di lantai, di depan samping kiri tokoh.
 
 ## Shot
 
@@ -27,7 +28,7 @@ tokoh duduk santai; tatapan menerawang; senyum kecil; efek imajinasi awal; ekspr
 - **Sudut kamera:** tingkat mata
 - **Jenis shot:** MEDIUM
 - **Gerakan kamera:** statis
-- **Aksi visual:** tokoh 3D duduk santai, mata menerawang sejenak, lalu senyum kecil muncul.
+- **Aksi visual:** tokoh 3D duduk santai di lantai dalam posisi sila, mata menerawang sejenak, lalu senyum kecil muncul.
 
 ### CAM_02 — Ekspresi Antusias
 - **Naskah:** "Aku mau kembali ke hari pertama menerima gaji."
@@ -41,6 +42,7 @@ tokoh duduk santai; tatapan menerawang; senyum kecil; efek imajinasi awal; ekspr
 ## Konsistensi Objek
 - **Tokoh 3D:** warna kulit khas orang Indonesia, pakaian kasual sederhana, rambut agak panjang namun tidak melebihi leher, material kain dengan shading 3D.
 - **Efek imajinasi 3D:** biru muda transparan, halus di sekitar tokoh, volume lemah, material cahaya lemah.
+- **HP:** perangkat sederhana yang diletakkan di lantai di depan samping kiri tokoh, posisi tetap.
 
 ## Kontinuitas Antar-Shot
 - Posisi tokoh duduk tidak berubah di CAM_01 dan CAM_02.
