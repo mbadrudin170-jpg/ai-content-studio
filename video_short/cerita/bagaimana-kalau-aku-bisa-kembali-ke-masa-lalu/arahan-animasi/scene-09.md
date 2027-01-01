@@ -46,7 +46,7 @@
 ## Konsistensi Objek
 
 - **`TOKOH_PRIA`:** sama dengan scene-01 sampai scene-08; pakaian dan postur tetap, kecuali transisi duduk→berdiri. Warna baju/celana dan penuaan masih perlu konfirmasi.
-- **`CATATAN_PENGELUARAN`:** buku catatan sederhana yang sama; tertutup. Status dan kontinuitas dengan scene-08/09 masih perlu konfirmasi.
+- **`CATATAN_PENGELUARAN`:** buku catatan sederhana yang sama; tertutup. Status dan kontinuitas dengan scene-05/08 masih perlu konfirmasi.
 - **`PULPEN`:** pulpen sederhana yang sama; diletakkan di samping catatan.
 - **`DOMPET_SEDERHANA`:** dompet sederhana yang sama; tetap di meja.
 - **`GELAS_PEMAKAI`:** gelas sederhana yang sama dengan scene-05. Asal dan pemilihan gelas masih perlu konfirmasi.

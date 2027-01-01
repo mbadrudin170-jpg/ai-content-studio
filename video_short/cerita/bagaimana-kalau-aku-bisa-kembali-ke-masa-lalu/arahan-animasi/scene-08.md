@@ -57,8 +57,8 @@
 ## Konsistensi Objek
 
 - **`TOKOH_PRIA`:** sama dengan scene-01 sampai scene-07; pakaian dan postur tetap.
-- **`CATATAN_PENGELUARAN`:** buku catatan sederhana; sama di scene-08 dan scene-09.
-- **`PULPEN`:** pulpen sederhana; sama di scene-08 dan scene-09.
+- **`CATATAN_PENGELUARAN`:** buku catatan sederhana; sama dengan scene-09. Status dan kontinuitas dengan scene-05 masih perlu konfirmasi.
+- **`PULPEN`:** pulpen sederhana; sama dengan scene-09.
 - **`DOMPET_SEDERHANA`:** dompet sederhana yang sama dengan scene-07.
 - **`UANG_RP100K`:** 30 lembar, tanpa koin; state dompet; isi kartu/tambahan tidak diubah.
 - **`HP`:** perangkat sederhana yang mati, di tangan kiri.
