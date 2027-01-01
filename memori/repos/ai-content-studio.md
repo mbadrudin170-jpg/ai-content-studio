@@ -1,16 +1,16 @@
 # Lokasi aturan dan indeks .agents
 
-> Diperbarui: 2026-12-31 21:57:00 WIB (Asia/Jakarta)
+> Diperbarui: 2027-01-02 00:02:21 WIB (Asia/Jakarta)
 
 Root `.agents/rules/` hanya memuat `pemuatan_skill.md` dan `skill_index/`; aturan `build_hanya_github_actions.md` dan `integritas_linter.md` yang dirujuk `AGENTS.md` ada di `docs/.agents/rules/code/` karena `docs` adalah git submodule. Kanonik aturan dan skill tetap di `docs/.agents/`, sedangkan root hanya akses.
 
 ## Akses skill dan indeks code
 
-Root `.agents/skills/global-code`, `.agents/skills/flutter`, dan `.agents/skills/react_expo` serta root `.agents/rules/skill_index/global-code.md`, `flutter.md`, dan `react_expo.md` dibuat sebagai symlink ke `docs/.agents/`; path ini membuat entri indeks `.agents/skills/<scope>/...` bisa diikuti. Perubahan isi tetap di submodule `docs`, jadi pembaruan kanonik dan pembuatan symlink perlu ditangani terpisah bila repo diminta di-commit.
+Root `.agents/skills/global-code` adalah direktori berisi satu skill (`render-blender-colab`), sedangkan `docs/.agents/skills/code/global-code/` memuat sepuluh skill dan indeks `global-code.md` hanya memuat satu entri, sehingga sembilan skill di folder itu belum terdaftar atau diakses melalui `.agents/skills`; tidak ada direktori maupun indeks `flutter`/`react_expo`. Skill global lain dan `.agents/skills/memori` adalah symlink ke `docs/.agents/skills/global/`, sehingga path indeks `.agents/skills/<nama>/SKILL.md` bisa diikuti. Perubahan isi tetap di submodule `docs`, jadi pembaruan kanonik dan pembuatan symlink perlu ditangani terpisah bila repo diminta di-commit.
 
 ## Audit inventaris skill
 
-Audit terakhir menemukan 53 skill dan 53 entri indeks dengan nol ketidaksesuaian setelah menambahkan 10 entri `global-code` dan 1 entri `panduan-eslint`, menyamakan deskripsi `audio-voice-over`, `expo-modules-native-integration`, `musik-artwork`, `setup-tabs-expo-router`, `setup-tema-expo`, `penanganan-data-null-expo`, `scrollview-layout`, `proguard-r8-android`, `ux-engineering-expo`, `sqlite-expo`, dan `supabase-expo` dengan frontmatter, serta menyesuaikan nama `arahan-video` dan `naskah`.
+Audit terakhir: 32 file `SKILL.md` di bawah `.agents/skills` (ikut symlink) dan 32 entri indeks aktif pada `global.md` (15), `global-code.md` (1), `khusus-repo.md` (15), dan `video-production.md` (1), dengan nol path mati dan nol ketidaksesuaian nama setelah koreksi `generate-video`; `referensi-github.md` memuat 129 entri, tetapi hanya tiga yang ada setelah dipetakan ke `referensi_github/` (`ngonten-ai-stickman-studio`, `oraurus-yann`, `ricksclips-style-shorts`), sehingga 126 entri masih mati. `docs/.agents/skills/code/global-code/` memuat sepuluh skill tetapi indeks `global-code.md` hanya satu entri, sembilan skill belum terindeks; ini perlu keputusan terpisah.
 
 ## Standar cerita Shorts
 

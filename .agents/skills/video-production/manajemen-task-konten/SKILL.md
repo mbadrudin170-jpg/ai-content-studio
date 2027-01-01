@@ -14,7 +14,7 @@ Menjadikan setiap konten memiliki satu file `task.md` yang berfungsi sebagai pet
 
 ## Format dan status
 
-Setiap folder topik memiliki satu `task.md` dengan identitas, brief, task yang relevan dari peta kanonis, status, bukti, dependensi, hambatan, dan catatan progres. Template Shorts ada di `template/video_short/<kategori>/<contoh-topik>/task.md`. Jangan memindahkan folder konten lama demi menyeragamkan path.
+Setiap folder topik memiliki satu `task.md` dengan identitas, brief, task yang relevan dari peta kanonis, status, bukti, dependensi, hambatan, dan catatan progres. Template Shorts ada di `video_short/<kategori>/<slug-topik>/task.md`. Jangan memindahkan folder konten lama demi menyeragamkan path.
 
 Gunakan status: `BELUM DIMULAI`, `SEDANG DIKERJAKAN`, `PERLU AUDIT`, `GAGAL`, `TERTUNDA`, `SELESAI`, dan `TIDAK BERLAKU`. Status PERLU AUDIT digunakan untuk riset, naskah, kerangka, dan metadata. Peta task ini mengelola dokumen dan keputusan; produksi media berada di luar peta task.
 

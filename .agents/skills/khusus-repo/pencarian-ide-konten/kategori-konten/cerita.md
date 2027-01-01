@@ -9,6 +9,7 @@ Cerita harus memiliki tujuan yang jelas, misalnya:
 - Menghadirkan pengalaman emosional.
 - Mengajak penonton berpikir.
 - Menyampaikan makna atau pesan melalui cerita.
+- wajib sertakan premis dan makna cerita nya.
 
 Jangan membatasi cerita hanya pada pesan moral. Utamakan cerita menarik dengan konflik dan perkembangan yang membuat penonton ingin mengetahui kelanjutannya.
 

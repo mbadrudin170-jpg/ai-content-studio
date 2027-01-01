@@ -2,7 +2,7 @@
 
 ## Narasi
 
-> "{{SELURUH_TEKs_NARASI_SCENE}}"
+> "{{SELURUH_TEKS_NARASI_SCENE}}"
 
 ## Elemen yang Dianimasikan
 

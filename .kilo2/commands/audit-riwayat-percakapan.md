@@ -21,11 +21,11 @@ agent: code
 14. Instruksi ambigu: tanyakan atau nyatakan interpretasi dan tunggu konfirmasi sebelum edit substansi.
 15. Penghapusan lock/metadata Git: pastikan tidak ada proses pemilik, catat path dan alasan, berhenti bila ragu.
 16. AI wajib membaca skill terkait tanpa diminta pengguna.
-17. Setelah semua tugas selesai, hapus file riwayat yang telah diaudit (kecuali `README.md`).
+17. Setelah semua tugas selesai dan persetujuan eksplisit yang menyebut daftar file dan aksi, tampilkan daftar penghapusan dan konfirmasi `README.md` tidak ikut, lalu hapus file riwayat yang telah dibaca lengkap dan tidak berubah.
 
 # Alur kerja
 
 1. Baca semua file di folder `riwayat-percakapan-kilo`.
 2. Identifikasi file-nya.
 3. Sarankan rekomendasi dan minta persetujuan (semua atau sebagian).
-4. Hapus semua file riwayat yang telah diaudit.
+4. Setelah persetujuan eksplisit, hapus file riwayat yang telah diaudit sesuai daftar yang disetujui (kecuali `README.md`); jangan menghapus sebelum itu.

@@ -22,9 +22,9 @@ video_short/
         ├── naskah-generate-audio/
         │   ├── generate-aistudio.md
         │   └── generate-elevenlabs.md
-        ├── template/
-        │   ├── _
-        │   └── _
+        ├── arahan-animasi/
+        │   ├── umum.md
+        │   └── scene-01.md
         └── metadata-publikasi.md
 
 konten-sudah-produksi/
@@ -43,8 +43,8 @@ Setiap topik memiliki folder sendiri dengan nama huruf kecil dan tanda hubung. J
 - naskah.md: sumber kebenaran narasi. Shorts aktif memakai `Naskah Berstruktur` dengan label fungsi non-ucapan di depan segmen; hapus baris label saat menyiapkan teks provider TTS. Video panjang legacy tetap memakai `Peta Struktur Cerita` + `Naskah TTS` bersih.
 - konsep-audio.md: kebutuhan suara, kandidat voice, dan keputusan pemilihan voice.
 - naskah-generate-audio/: teks input TTS per provider. File provider tidak mencampur arahan teknis yang akan ikut dibacakan.
-- template/\_: arahan visual per adegan yang tersinkron dengan narasi.
-- template/\_: arahan visual, gerak, musik latar, ambience, SFX, sinkronisasi, dan mixing.
+- `arahan-animasi/umum.md`: panduan gaya, palet, karakter, tipografi, audio, dan kontinuitas global bila ada.
+- `arahan-animasi/scene-*.md`: arahan per segmen — elemen yang dianimasikan, shot, timing, resolusi, konsistensi objek, dan kontinuitas.
 - metadata-publikasi.md: judul utama dan alternatif, deskripsi, hashtag/tag, kategori, playlist, dan caption.
 
 ## Task produksi per konten
@@ -55,7 +55,7 @@ Setiap folder topik Shorts yang sedang diproduksi wajib memiliki satu file `task
 
 Sebelum mulai produksi atau menyiapkan folder baru, jalankan `/siapkan-task-konten`. Jalankan `/audit-konten` sebelum generate. Audit Kilo hanya memeriksa dokumen teks dan data Analytics; Kilo tidak membuka, memutar, atau menilai audio, gambar, animasi, subtitle hasil render, thumbnail, maupun video final. Pemeriksaan media aktual—termasuk kecocokan subtitle dengan audio final—dilakukan pengguna/operator atau alat lain yang mampu. Kilo hanya mencatat hasil pemeriksaan tersebut berdasarkan informasi yang diberikan.
 
-Rincian fungsi T00–T08 dan T16 dan aturan status ada pada `.agents/skills/video-production/manajemen-task-konten/SKILL.md`. Indeks dan catatan pemeriksaan template ada pada `template/README.md`; prosedur audit dan sinkronisasinya diatur oleh skill `pemeliharaan-template`.
+Rincian fungsi T00–T08 dan T16 dan aturan status ada pada `.agents/skills/video-production/manajemen-task-konten/SKILL.md`. Indeks skill ada pada `.agents/rules/skill_index/global.md`; prosedur pemeriksaan dan sinkronisasi template ada pada skill `pemeliharaan-template`.
 
 ## Persiapan sebelum produksi
 

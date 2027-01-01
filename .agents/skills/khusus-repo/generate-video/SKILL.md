@@ -1,5 +1,5 @@
 ---
-name: template
+name: generate-video
 description: Wajib dibaca saat merencanakan atau menjalankan generate video — voice, visual, audio, sinkronisasi, dan editing — setelah naskah dan arahan final serta audit keselarasan LULUS; memastikan output media nyata dan tidak menyimpan biner di repository.
 metadata:
   scope: khusus-repo

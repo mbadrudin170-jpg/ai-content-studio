@@ -31,7 +31,7 @@ Pembuatan dan penggunaan media dilakukan di luar repository. Tidak ada audit aud
 - ada permintaan membuat Shorts dari master panjang atau dari topik baru;
 - sebelum membuat folder topik atau menyalin template, serta ketika preferensi/standar/skill produksi/pedoman YouTube berubah dan berdampak pada template; muat pemeliharaan-template.
 
-Jika tugas hanya membuat/edit skill, gunakan juga `panduan-pembuatan-skill`. Jika fakta, gunakan `verifikasi-fakta-dan-sumber`. Jika naskah voice, gunakan `naskah`. Jika pengguna meminta generate media, gunakan skill template yang tersedia. Jika arahan visual, gunakan skill arahan video sesuai.
+Jika tugas hanya membuat/edit skill, gunakan juga `panduan-pembuatan-skill`. Jika fakta, gunakan `verifikasi-fakta-dan-sumber`. Jika naskah voice, gunakan `naskah`. Jika pengguna meminta generate media, gunakan skill generate-video yang tersedia. Jika arahan visual, gunakan skill arahan video sesuai.
 
 ## Sumber dan prioritas
 
@@ -48,15 +48,14 @@ Urutan prioritas:
 
 Prioritas isi: naskah untuk ucapan, riset untuk fakta, `_` untuk storyboard/visual, musik, ambience, SFX umum, realisasi teknis SFX, sinkronisasi, dan mixing per adegan, `naskah-generate-audio/` untuk file TTS final per provider (`generate-aistudio.md` dengan `Style instructions:` + `Text:`, `generate-elevenlabs.md` dengan narasi + tag resmi), catatan kerja untuk status. Jika dua sumber bertentangan, jangan pilih diam-diam: hentikan, sebutkan pertentangan, minta keputusan bila memengaruhi hasil.
 
-## Standar Folder Templates per Konten (video_short)
+## Standar Folder Arahan Animasi per Konten (video_short)
 
-Setiap topik konten di `video_short/<kategori>/<slug-topik>/` wajib memiliki folder `templates/` yang berisi minimal 3 file berikut:
+Setiap topik konten di `video_short/<kategori>/<slug-topik>/` wajib memiliki folder `arahan-animasi/` yang memuat:
 
-- `parameter.md` — parameter produksi (kamera, ukuran objek, warna, roughness, render)
-- `scene.md` — scene, beat, dan shot (tujuan scene, kutipan narasi, lingkungan dan aset, kontinuitas, informasi, material dan cahaya, detail per beat dan shot, transisi antar-scene dan shot)
-- `status.md` — checklist produksi, audio dan timing, konflik terbuka, keputusan
+- `umum.md` — panduan gaya, palet, karakter, tipografi, audio, dan kontinuitas global bila ada; bila tidak ada, nyatakan konteks global belum tersedia dan jangan mengasumsikan isinya.
+- `scene-01.md` … `scene-NN.md` — arahan per segmen naskah: tujuan, kutipan narasi, elemen yang dianimasikan, posisi tanpa koordinat, shot, timing, resolusi final, konsistensi objek, dan kontinuitas antar-shot.
 
-Folder `templates/` menggantikan fungsi `template/_` untuk topik `video_short/`. File `_` tidak lagi dibuat di folder konten `video_short/` apa pun.
+Folder `arahan-animasi/` adalah standar arahan visual untuk topik `video_short/`. Folder `templates/` dan `template/_` bukan standar konten `video_short/`; jangan membuat salinan duplikat.
 
 ## Penggunaan standar performa kanal
 
