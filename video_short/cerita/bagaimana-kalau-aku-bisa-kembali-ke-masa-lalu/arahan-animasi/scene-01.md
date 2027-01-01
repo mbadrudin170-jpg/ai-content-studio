@@ -58,3 +58,9 @@ tokoh duduk santai; tatapan menerawang; senyum kecil; efek imajinasi awal; ekspr
 - Posisi tokoh duduk tidak berubah di CAM_01 dan CAM_02.
 - Efek imajinasi muncul di CAM_01 dan bertahan hingga CAM_02.
 - Tidak menambahkan elemen lain yang tidak ada di naskah.
+
+## Transisi ke Imaginasi
+- Tokoh di kenyataan (kontrakan) sedang merenung/menerawang sebelum imajinasi.
+- Efek imajinasi tumbuh di sekitar tokoh dengan kesan menghayal (soft/blur lembut, lingkaran cahaya tipis); warna dunia tetap cerah, tidak bergeser ke abu-abu.
+- Transisi halus (fade/dissolve) dari kenyataan ke imajinasi; tokoh tetap dalam pose yang sama (kaki kiri sila, lutut kanan naik, HP mati di tangan kiri).
+- Masuk scene-02: latar masa lalu tetap cerah, tokoh menerima gaji pertamanya.

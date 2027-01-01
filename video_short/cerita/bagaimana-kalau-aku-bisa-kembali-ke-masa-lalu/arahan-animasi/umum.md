@@ -7,7 +7,8 @@
 - Skala dunia pakai satuan nyata (1 unit = 1 meter) agar jarak seperti pintu ±2 m dan tembok kanan ±30 cm sesuai saat render.
 
 ## Palet Warna
-- Imajinasi/masa lalu: biru tua dan abu-abu.
+- Imajinasi/masa lalu: warna cerah (tetap cerah, tidak memudar).
+- Transisi ke imajinasi: kesan menghayal (soft/blur lembut, lingkaran cahaya tipis), warna tetap cerah.
 - Kenyataan: warna cerah.
 - Aksen: kuning muda untuk uang/tabungan, hijau untuk pertumbuhan.
 

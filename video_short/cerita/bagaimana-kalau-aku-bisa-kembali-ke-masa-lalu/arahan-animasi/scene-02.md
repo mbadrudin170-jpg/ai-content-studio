@@ -8,7 +8,7 @@
 
 ## Elemen yang Dianimasikan
 
-- Bayangan masa lalu muncul sebagai efek imajinasi dengan palet biru tua dan abu-abu.
+- Bayangan masa lalu muncul sebagai efek imajinasi dengan palet cerah (tidak memudar).
 - Tokoh menerima gaji pertamanya dan melihat uang di tangannya.
 - Wajah senang, lalu tersenyum lebar saat melihat uang.
 - Potongan cepat ingatan masa lalu (flashback) untuk bagian "dulu...".
@@ -26,7 +26,7 @@
 
 - Tokoh 3D: tengah layar, duduk di kontrakan masa lalu dengan postur konsisten (kaki kiri sila, lutut kanan naik), kedalaman scene ditegaskan.
 - Uang/lembaran uang: di tangan tokoh, di depan dan sedikit ke atas, konsisten di CAM_01 dan CAM_03.
-- Efek imajinasi/flashback: sekitar tokoh atau sebagai overlay latar, palet biru tua/abu-abu.
+- Efek imajinasi/flashback: sekitar tokoh atau sebagai overlay latar, palet cerah.
 - Kamera: depan tokoh, tingkat mata, gerakan dalam ruang 3D.
 
 ## Shot
@@ -49,7 +49,7 @@
 - **Sudut kamera:** depan
 - **Jenis shot:** WIDE (montage cepat)
 - **Gerakan kamera:** statis (potongan cepat bertujuan flashback)
-- **Aksi visual:** flashback cepat beberapa momen belanja/pembelanjaan di masa lalu dengan palet imajinasi biru tua/abu-abu.
+- **Aksi visual:** flashback cepat beberapa momen belanja/pembelanjaan di masa lalu dengan palet imajinasi cerah.
 
 ### CAM_03 — Menahan Diri Menghabiskan
 
@@ -63,9 +63,9 @@
 
 ## Konsistensi Objek
 
-- **Tokoh 3D:** warna kulit khas orang Indonesia, baju kaos polos sederhana, celana pendek dengan ujung di atas lutut, rambut agak panjang namun tidak melebihi leher; palet imajinasi/masa lalu biru tua dan abu-abu.
+- **Tokoh 3D:** warna kulit khas orang Indonesia, baju kaos polos sederhana, celana pendek dengan ujung di atas lutut, rambut agak panjang namun tidak melebihi leher; palet imajinasi/masa lalu cerah.
 - **Uang/lembaran uang:** warna kertas/uang, bentuk lembaran atau amplop, material kertas/logam; konsisten di CAM_01 dan CAM_03.
-- **Efek imajinasi/flashback:** biru tua dan abu-abu, halus, volume lemah.
+- **Efek imajinasi/flashback:** cerah, halus, volume lemah.
 
 ## Kontinuitas Antar-Shot
 
