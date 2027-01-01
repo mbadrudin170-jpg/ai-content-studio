@@ -7,9 +7,9 @@
 - **Format:** YouTube Shorts mandiri, vertikal 9:16, cerita fiksi
 - **Folder:** `video_short/cerita/bagaimana-kalau-aku-bisa-kembali-ke-masa-lalu`
 - **Peta task aktif:** T00–T08 dan T16. Produksi media, editing, dan publikasi berada di luar peta task.
-- **Status keseluruhan:** BERJALAN — naskah masih DRAF; arahan animasi memuat umum.md dan scene-01–09 sebagai draf; keputusan kontinuitas utama sudah diambil (duduk di lantai di samping meja rendah, uang 30 lembar Rp100.000 total 3 juta tanpa koin, kontrakan sama dengan suasana imajinasi berbeda), tetapi area minum, warna, dan penuaan masih terbuka; audit menyeluruh masih diperlukan.
-- **Task berikutnya:** T08 — meninjau ulang scene-01–09, menyelesaikan konsistensi tersisa, lalu merapikan inkonsistensi yang belum tertutup.
-- **Task terhambat:** T07/T08 menunggu konsistensi tersisa; T05–T06/T16 menunggu naskah final dan voice.
+- **Status keseluruhan:** BERJALAN — naskah masih DRAF; arahan animasi memuat umum.md dan scene-01–09 sebagai draf; scene kini memanggil ID variabel dari umum.md sambil mempertahankan kutipan, aksi, shot, dan timing; keputusan kontinuitas utama sudah diambil (duduk di lantai di samping meja rendah, uang 30 lembar Rp100.000 total 3 juta tanpa koin, kontrakan sama dengan suasana imajinasi berbeda), tetapi area minum, warna, penuaan, dan beberapa status aset masih terbuka; audit menyeluruh masih diperlukan.
+- **Task berikutnya:** T08 — audit ulang scene-01–09 terhadap naskah.md, umum.md, dan kontinuitas; selesaikan keputusan terbuka (timing 01/02, AMPLOP_LAIN, CATATAN_PENGELUARAN, GELAS_PEMAKAI, POSISI_BERDIRI, area minum/dapur, dan aset rak/lampu meja/tagihan/minuman) sebelum menutup T08.
+- **Task terhambat:** T07/T08 menunggu audit ulang dan keputusan terbuka; T05–T06/T16 menunggu naskah final dan voice.
 - **Dibuat:** 2027-01-01
 - **Terakhir diperbarui:** 2027-01-01 (Asia/Jakarta)
 
@@ -38,7 +38,7 @@ Status menggambarkan penyelesaian pekerjaan dokumen/keputusan sesuai kriteria sk
 | `T05` | Konsep audio dan keputusan voice           | **BELUM DIMULAI** | Belum ada `konsep-audio.md` dan keputusan voice. |
 | `T06` | Penyiapan input TTS                       | **BELUM DIMULAI** | Belum ada file input TTS. |
 | `T07` | Penyusunan storyboard | **PERLU AUDIT**   | `scene-01.md`–`scene-09.md` memuat shot/kamera/aksi dan seluruh naskah per scene; perlu audit terhadap naskah dan kontinuitas. |
-| `T08` | Penyusunan arahan animasi/audio            | **SEDANG DIKERJAKAN** | `umum.md` dan `scene-01.md`–`scene-09.md` tersedia; audit dan konsistensi tersisa masih terbuka. |
+| `T08` | Penyusunan arahan animasi/audio            | **SEDANG DIKERJAKAN** | `umum.md` dan `scene-01.md`–`scene-09.md` tersedia; scene kini memanggil ID variabel (mis. `TOKOH_PRIA`, `POSISI_DUDUK_SILA`, `UANG_RP100K`, `MEJA_RENDAH`) dan mempertahankan kutipan, aksi, shot, serta timing; audit kontinuitas dan keputusan terbuka masih harus dilakukan. |
 | `T16` | Metadata publikasi                        | **BELUM DIMULAI** | Belum ada `metadata-publikasi.md`. |
 
 ## Aturan Status
@@ -56,16 +56,17 @@ Tidak ada status LULUS atau BELUM DIVERIFIKASI dalam peta task. Status task tida
 ## Catatan Progres
 
 - **Sinkronisasi awal (1 Januari 2027):** Membuat `task.md` karena folder ini belum punya peta task. Status diturunkan dari kondisi aktual: `naskah.md` DRAF; `arahan-animasi` memuat `umum.md`, `scene-01.md`, dan `scene-02.md`. Scene-03–09 dan `task.md` kemudian ditambahkan sebagai draf; `umum.md`, `scene-01.md`, dan `scene-02.md` tidak diubah.
+- **Pembaruan variabel (1 Januari 2027):** `scene-01.md`–`scene-09.md` diperbarui memanggil ID dari `umum.md` (`TOKOH_PRIA`, `POSISI_DUDUK_SILA`, `POSISI_BERDIRI`, `HP`, `UANG_RP100K`, `KONTRAKAN`, `LANTAI_UBIN`, `CAHAYA_KENYATAAN`, `CAHAYA_IMAJINASI`, `EFFECT_IMAJINASI`, `BUBBLE_THINKING`, `MEJA_RENDAH`, `AMPLOP_KEBUTUHAN`, `AMPLOP_TABUNGAN`, `AMPLOP_LAIN`, `KOTAK_TABUNGAN`, `LAPTOP_BELANJA`, `DOMPET_SEDERHANA`, `CATATAN_PENGELUARAN`, `GELAS_PEMAKAI`, `KALENDER`, `PULPEN`). Kutipan naskah, aksi, shot, dan timing yang ada dipertahankan. Keputusan terbuka tetap ditandai, terutama `AMPLOP_LAIN`, `CATATAN_PENGELUARAN`, `GELAS_PEMAKAI`, `POSISI_BERDIRI`, area minum/dapur, dan aset rak/lampu meja/tagihan/minuman.
 - **Keputusan yang sudah terkunci dari riwayat:** karakter pria dewasa dengan ciri khas Indonesia, kaos polos, celana pendek ujung atas lutut, rambut agak panjang tidak melebihi leher; duduk di lantai dengan kaki kiri sila dan lutut kanan naik; tangan kanan sikut/fingers di kening kanan; wajah lurus agak lebih tinggi; HP mati di tangan kiri di atas kemaluan; lantai ubin putih, tembok belakang, tembok kanan ±30 cm, pintu kiri ±2 m, kontrakan tanpa jendela, cahaya siang + soft light/ambient; imajinasi/masa lalu cerah, transisi menghayal; uang 30 lembar Rp100.000, total 3 juta, tanpa koin; gelembung ikon baju/celana/komponen motor lalu silang merah dan hilang.
 - **Keputusan yang sudah ada di scene:** duduk sila di lantai di samping meja rendah di scene-03/04/05, dengan meja rendah tetap sebagai permukaan; scene-06–09 sudah di tempat semula dengan meja di samping; HP mati plus laptop belanja di scene-03; dompet di scene-07; amplop di scene-03 lalu kotak di scene-04; dua gelas pembanding di scene-03; catatan pengeluaran di scene-08/09; aktivitas menyiapkan minuman sederhana di scene-09.
 - **Keputusan yang masih terbuka:** "area meja minum/dapur kecil" di scene-09; warna baju/celana; penuaan; keterampilan/pengeluaran mendadak spesifik. Uang 30 lembar Rp100.000 total 3 juta tanpa koin sudah disetujui.
 
 ## Langkah Berikutnya
 
-1. Tinjau ulang `scene-01.md`–`scene-09.md` dan konfirmasi keputusan yang sudah diambil: duduk di lantai di samping meja rendah, uang 30 lembar Rp100.000 tanpa koin, dan kontrakan sama. Lalu cek konsistensi tersisa: HP/laptop, dompet/ponsel, gelas, catatan, dan aktivitas penutup.
-2. Perbarui sisa inkonsistensi di `scene-03`–`scene-09` dan tambahkan Timing bila perlu pada `scene-01`/`scene-02`; perbarui `umum.md` bila perlu.
-3. Periksa ulang `scene-01.md` dan `scene-02.md` bila ada perubahan naskah/kontinuitas.
-4. Sinkronkan `task.md` setelah setiap perubahan artefak/audit/keputusan.
+1. Audit ulang `scene-01.md`–`scene-09.md` terhadap naskah, `umum.md`, dan kontinuitas; pastikan setiap ID yang dipakai tersedia di indeks `umum.md` dan setiap perbedaan lokal eksplisit.
+2. Selesaikan keputusan terbuka: timing `scene-01`/`scene-02`; `AMPLOP_LAIN`; status `CATATAN_PENGELUARAN` terhadap scene-05/08/09; pemilihan `GELAS_PEMAKAI`; detail dan posisi akhir `POSISI_BERDIRI`; area minum/dapur dan detail minuman; serta aset `rak`, `lampu meja`, tagihan, dan penuaan/warna baju bila relevan.
+3. Perbaiki sisa inkonsistensi yang terbukti, bukan mengubah keputusan tanpa persetujuan; perbarui `umum.md` bila definisi berubah.
+4. Sinkronkan `task.md` setelah audit dan keputusan.
 
 ## Aturan Penggunaan
 
