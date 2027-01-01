@@ -24,7 +24,7 @@ Memberi arahan visual yang lengkap, konsisten, dan dapat dipakai untuk menghasil
 - `naskah.md` final adalah sumber tunggal kata ucapan dan aksi yang diucapkan. Kutipan harus persis; jangan menambah narasi, fakta, tokoh, lokasi, atau elemen visual yang tidak ada di naskah.
 - `arahan-animasi/umum.md` bila ada adalah sumber gaya, palet, karakter, tipografi, audio, dan kontinuitas global. Bila tidak ada, jangan mengasumsikan isinya; nyatakan bahwa konteks global belum tersedia.
 - `task.md` hanya konteks progres, bukan sumber visual.
-- `kode-animasi` untuk kode animasi; `render-blender-colab` untuk satu frame statis review; `generate-video` untuk orkestrasi media. Skill ini hanya menulis arahan.
+- `kode-animasi` untuk kode animasi; `review-frame` untuk satu frame statis review; `generate-video` untuk orkestrasi media. Skill ini hanya menulis arahan.
 - Animasi final wajib 3D dan resolusi 720p vertikal 9:16 (720×1280) untuk Shorts. Resolusi 360p hanya untuk pengecekan frame statis, bukan final.
 - Tidak memakai koordinat; jelaskan posisi relatif, misalnya di bawah, atas, tengah, kiri, atau kanan.
 
