@@ -9,7 +9,7 @@
 ## Elemen yang Dianimasikan
 
 - Bayangan masa lalu muncul sebagai efek imajinasi dengan palet cerah (tidak memudar).
-- Tokoh menerima gaji pertamanya dan melihat uang di tangannya.
+- Tokoh menerima gaji pertamanya (uang rupiah 100 ribuan) dan melihat uang di tangannya.
 - Wajah senang, lalu tersenyum lebar saat melihat uang.
 - Potongan cepat ingatan masa lalu (flashback) untuk bagian "dulu...".
 - Tokoh menahan diri dari menghabiskan semua uang dan menyisihkan sebagian.
@@ -25,7 +25,7 @@
 ## Tata Letak dan Posisi Objek
 
 - Tokoh 3D: tengah layar, duduk di kontrakan masa lalu dengan postur konsisten (kaki kiri sila, lutut kanan naik), kedalaman scene ditegaskan.
-- Uang/lembaran uang: di tangan tokoh, di depan dan sedikit ke atas, konsisten di CAM_01 dan CAM_03.
+- Uang/lembaran uang rupiah 100 ribuan: di tangan tokoh, di depan dan sedikit ke atas, konsisten di CAM_01 dan CAM_03.
 - Efek imajinasi/flashback: sekitar tokoh atau sebagai overlay latar, palet cerah.
 - Kamera: depan tokoh, tingkat mata, gerakan dalam ruang 3D.
 
@@ -64,7 +64,7 @@
 ## Konsistensi Objek
 
 - **Tokoh 3D:** warna kulit khas orang Indonesia, baju kaos polos sederhana, celana pendek dengan ujung di atas lutut, rambut agak panjang namun tidak melebihi leher; palet imajinasi/masa lalu cerah.
-- **Uang/lembaran uang:** warna kertas/uang, bentuk lembaran atau amplop, material kertas/logam; konsisten di CAM_01 dan CAM_03.
+- **Uang/lembaran uang (rupiah 100 ribuan):** warna kertas/uang, bentuk lembaran/amplop bernilai 100 ribu (simbol Rp), material kertas/logam; konsisten di CAM_01 dan CAM_03.
 - **Efek imajinasi/flashback:** cerah, halus, volume lemah.
 
 ## Kontinuitas Antar-Shot
