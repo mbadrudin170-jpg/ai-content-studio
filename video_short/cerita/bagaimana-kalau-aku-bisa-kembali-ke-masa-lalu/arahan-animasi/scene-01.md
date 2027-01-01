@@ -21,8 +21,11 @@ tokoh duduk santai; tatapan menerawang; senyum kecil; efek imajinasi awal; ekspr
 - HP: mati, dipegang tangan kiri, di atas kemaluan tokoh.
 - Lantai: kramik kotak (ubin persegi) warna putih, permukaan rata.
 - Tembok: langsung di belakang tokoh.
+- Tembok: di samping kanan tokoh, jarak sekitar 30 cm dari tokoh.
 - Kontrakan: ruang kecil tempat tokoh duduk, sederhana, tanpa jendela.
+- Pintu: di samping kiri tokoh, jarak sekitar 2 meter dari tokoh.
 - Cahaya: siang hari, tanpa jendela, ditambah soft light/ambient buatan di dalam ruang.
+- Skala jarak: pintu ±2 m dan tembok kanan ±30 cm mengikuti kehidupan asli; sesuaikan saat render dengan skala nyata.
 
 ## Shot
 
