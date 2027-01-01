@@ -55,7 +55,7 @@
 - **Sudut kamera:** depan
 - **Jenis shot:** WIDE (montage cepat)
 - **Gerakan kamera:** statis (potongan cepat bertujuan flashback)
-- **Aksi visual:** flashback cepat beberapa momen belanja/pembelanjaan di masa lalu dengan palet imajinasi cerah. Gelembung pikiran muncul di atas kepala tokoh berisi ikon baju (1), celana (2), dan komponen motor (3), dengan ukuran disesuaikan agar terlihat di kamera.
+- **Aksi visual:** flashback cepat beberapa momen belanja/pembelanjaan di masa lalu dengan palet imajinasi cerah. Mata tokoh menghadap agak ke atas seperti sedang memikirkan/ingat. Gelembung pikiran muncul di atas kepala tokoh berisi ikon baju (1), celana (2), dan komponen motor (3), dengan ukuran disesuaikan agar terlihat di kamera.
 
 ### CAM_03 — Menahan Diri Menghabiskan
 
@@ -65,14 +65,14 @@
 - **Sudut kamera:** tingkat mata
 - **Jenis shot:** MEDIUM
 - **Gerakan kamera:** statis
-- **Aksi visual:** tokoh menahan uang dan tidak langsung menghabiskan; sebagian uang disisihkan, ekspresi lebih waspada.
+- **Aksi visual:** tokoh menahan uang dan tidak langsung menghabiskan; sebagian uang disisihkan, ekspresi lebih waspada. Gelembung pikiran tadi diberi tanda silang merah tebal, lalu hilang.
 
 ## Konsistensi Objek
 
 - **Tokoh 3D:** warna kulit khas orang Indonesia, baju kaos polos sederhana, celana pendek dengan ujung di atas lutut, rambut agak panjang namun tidak melebihi leher; palet imajinasi/masa lalu cerah.
 - **Uang/lembaran uang (rupiah 100 ribuan):** warna kertas/uang, bentuk lembaran/amplop bernilai 100 ribu (simbol Rp), material kertas/logam; konsisten di CAM_01 dan CAM_03.
 - **Efek imajinasi/flashback:** cerah, halus, volume lemah.
-- **Gelembung pikiran:** ikon baju (1), celana (2), komponen motor (3), di atas kepala tokoh, ukuran bervariasi agar terbaca di kamera.
+- **Gelembung pikiran:** ikon baju (1), celana (2), komponen motor (3), di atas kepala tokoh, ukuran bervariasi agar terbaca di kamera; di CAM_03 diberi tanda silang merah tebal lalu hilang.
 
 ## Kontinuitas Antar-Shot
 
