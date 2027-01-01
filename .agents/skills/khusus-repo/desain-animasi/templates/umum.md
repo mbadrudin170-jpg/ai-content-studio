@@ -2,6 +2,8 @@
 
 > Contoh format untuk `arahan-animasi/umum.md`, bukan file produksi. Ganti bagian dalam {{...}} dengan isi konten; jangan menyalin tanpa penyesuaian. Aturan kode dan render tetap ada di skill; file ini hanya panduan visual global.
 
+`umum.md` adalah rujukan global untuk gaya, palet, karakter, tipografi, audio, dan kontinuitas. Scene memanggil definisi di sini, bukan menulis ulangnya.
+
 ## 1. Gaya, Format, dan Kualitas
 - Format: {{short/panjang}}; rasio {{9:16/16:9}}.
 - Resolusi final: {{ikut standar skill; untuk Shorts 720×1280 9:16}}; {{FPS}} FPS.
@@ -25,7 +27,8 @@
 
 - Posisi relatif, tanpa koordinat; skala dunia {{...}}.
 - Aset sama memakai versi/library/seed yang sama di semua scene.
-- Objek baru didefinisikan di scene dan dirujuk ke sini bila dipakai ulang.
+- Gunakan ID konsisten; variasi memakai varian/state, bukan ID baru.
+- Objek yang dipakai ulang didefinisikan di sini; objek sekali pakai didefinisikan di scene.
 - Ekspresi/aksi: {{...}} sesuai adegan.
 
 ## 4. Tipografi dan Teks Layar
@@ -41,8 +44,8 @@
 
 ## 6. Kontinuitas
 - {{Karakter/properti}} konsisten; {{ruang/kontrakan}} bentuk/dimensi sama.
-- Posisi duduk/berdiri: {{...}}; properti di {{permukaan}} tetap.
-- {{Barang/uang/tenaga}}: {{jumlah/isi/state}}; {{aturan perpindahan/tambah}}.
+- Posisi karakter: {{...}}; properti di {{permukaan}} tetap.
+- Barang/aset: {{jumlah/isi/state}}; {{aturan perpindahan/tambah}}.
 - Catat state awal/akhir per scene; transisi sebutkan apa yang bertahan.
 - Kamera boleh berubah; dunia/objek tidak berubah hanya karena kamera.
 - Perubahan yang diizinkan wajib alasan; perbedaan lain inkonsistensi.

@@ -10,7 +10,17 @@
 - Objek yang dipakai ulang didefinisikan di sini; objek sekali pakai didefinisikan di scene.
 - Status file: draf. Audit kontinuitas dan timing masih terbuka.
 
-## 2. Indeks variabel
+## 2. Gaya, format, dan kualitas
+
+- Format: short (Shorts), vertikal 9:16.
+- Resolusi final: 720×1280 (720p); 24 FPS.
+- Animasi 3D, render Blender Cycles via Google Colab.
+- Transisi antar scene halus; kecepatan animasi mengikuti ritme suara final per scene.
+- Animasi realistis, terbaca, termotivasi narasi, dan menarik; hindari gerakan generik atau patah-patah.
+- Skala dunia 1 unit = 1 meter; jarak pintu ±2 m dan tembok kanan ±30 cm mengikuti skala nyata.
+- Timing per scene dihitung dari audio final, jeda, dan komponen lain; dasar timing disebutkan di scene.
+
+## 3. Indeks variabel
 
 | ID | Nama | Kategori | Status |
 |---|---|---|---|
@@ -37,11 +47,11 @@
 | `KALENDER` | Kalender dinding | Aset | Draf; dari scene |
 | `PULPEN` | Pulpen sederhana | Aset | Draf; dari scene |
 
-## 3. Karakter, pose, dan aset
+## 4. Karakter, pose, dan aset
 
 Posisi relatif, tanpa koordinat; skala dunia 1 unit = 1 meter. Aset sama memakai versi, aset library, dan seed yang sama di semua scene.
 
-### 3.1 Karakter dan pose
+### 4.1 Karakter dan pose
 
 | ID | Definisi | Tetap | Boleh berubah / state |
 |---|---|---|---|
@@ -51,7 +61,7 @@ Posisi relatif, tanpa koordinat; skala dunia 1 unit = 1 meter. Aset sama memakai
 
 Ekspresi umum: penasaran, senang, serius, tenang sesuai adegan. Ekspresi spesifik per shot tetap di scene.
 
-### 3.2 Ruangan, lantai, dan cahaya
+### 4.2 Ruangan, lantai, dan cahaya
 
 | ID | Definisi | Tetap | Boleh berubah / state |
 |---|---|---|---|
@@ -60,7 +70,7 @@ Ekspresi umum: penasaran, senang, serius, tenang sesuai adegan. Ekspresi spesifi
 | `CAHAYA_KENYATAAN` | Siang hari, cerah, soft light/ambient, tanpa jendela | Kondisi dasar | Intensitas boleh berubah halus |
 | `CAHAYA_IMAJINASI` | Cerah, soft/blur lembut, lingkaran cahaya tipis, tidak memudar | Kesan imajinasi | Intensitas dan efek boleh berubah; jangan memudar |
 
-### 3.3 Uang dan properti
+### 4.3 Uang dan properti
 
 | ID | Definisi | Tetap | Boleh berubah / state |
 |---|---|---|---|
@@ -80,7 +90,7 @@ Ekspresi umum: penasaran, senang, serius, tenang sesuai adegan. Ekspresi spesifi
 | `KALENDER` | Kalender dinding | Bentuk dan posisi dasar | Halaman dan waktu berubah; kalender tidak diganti yang baru |
 | `PULPEN` | Pulpen sederhana | Bentuk dan warna dasar | - |
 
-## 4. Palet dan aksen
+## 5. Palet dan aksen
 
 - Kenyataan: cerah, siang hari, soft light/ambient; kontrakan tanpa jendela.
 - Imajinasi/masa lalu: cerah, soft/blur lembut, lingkaran cahaya tipis; tidak memudar.
@@ -89,13 +99,13 @@ Ekspresi umum: penasaran, senang, serius, tenang sesuai adegan. Ekspresi spesifi
 - Perubahan palet atau cahaya untuk suasana; model, bentuk, dan material tidak berubah tanpa alasan.
 - Varian warna dinding, misalnya merah, belum diputuskan; bila dipakai, definisikan sebagai ID varian terpisah, bukan mengubah `KONTRAKAN`.
 
-## 5. Tipografi dan teks layar
+## 6. Tipografi dan teks layar
 
 - Font sans-serif, mudah dibaca di ponsel vertikal.
 - Maksimal 6 kata per layar; tidak menutupi wajah.
 - Teks hanya bila ada di naskah atau aturan; jangan tambahkan informasi.
 
-## 6. Audio dan mixing
+## 7. Audio dan mixing
 
 - Musik latar lemah, tidak mengganggu dialog.
 - SFX sesuai aksi, misalnya kertas tulisan atau dompet dibuka.
@@ -104,7 +114,7 @@ Ekspresi umum: penasaran, senang, serius, tenang sesuai adegan. Ekspresi spesifi
 - Saat narator jeda atau diam, level boleh disesuaikan.
 - Jangan potong atau percepat audio narasi.
 
-## 7. Kontinuitas
+## 8. Kontinuitas
 
 - Tokoh, pakaian, kontrakan, lantai, dan properti konsisten.
 - Kontrakan: bentuk, laot, dan dimensi sama; yang berubah adalah suasana dan pencahayaan imajinasi, bukan arsitektur bangunan.
@@ -116,14 +126,14 @@ Ekspresi umum: penasaran, senang, serius, tenang sesuai adegan. Ekspresi spesifi
 - Perubahan yang diizinkan wajib punya alasan; perbedaan lain adalah inkonsistensi.
 - Tidak menambahkan elemen visual di luar naskah.
 
-## 8. Nama file, folder, dan notebook
+## 9. Nama file, folder, dan notebook
 
 - Frame: `<judul_konten>_<nomor_frame 4 digit>.png`, mulai 0000, tanpa celah atau duplikat.
 - Folder: `<judul_konten>_bagian<angka>`; final: `<judul_konten>_final`.
 - Setiap bagian render = notebook `.ipynb` terpisah; finalisasi = notebook terpisah.
 - Tentukan total durasi dulu, lalu bagi 4 bagian; sisa frame diberikan ke bagian terakhir.
 
-## 9. Status, belum ditentukan, dan riwayat
+## 10. Status, belum ditentukan, dan riwayat
 
 - Status keseluruhan: draf; audit kontinuitas dan timing masih terbuka.
 - Belum ditentukan: area meja minum/dapur kecil di scene-09; warna baju/celana; penuaan; keterampilan/pengeluaran mendadak spesifik; durasi 60 detik vs 252 kata narasi.
