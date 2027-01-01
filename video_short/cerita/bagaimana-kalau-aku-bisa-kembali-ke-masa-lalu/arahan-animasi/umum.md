@@ -4,7 +4,7 @@
 
 - Animasi 3D sederhana, render Blender Cycles via Google Colab.
 - Transisi antar scene halus (fade-in/fade-out).
-- Kecepatan menyesuaikan durasi dialog per scene (YouTube Shorts, maksimal 60 detik total).
+- Kecepatan animasi mengikuti ritme suara final per scene.
 - Skala dunia pakai satuan nyata (1 unit = 1 meter) agar jarak seperti pintu ±2 m dan tembok kanan ±30 cm sesuai saat render.
 
 ## Palet Warna

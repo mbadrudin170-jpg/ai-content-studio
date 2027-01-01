@@ -70,13 +70,13 @@ Bagian ini merujuk pada kebutuhan kode yang dihasilkan dan dijalankan pengguna d
 ### 1. Kebutuhan Pembagian Bagian Render
 
 - Setiap bagian render disajikan sebagai file notebook `.ipynb` tersendiri di Google Colab; nama file memuat nomor bagian dan rentang frame global. Notebook bersifat mandiri dan dapat dijalankan ulang atau dilanjutkan tanpa menjalankan bagian lain.
-- Kode wajib membatasi durasi tiap bagian render maksimum 30 detik video.
-- Total durasi ditentukan dari waktu jeda + sfx + musik + audio narasi bila tersedia; kode tidak boleh memotong atau mempercepat audio.
-- Jumlah frame dihitung dari durasi dan FPS. Gunakan rentang frame global berurutan, tanpa celah/tumpang tindih.
-- Setiap bagian hanya merender rentang frame tanggung jawabnya; bagian terakhir boleh kurang dari 30 detik.
-- Jumlah bagian = pembulatan ke atas dari total durasi ÷ 30 detik.
-- Contoh durasi 75 detik pada 24 FPS: Bagian 01 = frame 0–719 (0–30 detik), Bagian 02 = 720–1439 (30–60 detik), Bagian 03 = 1440–1799 (60–75 detik), total 1.800 frame.
+- Total durasi video akhir ditentukan terlebih dahulu dari waktu jeda + sfx + musik + audio narasi bila tersedia; kode tidak boleh memotong atau mempercepat audio.
+- Total durasi itu dibagi menjadi tepat 4 bagian render; jangan gunakan asumsi durasi tetap per bagian.
+- Jumlah frame total dihitung dari total durasi dan FPS. Bila jumlah frame tidak habis dibagi 4, sisa frame diberikan ke bagian terakhir.
+- Setiap bagian hanya merentang frame global tanggung jawabnya, tanpa celah atau tumpang tindih; bagian terakhir boleh lebih panjang bila total frame tidak habis dibagi 4. Bila total frame kurang dari 4, bagian tanpa frame tidak dirender.
+- Contoh total 100 detik pada 24 FPS: total 2.400 frame, dibagi 4 menjadi 600 frame per bagian (25 detik); Bagian 01 = frame 0–599, Bagian 02 = 600–1.199, Bagian 03 = 1.200–1.799, Bagian 04 = 1.800–2.399.
 - Nomor frame global dipertahankan pada semua bagian; jangan ulang penomoran dari nol.
+- Ringkasan: dengan pembagian 4 bagian, diperlukan 5 notebook, yaitu 4 notebook untuk render frame dan 1 notebook untuk membuat video.
 - Output tiap bagian disimpan di folder terpisah `<judul_konten>_bagian<angka>`, misalnya `konten_bagian1` dan `konten_bagian2`, dengan file frame mengikuti pola nama di atas. Folder final `<judul_konten>_final` dipakai untuk tahap finalisasi dan hasil video. Seluruh frame harus dapat ditemukan tahap finalisasi.
 - Kode wajib membuat log/checkpoint per bagian: rentang frame, jumlah frame diharapkan, berhasil dibuat, status selesai/gagal.
 - Sebelum merender, kode memeriksa apakah file frame tujuan sudah ada.
