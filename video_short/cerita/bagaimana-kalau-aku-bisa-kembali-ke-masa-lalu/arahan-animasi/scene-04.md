@@ -28,7 +28,7 @@
 
 ## Tata Letak dan Posisi Objek
 
-- Tokoh 3D: tengah layar, duduk sila di meja rendah, lutut kanan naik, kaki kiri sila.
+- Tokoh 3D: tengah layar, duduk sila di lantai di samping meja rendah, lutut kanan naik, kaki kiri sila.
 - Meja rendah kayu: sama dengan scene-03; permukaan rata.
 - Kalender: di dinding belakang, di atas lembaran kayu; halaman berganti dari belakang ke depan.
 - Kotak tabungan: di meja, di tengah; bentuk sama dengan scene-03, tampak lebih penuh.

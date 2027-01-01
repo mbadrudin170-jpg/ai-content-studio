@@ -29,7 +29,7 @@
 
 ## Tata Letak dan Posisi Objek
 
-- Tokoh 3D: tengah layar, duduk sila di meja rendah, lutut kanan naik, kaki kiri sila.
+- Tokoh 3D: tengah layar, duduk sila di lantai di samping meja rendah, lutut kanan naik, kaki kiri sila.
 - Meja rendah kayu: sama dengan scene-03 dan scene-04; permukaan rata.
 - Ruangan: sama dengan scene-01 sampai scene-04; lebih rapi, tanpa properti mewah.
 - Kalender: di dinding yang sama; halaman bertumpuk menunjukkan waktu lewat.
@@ -48,7 +48,7 @@
 - **Sudut kamera:** depan.
 - **Jenis shot:** WIDE
 - **Gerakan kamera:** statis dengan gerakan halus mendekat.
-- **Aksi visual:** halaman kalender bergeser, cahaya hangat; ruangan bersih, tanpa properti mewah. Tokoh duduk, memeriksa catatan di meja.
+- **Aksi visual:** halaman kalender bergeser, cahaya hangat; ruangan bersih, tanpa properti mewah. Tokoh duduk di lantai, memeriksa catatan di meja samping.
 
 ### CAM_02 — Tabungan dan Pilihan
 
@@ -77,7 +77,7 @@
 - **Kotak tabungan:** bentuk dan warna sama; terlihat lebih penuh.
 - **Kalender:** kalender yang sama; halaman bertumpuk menunjukkan waktu lewat.
 - **Catatan keuangan:** buku catatan sederhana; tulisan pendek dan tidak terbaca jelas.
-- **Gelas:** gelas sederhana yang sama di scene-05 sampai scene-09.
+- **Gelas:** satu dari dua gelas scene-03, dipakai sampai scene-09.
 
 ## Kontinuitas Antar-Shot
 

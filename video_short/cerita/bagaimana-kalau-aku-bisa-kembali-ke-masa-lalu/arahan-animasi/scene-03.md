@@ -10,8 +10,8 @@
 
 ## Elemen yang Dianimasikan
 
-- Tokoh 3D duduk sila di meja rendah, memindahkan uang ke tiga amplop kertas.
-- Uang kertas dan koin umum tanpa nominal yang terbaca.
+- Tokoh 3D duduk sila di lantai di samping meja rendah, memindahkan uang ke tiga amplop kertas.
+- Uang: tumpukan 30 lembar lembaran kertas Rp100.000, total 3 juta, tanpa koin; tidak ada nominal yang terbaca.
 - Tiga amplop di meja: kiri untuk kebutuhan, tengah untuk tabungan, kanan untuk keperluan lain.
 - Laptop sederhana dengan layar aplikasi belanja; aplikasi ditutup di akhir adegan.
 - Dua gelas kaca di meja yang dibandingkan; satu dikembalikan, tidak dibeli.
@@ -29,10 +29,10 @@
 
 ## Tata Letak dan Posisi Objek
 
-- Tokoh 3D: tengah layar, duduk sila di meja rendah, lutut kanan naik, kaki kiri sila.
-- Meja rendah kayu: di depan tokoh, tinggi rendah agar posisi sila nyaman; permukaan rata.
+- Tokoh 3D: tengah layar, duduk sila di lantai di samping meja rendah, lutut kanan naik, kaki kiri sila.
+- Meja rendah kayu: di samping tokoh, tinggi rendah agar posisi sila nyaman; permukaan rata.
 - Tiga amplop kertas: di meja dari kiri ke kanan; ukuran sedikit berbeda, tanpa tulisan besar.
-- Uang: tumpukan kecil di meja, lalu dipindah per amplop; tidak ada nominal.
+- Uang: tumpukan 30 lembar lembaran kertas Rp100.000, total 3 juta, di meja, lalu dipindah per amplop; tanpa koin; tidak ada nominal tambahan yang terbaca.
 - Laptop: di sudut kanan meja, terbuka, layar menghadap tokoh.
 - Dua gelas kaca: di meja, satu di depan dan satu di belakang; tanpa harga jelas.
 - HP: di samping meja, masih mati, tidak dipakai di scene ini.
@@ -85,7 +85,7 @@
 - **Tokoh 3D:** sama dengan scene-01 dan scene-02: kulit khas orang Indonesia, kaos polos sederhana, celana pendek ujung di atas lutut, rambut agak panjang tidak melebihi leher.
 - **Meja rendah kayu:** sama di scene-03 sampai scene-09; permukaan kayu sederhana, tanpa dekorasi.
 - **Tiga amplop kertas:** amplop putih dengan ukuran berbeda; posisi kiri, tengah, dan kanan tetap.
-- **Uang:** lembaran dan koin umum tanpa nominal; tidak ada angka yang terbaca.
+- **Uang:** 30 lembar lembaran kertas Rp100.000, total 3 juta, tanpa koin; tidak ada angka tambahan yang terbaca.
 - **Laptop:** laptop sederhana berwarna netral; sama di scene-03 dan scene-04.
 - **Dua gelas kaca:** dua gelas transparan sederhana; satu tetap di rak setelah scene-03.
 
@@ -108,5 +108,5 @@
 
 ## Transisi
 
-- Dari scene-02: fade out efek imajinasi, masuk ke meja dan tiga amplop.
+- Dari scene-02: fade out efek imajinasi, masuk ke lantai dengan meja rendah dan tiga amplop.
 - Ke scene-04: fade out, kalender dan kotak tabungan tampil.

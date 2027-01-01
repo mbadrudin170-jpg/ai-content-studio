@@ -33,4 +33,7 @@
 ## Kontinuitas
 
 - Karakter dan objek sama konsisten di semua scene.
+- Kontrakan: bentuk, laot, dan dimensi sama di semua scene; yang berubah adalah suasana dan pencahayaan imajinasi, bukan arsitektur bangunan.
+- Posisi duduk: tokoh duduk di lantai di samping meja rendah; meja tetap sebagai permukaan untuk uang, laptop, gelas, dan catatan.
+- Uang: 30 lembar kertas Rp100.000, total 3 juta, tanpa koin; uang hanya berpindah, tidak muncul tambahan.
 - Tidak menambahkan elemen visual di luar naskah.

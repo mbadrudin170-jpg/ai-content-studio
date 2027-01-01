@@ -16,8 +16,8 @@ Membuat kode Python untuk rendering frame animasi video di Google Colab.
 - Add-on/Extension hanya jika fitur bawaan tidak cukup atau memberi manfaat nyata; jangan wajibkan tanpa kebutuhan jelas.
 - Gunakan MPFB2 untuk karakter manusia.
 - Tugas hanya membuat/merevisi kode Python Blender siap dijalankan di Google Colab.
-- Jangan menjalankan Blender, rendering, atau menghasilkan video langsung di lingkungan ini.
-- Berikan kode lengkap dalam satu blok siap disalin/dijalankan.
+- Jangan menjalankan Blender, rendering, atau menghasilkan video langsung di lingkungan ini, dan jangan mengeksekusi kode yang dihasilkan.
+- Berikan kode lengkap dalam satu blok siap disalin/dijalankan. Bila pekerjaan dipecah per bagian, berikan seluruh isi notebook tiap bagian, bukan potongan.
 - Setiap revisi wajib kode lengkap, bukan potongan.
 - Jangan beri penjelasan di luar blok kode, kecuali kendala penting membuat kode belum dapat dibuat.
 
@@ -61,33 +61,34 @@ Gerbang ini berlaku setiap kali karakter manusia terlibat. Pengetahuan sebelumny
 
 ## Pipeline Render Bertahap dan Finalisasi
 
-Pisahkan produksi video final menjadi beberapa bagian render + satu tahap finalisasi. Terapkan untuk animasi/video final, bukan preview satu frame per Shot.
+Bagian ini merujuk pada kebutuhan kode yang dihasilkan dan dijalankan pengguna di Google Colab. Claude tidak menjalankan Blender, merender frame, atau menjalankan FFmpeg; setiap notebook wajib dapat dijalankan sendiri-sendiri di Colab dan memenuhi tahap berikut. Terapkan untuk animasi/video final, bukan preview satu frame per Shot.
 
-### 1. Pembagian Bagian Render
+### 1. Kebutuhan Pembagian Bagian Render
 
-- Durasi maksimum 30 detik video per bagian render.
-- Tentukan total durasi berdasarkan waktu jeda + sfx + musik + audio narasi bila tersedia; jangan potong/percepat audio.
-- Hitung jumlah frame dari durasi dan FPS. Gunakan rentang frame global berurutan, tanpa celah/tumpang tindih.
+- Setiap bagian render disajikan sebagai file notebook `.ipynb` tersendiri di Google Colab; nama file memuat nomor bagian dan rentang frame global. Notebook bersifat mandiri dan dapat dijalankan ulang atau dilanjutkan tanpa menjalankan bagian lain.
+- Kode wajib membatasi durasi tiap bagian render maksimum 30 detik video.
+- Total durasi ditentukan dari waktu jeda + sfx + musik + audio narasi bila tersedia; kode tidak boleh memotong atau mempercepat audio.
+- Jumlah frame dihitung dari durasi dan FPS. Gunakan rentang frame global berurutan, tanpa celah/tumpang tindih.
 - Setiap bagian hanya merender rentang frame tanggung jawabnya; bagian terakhir boleh kurang dari 30 detik.
 - Jumlah bagian = pembulatan ke atas dari total durasi ÷ 30 detik.
 - Contoh durasi 75 detik pada 24 FPS: Bagian 01 = frame 0–719 (0–30 detik), Bagian 02 = 720–1439 (30–60 detik), Bagian 03 = 1440–1799 (60–75 detik), total 1.800 frame.
-- Pertahankan nomor frame global pada semua bagian; jangan ulang penomoran dari nol.
-- Simpan output tiap bagian pada struktur folder terpisah/penamaan jelas, tetapi seluruh frame harus dapat ditemukan tahap finalisasi.
-- Buat log/checkpoint per bagian: rentang frame, jumlah frame diharapkan, berhasil dibuat, status selesai/gagal.
-- Sebelum merender, periksa frame yang sudah ada; lewati frame valid yang sudah selesai, render hanya frame hilang/tidak valid; jangan timpa hasil valid tanpa alasan.
-- Setiap bagian render hanya menghasilkan frame; jangan masukkan musik, audio narasi, atau penggabungan video.
-- Bagian render dapat dijalankan mandiri atau dilanjutkan setelah kegagalan tanpa mengulang bagian lain yang sudah selesai, selama file frame dan checkpoint masih tersedia.
+- Nomor frame global dipertahankan pada semua bagian; jangan ulang penomoran dari nol.
+- Output tiap bagian disimpan pada struktur folder terpisah/penamaan jelas, tetapi seluruh frame harus dapat ditemukan tahap finalisasi.
+- Kode wajib membuat log/checkpoint per bagian: rentang frame, jumlah frame diharapkan, berhasil dibuat, status selesai/gagal.
+- Sebelum merender, kode memeriksa frame yang sudah ada; melewati frame valid yang sudah selesai dan hanya merender frame hilang/tidak valid; jangan menimpa hasil valid tanpa alasan.
+- Setiap bagian render hanya menghasilkan frame; jangan memasukkan musik, audio narasi, atau penggabungan video.
+- Bagian render dapat dijalankan mandiri atau dilanjutkan setelah kegagalan tanpa mengulang bagian lain yang sudah selesai, selama file frame dan checkpoint tersedia.
 
-### 2. Bagian Finalisasi (Tanpa Rendering)
+### 2. Kebutuhan Tahap Finalisasi (Tanpa Render Frame Baru)
 
-Satu tahap khusus **Finalisasi Video** setelah seluruh bagian render selesai.
+Satu tahap khusus **Finalisasi Video** setelah seluruh bagian render selesai, dijalankan di Colab setelah kesiapan frame.
 
-- Dilarang menjalankan Blender untuk merender frame baru.
-- Jangan buat frame tambahan, ulang render, atau ubah isi visual frame.
-- Kumpulkan seluruh frame dari semua bagian render menggunakan nomor frame global.
+- Kode finalisasi tidak memanggil Blender untuk merender frame baru.
+- Tidak membuat frame tambahan, mengulang render, atau mengubah isi visual frame.
+- Seluruh frame dari semua bagian dikumpulkan menggunakan nomor frame global.
 - Validasi kelengkapan dan urutan frame sebelum penggabungan; pastikan jumlah frame sesuai target, tidak ada nomor hilang, duplikat, rusak, atau resolusi berbeda.
 - Jika ada frame hilang/tidak valid, hentikan finalisasi dan laporkan bagian serta nomor frame bermasalah; jangan diam-diam melewati.
-- Gunakan FFmpeg untuk satukan image sequence menjadi satu video dengan FPS, resolusi, urutan warna, codec konsisten.
+- Gunakan FFmpeg untuk menyatukan image sequence menjadi satu video dengan FPS, resolusi, urutan warna, codec konsisten.
 - Masukkan audio narasi dan musik pada tahap ini saja; atur level musik agar tidak menutupi narasi dan fade in/out bila sesuai.
 - Pertahankan audio narasi utuh; jangan gunakan opsi seperti `-shortest` yang dapat memotong narasi. Pastikan durasi frame mencukupi durasi audio; bila tidak, hentikan finalisasi dan laporkan ketidaksesuaian, bukan memangkas audio.
 - Periksa file akhir: keberadaan, ukuran, resolusi, FPS, durasi, stream video dan audio.
@@ -96,10 +97,12 @@ Satu tahap khusus **Finalisasi Video** setelah seluruh bagian render selesai.
 
 ### 3. Penyimpanan dan Ketahanan Antar-Sesi
 
-- Simpan frame dan checkpoint di lokasi tetap dapat diakses semua bagian render dan finalisasi.
-- Jangan anggap penyimpanan lokal runtime Colab permanen setelah sesi berakhir; jika dilanjutkan pada sesi Colab lain, gunakan penyimpanan persisten yang sama dan pastikan semua bagian/finalisasi menunjuk ke lokasi tersebut.
-- Jangan hapus frame sumber setelah finalisasi berhasil kecuali pengguna eksplisit meminta pembersihan.
-- Simpan hasil finalisasi terpisah dari folder frame sumber agar finalisasi dapat diulang.
+Kode dan prosedur yang dijalankan di Colab wajib:
+
+- Menyimpan frame, checkpoint, dan notebook tiap bagian di lokasi tetap dapat diakses semua bagian render dan finalisasi.
+- Tidak menganggap penyimpanan lokal runtime Colab permanen setelah sesi berakhir; bila dilanjutkan pada sesi Colab lain, memakai penyimpanan persisten yang sama dan memastikan semua bagian/finalisasi menunjuk ke lokasi tersebut.
+- Tidak menghapus frame sumber setelah finalisasi berhasil kecuali pengguna eksplisit meminta pembersihan.
+- Menyimpan hasil finalisasi terpisah dari folder frame sumber agar finalisasi dapat diulang.
 
 ## Teknik Pembuatan Objek
 
