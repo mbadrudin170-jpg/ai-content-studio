@@ -8,9 +8,9 @@
 
 ## Elemen yang Dianimasikan
 
-- Tokoh menunduk sebentar, lalu membuka dompet sederhana.
+- `TOKOH_PRIA` menunduk sebentar, lalu membuka `DOMPET_SEDERHANA`.
 - Ekspresi menyesal, tidak berlebihan.
-- Dompet berisi uang dan kartu tanpa angka jelas.
+- Isi `DOMPET_SEDERHANA`: uang dan kartu tanpa angka jelas; keberadaan kartu masih perlu konfirmasi.
 - Pandangan ke ruangan yang sudah lewat.
 
 ## Kata Kunci Referensi Visual
@@ -24,56 +24,61 @@
 
 ## Tata Letak dan Posisi Objek
 
-- Tokoh 3D: tengah layar, duduk sila di tempat semula, lutut kanan naik, kaki kiri sila.
-- Meja rendah kayu: di samping tokoh.
-- Dompet: di meja, sederhana dan sedikit usang, tanpa angka atau nominal yang terbaca.
-- Lantai, tembok, pintu, dan cahaya: sama dengan scene-01 dan scene-06.
-- HP: masih di tangan kiri, mati.
+- `TOKOH_PRIA` dengan `POSISI_DUDUK_SILA`: tengah layar, duduk sila di tempat semula, lutut kanan naik, kaki kiri sila.
+- `MEJA_RENDAH`: di samping `TOKOH_PRIA`.
+- `DOMPET_SEDERHANA`: di meja, sederhana dan sedikit usang, tanpa angka atau nominal yang terbaca; isi uang/kartu, status kartu perlu konfirmasi.
+- `LANTAI_UBIN`, `KONTRAKAN`, dan `CAHAYA_KENYATAAN`: sama dengan scene-01 dan scene-06.
+- `HP`: masih di tangan kiri, mati.
 
 ## Shot
 
 ### CAM_01 — Menunduk dan Membuka Dompet
 
 - **Naskah:** "Kalau dipikir-pikir, dulu aku memang sering menghabiskan uang tanpa benar-benar memikirkan besok."
-- **Fokus visual:** postur menunduk dan tangan membuka dompet.
+- **Fokus visual:** postur menunduk dan tangan membuka `DOMPET_SEDERHANA`.
 - **Posisi kamera:** medium depan, sedikit dari samping.
 - **Sudut kamera:** depan, sedikit dari samping.
 - **Jenis shot:** MEDIUM
 - **Gerakan kamera:** statis.
-- **Aksi visual:** tokoh menunduk sebentar, membuka dompet, lalu melihat isinya dengan pandangan lambat. Tidak menghitung atau menyebut angka.
+- **Aksi visual:** `TOKOH_PRIA` menunduk sebentar, membuka `DOMPET_SEDERHANA`, lalu melihat isinya dengan pandangan lambat. Tidak menghitung atau menyebut angka.
 
 ### CAM_02 — Waktu yang Sudah Lewat
 
 - **Naskah:** "Sekarang aku nggak bisa mengulang hari pertama menerima gaji. Waktu itu sudah lewat."
-- **Fokus visual:** wajah tokoh dan pandangan ke ruangan.
+- **Fokus visual:** wajah `TOKOH_PRIA` dan pandangan ke ruangan.
 - **Posisi kamera:** close-up depan.
 - **Sudut kamera:** depan.
 - **Jenis shot:** CLOSE-UP
 - **Gerakan kamera:** statis.
-- **Aksi visual:** tatapan ke atas dan ke samping, ekspresi menyesal yang tenang; ia menutup dompet dan meletakkannya di meja. Tidak ada gestur berlebihan.
+- **Aksi visual:** tatapan ke atas dan ke samping, ekspresi menyesal yang tenang; ia menutup `DOMPET_SEDERHANA` dan meletakkannya di meja. Tidak ada gestur berlebihan.
 
 ## Konsistensi Objek
 
-- **Tokoh 3D:** sama dengan scene-01 sampai scene-06; pakaian dan postur tetap.
-- **Dompet:** dompet sederhana yang sedikit usang; sama di scene-07 dan scene-08.
-- **HP:** perangkat sederhana yang mati, di tangan kiri.
-- **Ruangan:** sama dengan scene-01 dan scene-06.
+- **`TOKOH_PRIA`:** sama dengan scene-01 sampai scene-06; pakaian dan postur tetap.
+- **`DOMPET_SEDERHANA`:** dompet sederhana yang sedikit usang; sama di scene-07 dan scene-08. Isi uang/kartu; keberadaan kartu masih perlu konfirmasi.
+- **`HP`:** perangkat sederhana yang mati, di tangan kiri.
+- **`KONTRAKAN`:** sama dengan scene-01 dan scene-06.
 
 ## Kontinuitas Antar-Shot
 
-- Tokoh tetap di tempat semula; pose sila, lutut kanan naik, kaki kiri sila.
-- Dompet yang sama dibuka di CAM_01 dan ditutup di CAM_02.
-- HP tetap mati di tangan kiri.
+- `TOKOH_PRIA` tetap di tempat semula; pose `POSISI_DUDUK_SILA`, lutut kanan naik, kaki kiri sila.
+- `DOMPET_SEDERHANA` yang sama dibuka di CAM_01 dan ditutup di CAM_02.
+- `HP` tetap mati di tangan kiri.
 - Tidak ada elemen baru.
 
-## Timing
+## Timing dan Durasi
 
 - Total scene: 7 detik.
 - CAM_01: 3,5 detik.
 - CAM_02: 3,5 detik.
 - TTS mengikuti urutan narasi; beri jeda pendek setelah "dulu aku memang sering menghabiskan uang".
 
+## Resolusi
+
+- Resolusi final: 720p vertikal 9:16 (1280×720); 24 FPS.
+- Keterangan: 360p hanya untuk frame statis review, bukan animasi final.
+
 ## Transisi
 
-- Dari scene-06: tokoh menunduk, lalu membuka dompet.
-- Ke scene-08: tokoh mengambil catatan pengeluaran dan mulai menulis.
+- Dari scene-06: `TOKOH_PRIA` menunduk, lalu membuka `DOMPET_SEDERHANA`.
+- Ke scene-08: `TOKOH_PRIA` mengambil `CATATAN_PENGELUARAN` dan mulai menulis.

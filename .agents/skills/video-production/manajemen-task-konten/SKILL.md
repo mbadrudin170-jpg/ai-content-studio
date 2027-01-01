@@ -12,6 +12,23 @@ metadata:
 
 Menjadikan setiap konten memiliki satu file `task.md` yang berfungsi sebagai peta jalan kerja dan daftar pemeriksaan SOP. File ini menunjukkan pekerjaan yang harus dilakukan, alasan pekerjaan diperlukan, urutan dan ketergantungannya, bukti penyelesaian, hambatan, serta langkah berikutnya. Skill ini mengatur progres; kualitas teknis setiap pekerjaan tetap mengikuti skill produksi yang menjadi pemilik tahap tersebut.
 
+## Panduan cepat
+
+| ID | Fokus | Keluaran utama | Catatan |
+| --- | --- | --- | --- |
+| T00 | Persiapan folder dan task | `task.md` dan status awal | Jangan mengarang identitas. |
+| T01 | Brief, audiens, dan sudut cerita | brief/kerangka | Periksa `daftar-playlist.md` lebih dulu. |
+| T02 | Riset awal dan tambahan | `riset-sumber.md` | T02 diulang setelah draf T04. |
+| T03 | Kerangka cerita | `kerangka.md` | Satu pesan utama. |
+| T04 | Draf, rekomendasi, dan audit naskah | `naskah.md` dengan `NASKAH_FINAL` | Final hanya setelah keputusan dan audit. |
+| T05 | Konsep audio dan keputusan voice | `konsep-audio.md` | Keputusan voice wajib disetujui. |
+| T06 | Penyiapan input TTS | input TTS provider | Mengikuti naskah final. |
+| T07 | Penyusunan storyboard | storyboard tertulis | Visual, bukan naskah. |
+| T08 | Penyusunan arahan animasi/audio | arahan animasi/audio | Pelengkap storyboard. |
+| T16 | Metadata publikasi | `metadata-publikasi.md` | Bila diperlukan; publikasi di luar peta task. |
+
+Urutan utama: T00 → T01 → T02 → T03 → T04. Setelah draf T04 tersedia, T02 diulang; finalisasi T04 mengikuti keputusan pengguna. T04 final menjadi dasar T05–T08 dan T16.
+
 ## Format dan status
 
 Setiap folder topik memiliki satu `task.md` dengan identitas, brief, task yang relevan dari peta kanonis, status, bukti, dependensi, hambatan, dan catatan progres. Template Shorts ada di `video_short/<kategori>/<slug-topik>/task.md`. Jangan memindahkan folder konten lama demi menyeragamkan path.
@@ -126,7 +143,7 @@ Gunakan status: `BELUM DIMULAI`, `SEDANG DIKERJAKAN`, `PERLU AUDIT`, `GAGAL`, `T
 
 **Tujuan:** menerjemahkan naskah final menjadi storyboard tertulis.
 
-**Fungsi:** susun \_ berdasarkan naskah final, termasuk urutan adegan, fungsi visual, subjek/aksi, lokasi/properti, kamera, transisi, kontinuitas, dan batas fakta.
+**Fungsi:** susun dokumen storyboard berdasarkan naskah final, termasuk urutan adegan, fungsi visual, subjek/aksi, lokasi/properti, kamera, transisi, kontinuitas, dan batas fakta.
 
 **Selesai jika:** storyboard tertulis tersedia sesuai kebutuhan visual.
 
@@ -134,7 +151,7 @@ Gunakan status: `BELUM DIMULAI`, `SEDANG DIKERJAKAN`, `PERLU AUDIT`, `GAGAL`, `T
 
 **Tujuan:** melengkapi storyboard dengan rencana gerak dan audio adegan.
 
-**Fungsi:** susun \_ sebagai pelengkap storyboard, termasuk gerak, musik, ambience, SFX, sinkronisasi, dan mixing.
+**Fungsi:** susun dokumen arahan animasi/audio sebagai pelengkap storyboard, termasuk gerak, musik, ambience, SFX, sinkronisasi, dan mixing.
 
 **Selesai jika:** arahan animasi/audio tertulis tersedia.
 
@@ -185,11 +202,11 @@ Gunakan status: `BELUM DIMULAI`, `SEDANG DIKERJAKAN`, `PERLU AUDIT`, `GAGAL`, `T
 
 ## Aturan wajib
 
-1. Setiap folder konten aktif memiliki satu `task.md`.
-2. ID task yang masih berlaku adalah T00–T08 dan T16. Jangan membuat ID task untuk produksi media, editing, caption, atau publikasi.
-3. Setiap pekerjaan pada konten wajib membaca dan menyinkronkan `task.md` sebelum pekerjaan dilanjutkan dan sebelum pekerjaan diakhiri; pembaruan tidak menunggu permintaan khusus pengguna.
-4. Status, bukti, ringkasan operasional, satu task berikutnya, dan hambatan diperbarui setelah perubahan artefak, audit, revisi, keputusan, kegagalan, atau konfirmasi progres.
-5. Keberadaan artefak tidak sama dengan kelulusan audit.
-6. Teks subtitle/caption, bila diperlukan, dapat disiapkan sebagai bagian dari metadata T16. Pemeriksaan sinkronisasi media dilakukan pengguna/operator atau alat yang mampu.
-7. Semua media serta file editing disimpan di luar repository.
-8. Revisi naskah final hanya lewat pemicu dan persetujuan pengguna; catatan wajib memuat kutipan, lokasi scene/CAM, opsi, dampak, dan hasil audit ulang.
+R1. Setiap folder konten aktif memiliki satu `task.md`.
+R2. ID task yang masih berlaku adalah T00–T08 dan T16. Jangan membuat ID task untuk produksi media, editing, caption, atau publikasi.
+R3. Setiap pekerjaan pada konten wajib membaca dan menyinkronkan `task.md` sebelum pekerjaan dilanjutkan dan sebelum pekerjaan diakhiri; pembaruan tidak menunggu permintaan khusus pengguna.
+R4. Status, bukti, ringkasan operasional, satu task berikutnya, dan hambatan diperbarui setelah perubahan artefak, audit, revisi, keputusan, kegagalan, atau konfirmasi progres.
+R5. Keberadaan artefak tidak sama dengan kelulusan audit.
+R6. Teks subtitle/caption, bila diperlukan, dapat disiapkan sebagai bagian dari metadata T16. Pemeriksaan sinkronisasi media dilakukan pengguna/operator atau alat yang mampu.
+R7. Semua media serta file editing disimpan di luar repository.
+R8. Revisi naskah final hanya lewat pemicu dan persetujuan pengguna; catatan wajib memuat kutipan, lokasi scene/CAM, opsi, dampak, dan hasil audit ulang.
