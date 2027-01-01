@@ -13,7 +13,7 @@ Buat kode Python Blender Cycles, jalankan langsung di Cloud Shell, dan hasilkan 
 
 1. Periksa konteks percakapan dan lampiran terlebih dahulu. Gunakan `_` yang sedang diberikan atau dibahas pengguna, atau gunakan brief subjek yang ditulis langsung di chat.
 2. Jika file tidak dilampirkan, cari `_` pada folder topik aktif di repository. Gunakan konteks percakapan untuk menentukan folder yang benar; jangan mencari tanpa batas ke seluruh repository. Jika brief subjek sudah cukup dan tidak ada `_` yang relevan, jangan menanyakan path `_`.
-3. Baca isi `_` secara lengkap dan/atau baca brief subjek secara lengkap sebelum menulis kode. Muat Skill Blender dan Skill arahan video yang sesuai dengan jenis kontennya.
+3. Baca isi `_` secara lengkap dan/atau baca brief subjek secara lengkap sebelum menulis kode. Muat Skill Blender, Skill arahan video, dan Skill `review-frame` yang relevan. Wajib juga membaca semua file di `/home/thefarmercompanyba/ai-content-studio/generate-animasi-video` sebagai referensi; catat file yang tidak dapat dibaca dan jangan menganggap folder itu sebagai sumber scene/subjek.
 4. Jangan menanyakan path file atau brief jika sumbernya sudah tersedia di lampiran, konteks, atau folder topik aktif. Jangan meminta pengguna menentukan adegan dan nomor frame jika keduanya dapat dipilih dari arahan.
 5. Jika tidak ada sumber yang dapat diidentifikasi, atau ada beberapa file/brief yang sama-sama mungkin dan konteks tidak menentukan targetnya, tanyakan hanya satu hal yang benar-benar diperlukan. Jangan meminta tiga informasi sekaligus.
 
@@ -92,7 +92,7 @@ Jangan membaca, menelusuri, atau memakai isi file di folder `referensi_github/`.
 
 Sampaikan:
 
-1. Sumber yang dipakai (`_`, brief subjek, atau keduanya), judul/bagian adegan atau subjek yang dipilih, dan alasan singkat pemilihannya.
+1. Sumber yang dipakai (`_`, brief subjek, atau keduanya), judul/bagian adegan atau subjek yang dipilih, alasan singkat pemilihannya, serta daftar file referensi `generate-animasi-video` yang dibaca dan yang tidak dapat dibaca.
 2. Pose/momen atau deskripsi subjek yang akan ditampilkan dalam satu frame.
 3. Kode Python lengkap yang disimpan di `/tmp/kilo2/review-frame/review_frame.py` (dan `/tmp/kilo2/review-frame/render_blender.py` bila dipisah); setiap revisi wajib menyertakan ulang seluruh kode hasil revisi, bukan potongan, patch, atau diff.
 4. Definisi subjek/objek yang dipakai dan asumsi teknis yang ditambahkan jika detail brief tidak lengkap.
