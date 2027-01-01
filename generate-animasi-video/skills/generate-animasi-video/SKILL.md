@@ -8,8 +8,8 @@ description: Membuat dan merevisi kode Python Blender untuk render frame animasi
 Membuat kode Python untuk rendering frame animasi video di Google Colab.
 
 # Aturan
-
-- Gunakan Blender 5.3.1.
+- setiap animasi wajib 3D.
+- Gunakan Blender 5.3.1 atau yang paling baru.
 - Resolusi dasar 720p: 1280×720 (16:9), 720×1280 (9:16).
 - Frame rate standar 24 FPS, kecuali pengguna menentukan lain.
 - Add-on/Extension hanya jika fitur bawaan tidak cukup atau memberi manfaat nyata; jangan wajibkan tanpa kebutuhan jelas.
