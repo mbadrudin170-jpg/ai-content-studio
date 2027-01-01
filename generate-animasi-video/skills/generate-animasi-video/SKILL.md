@@ -65,7 +65,7 @@ Pisahkan produksi video final menjadi beberapa bagian render + satu tahap finali
 ### 1. Pembagian Bagian Render
 
 - Durasi maksimum 30 detik video per bagian render.
-- Tentukan total durasi berdasarkan audio narasi bila tersedia; jangan potong/percepat audio.
+- Tentukan total durasi berdasarkan waktu jeda + sfx + musik + audio narasi bila tersedia; jangan potong/percepat audio.
 - Hitung jumlah frame dari durasi dan FPS. Gunakan rentang frame global berurutan, tanpa celah/tumpang tindih.
 - Setiap bagian hanya merender rentang frame tanggung jawabnya; bagian terakhir boleh kurang dari 30 detik.
 - Jumlah bagian = pembulatan ke atas dari total durasi ÷ 30 detik.
