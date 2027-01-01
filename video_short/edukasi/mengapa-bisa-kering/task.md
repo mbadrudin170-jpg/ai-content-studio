@@ -7,7 +7,7 @@
 - Format: YouTube Shorts mandiri, vertikal 9:16
 - Folder: video_short/edukasi/mengapa-bisa-kering
 - **Peta task aktif:** T00–T08 dan T16. Produksi media, editing, dan publikasi berada di luar peta task.
-- **Terakhir diperbarui:** 30 Desember 2026 (Asia/Jakarta)
+- **Terakhir diperbarui:** 1 Januari 2027 (Asia/Jakarta)
 - **Status keseluruhan:** SELESAI
 - **Task berikutnya:** Tidak ada task dokumen yang tertunda. Pembuatan media, editing, dan publikasi dilakukan terpisah sesuai instruksi pengguna.
 - **Task terhambat:** Tidak ada hambatan dokumen yang tercatat.
@@ -59,7 +59,7 @@ Tidak ada status LULUS atau BELUM DIVERIFIKASI dalam peta task. Status task tida
 - konsep-audio.md — keputusan voice dan arahan pembawaan.
 - naskah-generate-audio/generate-aistudio.md — input TTS utama.
 - naskah-generate-audio/generate-elevenlabs.md — input alternatif.
-- templates/scene-01.md, scene-02.md, scene-03.md, scene-04.md, scene-05.md, scene-06.md — scene, beat, dan shot.
+- arahan-animasi/scene-01.md, scene-02.md, scene-03.md, scene-04.md, scene-05.md, scene-06.md — scene, beat, dan shot.
 - aset-visual.md — shortlist media dan catatan lisensi.
 - caption-draf.md — pemenggalan caption sementara.
 - metadata-publikasi.md — metadata publikasi.
@@ -72,10 +72,7 @@ Produksi media, editing, caption final, dan publikasi dilakukan terpisah sesuai 
 
 ## Catatan sinkronisasi — 30 Desember 2026
 
-- Pindahkan `template/scene-01.md`, `template/scene-02.md`, `template/scene-03.md`, `template/scene-04.md`, `template/scene-05.md`, `template/scene-06.md` ke `templates/` sesuai aturan skill `desain-animasi` (templates: `templates/scene-01.md`, `templates/scene-02.md`, `templates/scene-03.md`, `templates/scene-04.md`, `templates/scene-05.md`, `templates/scene-06.md`).
-- Update referensi di `templates/scene-01.md` hingga `templates/scene-06.md` (baris 3): `00-umum.md` → `templates/00-umum.md`.
-- Update referensi di `task.md` (baris 37-38, 61-64): `template/` → `templates/`.
-- Folder `template/` sekarang kosong dan tidak digunakan; `_` tidak ada di topik ini.
+- Rencana 30 Desember 2026 untuk memindahkan scene ke `templates/` tidak dijalankan. Folder `templates/` tidak ada di konten ini; format scene mengikuti panduan `desain-animasi/templates/scene-01.md`, dan output berada di `arahan-animasi/scene-01.md`–`scene-06.md`.
 
 ## Catatan sinkronisasi — 28 Desember 2026
 

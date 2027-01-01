@@ -154,6 +154,10 @@ Gunakan status: `BELUM DIMULAI`, `SEDANG DIKERJAKAN`, `PERLU AUDIT`, `GAGAL`, `T
 - T05–T08 disiapkan sesuai kebutuhan tanpa audit media sebagai prasyarat produksi.
 - T16 menyiapkan metadata draft dan caption bila diperlukan.
 - Perubahan riset atau naskah diselaraskan pada dokumen turunan yang terdampak.
+- Bila naskah final direvisi setelah arahan dibuat: buka T04 menjadi `PERLU AUDIT`; bila teks ucapan berubah, buka T06 dan siapkan ulang TTS; bila segmen/CAM terdampak, buka T07/T08; perbarui peta, timing, dan task. Status final hanya kembali setelah audit ulang.
+- Bila hanya visual berubah: perbarui T08, periksa T07/T04, lalu perbarui peta/timing/task. Jangan membatalkan seluruh proyek; hanya segmen dan turunannya.
+- Revisi naskah hanya sah bila visual tidak mampu memuat maknanya, ada kesalahan fakta/kontradiksi, atau makna/alar berubah karena kekeliruan naskah. Bila visual masih feasible dan masalahnya aset/waktu/biaya/koneksi, perbaiki visual dulu. Keputusan isi ada di pengguna.
+- Jangan membuat ID task baru untuk produksi media, editing, caption, atau publikasi.
 
 ## Langkah penggunaan
 
@@ -188,3 +192,4 @@ Gunakan status: `BELUM DIMULAI`, `SEDANG DIKERJAKAN`, `PERLU AUDIT`, `GAGAL`, `T
 5. Keberadaan artefak tidak sama dengan kelulusan audit.
 6. Teks subtitle/caption, bila diperlukan, dapat disiapkan sebagai bagian dari metadata T16. Pemeriksaan sinkronisasi media dilakukan pengguna/operator atau alat yang mampu.
 7. Semua media serta file editing disimpan di luar repository.
+8. Revisi naskah final hanya lewat pemicu dan persetujuan pengguna; catatan wajib memuat kutipan, lokasi scene/CAM, opsi, dampak, dan hasil audit ulang.

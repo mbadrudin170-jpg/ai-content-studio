@@ -7,7 +7,7 @@
 - **Format:** YouTube Shorts mandiri, vertikal 9:16, cerita fiksi
 - **Folder:** `video_short/cerita/bagaimana-kalau-aku-bisa-kembali-ke-masa-lalu`
 - **Peta task aktif:** T00–T08 dan T16. Produksi media, editing, dan publikasi berada di luar peta task.
-- **Status keseluruhan:** BERJALAN — naskah masih DRAF; arahan animasi telah memuat umum.md dan scene-01–09 sebagai draf; audit kontinuitas, durasi, dan keputusan pengelolaan uang masih terbuka.
+- **Status keseluruhan:** BERJALAN — naskah masih DRAF; arahan animasi memuat umum.md dan scene-01–09 sebagai draf; keputusan kontinuitas/aset di scene-03/07 sudah ada, tetapi tumpukan uang, area minum, warna, penuaan, dan durasi masih terbuka; audit menyeluruh masih diperlukan.
 - **Task berikutnya:** T08 — meninjau ulang scene-01–09, menyelesaikan keputusan kontinuitas/durasi, lalu merapikan inkonsistensi yang tersisa.
 - **Task terhambat:** T07/T08 menunggu keputusan kontinuitas dan durasi; T05–T06/T16 menunggu naskah final dan voice.
 - **Dibuat:** 2027-01-01
@@ -37,7 +37,7 @@ Status menggambarkan penyelesaian pekerjaan dokumen/keputusan sesuai kriteria sk
 | `T04` | Draf, rekomendasi, dan audit naskah master | **SEDANG DIKERJAKAN** | `naskah.md` status DRAF, 9 segmen, 252 kata narasi; belum final; durasi 60 detik vs perkiraan 80–100 detik perlu keputusan. |
 | `T05` | Konsep audio dan keputusan voice           | **BELUM DIMULAI** | Belum ada `konsep-audio.md` dan keputusan voice. |
 | `T06` | Penyiapan input TTS                       | **BELUM DIMULAI** | Belum ada file input TTS. |
-| `T07` | Penyusunan storyboard | **PERLU AUDIT**   | `scene-01.md`–`scene-09.md` memuat shot/kamera/aksi dan seluruh naskah per scene; perlu audit terhadap naskah/template dan kontinuitas. |
+| `T07` | Penyusunan storyboard | **PERLU AUDIT**   | `scene-01.md`–`scene-09.md` memuat shot/kamera/aksi dan seluruh naskah per scene; perlu audit terhadap naskah dan kontinuitas. |
 | `T08` | Penyusunan arahan animasi/audio            | **SEDANG DIKERJAKAN** | `umum.md` dan `scene-01.md`–`scene-09.md` tersedia; audit dan keputusan kontinuitas/durasi masih terbuka. |
 | `T16` | Metadata publikasi                        | **BELUM DIMULAI** | Belum ada `metadata-publikasi.md`. |
 
@@ -57,7 +57,8 @@ Tidak ada status LULUS atau BELUM DIVERIFIKASI dalam peta task. Status task tida
 
 - **Sinkronisasi awal (1 Januari 2027):** Membuat `task.md` karena folder ini belum punya peta task. Status diturunkan dari kondisi aktual: `naskah.md` DRAF; `arahan-animasi` memuat `umum.md`, `scene-01.md`, dan `scene-02.md`. Scene-03–09 dan `task.md` kemudian ditambahkan sebagai draf; `umum.md`, `scene-01.md`, dan `scene-02.md` tidak diubah.
 - **Keputusan yang sudah terkunci dari riwayat:** karakter pria dewasa dengan ciri khas Indonesia, kaos polos, celana pendek ujung atas lutut, rambut agak panjang tidak melebihi leher; duduk di lantai dengan kaki kiri sila dan lutut kanan naik; tangan kanan sikut/fingers di kening kanan; wajah lurus agak lebih tinggi; HP mati di tangan kiri di atas kemaluan; lantai ubin putih, tembok belakang, tembok kanan ±30 cm, pintu kiri ±2 m, kontrakan tanpa jendela, cahaya siang + soft light/ambient; imajinasi/masa lalu cerah, transisi menghayal; uang Rp100.000; gelembung ikon baju/celana/komponen motor lalu silang merah dan hilang.
-- **Keputusan yang masih terbuka:** meja vs lantai di PERJALANAN dan perpindahan duduk ke meja; HP mati vs aplikasi belanja (draf memakai HP mati + laptop belanja); ponsel vs dompet di PENYESALAN (draf memilih dompet); tabungan amplop vs kotak (draf memakai amplop di scene-03 lalu kotak di scene-04); tumpukan uang vs satu lembar Rp100.000; gelas sebagai properti pembanding; "area meja minum/dapur kecil" di scene-09; nama "catatan keuangan" vs "catatan pengeluaran"; warna baju/celana; penuaan; keterampilan/pengeluaran mendadak spesifik; aktivitas penutup; durasi 60 detik vs 252 kata narasi.
+- **Keputusan yang sudah ada di scene:** meja rendah dan duduk sila di scene-03/07; HP mati plus laptop belanja di scene-03; dompet di scene-07; amplop di scene-03 lalu kotak di scene-04; dua gelas pembanding di scene-03; catatan pengeluaran di scene-08/09; aktivitas menyiapkan minuman sederhana di scene-09.
+- **Keputusan yang masih terbuka:** tumpukan uang vs satu lembar Rp100.000; "area meja minum/dapur kecil" di scene-09; warna baju/celana; penuaan; keterampilan/pengeluaran mendadak spesifik; durasi 60 detik vs 252 kata narasi.
 
 ## Langkah Berikutnya
 
@@ -83,3 +84,6 @@ Tidak ada status LULUS atau BELUM DIVERIFIKASI dalam peta task. Status task tida
 - `scene-03.md`–`scene-09.md` ditambahkan sebagai draf arahan animasi; `umum.md`, `scene-01.md`, dan `scene-02.md` tidak diubah.
 - Status T04, T07, dan T08 mencerminkan naskah DRAF, keberadaan scene-01–09, dan perlunya audit kontinuitas.
 - Keputusan kontinuitas dan durasi masih terbuka; scene-03–09 adalah draf dan harus dikonfirmasi sebelum final.
+- **Keputusan dari scene-03/07 (1 Januari 2027):** meja rendah/duduk sila di scene-03/07; HP mati plus laptop belanja di scene-03; dompet di scene-07; amplop di scene-03 lalu kotak di scene-04; dua gelas pembanding di scene-03; catatan pengeluaran di scene-08/09; aktivitas menyiapkan minuman sederhana di scene-09.
+- **Format catatan:** kutipan naskah; lokasi SCxx/CAM_xx; masalah (tidak didukung/tidak nyambung/kontinuitas/timing); opsi (revisi naskah, revisi visual, pindah/pecah scene, ganjel); keputusan pengguna; file yang berubah; hasil audit.
+- **Status:** keputusan di atas mengklarifikasi scene yang sudah ada; naskah dan scene tidak diubah. T04/T07/T08 tetap sesuai tabel; durasi dan aset lain masih terbuka.

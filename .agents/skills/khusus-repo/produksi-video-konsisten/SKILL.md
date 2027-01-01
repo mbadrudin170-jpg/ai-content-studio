@@ -55,7 +55,7 @@ Setiap topik konten di `video_short/<kategori>/<slug-topik>/` wajib memiliki fol
 - `umum.md` — panduan gaya, palet, karakter, tipografi, audio, dan kontinuitas global bila ada; bila tidak ada, nyatakan konteks global belum tersedia dan jangan mengasumsikan isinya.
 - `scene-01.md` … `scene-NN.md` — arahan per segmen naskah: tujuan, kutipan narasi, elemen yang dianimasikan, posisi tanpa koordinat, shot, timing, resolusi final, konsistensi objek, dan kontinuitas antar-shot.
 
-Folder `arahan-animasi/` adalah standar arahan visual untuk topik `video_short/`. Folder `templates/` dan `template/_` bukan standar konten `video_short/`; jangan membuat salinan duplikat.
+Folder `arahan-animasi/` adalah standar arahan visual untuk topik `video_short/`. Folder `templates/` di dalam skill hanya panduan format, bukan folder produksi; jangan membuat salinan duplikat.
 
 ## Penggunaan standar performa kanal
 
@@ -82,7 +82,7 @@ Caption dapat disusun dari naskah master atau teks TTS sesuai kebutuhan; timing 
 - Format `naskah.md` mengikuti jenis konten: Shorts aktif memakai `Naskah Berstruktur` dengan label fungsi non-ucapan pada baris tersendiri sebelum setiap segmen; video panjang legacy memakai `Peta Struktur Cerita` dan `Naskah TTS`. Pada Shorts, baris label tidak dibacaan dan harus dihapus saat menyusun file provider; jangan masukkan metadata, timestamp, label pembicara, arahan emosi/visual/kamera/musik/efek suara, prompt, catatan produksi/riset, atau tag audio ke narasi. Pada video panjang legacy, heading dan label struktur hanya boleh berada di peta, sedangkan `Naskah TTS` hanya kata-kata yang diucapkan.
 - `_` menampung prinsip gerak, musik latar, ambience, SFX umum, realisasi teknis SFX terikat narasi, sinkronisasi, dan mixing. Pemicu dan posisi presisi SFX yang harus muncul tepat pada kata/frasa tertentu yang diucapkan narator wajib ditentukan di sini. Jangan menaruh arahan audio adegan tersebut di `naskah-generate-audio/`.
 - Arahan video harus menyalin kutipan voice secara persis sebagai penanda sinkronisasi. Tidak ada narasi/dialog/tokoh/lokasi/angka/detail baru yang hanya ada di arahan video.
-- Produksi mengikuti urutan kerja sesuai cakupan permintaan: finalisasi naskah, penyiapan dokumen pendukung, lalu generate dan editing bila diminta. Jangan mengerjakan naskah dan arahan visual bolak-balik selama naskah masih direvisi.
+- Produksi mengikuti urutan kerja sesuai cakupan permintaan: finalisasi naskah, penyiapan dokumen pendukung, lalu generate dan editing bila diminta. Jangan mengerjakan naskah dan arahan visual bolak-balik selama naskah masih direvisi. Pengecualian: naskah final boleh direvisi bila visual tidak mampu memuat maknanya, ada kesalahan fakta/kontradiksi, atau makna/alar berubah karena kekeliruan naskah; revisi harus atas persetujuan pengguna, membuka audit terdampak, dan diselaraskan dengan T04/T06/T07/T08.
 - Fase produksi menandai urutan kerja; ID task kanonis adalah T00–T08 dan T16.
 - Produksi audio dan visual dilakukan sesuai kebutuhan serta instruksi pengguna. Tidak ada verifikasi aset atau audit media sebagai gerbang generate.
 - File input TTS disimpan di `naskah-generate-audio/` sesuai provider yang digunakan.
