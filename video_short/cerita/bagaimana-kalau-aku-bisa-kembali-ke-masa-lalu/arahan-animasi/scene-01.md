@@ -64,3 +64,4 @@ tokoh duduk santai; tatapan menerawang; senyum kecil; efek imajinasi awal; ekspr
 - Efek imajinasi tumbuh di sekitar tokoh dengan kesan menghayal (soft/blur lembut, lingkaran cahaya tipis); warna dunia tetap cerah, tidak bergeser ke abu-abu.
 - Transisi halus (fade/dissolve) dari kenyataan ke imajinasi; tokoh tetap dalam pose yang sama (kaki kiri sila, lutut kanan naik, HP mati di tangan kiri).
 - Masuk scene-02: latar masa lalu tetap cerah, tokoh menerima gaji pertamanya.
+- Saat transisi merenung ke imajinasi, mainkan SFX transisi (misal whoosh/soft riser); audio TTS ditahan/dijeda hingga transisi selesai.

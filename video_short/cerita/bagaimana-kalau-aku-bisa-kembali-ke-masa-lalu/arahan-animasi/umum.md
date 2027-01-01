@@ -23,6 +23,7 @@
 ## Audio dan Suara
 - Musik latar lemah, tidak mengganggu dialog.
 - Efek suara sesuai aksi (kertas tulisan, dompet dibuka).
+- Selama transisi antar-scene, mainkan SFX transisi (misal whoosh), dan audio TTS ditahan/dijeda sampai transisi selesai.
 
 ## Kontinuitas
 - Karakter dan objek sama konsisten di semua scene.
