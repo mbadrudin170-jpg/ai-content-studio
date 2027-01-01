@@ -93,7 +93,7 @@
 - CAM_01: 3,5 detik.
 - CAM_02: 3 detik.
 - CAM_03: 2,5 detik.
-- TTS mengikuti urutan narasi; beri jeda pendek setelah "memang nggak banyak" dan sebelum "pernah juga ada pengeluaran mendadak".
+- TTS mengikuti urutan narasi; beri jeda pendek setelah 'memang nggak banyak' dan sebelum 'pernah juga ada pengeluaran mendadak' (bagian kalimat, bukan baris narasi penuh).
 
 ## Resolusi
 

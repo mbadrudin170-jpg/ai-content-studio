@@ -64,7 +64,7 @@
 
 - Total scene: 4 detik.
 - CAM_01: 4 detik.
-- TTS mengikuti urutan narasi; beri jeda pendek sebelum "beberapa tahun lagi".
+- TTS mengikuti urutan narasi; beri jeda pendek sebelum 'beberapa tahun lagi' (bagian kalimat, bukan baris narasi penuh).
 
 ## Resolusi
 

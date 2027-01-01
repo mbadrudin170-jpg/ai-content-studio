@@ -105,7 +105,7 @@
 - CAM_02: 2 detik.
 - CAM_03: 2 detik.
 - CAM_04: 1,5 detik.
-- TTS mengikuti urutan narasi; beri jeda pendek sebelum CAM_02 untuk penekanan "langsung".
+- TTS mengikuti urutan narasi; beri jeda pendek sebelum CAM_02 untuk penekanan 'langsung' (bagian kalimat, bukan baris narasi penuh).
 
 ## Resolusi
 

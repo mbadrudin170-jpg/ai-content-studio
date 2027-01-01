@@ -71,7 +71,7 @@
 - Total scene: 7 detik.
 - CAM_01: 3,5 detik.
 - CAM_02: 3,5 detik.
-- TTS mengikuti urutan narasi; beri jeda pendek setelah "dulu aku memang sering menghabiskan uang".
+- TTS mengikuti urutan narasi; beri jeda pendek setelah 'dulu aku memang sering menghabiskan uang' (bagian kalimat, bukan baris narasi penuh).
 
 ## Resolusi
 

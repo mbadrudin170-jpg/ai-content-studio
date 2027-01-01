@@ -10,7 +10,7 @@
 
 - `CAHAYA_IMAJINASI` dan `EFFECT_IMAJINASI` di `KONTRAKAN` yang sama; palet cerah, tidak memudar; bukan ruang baru.
 - `TOKOH_PRIA` menerima gaji pertama berupa `UANG_RP100K` (30 lembar Rp100.000, total 3 juta, tanpa koin) di tangan; wajah senang, lalu tersenyum lebar.
-- Potongan flashback cepat untuk "dulu..." tetap dalam `KONTRAKAN` yang sama atau potongan memori abstrak tanpa bangunan baru.
+- Potongan flashback cepat untuk bagian 'dulu...' tetap dalam `KONTRAKAN` yang sama atau potongan memori abstrak tanpa bangunan baru.
 - `BUBBLE_THINKING` di atas kepala `TOKOH_PRIA` berisi ikon baju, celana, komponen motor; ukuran disesuaikan agar terlihat di kamera.
 - `TOKOH_PRIA` menahan diri dari menghabiskan semua uang dan menyisihkan sebagian.
 

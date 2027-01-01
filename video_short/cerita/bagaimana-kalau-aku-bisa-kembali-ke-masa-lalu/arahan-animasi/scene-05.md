@@ -93,7 +93,7 @@
 - CAM_01: 3 detik.
 - CAM_02: 3 detik.
 - CAM_03: 2 detik.
-- TTS mengikuti urutan narasi; beri jeda pendek sebelum "rasanya pasti jauh lebih tenang".
+- TTS mengikuti urutan narasi; beri jeda pendek sebelum 'rasanya pasti jauh lebih tenang' (bagian kalimat, bukan baris narasi penuh).
 
 ## Resolusi
 

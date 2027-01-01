@@ -74,7 +74,7 @@
 - Total scene: 5 detik.
 - CAM_01: 2 detik.
 - CAM_02: 3 detik.
-- TTS mengikuti urutan narasi; beri jeda pendek setelah "eh...".
+- TTS mengikuti urutan narasi; beri jeda pendek setelah 'eh...' (bagian kalimat, bukan baris narasi penuh).
 
 ## Resolusi
 

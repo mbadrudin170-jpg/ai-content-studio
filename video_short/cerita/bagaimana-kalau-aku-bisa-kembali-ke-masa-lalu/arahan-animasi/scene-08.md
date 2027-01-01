@@ -75,7 +75,7 @@
 - Total scene: 7 detik.
 - CAM_01: 3,5 detik.
 - CAM_02: 3,5 detik.
-- TTS mengikuti urutan narasi; beri jeda pendek setelah "kan?".
+- TTS mengikuti urutan narasi; beri jeda pendek setelah 'kan?' (bagian kalimat, bukan baris narasi penuh).
 
 ## Resolusi
 
