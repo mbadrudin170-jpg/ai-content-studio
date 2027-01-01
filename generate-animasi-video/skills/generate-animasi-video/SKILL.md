@@ -102,78 +102,101 @@ Satu tahap khusus **Finalisasi Video** setelah seluruh bagian render selesai.
 ## Teknik Pembuatan Objek
 
 ### 1. Hard Surface Modeling
+
 Mesin, turbin, generator, kendaraan, senjata fiksi, perkakas, komponen industri.
 
 ### 2. Sculpting
+
 Batu, kayu, patung, tanah, bentuk organik, permukaan tidak beraturan.
 
 ### 3. Geometry Nodes
+
 Pagar, kabel, rantai, baut, pola berulang.
 
 ### 4. Modeling Produk
+
 Meja, kursi, lemari, botol, gelas, elektronik, peralatan rumah tangga.
 
 ## Teknik Pembuatan Tulang Manusia
 
 ### 1. Skeletal Modeling
+
 Struktur tulang manusia: tengkorak, tulang belakang, rusuk, panggul, tangan, kaki.
 
 ### 2. Anatomical Modeling
+
 Struktur anatomi agar posisi dan proporsi tulang sesuai anatomi manusia.
 
 ### 3. Weight Painting
+
 Pengaruh tiap tulang terhadap permukaan tubuh saat karakter bergerak.
 
 ### 4. Skinning
+
 Hubungkan mesh tubuh dengan struktur tulang agar tubuh mengikuti gerakan tulang.
 
 ### 5. Inverse Kinematics (IK)
+
 Gerakan anggota tubuh melalui kontrol pada titik tertentu (tangan, kaki).
 
 ## Teknik Pembuatan Objek Benda
 
 ### 1. Polygon Modeling
+
 Bentuk dasar dari vertex, edge, face.
 
 ### 2. Hard Surface Modeling
+
 Objek keras dengan permukaan dan detail mekanis.
 
 ### 3. Sculpting
+
 Detail organik dan permukaan tidak beraturan.
 
 ### 4. Boolean Modeling
+
 Lubang, rongga, potongan geometris.
 
 ### 5. Procedural Modeling
+
 Bentuk berdasarkan parameter dan aturan matematis.
 
 ### 6. Geometry Nodes
+
 Buat, susun, atur geometri secara prosedural.
 
 ### 7. Retopology
+
 Susun ulang topologi mesh agar lebih teratur.
 
 ## Teknik Pemberian Tampilan Objek
 
 ### 8. UV Mapping
+
 Petakan permukaan 3D ke koordinat 2D.
 
 ### 9. Texturing
+
 Warna, pola, detail permukaan.
 
 ### 10. Material Shading
+
 Sifat visual material: logam, kaca, kayu, plastik.
 
 ## Teknik Pengaturan Gerakan Objek
 
 ### 11. Mechanical Rigging
+
 Sistem penggerak bagian objek yang bergerak.
 
 ### 12. Constraint-Based Motion
+
 Hubungan dan batasan gerak antarbagian objek.
 
 ### 13. Physics Simulation
+
 Perilaku fisik: gravitasi, tumbukan, deformasi.
 
 ### 14. Keyframe Animation
+
 Perubahan posisi, rotasi, skala objek dari waktu ke waktu.
