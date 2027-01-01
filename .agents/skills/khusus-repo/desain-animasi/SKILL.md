@@ -5,6 +5,7 @@ description: Panduan membuat arahan animasi untuk kode Python Blender Cycles (Go
 
 - `desain-animasi/templates` berisi template arahan animasi (contoh: `video_short/edukasi/mengapa-bisa-kering/arahan-animasi/scene-01.md` hingga scene terakhir). Ikuti format file tersebut; jangan terlalu detail, cukup agar Claude sesuai keinginan pengguna dan menyesuaikan kemampuannya untuk hasil maksimal.
 - Tujuan: arahan animasi untuk Claude menghasilkan kode Python yang dirender Blender Cycles di Google Colab.
+- animasi harus 3D, 720p.
 - Setiap naskah wajib terdaftar di `arahan-animasi`; elemen yang tidak didefinisikan menyebabkan hasil salah/tidak sesuai.
 - Setiap frasa/kata yang perlu animasi khusus wajib didefinisikan (contoh: naskah "kamu mau kemana?" → animasi kamera zoom ke Andi yang sedang bertanya). Animasi harus sesuai alur naskah.
 - Objek yang sama harus konsisten di setiap shot, beat, dan scene (contoh: rumah Andi merah di scene 1 dan scene 5), kecuali naskah menyatakan perbedaan. Cek inkonsistensi; jika ditemukan, beritahu pengguna dengan saran perbaikan animasi atau naskah; keputusan ada di pengguna.
