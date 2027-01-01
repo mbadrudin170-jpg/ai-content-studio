@@ -31,6 +31,7 @@
 - `TOKOH_PRIA` dengan `POSISI_DUDUK_SILA`: tengah layar, duduk di lantai di `KONTRAKAN` yang sama dengan scene-01, dengan postur konsisten (kaki kiri sila, lutut kanan naik), kedalaman scene ditegaskan.
 - `UANG_RP100K`: tumpukan 30 lembar Rp100.000, total 3 juta, di tangan `TOKOH_PRIA` di depan dan sedikit ke atas; tanpa koin; konsisten di CAM_01 dan CAM_03.
 - `CAHAYA_IMAJINASI`/`EFFECT_IMAJINASI`: sekitar tokoh atau sebagai overlay latar, palet cerah; bentuk `KONTRAKAN` tetap sama.
+- `LANTAI_UBIN` dan `KONTRAKAN`: sama dengan scene-01; lantai ubin putih dan ruang tanpa jendela tetap.
 - `BUBBLE_THINKING`: di atas kepala `TOKOH_PRIA`, berisi ikon baju (1), celana (2), komponen motor (3), ukuran bervariasi agar terbaca di kamera.
 - Kamera: depan tokoh, tingkat mata, gerakan dalam ruang 3D.
 
@@ -70,6 +71,7 @@
 
 - **`TOKOH_PRIA`:** warna kulit khas orang Indonesia, baju kaos polos sederhana, celana pendek dengan ujung di atas lutut, rambut agak panjang namun tidak melebihi leher; palet imajinasi/masa lalu cerah; `KONTRAKAN` sama dengan scene-01.
 - **`UANG_RP100K`:** 30 lembar Rp100.000, total 3 juta; warna kertas, bentuk lembaran; tanpa koin; konsisten di CAM_01 dan CAM_03.
+- **`LANTAI_UBIN`:** ubin kotak putih, permukaan rata, material keramik, sama dengan scene-01.
 - **`CAHAYA_IMAJINASI`/`EFFECT_IMAJINASI`:** cerah, halus, volume lemah.
 - **`BUBBLE_THINKING`:** ikon baju (1), celana (2), komponen motor (3), di atas kepala `TOKOH_PRIA`, ukuran bervariasi agar terbaca di kamera; di CAM_03 diberi tanda silang merah tebal lalu hilang.
 
