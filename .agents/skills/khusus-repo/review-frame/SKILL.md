@@ -1,7 +1,7 @@
 ---
 name: review-frame
 description: >-
-  Wajib dibaca saat membuat, meninjau, atau memperbaiki satu frame statis Blender Cycles untuk review dari `_` atau brief subjek di chat di Cloud Shell. Sebelum menulis kode, wajib membaca semua file di `/home/thefarmercompanyba/ai-content-studio/generate-animasi-video` sebagai referensi dan menerapkan bagian yang relevan. Skill ini mengatur pemilihan satu adegan/subjek, scene minimal, render 360p dengan rasio 9:16 atau 16:9, Blender 5.3.1, CPU fallback, verifikasi output di folder kerja proyek `/tmp/kilo2/review-frame/`, dan penyalinan `review_frame.png` ke root repository. Hasilnya satu frame review yang dapat diperiksa, bukan video, rangkaian frame, atau bukti animasi. Bukan untuk menulis naskah, arahan, TTS, riset, atau produksi video penuh; jangan memakai Colab, Drive, `/content`, atau file `.blend`.
+  Wajib dibaca saat membuat, meninjau, atau memperbaiki satu frame statis Blender Cycles untuk review dari `_` atau brief subjek di chat di Cloud Shell. Sebelum menulis kode, wajib membaca semua file di `/home/thefarmercompanyba/ai-content-studio/generate-animasi-video` sebagai referensi dan menerapkan bagian yang relevan, serta mencari informasi di web mengenai rendering. Skill ini mengatur pemilihan satu adegan/subjek, scene minimal, render 360p dengan rasio 9:16 atau 16:9, Blender 5.3.1, CPU fallback, verifikasi output di folder kerja proyek `/tmp/kilo2/review-frame/`, dan penyalinan `review_frame.png` ke root repository. Hasilnya satu frame review yang dapat diperiksa, bukan video, rangkaian frame, atau bukti animasi. Bukan untuk menulis naskah, arahan, TTS, atau produksi video penuh; riset web hanya untuk technical rendering, bukan riset konten. Jangan memakai Colab, Drive, `/content`, atau file `.blend`.
 metadata:
   scope: khusus-repo
   category: video-production
@@ -84,10 +84,25 @@ Tidak dipakai untuk satu frame review:
 
 Jika file referensi tidak dapat dibaca, sampaikan dan hentikan penulisan kode sampai tersedia.
 
+## Riset web rendering
+
+Sebelum menulis skrip atau menjalankan render, wajib mencari informasi di web mengenai rendering yang relevan: Blender 5.3.1 dan Cycles, resolusi 360p, rasio 9:16/16:9, samples/denoise/color management, `World`/`sky_type`, output PNG, serta batasan Cloud Shell. Wajib:
+
+1. Gunakan pencarian web untuk menemukan URL, lalu buka halaman yang relevan; jangan hanya menyimpulkan dari hasil pencarian.
+2. Utamakan dokumentasi resmi dan sumber primer Blender; gunakan sumber sekunder tepercaya untuk konteks atau verifikasi silang.
+3. Buka setiap sumber yang dipakai. Catat judul, penerbit, tanggal publikasi/pembaruan, URL, dan tanggal akses.
+4. Pisahkan klaim terverifikasi, perlu konteks, dan belum terverifikasi. Jangan menganggap hasil pencarian, cuplikan, atau ringkasan sebagai bukti isi halaman.
+5. Jika sumber gagal dibuka, bertentangan, atau tidak memadai, tandai belum terverifikasi dan tanyakan satu hal yang benar-benar diperlukan; jangan menebak atau memakai angka/API tanpa dasar.
+6. Periksa kompatibilitas kode yang diambil atau disesuaikan dengan Blender 5.3.1 dan kondisi Cloud Shell; jangan menyalin kode tanpa verifikasi.
+7. Sebutkan topik riset, sumber yang berhasil dibuka, dan klaim yang belum terverifikasi di output.
+
+Riset web ini hanya untuk technical rendering; bukan riset konten, fakta video, atau penulisan naskah. Jika akses web tidak tersedia, sampaikan dan jangan mengklaim riset web selesai; tanyakan apakah melanjutkan dengan pengetahuan terbatas.
+
 ## Prasyarat dan gerbang
 
 - Blender 5.3.1 ada di `/tmp/kilo2/review-frame/blender-5.3.1-linux-x64/blender`, atau dapat diunduh dan diekstrak ke folder itu dari URL resmi `https://download.blender.org/release/Blender5.3/blender-5.3.1-linux-x64.tar.xz`. Jika executable 5.3.1 sudah ada, lewati unduhan dan jangan mengunduh ulang. Jangan memakai versi lain tanpa keputusan pengguna.
 - Semua file di `/home/thefarmercompanyba/ai-content-studio/generate-animasi-video` dapat diakses dan dibaca; jika ada yang tidak dapat dibaca, jelaskan dan hentikan bagian yang bergantung padanya.
+- Akses web tersedia untuk pencarian dan pembacaan sumber; jika tidak, sampaikan dan jangan mengklaim riset web selesai.
 - Proses berjalan di Cloud Shell melalui terminal. Jangan memakai Google Colab, `google.colab`, `/content`, mount Google Drive, atau `IPython`.
 - Folder kerja dan root repository dapat ditulis. Root repository ditentukan dengan `git rev-parse --show-toplevel`; bila tidak tersedia, gunakan direktori kerja.
 - Cloud Shell umumnya tidak menyiapkan GPU. Cek `nvidia-smi`; gunakan GPU bila tersedia dan stabil, jika tidak ada atau gagal pakai CPU dan jangan hentikan proses.
@@ -115,7 +130,7 @@ Jika file referensi tidak dapat dibaca, sampaikan dan hentikan penulisan kode sa
 
 ## Alur kerja
 
-1. Baca konteks, skill relevan, dan semua file di `/home/thefarmercompanyba/ai-content-studio/generate-animasi-video` sebagai referensi, satu per satu; catat file yang tidak dapat dibaca. Tentukan sumber (`_`, brief, atau keduanya), satu adegan/subjek, pose/momen, dan asumsi teknis.
+1. Baca konteks, skill relevan, dan semua file di `/home/thefarmercompanyba/ai-content-studio/generate-animasi-video` sebagai referensi, satu per satu; catat file yang tidak dapat dibaca. Lakukan riset web mengenai rendering dan catat topik, sumber, dan status verifikasi. Tentukan sumber (`_`, brief, atau keduanya), satu adegan/subjek, pose/momen, dan asumsi teknis.
 2. Siapkan lingkungan: buat folder kerja, cek/unduh/ekstrak Blender 5.3.1, verifikasi versi, cek GPU, dan pilih CPU/GPU.
 3. Tulis skrip Python lengkap: bersihkan scene, set unit/collections, buat material dan subjek sesuai arahan, pasang kamera/lampu/world, atur render dan path, render sekali, lalu verifikasi output. Sertakan `print` pada tiap tahap penting. Setiap revisi menyimpan ulang seluruh skrip di folder kerja, bukan potongan, patch, atau diff.
 4. Jalankan Blender headless, mis. `blender -b --python /tmp/kilo2/review-frame/review_frame.py`, dan tangkap stdout/stderr untuk debugging. Jangan hanya memakai `subprocess.run(check=True)`.
@@ -127,7 +142,7 @@ Jika file referensi tidak dapat dibaca, sampaikan dan hentikan penulisan kode sa
 
 Sampaikan:
 
-1. Sumber yang dipakai (`_`, brief subjek, atau keduanya), judul/bagian adegan atau subjek yang dipilih, alasan singkat pemilihannya, serta daftar file referensi `generate-animasi-video` yang dibaca dan yang tidak dapat dibaca.
+1. Sumber yang dipakai (`_`, brief subjek, atau keduanya), judul/bagian adegan atau subjek yang dipilih, alasan singkat pemilihannya, daftar file referensi `generate-animasi-video` yang dibaca dan yang tidak dapat dibaca, topik riset web rendering, serta sumber web yang berhasil atau tidak dapat dibuka.
 2. Pose/momen atau deskripsi subjek yang akan ditampilkan dalam satu frame.
 3. Path skrip Python yang disimpan di `/tmp/kilo2/review-frame/review_frame.py` (dan `/tmp/kilo2/review-frame/render_blender.py` bila dipisah) dan hasil eksekusinya; kode tidak ditampilkan di chat.
 4. Definisi subjek/objek yang dipakai dan asumsi teknis yang ditambahkan jika detail brief tidak lengkap.
@@ -147,6 +162,8 @@ Kode Python disimpan dan dijalankan di Cloud Shell, tidak ditampilkan di chat. J
 - Membaca sebagian file `generate-animasi-video` tanpa menyebutkan file yang tidak dapat diakses.
 - Menganggap folder `generate-animasi-video` sebagai sumber scene/subjek atau menggantikan `_`/brief.
 - Menjalankan pipeline animasi 4 bagian, finalisasi FFmpeg, resolusi 720p/1080p, 24 FPS, atau pola nama frame untuk satu frame review.
+- Mengandalkan pengetahuan umum, hasil pencarian, atau cuplikan tanpa membuka/memeriksa sumber web.
+- Melakukan riset web lalu tidak mencantumkan topik, sumber, dan status verifikasi.
 - Menambah detail cerita, karakter, objek, tulisan, atau dekorasi yang tidak ada di arahan.
 - Mengklaim kesesuaian visual hanya dari keberadaan file atau ukuran lebih dari 0 bytes.
 - Menyalin file parsial, menghapus isi repository, atau mengubah `_`.
@@ -173,4 +190,5 @@ Kode Python disimpan dan dijalankan di Cloud Shell, tidak ditampilkan di chat. J
 - Wajib membaca semua file di `/home/thefarmercompanyba/ai-content-studio/generate-animasi-video` sebelum menulis kode; jika ada yang tidak dapat dibaca, sampaikan dan hentikan bagian yang bergantung.
 - Folder `generate-animasi-video` bukan sumber scene/subjek; hanya referensi pola/teknik.
 - Baca semua file `generate-animasi-video` satu per satu dan terapkan bagian yang relevan, termasuk gerbang karakter manusia ke `references/orang.md`; jangan memakai pipeline animasi, resolusi 720p/1080p, 24 FPS, atau pola nama frame untuk satu frame review.
+- Wajib mencari informasi di web mengenai rendering sebelum menulis kode; cantumkan topik, sumber yang dibuka, dan status verifikasi.
 - Skill ini wajib terdaftar di `.agents/rules/skill_index/khusus-repo.md` dengan deskripsi sama; perubahan name/description/path wajib memperbarui indeks.
