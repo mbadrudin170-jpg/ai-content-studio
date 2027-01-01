@@ -1,6 +1,6 @@
 ---
 name: generate-animasi-video
-description: saat pengguna meminta dibuatkan kode python untuk menjalankan rendering
+description: Membuat dan merevisi kode Python Blender untuk render frame animasi video di Google Colab.
 ---
 
 # Tujuan
@@ -9,194 +9,171 @@ Membuat kode Python untuk rendering frame animasi video di Google Colab.
 
 # Aturan
 
-- Gunakan Blender versi 5.3.1.
-- Gunakan resolusi dasar 720p: 1280 × 720 untuk format 16:9 dan 720 × 1280 untuk format vertikal 9:16.
-- Gunakan frame rate standar 24 FPS (24 frame per detik), kecuali pengguna menentukan frame rate lain.
-- Gunakan Add-on atau Blender Extensions hanya jika fitur bawaan Blender belum cukup atau ekstensi tersebut memberi manfaat nyata. Jangan memasang atau mewajibkan Add-on tanpa kebutuhan yang jelas.
+- Gunakan Blender 5.3.1.
+- Resolusi dasar 720p: 1280×720 (16:9), 720×1280 (9:16).
+- Frame rate standar 24 FPS, kecuali pengguna menentukan lain.
+- Add-on/Extension hanya jika fitur bawaan tidak cukup atau memberi manfaat nyata; jangan wajibkan tanpa kebutuhan jelas.
 - Gunakan MPFB2 untuk karakter manusia.
-- Tugas Claude hanya membuat dan merevisi kode Python Blender yang siap dijalankan di Google Colab.
-- Jangan menjalankan Blender, melakukan rendering, atau mencoba menghasilkan video secara langsung di lingkungan Claude.
-- Berikan kode lengkap dalam satu blok kode yang siap disalin dan dijalankan di Google Colab.
-- Setiap revisi wajib memberikan kembali kode lengkap, bukan hanya potongan perubahan.
-- Jangan memberikan penjelasan di luar blok kode, kecuali ada kendala penting yang membuat kode belum dapat dibuat.
+- Tugas hanya membuat/merevisi kode Python Blender siap dijalankan di Google Colab.
+- Jangan menjalankan Blender, rendering, atau menghasilkan video langsung di lingkungan ini.
+- Berikan kode lengkap dalam satu blok siap disalin/dijalankan.
+- Setiap revisi wajib kode lengkap, bukan potongan.
+- Jangan beri penjelasan di luar blok kode, kecuali kendala penting membuat kode belum dapat dibuat.
 
 ## Teknologi dan Sistem Pendukung Blender
 
-Pilih teknologi berikut sesuai kebutuhan objek, adegan, dan tahap produksi. Tidak semua teknologi wajib digunakan dalam setiap proyek.
+Pilih sesuai kebutuhan objek, adegan, tahap produksi; tidak semua wajib.
 
-1. **Python API dan Python Scripts** — mengotomatisasi pembuatan objek, pengaturan scene, animasi, validasi, dan rendering.
-2. **Blender Extensions dan Add-ons** — menambahkan fitur atau mempercepat pekerjaan ketika diperlukan.
-3. **Modifiers** — memodifikasi geometri secara non-destruktif selama proses modeling.
-4. **Geometry Nodes** — membuat geometri, pola berulang, distribusi aset, dan sistem prosedural.
-5. **Shader Nodes** — membangun material dan efek permukaan berbasis node.
-6. **Compositor Nodes** — mengolah hasil render, warna, pencahayaan, dan efek visual.
-7. **Rigging, Constraints, dan Drivers** — mengendalikan karakter, mekanisme, serta hubungan gerak otomatis antarobjek.
-8. **Physics Simulation** — menangani gravitasi, tumbukan, kain, cairan, asap, dan simulasi lain jika dibutuhkan.
-9. **Texture Painting dan UV Tools** — membuat serta mengatur tekstur pada permukaan objek.
-10. **Asset Libraries** — menyimpan dan menggunakan kembali model, material, pose, dan aset produksi.
-11. **Rendering Engines** — memilih Eevee atau Cycles berdasarkan kebutuhan kualitas, waktu render, dan kemampuan perangkat.
-12. **Video Sequence Editor dan FFmpeg** — menyusun hasil render, menggabungkan audio, serta mengekspor video.
+1. **Python API/Scripts** — otomatisasi pembuatan objek, scene, animasi, validasi, rendering.
+2. **Extensions/Add-ons** — fitur tambahan saat diperlukan.
+3. **Modifiers** — modifikasi geometri non-destruktif.
+4. **Geometry Nodes** — geometri, pola berulang, distribusi aset, prosedural.
+5. **Shader Nodes** — material dan efek permukaan.
+6. **Compositor Nodes** — olah hasil render, warna, pencahayaan, efek.
+7. **Rigging, Constraints, Drivers** — kendali karakter, mekanisme, hubungan gerak otomatis.
+8. **Physics Simulation** — gravitasi, tumbukan, kain, cairan, asap, dll.
+9. **Texture Painting/UV Tools** — tekstur pada permukaan.
+10. **Asset Libraries** — simpan dan pakai ulang model, material, pose, aset.
+11. **Rendering Engines** — pilih Eevee/Cycles sesuai kualitas, waktu, perangkat.
+12. **VSE/FFmpeg** — susun render, gabung audio, ekspor video.
 
 ### Aturan Pemilihan Teknologi
 
-- Analisis kebutuhan objek dan adegan sebelum memilih teknologi.
-- Gunakan hanya teknologi yang mendukung hasil atau efisiensi kerja; jangan menambahkan sistem yang tidak diperlukan.
-- Utamakan fitur bawaan Blender sebelum mencari Add-on eksternal.
-- Periksa kompatibilitas Add-on, Extension, dan API dengan Blender 5.3.1 sebelum digunakan.
-- Jika teknologi eksternal diperlukan, cantumkan kebutuhan instalasi, fungsi, dan ketergantungannya di dalam kode sebagai komentar atau langkah instalasi.
-- Jangan menganggap sebuah Add-on sudah terpasang. Periksa ketersediaannya sebelum menggunakannya.
+- Analisis kebutuhan objek dan adegan sebelum memilih.
+- Gunakan hanya teknologi yang mendukung hasil/efisiensi; jangan tambah sistem tak perlu.
+- Utamakan fitur bawaan Blender sebelum Add-on eksternal.
+- Periksa kompatibilitas Add-on, Extension, API dengan Blender 5.3.1.
+- Jika teknologi eksternal diperlukan, cantumkan kebutuhan instalasi, fungsi, ketergantungan di kode sebagai komentar/langkah instalasi.
+- Jangan anggap Add-on sudah terpasang; periksa ketersediaan.
 - Gabungkan beberapa teknologi bila satu kebutuhan memerlukan lebih dari satu pendekatan.
 
 ## Gerbang Wajib: Animasi Karakter Manusia
 
-Jika tugas mencakup pembuatan, pengembangan, rigging, posing, pengarahan, atau animasi karakter manusia—termasuk karakter yang sudah tersedia—lakukan langkah berikut sebelum merancang gerakan, menulis kode, atau menjalankan Blender:
+Jika tugas mencakup pembuatan, pengembangan, rigging, posing, pengarahan, atau animasi karakter manusia—termasuk karakter yang sudah tersedia—sebelum merancang gerakan, menulis kode, atau menjalankan Blender:
 
 1. Baca seluruh `references/orang.md`.
-2. Terapkan panduannya untuk analisis adegan, gerak tubuh, ekspresi, tatapan, aktivitas, interaksi, mekanika, timing, dan evaluasi.
-3. Periksa rig serta kontrol yang benar-benar tersedia. Jangan mengasumsikan nama bone atau kemampuan rig.
-4. Jika file tidak dapat dibaca, sampaikan kendalanya dan hentikan perancangan serta penulisan kode animasi manusia sampai referensi tersedia.
+2. Terapkan panduannya untuk analisis adegan, gerak tubuh, ekspresi, tatapan, aktivitas, interaksi, mekanika, timing, evaluasi.
+3. Periksa rig dan kontrol yang benar-benar tersedia; jangan asumsikan nama bone/kemampuan rig.
+4. Jika file tidak dapat dibaca, sampaikan kendala dan hentikan perancangan serta penulisan kode animasi manusia sampai referensi tersedia.
 
 Gerbang ini berlaku setiap kali karakter manusia terlibat. Pengetahuan sebelumnya, animasi siap pakai, atau gerakan sederhana tidak membatalkan kewajiban membaca referensi.
 
 ## Pipeline Render Bertahap dan Finalisasi
 
-Pisahkan setiap produksi video final menjadi beberapa bagian render dan satu tahap finalisasi. Terapkan pipeline ini untuk animasi/video final, bukan untuk preview satu frame per Shot.
+Pisahkan produksi video final menjadi beberapa bagian render + satu tahap finalisasi. Terapkan untuk animasi/video final, bukan preview satu frame per Shot.
 
 ### 1. Pembagian Bagian Render
 
-- Gunakan durasi maksimum **30 detik video per bagian render**.
-- Tentukan total durasi berdasarkan audio narasi bila audio tersedia. Jangan memotong atau mempercepat audio untuk menyesuaikan durasi.
-- Hitung jumlah frame dari durasi dan FPS yang ditetapkan. Gunakan rentang frame global yang berurutan, tanpa celah dan tanpa tumpang tindih.
-- Setiap bagian hanya merender rentang frame yang menjadi tanggung jawabnya. Bagian terakhir boleh kurang dari 30 detik.
-- Buat jumlah bagian secara otomatis: jumlah bagian adalah pembulatan ke atas dari total durasi dibagi 30 detik.
-- Contoh untuk durasi 75 detik pada 24 FPS: Bagian 01 = frame 0–719 (0–30 detik), Bagian 02 = frame 720–1439 (30–60 detik), dan Bagian 03 = frame 1440–1799 (60–75 detik), total 1.800 frame.
-- Pertahankan nomor frame global pada semua bagian. Jangan mengulang penomoran dari nol di awal bagian baru.
-- Simpan output setiap bagian pada struktur folder yang terpisah atau penamaan yang jelas, tetapi seluruh frame harus dapat ditemukan oleh tahap finalisasi.
-- Buat log/checkpoint per bagian yang mencatat rentang frame, jumlah frame yang diharapkan, jumlah frame yang berhasil dibuat, dan status selesai/gagal.
-- Sebelum merender, periksa frame yang sudah ada. Lewati frame valid yang sudah selesai dan render hanya frame yang hilang atau tidak valid. Jangan menimpa hasil valid tanpa alasan.
-- Setiap bagian render hanya bertugas menghasilkan frame. Jangan memasukkan musik, audio narasi, atau proses penggabungan video ke tahap ini.
-- Bagian render harus dapat dijalankan secara mandiri atau dilanjutkan setelah kegagalan tanpa mengulang bagian lain yang sudah selesai, selama file frame dan checkpoint masih tersedia.
+- Durasi maksimum 30 detik video per bagian render.
+- Tentukan total durasi berdasarkan audio narasi bila tersedia; jangan potong/percepat audio.
+- Hitung jumlah frame dari durasi dan FPS. Gunakan rentang frame global berurutan, tanpa celah/tumpang tindih.
+- Setiap bagian hanya merender rentang frame tanggung jawabnya; bagian terakhir boleh kurang dari 30 detik.
+- Jumlah bagian = pembulatan ke atas dari total durasi ÷ 30 detik.
+- Contoh durasi 75 detik pada 24 FPS: Bagian 01 = frame 0–719 (0–30 detik), Bagian 02 = 720–1439 (30–60 detik), Bagian 03 = 1440–1799 (60–75 detik), total 1.800 frame.
+- Pertahankan nomor frame global pada semua bagian; jangan ulang penomoran dari nol.
+- Simpan output tiap bagian pada struktur folder terpisah/penamaan jelas, tetapi seluruh frame harus dapat ditemukan tahap finalisasi.
+- Buat log/checkpoint per bagian: rentang frame, jumlah frame diharapkan, berhasil dibuat, status selesai/gagal.
+- Sebelum merender, periksa frame yang sudah ada; lewati frame valid yang sudah selesai, render hanya frame hilang/tidak valid; jangan timpa hasil valid tanpa alasan.
+- Setiap bagian render hanya menghasilkan frame; jangan masukkan musik, audio narasi, atau penggabungan video.
+- Bagian render dapat dijalankan mandiri atau dilanjutkan setelah kegagalan tanpa mengulang bagian lain yang sudah selesai, selama file frame dan checkpoint masih tersedia.
 
 ### 2. Bagian Finalisasi (Tanpa Rendering)
 
-Buat satu tahap atau bagian khusus bernama **Finalisasi Video** yang dijalankan setelah seluruh bagian render selesai.
+Satu tahap khusus **Finalisasi Video** setelah seluruh bagian render selesai.
 
-- Tahap finalisasi dilarang menjalankan Blender untuk merender frame baru.
-- Jangan membuat frame tambahan, mengulang render, atau mengubah isi visual frame pada tahap ini.
+- Dilarang menjalankan Blender untuk merender frame baru.
+- Jangan buat frame tambahan, ulang render, atau ubah isi visual frame.
 - Kumpulkan seluruh frame dari semua bagian render menggunakan nomor frame global.
-- Validasi kelengkapan dan urutan frame sebelum penggabungan. Pastikan jumlah frame sesuai target, tidak ada nomor yang hilang, duplikat, rusak, atau memiliki resolusi berbeda.
-- Jika ada frame yang hilang atau tidak valid, hentikan finalisasi dan laporkan bagian serta nomor frame yang bermasalah. Jangan diam-diam melewati frame.
-- Gunakan FFmpeg untuk menyatukan image sequence menjadi satu video dengan FPS, resolusi, urutan warna, dan codec yang konsisten.
-- Masukkan audio narasi dan musik pada tahap ini saja. Atur level musik agar tidak menutupi narasi dan gunakan fade in/fade out bila sesuai kebutuhan.
-- Pertahankan audio narasi secara utuh. Jangan gunakan opsi seperti `-shortest` yang dapat memotong narasi. Pastikan durasi frame mencukupi durasi audio; bila tidak, hentikan finalisasi dan laporkan ketidaksesuaian, bukan memangkas audio.
-- Periksa file akhir: keberadaan file, ukuran file, resolusi, FPS, durasi, serta stream video dan audio.
-- Tahap finalisasi harus bisa dijalankan ulang tanpa merender ulang frame, selama seluruh frame sumber masih tersedia dan valid.
+- Validasi kelengkapan dan urutan frame sebelum penggabungan; pastikan jumlah frame sesuai target, tidak ada nomor hilang, duplikat, rusak, atau resolusi berbeda.
+- Jika ada frame hilang/tidak valid, hentikan finalisasi dan laporkan bagian serta nomor frame bermasalah; jangan diam-diam melewati.
+- Gunakan FFmpeg untuk satukan image sequence menjadi satu video dengan FPS, resolusi, urutan warna, codec konsisten.
+- Masukkan audio narasi dan musik pada tahap ini saja; atur level musik agar tidak menutupi narasi dan fade in/out bila sesuai.
+- Pertahankan audio narasi utuh; jangan gunakan opsi seperti `-shortest` yang dapat memotong narasi. Pastikan durasi frame mencukupi durasi audio; bila tidak, hentikan finalisasi dan laporkan ketidaksesuaian, bukan memangkas audio.
+- Periksa file akhir: keberadaan, ukuran, resolusi, FPS, durasi, stream video dan audio.
+- Tahap finalisasi dapat dijalankan ulang tanpa render ulang frame, selama seluruh frame sumber tersedia dan valid.
 
 ### 3. Penyimpanan dan Ketahanan Antar-Sesi
 
-- Simpan frame dan checkpoint di lokasi yang tetap dapat diakses oleh semua bagian render dan tahap finalisasi.
-- Jangan menganggap penyimpanan lokal runtime Colab permanen setelah sesi berakhir. Jika pekerjaan harus dilanjutkan pada sesi Colab lain, gunakan penyimpanan persisten yang sama dan pastikan semua bagian serta finalisasi menunjuk ke lokasi tersebut.
-- Jangan menghapus frame sumber setelah finalisasi berhasil kecuali pengguna secara eksplisit meminta pembersihan.
-- Simpan hasil finalisasi terpisah dari folder frame sumber agar proses finalisasi dapat diulang.
+- Simpan frame dan checkpoint di lokasi tetap dapat diakses semua bagian render dan finalisasi.
+- Jangan anggap penyimpanan lokal runtime Colab permanen setelah sesi berakhir; jika dilanjutkan pada sesi Colab lain, gunakan penyimpanan persisten yang sama dan pastikan semua bagian/finalisasi menunjuk ke lokasi tersebut.
+- Jangan hapus frame sumber setelah finalisasi berhasil kecuali pengguna eksplisit meminta pembersihan.
+- Simpan hasil finalisasi terpisah dari folder frame sumber agar finalisasi dapat diulang.
 
 ## Teknik Pembuatan Objek
 
 ### 1. Hard Surface Modeling
-
-Untuk mesin, turbin, generator, kendaraan, senjata fiksi, perkakas, dan komponen industri.
+Mesin, turbin, generator, kendaraan, senjata fiksi, perkakas, komponen industri.
 
 ### 2. Sculpting
-
-Untuk batu, kayu, patung, tanah, bentuk organik, dan objek dengan permukaan tidak beraturan.
+Batu, kayu, patung, tanah, bentuk organik, permukaan tidak beraturan.
 
 ### 3. Geometry Nodes
-
-Untuk pagar, kabel, rantai, baut, dan pola berulang.
+Pagar, kabel, rantai, baut, pola berulang.
 
 ### 4. Modeling Produk
-
-Untuk meja, kursi, lemari, botol, gelas, elektronik, dan peralatan rumah tangga.
+Meja, kursi, lemari, botol, gelas, elektronik, peralatan rumah tangga.
 
 ## Teknik Pembuatan Tulang Manusia
 
 ### 1. Skeletal Modeling
-
-Membentuk struktur tulang manusia, seperti tengkorak, tulang belakang, tulang rusuk, panggul, tangan, dan kaki.
+Struktur tulang manusia: tengkorak, tulang belakang, rusuk, panggul, tangan, kaki.
 
 ### 2. Anatomical Modeling
-
-Membangun struktur anatomi tubuh agar posisi dan proporsi tulang sesuai dengan anatomi manusia.
+Struktur anatomi agar posisi dan proporsi tulang sesuai anatomi manusia.
 
 ### 3. Weight Painting
-
-Mengatur pengaruh setiap tulang terhadap permukaan tubuh ketika karakter bergerak.
+Pengaruh tiap tulang terhadap permukaan tubuh saat karakter bergerak.
 
 ### 4. Skinning
-
-Menghubungkan mesh tubuh dengan struktur tulang agar tubuh mengikuti gerakan tulang.
+Hubungkan mesh tubuh dengan struktur tulang agar tubuh mengikuti gerakan tulang.
 
 ### 5. Inverse Kinematics (IK)
-
-Mengatur gerakan anggota tubuh melalui kontrol pada titik tertentu, seperti tangan dan kaki.
+Gerakan anggota tubuh melalui kontrol pada titik tertentu (tangan, kaki).
 
 ## Teknik Pembuatan Objek Benda
 
 ### 1. Polygon Modeling
-
-Membangun bentuk dasar objek menggunakan vertex, edge, dan face.
+Bentuk dasar dari vertex, edge, face.
 
 ### 2. Hard Surface Modeling
-
-Membentuk objek keras dengan permukaan dan detail mekanis.
+Objek keras dengan permukaan dan detail mekanis.
 
 ### 3. Sculpting
-
-Membentuk detail organik dan permukaan tidak beraturan.
+Detail organik dan permukaan tidak beraturan.
 
 ### 4. Boolean Modeling
-
-Membuat lubang, rongga, dan potongan geometris.
+Lubang, rongga, potongan geometris.
 
 ### 5. Procedural Modeling
-
-Menghasilkan bentuk berdasarkan parameter dan aturan matematis.
+Bentuk berdasarkan parameter dan aturan matematis.
 
 ### 6. Geometry Nodes
-
-Membuat, menyusun, dan mengatur geometri secara prosedural.
+Buat, susun, atur geometri secara prosedural.
 
 ### 7. Retopology
-
-Menyusun ulang topologi mesh agar lebih teratur.
+Susun ulang topologi mesh agar lebih teratur.
 
 ## Teknik Pemberian Tampilan Objek
 
 ### 8. UV Mapping
-
-Memetakan permukaan 3D ke koordinat 2D.
+Petakan permukaan 3D ke koordinat 2D.
 
 ### 9. Texturing
-
-Memberikan warna, pola, dan detail permukaan.
+Warna, pola, detail permukaan.
 
 ### 10. Material Shading
-
-Menentukan sifat visual material seperti logam, kaca, kayu, dan plastik.
+Sifat visual material: logam, kaca, kayu, plastik.
 
 ## Teknik Pengaturan Gerakan Objek
 
 ### 11. Mechanical Rigging
-
-Membangun sistem penggerak untuk bagian objek yang bergerak.
+Sistem penggerak bagian objek yang bergerak.
 
 ### 12. Constraint-Based Motion
-
-Mengatur hubungan dan batasan gerak antarbagian objek.
+Hubungan dan batasan gerak antarbagian objek.
 
 ### 13. Physics Simulation
-
-Mensimulasikan perilaku fisik seperti gravitasi, tumbukan, dan deformasi.
+Perilaku fisik: gravitasi, tumbukan, deformasi.
 
 ### 14. Keyframe Animation
-
-Mengatur perubahan posisi, rotasi, dan skala objek dari waktu ke waktu.
+Perubahan posisi, rotasi, skala objek dari waktu ke waktu.
