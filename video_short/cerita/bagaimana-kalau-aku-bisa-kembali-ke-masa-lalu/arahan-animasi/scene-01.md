@@ -21,6 +21,8 @@ tokoh duduk santai; tatapan menerawang; senyum kecil; efek imajinasi awal; ekspr
 - HP: mati, dipegang tangan kiri, di atas kemaluan tokoh.
 - Lantai: kramik kotak (ubin persegi) warna putih, permukaan rata.
 - Tembok: langsung di belakang tokoh.
+- Kontrakan: ruang kecil tempat tokoh duduk, sederhana, tanpa jendela.
+- Cahaya: siang hari, tanpa jendela, ditambah soft light/ambient buatan di dalam ruang.
 
 ## Shot
 
