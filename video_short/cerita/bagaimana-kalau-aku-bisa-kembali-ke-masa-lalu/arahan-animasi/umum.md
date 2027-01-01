@@ -65,7 +65,7 @@ Ekspresi umum: penasaran, senang, serius, tenang sesuai adegan. Ekspresi spesifi
 
 | ID | Definisi | Tetap | Boleh berubah / state |
 |---|---|---|---|
-| `KONTRAKAN` | Ruang kecil tanpa jendela; pintu kiri sekitar 2 m; tembok kanan sekitar 30 cm | Bentuk, laot, dimensi, posisi pintu | Suasana dan pencahayaan kenyataan/imajinasi, bukan arsitektur. Varian warna dinding, misalnya merah, hanya jika ada alasan dan didefinisikan sebagai ID terpisah. |
+| `KONTRAKAN` | Ruang kecil tanpa jendela; pintu kiri sekitar 2 m; tembok kanan sekitar 30 cm | Bentuk, luas, dimensi, posisi pintu | Suasana dan pencahayaan kenyataan/imajinasi, bukan arsitektur. Varian warna dinding, misalnya merah, hanya jika ada alasan dan didefinisikan sebagai ID terpisah. |
 | `LANTAI_UBIN` | Ubin kotak putih, permukaan rata, material keramik | Warna dan bentuk ubin, permukaan | - |
 | `CAHAYA_KENYATAAN` | Siang hari, cerah, soft light/ambient, tanpa jendela | Kondisi dasar | Intensitas boleh berubah halus |
 | `CAHAYA_IMAJINASI` | Cerah, soft/blur lembut, lingkaran cahaya tipis, tidak memudar | Kesan imajinasi | Intensitas dan efek boleh berubah; jangan memudar |
@@ -117,7 +117,7 @@ Ekspresi umum: penasaran, senang, serius, tenang sesuai adegan. Ekspresi spesifi
 ## 8. Kontinuitas
 
 - Tokoh, pakaian, kontrakan, lantai, dan properti konsisten.
-- Kontrakan: bentuk, laot, dan dimensi sama; yang berubah adalah suasana dan pencahayaan imajinasi, bukan arsitektur bangunan.
+- Kontrakan: bentuk, luas, dan dimensi sama; yang berubah adalah suasana dan pencahayaan imajinasi, bukan arsitektur bangunan.
 - Posisi duduk: tokoh duduk di lantai di samping meja rendah; meja tetap sebagai permukaan untuk uang, laptop, gelas, dan catatan.
 - Pose duduk dan berdiri adalah state berbeda; identitas tokoh tetap.
 - Uang: 30 lembar kertas Rp100.000, total 3 juta, tanpa koin; uang hanya berpindah, tidak muncul tambahan.
