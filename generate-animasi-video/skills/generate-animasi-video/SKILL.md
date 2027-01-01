@@ -8,6 +8,7 @@ description: Membuat dan merevisi kode Python Blender untuk render frame animasi
 Membuat kode Python untuk rendering frame animasi video di Google Colab.
 
 # Aturan
+
 - setiap animasi wajib 3D.
 - Gunakan Blender 5.3.1 atau yang paling baru.
 - Resolusi dasar 720p: 1280×720 (16:9), 720×1280 (9:16).
@@ -91,6 +92,7 @@ Satu tahap khusus **Finalisasi Video** setelah seluruh bagian render selesai.
 - Pertahankan audio narasi utuh; jangan gunakan opsi seperti `-shortest` yang dapat memotong narasi. Pastikan durasi frame mencukupi durasi audio; bila tidak, hentikan finalisasi dan laporkan ketidaksesuaian, bukan memangkas audio.
 - Periksa file akhir: keberadaan, ukuran, resolusi, FPS, durasi, stream video dan audio.
 - Tahap finalisasi dapat dijalankan ulang tanpa render ulang frame, selama seluruh frame sumber tersedia dan valid.
+- selalu buat detail yang belum di definisikan pengguna.
 
 ### 3. Penyimpanan dan Ketahanan Antar-Sesi
 
