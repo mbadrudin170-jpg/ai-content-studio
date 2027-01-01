@@ -17,7 +17,10 @@ Membuat kode Python untuk rendering frame animasi video di Google Colab.
 - Gunakan MPFB2 untuk karakter manusia.
 - Tugas hanya membuat/merevisi kode Python Blender siap dijalankan di Google Colab.
 - Jangan menjalankan Blender, rendering, atau menghasilkan video langsung di lingkungan ini, dan jangan mengeksekusi kode yang dihasilkan.
-- Berikan kode lengkap dalam satu blok siap disalin/dijalankan. Bila pekerjaan dipecah per bagian, berikan seluruh isi notebook tiap bagian, bukan potongan.
+- Setiap kode yang dihasilkan wajib menggunakan **Sculpting**, **Tekstur**, dan **Rigging**, bukan hanya salah satu atau keduanya.
+- Setiap kode yang dihasilkan wajib menggunakan **Subsurface Scattering (SSS)**.
+- Nama file frame wajib memakai judul konten dalam snake_case, pola `<judul_konten>_<nomor_frame>.png` dengan nomor empat digit dan awal `0000`, contoh `air_sedang_krering_0000.png`; urutan berlanjut sampai frame terakhir tanpa celah atau duplikat.
+- Berikan kode lengkap dalam satu blok siap disalin/dijalankan. Bila pekerjaan dipecah per bagian, berikan seluruh isi notebook tiap bagian dan tahap finalisasi, bukan potongan.
 - Setiap revisi wajib kode lengkap, bukan potongan.
 - Jangan beri penjelasan di luar blok kode, kecuali kendala penting membuat kode belum dapat dibuat.
 
@@ -73,7 +76,7 @@ Bagian ini merujuk pada kebutuhan kode yang dihasilkan dan dijalankan pengguna d
 - Jumlah bagian = pembulatan ke atas dari total durasi ÷ 30 detik.
 - Contoh durasi 75 detik pada 24 FPS: Bagian 01 = frame 0–719 (0–30 detik), Bagian 02 = 720–1439 (30–60 detik), Bagian 03 = 1440–1799 (60–75 detik), total 1.800 frame.
 - Nomor frame global dipertahankan pada semua bagian; jangan ulang penomoran dari nol.
-- Output tiap bagian disimpan pada struktur folder terpisah/penamaan jelas, tetapi seluruh frame harus dapat ditemukan tahap finalisasi.
+- Output tiap bagian disimpan pada struktur folder terpisah dengan nama memakai judul konten sesuai pola di atas, tetapi seluruh frame harus dapat ditemukan tahap finalisasi.
 - Kode wajib membuat log/checkpoint per bagian: rentang frame, jumlah frame diharapkan, berhasil dibuat, status selesai/gagal.
 - Sebelum merender, kode memeriksa frame yang sudah ada; melewati frame valid yang sudah selesai dan hanya merender frame hilang/tidak valid; jangan menimpa hasil valid tanpa alasan.
 - Setiap bagian render hanya menghasilkan frame; jangan memasukkan musik, audio narasi, atau penggabungan video.
@@ -81,7 +84,7 @@ Bagian ini merujuk pada kebutuhan kode yang dihasilkan dan dijalankan pengguna d
 
 ### 2. Kebutuhan Tahap Finalisasi (Tanpa Render Frame Baru)
 
-Satu tahap khusus **Finalisasi Video** setelah seluruh bagian render selesai, dijalankan di Colab setelah kesiapan frame.
+Satu tahap khusus **Finalisasi Video** setelah seluruh bagian render selesai, disajikan sebagai file notebook `.ipynb` tersendiri di Google Colab dan dijalankan setelah kesiapan frame.
 
 - Kode finalisasi tidak memanggil Blender untuk merender frame baru.
 - Tidak membuat frame tambahan, mengulang render, atau mengubah isi visual frame.
@@ -99,7 +102,7 @@ Satu tahap khusus **Finalisasi Video** setelah seluruh bagian render selesai, di
 
 Kode dan prosedur yang dijalankan di Colab wajib:
 
-- Menyimpan frame, checkpoint, dan notebook tiap bagian di lokasi tetap dapat diakses semua bagian render dan finalisasi.
+- Menyimpan frame, checkpoint, dan notebook tiap bagian serta notebook finalisasi di lokasi tetap dapat diakses semua bagian render dan finalisasi.
 - Tidak menganggap penyimpanan lokal runtime Colab permanen setelah sesi berakhir; bila dilanjutkan pada sesi Colab lain, memakai penyimpanan persisten yang sama dan memastikan semua bagian/finalisasi menunjuk ke lokasi tersebut.
 - Tidak menghapus frame sumber setelah finalisasi berhasil kecuali pengguna eksplisit meminta pembersihan.
 - Menyimpan hasil finalisasi terpisah dari folder frame sumber agar finalisasi dapat diulang.
