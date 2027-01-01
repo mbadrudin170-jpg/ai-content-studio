@@ -1,33 +1,27 @@
 # Arahan Animasi Umum
 
 ## Gaya Animasi
-
 - Animasi 3D sederhana, render Blender Cycles via Google Colab.
 - Transisi antar scene halus (fade-in/fade-out).
 - Kecepatan menyesuaikan durasi dialog per scene (YouTube Shorts, maksimal 60 detik total).
 
 ## Palet Warna
-
 - Imajinasi/masa lalu: biru tua dan abu-abu.
 - Kenyataan: warna cerah.
 - Aksen: kuning muda untuk uang/tabungan, hijau untuk pertumbuhan.
 
 ## Karakter Utama
-
 - Pria dewasa, pakaian kasual sederhana.
 - Ekspresi sesuai adegan: penasaran, senang, serius, tenang.
 
 ## Tipografi dan Teks Layar
-
 - Font sans-serif, mudah dibaca di layar ponsel vertikal.
 - Maksimal 6 kata per layar, tidak menutupi wajah karakter.
 
 ## Audio dan Suara
-
 - Musik latar lemah, tidak mengganggu dialog.
 - Efek suara sesuai aksi (kertas tulisan, dompet dibuka).
 
 ## Kontinuitas
-
-- Karakter dan objek sama harus konsisten di semua scene.
+- Karakter dan objek sama konsisten di semua scene.
 - Tidak menambahkan elemen visual di luar naskah.
