@@ -10,7 +10,7 @@
 - {{ELEMEN_2}}
 - {{ELEMEN_3}}
 
-## Kata Kunci Referensi Visual
+## Kata Kunci Referensi Visual (rujukan gaya, bukan prompt pencarian gambar)
 
 - {{KATA_KUNCI_1}}
 - {{KATA_KUNCI_2}}
@@ -44,6 +44,18 @@
 - **Jenis shot:** {{WIDE/MEDIUM/CLOSE-UP/LAINNYA}}
 - **Gerakan kamera:** {{GERAKAN_KAMERA}}
 - **Aksi visual:** {{APA_YANG_TERJADI_DALAM_FRAME}}
+
+## Timing dan Durasi
+
+- Durasi scene: {{DURASI_SCENE_DETIK}} detik
+- Durasi shot: {{DURASI_SHOT_DETIK}} detik
+- Dasar timing: {{DURASI_SUARA_FINAL | ASUMSI_YANG_DICEK}}
+- Transisi: {{TRANSISI_ANTAR_SHOT}}
+
+## Resolusi
+
+- Resolusi final: 720p vertikal 9:16 (1280×720)
+- Keterangan: 360p hanya untuk frame statis review, bukan animasi final.
 
 ## Konsistensi Objek
 

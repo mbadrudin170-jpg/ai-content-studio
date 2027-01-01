@@ -1,15 +1,76 @@
 ---
 name: desain-animasi
-description: Panduan membuat arahan animasi untuk kode Python Blender Cycles (Google Colab) berdasarkan naskah.
+description: Gunakan saat menyusun, meninjau, atau merevisi arahan animasi 3D untuk kode Python Blender Cycles di Google Colab berdasarkan naskah voice-over YouTube Shorts atau video legacy, misalnya menambah scene, memperbaiki konsistensi karakter, atau meninjau timing. Skill ini memetakan naskah ke scene dan shot, menetapkan elemen yang dianimasikan, posisi tanpa koordinat, konsistensi objek/warna/material lintas scene, kata kunci referensi visual, serta timing dan resolusi final 720p. Wajib dibaca bersama naskah final dan berkas umum.md bila ada; keluaran berupa format scene yang siap dipakai untuk menghasilkan kode animasi, bukan kode render sendiri. Skill ini tidak menulis kode Python, tidak mengubah naskah, dan tidak menghasilkan media biner.
+metadata:
+  scope: khusus-repo
+  category: video-production
 ---
 
-- `desain-animasi/templates` berisi template arahan animasi (contoh: `video_short/edukasi/mengapa-bisa-kering/arahan-animasi/scene-01.md` hingga scene terakhir). Ikuti format file tersebut; jangan terlalu detail, cukup agar Claude sesuai keinginan pengguna dan menyesuaikan kemampuannya untuk hasil maksimal.
-- Tujuan: arahan animasi untuk Claude menghasilkan kode Python yang dirender Blender Cycles di Google Colab.
-- animasi harus 3D, 720p.
-- Setiap naskah wajib terdaftar di `arahan-animasi`; elemen yang tidak didefinisikan menyebabkan hasil salah/tidak sesuai.
-- Setiap frasa/kata yang perlu animasi khusus wajib didefinisikan (contoh: naskah "kamu mau kemana?" → animasi kamera zoom ke Andi yang sedang bertanya). Animasi harus sesuai alur naskah.
-- Objek yang sama harus konsisten di setiap shot, beat, dan scene (contoh: rumah Andi merah di scene 1 dan scene 5), kecuali naskah menyatakan perbedaan. Cek inkonsistensi; jika ditemukan, beritahu pengguna dengan saran perbaikan animasi atau naskah; keputusan ada di pengguna.
-- Sertakan kata kunci pencarian gambar agar definisi gambar sesuai aslinya.
-- Tidak perlu koordinat; cukup jelaskan posisi (misal di bawah, atas).
-- Setiap file scene harus mengikuti format `desain-animasi/templates/scene-01.md`.
-- Bagian shot wajib menyertakan seluruh naskah per kamera (contoh: naskah "kopi itu enak" → Cam_01 naskah "kopi" animasi menampilkan satu cangkir kopi; Cam_02 naskah "itu enak" animasi menampilkan orang meminum kopi). Jangan hanya sebagian naskah, agar bagian tanpa shot tidak blank. Jangan masukkan semua naskah dalam satu kamera; pisah per kamera jika tiap naskah butuh shot berbeda.
+# Desain Animasi
+
+## Pemicu penggunaan
+
+- Membuat arahan animasi baru untuk scene atau segmen naskah.
+- Meninjau atau merevisi arahan animasi yang sudah ada.
+- Memeriksa konsistensi objek, posisi, kamera, timing, dan resolusi antar scene.
+- Menentukan apa yang perlu dianimasikan untuk frasa atau kejadian tertentu di naskah.
+
+## Tujuan
+
+Memberi arahan visual yang lengkap, konsisten, dan dapat dipakai untuk menghasilkan kode Python Blender Cycles di Google Colab, tanpa menulis kode render sendiri dan tanpa menambah narasi di luar naskah.
+
+## Sumber dan batas
+
+- `naskah.md` final adalah sumber tunggal kata ucapan dan aksi yang diucapkan. Kutipan harus persis; jangan menambah narasi, fakta, tokoh, lokasi, atau elemen visual yang tidak ada di naskah.
+- `arahan-animasi/umum.md` bila ada adalah sumber gaya, palet, karakter, tipografi, audio, dan kontinuitas global. Bila tidak ada, jangan mengasumsikan isinya; nyatakan bahwa konteks global belum tersedia.
+- `task.md` hanya konteks progres, bukan sumber visual.
+- `kode-animasi` untuk kode animasi; `render-blender-colab` untuk satu frame statis review; `generate-video` untuk orkestrasi media. Skill ini hanya menulis arahan.
+- Animasi final wajib 3D dan resolusi 720p vertikal 9:16 (1280×720) untuk Shorts. Resolusi 360p hanya untuk pengecekan frame statis, bukan final.
+- Tidak memakai koordinat; jelaskan posisi relatif, misalnya di bawah, atas, tengah, kiri, atau kanan.
+
+## Format yang dipakai
+
+- Setiap scene mengikuti `templates/scene-01.md`, ditambah blok `## Timing dan Durasi` dan `## Resolusi`.
+- Satu file per segmen atau naskah. Jika satu segmen punya beberapa shot, gunakan `CAM_01`, `CAM_02`, dan seterusnya dalam satu scene. Jangan masukkan seluruh naskah ke satu kamera; pisah per kamera bila tiap naskah butuh shot berbeda.
+- Setiap shot memuat kutipan naskah yang tepat dan aksi visual yang membayarkan kutipan itu. Contoh: naskah "kopi itu enak" → `CAM_01` menampilkan satu cangkir kopi; `CAM_02` menampilkan orang meminum kopi.
+- Setiap segmen naskah final wajib punya arahan di folder `arahan-animasi`. Segmen tanpa scene harus ditandai eksplisit; jangan diisi dengan visual yang tidak ada di naskah.
+
+## Langkah
+
+1. Baca `naskah.md` final, semua `scene-*.md` yang ada, `umum.md` bila ada, dan `task.md` bila relevan.
+2. Petakan setiap segmen naskah ke scene atau CAM; tandai segmen tanpa scene dan shot tanpa narasi.
+3. Tentukan elemen, kata kunci referensi visual, posisi, fokus, jenis shot, gerakan kamera, dan aksi visual.
+4. Isi konsistensi objek tentang warna, bentuk, dan material, lalu kontinuitas antar-shot dan antar-scene.
+5. Tambahkan timing, durasi, dan resolusi final 720p. Dasar timing harus jelas: durasi suara final atau asumsi yang dicek.
+6. Cek inkonsistensi. Jika ditemukan, beri saran perbaikan animasi atau naskah; jangan mengubah naskah atau scene tanpa persetujuan pengguna. Keputusan ada di pengguna.
+7. Verifikasi cakupan naskah, format, konsistensi, timing, resolusi, dan batas kode/render. Laporkan mana yang terbukti, diasumsikan, dan belum diuji.
+
+## Yang tidak dilakukan
+
+- Tidak menulis kode Python atau Blender, membuat script render, atau menghasilkan media biner.
+- Tidak mengubah `naskah.md`, `umum.md`, atau scene produksi tanpa persetujuan eksplisit.
+- Tidak menambah elemen visual, tokoh, lokasi, angka, atau aksi yang tidak ada di naskah.
+- Tidak memakai koordinat atau mengklaim 360p sebagai resolusi final.
+- Tidak meniru prompt pencarian gambar sebagai instruksi Blender; kata kunci hanya rujukan gaya dan referensi visual.
+
+## Aturan wajib
+
+- [ ] `naskah.md` final dan `umum.md` bila ada sudah dibaca.
+- [ ] Setiap segmen naskah punya scene atau CAM, atau ditandai belum punya.
+- [ ] Kutipan naskah persis dan seluruh naskah per kamera terpetakan.
+- [ ] Objek konsisten dalam warna, bentuk, dan material.
+- [ ] Posisi relatif, tanpa koordinat.
+- [ ] Kata kunci referensi visual adalah rujukan gaya, bukan prompt image search.
+- [ ] Timing, durasi, dan resolusi final 720p ada, dengan dasar timing jelas.
+- [ ] Inkonsistensi dilaporkan dengan saran; keputusan ada di pengguna.
+- [ ] Tidak ada perubahan naskah atau file tanpa persetujuan.
+- [ ] Tidak ada kode render, media biner, atau perubahan di luar ruang lingkup.
+
+## Verifikasi akhir
+
+- [ ] Cakupan naskah lengkap: tidak ada segmen tanpa penanganan.
+- [ ] Format scene sesuai template, termasuk timing dan resolusi.
+- [ ] Konsistensi lintas scene dapat diaudit dari deskripsi objek.
+- [ ] Dasar timing dan resolusi final disebut.
+- [ ] Batas kode dan render ditegaskan.
+- [ ] Hasil dilaporkan sebagai terbukti, diasumsikan, atau belum diuji.
