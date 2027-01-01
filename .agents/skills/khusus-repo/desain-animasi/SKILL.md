@@ -25,7 +25,7 @@ Memberi arahan visual yang lengkap, konsisten, dan dapat dipakai untuk menghasil
 - `arahan-animasi/umum.md` bila ada adalah sumber gaya, palet, karakter, tipografi, audio, dan kontinuitas global. Bila tidak ada, jangan mengasumsikan isinya; nyatakan bahwa konteks global belum tersedia.
 - `task.md` hanya konteks progres, bukan sumber visual.
 - `kode-animasi` untuk kode animasi; `render-blender-colab` untuk satu frame statis review; `generate-video` untuk orkestrasi media. Skill ini hanya menulis arahan.
-- Animasi final wajib 3D dan resolusi 720p vertikal 9:16 (1280×720) untuk Shorts. Resolusi 360p hanya untuk pengecekan frame statis, bukan final.
+- Animasi final wajib 3D dan resolusi 720p vertikal 9:16 (720×1280) untuk Shorts. Resolusi 360p hanya untuk pengecekan frame statis, bukan final.
 - Tidak memakai koordinat; jelaskan posisi relatif, misalnya di bawah, atas, tengah, kiri, atau kanan.
 
 ## Format yang dipakai

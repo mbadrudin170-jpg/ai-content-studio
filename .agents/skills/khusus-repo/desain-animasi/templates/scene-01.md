@@ -54,7 +54,7 @@
 
 ## Resolusi
 
-- Resolusi final: 720p vertikal 9:16 (1280×720)
+- Resolusi final: 720p vertikal 9:16 (720×1280)
 - Keterangan: 360p hanya untuk frame statis review, bukan animasi final.
 
 ## Konsistensi Objek
