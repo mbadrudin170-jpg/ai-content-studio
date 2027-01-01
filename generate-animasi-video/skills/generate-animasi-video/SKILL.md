@@ -18,6 +18,7 @@ Membuat kode Python untuk rendering frame animasi video di Google Colab.
 - Tugas hanya membuat/merevisi kode Python Blender siap dijalankan di Google Colab.
 - Jangan menjalankan Blender, rendering, atau menghasilkan video langsung di lingkungan ini, dan jangan mengeksekusi kode yang dihasilkan.
 - Setiap kode yang dihasilkan wajib menggunakan **Sculpting**, **Tekstur**, dan **Rigging**, bukan hanya salah satu atau keduanya.
+- Setiap kode yang dihasilkan wajib memeriksa ketersediaan GPU lebih dahulu; bila GPU tidak tersedia, kode tetap dijalankan dengan CPU.
 - Setiap kode yang dihasilkan wajib menggunakan **Subsurface Scattering (SSS)**.
 - Nama file frame wajib memakai judul konten dalam snake_case, pola `<judul_konten>_<nomor_frame>.png` dengan nomor empat digit dan awal `0000`, contoh `air_sedang_krering_0000.png`; urutan berlanjut sampai frame terakhir tanpa celah atau duplikat.
 - Berikan kode lengkap dalam satu blok siap disalin/dijalankan. Bila pekerjaan dipecah per bagian, berikan seluruh isi notebook tiap bagian dan tahap finalisasi, bukan potongan.
@@ -76,9 +77,12 @@ Bagian ini merujuk pada kebutuhan kode yang dihasilkan dan dijalankan pengguna d
 - Jumlah bagian = pembulatan ke atas dari total durasi ÷ 30 detik.
 - Contoh durasi 75 detik pada 24 FPS: Bagian 01 = frame 0–719 (0–30 detik), Bagian 02 = 720–1439 (30–60 detik), Bagian 03 = 1440–1799 (60–75 detik), total 1.800 frame.
 - Nomor frame global dipertahankan pada semua bagian; jangan ulang penomoran dari nol.
-- Output tiap bagian disimpan pada struktur folder terpisah dengan nama memakai judul konten sesuai pola di atas, tetapi seluruh frame harus dapat ditemukan tahap finalisasi.
+- Output tiap bagian disimpan di folder terpisah `<judul_konten>_bagian<angka>`, misalnya `konten_bagian1` dan `konten_bagian2`, dengan file frame mengikuti pola nama di atas. Folder final `<judul_konten>_final` dipakai untuk tahap finalisasi dan hasil video. Seluruh frame harus dapat ditemukan tahap finalisasi.
 - Kode wajib membuat log/checkpoint per bagian: rentang frame, jumlah frame diharapkan, berhasil dibuat, status selesai/gagal.
-- Sebelum merender, kode memeriksa frame yang sudah ada; melewati frame valid yang sudah selesai dan hanya merender frame hilang/tidak valid; jangan menimpa hasil valid tanpa alasan.
+- Sebelum merender, kode memeriksa apakah file frame tujuan sudah ada.
+- Bila file ada, kode wajib memeriksa header PNG dan mendecode seluruh isinya; bila keduanya valid, frame dilewati dan tidak dirender ulang.
+- Bila file hilang, header tidak valid, atau decode gagal, kode menghapus file tersebut lalu menrender ulang.
+- File frame yang valid tidak boleh ditimpa tanpa alasan.
 - Setiap bagian render hanya menghasilkan frame; jangan memasukkan musik, audio narasi, atau penggabungan video.
 - Bagian render dapat dijalankan mandiri atau dilanjutkan setelah kegagalan tanpa mengulang bagian lain yang sudah selesai, selama file frame dan checkpoint tersedia.
 
@@ -102,10 +106,10 @@ Satu tahap khusus **Finalisasi Video** setelah seluruh bagian render selesai, di
 
 Kode dan prosedur yang dijalankan di Colab wajib:
 
-- Menyimpan frame, checkpoint, dan notebook tiap bagian serta notebook finalisasi di lokasi tetap dapat diakses semua bagian render dan finalisasi.
+- Menyimpan frame per bagian di folder `<judul_konten>_bagian<angka>`, serta checkpoint dan notebook tiap bagian serta notebook finalisasi di lokasi tetap dapat diakses semua bagian render dan finalisasi.
 - Tidak menganggap penyimpanan lokal runtime Colab permanen setelah sesi berakhir; bila dilanjutkan pada sesi Colab lain, memakai penyimpanan persisten yang sama dan memastikan semua bagian/finalisasi menunjuk ke lokasi tersebut.
 - Tidak menghapus frame sumber setelah finalisasi berhasil kecuali pengguna eksplisit meminta pembersihan.
-- Menyimpan hasil finalisasi terpisah dari folder frame sumber agar finalisasi dapat diulang.
+- Menyimpan hasil finalisasi dan video akhir di folder `<judul_konten>_final`, terpisah dari folder frame sumber, agar finalisasi dapat diulang.
 
 ## Teknik Pembuatan Objek
 
