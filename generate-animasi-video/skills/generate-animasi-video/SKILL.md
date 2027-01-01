@@ -11,7 +11,7 @@ Membuat kode Python untuk rendering frame animasi video di Google Colab.
 
 - setiap animasi wajib 3D.
 - Gunakan Blender 5.3.1 atau yang paling baru.
-- Resolusi dasar 720p: 1280×720 (16:9), 720×1280 (9:16).
+- Resolusi: Shorts 720×1280 (9:16, 720p); video biasa 1920×1080 (16:9, 1080p).
 - Frame rate standar 24 FPS, kecuali pengguna menentukan lain.
 - Add-on/Extension hanya jika fitur bawaan tidak cukup atau memberi manfaat nyata; jangan wajibkan tanpa kebutuhan jelas.
 - Gunakan MPFB2 untuk karakter manusia.
@@ -20,6 +20,9 @@ Membuat kode Python untuk rendering frame animasi video di Google Colab.
 - Setiap kode yang dihasilkan wajib menggunakan **Sculpting**, **Tekstur**, dan **Rigging**, bukan hanya salah satu atau keduanya.
 - Setiap kode yang dihasilkan wajib memeriksa ketersediaan GPU lebih dahulu; bila GPU tidak tersedia, kode tetap dijalankan dengan CPU.
 - Setiap kode yang dihasilkan wajib menggunakan **Subsurface Scattering (SSS)**.
+- Metadata hanya memuat klasifikasi konten: short (Shorts) atau panjang (video biasa). Jika tidak ada atau tidak jelas, tanyakan sebelum membuat kode. Jangan memuat atau menentukan 3D, resolusi, atau rasio aspek di metadata; ketiga hal itu mengikuti standar skill.
+- Wajib menggunakan Cycles dan prioritaskan kualitas atas kecepatan rendering. Tetapkan samples, denoise, resolusi, dan color management secara sadar; jangan turunkan kualitas hanya untuk mempercepat render.
+- Animasi harus realistis, terbaca, termotivasi narasi, dan menarik bagi banyak penonton; untuk karakter manusia terapkan `references/orang.md`; hindari gerakan generik.
 - Nama file frame wajib memakai judul konten dalam snake_case, pola `<judul_konten>_<nomor_frame>.png` dengan nomor empat digit dan awal `0000`, contoh `air_sedang_krering_0000.png`; urutan berlanjut sampai frame terakhir tanpa celah atau duplikat.
 - Berikan kode lengkap dalam satu blok siap disalin/dijalankan. Bila pekerjaan dipecah per bagian, berikan seluruh isi notebook tiap bagian dan tahap finalisasi, bukan potongan.
 - Setiap revisi wajib kode lengkap, bukan potongan.
