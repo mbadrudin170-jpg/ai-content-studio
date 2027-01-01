@@ -12,6 +12,7 @@
 - Tokoh menerima gaji pertamanya (uang rupiah 100 ribuan) dan melihat uang di tangannya.
 - Wajah senang, lalu tersenyum lebar saat melihat uang.
 - Potongan cepat ingatan masa lalu (flashback) untuk bagian "dulu...".
+- Gelembung pikiran di atas kepala tokoh berisi 3 ikon: (1) baju, (2) celana, (3) komponen motor; ukuran gelembung disesuaikan agar terlihat di kamera.
 - Tokoh menahan diri dari menghabiskan semua uang dan menyisihkan sebagian.
 
 ## Kata Kunci Referensi Visual
@@ -21,12 +22,17 @@
 - senyum lebar
 - flashback masa lalu
 - menahan pengeluaran / menyisihkan
+- gelembung pikiran
+- ikon baju
+- ikon celana
+- komponen motor
 
 ## Tata Letak dan Posisi Objek
 
 - Tokoh 3D: tengah layar, duduk di kontrakan masa lalu dengan postur konsisten (kaki kiri sila, lutut kanan naik), kedalaman scene ditegaskan.
 - Uang/lembaran uang rupiah 100 ribuan: di tangan tokoh, di depan dan sedikit ke atas, konsisten di CAM_01 dan CAM_03.
 - Efek imajinasi/flashback: sekitar tokoh atau sebagai overlay latar, palet cerah.
+- Gelembung pikiran: di atas kepala tokoh, berisi ikon baju (1), celana (2), komponen motor (3), ukuran bervariasi agar terbaca di kamera.
 - Kamera: depan tokoh, tingkat mata, gerakan dalam ruang 3D.
 
 ## Shot
@@ -49,7 +55,7 @@
 - **Sudut kamera:** depan
 - **Jenis shot:** WIDE (montage cepat)
 - **Gerakan kamera:** statis (potongan cepat bertujuan flashback)
-- **Aksi visual:** flashback cepat beberapa momen belanja/pembelanjaan di masa lalu dengan palet imajinasi cerah.
+- **Aksi visual:** flashback cepat beberapa momen belanja/pembelanjaan di masa lalu dengan palet imajinasi cerah. Gelembung pikiran muncul di atas kepala tokoh berisi ikon baju (1), celana (2), dan komponen motor (3), dengan ukuran disesuaikan agar terlihat di kamera.
 
 ### CAM_03 — Menahan Diri Menghabiskan
 
@@ -66,6 +72,7 @@
 - **Tokoh 3D:** warna kulit khas orang Indonesia, baju kaos polos sederhana, celana pendek dengan ujung di atas lutut, rambut agak panjang namun tidak melebihi leher; palet imajinasi/masa lalu cerah.
 - **Uang/lembaran uang (rupiah 100 ribuan):** warna kertas/uang, bentuk lembaran/amplop bernilai 100 ribu (simbol Rp), material kertas/logam; konsisten di CAM_01 dan CAM_03.
 - **Efek imajinasi/flashback:** cerah, halus, volume lemah.
+- **Gelembung pikiran:** ikon baju (1), celana (2), komponen motor (3), di atas kepala tokoh, ukuran bervariasi agar terbaca di kamera.
 
 ## Kontinuitas Antar-Shot
 
