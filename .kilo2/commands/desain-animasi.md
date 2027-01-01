@@ -5,7 +5,7 @@ agent: code
 
 ## Persiapan (wajib)
 
-1. Baca dan patuhi `AGENTS.md`, lalu muat `.agents/skills/khusus-repo/desain-animasi/SKILL.md` dan `.agents/skills/khusus-repo/produksi-video-konsisten/SKILL.md`. Verifikasi path keduanya; jika rusak/tidak ditemukan, laporkan dan jangan lanjutkan.
+1. Baca dan patuhi `AGENTS.md`, lalu muat `.agents/skills/khusus-repo/desain-animasi/SKILL.md`, `.agents/skills/khusus-repo/produksi-video-konsisten/SKILL.md`, dan `.agents/skills/video-production/manajemen-task-konten/SKILL.md`. Verifikasi path ketiganya; jika rusak/tidak ditemukan, laporkan dan jangan lanjutkan.
 2. Balasan pertama: sebutkan singkat file dan skill yang dibaca; jika tidak ditemukan, katakan terus terang.
 3. Tentukan folder konten dari pengguna. Baca `naskah.md` sebagai sumber ucapan, `arahan-animasi/umum.md` bila ada, dan semua file `arahan-animasi/scene-*.md`. Pastikan setiap segmen naskah punya scene atau tandai segmen yang belum punya scene. Jika folder/file tidak ada atau lebih dari satu pilihan, tanyakan sebelum lanjut.
 4. Baca `task.md` terkait untuk konteks. Jangan ubah `task.md` atau file lain tanpa persetujuan eksplisit; perbarui hanya jika ada perubahan artefak, audit, revisi, atau keputusan yang mengubah status konten.
