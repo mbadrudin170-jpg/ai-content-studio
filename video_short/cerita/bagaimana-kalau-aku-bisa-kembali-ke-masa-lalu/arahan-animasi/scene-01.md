@@ -10,7 +10,7 @@
 - `TOKOH_PRIA` dengan `POSISI_DUDUK_SILA` duduk santai; tatapan menerawang sejenak, lalu senyum kecil muncul (ekspresi 3D).
 - `EFFECT_IMAJINASI` halus di sekitar tokoh; palet cerah, tidak memudar.
 - Nada bicara berubah dari penasaran menjadi antusias.
-- Detail pose: kaki kiri sila, lutut kanan naik, sikut tangan kanan tampak, beberapa jari tangan kanan menempel di kening kanan di perbatasan rambut; wajah lurus namun agak lebih tinggi. `HP` mati dan dipegang tangan kiri di atas kemaluan tokoh.
+- Detail pose: kaki kiri sila, lutut kanan naik, sikut tangan kanan tampak, beberapa jari tangan kanan menempel di kening kanan di perbatasan rambut; wajah lurus namun agak lebih tinggi. `HP` mati dan dipegang tangan kiri di pangkuan tokoh.
 
 ## Kata Kunci Referensi Visual
 
@@ -21,7 +21,7 @@ tokoh duduk santai; tatapan menerawang; senyum kecil; efek imajinasi awal; ekspr
 - `TOKOH_PRIA` dengan `POSISI_DUDUK_SILA`: tengah layar, duduk di lantai dengan lutut kanan naik dan kaki kiri sila, kedalaman scene ditegaskan.
 - `EFFECT_IMAJINASI`: sekitar tokoh, halus, volume ringan; palet cerah.
 - Kamera: depan tokoh, tingkat mata, gerakan dalam ruang 3D.
-- `HP`: mati, dipegang tangan kiri, di atas kemaluan tokoh.
+- `HP`: mati, dipegang tangan kiri, di pangkuan tokoh.
 - `LANTAI_UBIN`: ubin kotak putih, permukaan rata.
 - `KONTRAKAN`: ruang kecil tempat tokoh duduk, sederhana, tanpa jendela; pintu di samping kiri tokoh, jarak sekitar 2 meter; tembok di samping kanan tokoh, jarak sekitar 30 cm.
 - `CAHAYA_KENYATAAN`: siang hari, tanpa jendela, ditambah soft light/ambient buatan di dalam ruang.
@@ -37,7 +37,7 @@ tokoh duduk santai; tatapan menerawang; senyum kecil; efek imajinasi awal; ekspr
 - **Sudut kamera:** tingkat mata
 - **Jenis shot:** MEDIUM
 - **Gerakan kamera:** statis
-- **Aksi visual:** `TOKOH_PRIA` dengan `POSISI_DUDUK_SILA` duduk santai di lantai dengan lutut kanan naik dan kaki kiri sila, mata menerawang sejenak, lalu senyum kecil muncul. Sikut tangan kanan tampak, beberapa jari tangan kanan menempel di bagian kening kanan di perbatasan dengan rambut, wajah lurus namun agak lebih tinggi. `HP` mati dan dipegang tangan kiri di atas kemaluan tokoh.
+- **Aksi visual:** `TOKOH_PRIA` dengan `POSISI_DUDUK_SILA` duduk santai di lantai dengan lutut kanan naik dan kaki kiri sila, mata menerawang sejenak, lalu senyum kecil muncul. Sikut tangan kanan tampak, beberapa jari tangan kanan menempel di bagian kening kanan di perbatasan dengan rambut, wajah lurus namun agak lebih tinggi. `HP` mati dan dipegang tangan kiri di pangkuan tokoh.
 
 ### CAM_02 — Ekspresi Antusias
 
@@ -47,13 +47,13 @@ tokoh duduk santai; tatapan menerawang; senyum kecil; efek imajinasi awal; ekspr
 - **Sudut kamera:** tingkat mata
 - **Jenis shot:** CLOSE-UP
 - **Gerakan kamera:** statis
-- **Aksi visual:** `TOKOH_PRIA` dengan `POSISI_DUDUK_SILA` tetap; senyum kecil berkembang menjadi ekspresi antusias dan yakin; lutut kanan tetap naik, kaki kiri tetap sila, sikut tangan kanan tetap tampak, beberapa jari tangan kanan tetap menempel di bagian kening kanan di perbatasan dengan rambut, wajah lurus namun agak lebih tinggi; `HP` mati dan dipegang tangan kiri di atas kemaluan tokoh.
+- **Aksi visual:** `TOKOH_PRIA` dengan `POSISI_DUDUK_SILA` tetap; senyum kecil berkembang menjadi ekspresi antusias dan yakin; lutut kanan tetap naik, kaki kiri tetap sila, sikut tangan kanan tetap tampak, beberapa jari tangan kanan tetap menempel di bagian kening kanan di perbatasan dengan rambut, wajah lurus namun agak lebih tinggi; `HP` mati dan dipegang tangan kiri di pangkuan tokoh.
 
 ## Konsistensi Objek
 
 - **`TOKOH_PRIA`:** warna kulit khas orang Indonesia, baju kaos polos sederhana dan celana pendek dengan ujung di atas lutut, rambut agak panjang namun tidak melebihi leher, material kain dengan shading 3D.
 - **`EFFECT_IMAJINASI`:** biru muda transparan, halus di sekitar tokoh, volume lemah, material cahaya lemah.
-- **`HP`:** perangkat sederhana yang mati (layar tidak menyala), dipegang tangan kiri di atas kemaluan tokoh, posisi tetap.
+- **`HP`:** perangkat sederhana yang mati (layar tidak menyala), dipegang tangan kiri di pangkuan tokoh, posisi tetap.
 - **`LANTAI_UBIN`:** ubin kotak putih, permukaan rata, material keramik.
 - **Pose:** `POSISI_DUDUK_SILA` konsisten di CAM_01 dan CAM_02; kaki kiri sila, lutut kanan naik, sikut tangan kanan tampak, beberapa jari tangan kanan menempel di kening kanan di perbatasan rambut, wajah lurus agak lebih tinggi.
 

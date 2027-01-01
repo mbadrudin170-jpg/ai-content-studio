@@ -57,7 +57,7 @@
 ## Konsistensi Objek
 
 - **`TOKOH_PRIA`:** sama dengan scene-01 sampai scene-05; pakaian dan postur tetap.
-- **`HP`:** perangkat sederhana yang mati, di tangan kiri, di atas kemaluan `TOKOH_PRIA`.
+- **`HP`:** perangkat sederhana yang mati, di tangan kiri, di pangkuan `TOKOH_PRIA`.
 - **`LANTAI_UBIN`, `KONTRAKAN`, dan `CAHAYA_KENYATAAN`:** sama dengan scene-01; tanpa jendela.
 - **`MEJA_RENDAH`:** di samping `TOKOH_PRIA`; tidak menghalangi shot.
 - **`CAHAYA_IMAJINASI`:** mereda; tidak ada tokoh kedua yang ditampilkan.

@@ -43,7 +43,8 @@ Jika pengguna memberi definisi karakter/objek langsung, perlakukan brief itu seb
 - Render tepat satu frame statis. Jangan membuat frame tambahan, frame berurutan, preview render tambahan, atau video.
 - Resolusi: 360p.
 - Rasio: ikuti format di `_` atau konteks topik; gunakan 9:16 untuk Shorts dan 16:9 untuk video panjang.
-- Gunakan Blender 5.3.1 dari URL resmi `https://download.blender.org/release/Blender5.3/blender-5.3.1-linux-x64.tar.xz`; lewati unduhan jika executable sudah tersedia.
+- Gunakan versi Blender yang menjadi standar proyek, yaitu 5.3.1, dari URL resmi `https://download.blender.org/release/Blender5.3/blender-5.3.1-linux-x64.tar.xz`. Jika executable 5.3.1 sudah terinstall, lewati unduhan dan gunakan executable itu; jangan mengunduh ulang.
+- Selalu pakai versi standar proyek. Jangan memakai versi Blender lain, termasuk versi paling baru, tanpa keputusan pengguna; jika versi lain benar-benar diperlukan, tanyakan dulu dan cantumkan alasannya.
 - Gunakan engine Cycles.
 - `sky_type` tidak boleh `NISHITA`; gunakan `SINGLE_SCATTERING`, `MULTIPLE_SCATTERING`, `PREETHAM`, atau `HOSEK_WILKIE`.
 - Pastikan World bernama `World` tersedia; buat jika belum ada.
@@ -59,13 +60,14 @@ Jika pengguna memberi definisi karakter/objek langsung, perlakukan brief itu seb
 
 ## Kode Google Colab
 
-- Berikan seluruh kode Python dalam **satu cell** dan sertakan kode lengkap setiap kali merevisi.
+- Berikan seluruh kode Python dalam **satu cell**. Setiap revisi wajib menyertakan ulang seluruh kode hasil revisi; jangan hanya memberikan potongan, patch, atau diff.
 - Jangan membuat, menyimpan, atau meminta file `.blend`; buat scene statis mandiri melalui `bpy` berdasarkan `_` atau brief subjek. Output utama hanya satu file PNG.
 - Atur scene pada satu pose/momen terpilih dan render satu kali saja.
 - Berikan `print` yang informatif pada setiap tahap penting.
-- Periksa GPU dengan `nvidia-smi`; jika tidak tersedia, lanjutkan menggunakan CPU tanpa menghentikan proses.
+- Selalu periksa GPU dulu dengan `nvidia-smi`. Jika GPU tidak tersedia atau tidak dapat digunakan, pakai CPU dan jangan hentikan proses; kegagalan deteksi GPU bukan alasan untuk membatalkan render.
 - Tangkap stdout dan stderr Blender untuk debugging; jangan hanya menggunakan `subprocess.run(check=True)`.
-- Jangan mengarang API Blender. Periksa kompatibilitas kode dengan Blender 5.3.1.
+- Jangan mengarang API Blender. Periksa kompatibilitas kode dengan versi standar proyek, yaitu Blender 5.3.1.
+- Setelah verifikasi file render berhasil, tampilkan gambar di akhir kode dengan `IPython.display.display(Image.open(path))` dan `from PIL import Image`; jangan hanya menyimpan atau melaporkan path.
 
 ## Penyimpanan dan verifikasi
 
@@ -85,10 +87,10 @@ Sampaikan:
 
 1. Sumber yang dipakai (`_`, brief subjek, atau keduanya), judul/bagian adegan atau subjek yang dipilih, dan alasan singkat pemilihannya.
 2. Pose/momen atau deskripsi subjek yang akan ditampilkan dalam satu frame.
-3. Kode Python lengkap dalam satu cell Google Colab.
+3. Kode Python lengkap dalam satu cell Google Colab; setiap revisi wajib menyertakan ulang seluruh kode hasil revisi, bukan potongan, patch, atau diff.
 4. Definisi subjek/objek yang dipakai dan asumsi teknis yang ditambahkan jika detail brief tidak lengkap.
 5. Elemen arahan yang tidak dapat diwujudkan karena aset atau detailnya tidak tersedia, jika ada.
-6. Path dan cara memeriksa hasil setelah pengguna menjalankan cell.
+6. Tampilkan gambar hasil render langsung di akhir respons atau Colab; jangan hanya menyebut path dan cara memeriksa. Bila gambar belum dihasilkan karena kode belum dijalankan, nyatakan itu dan alasannya, lalu berikan kode.
 7. Daftar referensi yang dipakai (path dan nomor baris) dan referensi yang tidak dibaca beserta alasannya, bila ada.
 
-Jangan menyatakan gambar sudah berhasil dirender atau sudah sesuai secara visual sebelum hasil aktual diperiksa. Keberadaan file dan ukuran lebih dari 0 bytes hanya membuktikan proses penyimpanan, bukan kesesuaian visualnya.
+Jangan menyatakan gambar sudah berhasil dirender atau sesuai secara visual sebelum gambar aktual ditampilkan dan diperiksa. Keberadaan file dan ukuran lebih dari 0 bytes hanya membuktikan proses penyimpanan, bukan kesesuaian visualnya.
