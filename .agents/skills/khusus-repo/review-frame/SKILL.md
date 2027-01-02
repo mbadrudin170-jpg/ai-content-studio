@@ -1,7 +1,7 @@
 ---
 name: review-frame
 description: >-
-  Wajib dibaca saat membuat, meninjau, atau memperbaiki satu frame statis Blender Cycles untuk review dari `_` atau brief subjek di chat di Cloud Shell. Sebelum menulis kode, wajib membaca semua file di `/home/thefarmercompanyba/ai-content-studio/generate-animasi-video` sebagai referensi dan menerapkan bagian yang relevan, serta mencari informasi di web mengenai rendering. Skill ini mengatur pemilihan satu adegan/subjek, scene minimal, render 360p dengan rasio 9:16 atau 16:9, Blender 5.3.1, CPU fallback, verifikasi output di folder kerja proyek `/tmp/kilo2/review-frame/`, dan penyalinan `review_frame.png` ke root repository. Hasilnya satu frame review yang dapat diperiksa, bukan video, rangkaian frame, atau bukti animasi. Bukan untuk menulis naskah, arahan, TTS, atau produksi video penuh; riset web hanya untuk technical rendering, bukan riset konten. Jangan memakai Colab, Drive, `/content`, atau file `.blend`.
+  Wajib dibaca saat membuat, meninjau, atau memperbaiki satu frame statis Blender Cycles untuk review dari `_` atau brief subjek di chat di Cloud Shell. Sebelum menulis kode, wajib membaca semua file di `/home/thefarmercompanyba/ai-content-studio/generate-animasi-video` sebagai referensi dan menerapkan bagian yang relevan, serta mencari informasi di web mengenai rendering. Skill ini mengatur pemilihan satu adegan/subjek, scene minimal, render 360p dengan rasio 9:16 atau 16:9, Blender 5.3.1, CPU fallback, verifikasi output di folder kerja proyek `/tmp/kilo2/review-frame/` per run, dan penyalinan gambar dengan nama unik ke root repository agar beberapa sesi tidak menimpa artefak. Hasilnya satu frame review yang dapat diperiksa, bukan video, rangkaian frame, atau bukti animasi. Bukan untuk menulis naskah, arahan, TTS, atau produksi video penuh; riset web hanya untuk technical rendering, bukan riset konten. Jangan memakai Colab, Drive, `/content`, atau file `.blend`.
 metadata:
   scope: khusus-repo
   category: video-production
@@ -100,7 +100,7 @@ Riset web ini hanya untuk technical rendering; bukan riset konten, fakta video, 
 
 ## Prasyarat dan gerbang
 
-- Blender 5.3.1 ada di `/tmp/kilo2/review-frame/blender-5.3.1-linux-x64/blender`, atau dapat diunduh dan diekstrak ke folder itu dari URL resmi `https://download.blender.org/release/Blender5.3/blender-5.3.1-linux-x64.tar.xz`. Jika executable 5.3.1 sudah ada, lewati unduhan dan jangan mengunduh ulang. Jangan memakai versi lain tanpa keputusan pengguna.
+- Blender 5.3.1 ada di `/tmp/kilo2/review-frame/blender-5.3.1-linux-x64/blender`, atau dapat diunduh dan diekstrak ke folder itu dari URL resmi `https://download.blender.org/release/Blender5.3/blender-5.3.1-linux-x64.tar.xz`. Jika executable 5.3.1 sudah ada, lewati unduhan dan jangan mengunduh ulang. Jangan memakai versi lain tanpa keputusan pengguna. Path ini boleh dibagi antarsesi; unduh/ekstrak hanya dengan lock sesuai bagian Lingkungan dan penyimpanan.
 - Semua file di `/home/thefarmercompanyba/ai-content-studio/generate-animasi-video` dapat diakses dan dibaca; jika ada yang tidak dapat dibaca, jelaskan dan hentikan bagian yang bergantung padanya.
 - Akses web tersedia untuk pencarian dan pembacaan sumber; jika tidak, sampaikan dan jangan mengklaim riset web selesai.
 - Proses berjalan di Cloud Shell melalui terminal. Jangan memakai Google Colab, `google.colab`, `/content`, mount Google Drive, atau `IPython`.
@@ -121,21 +121,28 @@ Riset web ini hanya untuk technical rendering; bukan riset konten, fakta video, 
 ## Lingkungan dan penyimpanan
 
 1. Tetapkan `REPO_ROOT` dengan `git rev-parse --show-toplevel`; fallback ke direktori kerja.
-2. Gunakan folder kerja `/tmp/kilo2/review-frame/` pada proyek ini; pola umumnya `<tmp>/review-frame/`. Simpan eksekusi Blender, arsip unduhan, kode `review_frame.py` (dan `render_blender.py` bila dipisah), dan gambar `review_frame.png` di folder itu. Jangan menyimpan kode di root repository.
-3. Tetapkan `scene.render.filepath` ke `/tmp/kilo2/review-frame/review_frame.png` sebelum render. Jangan pakai placeholder atau f-string sebelum path akhir siap.
-4. Verifikasi file di folder kerja ada dan ukurannya lebih dari 0 bytes. Salin ke root dengan `cp /tmp/kilo2/review-frame/review_frame.png "$REPO_ROOT/review_frame.png"`.
-5. Verifikasi file di root ada, ukurannya lebih dari 0 bytes, dan sama dengan file di folder kerja. Bisa memakai `cmp` atau hash. Jangan mengklaim berhasil sebelum kedua file terverifikasi.
-6. Jangan menghapus file di folder kerja atau root sebelum verifikasi; jangan menghapus isi repository. Jika gagal, jangan menyalin file parsial; perbaiki dan jalankan ulang.
-7. Jangan menulis artefak render ke Google Drive. Gambar final di root adalah artefact review sesuai skill ini, bukan materi produksi permanen; jangan di-commit tanpa persetujuan eksplisit.
+2. Tetapkan `WORK_ROOT="/tmp/kilo2/review-frame"` dan buat folder itu bila belum ada (`mkdir -p "$WORK_ROOT"`). Buat folder unik per run dengan `RUN_ID="$(date -u +%Y%m%dT%H%M%SZ)-$$-$RANDOM"` lalu `RUN_DIR="$(mktemp -d "$WORK_ROOT/${RUN_ID}-XXXXXX")"`. Simpan kode `review_frame.py` (dan `render_blender.py` bila dipisah), log `$RUN_DIR/run.log`, dan gambar `review_frame.png` di `$RUN_DIR`; biner Blender dan arsip unduhan boleh di `$WORK_ROOT` dan bisa dibagi antarsesi. Jangan menulis path tetap `review_frame.py`/`review_frame.png` di `$WORK_ROOT`. Jangan menyimpan kode di root repository.
+3. Tetapkan `scene.render.filepath` ke `"$RUN_DIR/review_frame.png"` sebelum render. Jangan pakai placeholder atau f-string sebelum path akhir siap.
+4. Verifikasi `$RUN_DIR/review_frame.png` ada, ukurannya lebih dari 0 bytes, dan formatnya PNG. Tetapkan `FINAL="$REPO_ROOT/review_frame_${RUN_ID}.png"`; bila sudah ada, tambah sufiks sampai nama unik. Salin lewat file sementara (`"$FINAL.part"`) dengan `cp`, lalu `mv -f` agar tidak membuat file final parsial.
+5. Verifikasi file final ada, ukurannya lebih dari 0 bytes, dan sama dengan `$RUN_DIR/review_frame.png` dengan `cmp` atau hash. Jangan mengklaim berhasil sebelum kedua file terverifikasi; jangan menimpa `review_frame.png` lama atau artefak sesi lain.
+6. Jangan menghapus file milik sesi lain atau isi repository sebelum verifikasi. Bila membersihkan, hapus hanya `$RUN_DIR` milik sendiri setelah final terverifikasi; `/tmp` bersifat ephemeral, sehingga pendinginan otomatis tidak wajib. Jika gagal, jangan menyalin file parsial; perbaiki dan jalankan ulang.
+7. Jangan menulis artefak render ke Google Drive. Gambar final unik di root adalah artefact review sesuai skill ini, bukan materi produksi permanen; jangan di-commit tanpa persetujuan eksplisit.
+
+### Banyak sesi sekaligus
+
+1. Setiap run memakai `RUN_DIR` unik di `$WORK_ROOT` dan nama final unik di root; jangan memakai path tetap `review_frame.py`/`review_frame.png` atau menimpa file final.
+2. Simpan skrip, log, dan gambar hanya di `$RUN_DIR`; input `_` dibaca saja dan tidak ditulis ulang.
+3. Bila Blender belum ada, serialisasi unduh/ekstrak dengan `flock` pada `$WORK_ROOT/.blender-setup.lock`; sesi lain menunggu lalu memakai executable yang sama. Jika `flock` tidak tersedia, jangan dua sesi mengekstrak bersamaan; biarkan satu sesi menyelesaikan setup lalu jalankan ulang.
+4. Render bersamaan boleh memperlambat mesin; jangan turunkan kualitas atau samples hanya untuk kompetisi. Jangan menghapus atau menulis ulang artefak milik sesi lain; bila membersihkan, hapus hanya `$RUN_DIR` milik sendiri setelah final terverifikasi.
 
 ## Alur kerja
 
 1. Baca konteks, skill relevan, dan semua file di `/home/thefarmercompanyba/ai-content-studio/generate-animasi-video` sebagai referensi, satu per satu; catat file yang tidak dapat dibaca. Lakukan riset web mengenai rendering dan catat topik, sumber, dan status verifikasi. Tentukan sumber (`_`, brief, atau keduanya), satu adegan/subjek, pose/momen, dan asumsi teknis.
-2. Siapkan lingkungan: buat folder kerja, cek/unduh/ekstrak Blender 5.3.1, verifikasi versi, cek GPU, dan pilih CPU/GPU.
-3. Tulis skrip Python lengkap: bersihkan scene, set unit/collections, buat material dan subjek sesuai arahan, pasang kamera/lampu/world, atur render dan path, render sekali, lalu verifikasi output. Sertakan `print` pada tiap tahap penting. Setiap revisi menyimpan ulang seluruh skrip di folder kerja, bukan potongan, patch, atau diff.
-4. Jalankan Blender headless, mis. `blender -b --python /tmp/kilo2/review-frame/review_frame.py`, dan tangkap stdout/stderr untuk debugging. Jangan hanya memakai `subprocess.run(check=True)`.
-5. Verifikasi file di folder kerja, salin ke root, dan verifikasi ulang ukuran/kesamaan.
-6. Laporkan sumber, adegan/subjek, pose, definisi subjek, asumsi, elemen yang tidak dapat diwujudkan, path, hasil verifikasi, dan batasan. Tampilkan pratinjau teks bila `chafa` tersedia; jangan hanya menyebut status tanpa bukti.
+2. Siapkan lingkungan: tetapkan `WORK_ROOT`/`RUN_DIR`, cek/unduh/ekstrak Blender 5.3.1 (dengan lock bila perlu), verifikasi versi, cek GPU, dan pilih CPU/GPU.
+3. Tulis skrip Python lengkap di `$RUN_DIR/review_frame.py`: bersihkan scene, set unit/collections, buat material dan subjek sesuai arahan, pasang kamera/lampu/world, atur render dan path, render sekali, lalu verifikasi output. Sertakan `print` pada tiap tahap penting. Setiap revisi menyimpan ulang seluruh skrip di `$RUN_DIR`, bukan potongan, patch, atau diff.
+4. Jalankan Blender headless, mis. `blender -b --python "$RUN_DIR/review_frame.py"`, dan tangkap stdout/stderr ke `$RUN_DIR/run.log` untuk debugging. Jangan hanya memakai `subprocess.run(check=True)`.
+5. Verifikasi `$RUN_DIR/review_frame.png`, salin ke root dengan nama unik `$REPO_ROOT/review_frame_${RUN_ID}.png`, lalu verifikasi ulang ukuran/kesamaan.
+6. Laporkan sumber, adegan/subjek, pose, definisi subjek, asumsi, elemen yang tidak dapat diwujudkan, `RUN_ID`, path, hasil verifikasi, dan batasan. Tampilkan pratinjau teks bila `chafa` tersedia; jangan hanya menyebut status tanpa bukti.
 7. Jangan menampilkan kode Python di chat; jalankan skrip langsung di Cloud Shell dan laporkan hasil verifikasi serta pratinjau gambar. Bila render gagal, sampaikan pesan error yang relevan dan perbaiki tanpa menampilkan seluruh kode kecuali pengguna memintanya.
 
 ## Keluaran
@@ -144,12 +151,12 @@ Sampaikan:
 
 1. Sumber yang dipakai (`_`, brief subjek, atau keduanya), judul/bagian adegan atau subjek yang dipilih, alasan singkat pemilihannya, daftar file referensi `generate-animasi-video` yang dibaca dan yang tidak dapat dibaca, topik riset web rendering, serta sumber web yang berhasil atau tidak dapat dibuka.
 2. Pose/momen atau deskripsi subjek yang akan ditampilkan dalam satu frame.
-3. Path skrip Python yang disimpan di `/tmp/kilo2/review-frame/review_frame.py` (dan `/tmp/kilo2/review-frame/render_blender.py` bila dipisah) dan hasil eksekusinya; kode tidak ditampilkan di chat.
+3. Path skrip Python yang disimpan di `$RUN_DIR/review_frame.py` (dan `$RUN_DIR/render_blender.py` bila dipisah) dan hasil eksekusinya; kode tidak ditampilkan di chat.
 4. Definisi subjek/objek yang dipakai dan asumsi teknis yang ditambahkan jika detail brief tidak lengkap.
 5. Elemen arahan yang tidak dapat diwujudkan karena aset atau detailnya tidak tersedia, jika ada.
-6. Path eksekusi Blender, path kode dan gambar di `/tmp/kilo2/review-frame/`, path gambar final di root repository, dan hasil verifikasi keberadaan/ukuran. Jika tool teks seperti `chafa` tersedia, tampilkan pratinjau; jangan hanya menyebut status tanpa bukti verifikasi.
+6. Path eksekusi Blender, path kode dan gambar di `$RUN_DIR/`, `RUN_ID`, path gambar final unik di root repository, dan hasil verifikasi keberadaan/ukuran. Jika tool teks seperti `chafa` tersedia, tampilkan pratinjau; jangan hanya menyebut status tanpa bukti verifikasi.
 
-Kode Python disimpan dan dijalankan di Cloud Shell, tidak ditampilkan di chat. Jangan klaim gambar benar secara visual sebelum file final terverifikasi; keberadaan file dan ukuran lebih dari 0 bytes hanya membuktikan penyimpanan, bukan kesesuaian visual. Cloud Shell bersifat ephemeral; jangan mengandalkan file di `/tmp` setelah sesi berakhir, dan jadikan gambar final di root sebagai deliverable.
+Kode Python disimpan dan dijalankan di Cloud Shell, tidak ditampilkan di chat. Jangan klaim gambar benar secara visual sebelum file final terverifikasi; keberadaan file dan ukuran lebih dari 0 bytes hanya membuktikan penyimpanan, bukan kesesuaian visual. Cloud Shell bersifat ephemeral; jangan mengandalkan file di `/tmp` setelah sesi berakhir, dan jadikan gambar final unik di root sebagai deliverable.
 
 ## Yang tidak dilakukan
 
@@ -167,6 +174,7 @@ Kode Python disimpan dan dijalankan di Cloud Shell, tidak ditampilkan di chat. J
 - Menambah detail cerita, karakter, objek, tulisan, atau dekorasi yang tidak ada di arahan.
 - Mengklaim kesesuaian visual hanya dari keberadaan file atau ukuran lebih dari 0 bytes.
 - Menyalin file parsial, menghapus isi repository, atau mengubah `_`.
+- Menulis ke path tetap `/tmp/kilo2/review-frame/review_frame.py` atau `/tmp/kilo2/review-frame/review_frame.png`, menimpa file final di root, atau menghapus/mengubah artefak milik sesi lain.
 - Memakai Blender lain selain 5.3.1 tanpa keputusan pengguna, memakai `NISHITA`, tidak memakai World, atau menghasilkan non-PNG.
 - Meng-commit tanpa persetujuan eksplisit atau mengandalkan ingatan atas file/skill yang berubah.
 
@@ -179,12 +187,13 @@ Kode Python disimpan dan dijalankan di Cloud Shell, tidak ditampilkan di chat. J
 - Tanpa `.blend`, tanpa video/rangkaian frame.
 - Hanya Cloud Shell; tanpa Colab, Drive, `/content`, atau `IPython`.
 - Kode disimpan dan dijalankan di folder kerja, bukan root; jangan menampilkan kode di chat.
-- Setiap revisi menyimpan ulang seluruh skrip di folder kerja, bukan potongan, patch, atau diff.
+- Setiap revisi menyimpan ulang seluruh skrip di `$RUN_DIR`, bukan potongan, patch, atau diff.
 - Jangan mengarang API Blender; periksa kompatibilitas kode dengan Blender 5.3.1.
 - Cloud Shell umumnya tidak menyiapkan GPU; gunakan CPU bila GPU tidak tersedia atau tidak stabil.
-- Path folder kerja `/tmp/kilo2/review-frame/`; gambar final di root `review_frame.png`.
+- Path folder kerja `/tmp/kilo2/review-frame/`; setiap run memakai `RUN_DIR` unik, dan gambar final di root memakai nama unik (`review_frame_<timestamp>_<run-id>.png`), bukan `review_frame.png` tetap.
+- Setiap run memakai `RUN_DIR` dan nama final unik; jangan menimpa artefak sesi lain atau path tetap.
 - Verifikasi lebih dari 0 bytes dan kesamaan file sebelum menyatakan berhasil.
-- Jangan menghapus sebelum verifikasi; jangan menyalin file parsial.
+- Jangan menghapus sebelum verifikasi; jangan menyalin file parsial. Jangan menghapus file milik sesi lain.
 - Jangan simpan materi produksi/audio/video di repository; gambar review di root adalah artefact skill dan tidak boleh di-commit tanpa persetujuan.
 - Untuk skill ini, jangan membaca `referensi_github/`.
 - Wajib membaca semua file di `/home/thefarmercompanyba/ai-content-studio/generate-animasi-video` sebelum menulis kode; jika ada yang tidak dapat dibaca, sampaikan dan hentikan bagian yang bergantung.
